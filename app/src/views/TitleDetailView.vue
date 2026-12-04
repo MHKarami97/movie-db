@@ -134,6 +134,7 @@ function getPoster(path: string | null): string {
             loading="lazy"
             fetchpriority="low"
             decoding="async"
+            crossorigin="anonymous"
             referrerpolicy="no-referrer"
           />
           <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/80 to-transparent"></div>

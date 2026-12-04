@@ -123,14 +123,18 @@ export default defineConfig({
             }
           },
           {
-            // CacheFirst for Worker image proxy (90 days immutable)
+            // CacheFirst for Worker image proxy (90 days immutable).
+            // Images must be requested in CORS mode (crossorigin="anonymous")
+            // so Workbox receives a real status 200 instead of an opaque
+            // response (status 0), which CacheableResponse would refuse.
             urlPattern: /.*\/img\/(w45|w92|w154|w185|w300|w342|w500|w780|w1280|h632|original)\/.*/i,
             handler: 'CacheFirst',
             options: {
               cacheName: 'tmdb-image-cache-v2',
               expiration: {
-                maxEntries: 1000,
-                maxAgeSeconds: 7776000 // 90 days
+                maxEntries: 2000,
+                maxAgeSeconds: 7776000, // 90 days
+                purgeOnQuotaError: true
               },
               cacheableResponse: {
                 statuses: [200]

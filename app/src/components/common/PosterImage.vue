@@ -104,6 +104,7 @@ onBeforeUnmount(clearRetryTimer);
       :loading="eager ? 'eager' : 'lazy'"
       :fetchpriority="eager ? 'high' : 'auto'"
       decoding="async"
+      crossorigin="anonymous"
       referrerpolicy="no-referrer"
       class="absolute inset-0 h-full w-full object-cover transition-opacity duration-300"
       :class="[loaded ? 'opacity-100' : 'opacity-0', imgClass]"

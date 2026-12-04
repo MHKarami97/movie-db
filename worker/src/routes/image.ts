@@ -6,6 +6,25 @@ export const imageRoute = new Hono();
 const PATH_REGEX = /^\/[a-zA-Z0-9_\-\.]+\.(jpg|jpeg|png|webp|svg)$/i;
 const UPSTREAM_TIMEOUT_MS = 10_000;
 
+/** Stable short hash used to build deterministic image ETags. */
+function hashString(value: string): string {
+  let hash = 0x811c9dc5;
+  for (let index = 0; index < value.length; index += 1) {
+    hash ^= value.charCodeAt(index);
+    hash = Math.imul(hash, 0x01000193);
+  }
+  return (hash >>> 0).toString(16).padStart(8, '0');
+}
+
+function etagMatches(ifNoneMatch: string, etag: string): boolean {
+  const normalize = (value: string): string => value.trim().replace(/^W\//i, '');
+  const target = normalize(etag);
+
+  return ifNoneMatch
+    .split(',')
+    .some((candidate) => candidate.trim() === '*' || normalize(candidate) === target);
+}
+
 const CORS_HEADERS: Record<string, string> = {
   'Access-Control-Allow-Origin': '*',
   'Cross-Origin-Resource-Policy': 'cross-origin'
@@ -34,6 +53,24 @@ imageRoute.get('/img/:size/*', async (c) => {
 
   if (!PATH_REGEX.test(cleanPath)) {
     return c.text(`Invalid image path format: '${cleanPath}'`, 400);
+  }
+
+  // TMDB image files are immutable for a given size/path, so a deterministic
+  // ETag is safe. It lets browsers revalidate reloads with a cheap 304 (no
+  // image bytes) instead of downloading every poster again.
+  const etag = `"tmdb-${size}-${hashString(cleanPath)}"`;
+  const cacheControl = `public, max-age=${WORKER_CONFIG.imageCacheMaxAgeSeconds}, immutable`;
+
+  const ifNoneMatch = c.req.header('if-none-match');
+  if (ifNoneMatch && etagMatches(ifNoneMatch, etag)) {
+    return new Response(null, {
+      status: 304,
+      headers: {
+        ...CORS_HEADERS,
+        ETag: etag,
+        'Cache-Control': cacheControl
+      }
+    });
   }
 
   // Canonical cache key: drop the query string so retries/cache-busters reuse
@@ -83,14 +120,12 @@ imageRoute.get('/img/:size/*', async (c) => {
 
   if (tmdbRes.status === 200) {
     const headers = new Headers(CORS_HEADERS);
-    headers.set('Cache-Control', `public, max-age=${WORKER_CONFIG.imageCacheMaxAgeSeconds}, immutable`);
+    headers.set('Cache-Control', cacheControl);
+    headers.set('ETag', etag);
     headers.set('X-Cache-Status', 'MISS');
 
     const contentType = tmdbRes.headers.get('content-type');
     if (contentType) headers.set('Content-Type', contentType);
-
-    const etag = tmdbRes.headers.get('etag');
-    if (etag) headers.set('ETag', etag);
 
     const contentLength = tmdbRes.headers.get('content-length');
     if (contentLength) headers.set('Content-Length', contentLength);
