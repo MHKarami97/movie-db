@@ -20,7 +20,11 @@ export default defineConfig({
     vue(),
     tailwindcss(),
     VitePWA({
-      registerType: 'autoUpdate',
+      // 'prompt' keeps a newly installed worker waiting instead of taking over
+      // (and reloading) the page mid-session. `injectRegister: false` disables
+      // the plugin's own registration script, which reloads on updates.
+      registerType: 'prompt',
+      injectRegister: false,
       includeAssets: [
         'robots.txt',
         'fonts/Vazirmatn-font-face.css',
@@ -97,6 +101,11 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,woff2,png,svg,json}'],
+        // Never skip waiting or claim clients on install. The app sends a
+        // SKIP_WAITING message once an update is ready, so activation is
+        // controlled and existing pages are never taken over or reloaded.
+        skipWaiting: false,
+        clientsClaim: false,
         runtimeCaching: [
           {
             // StaleWhileRevalidate for data files on branch / deployment

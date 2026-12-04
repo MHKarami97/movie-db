@@ -79,6 +79,7 @@ function getReleaseTypeLabel(type: string): string {
             :src="getPoster(item.posterPath)"
             :alt="item.title"
             :icon-size="28"
+            sizes="80px"
             img-class="group-hover:scale-105 transition duration-300"
           />
         </div>

@@ -26,7 +26,7 @@ const activeProviderData = computed<RegionWatchProviders | null>(() => {
 });
 
 function getLogo(path: string): string {
-  return workerClient.getImageUrl('w92', path);
+  return workerClient.getImageUrl('w45', path);
 }
 </script>
 

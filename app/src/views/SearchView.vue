@@ -121,6 +121,7 @@ function getPoster(path: string | null | undefined): string {
             <PosterImage
               :src="getPoster(getPosterPath(item.type, item.id, item.posterPath))"
               :alt="item.title"
+              sizes="(max-width: 640px) 45vw, (max-width: 768px) 30vw, (max-width: 1024px) 22vw, 18vw"
               img-class="group-hover:scale-105 transition duration-300"
             />
           </div>
@@ -149,7 +150,12 @@ function getPoster(path: string | null | undefined): string {
             class="group rounded-2xl border border-slate-800 bg-slate-900/60 hover:bg-slate-800/80 transition p-3 space-y-2.5 flex flex-col justify-between"
           >
             <div class="aspect-[2/3] w-full rounded-xl overflow-hidden relative">
-              <PosterImage :src="getPoster(item.posterPath)" :alt="item.title" img-class="group-hover:scale-105 transition duration-300" />
+              <PosterImage
+                :src="getPoster(item.posterPath)"
+                :alt="item.title"
+                sizes="(max-width: 640px) 45vw, (max-width: 768px) 30vw, (max-width: 1024px) 22vw, 18vw"
+                img-class="group-hover:scale-105 transition duration-300"
+              />
             </div>
             <div>
               <h4 class="text-xs font-bold text-slate-100 group-hover:text-amber-400 transition truncate text-right" dir="ltr">
@@ -213,6 +219,7 @@ function getPoster(path: string | null | undefined): string {
             <PosterImage
               :src="getPoster(getPosterPath(item.type, item.id, item.posterPath))"
               :alt="getTitle(item.type, item.id, item.title)"
+              sizes="(max-width: 640px) 45vw, (max-width: 768px) 30vw, (max-width: 1024px) 22vw, 18vw"
               img-class="group-hover:scale-105 transition duration-300"
             />
           </div>
