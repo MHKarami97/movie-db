@@ -14,6 +14,53 @@ function getDayItems(isoDate: string): CalendarItem[] {
 function selectDay(cell: CalendarDayCell) {
   calendarStore.selectDay(cell);
 }
+
+function isSelected(cell: CalendarDayCell): boolean {
+  return calendarStore.selectedDayCell?.dateIso === cell.dateIso;
+}
+
+/**
+ * One state class per cell instead of stacking background/ring utilities: with
+ * `divide-*` borders on the grid a bare `border-amber-400` only tinted the
+ * 1px right/bottom divider, which is why the selection looked like an "L".
+ */
+function cellStateClass(cell: CalendarDayCell): string {
+  if (isSelected(cell)) {
+    return 'z-10 bg-amber-400/[0.14] ring-2 ring-inset ring-amber-400 shadow-[inset_0_0_28px_-10px_rgba(251,191,36,0.85)]';
+  }
+
+  if (cell.isToday) {
+    // A faint warm cell plus the solid amber day badge; no ring, so a selected
+    // day (bright ring + fill) stays visually distinct from today.
+    return 'bg-amber-500/[0.05] hover:bg-amber-500/[0.1]';
+  }
+
+  if (!cell.isCurrentMonth) {
+    return 'bg-slate-950/40 opacity-40 hover:opacity-60';
+  }
+
+  if (cell.isFriday) {
+    return 'bg-rose-500/[0.05] hover:bg-rose-500/[0.1]';
+  }
+
+  return 'bg-slate-900/20 hover:bg-slate-800/40';
+}
+
+function dayNumberClass(cell: CalendarDayCell): string {
+  if (cell.isToday) {
+    return 'bg-amber-500 text-slate-950 font-black';
+  }
+
+  if (isSelected(cell)) {
+    return 'bg-amber-400/25 text-amber-100 font-black';
+  }
+
+  if (cell.isFriday) {
+    return 'text-rose-400';
+  }
+
+  return 'text-slate-300';
+}
 </script>
 
 <template>
@@ -35,26 +82,19 @@ function selectDay(cell: CalendarDayCell) {
       <div
         v-for="cell in calendarStore.gridCells"
         :key="cell.dateIso + '-' + cell.jDay"
+        role="button"
+        tabindex="0"
+        :aria-pressed="isSelected(cell)"
+        :aria-label="`${cell.persianDayText} - ${getDayItems(cell.dateIso).length} عنوان`"
         @click="selectDay(cell)"
-        class="min-h-[120px] p-2 flex flex-col justify-between transition group cursor-pointer relative"
-        :class="[
-          cell.isCurrentMonth ? 'bg-slate-900/20 hover:bg-slate-800/40' : 'bg-slate-950/40 opacity-40 hover:opacity-60',
-          cell.isToday ? 'ring-2 ring-inset ring-amber-500/80 bg-amber-500/5' : '',
-          calendarStore.selectedDayCell?.dateIso === cell.dateIso ? 'border-amber-400' : ''
-        ]"
+        @keydown.enter.prevent="selectDay(cell)"
+        @keydown.space.prevent="selectDay(cell)"
+        class="min-h-[120px] p-2 flex flex-col justify-between transition group cursor-pointer select-none relative outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-amber-300/70"
+        :class="cellStateClass(cell)"
       >
         <!-- Cell Top: Day Number and Badges -->
         <div class="flex items-center justify-between">
-          <span
-            class="text-xs font-bold rounded-md px-1.5 py-0.5"
-            :class="[
-              cell.isToday
-                ? 'bg-amber-500 text-slate-950 font-black'
-                : cell.isFriday
-                ? 'text-rose-400'
-                : 'text-slate-300'
-            ]"
-          >
+          <span class="text-xs font-bold rounded-md px-1.5 py-0.5" :class="dayNumberClass(cell)">
             {{ cell.persianDayText }}
           </span>
 

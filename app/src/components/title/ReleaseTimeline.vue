@@ -118,7 +118,7 @@ const timelineSteps = computed(() => {
 
         <div>
           <span class="text-sm font-bold text-slate-200 block">{{ step.label }}</span>
-          <span class="text-xs text-slate-400 font-mono dir-ltr text-right inline-block">
+          <span class="text-xs text-slate-400 dir-ltr text-right inline-block">
             {{ step.date }}
           </span>
         </div>

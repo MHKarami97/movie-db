@@ -229,7 +229,7 @@ function getPoster(path: string | null | undefined): string {
               <span class="font-bold text-slate-300">
                 {{ item.type === 'movie' ? 'فیلم' : 'سریال' }}
               </span>
-              <span class="font-mono text-amber-400 font-bold">
+              <span class="text-amber-400 font-bold">
                 {{ PersianUtils.toPersianDigits(item.rating) }} ★
               </span>
             </div>

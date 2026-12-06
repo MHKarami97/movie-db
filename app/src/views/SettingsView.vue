@@ -165,13 +165,13 @@ async function handleFileSelected(e: Event): Promise<void> {
         </div>
         <div class="flex justify-between">
           <span class="text-slate-500">تعداد کل عناوین ذخیره شده:</span>
-          <span class="font-mono text-amber-400 font-bold">
+          <span class="text-amber-400 font-bold">
             {{ PersianUtils.toPersianDigits(settingsStore.meta.counts.totalTitles) }} عنوان
           </span>
         </div>
         <div class="flex justify-between">
           <span class="text-slate-500">پنجره زمانی آرشیو:</span>
-          <span class="font-mono text-slate-400">
+          <span class="text-slate-400">
             {{ settingsStore.meta.window.start }} تا {{ settingsStore.meta.window.end }}
           </span>
         </div>
@@ -196,7 +196,7 @@ async function handleFileSelected(e: Event): Promise<void> {
         href="https://mhkarami97.ir"
         target="_blank"
         rel="noopener noreferrer"
-        class="text-amber-400 hover:underline font-mono dir-ltr font-semibold"
+        class="text-amber-400 hover:underline dir-ltr font-semibold"
       >
         mhkarami97.ir
       </a>

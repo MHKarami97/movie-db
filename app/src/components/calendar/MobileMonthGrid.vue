@@ -46,7 +46,7 @@ function isSelected(cell: CalendarDayCell): boolean {
           <span class="text-xs font-bold">{{ cell.persianDayText }}</span>
           <span
             v-if="countOf(cell.dateIso) > 0"
-            class="rounded-full px-1.5 text-[9px] font-mono leading-4"
+            class="rounded-full px-1.5 text-[9px] leading-4"
             :class="isSelected(cell) ? 'bg-slate-950/80 text-amber-300' : 'bg-slate-800 text-amber-400'"
           >
             {{ PersianUtils.toPersianDigits(countOf(cell.dateIso)) }}

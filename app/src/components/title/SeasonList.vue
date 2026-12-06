@@ -103,7 +103,7 @@ function toggleSeason(seasonNumber: number) {
                 </div>
               </div>
 
-              <span v-if="ep.airDate" class="shrink-0 text-slate-500 font-mono text-[10px]">
+              <span v-if="ep.airDate" class="shrink-0 text-slate-500 text-[10px]">
                 {{ ep.airDate }}
               </span>
             </div>

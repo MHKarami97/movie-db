@@ -93,7 +93,7 @@ async function handleCreateList() {
                 >
                   {{ item.type === 'movie' ? 'فیلم سینمایی' : 'سریال تلویزیونی' }}
                 </span>
-                <span v-if="getYear(item.type, item.id)" class="font-mono text-slate-500">({{ getYear(item.type, item.id) }})</span>
+                <span v-if="getYear(item.type, item.id)" class="text-slate-500">({{ getYear(item.type, item.id) }})</span>
               </div>
               <ReleaseCountdown :type="item.type" :id="item.id" />
             </div>

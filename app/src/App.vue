@@ -25,7 +25,7 @@ import MobileNav from './components/common/MobileNav.vue';
           href="https://mhkarami97.ir"
           target="_blank"
           rel="noopener noreferrer"
-          class="font-mono text-xs hover:text-amber-400 transition"
+          class="text-xs hover:text-amber-400 transition"
         >
           mhkarami97.ir
         </a>
