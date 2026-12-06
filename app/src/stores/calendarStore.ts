@@ -56,6 +56,23 @@ export const useCalendarStore = defineStore('calendar', () => {
     return itemsByDate.value.get(selectedDayCell.value.dateIso) || [];
   });
 
+  // Every filtered item of the current Jalali month, grouped by its day.
+  const monthItemsByDate = computed<Array<{ cell: CalendarDayCell; items: CalendarItem[] }>>(() => {
+    const groups: Array<{ cell: CalendarDayCell; items: CalendarItem[] }> = [];
+
+    for (const cell of gridCells.value) {
+      if (!cell.isCurrentMonth) continue;
+      const bucket = itemsByDate.value.get(cell.dateIso);
+      if (bucket && bucket.length > 0) groups.push({ cell, items: bucket });
+    }
+
+    return groups;
+  });
+
+  const monthItemsCount = computed<number>(() =>
+    monthItemsByDate.value.reduce((total, group) => total + group.items.length, 0)
+  );
+
   async function loadMonthData() {
     loading.value = true;
     try {
@@ -130,6 +147,8 @@ export const useCalendarStore = defineStore('calendar', () => {
     itemsByDate,
     selectedDayCell,
     selectedDayItems,
+    monthItemsByDate,
+    monthItemsCount,
     loading,
     loadMonthData,
     nextMonth,

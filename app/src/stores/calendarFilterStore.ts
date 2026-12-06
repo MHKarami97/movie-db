@@ -15,7 +15,8 @@ export interface CalendarFilters {
   hasTrailer: boolean;
 }
 
-const STORAGE_KEY = 'calendar_filters_v1';
+const STORAGE_KEY = 'calendar_filters_v2';
+const LEGACY_STORAGE_KEY = 'calendar_filters_v1';
 
 function createDefaults(): CalendarFilters {
   return {
@@ -27,7 +28,9 @@ function createDefaults(): CalendarFilters {
     releaseType: '',
     minRating: 0,
     minVotes: 0,
-    hasTrailer: false
+    // Trailers are the default view: most calendar users only care about
+    // titles they can actually watch a preview for.
+    hasTrailer: true
   };
 }
 
@@ -44,13 +47,25 @@ function sanitize(raw: Partial<CalendarFilters> | null): CalendarFilters {
     releaseType: typeof raw.releaseType === 'string' ? raw.releaseType : defaults.releaseType,
     minRating: typeof raw.minRating === 'number' ? raw.minRating : defaults.minRating,
     minVotes: typeof raw.minVotes === 'number' ? raw.minVotes : defaults.minVotes,
-    hasTrailer: Boolean(raw.hasTrailer)
+    hasTrailer: typeof raw.hasTrailer === 'boolean' ? raw.hasTrailer : defaults.hasTrailer
   };
+}
+
+function loadStoredFilters(storage: JsonLocalStorage): CalendarFilters {
+  const current = storage.read<Partial<CalendarFilters> | null>(STORAGE_KEY, null);
+  if (current) return sanitize(current);
+
+  // Filters saved before the default changed kept an explicit `false` for the
+  // trailer switch. Preserve every other choice but let the new default apply.
+  const legacy = storage.read<Partial<CalendarFilters> | null>(LEGACY_STORAGE_KEY, null);
+  if (legacy) return sanitize({ ...legacy, hasTrailer: createDefaults().hasTrailer });
+
+  return createDefaults();
 }
 
 export const useCalendarFilterStore = defineStore('calendarFilter', () => {
   const storage = new JsonLocalStorage();
-  const filters = reactive<CalendarFilters>(sanitize(storage.read<Partial<CalendarFilters> | null>(STORAGE_KEY, null)));
+  const filters = reactive<CalendarFilters>(loadStoredFilters(storage));
 
   watch(filters, () => storage.write(STORAGE_KEY, filters), { deep: true });
 
@@ -91,7 +106,9 @@ export const useCalendarFilterStore = defineStore('calendarFilter', () => {
 
   function reset(): void {
     const keepMediaType = filters.mediaType;
-    Object.assign(filters, createDefaults(), { mediaType: keepMediaType });
+    // Clearing filters means showing everything, even though the first-run
+    // default starts with the trailer switch on.
+    Object.assign(filters, createDefaults(), { mediaType: keepMediaType, hasTrailer: false });
   }
 
   return { filters, activeCount, hasActiveFilters, matches, toggleGenre, reset };

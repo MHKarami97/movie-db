@@ -126,7 +126,8 @@ export class DataRepository implements IDataRepository {
         rating: 8.2,
         voteCount: 5400,
         genreIds: [878, 12],
-        originalLanguage: 'en'
+        originalLanguage: 'en',
+        hasTrailer: true
       },
       {
         id: 939243,
@@ -139,7 +140,8 @@ export class DataRepository implements IDataRepository {
         rating: 7.8,
         voteCount: 1600,
         genreIds: [28, 35, 10751],
-        originalLanguage: 'en'
+        originalLanguage: 'en',
+        hasTrailer: true
       },
       {
         id: 94605,
@@ -152,7 +154,8 @@ export class DataRepository implements IDataRepository {
         rating: 8.6,
         voteCount: 2200,
         genreIds: [18, 9648, 878],
-        originalLanguage: 'en'
+        originalLanguage: 'en',
+        hasTrailer: true
       }
     ];
     return all;

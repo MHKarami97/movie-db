@@ -5,6 +5,7 @@ import MonthNavigation from '../components/calendar/MonthNavigation.vue';
 import CalendarGrid from '../components/calendar/CalendarGrid.vue';
 import MobileMonthGrid from '../components/calendar/MobileMonthGrid.vue';
 import AgendaList from '../components/calendar/AgendaList.vue';
+import MonthItemsList from '../components/calendar/MonthItemsList.vue';
 
 const calendarStore = useCalendarStore();
 
@@ -19,5 +20,6 @@ onMounted(() => {
     <MobileMonthGrid />
     <CalendarGrid />
     <AgendaList />
+    <MonthItemsList />
   </div>
 </template>

@@ -149,10 +149,53 @@ onUnmounted(() => {
             </select>
           </div>
 
-          <label class="flex cursor-pointer items-center justify-between rounded-xl border border-slate-800 bg-slate-950/40 p-3">
-            <span class="text-xs font-semibold text-slate-200">فقط دارای تریلر</span>
-            <input v-model="filterStore.filters.hasTrailer" type="checkbox" class="h-4 w-4 rounded accent-amber-500" />
-          </label>
+          <button
+            type="button"
+            role="switch"
+            :aria-checked="filterStore.filters.hasTrailer"
+            @click="filterStore.filters.hasTrailer = !filterStore.filters.hasTrailer"
+            class="flex w-full items-center justify-between gap-3 rounded-xl border p-3 text-right transition"
+            :class="
+              filterStore.filters.hasTrailer
+                ? 'border-amber-500/40 bg-amber-500/10'
+                : 'border-slate-800 bg-slate-950/40 hover:border-slate-700'
+            "
+          >
+            <span class="flex min-w-0 items-center gap-2.5">
+              <span
+                class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg transition"
+                :class="
+                  filterStore.filters.hasTrailer
+                    ? 'bg-amber-500/20 text-amber-300'
+                    : 'bg-slate-800 text-slate-400'
+                "
+              >
+                <SvgIcon name="play" size="15" />
+              </span>
+              <span class="min-w-0">
+                <span
+                  class="block text-xs font-bold"
+                  :class="filterStore.filters.hasTrailer ? 'text-amber-200' : 'text-slate-200'"
+                >
+                  فقط عناوین دارای تریلر
+                </span>
+                <span class="mt-0.5 block text-[10px] leading-relaxed text-slate-400">
+                  آثاری که تریلر رسمی دارند نمایش داده می‌شوند.
+                </span>
+              </span>
+            </span>
+
+            <span
+              class="relative h-6 w-11 shrink-0 rounded-full transition-colors"
+              :class="filterStore.filters.hasTrailer ? 'bg-amber-500' : 'bg-slate-700'"
+              aria-hidden="true"
+            >
+              <span
+                class="absolute top-0.5 h-5 w-5 rounded-full bg-white shadow-sm transition-all"
+                :class="filterStore.filters.hasTrailer ? 'right-0.5' : 'right-[22px]'"
+              ></span>
+            </span>
+          </button>
         </div>
 
         <div class="flex gap-3 border-t border-slate-800 p-4">

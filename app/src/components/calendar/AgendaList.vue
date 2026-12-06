@@ -51,7 +51,7 @@ function getReleaseTypeLabel(type: string): string {
           عناوین منتشر شده در {{ selectedDateLabel }}
         </h3>
       </div>
-      <span class="text-xs text-slate-400 font-mono">
+      <span class="text-xs text-slate-400">
         {{ PersianUtils.toPersianDigits(calendarStore.selectedDayItems.length) }} عنوان
       </span>
     </div>

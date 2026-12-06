@@ -100,7 +100,7 @@ function dayNumberClass(cell: CalendarDayCell): string {
 
           <span
             v-if="getDayItems(cell.dateIso).length > 0"
-            class="text-[10px] px-1.5 py-0.5 rounded-full bg-slate-800 text-amber-400 font-mono"
+            class="text-[10px] px-1.5 py-0.5 rounded-full bg-slate-800 text-amber-400"
           >
             {{ PersianUtils.toPersianDigits(getDayItems(cell.dateIso).length) }}
           </span>
