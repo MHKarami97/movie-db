@@ -3,6 +3,7 @@ import worker from '../src/index.js';
 
 afterEach(() => {
   vi.unstubAllGlobals();
+  vi.useRealTimers();
 });
 
 describe('Worker Routes & Validation (Zero-D1)', () => {
@@ -129,6 +130,85 @@ describe('Worker Routes & Validation (Zero-D1)', () => {
 
     expect(cachedResponses).toHaveLength(1);
     expect(cachedResponses[0].headers.get('ETag')).toBe(res.headers.get('ETag'));
+  });
+
+  it('re-asserts CORS headers on cache hits', async () => {
+    vi.stubGlobal('caches', {
+      default: {
+        match: async () =>
+          new Response(new Uint8Array([1]), {
+            status: 200,
+            headers: { 'content-type': 'image/jpeg', 'cache-control': 'public, max-age=60' }
+          }),
+        put: async () => {}
+      }
+    });
+
+    const res = await worker.fetch(
+      new Request('http://localhost/img/w185/poster.jpg'),
+      dummyEnv,
+      createCtx()
+    );
+
+    expect(res.status).toBe(200);
+    expect(res.headers.get('Access-Control-Allow-Origin')).toBe('*');
+    expect(res.headers.get('Cross-Origin-Resource-Policy')).toBe('cross-origin');
+    expect(res.headers.get('X-Cache-Status')).toBe('HIT');
+  });
+
+  it('answers 504 quickly and still populates the cache when TMDB is slow', async () => {
+    vi.useFakeTimers();
+    const stored: Array<{ key: string; bytes: number }> = [];
+
+    vi.stubGlobal('caches', {
+      default: {
+        match: async () => undefined,
+        put: async (request: Request, response: Response) => {
+          const buffer = await response.arrayBuffer();
+          stored.push({ key: request.url, bytes: buffer.byteLength });
+        }
+      }
+    });
+
+    // A slow TMDB: answers only after the client deadline has already passed.
+    let resolveUpstream: ((response: Response) => void) | undefined;
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(
+        () =>
+          new Promise<Response>((resolve) => {
+            resolveUpstream = resolve;
+          })
+      )
+    );
+
+    const pending: Promise<unknown>[] = [];
+    const pendingRes = worker.fetch(
+      new Request('http://localhost/img/w500/slow.jpg'),
+      dummyEnv,
+      createCtx(pending)
+    );
+
+    await vi.advanceTimersByTimeAsync(5_000);
+    const res = await pendingRes;
+
+    expect(res.status).toBe(504);
+    expect(res.headers.get('Access-Control-Allow-Origin')).toBe('*');
+    expect(res.headers.get('Retry-After')).toBe('1');
+
+    // The detached fetch is kept alive and finishes after the client gave up.
+    resolveUpstream?.(
+      new Response(new Uint8Array([1, 2, 3, 4]), {
+        status: 200,
+        headers: { 'content-type': 'image/jpeg' }
+      })
+    );
+    await vi.advanceTimersByTimeAsync(0);
+    await Promise.all(pending);
+
+    expect(stored).toEqual([
+      { key: 'http://localhost/img/w500/slow.jpg', bytes: 4 }
+    ]);
   });
 
   it('answers 304 without contacting the upstream when If-None-Match matches', async () => {

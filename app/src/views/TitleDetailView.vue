@@ -84,11 +84,13 @@ const primaryTrailer = computed(() => {
 });
 
 function getBackdrop(path: string | null): string {
+  // w780 is enough for the blurred hero; avoids a larger original-size fetch.
   return workerClient.getImageUrl('w780', path);
 }
 
 function getPoster(path: string | null): string {
-  return workerClient.getImageUrl('w500', path);
+  // w342 is sharp enough for the hero card and much lighter on slow links.
+  return workerClient.getImageUrl('w342', path);
 }
 </script>
 
@@ -127,16 +129,13 @@ function getPoster(path: string | null): string {
       <div class="relative rounded-3xl overflow-hidden border border-slate-800 bg-slate-900 shadow-2xl min-h-[340px] md:min-h-[440px] flex items-end">
         <!-- Backdrop Image with Gradient Overlay -->
         <div v-if="title.backdropPath" class="absolute inset-0 z-0">
-          <img
-            :src="getBackdrop(title.backdropPath)"
-            :alt="title.title"
-            class="h-full w-full object-cover opacity-25 filter blur-[1px]"
-            loading="lazy"
-            fetchpriority="low"
-            decoding="async"
-            crossorigin="anonymous"
-            referrerpolicy="no-referrer"
-          />
+          <div class="absolute inset-0 opacity-25 blur-[1px]">
+            <PosterImage
+              :src="getBackdrop(title.backdropPath)"
+              :alt="title.title"
+              sizes="100vw"
+            />
+          </div>
           <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/80 to-transparent"></div>
         </div>
 

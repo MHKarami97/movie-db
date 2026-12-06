@@ -10,7 +10,8 @@ defineProps<{
 const workerClient = new WorkerClient();
 
 function getProfile(path: string | null): string {
-  return workerClient.getImageUrl('w185', path);
+  // Faces are shown at 64px; w154 is enough and keeps title-page traffic lighter.
+  return workerClient.getImageUrl('w154', path);
 }
 </script>
 

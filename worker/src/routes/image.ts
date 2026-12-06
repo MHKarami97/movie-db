@@ -4,7 +4,16 @@ import { ALLOWED_IMAGE_SIZES, WORKER_CONFIG } from '../config.js';
 export const imageRoute = new Hono();
 
 const PATH_REGEX = /^\/[a-zA-Z0-9_\-\.]+\.(jpg|jpeg|png|webp|svg)$/i;
-const UPSTREAM_TIMEOUT_MS = 10_000;
+// A stalled TMDB connection can hang far beyond the client's patience, so the
+// response is raced against a hard deadline and the work continues in the
+// background: the client gets a quick retry-able answer instead of a pending
+// image, and the retry finds the entry in the edge cache.
+const UPSTREAM_DEADLINE_MS = 4_000;
+const UPSTREAM_ABORT_MS = 30_000;
+const UPSTREAM_REQUEST_HEADERS: Record<string, string> = {
+  'User-Agent': 'Cloudflare-Worker-TMDB-Image-Proxy',
+  Accept: 'image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8'
+};
 
 /** Stable short hash used to build deterministic image ETags. */
 function hashString(value: string): string {
@@ -29,6 +38,91 @@ const CORS_HEADERS: Record<string, string> = {
   'Access-Control-Allow-Origin': '*',
   'Cross-Origin-Resource-Policy': 'cross-origin'
 };
+
+function applyCors(headers: Headers): void {
+  for (const [key, value] of Object.entries(CORS_HEADERS)) {
+    headers.set(key, value);
+  }
+}
+
+function timeoutError(): Error {
+  const error = new Error('Upstream image request timed out');
+  error.name = 'AbortError';
+  return error;
+}
+
+/**
+ * Waits for the upstream response, but never longer than the deadline.
+ *
+ * TMDB's image host (Fastly) can take 10 s or more from some Worker
+ * locations. Blocking the client that long starves the browser's per-origin
+ * connection pool, so the answer is returned early and the fetch is left
+ * running in the background instead of being aborted.
+ */
+async function withDeadline(response: Promise<Response>): Promise<Response> {
+  let timeoutId: ReturnType<typeof setTimeout> | undefined;
+
+  const deadline = new Promise<never>((_resolve, reject) => {
+    timeoutId = setTimeout(() => reject(timeoutError()), UPSTREAM_DEADLINE_MS);
+  });
+
+  try {
+    return await Promise.race([response, deadline]);
+  } finally {
+    if (timeoutId !== undefined) clearTimeout(timeoutId);
+  }
+}
+
+interface UpstreamJob {
+  /** Settles when TMDB answers (or fails). */
+  response: Promise<Response>;
+  /** Kept alive with `waitUntil` so a slow response still reaches the cache. */
+  background: Promise<void>;
+}
+
+/**
+ * Starts the upstream fetch and wires its result into the edge cache.
+ *
+ * The cache write is intentionally detached from the client response: when
+ * TMDB is slow, the client gets a fast 504/retry, while the in-flight fetch
+ * still completes and stores the image, so the retry is a cache HIT.
+ */
+function startUpstreamFetch(
+  url: string,
+  cacheKey: Request,
+  cache: Cache,
+  cacheControl: string,
+  etag: string
+): UpstreamJob {
+  const controller = new AbortController();
+  const abortId = setTimeout(() => controller.abort(), UPSTREAM_ABORT_MS);
+
+  const response = fetch(url, {
+    method: 'GET',
+    headers: UPSTREAM_REQUEST_HEADERS,
+    signal: controller.signal
+  }).finally(() => clearTimeout(abortId));
+
+  const background = response
+    .then(async (upstream) => {
+      if (upstream.status !== 200) return;
+
+      const headers = new Headers(CORS_HEADERS);
+      headers.set('Cache-Control', cacheControl);
+      headers.set('ETag', etag);
+      const contentType = upstream.headers.get('content-type');
+      if (contentType) headers.set('Content-Type', contentType);
+
+      // Clone immediately: the original body streams to the client.
+      const body = upstream.clone().body;
+      await cache.put(cacheKey, new Response(body, { status: 200, headers }));
+    })
+    .catch(() => {
+      // Cache population is best-effort; the client already got an answer.
+    });
+
+  return { response, background };
+}
 
 imageRoute.options('/img/:size/*', () => {
   return new Response(null, {
@@ -86,36 +180,32 @@ imageRoute.get('/img/:size/*', async (c) => {
       statusText: cached.statusText,
       headers: new Headers(cached.headers)
     });
+    // Older cache entries may predate CORS/CORP headers; always re-assert them
+    // so <img crossorigin="anonymous"> (and Workbox) keep working.
+    applyCors(hit.headers);
     hit.headers.set('X-Cache-Status', 'HIT');
     return hit;
   }
 
-  const controller = new AbortController();
-  const timeoutId = setTimeout(() => controller.abort(), UPSTREAM_TIMEOUT_MS);
-
   let tmdbRes: Response;
+  const job = startUpstreamFetch(`${WORKER_CONFIG.tmdbImageBaseUrl}/${size}${cleanPath}`, cacheKey, cache, cacheControl, etag);
+  // Keep the isolate alive after the response is sent so a slow TMDB answer
+  // still populates the cache and the client's retry becomes a HIT.
+  c.executionCtx.waitUntil(job.background);
+
   try {
-    tmdbRes = await fetch(`${WORKER_CONFIG.tmdbImageBaseUrl}/${size}${cleanPath}`, {
-      method: 'GET',
-      headers: {
-        'User-Agent': 'Cloudflare-Worker-TMDB-Image-Proxy',
-        Accept: 'image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8'
-      },
-      signal: controller.signal
-    });
+    tmdbRes = await withDeadline(job.response);
   } catch (error) {
-    const aborted = error instanceof Error && error.name === 'AbortError';
-    return new Response(aborted ? 'Upstream image request timed out' : 'Upstream image request failed', {
-      status: aborted ? 504 : 502,
+    const timedOut = error instanceof Error && error.name === 'AbortError';
+    return new Response(timedOut ? 'Upstream image is still loading' : 'Upstream image request failed', {
+      status: timedOut ? 504 : 502,
       headers: {
         ...CORS_HEADERS,
         'Cache-Control': 'no-store',
-        'Retry-After': '2',
+        'Retry-After': '1',
         'X-Cache-Status': 'MISS'
       }
     });
-  } finally {
-    clearTimeout(timeoutId);
   }
 
   if (tmdbRes.status === 200) {
@@ -130,10 +220,8 @@ imageRoute.get('/img/:size/*', async (c) => {
     const contentLength = tmdbRes.headers.get('content-length');
     if (contentLength) headers.set('Content-Length', contentLength);
 
-    const response = new Response(tmdbRes.body, { status: 200, headers });
-    // Store a clone at the canonical key; the original stream goes to the client.
-    c.executionCtx.waitUntil(cache.put(cacheKey, response.clone()));
-    return response;
+    // The cache write already happens in `job.background`.
+    return new Response(tmdbRes.body, { status: 200, headers });
   }
 
   if (tmdbRes.status === 404) {
