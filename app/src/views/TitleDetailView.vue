@@ -252,7 +252,7 @@ function getPoster(path: string | null): string {
           </div>
         </div>
 
-        <div class="text-xs sm:text-sm font-extrabold text-amber-300 font-mono bg-slate-950/80 border border-amber-500/30 px-3.5 py-2 rounded-xl text-center w-full sm:w-auto">
+        <div class="text-xs sm:text-sm font-extrabold text-amber-300 bg-slate-950/80 border border-amber-500/30 px-3.5 py-2 rounded-xl text-center w-full sm:w-auto">
           {{ countdown.formatted }}
         </div>
       </div>
