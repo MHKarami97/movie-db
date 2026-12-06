@@ -97,15 +97,6 @@ const mediaTabs: ReadonlyArray<{ key: 'all' | MediaType; label: string }> = [
           </span>
         </button>
 
-        <button
-          v-if="filterStore.hasActiveFilters"
-          type="button"
-          @click="filterStore.reset()"
-          class="inline-flex items-center gap-1.5 rounded-xl border border-rose-500/30 bg-rose-500/10 px-3 py-2 text-xs font-semibold text-rose-300 transition hover:bg-rose-500/20"
-        >
-          <SvgIcon name="reset" size="14" />
-          <span>ریست فیلتر</span>
-        </button>
       </div>
 
       <!-- Region Selector -->

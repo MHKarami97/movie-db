@@ -56,19 +56,31 @@ onUnmounted(() => {
         aria-modal="true"
         aria-label="فیلتر تقویم"
       >
-        <div class="flex items-center justify-between border-b border-slate-800 p-4">
-          <div class="flex items-center gap-2">
+        <div class="flex items-center justify-between gap-2 border-b border-slate-800 p-4">
+          <div class="flex min-w-0 items-center gap-2">
             <SvgIcon name="filter" size="18" class-name="text-amber-400" />
-            <h3 class="text-base font-bold text-slate-100">فیلتر تقویم</h3>
+            <h3 class="truncate text-base font-bold text-slate-100">فیلتر تقویم</h3>
           </div>
-          <button
-            type="button"
-            @click="emit('close')"
-            class="flex h-9 w-9 items-center justify-center rounded-lg text-slate-400 hover:bg-slate-800 hover:text-slate-100"
-            aria-label="بستن"
-          >
-            <SvgIcon name="close" size="18" />
-          </button>
+          <div class="flex shrink-0 items-center gap-1.5">
+            <button
+              type="button"
+              @click="filterStore.reset()"
+              :disabled="!filterStore.hasActiveFilters"
+              class="flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-800/80 px-2.5 py-1.5 text-[11px] font-bold text-slate-200 transition hover:bg-slate-700 disabled:cursor-not-allowed disabled:opacity-40"
+              title="ریست فیلترها"
+            >
+              <SvgIcon name="reset" size="13" />
+              <span>ریست فیلتر</span>
+            </button>
+            <button
+              type="button"
+              @click="emit('close')"
+              class="flex h-9 w-9 items-center justify-center rounded-lg text-slate-400 hover:bg-slate-800 hover:text-slate-100"
+              aria-label="بستن"
+            >
+              <SvgIcon name="close" size="18" />
+            </button>
+          </div>
         </div>
 
         <div class="flex-1 space-y-5 overflow-y-auto p-4">
@@ -198,20 +210,11 @@ onUnmounted(() => {
           </button>
         </div>
 
-        <div class="flex gap-3 border-t border-slate-800 p-4">
-          <button
-            type="button"
-            @click="filterStore.reset()"
-            :disabled="!filterStore.hasActiveFilters"
-            class="flex flex-1 items-center justify-center gap-2 rounded-xl border border-slate-700 bg-slate-800 py-2.5 text-xs font-bold text-slate-200 transition hover:bg-slate-700 disabled:opacity-40"
-          >
-            <SvgIcon name="reset" size="14" />
-            <span>ریست فیلتر</span>
-          </button>
+        <div class="border-t border-slate-800 p-4">
           <button
             type="button"
             @click="emit('close')"
-            class="flex-1 rounded-xl bg-amber-500 py-2.5 text-xs font-bold text-slate-950 transition hover:bg-amber-600"
+            class="w-full rounded-xl bg-amber-500 py-2.5 text-xs font-bold text-slate-950 transition hover:bg-amber-600"
           >
             نمایش {{ PersianUtils.toPersianDigits(calendarStore.visibleItems.length) }} عنوان
           </button>
