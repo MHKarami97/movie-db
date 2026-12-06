@@ -15,15 +15,15 @@ const settingsStore = useSettingsStore();
 const filterStore = useCalendarFilterStore();
 const showFilters = ref(false);
 
-const mediaTabs: ReadonlyArray<{ key: 'all' | MediaType; label: string }> = [
-  { key: 'all', label: 'همه' },
-  { key: 'movie', label: 'فیلم‌ها' },
-  { key: 'tv', label: 'سریال‌ها' }
+const mediaTabs: ReadonlyArray<{ key: 'all' | MediaType; label: string; shortLabel: string }> = [
+  { key: 'all', label: 'همه', shortLabel: 'همه' },
+  { key: 'movie', label: 'فیلم‌ها', shortLabel: 'فیلم' },
+  { key: 'tv', label: 'سریال‌ها', shortLabel: 'سریال' }
 ];
 </script>
 
 <template>
-  <div class="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4 bg-slate-900/60 border border-slate-800 rounded-2xl p-4">
+  <div class="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-3 md:gap-4 bg-slate-900/60 border border-slate-800 rounded-2xl p-3 sm:p-4">
     <!-- Month Navigation Controls -->
     <div class="flex items-center justify-between md:justify-start gap-3">
       <div class="flex items-center gap-1">
@@ -65,8 +65,11 @@ const mediaTabs: ReadonlyArray<{ key: 'all' | MediaType; label: string }> = [
     </div>
 
     <!-- Filters & Selectors -->
-    <div class="flex flex-wrap items-center justify-between md:justify-end gap-2.5">
-      <div class="inline-flex rounded-xl p-1 bg-slate-950 border border-slate-800 text-xs" role="tablist">
+    <div class="flex flex-nowrap items-center justify-between gap-2 md:justify-end md:gap-2.5">
+      <div
+        class="inline-flex min-w-0 flex-1 rounded-xl border border-slate-800 bg-slate-950 p-1 text-[10px] sm:text-[11px] md:flex-none md:text-xs"
+        role="tablist"
+      >
         <button
           v-for="tab in mediaTabs"
           :key="tab.key"
@@ -74,44 +77,54 @@ const mediaTabs: ReadonlyArray<{ key: 'all' | MediaType; label: string }> = [
           role="tab"
           :aria-selected="filterStore.filters.mediaType === tab.key"
           @click="filterStore.filters.mediaType = tab.key"
-          class="px-3 py-1.5 rounded-lg font-medium transition"
+          class="min-w-0 flex-1 whitespace-nowrap rounded-lg px-1 py-1.5 font-medium transition sm:px-3 md:flex-none"
           :class="filterStore.filters.mediaType === tab.key ? 'bg-amber-500 text-slate-950 font-bold shadow-sm' : 'text-slate-400 hover:text-slate-200'"
         >
-          {{ tab.label }}
+          <span class="sm:hidden">{{ tab.shortLabel }}</span>
+          <span class="hidden sm:inline">{{ tab.label }}</span>
         </button>
       </div>
 
-      <div class="flex items-center gap-2">
-        <button
-          type="button"
-          @click="showFilters = true"
-          class="inline-flex items-center gap-2 rounded-xl border border-slate-800 bg-slate-950 px-3.5 py-2 text-xs font-semibold text-slate-200 transition hover:border-slate-700"
+      <button
+        type="button"
+        @click="showFilters = true"
+        class="inline-flex shrink-0 items-center gap-1.5 rounded-xl border border-slate-800 bg-slate-950 px-2.5 py-2 text-xs font-semibold text-slate-200 transition hover:border-slate-700 sm:gap-2 sm:px-3.5"
+        aria-label="فیلترها"
+      >
+        <SvgIcon name="filter" size="14" class-name="text-amber-400" />
+        <span class="hidden sm:inline">فیلترها</span>
+        <span
+          v-if="filterStore.activeCount > 0"
+          class="rounded-full bg-amber-500 px-1.5 text-[10px] font-bold leading-4 text-slate-950"
         >
-          <SvgIcon name="filter" size="14" class-name="text-amber-400" />
-          <span>فیلترها</span>
-          <span
-            v-if="filterStore.activeCount > 0"
-            class="rounded-full bg-amber-500 px-1.5 text-[10px] font-bold leading-4 text-slate-950"
-          >
-            {{ PersianUtils.toPersianDigits(filterStore.activeCount) }}
-          </span>
-        </button>
-
-      </div>
+          {{ PersianUtils.toPersianDigits(filterStore.activeCount) }}
+        </span>
+      </button>
 
       <!-- Region Selector -->
-      <div class="relative inline-flex items-center">
+      <div class="relative inline-flex shrink-0 items-center">
+        <!-- Compact label on phones; full label + code from small screens up. -->
         <select
           v-model="settingsStore.selectedRegion"
           @change="settingsStore.setRegion(settingsStore.selectedRegion)"
-          class="appearance-none bg-slate-950 border border-slate-800 rounded-xl px-3.5 py-2 pl-8 text-xs font-medium text-slate-200 focus:outline-none focus:border-amber-500 cursor-pointer"
+          class="cursor-pointer appearance-none rounded-xl border border-slate-800 bg-slate-950 py-2 pl-7 pr-2 text-[11px] font-medium text-slate-200 focus:border-amber-500 focus:outline-none sm:hidden"
+          aria-label="انتخاب منطقه اکران"
+        >
+          <option v-for="r in SUPPORTED_REGIONS" :key="r.code" :value="r.code">
+            {{ r.label }}
+          </option>
+        </select>
+        <select
+          v-model="settingsStore.selectedRegion"
+          @change="settingsStore.setRegion(settingsStore.selectedRegion)"
+          class="hidden cursor-pointer appearance-none rounded-xl border border-slate-800 bg-slate-950 py-2 pl-8 pr-3.5 text-xs font-medium text-slate-200 focus:border-amber-500 focus:outline-none sm:block"
           aria-label="انتخاب منطقه اکران"
         >
           <option v-for="r in SUPPORTED_REGIONS" :key="r.code" :value="r.code">
             {{ r.label }} ({{ r.code }})
           </option>
         </select>
-        <span class="pointer-events-none absolute left-2.5 text-slate-500">
+        <span class="pointer-events-none absolute left-2 text-slate-500 sm:left-2.5">
           <SvgIcon name="chevron-down" size="14" />
         </span>
       </div>
