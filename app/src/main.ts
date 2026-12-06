@@ -11,10 +11,82 @@ async function removeLegacyCaches(): Promise<void> {
   await Promise.all(LEGACY_CACHES.map((name) => caches.delete(name)));
 }
 
+function addWorkerPreconnect(): void {
+  const workerUrl = import.meta.env.VITE_WORKER_URL;
+  if (!workerUrl) return;
+
+  try {
+    const origin = new URL(workerUrl).origin;
+    for (const rel of ['preconnect', 'dns-prefetch'] as const) {
+      const link = document.createElement('link');
+      link.rel = rel;
+      link.href = origin;
+      document.head.appendChild(link);
+    }
+  } catch {
+    // Ignore malformed worker URLs.
+  }
+}
+
+/**
+ * Register the service worker without the plugin's auto-update helper.
+ *
+ * The worker is generated with `skipWaiting: false` / `clientsClaim: false`
+ * and there is no reload listener anywhere. When an update is installed we ask
+ * the new worker to skip waiting, so it activates in the background. Because
+ * it never claims existing clients, the page that is currently open keeps the
+ * build it loaded, and the next full open/navigation is served by the new
+ * worker. The user sees neither a prompt nor a reload.
+ */
+function registerServiceWorker(): void {
+  if (!import.meta.env.PROD || !('serviceWorker' in navigator)) return;
+
+  window.addEventListener('load', () => {
+    const base = import.meta.env.BASE_URL || '/';
+
+    void navigator.serviceWorker
+      .register(`${base}sw.js`, { scope: base })
+      .then((registration) => {
+        // On the very first install there is no controller and the worker
+        // activates by itself, so there is nothing to stage.
+        if (!navigator.serviceWorker.controller) return;
+
+        const activateWaiting = (worker: ServiceWorker | null): void => {
+          if (worker) worker.postMessage({ type: 'SKIP_WAITING' });
+        };
+
+        const watchInstallingWorker = (): void => {
+          const installing = registration.installing;
+          if (!installing) return;
+
+          if (installing.state === 'installed') {
+            activateWaiting(registration.waiting);
+            return;
+          }
+
+          installing.addEventListener('statechange', () => {
+            if (installing.state === 'installed') {
+              activateWaiting(registration.waiting);
+            }
+          });
+        };
+
+        // A worker installed on an earlier visit may still be waiting.
+        activateWaiting(registration.waiting);
+        watchInstallingWorker();
+        registration.addEventListener('updatefound', watchInstallingWorker);
+      })
+      .catch(() => undefined);
+  });
+}
+
 const app = createApp(App);
 
 app.use(createPinia());
 app.use(router);
+
+addWorkerPreconnect();
 app.mount('#app');
 
 void removeLegacyCaches();
+registerServiceWorker();

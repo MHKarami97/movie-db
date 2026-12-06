@@ -132,7 +132,9 @@ function getPoster(path: string | null): string {
             :alt="title.title"
             class="h-full w-full object-cover opacity-25 filter blur-[1px]"
             loading="lazy"
+            fetchpriority="low"
             decoding="async"
+            crossorigin="anonymous"
             referrerpolicy="no-referrer"
           />
           <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/80 to-transparent"></div>
@@ -146,6 +148,7 @@ function getPoster(path: string | null): string {
               :src="getPoster(title.posterPath)"
               :alt="title.title"
               :icon-size="48"
+              sizes="(max-width: 640px) 144px, (max-width: 768px) 192px, 224px"
               eager
             />
           </div>

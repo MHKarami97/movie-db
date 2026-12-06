@@ -26,7 +26,7 @@ const activeProviderData = computed<RegionWatchProviders | null>(() => {
 });
 
 function getLogo(path: string): string {
-  return workerClient.getImageUrl('w92', path);
+  return workerClient.getImageUrl('w45', path);
 }
 </script>
 
@@ -70,6 +70,7 @@ function getLogo(path: string): string {
               width="24"
               height="24"
               loading="lazy"
+              crossorigin="anonymous"
               referrerpolicy="no-referrer"
               class="h-6 w-6 rounded-lg object-cover"
             />
@@ -93,6 +94,7 @@ function getLogo(path: string): string {
               width="24"
               height="24"
               loading="lazy"
+              crossorigin="anonymous"
               referrerpolicy="no-referrer"
               class="h-6 w-6 rounded-lg object-cover"
             />
@@ -116,6 +118,7 @@ function getLogo(path: string): string {
               width="24"
               height="24"
               loading="lazy"
+              crossorigin="anonymous"
               referrerpolicy="no-referrer"
               class="h-6 w-6 rounded-lg object-cover"
             />

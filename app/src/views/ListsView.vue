@@ -78,6 +78,7 @@ async function handleCreateList() {
                 :src="getPoster(getPosterPath(item.type, item.id, item.posterPath))"
                 :alt="getTitle(item.type, item.id, item.title)"
                 :icon-size="20"
+                sizes="48px"
                 img-class="group-hover:scale-105 transition duration-300"
               />
             </div>
@@ -182,6 +183,7 @@ async function handleCreateList() {
                     :src="getPoster(getPosterPath(item.type, item.id, item.posterPath))"
                     :alt="getTitle(item.type, item.id, item.title)"
                     :icon-size="16"
+                    sizes="40px"
                   />
                 </div>
                 <div class="min-w-0">

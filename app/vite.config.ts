@@ -20,7 +20,11 @@ export default defineConfig({
     vue(),
     tailwindcss(),
     VitePWA({
-      registerType: 'autoUpdate',
+      // 'prompt' keeps a newly installed worker waiting instead of taking over
+      // (and reloading) the page mid-session. `injectRegister: false` disables
+      // the plugin's own registration script, which reloads on updates.
+      registerType: 'prompt',
+      injectRegister: false,
       includeAssets: [
         'robots.txt',
         'fonts/Vazirmatn-font-face.css',
@@ -97,6 +101,11 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,woff2,png,svg,json}'],
+        // Never skip waiting or claim clients on install. The app sends a
+        // SKIP_WAITING message once an update is ready, so activation is
+        // controlled and existing pages are never taken over or reloaded.
+        skipWaiting: false,
+        clientsClaim: false,
         runtimeCaching: [
           {
             // StaleWhileRevalidate for data files on branch / deployment
@@ -114,14 +123,18 @@ export default defineConfig({
             }
           },
           {
-            // CacheFirst for Worker image proxy (90 days immutable)
+            // CacheFirst for Worker image proxy (90 days immutable).
+            // Images must be requested in CORS mode (crossorigin="anonymous")
+            // so Workbox receives a real status 200 instead of an opaque
+            // response (status 0), which CacheableResponse would refuse.
             urlPattern: /.*\/img\/(w45|w92|w154|w185|w300|w342|w500|w780|w1280|h632|original)\/.*/i,
             handler: 'CacheFirst',
             options: {
               cacheName: 'tmdb-image-cache-v2',
               expiration: {
-                maxEntries: 1000,
-                maxAgeSeconds: 7776000 // 90 days
+                maxEntries: 2000,
+                maxAgeSeconds: 7776000, // 90 days
+                purgeOnQuotaError: true
               },
               cacheableResponse: {
                 statuses: [200]

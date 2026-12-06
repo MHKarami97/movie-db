@@ -28,7 +28,13 @@ function getProfile(path: string | null): string {
         class="flex flex-col items-center text-center p-3 rounded-2xl border border-slate-800 bg-slate-900/40 hover:bg-slate-800/60 transition group"
       >
         <div class="h-16 w-16 rounded-full overflow-hidden bg-slate-800 border-2 border-slate-700 group-hover:border-amber-400/60 transition mb-2.5">
-          <PosterImage :src="getProfile(member.profilePath)" :alt="member.name" placeholder-icon="user" :icon-size="26" />
+          <PosterImage
+            :src="getProfile(member.profilePath)"
+            :alt="member.name"
+            placeholder-icon="user"
+            :icon-size="26"
+            sizes="64px"
+          />
         </div>
 
         <span class="text-xs font-bold text-slate-200 truncate w-full group-hover:text-amber-400 transition">
