@@ -6,6 +6,7 @@ import { SUPPORTED_REGIONS } from '../config/regions.js';
 import { JalaliDateService } from '../services/JalaliDateService.js';
 import { PersianUtils } from '../services/PersianUtils.js';
 import SvgIcon from '../components/common/SvgIcon.vue';
+import TmdbAttribution from '../components/common/TmdbAttribution.vue';
 
 const settingsStore = useSettingsStore();
 const dateService = new JalaliDateService();
@@ -17,6 +18,16 @@ onMounted(() => {
 const listStore = useListStore();
 const fileInput = ref<HTMLInputElement | null>(null);
 const backupMessage = ref<{ ok: boolean; text: string } | null>(null);
+
+type SettingsTab = 'general' | 'data' | 'about';
+
+const activeTab = ref<SettingsTab>('general');
+
+const tabs: ReadonlyArray<{ key: SettingsTab; label: string; icon: string }> = [
+  { key: 'general', label: 'عمومی', icon: 'settings' },
+  { key: 'data', label: 'داده‌ها و پشتیبان', icon: 'download' },
+  { key: 'about', label: 'درباره ما', icon: 'info' }
+];
 
 async function handleExport(): Promise<void> {
   const json = await listStore.exportBackup();
@@ -48,158 +59,289 @@ async function handleFileSelected(e: Event): Promise<void> {
 <template>
   <div class="max-w-3xl mx-auto space-y-6">
     <div class="border-b border-slate-800 pb-4">
-      <h2 class="text-xl font-black text-slate-100">تنظیمات و درباره برنامه</h2>
-      <p class="text-xs text-slate-400 mt-1">پیکربندی ظاهر، منطقه پیش‌فرض و وضعیت پایگاه داده</p>
+      <h2 class="text-xl font-black text-slate-100">تنظیمات</h2>
+      <p class="text-xs text-slate-400 mt-1">پیکربندی ظاهر، منطقه پیش‌فرض، داده‌ها و آشنایی با سازنده</p>
     </div>
 
-    <!-- Theme Setting -->
-    <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-5 space-y-3">
-      <h3 class="text-sm font-bold text-slate-100 flex items-center gap-2">
-        <SvgIcon name="sun" size="16" className="text-amber-400" />
-        <span>پوسته و تم رنگی</span>
-      </h3>
-
-      <div class="grid grid-cols-3 gap-3">
-        <button
-          type="button"
-          @click="settingsStore.setTheme('system')"
-          class="flex flex-col items-center justify-center p-3.5 rounded-xl border text-xs font-semibold transition"
-          :class="settingsStore.theme === 'system' ? 'border-amber-500 bg-amber-500/10 text-amber-300' : 'border-slate-800 bg-slate-950 text-slate-400 hover:text-slate-200'"
-        >
-          <SvgIcon name="settings" size="18" className="mb-1" />
-          <span>هماهنگ با سیستم</span>
-        </button>
-
-        <button
-          type="button"
-          @click="settingsStore.setTheme('dark')"
-          class="flex flex-col items-center justify-center p-3.5 rounded-xl border text-xs font-semibold transition"
-          :class="settingsStore.theme === 'dark' ? 'border-amber-500 bg-amber-500/10 text-amber-300' : 'border-slate-800 bg-slate-950 text-slate-400 hover:text-slate-200'"
-        >
-          <SvgIcon name="moon" size="18" className="mb-1" />
-          <span>تاریک (پیش‌فرض)</span>
-        </button>
-
-        <button
-          type="button"
-          @click="settingsStore.setTheme('light')"
-          class="flex flex-col items-center justify-center p-3.5 rounded-xl border text-xs font-semibold transition"
-          :class="settingsStore.theme === 'light' ? 'border-amber-500 bg-amber-500/10 text-amber-300' : 'border-slate-800 bg-slate-950 text-slate-400 hover:text-slate-200'"
-        >
-          <SvgIcon name="sun" size="18" className="mb-1" />
-          <span>روشن</span>
-        </button>
-      </div>
-    </div>
-
-    <!-- Default Region -->
-    <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-5 space-y-3">
-      <h3 class="text-sm font-bold text-slate-100 flex items-center gap-2">
-        <SvgIcon name="globe" size="16" className="text-cyan-400" />
-        <span>منطقه اکران و پلتفرم‌های پیش‌فرض</span>
-      </h3>
-      <p class="text-xs text-slate-400 leading-relaxed">
-        تاریخ‌های اکران سینما و سرویس‌های استریم ابتدا بر اساس این منطقه نمایش داده می‌شوند.
-      </p>
-
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-        <button
-          v-for="r in SUPPORTED_REGIONS"
-          :key="r.code"
-          type="button"
-          @click="settingsStore.setRegion(r.code)"
-          class="flex items-center justify-between p-3 rounded-xl border text-xs font-semibold transition"
-          :class="settingsStore.selectedRegion === r.code ? 'border-amber-500 bg-amber-500/10 text-amber-300' : 'border-slate-800 bg-slate-950 text-slate-400 hover:text-slate-200'"
-        >
-          <span>{{ r.label }} ({{ r.code }})</span>
-          <SvgIcon v-if="settingsStore.selectedRegion === r.code" name="check" size="14" />
-        </button>
-      </div>
-    </div>
-
-    <!-- Backup & Restore -->
-    <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-5 space-y-3">
-      <h3 class="text-sm font-bold text-slate-100 flex items-center gap-2">
-        <SvgIcon name="bookmark" size="16" className="text-amber-400" />
-        <span>پشتیبان‌گیری و بازیابی لیست‌ها</span>
-      </h3>
-      <p class="text-xs text-slate-400 leading-relaxed">علاقه‌مندی‌ها و لیست‌های شخصی را به‌صورت فایل JSON ذخیره یا بازیابی کنید.</p>
-
-      <input ref="fileInput" type="file" accept=".json" class="hidden" @change="handleFileSelected" />
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-        <button
-          type="button"
-          @click="handleExport"
-          class="flex items-center justify-center gap-2 p-3 rounded-xl border border-slate-800 bg-slate-950 text-slate-200 text-xs font-semibold hover:border-slate-700 transition"
-        >
-          <SvgIcon name="download" size="14" />
-          <span>پشتیبان‌گیری (JSON)</span>
-        </button>
-        <button
-          type="button"
-          @click="fileInput?.click()"
-          class="flex items-center justify-center gap-2 p-3 rounded-xl border border-slate-800 bg-slate-950 text-slate-200 text-xs font-semibold hover:border-slate-700 transition"
-        >
-          <SvgIcon name="upload" size="14" />
-          <span>بازیابی از فایل</span>
-        </button>
-      </div>
-      <p v-if="backupMessage" class="text-xs" :class="backupMessage.ok ? 'text-emerald-400' : 'text-rose-400'" role="status">
-        {{ backupMessage.text }}
-      </p>
-    </div>
-
-    <!-- Data Freshness & Cache -->
-    <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-5 space-y-4">
-      <h3 class="text-sm font-bold text-slate-100 flex items-center gap-2">
-        <SvgIcon name="clock" size="16" className="text-emerald-400" />
-        <span>وضعیت داده‌ها و کش محلی</span>
-      </h3>
-
-      <div v-if="settingsStore.meta" class="space-y-2 text-xs text-slate-300 bg-slate-950/60 p-4 rounded-xl border border-slate-800">
-        <div class="flex justify-between">
-          <span class="text-slate-500">آخرین زمان همگام‌سازی کاتالوگ:</span>
-          <span class="font-bold text-slate-200">
-            {{ dateService.formatJalali(settingsStore.meta.generatedAt) }}
-          </span>
-        </div>
-        <div class="flex justify-between">
-          <span class="text-slate-500">تعداد کل عناوین ذخیره شده:</span>
-          <span class="text-amber-400 font-bold">
-            {{ PersianUtils.toPersianDigits(settingsStore.meta.counts.totalTitles) }} عنوان
-          </span>
-        </div>
-        <div class="flex justify-between">
-          <span class="text-slate-500">پنجره زمانی آرشیو:</span>
-          <span class="text-slate-400">
-            {{ settingsStore.meta.window.start }} تا {{ settingsStore.meta.window.end }}
-          </span>
-        </div>
-      </div>
-
-      <div class="flex justify-between items-center pt-2">
-        <p class="text-xs text-slate-400">در صورت بروز مشکل در تصاویر یا فونت‌ها، کش را پاک کنید.</p>
-        <button
-          type="button"
-          @click="settingsStore.clearCache()"
-          class="px-4 py-2 rounded-xl border border-rose-500/30 bg-rose-500/10 hover:bg-rose-500/20 text-rose-300 text-xs font-bold transition"
-        >
-          پاکسازی کامل کش
-        </button>
-      </div>
-    </div>
-
-    <!-- Website Info -->
-    <div class="p-4 rounded-xl border border-slate-800 bg-slate-900/40 text-center text-xs text-slate-400 flex flex-col sm:flex-row items-center justify-between gap-2">
-      <span>تقویم و اطلاعات انتشار فیلم‌ها و سریال‌های روز دنیا</span>
-      <a
-        href="https://mhkarami97.ir"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="text-amber-400 hover:underline dir-ltr font-semibold"
+    <!-- Tabs -->
+    <div
+      role="tablist"
+      aria-label="بخش‌های تنظیمات"
+      class="grid grid-cols-3 gap-1.5 rounded-2xl border border-slate-800 bg-slate-900/60 p-1.5"
+    >
+      <button
+        v-for="tab in tabs"
+        :key="tab.key"
+        type="button"
+        role="tab"
+        :id="`settings-tab-${tab.key}`"
+        :aria-selected="activeTab === tab.key"
+        :aria-controls="`settings-panel-${tab.key}`"
+        @click="activeTab = tab.key"
+        class="flex min-w-0 items-center justify-center gap-1.5 rounded-xl px-2 py-2.5 text-[11px] font-bold transition sm:gap-2 sm:px-3 sm:text-xs"
+        :class="
+          activeTab === tab.key
+            ? 'bg-amber-500 text-slate-950 shadow-sm'
+            : 'text-slate-400 hover:bg-slate-800/60 hover:text-slate-200'
+        "
       >
-        mhkarami97.ir
-      </a>
+        <SvgIcon :name="tab.icon" size="16" />
+        <span class="truncate">{{ tab.label }}</span>
+      </button>
+    </div>
+
+    <!-- General tab -->
+    <div
+      v-if="activeTab === 'general'"
+      id="settings-panel-general"
+      role="tabpanel"
+      aria-labelledby="settings-tab-general"
+      class="space-y-6"
+    >
+      <!-- Theme Setting -->
+      <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-5 space-y-3">
+        <h3 class="text-sm font-bold text-slate-100 flex items-center gap-2">
+          <SvgIcon name="sun" size="16" className="text-amber-400" />
+          <span>پوسته و تم رنگی</span>
+        </h3>
+
+        <div class="grid grid-cols-3 gap-3">
+          <button
+            type="button"
+            @click="settingsStore.setTheme('system')"
+            class="flex flex-col items-center justify-center p-3.5 rounded-xl border text-xs font-semibold transition"
+            :class="settingsStore.theme === 'system' ? 'border-amber-500 bg-amber-500/10 text-amber-300' : 'border-slate-800 bg-slate-950 text-slate-400 hover:text-slate-200'"
+          >
+            <SvgIcon name="settings" size="18" className="mb-1" />
+            <span>هماهنگ با سیستم</span>
+          </button>
+
+          <button
+            type="button"
+            @click="settingsStore.setTheme('dark')"
+            class="flex flex-col items-center justify-center p-3.5 rounded-xl border text-xs font-semibold transition"
+            :class="settingsStore.theme === 'dark' ? 'border-amber-500 bg-amber-500/10 text-amber-300' : 'border-slate-800 bg-slate-950 text-slate-400 hover:text-slate-200'"
+          >
+            <SvgIcon name="moon" size="18" className="mb-1" />
+            <span>تاریک (پیش‌فرض)</span>
+          </button>
+
+          <button
+            type="button"
+            @click="settingsStore.setTheme('light')"
+            class="flex flex-col items-center justify-center p-3.5 rounded-xl border text-xs font-semibold transition"
+            :class="settingsStore.theme === 'light' ? 'border-amber-500 bg-amber-500/10 text-amber-300' : 'border-slate-800 bg-slate-950 text-slate-400 hover:text-slate-200'"
+          >
+            <SvgIcon name="sun" size="18" className="mb-1" />
+            <span>روشن</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Default Region -->
+      <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-5 space-y-3">
+        <h3 class="text-sm font-bold text-slate-100 flex items-center gap-2">
+          <SvgIcon name="globe" size="16" className="text-cyan-400" />
+          <span>منطقه اکران و پلتفرم‌های پیش‌فرض</span>
+        </h3>
+        <p class="text-xs text-slate-400 leading-relaxed">
+          تاریخ‌های اکران سینما و سرویس‌های استریم ابتدا بر اساس این منطقه نمایش داده می‌شوند.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+          <button
+            v-for="r in SUPPORTED_REGIONS"
+            :key="r.code"
+            type="button"
+            @click="settingsStore.setRegion(r.code)"
+            class="flex items-center justify-between p-3 rounded-xl border text-xs font-semibold transition"
+            :class="settingsStore.selectedRegion === r.code ? 'border-amber-500 bg-amber-500/10 text-amber-300' : 'border-slate-800 bg-slate-950 text-slate-400 hover:text-slate-200'"
+          >
+            <span>{{ r.label }} ({{ r.code }})</span>
+            <SvgIcon v-if="settingsStore.selectedRegion === r.code" name="check" size="14" />
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Data tab -->
+    <div
+      v-else-if="activeTab === 'data'"
+      id="settings-panel-data"
+      role="tabpanel"
+      aria-labelledby="settings-tab-data"
+      class="space-y-6"
+    >
+      <!-- Backup & Restore -->
+      <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-5 space-y-3">
+        <h3 class="text-sm font-bold text-slate-100 flex items-center gap-2">
+          <SvgIcon name="bookmark" size="16" className="text-amber-400" />
+          <span>پشتیبان‌گیری و بازیابی لیست‌ها</span>
+        </h3>
+        <p class="text-xs text-slate-400 leading-relaxed">علاقه‌مندی‌ها و لیست‌های شخصی را به‌صورت فایل JSON ذخیره یا بازیابی کنید.</p>
+
+        <input ref="fileInput" type="file" accept=".json" class="hidden" @change="handleFileSelected" />
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+          <button
+            type="button"
+            @click="handleExport"
+            class="flex items-center justify-center gap-2 p-3 rounded-xl border border-slate-800 bg-slate-950 text-slate-200 text-xs font-semibold hover:border-slate-700 transition"
+          >
+            <SvgIcon name="download" size="14" />
+            <span>پشتیبان‌گیری (JSON)</span>
+          </button>
+          <button
+            type="button"
+            @click="fileInput?.click()"
+            class="flex items-center justify-center gap-2 p-3 rounded-xl border border-slate-800 bg-slate-950 text-slate-200 text-xs font-semibold hover:border-slate-700 transition"
+          >
+            <SvgIcon name="upload" size="14" />
+            <span>بازیابی از فایل</span>
+          </button>
+        </div>
+        <p v-if="backupMessage" class="text-xs" :class="backupMessage.ok ? 'text-emerald-400' : 'text-rose-400'" role="status">
+          {{ backupMessage.text }}
+        </p>
+      </div>
+
+      <!-- Data Freshness & Cache -->
+      <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-5 space-y-4">
+        <h3 class="text-sm font-bold text-slate-100 flex items-center gap-2">
+          <SvgIcon name="clock" size="16" className="text-emerald-400" />
+          <span>وضعیت داده‌ها و کش محلی</span>
+        </h3>
+
+        <div v-if="settingsStore.meta" class="space-y-2 text-xs text-slate-300 bg-slate-950/60 p-4 rounded-xl border border-slate-800">
+          <div class="flex justify-between">
+            <span class="text-slate-500">آخرین زمان همگام‌سازی کاتالوگ:</span>
+            <span class="font-bold text-slate-200">
+              {{ dateService.formatJalali(settingsStore.meta.generatedAt) }}
+            </span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-slate-500">تعداد کل عناوین ذخیره شده:</span>
+            <span class="text-amber-400 font-bold">
+              {{ PersianUtils.toPersianDigits(settingsStore.meta.counts.totalTitles) }} عنوان
+            </span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-slate-500">پنجره زمانی آرشیو:</span>
+            <span class="text-slate-400">
+              {{ settingsStore.meta.window.start }} تا {{ settingsStore.meta.window.end }}
+            </span>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-3 pt-2 sm:flex-row sm:items-center sm:justify-between">
+          <p class="text-xs text-slate-400">در صورت بروز مشکل در تصاویر یا فونت‌ها، کش را پاک کنید.</p>
+          <button
+            type="button"
+            @click="settingsStore.clearCache()"
+            class="shrink-0 px-4 py-2 rounded-xl border border-rose-500/30 bg-rose-500/10 hover:bg-rose-500/20 text-rose-300 text-xs font-bold transition"
+          >
+            پاکسازی کامل کش
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- About tab -->
+    <div
+      v-else
+      id="settings-panel-about"
+      role="tabpanel"
+      aria-labelledby="settings-tab-about"
+      class="space-y-6"
+    >
+      <!-- Developer intro -->
+      <div class="relative overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/40 p-5 sm:p-6">
+        <div class="pointer-events-none absolute -left-16 -top-16 h-48 w-48 rounded-full bg-amber-500/10 blur-3xl"></div>
+
+        <div class="relative">
+          <div class="flex flex-col gap-4 sm:flex-row sm:items-center">
+            <div class="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl border border-amber-500/30 bg-amber-500/10 text-xl font-black text-amber-300">
+              م.ح
+            </div>
+            <div class="min-w-0">
+              <div class="flex flex-wrap items-center gap-2">
+                <h3 class="text-lg font-black text-slate-100">محمد حسین کرمی</h3>
+                <span class="rounded-full border border-amber-500/20 bg-amber-500/10 px-2 py-0.5 text-[10px] font-bold text-amber-300">
+                  سازنده این پروژه
+                </span>
+              </div>
+              <p class="mt-1 text-xs text-slate-400">برنامه‌نویس ارشد نرم‌افزار و توسعه‌دهنده وب و PWA</p>
+            </div>
+          </div>
+
+          <p class="mt-5 text-sm leading-7 text-slate-300">
+            من محمد حسین کرمی هستم؛ برنامه‌نویس ارشد نرم‌افزار، این پروژه را با علاقه به سینما و برای دسترسی سریع و آسان فارسی‌زبانان به تاریخ اکران سینمایی، انتشار دیجیتال و پخش آنلاین فیلم‌ها و سریال‌ها ساخته‌ام.
+          </p>
+
+          <div class="mt-4 flex flex-wrap gap-1.5">
+            <span
+              v-for="tag in ['Film', 'Serial', 'Video', 'Movie']"
+              :key="tag"
+              class="rounded-lg border border-slate-800 bg-slate-950 px-2 py-1 text-[10px] font-semibold text-slate-400"
+              dir="ltr"
+            >
+              {{ tag }}
+            </span>
+          </div>
+
+          <div class="mt-5 flex flex-col gap-2 sm:flex-row">
+            <a
+              href="https://mhkarami97.ir"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2 rounded-xl bg-amber-500 px-4 py-2.5 text-xs font-bold text-slate-950 transition hover:bg-amber-600"
+            >
+              <SvgIcon name="globe" size="15" />
+              <span>وب‌سایت من: mhkarami97.ir</span>
+              <SvgIcon name="external-link" size="13" />
+            </a>
+            <a
+              href="https://github.com/MHKarami97"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2 rounded-xl border border-slate-700 bg-slate-800 px-4 py-2.5 text-xs font-bold text-slate-200 transition hover:bg-slate-700"
+            >
+              <SvgIcon name="external-link" size="13" />
+              <span>GitHub: MHKarami97</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- About the app -->
+      <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-5 space-y-3">
+        <h3 class="text-sm font-bold text-slate-100 flex items-center gap-2">
+          <SvgIcon name="info" size="16" className="text-cyan-400" />
+          <span>درباره برنامه</span>
+        </h3>
+        <p class="text-xs leading-7 text-slate-400">
+          «تقویم سینما و سریال» یک وب‌اپلیکیشن فارسی و آفلاین‌پذیر برای مرور تاریخ اکران فیلم‌ها و سریال‌های روز دنیا بر اساس تقویم شمسی است. تقویم ماهانه، فیلترهای پیشرفته، لیست‌های شخصی و امکان نصب روی دستگاه، بخشی از امکانات این برنامه هستند.
+        </p>
+        <div class="grid grid-cols-1 gap-2 sm:grid-cols-2">
+          <div class="flex items-center gap-2 rounded-xl border border-slate-800 bg-slate-950/60 px-3 py-2 text-[11px] text-slate-300">
+            <SvgIcon name="calendar" size="14" className="text-amber-400" />
+            <span>تقویم شمسی با تاریخ اکران و پخش</span>
+          </div>
+          <div class="flex items-center gap-2 rounded-xl border border-slate-800 bg-slate-950/60 px-3 py-2 text-[11px] text-slate-300">
+            <SvgIcon name="filter" size="14" className="text-amber-400" />
+            <span>فیلتر ژانر، منطقه، پلتفرم و تریلر</span>
+          </div>
+          <div class="flex items-center gap-2 rounded-xl border border-slate-800 bg-slate-950/60 px-3 py-2 text-[11px] text-slate-300">
+            <SvgIcon name="bookmark" size="14" className="text-amber-400" />
+            <span>لیست علاقه‌مندی‌ها و لیست‌های شخصی</span>
+          </div>
+          <div class="flex items-center gap-2 rounded-xl border border-slate-800 bg-slate-950/60 px-3 py-2 text-[11px] text-slate-300">
+            <SvgIcon name="download" size="14" className="text-amber-400" />
+            <span>نصب به‌عنوان اپلیکیشن و استفاده آفلاین</span>
+          </div>
+        </div>
+      </div>
+
+      <TmdbAttribution />
     </div>
   </div>
 </template>
