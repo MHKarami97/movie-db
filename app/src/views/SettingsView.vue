@@ -288,25 +288,16 @@ async function handleFileSelected(e: Event): Promise<void> {
             </span>
           </div>
 
-          <div class="mt-5 flex flex-col gap-2 sm:flex-row">
+          <div class="mt-5">
             <a
               href="https://mhkarami97.ir"
               target="_blank"
               rel="noopener noreferrer"
-              class="inline-flex items-center justify-center gap-2 rounded-xl bg-amber-500 px-4 py-2.5 text-xs font-bold text-slate-950 transition hover:bg-amber-600"
+              class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-amber-500 px-4 py-2.5 text-xs font-bold text-slate-950 transition hover:bg-amber-600 sm:w-auto"
             >
               <SvgIcon name="globe" size="15" />
               <span>وب‌سایت من: mhkarami97.ir</span>
               <SvgIcon name="external-link" size="13" />
-            </a>
-            <a
-              href="https://github.com/MHKarami97"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="inline-flex items-center justify-center gap-2 rounded-xl border border-slate-700 bg-slate-800 px-4 py-2.5 text-xs font-bold text-slate-200 transition hover:bg-slate-700"
-            >
-              <SvgIcon name="external-link" size="13" />
-              <span>GitHub: MHKarami97</span>
             </a>
           </div>
         </div>
