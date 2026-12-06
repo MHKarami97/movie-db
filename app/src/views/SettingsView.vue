@@ -6,7 +6,6 @@ import { SUPPORTED_REGIONS } from '../config/regions.js';
 import { JalaliDateService } from '../services/JalaliDateService.js';
 import { PersianUtils } from '../services/PersianUtils.js';
 import SvgIcon from '../components/common/SvgIcon.vue';
-import TmdbAttribution from '../components/common/TmdbAttribution.vue';
 
 const settingsStore = useSettingsStore();
 const dateService = new JalaliDateService();
@@ -259,8 +258,8 @@ async function handleFileSelected(e: Event): Promise<void> {
 
         <div class="relative">
           <div class="flex flex-col gap-4 sm:flex-row sm:items-center">
-            <div class="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl border border-amber-500/30 bg-amber-500/10 text-xl font-black text-amber-300">
-              م.ح
+            <div class="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl border border-amber-500/30 bg-amber-500/10 text-amber-300">
+              <SvgIcon name="calendar" size="30" />
             </div>
             <div class="min-w-0">
               <div class="flex flex-wrap items-center gap-2">
@@ -269,7 +268,7 @@ async function handleFileSelected(e: Event): Promise<void> {
                   سازنده این پروژه
                 </span>
               </div>
-              <p class="mt-1 text-xs text-slate-400">برنامه‌نویس ارشد نرم‌افزار و توسعه‌دهنده وب و PWA</p>
+              <p class="mt-1 text-xs text-slate-400">برنامه‌نویس ارشد نرم‌افزار و توسعه‌دهنده وب</p>
             </div>
           </div>
 
@@ -297,7 +296,6 @@ async function handleFileSelected(e: Event): Promise<void> {
             >
               <SvgIcon name="globe" size="15" />
               <span>وب‌سایت من: mhkarami97.ir</span>
-              <SvgIcon name="external-link" size="13" />
             </a>
           </div>
         </div>
@@ -331,8 +329,6 @@ async function handleFileSelected(e: Event): Promise<void> {
           </div>
         </div>
       </div>
-
-      <TmdbAttribution />
     </div>
   </div>
 </template>
