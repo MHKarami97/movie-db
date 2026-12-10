@@ -6,7 +6,8 @@ import {
   ListItemRecord,
   MediaType,
   MetaData,
-  TitleDetail
+  TitleDetail,
+  TrailerStatsFile
 } from '../types/index.js';
 
 export interface IDataRepository {
@@ -16,6 +17,7 @@ export interface IDataRepository {
   getTitleDetail(type: MediaType, id: number): Promise<TitleDetail | null>;
   getSearchIndex(): Promise<string>;
   getFacets(): Promise<FacetsData>;
+  getTrailerStats(): Promise<TrailerStatsFile | null>;
 }
 
 export interface IWorkerClient {

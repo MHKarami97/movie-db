@@ -5,6 +5,7 @@ import {
   TitleDetail
 } from '../types.js';
 import { CONFIG } from '../config.js';
+import { Normalizer } from './Normalizer.js';
 
 export class FacetBuilder {
   public static build(titles: TitleDetail[], todayIso = new Date().toISOString().split('T')[0]): FacetsData {
@@ -88,10 +89,11 @@ export class FacetBuilder {
         languages: t.languages.map((l) => l.code),
         companies: t.companies.map((c) => c.id),
         providers: Array.from(titleProviders),
-        hasTrailer: t.videos.length > 0,
+        hasTrailer: Normalizer.hasTrailer(t),
         inCinemaNotOnline: isInCinemaNotOnline,
         status: t.status,
-        releaseTypes: Array.from(releaseTypesSet)
+        releaseTypes: Array.from(releaseTypesSet),
+        popularity: t.popularity
       });
     }
 

@@ -13,12 +13,20 @@ export interface CalendarFilters {
   minRating: number;
   minVotes: number;
   hasTrailer: boolean;
+  /** Trailer statistics thresholds (0 = no limit). */
+  minTrailerViews: number;
+  minTrailerLikes: number;
+  maxTrailerDislikes: number;
+  minTrailerRating: number;
+  /** TMDB popularity of the title (0 = no limit). */
+  minPopularity: number;
 }
 
-const STORAGE_KEY = 'calendar_filters_v2';
-const LEGACY_STORAGE_KEY = 'calendar_filters_v1';
+const STORAGE_KEY = 'calendar_filters_v3';
+const LEGACY_STORAGE_KEY = 'calendar_filters_v2';
+const OLDEST_STORAGE_KEY = 'calendar_filters_v1';
 
-function createDefaults(): CalendarFilters {
+export function createDefaultCalendarFilters(): CalendarFilters {
   return {
     mediaType: 'all',
     genres: [],
@@ -30,12 +38,21 @@ function createDefaults(): CalendarFilters {
     minVotes: 0,
     // Trailers are the default view: most calendar users only care about
     // titles they can actually watch a preview for.
-    hasTrailer: true
+    hasTrailer: true,
+    minTrailerViews: 0,
+    minTrailerLikes: 0,
+    maxTrailerDislikes: 0,
+    minTrailerRating: 0,
+    minPopularity: 0
   };
 }
 
-function sanitize(raw: Partial<CalendarFilters> | null): CalendarFilters {
-  const defaults = createDefaults();
+function toLimit(value: unknown, fallback = 0): number {
+  return typeof value === 'number' && Number.isFinite(value) && value >= 0 ? value : fallback;
+}
+
+export function sanitizeCalendarFilters(raw: Partial<CalendarFilters> | null): CalendarFilters {
+  const defaults = createDefaultCalendarFilters();
   if (!raw || typeof raw !== 'object') return defaults;
 
   return {
@@ -45,22 +62,63 @@ function sanitize(raw: Partial<CalendarFilters> | null): CalendarFilters {
     country: typeof raw.country === 'string' ? raw.country : defaults.country,
     providerId: typeof raw.providerId === 'number' ? raw.providerId : null,
     releaseType: typeof raw.releaseType === 'string' ? raw.releaseType : defaults.releaseType,
-    minRating: typeof raw.minRating === 'number' ? raw.minRating : defaults.minRating,
-    minVotes: typeof raw.minVotes === 'number' ? raw.minVotes : defaults.minVotes,
-    hasTrailer: typeof raw.hasTrailer === 'boolean' ? raw.hasTrailer : defaults.hasTrailer
+    minRating: toLimit(raw.minRating),
+    minVotes: toLimit(raw.minVotes),
+    hasTrailer: typeof raw.hasTrailer === 'boolean' ? raw.hasTrailer : defaults.hasTrailer,
+    minTrailerViews: toLimit(raw.minTrailerViews),
+    minTrailerLikes: toLimit(raw.minTrailerLikes),
+    maxTrailerDislikes: toLimit(raw.maxTrailerDislikes),
+    minTrailerRating: toLimit(raw.minTrailerRating),
+    minPopularity: toLimit(raw.minPopularity)
   };
 }
 
 function loadStoredFilters(storage: JsonLocalStorage): CalendarFilters {
   const current = storage.read<Partial<CalendarFilters> | null>(STORAGE_KEY, null);
-  if (current) return sanitize(current);
+  if (current) return sanitizeCalendarFilters(current);
+
+  const legacy = storage.read<Partial<CalendarFilters> | null>(LEGACY_STORAGE_KEY, null);
+  if (legacy) return sanitizeCalendarFilters(legacy);
 
   // Filters saved before the default changed kept an explicit `false` for the
   // trailer switch. Preserve every other choice but let the new default apply.
-  const legacy = storage.read<Partial<CalendarFilters> | null>(LEGACY_STORAGE_KEY, null);
-  if (legacy) return sanitize({ ...legacy, hasTrailer: createDefaults().hasTrailer });
+  const oldest = storage.read<Partial<CalendarFilters> | null>(OLDEST_STORAGE_KEY, null);
+  if (oldest) {
+    return sanitizeCalendarFilters({
+      ...oldest,
+      hasTrailer: createDefaultCalendarFilters().hasTrailer
+    });
+  }
 
-  return createDefaults();
+  return createDefaultCalendarFilters();
+}
+
+/**
+ * Pure predicate used by the calendar store. Kept outside the Pinia store so
+ * the filtering rules can be tested without a DOM or a browser storage.
+ */
+export function matchesCalendarFilters(filters: CalendarFilters, item: CalendarItem): boolean {
+  if (filters.mediaType !== 'all' && item.type !== filters.mediaType) return false;
+  if (item.rating < filters.minRating) return false;
+  if (item.voteCount < filters.minVotes) return false;
+  if (filters.genres.length > 0 && !filters.genres.some((g) => item.genreIds.includes(g))) return false;
+  if (filters.language && item.originalLanguage !== filters.language) return false;
+  if (filters.country && !(item.countries ?? []).includes(filters.country)) return false;
+  if (filters.providerId !== null && !(item.providers ?? []).includes(filters.providerId)) return false;
+  if (filters.releaseType && !item.releaseTypes.includes(filters.releaseType)) return false;
+  if (filters.hasTrailer && !item.hasTrailer) return false;
+
+  // Trailer statistics are only present for titles covered by the stats job.
+  // A threshold above zero excludes items without statistics, which is the
+  // honest behaviour: we cannot prove they meet the threshold.
+  const trailer = item.trailer;
+  if (filters.minTrailerViews > 0 && (!trailer || trailer.views < filters.minTrailerViews)) return false;
+  if (filters.minTrailerLikes > 0 && (!trailer || trailer.likes < filters.minTrailerLikes)) return false;
+  if (filters.maxTrailerDislikes > 0 && (!trailer || trailer.dislikes > filters.maxTrailerDislikes)) return false;
+  if (filters.minTrailerRating > 0 && (!trailer || trailer.rating < filters.minTrailerRating)) return false;
+  if (filters.minPopularity > 0 && (item.popularity ?? 0) < filters.minPopularity) return false;
+
+  return true;
 }
 
 export const useCalendarFilterStore = defineStore('calendarFilter', () => {
@@ -80,22 +138,18 @@ export const useCalendarFilterStore = defineStore('calendarFilter', () => {
     if (filters.minRating > 0) count++;
     if (filters.minVotes > 0) count++;
     if (filters.hasTrailer) count++;
+    if (filters.minTrailerViews > 0) count++;
+    if (filters.minTrailerLikes > 0) count++;
+    if (filters.maxTrailerDislikes > 0) count++;
+    if (filters.minTrailerRating > 0) count++;
+    if (filters.minPopularity > 0) count++;
     return count;
   });
 
   const hasActiveFilters = computed<boolean>(() => activeCount.value > 0);
 
   function matches(item: CalendarItem): boolean {
-    if (filters.mediaType !== 'all' && item.type !== filters.mediaType) return false;
-    if (item.rating < filters.minRating) return false;
-    if (item.voteCount < filters.minVotes) return false;
-    if (filters.genres.length > 0 && !filters.genres.some((g) => item.genreIds.includes(g))) return false;
-    if (filters.language && item.originalLanguage !== filters.language) return false;
-    if (filters.country && !(item.countries ?? []).includes(filters.country)) return false;
-    if (filters.providerId !== null && !(item.providers ?? []).includes(filters.providerId)) return false;
-    if (filters.releaseType && !item.releaseTypes.includes(filters.releaseType)) return false;
-    if (filters.hasTrailer && !item.hasTrailer) return false;
-    return true;
+    return matchesCalendarFilters(filters, item);
   }
 
   function toggleGenre(genreId: number): void {
@@ -108,7 +162,7 @@ export const useCalendarFilterStore = defineStore('calendarFilter', () => {
     const keepMediaType = filters.mediaType;
     // Clearing filters means showing everything, even though the first-run
     // default starts with the trailer switch on.
-    Object.assign(filters, createDefaults(), { mediaType: keepMediaType, hasTrailer: false });
+    Object.assign(filters, createDefaultCalendarFilters(), { mediaType: keepMediaType, hasTrailer: false });
   }
 
   return { filters, activeCount, hasActiveFilters, matches, toggleGenre, reset };

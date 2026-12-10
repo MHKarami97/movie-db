@@ -74,12 +74,12 @@ function getReleaseTypeLabel(type: string): string {
         :to="`/title/${item.type}/${item.id}`"
         class="group flex gap-3.5 p-3 rounded-2xl border border-slate-800/80 bg-slate-900/40 hover:bg-slate-800/60 hover:border-slate-700 transition"
       >
-        <div class="relative w-20 shrink-0 aspect-[2/3] rounded-xl overflow-hidden border border-slate-800">
+        <div class="relative h-16 w-16 shrink-0 overflow-hidden rounded-full border border-slate-800 ring-1 ring-slate-700/60">
           <PosterImage
             :src="getPoster(item.posterPath)"
             :alt="item.title"
-            :icon-size="28"
-            sizes="80px"
+            :icon-size="24"
+            sizes="64px"
             img-class="group-hover:scale-105 transition duration-300"
           />
         </div>

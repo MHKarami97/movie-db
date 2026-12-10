@@ -121,11 +121,11 @@ function weekdayName(cell: CalendarDayCell): string {
               :to="`/title/${item.type}/${item.id}`"
               class="group flex min-w-0 items-center gap-3 rounded-xl border border-slate-800/80 bg-slate-950/40 p-2.5 transition hover:border-slate-700 hover:bg-slate-800/50"
             >
-              <div class="relative h-[72px] w-12 shrink-0 overflow-hidden rounded-lg border border-slate-800">
+              <div class="relative h-12 w-12 shrink-0 overflow-hidden rounded-full border border-slate-800 ring-1 ring-slate-700/60">
                 <PosterImage
                   :src="getPoster(item.posterPath)"
                   :alt="item.title"
-                  :icon-size="20"
+                  :icon-size="18"
                   sizes="48px"
                   img-class="group-hover:scale-105 transition duration-300"
                 />

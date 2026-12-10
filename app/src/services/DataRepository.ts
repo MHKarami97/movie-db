@@ -5,11 +5,13 @@ import {
   KnownId,
   MediaType,
   MetaData,
-  TitleDetail
+  TitleDetail,
+  TrailerStatsFile
 } from '../types/index.js';
 
 export class DataRepository implements IDataRepository {
   private baseUrl: string;
+  private trailerStatsPromise: Promise<TrailerStatsFile | null> | null = null;
 
   constructor(baseUrl = import.meta.env.BASE_URL || '/') {
     const cleanBase = baseUrl.endsWith('/') ? baseUrl : `${baseUrl}/`;
@@ -85,6 +87,80 @@ export class DataRepository implements IDataRepository {
     }
   }
 
+  /**
+   * Trailer statistics live in a separate file because they come from a
+   * different service and are refreshed independently. The promise is cached
+   * for the session so month navigation does not re-download it; failures are
+   * not cached so a later load can retry.
+   */
+  public async getTrailerStats(): Promise<TrailerStatsFile | null> {
+    if (!this.trailerStatsPromise) {
+      this.trailerStatsPromise = this.fetchTrailerStats().then((result) => {
+        if (!result) this.trailerStatsPromise = null;
+        return result;
+      });
+    }
+    return this.trailerStatsPromise;
+  }
+
+  private async fetchTrailerStats(): Promise<TrailerStatsFile | null> {
+    try {
+      const res = await fetch(`${this.baseUrl}/stats/trailers.json`);
+      if (!res.ok) return this.getTrailerStatsFallback();
+      const data = (await res.json()) as TrailerStatsFile;
+      if (!data || typeof data !== 'object' || !data.entries || typeof data.entries !== 'object') {
+        return this.getTrailerStatsFallback();
+      }
+      return data;
+    } catch {
+      return this.getTrailerStatsFallback();
+    }
+  }
+
+  /**
+   * Fixtures keep `npm run dev:app` useful without a data branch. They are
+   * never used in a production build, where a missing file must remain
+   * visible as "statistics unavailable".
+   */
+  private getTrailerStatsFallback(): TrailerStatsFile | null {
+    return import.meta.env.DEV ? this.getFixtureTrailerStats() : null;
+  }
+
+  private getFixtureTrailerStats(): TrailerStatsFile {
+    return {
+      generatedAt: new Date().toISOString(),
+      window: { start: '2025-01-01', end: '2025-04-30' },
+      entries: {
+        'movie-693134': {
+          key: 'Way9Dexny3w',
+          name: 'Dune: Part Two | Official Trailer',
+          language: 'en',
+          publishedAt: '2024-06-25',
+          views: 42_500_000,
+          likes: 312_000,
+          dislikes: 9_800,
+          rating: 3.9,
+          deleted: false,
+          statsAt: Date.now() - 2 * 3600 * 1000,
+          failures: 0
+        },
+        'movie-939243': {
+          key: 'qSu6i2iFMO0',
+          name: 'Sonic the Hedgehog 3 | Official Trailer',
+          language: 'en',
+          publishedAt: '2024-11-25',
+          views: 12_800_000,
+          likes: 121_000,
+          dislikes: 4_200,
+          rating: 3.6,
+          deleted: false,
+          statsAt: Date.now() - 2 * 3600 * 1000,
+          failures: 0
+        }
+      }
+    };
+  }
+
   // --- Offline Dev Fixtures ---
   private getFixtureMeta(): MetaData {
     return {
@@ -125,6 +201,7 @@ export class DataRepository implements IDataRepository {
         posterPath: '/8b8R8l88Qje9dn9OE8PY05Nxl1X.jpg',
         rating: 8.2,
         voteCount: 5400,
+        popularity: 128.4,
         genreIds: [878, 12],
         originalLanguage: 'en',
         hasTrailer: true
@@ -186,7 +263,15 @@ export class DataRepository implements IDataRepository {
           { id: 505710, name: 'Zendaya', character: 'Chani', profilePath: '/zendaya.jpg' },
           { id: 934271, name: 'Rebecca Ferguson', character: 'Lady Jessica', profilePath: '/rebecca.jpg' }
         ],
-        videos: [{ key: 'Way9Dexny3w', name: 'Official Trailer', type: 'Trailer', official: true }],
+        videos: [{ key: 'Way9Dexny3w', name: 'Official Trailer', type: 'Trailer', official: true, language: 'en', size: 1080 }],
+        primaryTrailer: {
+          key: 'Way9Dexny3w',
+          name: 'Official Trailer',
+          type: 'Trailer',
+          official: true,
+          language: 'en',
+          size: 1080
+        },
         releaseDates: {
           US: { theatrical: '2025-03-01', digital: '2025-04-16' },
           IR: { digital: '2025-04-16' }
@@ -213,6 +298,7 @@ export class DataRepository implements IDataRepository {
         backdropPath: '/xOMo8BRK7PfcJv9xY7MuG9CePPU.jpg',
         rating: 8.2,
         voteCount: 5400,
+        popularity: 128.4,
         fetchedAt: Date.now()
       };
     }

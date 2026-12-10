@@ -20,6 +20,48 @@ export interface CalendarItem {
   countries?: string[];
   providers?: number[];
   hasTrailer?: boolean;
+  /** TMDB daily popularity of the title (not the trailer). */
+  popularity?: number;
+  /** Merged from stats/trailers.json at load time (not stored per month). */
+  trailer?: TrailerStats;
+}
+
+export interface TrailerStats {
+  key: string;
+  name: string;
+  language?: string;
+  publishedAt?: string;
+  views: number;
+  likes: number;
+  /** Estimated; YouTube hides dislike counts. */
+  dislikes: number;
+  /** 1..5, estimated from likes/dislikes. */
+  rating: number;
+  deleted: boolean;
+  statsAt: number;
+  failures: number;
+}
+
+export interface TrailerStatsFile {
+  generatedAt: string;
+  window: { start: string; end: string };
+  counts?: {
+    attempted: number;
+    succeeded: number;
+    failed: number;
+    skipped: number;
+  };
+  entries: Record<string, TrailerStats>;
+}
+
+export interface PrimaryTrailer {
+  key: string;
+  name: string;
+  type: string;
+  official: boolean;
+  language?: string;
+  size?: number;
+  publishedAt?: string;
 }
 
 export interface RegionReleaseDates {
@@ -58,6 +100,9 @@ export interface VideoItem {
   name: string;
   type: string;
   official: boolean;
+  language?: string;
+  size?: number;
+  publishedAt?: string;
 }
 
 export interface TvSeasonSummary {
@@ -130,7 +175,9 @@ export interface TitleDetail {
   backdropPath: string | null;
   rating: number;
   voteCount: number;
+  popularity?: number;
   fetchedAt: number;
+  primaryTrailer?: PrimaryTrailer | null;
 
   seasons?: TvSeasonSummary[];
   nextEpisodeToAir?: TvEpisodeSummary | null;

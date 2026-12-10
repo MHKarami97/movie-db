@@ -111,6 +111,28 @@ export class JsonStore {
     fs.writeFileSync(filePath, JsonStore.stableStringify(title));
   }
 
+  public readTitleDetail(type: 'movie' | 'tv', id: number): TitleDetail | null {
+    const bucket = Math.floor(id / 1000).toString();
+    const filePath = path.join(this.dataDir, 'titles', type, bucket, `${id}.json`);
+    if (!fs.existsSync(filePath)) return null;
+    try {
+      return JSON.parse(fs.readFileSync(filePath, 'utf-8')) as TitleDetail;
+    } catch {
+      return null;
+    }
+  }
+
+  public readCalendarMonth(yearMonth: string): CalendarItem[] {
+    const filePath = path.join(this.dataDir, 'calendar', `${yearMonth}.json`);
+    if (!fs.existsSync(filePath)) return [];
+    try {
+      const parsed = JSON.parse(fs.readFileSync(filePath, 'utf-8'));
+      return Array.isArray(parsed) ? (parsed as CalendarItem[]) : [];
+    } catch {
+      return [];
+    }
+  }
+
   public removeTitleDetail(type: 'movie' | 'tv', id: number): void {
     const bucket = Math.floor(id / 1000).toString();
     const filePath = path.join(this.dataDir, 'titles', type, bucket, `${id}.json`);

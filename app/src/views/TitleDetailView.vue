@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref, computed, onMounted, watch } from 'vue';
 import { useRoute } from 'vue-router';
-import { MediaType, TitleDetail } from '../types/index.js';
+import { MediaType, TitleDetail, TrailerStats } from '../types/index.js';
 import { DataRepository } from '../services/DataRepository.js';
 import { WorkerClient } from '../services/WorkerClient.js';
 import { PersianUtils } from '../services/PersianUtils.js';
@@ -29,6 +29,7 @@ const title = ref<TitleDetail | null>(null);
 const loading = ref(true);
 const error = ref<string | null>(null);
 const showAddModal = ref(false);
+const trailerStats = ref<TrailerStats | null>(null);
 
 const mediaType = computed(() => route.params.type as MediaType);
 const titleId = computed(() => parseInt(route.params.id as string, 10));
@@ -57,6 +58,11 @@ async function loadTitle() {
     }
 
     title.value = detail;
+    trailerStats.value = null;
+
+    // Trailer statistics are optional and live in a separate file.
+    const statsFile = await dataRepo.getTrailerStats();
+    trailerStats.value = statsFile?.entries?.[`${mediaType.value}-${titleId.value}`] ?? null;
   } catch (err) {
     error.value = 'اطلاعات این عنوان در دسترس نیست یا بارگذاری با خطا مواجه شد.';
     console.error('[TitleDetail] Error:', err);
@@ -74,6 +80,12 @@ watch(() => route.params.id, () => {
 });
 
 const primaryTrailer = computed(() => {
+  // The stats file stores the trailer that the numbers belong to; prefer it so
+  // the link and the statistics always match.
+  if (trailerStats.value?.key) return { key: trailerStats.value.key };
+
+  if (title.value?.primaryTrailer) return title.value.primaryTrailer;
+
   if (!title.value?.videos) return null;
   return (
     title.value.videos.find((v) => v.type === 'Trailer' && v.official) ||
@@ -82,6 +94,29 @@ const primaryTrailer = computed(() => {
     null
   );
 });
+
+function compactNumber(value: number): string {
+  const trim = (n: number): string => n.toFixed(1).replace(/\.0$/, '');
+  if (value >= 1_000_000) return `${trim(value / 1_000_000)} میلیون`;
+  if (value >= 1000) return `${trim(value / 1000)} هزار`;
+  return String(value);
+}
+
+function formatCount(value: number): string {
+  return PersianUtils.toPersianDigits(compactNumber(value));
+}
+
+function formatStatsDate(epochMs: number): string {
+  try {
+    return new Date(epochMs).toLocaleDateString('fa-IR', {
+      year: 'numeric',
+      month: 'long',
+      day: 'numeric'
+    });
+  } catch {
+    return '';
+  }
+}
 
 function getBackdrop(path: string | null): string {
   // w780 is enough for the blurred hero; avoids a larger original-size fetch.
@@ -172,6 +207,14 @@ function getPoster(path: string | null): string {
                 <SvgIcon name="star" size="14" className="text-amber-400 fill-amber-400" />
                 <span>{{ PersianUtils.toPersianDigits(title.rating) }}</span>
                 <span class="text-slate-500 text-[10px] font-normal">({{ PersianUtils.toPersianDigits(title.voteCount) }})</span>
+              </div>
+              <div
+                v-if="title.popularity"
+                class="flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs bg-slate-800 text-slate-300 border border-slate-700"
+                title="محبوبیت روزانه در TMDB"
+              >
+                <span class="text-slate-500 text-[10px]">محبوبیت</span>
+                <span class="font-bold">{{ PersianUtils.toPersianDigits(Math.round(title.popularity * 10) / 10) }}</span>
               </div>
             </div>
 
@@ -310,6 +353,54 @@ function getPoster(path: string | null): string {
 
         <!-- Sidebar Meta Info (1 col) -->
         <div class="space-y-6">
+          <div v-if="trailerStats" class="rounded-2xl border border-slate-800 bg-slate-900/40 p-4 sm:p-5 space-y-4 text-xs">
+            <div class="flex items-center justify-between gap-2 pb-3 border-b border-slate-800">
+              <h3 class="text-sm font-bold text-slate-100 flex items-center gap-2">
+                <SvgIcon name="play" size="14" class-name="text-red-500" />
+                <span>آمار تریلر یوتیوب</span>
+              </h3>
+              <a
+                v-if="primaryTrailer"
+                :href="`https://www.youtube.com/watch?v=${primaryTrailer.key}`"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1 text-[11px] font-semibold text-amber-400 hover:underline"
+              >
+                <span>تماشا</span>
+                <SvgIcon name="external-link" size="11" />
+              </a>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2.5">
+              <div class="rounded-xl border border-slate-800 bg-slate-950/60 p-2.5">
+                <span class="block text-[10px] text-slate-400">بازدید</span>
+                <span class="mt-0.5 block text-sm font-extrabold text-slate-100">{{ formatCount(trailerStats.views) }}</span>
+              </div>
+              <div class="rounded-xl border border-slate-800 bg-slate-950/60 p-2.5">
+                <span class="block text-[10px] text-slate-400">لایک</span>
+                <span class="mt-0.5 block text-sm font-extrabold text-slate-100">{{ formatCount(trailerStats.likes) }}</span>
+              </div>
+              <div class="rounded-xl border border-slate-800 bg-slate-950/60 p-2.5">
+                <span class="block text-[10px] text-slate-400">دیسلایک (تخمینی)</span>
+                <span class="mt-0.5 block text-sm font-extrabold text-slate-100">{{ formatCount(trailerStats.dislikes) }}</span>
+              </div>
+              <div class="rounded-xl border border-slate-800 bg-slate-950/60 p-2.5">
+                <span class="block text-[10px] text-slate-400">امتیاز تریلر (تخمینی)</span>
+                <span class="mt-0.5 block text-sm font-extrabold text-slate-100">
+                  {{ PersianUtils.toPersianDigits(trailerStats.rating) }}
+                  <span class="text-[10px] font-normal text-slate-500">از ۵</span>
+                </span>
+              </div>
+            </div>
+
+            <p v-if="trailerStats.name" class="text-[11px] leading-relaxed text-slate-400">
+              «{{ trailerStats.name }}»
+            </p>
+            <p class="text-[10px] leading-relaxed text-slate-500">
+              آخرین به‌روزرسانی: {{ formatStatsDate(trailerStats.statsAt) }} — دیسلایک و امتیاز تخمینی هستند.
+            </p>
+          </div>
+
           <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-4 sm:p-5 space-y-4 text-xs overflow-hidden">
             <h3 class="text-sm font-bold text-slate-100 pb-3 border-b border-slate-800">
               مشخصات اثر

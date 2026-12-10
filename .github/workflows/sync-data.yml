@@ -23,6 +23,7 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     outputs:
       changed: ${{ steps.commit_step.outputs.changed }}
     steps:
@@ -67,11 +68,35 @@ jobs:
         run: npm run build:sync
 
       - name: Run TMDB Sync
+        id: tmdb_sync
+        # Catalog and trailer stats must never take each other down: each step
+        # writes its own files and the commit step below publishes whatever
+        # succeeded.
+        continue-on-error: true
         env:
           TMDB_READ_TOKEN: ${{ secrets.TMDB_READ_TOKEN }}
           SYNC_REFRESH_BUDGET: ${{ github.event.inputs.refresh_budget }}
         run: |
           node sync/dist/index.js
+
+      - name: Collect YouTube trailer statistics
+        id: trailer_stats
+        # Independent from the TMDB sync: reads the data branch, writes only
+        # stats/trailers.json and handles its own rate limits.
+        continue-on-error: true
+        timeout-minutes: 20
+        run: |
+          node sync/dist/stats.js
+
+      - name: Report step outcomes
+        if: always()
+        run: |
+          {
+            echo "| Step | Outcome |"
+            echo "| --- | --- |"
+            echo "| TMDB catalog sync | ${{ steps.tmdb_sync.outcome }} |"
+            echo "| Trailer statistics | ${{ steps.trailer_stats.outcome }} |"
+          } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Commit and Push to Data Branch
         id: commit_step

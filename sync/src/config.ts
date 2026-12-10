@@ -16,6 +16,25 @@ export interface SyncConfig {
   minVoteCountPast: number;
   minMovieRuntimeMinutes: number;
   maxPagesPerSlice: number;
+  trailerStats: TrailerStatsConfig;
+}
+
+export interface TrailerStatsConfig {
+  /** Number of Jalali months (current month included) covered by the stats job. */
+  windowMonths: number;
+  /** Do not re-fetch the same YouTube video more often than this. */
+  ttlHours: number;
+  /** Parallel requests to the third-party stats API. */
+  concurrency: number;
+  /** Minimum delay between two stats requests (global pacing). */
+  minRequestIntervalMs: number;
+  requestTimeoutMs: number;
+  maxRetries: number;
+  baseRetryDelayMs: number;
+  /** Stop the run gracefully after this many rate-limit responses in a row. */
+  maxConsecutiveRateLimits: number;
+  /** Soft time budget for the whole stats run. */
+  maxRunMs: number;
 }
 
 export const CONFIG: SyncConfig = {
@@ -31,10 +50,22 @@ export const CONFIG: SyncConfig = {
   baseRetryDelayMs: 600,
   configuredRegions: ['US', 'GB', 'CN', 'AE'],
   // Bump to force every stored title to be re-fetched (e.g. after fixing normalization).
-  titleSchemaVersion: 2,
+  // v3: adds `popularity`, richer `videos` and `primaryTrailer`.
+  titleSchemaVersion: 3,
   tmdbApiBaseUrl: 'https://api.themoviedb.org/3',
   minPopularity: 1.0,
   minVoteCountPast: 5,
   minMovieRuntimeMinutes: 40,
-  maxPagesPerSlice: 15
+  maxPagesPerSlice: 15,
+  trailerStats: {
+    windowMonths: 3,
+    ttlHours: 12,
+    concurrency: 3,
+    minRequestIntervalMs: 300,
+    requestTimeoutMs: 10000,
+    maxRetries: 2,
+    baseRetryDelayMs: 2000,
+    maxConsecutiveRateLimits: 5,
+    maxRunMs: 10 * 60 * 1000
+  }
 };

@@ -21,8 +21,28 @@ const releaseTypes = [
   { key: 'tv', label: 'پخش تلویزیونی' }
 ];
 const voteSteps = [0, 10, 50, 100, 500, 1000];
+const popularitySteps = [0, 5, 10, 25, 50, 100, 250];
+const viewSteps = [0, 100, 1000, 10_000, 100_000, 1_000_000];
+const likeSteps = [0, 100, 500, 1000, 5000, 10_000, 50_000];
+const dislikeSteps = [0, 100, 500, 1000, 5000, 10_000];
+const trailerRatingSteps = [0, 2, 3, 3.5, 4, 4.5];
 const selectClass =
   'w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2.5 text-xs text-slate-200 focus:outline-none focus:border-amber-500';
+
+function compactNumber(value: number): string {
+  const trim = (n: number): string => n.toFixed(1).replace(/\.0$/, '');
+  if (value >= 1_000_000) return `${trim(value / 1_000_000)} میلیون`;
+  if (value >= 1000) return `${trim(value / 1000)} هزار`;
+  return String(value);
+}
+
+function atLeastLabel(value: number): string {
+  return value === 0 ? 'بدون محدودیت' : `${PersianUtils.toPersianDigits(compactNumber(value))} یا بیشتر`;
+}
+
+function atMostLabel(value: number): string {
+  return value === 0 ? 'بدون محدودیت' : `${PersianUtils.toPersianDigits(compactNumber(value))} یا کمتر`;
+}
 
 function handleKeydown(e: KeyboardEvent): void {
   if (e.key === 'Escape' && props.open) emit('close');
@@ -159,6 +179,80 @@ onUnmounted(() => {
                 {{ v === 0 ? 'بدون محدودیت' : PersianUtils.toPersianDigits(v) + '+' }}
               </option>
             </select>
+          </div>
+
+          <div class="space-y-2">
+            <label class="block text-xs font-bold text-slate-400" for="cal-filter-popularity">حداقل محبوبیت (TMDB)</label>
+            <select id="cal-filter-popularity" v-model.number="filterStore.filters.minPopularity" :class="selectClass">
+              <option v-for="p in popularitySteps" :key="p" :value="p">{{ atLeastLabel(p) }}</option>
+            </select>
+          </div>
+
+          <div class="space-y-3 rounded-xl border border-slate-800 bg-slate-950/40 p-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="flex items-center gap-1.5 text-xs font-bold text-slate-300">
+                <SvgIcon name="play" size="13" class-name="text-amber-400" />
+                <span>آمار تریلر یوتیوب</span>
+              </span>
+              <span class="text-[10px] text-slate-500">اختیاری</span>
+            </div>
+
+            <p
+              v-if="!calendarStore.statsAvailable"
+              class="rounded-lg border border-amber-500/30 bg-amber-500/10 p-2 text-[10px] leading-relaxed text-amber-200"
+            >
+              آمار تریلر هنوز برای این دوره منتشر نشده است؛ با فعال بودن این فیلترها ممکن است عنوانی نمایش داده نشود.
+            </p>
+
+            <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+              <div class="space-y-1">
+                <label class="block text-[11px] font-semibold text-slate-400" for="cal-filter-trailer-views">حداقل بازدید</label>
+                <select
+                  id="cal-filter-trailer-views"
+                  v-model.number="filterStore.filters.minTrailerViews"
+                  :class="selectClass"
+                >
+                  <option v-for="v in viewSteps" :key="v" :value="v">{{ atLeastLabel(v) }}</option>
+                </select>
+              </div>
+
+              <div class="space-y-1">
+                <label class="block text-[11px] font-semibold text-slate-400" for="cal-filter-trailer-likes">حداقل لایک</label>
+                <select
+                  id="cal-filter-trailer-likes"
+                  v-model.number="filterStore.filters.minTrailerLikes"
+                  :class="selectClass"
+                >
+                  <option v-for="v in likeSteps" :key="v" :value="v">{{ atLeastLabel(v) }}</option>
+                </select>
+              </div>
+
+              <div class="space-y-1">
+                <label class="block text-[11px] font-semibold text-slate-400" for="cal-filter-trailer-dislikes">حداکثر دیسلایک</label>
+                <select
+                  id="cal-filter-trailer-dislikes"
+                  v-model.number="filterStore.filters.maxTrailerDislikes"
+                  :class="selectClass"
+                >
+                  <option v-for="v in dislikeSteps" :key="v" :value="v">{{ atMostLabel(v) }}</option>
+                </select>
+              </div>
+
+              <div class="space-y-1">
+                <label class="block text-[11px] font-semibold text-slate-400" for="cal-filter-trailer-rating">حداقل امتیاز تریلر</label>
+                <select
+                  id="cal-filter-trailer-rating"
+                  v-model.number="filterStore.filters.minTrailerRating"
+                  :class="selectClass"
+                >
+                  <option v-for="v in trailerRatingSteps" :key="v" :value="v">{{ atLeastLabel(v) }}</option>
+                </select>
+              </div>
+            </div>
+
+            <p class="text-[10px] leading-relaxed text-slate-500">
+              آمار از تریلر اصلی یوتیوب گرفته می‌شود. تعداد دیسلایک و امتیاز تریلر تخمینی هستند.
+            </p>
           </div>
 
           <button

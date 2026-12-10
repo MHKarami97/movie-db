@@ -20,6 +20,7 @@ export interface CalendarItem {
   countries: string[];
   providers: number[];
   hasTrailer: boolean;
+  popularity?: number;
 }
 
 export interface RegionReleaseDates {
@@ -58,6 +59,52 @@ export interface VideoItem {
   name: string;
   type: string;
   official: boolean;
+  language?: string;
+  size?: number;
+  publishedAt?: string;
+}
+
+export interface PrimaryTrailer {
+  key: string;
+  name: string;
+  type: string;
+  official: boolean;
+  language?: string;
+  size?: number;
+  publishedAt?: string;
+}
+
+export interface TrailerStatsEntry {
+  key: string;
+  name: string;
+  language?: string;
+  publishedAt?: string;
+  views: number;
+  likes: number;
+  /** Estimated by the third-party service; YouTube hides dislike counts. */
+  dislikes: number;
+  /** 1..5 engagement ratio estimated by the third-party service. */
+  rating: number;
+  deleted: boolean;
+  /** Epoch ms of the last successful fetch. */
+  statsAt: number;
+  /** Consecutive failed attempts; reset to 0 on success. */
+  failures: number;
+}
+
+export interface TrailerStatsFile {
+  generatedAt: string;
+  window: {
+    start: string;
+    end: string;
+  };
+  counts: {
+    attempted: number;
+    succeeded: number;
+    failed: number;
+    skipped: number;
+  };
+  entries: Record<string, TrailerStatsEntry>;
 }
 
 export interface TvSeasonSummary {
@@ -130,8 +177,10 @@ export interface TitleDetail {
   backdropPath: string | null;
   rating: number;
   voteCount: number;
+  popularity?: number;
   fetchedAt: number;
   schemaVersion?: number;
+  primaryTrailer?: PrimaryTrailer | null;
 
   // TV specific
   seasons?: TvSeasonSummary[];
@@ -159,6 +208,7 @@ export interface CompactFilterRecord {
   inCinemaNotOnline: boolean;
   status: string;
   releaseTypes: string[];
+  popularity?: number;
 }
 
 export interface FacetDictionaries {

@@ -11,6 +11,7 @@ import {
 } from '../types.js';
 import { CONFIG } from '../config.js';
 import { TitleLocalizer } from './TitleLocalizer.js';
+import { TrailerSelector } from './TrailerSelector.js';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 
@@ -21,6 +22,8 @@ export class Normalizer {
     const regionGaps = this.calculateRegionGaps(releaseDates);
     const primaryGap = this.getPrimaryGap(regionGaps);
     const translations = this.extractPersianTranslation(raw.translations?.translations);
+    const videos = this.extractVideos(raw.videos?.results);
+    const originalLanguage = raw.original_language || raw.spoken_languages?.[0]?.iso_639_1;
 
     const title = TitleLocalizer.resolveEnglishTitle(raw.title, raw.original_title, raw.translations?.translations);
     const overview = translations.faOverview || raw.overview || '';
@@ -50,7 +53,8 @@ export class Normalizer {
       })),
       keywords: this.extractKeywords(raw.keywords?.keywords || raw.keywords?.results),
       cast: this.extractCast(raw.credits?.cast),
-      videos: this.extractVideos(raw.videos?.results),
+      videos,
+      primaryTrailer: TrailerSelector.select(videos, originalLanguage),
       releaseDates,
       watchProviders,
       externalIds: {
@@ -69,6 +73,7 @@ export class Normalizer {
       backdropPath: raw.backdrop_path || null,
       rating: Math.round(((raw.vote_average || 0) + Number.EPSILON) * 10) / 10,
       voteCount: raw.vote_count || 0,
+      popularity: typeof raw.popularity === 'number' ? raw.popularity : 0,
       fetchedAt
     };
   }
@@ -82,6 +87,7 @@ export class Normalizer {
     const translations = this.extractPersianTranslation(raw.translations?.translations);
     const title = TitleLocalizer.resolveEnglishTitle(raw.name, raw.original_name, raw.translations?.translations);
     const overview = translations.faOverview || raw.overview || '';
+    const videos = this.extractVideos(raw.videos?.results);
 
     const firstAirDate = raw.first_air_date ? raw.first_air_date.split('T')[0] : undefined;
     const releaseDates: Record<string, RegionReleaseDates> = {};
@@ -169,7 +175,8 @@ export class Normalizer {
       })),
       keywords: this.extractKeywords(raw.keywords?.results || raw.keywords?.keywords),
       cast: this.extractCast(raw.credits?.cast),
-      videos: this.extractVideos(raw.videos?.results),
+      videos,
+      primaryTrailer: TrailerSelector.select(videos, raw.original_language),
       releaseDates,
       watchProviders,
       externalIds: {
@@ -188,6 +195,7 @@ export class Normalizer {
       backdropPath: raw.backdrop_path || null,
       rating: Math.round(((raw.vote_average || 0) + Number.EPSILON) * 10) / 10,
       voteCount: raw.vote_count || 0,
+      popularity: typeof raw.popularity === 'number' ? raw.popularity : 0,
       fetchedAt,
       seasons,
       nextEpisodeToAir,
@@ -196,13 +204,21 @@ export class Normalizer {
     };
   }
 
+  public static hasTrailer(title: TitleDetail): boolean {
+    // Records written before the trailer selector existed have no
+    // `primaryTrailer` field at all; fall back to the old, looser check so the
+    // default "has trailer" filter does not hide them until they are refreshed.
+    if (title.primaryTrailer !== undefined) return title.primaryTrailer !== null;
+    return title.videos.length > 0;
+  }
+
   public static toCalendarItems(title: TitleDetail): CalendarItem[] {
     const items: CalendarItem[] = [];
     const genreIds = title.genres.map((g) => g.id);
     const originalLanguage = title.languages[0]?.code || 'en';
     const countries = title.countries.map((c) => c.code);
     const providers = this.collectProviderIds(title);
-    const hasTrailer = title.videos.length > 0;
+    const hasTrailer = this.hasTrailer(title);
 
     if (title.type === 'movie') {
       // Find all distinct release dates across configured regions
@@ -245,7 +261,8 @@ export class Normalizer {
             originalLanguage,
             countries,
             providers,
-            hasTrailer
+            hasTrailer,
+            popularity: title.popularity
           });
         }
       }
@@ -273,7 +290,8 @@ export class Normalizer {
           originalLanguage,
           countries,
           providers,
-          hasTrailer
+          hasTrailer,
+          popularity: title.popularity
         });
       }
     }
@@ -443,7 +461,10 @@ export class Normalizer {
         key: v.key,
         name: v.name || 'Trailer',
         type: v.type || 'Trailer',
-        official: Boolean(v.official)
+        official: Boolean(v.official),
+        language: v.iso_639_1 || undefined,
+        size: typeof v.size === 'number' ? v.size : undefined,
+        publishedAt: v.published_at ? String(v.published_at).slice(0, 10) : undefined
       }));
   }
 

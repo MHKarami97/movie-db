@@ -9,9 +9,13 @@ export interface DateSlice {
 
 export interface DiscoverResultPage {
   page: number;
-  results: Array<{ id: number }>;
+  results: Array<{ id: number; popularity?: number }>;
   total_pages: number;
   total_results: number;
+}
+
+export interface DiscoveredTitle extends KnownId {
+  popularity: number;
 }
 
 export class DiscoverService {
@@ -42,19 +46,27 @@ export class DiscoverService {
     return slices;
   }
 
-  public async discoverAllInWindow(windowStart: Date, windowEnd: Date): Promise<KnownId[]> {
+  public async discoverAllInWindow(windowStart: Date, windowEnd: Date): Promise<DiscoveredTitle[]> {
     const slices = this.generateMonthlySlices(windowStart, windowEnd);
-    const discoveredMap = new Map<string, KnownId>();
+    const discoveredMap = new Map<string, DiscoveredTitle>();
 
     for (const slice of slices) {
-      const movieIds = await this.discoverSliceWithSubdivision('movie', slice);
-      for (const id of movieIds) {
-        discoveredMap.set(`movie-${id}`, { type: 'movie', id });
+      for (const item of await this.discoverSliceWithSubdivision('movie', slice)) {
+        const key = `movie-${item.id}`;
+        const existing = discoveredMap.get(key);
+        // Keep the highest popularity seen for the same title (a title can
+        // appear in more than one overlapping slice).
+        if (!existing || item.popularity > existing.popularity) {
+          discoveredMap.set(key, { type: 'movie', id: item.id, popularity: item.popularity });
+        }
       }
 
-      const tvIds = await this.discoverSliceWithSubdivision('tv', slice);
-      for (const id of tvIds) {
-        discoveredMap.set(`tv-${id}`, { type: 'tv', id });
+      for (const item of await this.discoverSliceWithSubdivision('tv', slice)) {
+        const key = `tv-${item.id}`;
+        const existing = discoveredMap.get(key);
+        if (!existing || item.popularity > existing.popularity) {
+          discoveredMap.set(key, { type: 'tv', id: item.id, popularity: item.popularity });
+        }
       }
     }
 
@@ -64,19 +76,25 @@ export class DiscoverService {
   private async discoverSliceWithSubdivision(
     type: MediaType,
     slice: DateSlice
-  ): Promise<number[]> {
+  ): Promise<Array<{ id: number; popularity: number }>> {
+    const byId = new Map<number, number>();
+    const collect = (results: Array<{ id: number; popularity?: number }> | undefined): void => {
+      for (const r of results ?? []) {
+        const popularity = typeof r.popularity === 'number' && Number.isFinite(r.popularity) ? r.popularity : 0;
+        byId.set(r.id, Math.max(byId.get(r.id) ?? 0, popularity));
+      }
+    };
+
     const firstPage = await this.fetchDiscoverPage(type, slice, 1);
-    const ids: number[] = (firstPage.results || []).map((r) => r.id);
+    collect(firstPage.results);
 
     const pagesToFetch = Math.min(firstPage.total_pages, CONFIG.maxPagesPerSlice);
     for (let page = 2; page <= pagesToFetch; page++) {
       const nextPage = await this.fetchDiscoverPage(type, slice, page);
-      for (const r of nextPage.results || []) {
-        ids.push(r.id);
-      }
+      collect(nextPage.results);
     }
 
-    return Array.from(new Set(ids));
+    return Array.from(byId, ([id, popularity]) => ({ id, popularity }));
   }
 
   private async fetchDiscoverPage(

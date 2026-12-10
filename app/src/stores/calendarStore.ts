@@ -20,6 +20,7 @@ export const useCalendarStore = defineStore('calendar', () => {
 
   const items = ref<CalendarItem[]>([]);
   const loading = ref<boolean>(false);
+  const statsAvailable = ref<boolean>(true);
 
   // Month grid of days
   const gridCells = computed<CalendarDayCell[]>(() => {
@@ -85,17 +86,27 @@ export const useCalendarStore = defineStore('calendar', () => {
       const m1Key = `${gFirst.gy}-${String(gFirst.gm).padStart(2, '0')}`;
       const m2Key = `${gLast.gy}-${String(gLast.gm).padStart(2, '0')}`;
 
-      const [items1, items2] = await Promise.all([
+      const [items1, items2, stats] = await Promise.all([
         dataRepo.getCalendarMonth(m1Key),
-        m1Key !== m2Key ? dataRepo.getCalendarMonth(m2Key) : Promise.resolve([])
+        m1Key !== m2Key ? dataRepo.getCalendarMonth(m2Key) : Promise.resolve([]),
+        dataRepo.getTrailerStats()
       ]);
+
+      statsAvailable.value = stats !== null;
+      const statsEntries = stats?.entries ?? {};
 
       // Deduplicate items by type and id and date
       const map = new Map<string, CalendarItem>();
       for (const item of [...items1, ...items2]) {
         map.set(`${item.type}-${item.id}-${item.date}`, item);
       }
-      items.value = Array.from(map.values());
+
+      // Attach YouTube trailer statistics (a separate data file) to the items
+      // so every filter/grouping below sees them as regular fields.
+      items.value = Array.from(map.values()).map((item) => {
+        const trailer = statsEntries[`${item.type}-${item.id}`];
+        return trailer ? { ...item, trailer } : item;
+      });
 
       // Set default selected day to today if in this month, otherwise 1st day of month
       const todayCell = gridCells.value.find((c) => c.isToday && c.isCurrentMonth);
@@ -150,6 +161,7 @@ export const useCalendarStore = defineStore('calendar', () => {
     monthItemsByDate,
     monthItemsCount,
     loading,
+    statsAvailable,
     loadMonthData,
     nextMonth,
     prevMonth,

@@ -112,6 +112,7 @@ export async function runSync(options?: {
     .map((t): KnownId => ({ type: t.type, id: t.id }));
   console.log(`[sync] Outdated-schema records queued for re-fetch: ${outdated.length} (budget ${schemaBudget}).`);
   fetchQueue.push(...outdated);
+  const refreshedKeys = new Set<string>();
   let processed = 0;
 
   for (const item of fetchQueue) {
@@ -130,6 +131,7 @@ export async function runSync(options?: {
         titlesMap.set(`tv-${item.id}`, detail);
         jsonStore.writeTitleDetail(detail);
       }
+      refreshedKeys.add(`${item.type}-${item.id}`);
     } catch (err: unknown) {
       console.warn(`[sync] Failed to fetch ${item.type}/${item.id}:`, err);
     }
@@ -137,6 +139,26 @@ export async function runSync(options?: {
 
   const allActiveTitles = Array.from(titlesMap.values());
   console.log(`[sync] Total active stored titles: ${allActiveTitles.length}`);
+
+  // Popularity is only used for display/filtering and changes daily. Titles
+  // refreshed above already carry the detail-API value, which is the one the
+  // title page shows; for the rest, Discover is the only daily source, so use
+  // it and persist the change to keep the calendar and the title page in sync.
+  const popularityByKey = new Map<string, number>();
+  for (const discovered of discoveredInWindow) {
+    popularityByKey.set(`${discovered.type}-${discovered.id}`, discovered.popularity);
+  }
+  let popularityUpdates = 0;
+  for (const title of allActiveTitles) {
+    const key = `${title.type}-${title.id}`;
+    if (refreshedKeys.has(key)) continue;
+    const popularity = popularityByKey.get(key);
+    if (popularity === undefined || title.popularity === popularity) continue;
+    title.popularity = popularity;
+    popularityUpdates++;
+    jsonStore.writeTitleDetail(title);
+  }
+  console.log(`[sync] Popularity stored for ${popularityUpdates} non-refreshed title(s).`);
 
   // Generate calendar items
   console.log(`[sync] Generating calendar entries...`);

@@ -13,6 +13,8 @@ describe('Normalizer', () => {
       status: 'Released',
       vote_average: 8.35,
       vote_count: 35000,
+      popularity: 123.456,
+      original_language: 'en',
       poster_path: '/edv5CZvWj09upOsy2Y6IwDhK8bt.jpg',
       backdrop_path: '/s3TBrRGB1iav7gFOCNx3H31MoES.jpg',
       genres: [{ id: 28, name: 'Action' }, { id: 878, name: 'Science Fiction' }],
@@ -82,7 +84,33 @@ describe('Normalizer', () => {
     expect(normalized.regionGaps['US'].gapDays).toBe(47);
     expect(normalized.videos.length).toBe(1);
     expect(normalized.videos[0].key).toBe('YoHD9XEInc0');
+    expect(normalized.popularity).toBe(123.456);
+    expect(normalized.primaryTrailer?.key).toBe('YoHD9XEInc0');
+    expect(Normalizer.hasTrailer(normalized)).toBe(true);
     expect(normalized.watchProviders['US'].flatrate[0].name).toBe('Netflix');
+
+    const calendarItems = Normalizer.toCalendarItems(normalized);
+    expect(calendarItems.length).toBeGreaterThan(0);
+    expect(calendarItems.every((item) => item.popularity === 123.456)).toBe(true);
+  });
+
+  it('does not treat clips or featurettes as a trailer', () => {
+    const normalized = Normalizer.normalizeMovie({
+      id: 303,
+      title: 'No Trailer Movie',
+      original_title: 'No Trailer Movie',
+      videos: {
+        results: [
+          { key: 'clip1', site: 'YouTube', type: 'Clip', name: 'Exclusive Clip', official: false },
+          { key: 'featurette1', site: 'YouTube', type: 'Featurette', name: 'Behind the Scenes', official: false }
+        ]
+      }
+    });
+
+    expect(normalized.videos).toHaveLength(2);
+    expect(normalized.primaryTrailer).toBeNull();
+    expect(Normalizer.hasTrailer(normalized)).toBe(false);
+    expect(normalized.popularity).toBe(0);
   });
 
   it('correctly maps TV details and episodes', () => {
