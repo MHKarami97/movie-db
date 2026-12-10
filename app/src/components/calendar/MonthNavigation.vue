@@ -8,12 +8,24 @@ import { MediaType } from '../../types/index.js';
 import CalendarFilterDrawer from './CalendarFilterDrawer.vue';
 import { PersianUtils } from '../../services/PersianUtils.js';
 import SvgIcon from '../common/SvgIcon.vue';
+import SearchableDropdown from '../common/SearchableDropdown.vue';
 
 const calendarStore = useCalendarStore();
 const settingsStore = useSettingsStore();
 
 const filterStore = useCalendarFilterStore();
 const showFilters = ref(false);
+
+const regionOptions = SUPPORTED_REGIONS.map((r) => ({
+  value: r.code,
+  label: r.label,
+  hint: r.code,
+  keywords: r.code
+}));
+
+function onRegionChange(value: string | number | null): void {
+  if (typeof value === 'string') settingsStore.setRegion(value);
+}
 
 const mediaTabs: ReadonlyArray<{ key: 'all' | MediaType; label: string; shortLabel: string }> = [
   { key: 'all', label: 'همه', shortLabel: 'همه' },
@@ -111,29 +123,16 @@ const mediaTabs: ReadonlyArray<{ key: 'all' | MediaType; label: string; shortLab
         </button>
 
         <!-- Region Selector -->
-        <div class="relative inline-flex shrink-0 items-center">
-          <!-- Compact label on phones; full label + code from small screens up. -->
-          <select
-            v-model="settingsStore.selectedRegion"
-            @change="settingsStore.setRegion(settingsStore.selectedRegion)"
-            class="cursor-pointer appearance-none rounded-xl border border-slate-800 bg-slate-950 py-2 pl-7 pr-2 text-[11px] font-medium text-slate-200 focus:border-amber-500 focus:outline-none sm:hidden"
-            aria-label="انتخاب منطقه اکران"
-          >
-            <option v-for="r in SUPPORTED_REGIONS" :key="r.code" :value="r.code">
-              {{ r.label }}
-            </option>
-          </select>
-          <select
-            v-model="settingsStore.selectedRegion"
-            @change="settingsStore.setRegion(settingsStore.selectedRegion)"
-            class="hidden cursor-pointer appearance-none rounded-xl border border-slate-800 bg-slate-950 py-2 pl-8 pr-3.5 text-xs font-medium text-slate-200 focus:border-amber-500 focus:outline-none sm:block"
-            aria-label="انتخاب منطقه اکران"
-          >
-            <option v-for="r in SUPPORTED_REGIONS" :key="r.code" :value="r.code">
-              {{ r.label }} ({{ r.code }})
-            </option>
-          </select>
-        </div>
+        <SearchableDropdown
+          :model-value="settingsStore.selectedRegion"
+          :options="regionOptions"
+          :full-width="false"
+          compact
+          placeholder="منطقه"
+          search-placeholder="جستجوی منطقه..."
+          aria-label="انتخاب منطقه اکران"
+          @update:model-value="onRegionChange"
+        />
       </div>
     </div>
 

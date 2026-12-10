@@ -12,6 +12,7 @@ import PosterImage from '../components/common/PosterImage.vue';
 import { useInfiniteScroll } from '../composables/useInfiniteScroll.js';
 import { SORT_OPTIONS } from '../services/TitleSorter.js';
 import FilterDrawer from '../components/filter/FilterDrawer.vue';
+import SearchableDropdown from '../components/common/SearchableDropdown.vue';
 
 const route = useRoute();
 const router = useRouter();
@@ -22,6 +23,8 @@ const workerClient = new WorkerClient();
 
 const searchQuery = ref<string>((route.query.q as string) || '');
 const showFilters = ref(false);
+
+const sortOptions = SORT_OPTIONS.map((o) => ({ value: o.key, label: o.label }));
 
 const { visibleCount, reset: resetVisible } = useInfiniteScroll(() => filterStore.sortedTitles.length);
 const visibleTitles = computed(() => filterStore.sortedTitles.slice(0, visibleCount.value));
@@ -190,13 +193,14 @@ function getPoster(path: string | null | undefined): string {
 
         <div class="flex items-center gap-3">
           <label for="sort-select" class="sr-only">مرتب‌سازی</label>
-          <select
-            id="sort-select"
+          <SearchableDropdown
             v-model="filterStore.sortKey"
-            class="bg-slate-900 border border-slate-800 rounded-xl px-3 py-2 text-xs text-slate-200 focus:outline-none focus:border-amber-500"
-          >
-            <option v-for="o in SORT_OPTIONS" :key="o.key" :value="o.key">{{ o.label }}</option>
-          </select>
+            :options="sortOptions"
+            :full-width="false"
+            compact
+            search-placeholder="جستجوی ترتیب..."
+            aria-label="مرتب‌سازی"
+          />
         <button
           v-if="filterStore.selectedGenres.length > 0 || filterStore.minRating > 0 || filterStore.inCinemaNotOnline || filterStore.minImdbRating > 0 || filterStore.minRtScore > 0 || filterStore.minMetascore > 0"
           type="button"

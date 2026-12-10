@@ -3,6 +3,7 @@ import { ref } from 'vue';
 import { useFilterStore } from '../../stores/filterStore.js';
 import { PersianUtils } from '../../services/PersianUtils.js';
 import SvgIcon from '../common/SvgIcon.vue';
+import SearchableDropdown from '../common/SearchableDropdown.vue';
 
 defineProps<{
   open: boolean;
@@ -14,27 +15,18 @@ defineEmits<{
 
 const filterStore = useFilterStore();
 
+type DropdownOption = {
+  value: string | number | null;
+  label: string;
+  hint?: string;
+  keywords?: string;
+  isDefault?: boolean;
+};
+
 const imdbSteps = [0, 5, 6, 6.5, 7, 7.5, 8, 8.5, 9];
 const criticScoreSteps = [0, 50, 60, 70, 75, 80, 85, 90];
 
 const activeTab = ref<'general' | 'trailer'>('general');
-
-const selectClass =
-  'w-full appearance-none rounded-xl border px-3 py-2.5 text-xs font-medium focus:outline-none focus:border-amber-500';
-const selectIdle = 'border-slate-800 bg-slate-950 text-slate-200';
-const selectActive = 'border-amber-500/50 bg-amber-500/10 text-amber-200 font-bold';
-
-/** Selected values get a warm outline so it is obvious a filter is on. */
-function selectClassFor(value: unknown): string {
-  const isActive = value !== '' && value !== null && value !== undefined && value !== 0;
-  return `${selectClass} ${isActive ? selectActive : selectIdle}`;
-}
-
-const chipBase =
-  'inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-medium transition';
-const chipOff = 'border-slate-800 bg-slate-950 text-slate-400 hover:border-slate-700 hover:text-slate-200';
-const chipOn =
-  'border-amber-400 bg-amber-400/15 text-amber-200 font-bold shadow-[inset_0_0_0_1px_rgba(251,191,36,0.35)]';
 
 function imdbLabel(value: number): string {
   return value === 0 ? 'بدون محدودیت' : `${PersianUtils.toPersianDigits(value)} از ۱۰ یا بیشتر`;
@@ -43,6 +35,29 @@ function imdbLabel(value: number): string {
 function percentLabel(value: number): string {
   return value === 0 ? 'بدون محدودیت' : `${PersianUtils.toPersianDigits(value)}٪ یا بیشتر`;
 }
+
+const imdbOptions: DropdownOption[] = imdbSteps.map((v) => ({
+  value: v,
+  label: imdbLabel(v),
+  keywords: v === 0 ? 'همه هر امتیاز' : `imdb ${v}`
+}));
+
+const criticOptions: DropdownOption[] = criticScoreSteps.map((v) => ({
+  value: v,
+  label: percentLabel(v),
+  keywords: v === 0 ? 'همه هر امتیاز' : `${v} درصد`
+}));
+
+const providerOptions: DropdownOption[] = [
+  { value: null, label: 'همه پلتفرم‌ها', keywords: 'همه هر', isDefault: true },
+  ...filterStore.dictionaries.providers.map((p) => ({ value: p.id, label: p.name }))
+];
+
+const chipBase =
+  'inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-medium transition';
+const chipOff = 'border-slate-800 bg-slate-950 text-slate-400 hover:border-slate-700 hover:text-slate-200';
+const chipOn =
+  'border-amber-400 bg-amber-400/15 text-amber-200 font-bold shadow-[inset_0_0_0_1px_rgba(251,191,36,0.35)]';
 
 function toggleGenre(genreId: number) {
   const idx = filterStore.selectedGenres.indexOf(genreId);
@@ -201,13 +216,14 @@ function toggleGenre(genreId: number) {
                 <label class="block text-[11px] font-semibold text-slate-400" for="search-filter-imdb">
                   حداقل امتیاز IMDb
                 </label>
-                <select
-                  id="search-filter-imdb"
-                  v-model.number="filterStore.minImdbRating"
-                  :class="selectClassFor(filterStore.minImdbRating)"
-                >
-                  <option v-for="v in imdbSteps" :key="v" :value="v">{{ imdbLabel(v) }}</option>
-                </select>
+                <SearchableDropdown
+                  id="search-filter-imdb" :active="open"
+                  v-model="filterStore.minImdbRating"
+                  :options="imdbOptions"
+                  placeholder="همه امتیازها"
+                  search-placeholder="جستجوی امتیاز..."
+                  aria-label="حداقل امتیاز IMDb"
+                />
               </div>
 
               <div class="grid grid-cols-2 gap-2">
@@ -215,25 +231,27 @@ function toggleGenre(genreId: number) {
                   <label class="block text-[11px] font-semibold text-slate-400" for="search-filter-rt">
                     Rotten Tomatoes
                   </label>
-                  <select
-                    id="search-filter-rt"
-                    v-model.number="filterStore.minRtScore"
-                    :class="selectClassFor(filterStore.minRtScore)"
-                  >
-                    <option v-for="v in criticScoreSteps" :key="v" :value="v">{{ percentLabel(v) }}</option>
-                  </select>
+                  <SearchableDropdown
+                    id="search-filter-rt" :active="open"
+                    v-model="filterStore.minRtScore"
+                    :options="criticOptions"
+                    placeholder="همه درصدها"
+                    search-placeholder="جستجوی درصد..."
+                    aria-label="حداقل امتیاز Rotten Tomatoes"
+                  />
                 </div>
                 <div class="space-y-1">
                   <label class="block text-[11px] font-semibold text-slate-400" for="search-filter-metascore">
                     Metacritic
                   </label>
-                  <select
-                    id="search-filter-metascore"
-                    v-model.number="filterStore.minMetascore"
-                    :class="selectClassFor(filterStore.minMetascore)"
-                  >
-                    <option v-for="v in criticScoreSteps" :key="v" :value="v">{{ percentLabel(v) }}</option>
-                  </select>
+                  <SearchableDropdown
+                    id="search-filter-metascore" :active="open"
+                    v-model="filterStore.minMetascore"
+                    :options="criticOptions"
+                    placeholder="همه درصدها"
+                    search-placeholder="جستجوی درصد..."
+                    aria-label="حداقل امتیاز Metacritic"
+                  />
                 </div>
               </div>
 
@@ -245,16 +263,15 @@ function toggleGenre(genreId: number) {
             <!-- Streaming Providers Select -->
             <div class="space-y-2">
               <label class="block text-xs font-bold text-slate-400" for="search-filter-provider">پلتفرم استریم</label>
-              <select
-                id="search-filter-provider"
+              <SearchableDropdown
+                id="search-filter-provider" :active="open"
                 v-model="filterStore.selectedProvider"
-                :class="selectClassFor(filterStore.selectedProvider)"
-              >
-                <option :value="null">همه پلتفرم‌ها</option>
-                <option v-for="p in filterStore.dictionaries.providers" :key="p.id" :value="p.id">
-                  {{ p.name }}
-                </option>
-              </select>
+                :options="providerOptions"
+                placeholder="همه پلتفرم‌ها"
+                search-placeholder="جستجوی پلتفرم..."
+                empty-text="پلتفرمی با این نام پیدا نشد"
+                aria-label="پلتفرم استریم"
+              />
             </div>
 
             <!-- Genres are intentionally the last block: the list is long. -->

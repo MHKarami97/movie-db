@@ -5,6 +5,7 @@ import { useCalendarStore } from '../../stores/calendarStore.js';
 import { useFilterStore } from '../../stores/filterStore.js';
 import { PersianUtils } from '../../services/PersianUtils.js';
 import SvgIcon from '../common/SvgIcon.vue';
+import SearchableDropdown from '../common/SearchableDropdown.vue';
 
 const props = defineProps<{ open: boolean }>();
 const emit = defineEmits<{ (e: 'close'): void }>();
@@ -88,16 +89,44 @@ const dislikeSteps = [
 ];
 const trailerRatingSteps = [0, 2, 3, 3.5, 4, 4.5];
 
-const selectClass =
-  'w-full appearance-none rounded-xl border px-3 py-2.5 text-xs font-medium focus:outline-none focus:border-amber-500';
-const selectIdle = 'border-slate-800 bg-slate-950 text-slate-200';
-const selectActive = 'border-amber-500/50 bg-amber-500/10 text-amber-200 font-bold';
+type DropdownOption = {
+  value: string | number | null;
+  label: string;
+  hint?: string;
+  keywords?: string;
+  isDefault?: boolean;
+};
 
-/** Selected values get a warm outline so it is obvious a filter is on. */
-function selectClassFor(value: unknown): string {
-  const isActive = value !== '' && value !== null && value !== undefined && value !== 0;
-  return `${selectClass} ${isActive ? selectActive : selectIdle}`;
-}
+const languageOptions = computed<DropdownOption[]>(() => [
+  { value: '', label: 'همه زبان‌ها', keywords: 'همه هر', isDefault: true },
+  ...catalogStore.dictionaries.languages.map((l) => ({
+    value: l.code,
+    label: l.name,
+    hint: l.name !== l.code ? l.code.toUpperCase() : undefined,
+    keywords: l.code
+  }))
+]);
+
+const countryOptions = computed<DropdownOption[]>(() => [
+  { value: '', label: 'همه کشورها', keywords: 'همه هر', isDefault: true },
+  ...catalogStore.dictionaries.countries.map((c) => ({
+    value: c.code,
+    label: c.name,
+    hint: c.code,
+    keywords: c.code
+  }))
+]);
+
+const providerOptions = computed<DropdownOption[]>(() => [
+  { value: null, label: 'همه پلتفرم‌ها', keywords: 'همه هر', isDefault: true },
+  ...catalogStore.dictionaries.providers.map((p) => ({ value: p.id, label: p.name }))
+]);
+
+const releaseTypeOptions: DropdownOption[] = [
+  { value: '', label: 'همه انواع', keywords: 'همه هر', isDefault: true },
+  ...releaseTypes.map((t) => ({ value: t.key, label: t.label }))
+];
+
 const chipBase =
   'inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-medium transition';
 const chipOff = 'border-slate-800 bg-slate-950 text-slate-400 hover:border-slate-700 hover:text-slate-200';
@@ -140,6 +169,34 @@ function imdbLabel(value: number): string {
 function percentLabel(value: number): string {
   return value === 0 ? 'بدون محدودیت' : `${PersianUtils.toPersianDigits(value)}٪ یا بیشتر`;
 }
+
+/** Build searchable options for the numeric "at least / at most" steps. */
+function numberOptions(
+  steps: number[],
+  label: (value: number) => string,
+  keywords: (value: number) => string
+): DropdownOption[] {
+  return steps.map((v) => ({
+    value: v,
+    label: label(v),
+    keywords: v === 0 ? 'همه هر بدون محدودیت' : keywords(v)
+  }));
+}
+
+const voteOptions = numberOptions(voteSteps, atLeastLabel, (v) => PersianUtils.toPersianDigits(v));
+const popularityOptions = numberOptions(popularitySteps, atLeastLabel, (v) =>
+  PersianUtils.toPersianDigits(v)
+);
+const imdbOptions = numberOptions(imdbSteps, imdbLabel, (v) => `imdb ${PersianUtils.toPersianDigits(v)}`);
+const criticOptions = numberOptions(criticScoreSteps, percentLabel, (v) =>
+  `${PersianUtils.toPersianDigits(v)} درصد`
+);
+const viewOptions = numberOptions(viewSteps, atLeastLabel, (v) => PersianUtils.toPersianDigits(v));
+const likeOptions = numberOptions(likeSteps, atLeastLabel, (v) => PersianUtils.toPersianDigits(v));
+const dislikeOptions = numberOptions(dislikeSteps, atMostLabel, (v) => PersianUtils.toPersianDigits(v));
+const trailerRatingOptions = numberOptions(trailerRatingSteps, atLeastLabel, (v) =>
+  `${PersianUtils.toPersianDigits(v)} امتیاز`
+);
 
 function handleKeydown(e: KeyboardEvent): void {
   if (e.key === 'Escape' && props.open) emit('close');
@@ -253,56 +310,53 @@ onUnmounted(() => {
           <template v-if="activeTab === 'general'">
             <div class="space-y-2">
               <label class="block text-xs font-bold text-slate-400" for="cal-filter-language">زبان</label>
-              <select
-                id="cal-filter-language"
+              <SearchableDropdown
+                id="cal-filter-language" :active="props.open"
                 v-model="filterStore.filters.language"
-                :class="selectClassFor(filterStore.filters.language)"
-              >
-                <option value="">همه زبان‌ها</option>
-                <option v-for="l in catalogStore.dictionaries.languages" :key="l.code" :value="l.code">
-                  {{ l.name }}
-                </option>
-              </select>
+                :options="languageOptions"
+                placeholder="همه زبان‌ها"
+                search-placeholder="جستجوی زبان..."
+                empty-text="زبانی با این نام پیدا نشد"
+                aria-label="زبان"
+              />
             </div>
 
             <div class="space-y-2">
               <label class="block text-xs font-bold text-slate-400" for="cal-filter-country">کشور سازنده</label>
-              <select
-                id="cal-filter-country"
+              <SearchableDropdown
+                id="cal-filter-country" :active="props.open"
                 v-model="filterStore.filters.country"
-                :class="selectClassFor(filterStore.filters.country)"
-              >
-                <option value="">همه کشورها</option>
-                <option v-for="c in catalogStore.dictionaries.countries" :key="c.code" :value="c.code">
-                  {{ c.name }}
-                </option>
-              </select>
+                :options="countryOptions"
+                placeholder="همه کشورها"
+                search-placeholder="جستجوی کشور..."
+                empty-text="کشوری با این نام پیدا نشد"
+                aria-label="کشور سازنده"
+              />
             </div>
 
             <div class="space-y-2">
               <label class="block text-xs font-bold text-slate-400" for="cal-filter-provider">پلتفرم پخش</label>
-              <select
-                id="cal-filter-provider"
+              <SearchableDropdown
+                id="cal-filter-provider" :active="props.open"
                 v-model="filterStore.filters.providerId"
-                :class="selectClassFor(filterStore.filters.providerId)"
-              >
-                <option :value="null">همه پلتفرم‌ها</option>
-                <option v-for="p in catalogStore.dictionaries.providers" :key="p.id" :value="p.id">
-                  {{ p.name }}
-                </option>
-              </select>
+                :options="providerOptions"
+                placeholder="همه پلتفرم‌ها"
+                search-placeholder="جستجوی پلتفرم..."
+                empty-text="پلتفرمی با این نام پیدا نشد"
+                aria-label="پلتفرم پخش"
+              />
             </div>
 
             <div class="space-y-2">
               <label class="block text-xs font-bold text-slate-400" for="cal-filter-release">نوع انتشار</label>
-              <select
-                id="cal-filter-release"
+              <SearchableDropdown
+                id="cal-filter-release" :active="props.open"
                 v-model="filterStore.filters.releaseType"
-                :class="selectClassFor(filterStore.filters.releaseType)"
-              >
-                <option value="">همه انواع</option>
-                <option v-for="t in releaseTypes" :key="t.key" :value="t.key">{{ t.label }}</option>
-              </select>
+                :options="releaseTypeOptions"
+                placeholder="همه انواع"
+                search-placeholder="جستجوی نوع انتشار..."
+                aria-label="نوع انتشار"
+              />
             </div>
 
             <div class="space-y-2">
@@ -323,26 +377,26 @@ onUnmounted(() => {
 
             <div class="space-y-2">
               <label class="block text-xs font-bold text-slate-400" for="cal-filter-votes">حداقل تعداد رأی</label>
-              <select
-                id="cal-filter-votes"
-                v-model.number="filterStore.filters.minVotes"
-                :class="selectClassFor(filterStore.filters.minVotes)"
-              >
-                <option v-for="v in voteSteps" :key="v" :value="v">
-                  {{ v === 0 ? 'بدون محدودیت' : PersianUtils.toPersianDigits(v) + '+' }}
-                </option>
-              </select>
+              <SearchableDropdown
+                id="cal-filter-votes" :active="props.open"
+                v-model="filterStore.filters.minVotes"
+                :options="voteOptions"
+                placeholder="بدون محدودیت"
+                search-placeholder="جستجوی تعداد رأی..."
+                aria-label="حداقل تعداد رأی"
+              />
             </div>
 
             <div class="space-y-2">
               <label class="block text-xs font-bold text-slate-400" for="cal-filter-popularity">حداقل محبوبیت</label>
-              <select
-                id="cal-filter-popularity"
-                v-model.number="filterStore.filters.minPopularity"
-                :class="selectClassFor(filterStore.filters.minPopularity)"
-              >
-                <option v-for="p in popularitySteps" :key="p" :value="p">{{ atLeastLabel(p) }}</option>
-              </select>
+              <SearchableDropdown
+                id="cal-filter-popularity" :active="props.open"
+                v-model="filterStore.filters.minPopularity"
+                :options="popularityOptions"
+                placeholder="بدون محدودیت"
+                search-placeholder="جستجوی محبوبیت..."
+                aria-label="حداقل محبوبیت"
+              />
             </div>
 
             <div class="space-y-3 rounded-xl border border-slate-800 bg-slate-950/40 p-3">
@@ -356,13 +410,14 @@ onUnmounted(() => {
 
               <div class="space-y-1">
                 <label class="block text-[11px] font-semibold text-slate-400" for="cal-filter-imdb">حداقل امتیاز IMDb</label>
-                <select
-                  id="cal-filter-imdb"
-                  v-model.number="filterStore.filters.minImdbRating"
-                  :class="selectClassFor(filterStore.filters.minImdbRating)"
-                >
-                  <option v-for="v in imdbSteps" :key="v" :value="v">{{ imdbLabel(v) }}</option>
-                </select>
+                <SearchableDropdown
+                  id="cal-filter-imdb" :active="props.open"
+                  v-model="filterStore.filters.minImdbRating"
+                  :options="imdbOptions"
+                  placeholder="بدون محدودیت"
+                  search-placeholder="جستجوی امتیاز IMDb..."
+                  aria-label="حداقل امتیاز IMDb"
+                />
               </div>
 
               <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
@@ -370,26 +425,28 @@ onUnmounted(() => {
                   <label class="block text-[11px] font-semibold text-slate-400" for="cal-filter-rt">
                     حداقل Rotten Tomatoes
                   </label>
-                  <select
-                    id="cal-filter-rt"
-                    v-model.number="filterStore.filters.minRtScore"
-                    :class="selectClassFor(filterStore.filters.minRtScore)"
-                  >
-                    <option v-for="v in criticScoreSteps" :key="v" :value="v">{{ percentLabel(v) }}</option>
-                  </select>
+                  <SearchableDropdown
+                    id="cal-filter-rt" :active="props.open"
+                    v-model="filterStore.filters.minRtScore"
+                    :options="criticOptions"
+                    placeholder="بدون محدودیت"
+                    search-placeholder="جستجوی درصد..."
+                    aria-label="حداقل امتیاز Rotten Tomatoes"
+                  />
                 </div>
 
                 <div class="space-y-1">
                   <label class="block text-[11px] font-semibold text-slate-400" for="cal-filter-metascore">
                     حداقل Metacritic
                   </label>
-                  <select
-                    id="cal-filter-metascore"
-                    v-model.number="filterStore.filters.minMetascore"
-                    :class="selectClassFor(filterStore.filters.minMetascore)"
-                  >
-                    <option v-for="v in criticScoreSteps" :key="v" :value="v">{{ percentLabel(v) }}</option>
-                  </select>
+                  <SearchableDropdown
+                    id="cal-filter-metascore" :active="props.open"
+                    v-model="filterStore.filters.minMetascore"
+                    :options="criticOptions"
+                    placeholder="بدون محدودیت"
+                    search-placeholder="جستجوی درصد..."
+                    aria-label="حداقل امتیاز Metacritic"
+                  />
                 </div>
               </div>
 
@@ -490,46 +547,50 @@ onUnmounted(() => {
             <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
               <div class="space-y-1">
                 <label class="block text-[11px] font-semibold text-slate-400" for="cal-filter-trailer-views">حداقل بازدید</label>
-                <select
-                  id="cal-filter-trailer-views"
-                  v-model.number="filterStore.filters.minTrailerViews"
-                  :class="selectClassFor(filterStore.filters.minTrailerViews)"
-                >
-                  <option v-for="v in viewSteps" :key="v" :value="v">{{ atLeastLabel(v) }}</option>
-                </select>
+                <SearchableDropdown
+                  id="cal-filter-trailer-views" :active="props.open"
+                  v-model="filterStore.filters.minTrailerViews"
+                  :options="viewOptions"
+                  placeholder="بدون محدودیت"
+                  search-placeholder="جستجوی بازدید..."
+                  aria-label="حداقل بازدید تریلر"
+                />
               </div>
 
               <div class="space-y-1">
                 <label class="block text-[11px] font-semibold text-slate-400" for="cal-filter-trailer-likes">حداقل لایک</label>
-                <select
-                  id="cal-filter-trailer-likes"
-                  v-model.number="filterStore.filters.minTrailerLikes"
-                  :class="selectClassFor(filterStore.filters.minTrailerLikes)"
-                >
-                  <option v-for="v in likeSteps" :key="v" :value="v">{{ atLeastLabel(v) }}</option>
-                </select>
+                <SearchableDropdown
+                  id="cal-filter-trailer-likes" :active="props.open"
+                  v-model="filterStore.filters.minTrailerLikes"
+                  :options="likeOptions"
+                  placeholder="بدون محدودیت"
+                  search-placeholder="جستجوی تعداد لایک..."
+                  aria-label="حداقل لایک تریلر"
+                />
               </div>
 
               <div class="space-y-1">
                 <label class="block text-[11px] font-semibold text-slate-400" for="cal-filter-trailer-dislikes">حداکثر دیسلایک</label>
-                <select
-                  id="cal-filter-trailer-dislikes"
-                  v-model.number="filterStore.filters.maxTrailerDislikes"
-                  :class="selectClassFor(filterStore.filters.maxTrailerDislikes)"
-                >
-                  <option v-for="v in dislikeSteps" :key="v" :value="v">{{ atMostLabel(v) }}</option>
-                </select>
+                <SearchableDropdown
+                  id="cal-filter-trailer-dislikes" :active="props.open"
+                  v-model="filterStore.filters.maxTrailerDislikes"
+                  :options="dislikeOptions"
+                  placeholder="بدون محدودیت"
+                  search-placeholder="جستجوی تعداد دیسلایک..."
+                  aria-label="حداکثر دیسلایک تریلر"
+                />
               </div>
 
               <div class="space-y-1">
                 <label class="block text-[11px] font-semibold text-slate-400" for="cal-filter-trailer-rating">حداقل امتیاز تریلر</label>
-                <select
-                  id="cal-filter-trailer-rating"
-                  v-model.number="filterStore.filters.minTrailerRating"
-                  :class="selectClassFor(filterStore.filters.minTrailerRating)"
-                >
-                  <option v-for="v in trailerRatingSteps" :key="v" :value="v">{{ atLeastLabel(v) }}</option>
-                </select>
+                <SearchableDropdown
+                  id="cal-filter-trailer-rating" :active="props.open"
+                  v-model="filterStore.filters.minTrailerRating"
+                  :options="trailerRatingOptions"
+                  placeholder="بدون محدودیت"
+                  search-placeholder="جستجوی امتیاز..."
+                  aria-label="حداقل امتیاز تریلر"
+                />
               </div>
             </div>
           </template>
