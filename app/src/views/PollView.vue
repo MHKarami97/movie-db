@@ -277,7 +277,7 @@ function hasContent(draft: PollEntry): boolean {
     </div>
 
     <div class="rounded-2xl border border-amber-500/25 bg-amber-500/5 p-4 text-xs leading-relaxed text-amber-200/90">
-      این صفحه فعلا خصوصی است: دیدم، امتیاز و نظر شما فقط روی همین دستگاه ذخیره می‌شود
+      این صفحه خصوصی است: دیدم، امتیاز و نظر شما فقط روی همین دستگاه ذخیره می‌شود
       و به هیچ سروری ارسال نمی‌شود. برای انتقال به دستگاه دیگر از «تنظیمات ← داده‌ها و پشتیبان» خروجی JSON بگیرید.
     </div>
 

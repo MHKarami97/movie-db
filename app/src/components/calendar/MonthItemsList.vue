@@ -139,13 +139,6 @@ function weekdayName(cell: CalendarDayCell): string {
                   >
                     {{ item.type === 'movie' ? 'فیلم' : 'سریال' }}
                   </span>
-                  <span
-                    v-if="item.hasTrailer"
-                    class="inline-flex items-center gap-0.5 rounded bg-rose-500/10 px-1.5 py-0.5 text-[9px] font-semibold text-rose-300"
-                  >
-                    <SvgIcon name="play" size="9" />
-                    تریلر
-                  </span>
                 </div>
 
                 <h4
