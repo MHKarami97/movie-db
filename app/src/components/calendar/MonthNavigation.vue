@@ -133,9 +133,6 @@ const mediaTabs: ReadonlyArray<{ key: 'all' | MediaType; label: string; shortLab
               {{ r.label }} ({{ r.code }})
             </option>
           </select>
-          <span class="pointer-events-none absolute left-2 text-slate-500 sm:left-2.5">
-            <SvgIcon name="chevron-down" size="14" />
-          </span>
         </div>
       </div>
     </div>

@@ -7,6 +7,25 @@ import { CalendarItem } from '../types/index.js';
 import { BayesianRatingScorer, IRatingScorer } from '../services/RatingScorer.js';
 import { useCalendarFilterStore } from './calendarFilterStore.js';
 
+/**
+ * Calendar data contains one record per regional release date (US, GB, CN, AE),
+ * so the same title can land on two nearby days of one month. Collapse those
+ * records to a single entry per type/id in each month, keeping the earliest
+ * date in that month. The month key function decides the month boundaries.
+ */
+export function dedupeCalendarItemsByMonth(
+  items: CalendarItem[],
+  monthKeyOf: (iso: string) => string
+): CalendarItem[] {
+  const map = new Map<string, CalendarItem>();
+  for (const item of items) {
+    const key = `${item.type}-${item.id}-${monthKeyOf(item.date)}`;
+    const existing = map.get(key);
+    if (!existing || item.date < existing.date) map.set(key, item);
+  }
+  return Array.from(map.values());
+}
+
 export const useCalendarStore = defineStore('calendar', () => {
   const dateService = new JalaliDateService();
   const dataRepo = new DataRepository();
@@ -95,15 +114,20 @@ export const useCalendarStore = defineStore('calendar', () => {
       statsAvailable.value = stats !== null;
       const statsEntries = stats?.entries ?? {};
 
-      // Deduplicate items by type and id and date
-      const map = new Map<string, CalendarItem>();
-      for (const item of [...items1, ...items2]) {
-        map.set(`${item.type}-${item.id}-${item.date}`, item);
-      }
+      // The data file contains one entry per regional release date, so the same
+      // title can land on two nearby days in one month. Show it once per Jalali
+      // month, on its earliest date in that month.
+      const monthKeyOf = (iso: string): string => {
+        const date = new Date(`${iso}T00:00:00`);
+        const jalali = dateService.toJalaali(date);
+        return `${jalali.jy}-${jalali.jm}`;
+      };
+
+      const map = dedupeCalendarItemsByMonth([...items1, ...items2], monthKeyOf);
 
       // Attach YouTube trailer statistics (a separate data file) to the items
       // so every filter/grouping below sees them as regular fields.
-      items.value = Array.from(map.values()).map((item) => {
+      items.value = map.map((item) => {
         const trailer = statsEntries[`${item.type}-${item.id}`];
         return trailer ? { ...item, trailer } : item;
       });
