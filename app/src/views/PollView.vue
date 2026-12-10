@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, onMounted, ref } from 'vue';
+import { computed, onMounted, ref, watch } from 'vue';
 import { CalendarItem, PollEntry } from '../types/index.js';
 import { DataRepository } from '../services/DataRepository.js';
 import { JalaliDateService } from '../services/JalaliDateService.js';
@@ -7,9 +7,20 @@ import { WorkerClient } from '../services/WorkerClient.js';
 import { PersianUtils } from '../services/PersianUtils.js';
 import { usePollStore } from '../stores/pollStore.js';
 import { useSettingsStore } from '../stores/settingsStore.js';
+import { useInfiniteScroll } from '../composables/useInfiniteScroll.js';
 import PosterImage from '../components/common/PosterImage.vue';
 import SvgIcon from '../components/common/SvgIcon.vue';
 import EmptyState from '../components/common/EmptyState.vue';
+
+type PollTab = 'all' | 'reviewed' | 'watched' | 'pending';
+
+interface PollRow {
+  item: CalendarItem;
+  draft: PollEntry;
+}
+
+/** Each scroll page shows this many rows; more are appended as the user scrolls. */
+const PAGE_SIZE = 20;
 
 const dataRepo = new DataRepository();
 const dateService = new JalaliDateService();
@@ -22,6 +33,10 @@ const items = ref<CalendarItem[]>([]);
 const drafts = ref<Record<string, PollEntry>>({});
 const savingKey = ref<string | null>(null);
 const windowLabel = ref('');
+
+const activeTab = ref<PollTab>('all');
+const searchQuery = ref('');
+const listTop = ref<HTMLElement | null>(null);
 
 function itemKey(type: string, id: number): string {
   return `${type}_${id}`;
@@ -101,15 +116,81 @@ async function loadPollItems(): Promise<void> {
   }
 }
 
-const rows = computed(() =>
+const rows = computed<PollRow[]>(() =>
   items.value
     .map((item) => ({ item, draft: drafts.value[itemKey(item.type, item.id)] }))
-    .filter((row): row is { item: CalendarItem; draft: PollEntry } => Boolean(row.draft))
+    .filter((row): row is PollRow => Boolean(row.draft))
 );
+
+function hasOpinion(draft: PollEntry): boolean {
+  return draft.rating !== null || draft.comment.trim() !== '';
+}
+
+const tabCounts = computed(() => {
+  let watched = 0;
+  let reviewed = 0;
+  let pending = 0;
+
+  for (const { draft } of rows.value) {
+    if (draft.watched) watched++;
+    if (hasOpinion(draft)) reviewed++;
+    if (!hasOpinion(draft)) pending++;
+  }
+
+  return { all: rows.value.length, watched, reviewed, pending };
+});
+
+const tabs = computed<ReadonlyArray<{ key: PollTab; label: string; icon: string; count: number }>>(
+  () => [
+    { key: 'all', label: 'همه', icon: 'film', count: tabCounts.value.all },
+    { key: 'reviewed', label: 'نظر داده‌ام', icon: 'star', count: tabCounts.value.reviewed },
+    { key: 'watched', label: 'دیده‌ام', icon: 'eye', count: tabCounts.value.watched },
+    { key: 'pending', label: 'بدون نظر', icon: 'clock', count: tabCounts.value.pending }
+  ]
+);
+
+const filteredRows = computed<PollRow[]>(() => {
+  const query = PersianUtils.normalizePersianText(searchQuery.value);
+
+  return rows.value.filter(({ item, draft }) => {
+    if (query) {
+      const haystack = `${PersianUtils.normalizePersianText(item.title)} ${PersianUtils.normalizePersianText(item.originalTitle)}`;
+      if (!haystack.includes(query)) return false;
+    }
+
+    if (activeTab.value === 'reviewed') return hasOpinion(draft);
+    if (activeTab.value === 'watched') return draft.watched;
+    if (activeTab.value === 'pending') return !hasOpinion(draft);
+    return true;
+  });
+});
+
+const { visibleCount, reset: resetVisible } = useInfiniteScroll(
+  () => filteredRows.value.length,
+  PAGE_SIZE
+);
+const visibleRows = computed(() => filteredRows.value.slice(0, visibleCount.value));
+
+// A new tab, query, or changed filter restarts the list from its first page.
+watch([activeTab, searchQuery], () => {
+  resetVisible();
+});
+
+function selectTab(tab: PollTab): void {
+  if (activeTab.value === tab) return;
+  activeTab.value = tab;
+  listTop.value?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function clearFilters(): void {
+  searchQuery.value = '';
+  activeTab.value = 'all';
+}
 
 const scopeStats = computed(() => {
   let watched = 0;
   let rated = 0;
+  let reviewed = 0;
   let total = 0;
 
   for (const item of items.value) {
@@ -120,11 +201,13 @@ const scopeStats = computed(() => {
       rated++;
       total += draft.rating;
     }
+    if (hasOpinion(draft)) reviewed++;
   }
 
   return {
     watched,
     rated,
+    reviewed,
     average: rated > 0 ? Math.round((total / rated) * 10) / 10 : null
   };
 });
@@ -141,7 +224,7 @@ function formatDate(iso: string): string {
   return dateService.formatJalali(iso);
 }
 
-async function saveDraft(row: { item: CalendarItem; draft: PollEntry }): Promise<void> {
+async function saveDraft(row: PollRow): Promise<void> {
   const key = itemKey(row.item.type, row.item.id);
   savingKey.value = key;
   try {
@@ -152,22 +235,22 @@ async function saveDraft(row: { item: CalendarItem; draft: PollEntry }): Promise
   }
 }
 
-async function toggleWatched(row: { item: CalendarItem; draft: PollEntry }): Promise<void> {
+async function toggleWatched(row: PollRow): Promise<void> {
   row.draft.watched = !row.draft.watched;
   await saveDraft(row);
 }
 
-async function setRating(row: { item: CalendarItem; draft: PollEntry }, rating: number): Promise<void> {
+async function setRating(row: PollRow, rating: number): Promise<void> {
   row.draft.rating = row.draft.rating === rating ? null : rating;
   if (row.draft.rating !== null) row.draft.watched = true;
   await saveDraft(row);
 }
 
-async function saveComment(row: { item: CalendarItem; draft: PollEntry }): Promise<void> {
+async function saveComment(row: PollRow): Promise<void> {
   await saveDraft(row);
 }
 
-async function clearEntry(row: { item: CalendarItem; draft: PollEntry }): Promise<void> {
+async function clearEntry(row: PollRow): Promise<void> {
   const key = itemKey(row.item.type, row.item.id);
   await pollStore.remove(row.item.type, row.item.id);
   drafts.value[key] = defaultDraft(row.item);
@@ -179,7 +262,7 @@ function hasContent(draft: PollEntry): boolean {
 </script>
 
 <template>
-  <div class="space-y-6">
+  <div class="space-y-5">
     <div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
       <div>
         <h2 class="text-xl font-black text-slate-100 flex items-center gap-2">
@@ -198,7 +281,7 @@ function hasContent(draft: PollEntry): boolean {
       و به هیچ سروری ارسال نمی‌شود. برای انتقال به دستگاه دیگر از «تنظیمات ← داده‌ها و پشتیبان» خروجی JSON بگیرید.
     </div>
 
-    <div class="grid grid-cols-3 gap-2 sm:gap-3">
+    <div class="grid grid-cols-2 gap-2 sm:grid-cols-4 sm:gap-3">
       <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-3 text-center">
         <span class="block text-[10px] text-slate-400">دیده‌ام</span>
         <span class="mt-1 block text-lg font-extrabold text-emerald-300">
@@ -206,22 +289,83 @@ function hasContent(draft: PollEntry): boolean {
         </span>
       </div>
       <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-3 text-center">
-        <span class="block text-[10px] text-slate-400">امتیاز داده‌ام</span>
+        <span class="block text-[10px] text-slate-400">نظر داده‌ام</span>
         <span class="mt-1 block text-lg font-extrabold text-amber-300">
+          {{ PersianUtils.toPersianDigits(scopeStats.reviewed) }}
+        </span>
+      </div>
+      <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-3 text-center">
+        <span class="block text-[10px] text-slate-400">امتیاز داده‌ام</span>
+        <span class="mt-1 block text-lg font-extrabold text-cyan-300">
           {{ PersianUtils.toPersianDigits(scopeStats.rated) }}
         </span>
       </div>
       <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-3 text-center">
         <span class="block text-[10px] text-slate-400">میانگین امتیاز من</span>
-        <span class="mt-1 block text-lg font-extrabold text-cyan-300">
+        <span class="mt-1 block text-lg font-extrabold text-violet-300">
           {{ scopeStats.average === null ? '—' : PersianUtils.toPersianDigits(scopeStats.average) }}
         </span>
       </div>
     </div>
 
-    <div class="flex items-center justify-between gap-3">
-      <h3 class="text-sm font-bold text-slate-200">فیلم‌های ۳ ماه گذشته و ماه جاری</h3>
-      <span class="text-[10px] text-slate-500">{{ windowLabel }}</span>
+    <!-- Search + filter tabs -->
+    <div ref="listTop" class="space-y-3">
+      <div class="relative">
+        <span class="absolute right-3.5 top-1/2 -translate-y-1/2 text-slate-500">
+          <SvgIcon name="search" size="18" />
+        </span>
+        <input
+          v-model="searchQuery"
+          type="search"
+          placeholder="جستجوی نام فیلم..."
+          class="w-full rounded-2xl border border-slate-800 bg-slate-900 py-3 pr-11 pl-10 text-sm text-slate-100 placeholder-slate-500 shadow-lg focus:border-amber-500 focus:outline-none"
+          aria-label="جستجوی فیلم در نظرسنجی"
+        />
+        <button
+          v-if="searchQuery"
+          type="button"
+          @click="searchQuery = ''"
+          class="absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-500 transition hover:text-slate-300"
+          aria-label="پاک کردن متن جستجو"
+        >
+          <SvgIcon name="close" size="16" />
+        </button>
+      </div>
+
+      <div
+        role="tablist"
+        aria-label="فیلتر نظرسنجی"
+        class="grid grid-cols-2 gap-1.5 rounded-2xl border border-slate-800 bg-slate-900/60 p-1.5 sm:grid-cols-4"
+      >
+        <button
+          v-for="tab in tabs"
+          :key="tab.key"
+          type="button"
+          role="tab"
+          :aria-selected="activeTab === tab.key"
+          @click="selectTab(tab.key)"
+          class="flex min-w-0 items-center justify-center gap-1.5 rounded-xl px-2 py-2.5 text-[11px] font-bold transition sm:gap-2 sm:px-3 sm:text-xs"
+          :class="
+            activeTab === tab.key
+              ? 'bg-amber-500 text-slate-950 shadow-sm'
+              : 'text-slate-400 hover:bg-slate-800/60 hover:text-slate-200'
+          "
+        >
+          <SvgIcon :name="tab.icon" size="15" />
+          <span class="truncate">{{ tab.label }}</span>
+          <span
+            class="rounded-md px-1.5 py-0.5 text-[10px] tabular-nums"
+            :class="activeTab === tab.key ? 'bg-slate-950/20 text-slate-900' : 'bg-slate-800 text-slate-300'"
+          >
+            {{ PersianUtils.toPersianDigits(tab.count) }}
+          </span>
+        </button>
+      </div>
+
+      <div class="flex items-center justify-between gap-3">
+        <h3 class="text-sm font-bold text-slate-200">فیلم‌های ۳ ماه گذشته و ماه جاری</h3>
+        <span class="text-[10px] text-slate-500">{{ windowLabel }}</span>
+      </div>
     </div>
 
     <div v-if="loading" class="space-y-3">
@@ -235,9 +379,22 @@ function hasContent(draft: PollEntry): boolean {
       description="داده‌های تقویم سه ماه گذشته و ماه جاری هنوز برای این دستگاه بارگذاری نشده است."
     />
 
+    <EmptyState
+      v-else-if="filteredRows.length === 0"
+      icon="search"
+      :title="searchQuery.trim() ? 'نتیجه‌ای برای جستجو پیدا نشد' : 'در این تب فیلمی نیست'"
+      :description="
+        searchQuery.trim()
+          ? 'عبارت دیگری را امتحان کنید یا فیلترها را پاک کنید.'
+          : 'هنوز هیچ فیلمی در این دسته ثبت نشده است.'
+      "
+      action-text="پاک کردن جستجو و فیلترها"
+      @action="clearFilters"
+    />
+
     <div v-else class="space-y-3">
       <article
-        v-for="row in rows"
+        v-for="row in visibleRows"
         :key="row.item.type + '-' + row.item.id"
         class="rounded-2xl border border-slate-800 bg-slate-900/40 p-3.5 transition hover:border-slate-700"
       >
@@ -347,6 +504,19 @@ function hasContent(draft: PollEntry): boolean {
           </div>
         </div>
       </article>
+
+      <div class="flex flex-col items-center gap-2 py-4 text-center">
+        <div
+          v-if="visibleRows.length < filteredRows.length"
+          class="flex h-6 w-6 animate-spin rounded-full border-2 border-slate-700 border-t-amber-400"
+          aria-hidden="true"
+        ></div>
+        <span class="text-[11px] text-slate-500">
+          نمایش {{ PersianUtils.toPersianDigits(visibleRows.length) }} از
+          {{ PersianUtils.toPersianDigits(filteredRows.length) }} فیلم
+          <template v-if="visibleRows.length < filteredRows.length"> — برای دیدن بقیه به پایین اسکرول کنید</template>
+        </span>
+      </div>
     </div>
   </div>
 </template>
