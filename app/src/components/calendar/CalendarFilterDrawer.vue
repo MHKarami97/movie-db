@@ -192,7 +192,7 @@ onUnmounted(() => {
           </div>
 
           <div class="space-y-2">
-            <label class="block text-xs font-bold text-slate-400" for="cal-filter-popularity">حداقل محبوبیت (TMDB)</label>
+            <label class="block text-xs font-bold text-slate-400" for="cal-filter-popularity">حداقل محبوبیت</label>
             <select id="cal-filter-popularity" v-model.number="filterStore.filters.minPopularity" :class="selectClass">
               <option v-for="p in popularitySteps" :key="p" :value="p">{{ atLeastLabel(p) }}</option>
             </select>
@@ -202,7 +202,7 @@ onUnmounted(() => {
             <div class="flex items-center justify-between gap-2">
               <span class="flex items-center gap-1.5 text-xs font-bold text-slate-300">
                 <SvgIcon name="star" size="13" class-name="text-amber-400" />
-                <span>امتیازهای جهانی (OMDb)</span>
+                <span>امتیازهای جهانی</span>
               </span>
               <span class="text-[10px] text-slate-500">اختیاری</span>
             </div>

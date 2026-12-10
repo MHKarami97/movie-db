@@ -191,18 +191,10 @@ function hasContent(draft: PollEntry): boolean {
           فیلم‌هایی را که دیده‌اید علامت بزنید و امتیاز و نظر شخصی خودتان را ثبت کنید.
         </p>
       </div>
-
-      <router-link
-        to="/settings"
-        class="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl border border-slate-800 bg-slate-900/60 px-3.5 py-2 text-xs font-semibold text-slate-300 transition hover:border-slate-700 hover:text-slate-100"
-      >
-        <SvgIcon name="user" size="14" />
-        <span>{{ settingsStore.profile.name || 'تنظیم نام در پروفایل' }}</span>
-      </router-link>
     </div>
 
     <div class="rounded-2xl border border-amber-500/25 bg-amber-500/5 p-4 text-xs leading-relaxed text-amber-200/90">
-      این صفحه فعلاً خصوصی است: «دیدم»، امتیاز و نظر شما فقط روی همین دستگاه ذخیره می‌شود
+      این صفحه فعلا خصوصی است: دیدم، امتیاز و نظر شما فقط روی همین دستگاه ذخیره می‌شود
       و به هیچ سروری ارسال نمی‌شود. برای انتقال به دستگاه دیگر از «تنظیمات ← داده‌ها و پشتیبان» خروجی JSON بگیرید.
     </div>
 
@@ -330,7 +322,7 @@ function hasContent(draft: PollEntry): boolean {
                 v-model="row.draft.comment"
                 rows="2"
                 maxlength="2000"
-                placeholder="نظر شخصی شما (اختیاری، فقط روی همین دستگاه)..."
+                placeholder="نظر شخصی شما (اختیاری)..."
                 class="w-full resize-y rounded-xl border border-slate-800 bg-slate-950/70 px-3 py-2 text-xs leading-relaxed text-slate-200 placeholder-slate-600 focus:border-amber-500 focus:outline-none"
                 @blur="saveComment(row)"
               ></textarea>

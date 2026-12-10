@@ -45,8 +45,8 @@ type SettingsTab = 'general' | 'profile' | 'data' | 'about';
 const activeTab = ref<SettingsTab>('general');
 
 const tabs: ReadonlyArray<{ key: SettingsTab; label: string; icon: string }> = [
-  { key: 'general', label: 'عمومی', icon: 'settings' },
   { key: 'profile', label: 'پروفایل', icon: 'user' },
+  { key: 'general', label: 'عمومی', icon: 'settings' },
   { key: 'data', label: 'داده‌ها و پشتیبان', icon: 'download' },
   { key: 'about', label: 'درباره ما', icon: 'info' }
 ];
