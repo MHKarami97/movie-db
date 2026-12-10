@@ -4,6 +4,7 @@ import { CalendarDayCell } from '../../services/interfaces.js';
 import { JALALI_WEEK_DAYS } from '../../services/JalaliDateService.js';
 import { PersianUtils } from '../../services/PersianUtils.js';
 import { CalendarItem } from '../../types/index.js';
+import SvgIcon from '../common/SvgIcon.vue';
 
 const calendarStore = useCalendarStore();
 
@@ -112,7 +113,7 @@ function dayNumberClass(cell: CalendarDayCell): string {
             v-for="item in getDayItems(cell.dateIso).slice(0, 3)"
             :key="item.type + '-' + item.id"
             :to="`/title/${item.type}/${item.id}`"
-            class="block px-2 py-1 rounded-md text-[11px] truncate transition border border-transparent hover:border-slate-700"
+            class="flex items-center gap-1 px-2 py-1 rounded-md text-[11px] transition border border-transparent hover:border-slate-700"
             :class="[
               item.type === 'movie'
                 ? 'bg-amber-500/10 text-amber-300 hover:bg-amber-500/20'
@@ -121,7 +122,12 @@ function dayNumberClass(cell: CalendarDayCell): string {
             :title="item.title"
             @click.stop
           >
-            <span class="font-medium">{{ item.title }}</span>
+            <SvgIcon
+              :name="item.type === 'movie' ? 'film' : 'tv'"
+              size="11"
+              class-name="shrink-0 opacity-80"
+            />
+            <span class="truncate font-medium">{{ item.title }}</span>
           </router-link>
 
           <div

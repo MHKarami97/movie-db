@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { ref } from 'vue';
 import { useFilterStore } from '../../stores/filterStore.js';
 import { PersianUtils } from '../../services/PersianUtils.js';
 import SvgIcon from '../common/SvgIcon.vue';
@@ -15,6 +16,25 @@ const filterStore = useFilterStore();
 
 const imdbSteps = [0, 5, 6, 6.5, 7, 7.5, 8, 8.5, 9];
 const criticScoreSteps = [0, 50, 60, 70, 75, 80, 85, 90];
+
+const activeTab = ref<'general' | 'trailer'>('general');
+
+const selectClass =
+  'w-full appearance-none rounded-xl border px-3 py-2.5 text-xs font-medium focus:outline-none focus:border-amber-500';
+const selectIdle = 'border-slate-800 bg-slate-950 text-slate-200';
+const selectActive = 'border-amber-500/50 bg-amber-500/10 text-amber-200 font-bold';
+
+/** Selected values get a warm outline so it is obvious a filter is on. */
+function selectClassFor(value: unknown): string {
+  const isActive = value !== '' && value !== null && value !== undefined && value !== 0;
+  return `${selectClass} ${isActive ? selectActive : selectIdle}`;
+}
+
+const chipBase =
+  'inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-medium transition';
+const chipOff = 'border-slate-800 bg-slate-950 text-slate-400 hover:border-slate-700 hover:text-slate-200';
+const chipOn =
+  'border-amber-400 bg-amber-400/15 text-amber-200 font-bold shadow-[inset_0_0_0_1px_rgba(251,191,36,0.35)]';
 
 function imdbLabel(value: number): string {
   return value === 0 ? 'بدون محدودیت' : `${PersianUtils.toPersianDigits(value)} از ۱۰ یا بیشتر`;
@@ -40,170 +60,298 @@ function toggleGenre(genreId: number) {
     class="fixed inset-0 z-50 overflow-hidden bg-black/60 backdrop-blur-sm flex justify-end"
     @click.self="$emit('close')"
   >
-    <div class="w-full max-w-md h-full bg-slate-900 border-r border-slate-800 p-6 flex flex-col justify-between overflow-y-auto">
-      <div class="space-y-6">
+    <div
+      class="w-full max-w-md h-full bg-slate-900 border-r border-slate-800 flex flex-col justify-between overflow-hidden"
+    >
+      <div class="flex min-h-0 flex-1 flex-col">
         <!-- Header -->
-        <div class="flex items-center justify-between pb-4 border-b border-slate-800">
-          <div class="flex items-center gap-2">
-            <SvgIcon name="filter" size="18" className="text-amber-400" />
-            <h3 class="text-base font-bold text-slate-100">فیلترهای پیشرفته</h3>
+        <div class="flex items-center justify-between border-b border-slate-800 p-4">
+          <div class="flex min-w-0 items-center gap-2">
+            <SvgIcon name="filter" size="18" class-name="text-amber-400" />
+            <h3 class="truncate text-base font-bold text-slate-100">فیلترهای پیشرفته</h3>
           </div>
           <button
             type="button"
             @click="$emit('close')"
-            class="flex h-8 w-8 items-center justify-center rounded-lg text-slate-400 hover:text-slate-100 hover:bg-slate-800 transition"
+            class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-slate-400 transition hover:bg-slate-800 hover:text-slate-100"
+            aria-label="بستن"
           >
             <SvgIcon name="close" size="18" />
           </button>
         </div>
 
-        <!-- Cinema vs Online Special Toggle -->
-        <div class="p-3.5 rounded-xl border border-amber-500/20 bg-amber-500/5 space-y-2">
-          <label class="flex items-center justify-between cursor-pointer">
-            <span class="text-xs font-bold text-amber-300">در حال اکران سینما (هنوز آنلاین نشده)</span>
-            <input
-              type="checkbox"
-              v-model="filterStore.inCinemaNotOnline"
-              class="h-4 w-4 rounded accent-amber-500"
-            />
-          </label>
-          <p class="text-[11px] text-slate-400 leading-relaxed">
-            عناوینی که اکران سینمایی آن‌ها آغاز شده اما هنوز روی پلتفرم‌های دیجیتال منتشر نشده‌اند.
-          </p>
-        </div>
-
-        <!-- Has Trailer Toggle -->
-        <div class="flex items-center justify-between p-3 rounded-xl border border-slate-800 bg-slate-950/40">
-          <span class="text-xs font-semibold text-slate-200">فقط عناوین دارای تریلر رسمی</span>
-          <input
-            type="checkbox"
-            v-model="filterStore.hasTrailer"
-            class="h-4 w-4 rounded accent-amber-500"
-          />
-        </div>
-
-        <!-- Media Type -->
-        <div class="space-y-2">
-          <label class="text-xs font-bold text-slate-400 block">نوع اثر:</label>
-          <div class="grid grid-cols-3 gap-2">
-            <button
-              v-for="opt in [{ key: 'all', label: 'همه' }, { key: 'movie', label: 'فیلم' }, { key: 'tv', label: 'سریال' }]"
-              :key="opt.key"
-              type="button"
-              @click="filterStore.typeFilter = opt.key as any"
-              class="py-2 rounded-xl text-xs font-semibold transition border"
-              :class="filterStore.typeFilter === opt.key ? 'bg-amber-500 text-slate-950 border-amber-500' : 'bg-slate-950 text-slate-300 border-slate-800'"
-            >
-              {{ opt.label }}
-            </button>
-          </div>
-        </div>
-
-        <!-- Minimum Rating Slider -->
-        <div class="space-y-2">
-          <div class="flex items-center justify-between text-xs font-bold">
-            <span class="text-slate-400">حداقل امتیاز TMDB:</span>
-            <span class="text-amber-400">{{ PersianUtils.toPersianDigits(filterStore.minRating) }} از ۱۰</span>
-          </div>
-          <input
-            type="range"
-            min="0"
-            max="9"
-            step="0.5"
-            v-model.number="filterStore.minRating"
-            class="w-full accent-amber-500 cursor-pointer"
-          />
-        </div>
-
-        <!-- External scores (OMDb) -->
-        <div class="space-y-3 rounded-xl border border-slate-800 bg-slate-950/40 p-3">
-          <label class="text-xs font-bold text-slate-300 block">امتیازهای جهانی (OMDb)</label>
-
-          <div class="space-y-1">
-            <label class="text-[11px] font-semibold text-slate-400 block">حداقل امتیاز IMDb:</label>
-            <select
-              v-model.number="filterStore.minImdbRating"
-              class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2 text-xs text-slate-200 focus:outline-none focus:border-amber-500"
-            >
-              <option v-for="v in imdbSteps" :key="v" :value="v">{{ imdbLabel(v) }}</option>
-            </select>
-          </div>
-
-          <div class="grid grid-cols-2 gap-2">
-            <div class="space-y-1">
-              <label class="text-[11px] font-semibold text-slate-400 block">Rotten Tomatoes:</label>
-              <select
-                v-model.number="filterStore.minRtScore"
-                class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2 text-xs text-slate-200 focus:outline-none focus:border-amber-500"
-              >
-                <option v-for="v in criticScoreSteps" :key="v" :value="v">{{ percentLabel(v) }}</option>
-              </select>
-            </div>
-            <div class="space-y-1">
-              <label class="text-[11px] font-semibold text-slate-400 block">Metacritic:</label>
-              <select
-                v-model.number="filterStore.minMetascore"
-                class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2 text-xs text-slate-200 focus:outline-none focus:border-amber-500"
-              >
-                <option v-for="v in criticScoreSteps" :key="v" :value="v">{{ percentLabel(v) }}</option>
-              </select>
-            </div>
-          </div>
-
-          <p class="text-[10px] leading-relaxed text-slate-500">
-            عنوان‌های بدون داده OMDb هنگام فعال بودن این فیلترها نمایش داده نمی‌شوند.
-          </p>
-        </div>
-
-        <!-- Genres Chips -->
-        <div class="space-y-2">
-          <label class="text-xs font-bold text-slate-400 block">ژانرها:</label>
-          <div class="flex flex-wrap gap-1.5 max-h-36 overflow-y-auto p-1">
-            <button
-              v-for="genre in filterStore.dictionaries.genres"
-              :key="genre.id"
-              type="button"
-              @click="toggleGenre(genre.id)"
-              class="px-2.5 py-1 rounded-lg text-xs font-medium transition border"
-              :class="filterStore.selectedGenres.includes(genre.id) ? 'bg-amber-500 text-slate-950 border-amber-500 font-bold' : 'bg-slate-950 text-slate-400 border-slate-800 hover:text-slate-200'"
-            >
-              {{ genre.name }}
-            </button>
-          </div>
-        </div>
-
-        <!-- Streaming Providers Select -->
-        <div class="space-y-2">
-          <label class="text-xs font-bold text-slate-400 block">پلتفرم استریم:</label>
-          <select
-            v-model="filterStore.selectedProvider"
-            class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2 text-xs text-slate-200 focus:outline-none focus:border-amber-500"
+        <!-- Section tabs: general filters vs. YouTube trailer filters -->
+        <div class="border-b border-slate-800 px-4 pt-3">
+          <div
+            class="flex gap-1 rounded-xl border border-slate-800 bg-slate-950 p-1"
+            role="tablist"
+            aria-label="بخش‌های فیلتر"
           >
-            <option :value="null">همه پلتفرم‌ها</option>
-            <option
-              v-for="p in filterStore.dictionaries.providers"
-              :key="p.id"
-              :value="p.id"
+            <button
+              type="button"
+              role="tab"
+              :aria-selected="activeTab === 'general'"
+              @click="activeTab = 'general'"
+              class="flex flex-1 items-center justify-center gap-1.5 rounded-lg px-2 py-2 text-[11px] font-bold transition sm:text-xs"
+              :class="
+                activeTab === 'general'
+                  ? 'bg-amber-500 text-slate-950 shadow-sm'
+                  : 'text-slate-400 hover:text-slate-200'
+              "
             >
-              {{ p.name }}
-            </option>
-          </select>
+              <SvgIcon name="filter" size="13" />
+              <span>فیلترها</span>
+            </button>
+            <button
+              type="button"
+              role="tab"
+              :aria-selected="activeTab === 'trailer'"
+              @click="activeTab = 'trailer'"
+              class="flex flex-1 items-center justify-center gap-1.5 rounded-lg px-2 py-2 text-[11px] font-bold transition sm:text-xs"
+              :class="
+                activeTab === 'trailer'
+                  ? 'bg-amber-500 text-slate-950 shadow-sm'
+                  : 'text-slate-400 hover:text-slate-200'
+              "
+            >
+              <SvgIcon name="play" size="13" />
+              <span>تریلر یوتیوب</span>
+              <span
+                v-if="filterStore.hasTrailer"
+                class="rounded-full px-1.5 text-[10px] leading-4"
+                :class="activeTab === 'trailer' ? 'bg-slate-950/80 text-amber-300' : 'bg-amber-500 text-slate-950'"
+              >
+                {{ PersianUtils.toPersianDigits(1) }}
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <div class="min-h-0 flex-1 space-y-5 overflow-y-auto p-4 pb-6">
+          <!-- ============ General filters ============ -->
+          <template v-if="activeTab === 'general'">
+            <!-- Cinema vs Online Special Toggle -->
+            <div class="space-y-2 rounded-xl border border-amber-500/20 bg-amber-500/5 p-3.5">
+              <label class="flex cursor-pointer items-center justify-between gap-3">
+                <span class="text-xs font-bold text-amber-300">در حال اکران سینما (هنوز آنلاین نشده)</span>
+                <input
+                  type="checkbox"
+                  v-model="filterStore.inCinemaNotOnline"
+                  class="h-4 w-4 shrink-0 rounded accent-amber-500"
+                />
+              </label>
+              <p class="text-[11px] leading-relaxed text-slate-400">
+                عناوینی که اکران سینمایی آن‌ها آغاز شده اما هنوز روی پلتفرم‌های دیجیتال منتشر نشده‌اند.
+              </p>
+            </div>
+
+            <!-- Media Type -->
+            <div class="space-y-2">
+              <label class="block text-xs font-bold text-slate-400">نوع اثر</label>
+              <div class="grid grid-cols-3 gap-2">
+                <button
+                  v-for="opt in [
+                    { key: 'all', label: 'همه' },
+                    { key: 'movie', label: 'فیلم' },
+                    { key: 'tv', label: 'سریال' }
+                  ]"
+                  :key="opt.key"
+                  type="button"
+                  :aria-pressed="filterStore.typeFilter === opt.key"
+                  @click="filterStore.typeFilter = opt.key as any"
+                  class="rounded-xl border py-2 text-xs font-semibold transition"
+                  :class="
+                    filterStore.typeFilter === opt.key
+                      ? 'border-amber-400 bg-amber-400/15 font-bold text-amber-200 shadow-[inset_0_0_0_1px_rgba(251,191,36,0.35)]'
+                      : 'border-slate-800 bg-slate-950 text-slate-300 hover:border-slate-700'
+                  "
+                >
+                  {{ opt.label }}
+                </button>
+              </div>
+            </div>
+
+            <!-- Minimum Rating Slider -->
+            <div class="space-y-2">
+              <div class="flex items-center justify-between text-xs font-bold">
+                <span class="text-slate-400">حداقل امتیاز TMDB</span>
+                <span class="text-amber-400">{{ PersianUtils.toPersianDigits(filterStore.minRating) }} از ۱۰</span>
+              </div>
+              <input
+                type="range"
+                min="0"
+                max="9"
+                step="0.5"
+                v-model.number="filterStore.minRating"
+                class="w-full cursor-pointer accent-amber-500"
+              />
+            </div>
+
+            <!-- External scores (OMDb) -->
+            <div class="space-y-3 rounded-xl border border-slate-800 bg-slate-950/40 p-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="flex items-center gap-1.5 text-xs font-bold text-slate-300">
+                  <SvgIcon name="star" size="13" class-name="text-amber-400" />
+                  <span>امتیازهای جهانی</span>
+                </span>
+                <span class="text-[10px] text-slate-500">اختیاری</span>
+              </div>
+
+              <div class="space-y-1">
+                <label class="block text-[11px] font-semibold text-slate-400" for="search-filter-imdb">
+                  حداقل امتیاز IMDb
+                </label>
+                <select
+                  id="search-filter-imdb"
+                  v-model.number="filterStore.minImdbRating"
+                  :class="selectClassFor(filterStore.minImdbRating)"
+                >
+                  <option v-for="v in imdbSteps" :key="v" :value="v">{{ imdbLabel(v) }}</option>
+                </select>
+              </div>
+
+              <div class="grid grid-cols-2 gap-2">
+                <div class="space-y-1">
+                  <label class="block text-[11px] font-semibold text-slate-400" for="search-filter-rt">
+                    Rotten Tomatoes
+                  </label>
+                  <select
+                    id="search-filter-rt"
+                    v-model.number="filterStore.minRtScore"
+                    :class="selectClassFor(filterStore.minRtScore)"
+                  >
+                    <option v-for="v in criticScoreSteps" :key="v" :value="v">{{ percentLabel(v) }}</option>
+                  </select>
+                </div>
+                <div class="space-y-1">
+                  <label class="block text-[11px] font-semibold text-slate-400" for="search-filter-metascore">
+                    Metacritic
+                  </label>
+                  <select
+                    id="search-filter-metascore"
+                    v-model.number="filterStore.minMetascore"
+                    :class="selectClassFor(filterStore.minMetascore)"
+                  >
+                    <option v-for="v in criticScoreSteps" :key="v" :value="v">{{ percentLabel(v) }}</option>
+                  </select>
+                </div>
+              </div>
+
+              <p class="text-[10px] leading-relaxed text-slate-500">
+                عنوان‌های بدون داده OMDb هنگام فعال بودن این فیلترها نمایش داده نمی‌شوند.
+              </p>
+            </div>
+
+            <!-- Streaming Providers Select -->
+            <div class="space-y-2">
+              <label class="block text-xs font-bold text-slate-400" for="search-filter-provider">پلتفرم استریم</label>
+              <select
+                id="search-filter-provider"
+                v-model="filterStore.selectedProvider"
+                :class="selectClassFor(filterStore.selectedProvider)"
+              >
+                <option :value="null">همه پلتفرم‌ها</option>
+                <option v-for="p in filterStore.dictionaries.providers" :key="p.id" :value="p.id">
+                  {{ p.name }}
+                </option>
+              </select>
+            </div>
+
+            <!-- Genres are intentionally the last block: the list is long. -->
+            <div class="space-y-2 border-t border-slate-800 pt-4">
+              <div class="flex items-center justify-between gap-2">
+                <label class="block text-xs font-bold text-slate-400">ژانر</label>
+                <span class="text-[10px] text-slate-500">هرکدام از موارد انتخابی</span>
+              </div>
+              <div class="flex max-h-44 flex-wrap gap-1.5 overflow-y-auto p-0.5">
+                <button
+                  v-for="genre in filterStore.dictionaries.genres"
+                  :key="genre.id"
+                  type="button"
+                  :aria-pressed="filterStore.selectedGenres.includes(genre.id)"
+                  @click="toggleGenre(genre.id)"
+                  :class="[chipBase, filterStore.selectedGenres.includes(genre.id) ? chipOn : chipOff]"
+                >
+                  <SvgIcon
+                    v-if="filterStore.selectedGenres.includes(genre.id)"
+                    name="check"
+                    size="11"
+                    class-name="shrink-0"
+                  />
+                  <span>{{ genre.name }}</span>
+                </button>
+              </div>
+            </div>
+          </template>
+
+          <!-- ============ YouTube trailer filters ============ -->
+          <template v-else>
+            <div class="rounded-xl border border-slate-800 bg-slate-950/40 p-3">
+              <p class="text-[11px] leading-relaxed text-slate-400">
+                این بخش از فیلترهای عمومی جداست و فقط بر اساس تریلر رسمی یوتیوب عمل می‌کند.
+              </p>
+            </div>
+
+            <button
+              type="button"
+              role="switch"
+              :aria-checked="filterStore.hasTrailer"
+              @click="filterStore.hasTrailer = !filterStore.hasTrailer"
+              class="flex w-full items-center justify-between gap-3 rounded-xl border p-3 text-right transition"
+              :class="
+                filterStore.hasTrailer
+                  ? 'border-amber-500/40 bg-amber-500/10'
+                  : 'border-slate-800 bg-slate-950/40 hover:border-slate-700'
+              "
+            >
+              <span class="flex min-w-0 items-center gap-2.5">
+                <span
+                  class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg transition"
+                  :class="filterStore.hasTrailer ? 'bg-amber-500/20 text-amber-300' : 'bg-slate-800 text-slate-400'"
+                >
+                  <SvgIcon name="play" size="15" />
+                </span>
+                <span class="min-w-0">
+                  <span
+                    class="block text-xs font-bold"
+                    :class="filterStore.hasTrailer ? 'text-amber-200' : 'text-slate-200'"
+                  >
+                    فقط عناوین دارای تریلر
+                  </span>
+                  <span class="mt-0.5 block text-[10px] leading-relaxed text-slate-400">
+                    آثاری که تریلر رسمی دارند نمایش داده می‌شوند.
+                  </span>
+                </span>
+              </span>
+
+              <span
+                class="relative h-6 w-11 shrink-0 rounded-full transition-colors"
+                :class="filterStore.hasTrailer ? 'bg-amber-500' : 'bg-slate-700'"
+                aria-hidden="true"
+              >
+                <span
+                  class="absolute top-0.5 h-5 w-5 rounded-full bg-white shadow-sm transition-all"
+                  :class="filterStore.hasTrailer ? 'right-[22px]' : 'right-0.5'"
+                ></span>
+              </span>
+            </button>
+          </template>
         </div>
       </div>
 
       <!-- Footer Buttons -->
-      <div class="pt-6 border-t border-slate-800 flex gap-3">
+      <div class="flex gap-3 border-t border-slate-800 p-4">
         <button
           type="button"
           @click="filterStore.resetFilters()"
-          class="flex-1 py-2.5 rounded-xl border border-slate-700 bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-bold transition"
+          class="flex-1 rounded-xl border border-slate-700 bg-slate-800 py-2.5 text-xs font-bold text-slate-200 transition hover:bg-slate-700"
         >
           پاک کردن فیلترها
         </button>
         <button
           type="button"
           @click="$emit('close')"
-          class="flex-1 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 text-xs font-bold transition"
+          class="flex-1 rounded-xl bg-amber-500 py-2.5 text-xs font-bold text-slate-950 transition hover:bg-amber-600"
         >
           اعمال و مشاهده ({{ PersianUtils.toPersianDigits(filterStore.filteredTitles.length) }})
         </button>

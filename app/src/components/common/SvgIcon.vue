@@ -164,6 +164,10 @@ defineProps<{
       <line x1="17" y1="17" x2="22" y2="17" />
       <line x1="17" y1="7" x2="22" y2="7" />
     </g>
+    <g v-else-if="name === 'tv'">
+      <rect x="2" y="7" width="20" height="15" rx="2" ry="2" />
+      <polyline points="17 2 12 7 7 2" />
+    </g>
     <g v-else-if="name === 'user'">
       <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
       <circle cx="12" cy="7" r="4" />
