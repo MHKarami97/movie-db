@@ -383,11 +383,11 @@ function getPoster(path: string | null): string {
                 <span class="mt-0.5 block text-sm font-extrabold text-slate-100">{{ formatCount(trailerStats.likes) }}</span>
               </div>
               <div class="rounded-xl border border-slate-800 bg-slate-950/60 p-2.5">
-                <span class="block text-[10px] text-slate-400">دیسلایک (تخمینی)</span>
+                <span class="block text-[10px] text-slate-400">دیسلایک</span>
                 <span class="mt-0.5 block text-sm font-extrabold text-slate-100">{{ formatCount(trailerStats.dislikes) }}</span>
               </div>
               <div class="rounded-xl border border-slate-800 bg-slate-950/60 p-2.5">
-                <span class="block text-[10px] text-slate-400">امتیاز تریلر (تخمینی)</span>
+                <span class="block text-[10px] text-slate-400">امتیاز تریلر</span>
                 <span class="mt-0.5 block text-sm font-extrabold text-slate-100">
                   {{ PersianUtils.toPersianDigits(trailerStats.rating) }}
                   <span class="text-[10px] font-normal text-slate-500">از ۵</span>
@@ -399,7 +399,7 @@ function getPoster(path: string | null): string {
               «{{ trailerStats.name }}»
             </p>
             <p class="text-[10px] leading-relaxed text-slate-500">
-              آخرین به‌روزرسانی: {{ formatStatsDate(trailerStats.statsAt) }} — دیسلایک و امتیاز تخمینی هستند.
+              آخرین به‌روزرسانی: {{ formatStatsDate(trailerStats.statsAt) }}
             </p>
           </div>
 
@@ -410,7 +410,7 @@ function getPoster(path: string | null): string {
             <div class="flex items-center justify-between gap-2 pb-3 border-b border-slate-800">
               <h3 class="text-sm font-bold text-slate-100 flex items-center gap-2">
                 <SvgIcon name="star" size="14" class-name="text-amber-400" />
-                <span>امتیازهای جهانی (OMDb)</span>
+                <span>امتیازهای جهانی</span>
               </h3>
               <span class="text-[10px] text-slate-500">منتقدان و کاربران</span>
             </div>
@@ -471,7 +471,6 @@ function getPoster(path: string | null): string {
             </div>
 
             <p class="text-[10px] leading-relaxed text-slate-500">
-              منبع: OMDb — Rotten Tomatoes درصد نظر منتقدان است و با امتیاز کاربران TMDB یکی نیست.
               آخرین به‌روزرسانی: {{ formatStatsDate(omdb.fetchedAt) }}
             </p>
           </div>

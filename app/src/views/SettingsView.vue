@@ -42,7 +42,7 @@ function handleSaveProfile(): void {
 
 type SettingsTab = 'general' | 'profile' | 'data' | 'about';
 
-const activeTab = ref<SettingsTab>('general');
+const activeTab = ref<SettingsTab>('profile');
 
 const tabs: ReadonlyArray<{ key: SettingsTab; label: string; icon: string }> = [
   { key: 'profile', label: 'پروفایل', icon: 'user' },
@@ -222,7 +222,6 @@ async function handleFileSelected(e: Event): Promise<void> {
 
         <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
           <p v-if="profileMessage" class="text-xs text-emerald-400" role="status">{{ profileMessage }}</p>
-          <span v-else class="text-[11px] text-slate-500">فقط نام؛ هیچ اطلاعات دیگری ذخیره نمی‌شود.</span>
           <button
             type="button"
             @click="handleSaveProfile"
