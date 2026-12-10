@@ -22,8 +22,38 @@ export interface CalendarItem {
   hasTrailer?: boolean;
   /** TMDB daily popularity of the title (not the trailer). */
   popularity?: number;
+  /** OMDb / IMDb score (0..10), when available. */
+  imdbRating?: number;
+  /** Rotten Tomatoes Tomatometer (0..100), when available. */
+  rtScore?: number;
+  /** Metacritic Metascore (0..100), when available. */
+  metascore?: number;
   /** Merged from stats/trailers.json at load time (not stored per month). */
   trailer?: TrailerStats;
+}
+
+/**
+ * Compact subset of the OMDb response, stored inside a title record. OMDb is
+ * used only for fields TMDB does not provide.
+ */
+export interface OmdbData {
+  imdbId: string;
+  rated?: string;
+  released?: string;
+  runtimeMinutes?: number;
+  genres: string[];
+  director?: string;
+  writers: string[];
+  actors: string[];
+  plot?: string;
+  awards?: string;
+  imdbRating?: number;
+  imdbVotes?: number;
+  rtScore?: number;
+  metascore?: number;
+  boxOffice?: string;
+  production?: string;
+  fetchedAt: number;
 }
 
 export interface TrailerStats {
@@ -178,6 +208,10 @@ export interface TitleDetail {
   popularity?: number;
   fetchedAt: number;
   primaryTrailer?: PrimaryTrailer | null;
+  /** OMDb enrichment; `null` means "asked, but no data was found". */
+  omdb?: OmdbData | null;
+  /** Epoch ms of the last OMDb lookup (successful or not found). */
+  omdbCheckedAt?: number;
 
   seasons?: TvSeasonSummary[];
   nextEpisodeToAir?: TvEpisodeSummary | null;
@@ -204,6 +238,10 @@ export interface CompactFilterRecord {
   inCinemaNotOnline: boolean;
   status: string;
   releaseTypes: string[];
+  popularity?: number;
+  imdbRating?: number;
+  rtScore?: number;
+  metascore?: number;
 }
 
 export interface FacetDictionaries {
@@ -250,4 +288,27 @@ export interface CustomList {
   createdAt: number;
   updatedAt: number;
   items: ListItemRecord[];
+}
+
+/** Local-only profile; never uploaded anywhere. */
+export interface UserProfile {
+  name: string;
+  updatedAt?: number;
+}
+
+/**
+ * A private, device-local opinion about one title. This is not a public poll:
+ * it is exported/imported together with the rest of the user data.
+ */
+export interface PollEntry {
+  type: MediaType;
+  id: number;
+  title: string;
+  posterPath: string | null;
+  releaseDate: string;
+  watched: boolean;
+  /** 1..5, or null when the user has not rated the title. */
+  rating: number | null;
+  comment: string;
+  updatedAt: number;
 }

@@ -2,7 +2,8 @@ import { defineStore } from 'pinia';
 import { ref } from 'vue';
 import { ThemeService } from '../services/ThemeService.js';
 import { DataRepository } from '../services/DataRepository.js';
-import { MetaData } from '../types/index.js';
+import { readStoredProfile, writeStoredProfile } from '../services/ProfileStorage.js';
+import { MetaData, UserProfile } from '../types/index.js';
 import { RegionPolicy } from '../config/regions.js';
 
 export const useSettingsStore = defineStore('settings', () => {
@@ -11,6 +12,7 @@ export const useSettingsStore = defineStore('settings', () => {
 
   const theme = ref<'system' | 'light' | 'dark'>(themeService.getCurrentTheme());
   const selectedRegion = ref<string>(RegionPolicy.normalize(localStorage.getItem('default_region')));
+  const profile = ref<UserProfile>(readStoredProfile());
   const meta = ref<MetaData | null>(null);
   const loading = ref(false);
 
@@ -23,6 +25,14 @@ export const useSettingsStore = defineStore('settings', () => {
     const safeRegion = RegionPolicy.normalize(region);
     selectedRegion.value = safeRegion;
     localStorage.setItem('default_region', safeRegion);
+  }
+
+  function saveProfileName(name: string) {
+    profile.value = writeStoredProfile({ name });
+  }
+
+  function reloadProfile() {
+    profile.value = readStoredProfile();
   }
 
   async function loadMeta() {
@@ -48,10 +58,13 @@ export const useSettingsStore = defineStore('settings', () => {
   return {
     theme,
     selectedRegion,
+    profile,
     meta,
     loading,
     setTheme,
     setRegion,
+    saveProfileName,
+    reloadProfile,
     loadMeta,
     clearCache
   };

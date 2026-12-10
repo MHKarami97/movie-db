@@ -1,10 +1,12 @@
 <script setup lang="ts">
-import { onMounted, ref } from 'vue';
+import { onMounted, ref, watch } from 'vue';
 import { useSettingsStore } from '../stores/settingsStore.js';
 import { useListStore } from '../stores/listStore.js';
+import { usePollStore } from '../stores/pollStore.js';
 import { SUPPORTED_REGIONS } from '../config/regions.js';
 import { JalaliDateService } from '../services/JalaliDateService.js';
 import { PersianUtils } from '../services/PersianUtils.js';
+import { BackupService } from '../services/BackupService.js';
 import SvgIcon from '../components/common/SvgIcon.vue';
 
 const settingsStore = useSettingsStore();
@@ -15,28 +17,49 @@ onMounted(() => {
 });
 
 const listStore = useListStore();
+const pollStore = usePollStore();
+const backupService = new BackupService();
 const fileInput = ref<HTMLInputElement | null>(null);
 const backupMessage = ref<{ ok: boolean; text: string } | null>(null);
 
-type SettingsTab = 'general' | 'data' | 'about';
+const profileName = ref(settingsStore.profile.name);
+const profileMessage = ref<string | null>(null);
+
+watch(
+  () => settingsStore.profile.name,
+  (name) => {
+    profileName.value = name;
+  }
+);
+
+function handleSaveProfile(): void {
+  settingsStore.saveProfileName(profileName.value);
+  profileName.value = settingsStore.profile.name;
+  profileMessage.value = settingsStore.profile.name
+    ? 'نام شما ذخیره شد.'
+    : 'نام خالی شد.';
+}
+
+type SettingsTab = 'general' | 'profile' | 'data' | 'about';
 
 const activeTab = ref<SettingsTab>('general');
 
 const tabs: ReadonlyArray<{ key: SettingsTab; label: string; icon: string }> = [
   { key: 'general', label: 'عمومی', icon: 'settings' },
+  { key: 'profile', label: 'پروفایل', icon: 'user' },
   { key: 'data', label: 'داده‌ها و پشتیبان', icon: 'download' },
   { key: 'about', label: 'درباره ما', icon: 'info' }
 ];
 
 async function handleExport(): Promise<void> {
-  const json = await listStore.exportBackup();
+  const json = await backupService.exportBackup();
   const url = URL.createObjectURL(new Blob([json], { type: 'application/json' }));
   const link = document.createElement('a');
   link.href = url;
   link.download = `moviedb-backup-${new Date().toISOString().split('T')[0]}.json`;
   link.click();
   URL.revokeObjectURL(url);
-  backupMessage.value = { ok: true, text: 'فایل پشتیبان ساخته شد.' };
+  backupMessage.value = { ok: true, text: 'فایل پشتیبان (لیست‌ها، نظرات و پروفایل) ساخته شد.' };
 }
 
 async function handleFileSelected(e: Event): Promise<void> {
@@ -45,7 +68,9 @@ async function handleFileSelected(e: Event): Promise<void> {
   if (!file) return;
 
   try {
-    await listStore.importBackup(await file.text());
+    await backupService.importBackup(await file.text());
+    await Promise.all([listStore.loadAll(), pollStore.loadAll()]);
+    settingsStore.reloadProfile();
     backupMessage.value = { ok: true, text: 'پشتیبان با موفقیت بازیابی شد.' };
   } catch (err) {
     backupMessage.value = { ok: false, text: err instanceof Error ? err.message : 'خطا در بازیابی فایل.' };
@@ -59,14 +84,14 @@ async function handleFileSelected(e: Event): Promise<void> {
   <div class="max-w-3xl mx-auto space-y-6">
     <div class="border-b border-slate-800 pb-4">
       <h2 class="text-xl font-black text-slate-100">تنظیمات</h2>
-      <p class="text-xs text-slate-400 mt-1">پیکربندی ظاهر، منطقه پیش‌فرض، داده‌ها و آشنایی با سازنده</p>
+      <p class="text-xs text-slate-400 mt-1">پیکربندی ظاهر، پروفایل، منطقه پیش‌فرض، داده‌ها و آشنایی با سازنده</p>
     </div>
 
     <!-- Tabs -->
     <div
       role="tablist"
       aria-label="بخش‌های تنظیمات"
-      class="grid grid-cols-3 gap-1.5 rounded-2xl border border-slate-800 bg-slate-900/60 p-1.5"
+      class="grid grid-cols-2 gap-1.5 rounded-2xl border border-slate-800 bg-slate-900/60 p-1.5 sm:grid-cols-4"
     >
       <button
         v-for="tab in tabs"
@@ -163,6 +188,52 @@ async function handleFileSelected(e: Event): Promise<void> {
       </div>
     </div>
 
+    <!-- Profile tab -->
+    <div
+      v-else-if="activeTab === 'profile'"
+      id="settings-panel-profile"
+      role="tabpanel"
+      aria-labelledby="settings-tab-profile"
+      class="space-y-6"
+    >
+      <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-5 space-y-4">
+        <h3 class="text-sm font-bold text-slate-100 flex items-center gap-2">
+          <SvgIcon name="user" size="16" className="text-amber-400" />
+          <span>پروفایل من</span>
+        </h3>
+        <p class="text-xs leading-relaxed text-slate-400">
+          نام شما فقط روی همین دستگاه ذخیره می‌شود و همراه فایل پشتیبان قابل انتقال است.
+          در صفحه «نظرسنجی» از این نام برای خوش‌آمدگویی استفاده می‌شود.
+        </p>
+
+        <div class="space-y-2">
+          <label for="profile-name" class="block text-xs font-bold text-slate-300">نام نمایشی</label>
+          <input
+            id="profile-name"
+            v-model="profileName"
+            type="text"
+            maxlength="60"
+            autocomplete="name"
+            placeholder="مثلاً محمد"
+            class="w-full rounded-xl border border-slate-800 bg-slate-950 px-3 py-2.5 text-sm text-slate-100 placeholder-slate-500 focus:border-amber-500 focus:outline-none"
+            @keydown.enter.prevent="handleSaveProfile"
+          />
+        </div>
+
+        <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+          <p v-if="profileMessage" class="text-xs text-emerald-400" role="status">{{ profileMessage }}</p>
+          <span v-else class="text-[11px] text-slate-500">فقط نام؛ هیچ اطلاعات دیگری ذخیره نمی‌شود.</span>
+          <button
+            type="button"
+            @click="handleSaveProfile"
+            class="shrink-0 rounded-xl bg-amber-500 px-4 py-2 text-xs font-bold text-slate-950 transition hover:bg-amber-600"
+          >
+            ذخیره نام
+          </button>
+        </div>
+      </div>
+    </div>
+
     <!-- Data tab -->
     <div
       v-else-if="activeTab === 'data'"
@@ -175,9 +246,9 @@ async function handleFileSelected(e: Event): Promise<void> {
       <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-5 space-y-3">
         <h3 class="text-sm font-bold text-slate-100 flex items-center gap-2">
           <SvgIcon name="bookmark" size="16" className="text-amber-400" />
-          <span>پشتیبان‌گیری و بازیابی لیست‌ها</span>
+          <span>پشتیبان‌گیری و بازیابی داده‌های من</span>
         </h3>
-        <p class="text-xs text-slate-400 leading-relaxed">علاقه‌مندی‌ها و لیست‌های شخصی را به‌صورت فایل JSON ذخیره یا بازیابی کنید.</p>
+        <p class="text-xs text-slate-400 leading-relaxed">علاقه‌مندی‌ها، لیست‌های شخصی، نظرات خصوصی و نام پروفایل را به‌صورت یک فایل JSON ذخیره یا بازیابی کنید.</p>
 
         <input ref="fileInput" type="file" accept=".json" class="hidden" @change="handleFileSelected" />
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">

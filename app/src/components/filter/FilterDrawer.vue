@@ -13,6 +13,17 @@ defineEmits<{
 
 const filterStore = useFilterStore();
 
+const imdbSteps = [0, 5, 6, 6.5, 7, 7.5, 8, 8.5, 9];
+const criticScoreSteps = [0, 50, 60, 70, 75, 80, 85, 90];
+
+function imdbLabel(value: number): string {
+  return value === 0 ? 'بدون محدودیت' : `${PersianUtils.toPersianDigits(value)} از ۱۰ یا بیشتر`;
+}
+
+function percentLabel(value: number): string {
+  return value === 0 ? 'بدون محدودیت' : `${PersianUtils.toPersianDigits(value)}٪ یا بیشتر`;
+}
+
 function toggleGenre(genreId: number) {
   const idx = filterStore.selectedGenres.indexOf(genreId);
   if (idx >= 0) {
@@ -102,6 +113,46 @@ function toggleGenre(genreId: number) {
             v-model.number="filterStore.minRating"
             class="w-full accent-amber-500 cursor-pointer"
           />
+        </div>
+
+        <!-- External scores (OMDb) -->
+        <div class="space-y-3 rounded-xl border border-slate-800 bg-slate-950/40 p-3">
+          <label class="text-xs font-bold text-slate-300 block">امتیازهای جهانی (OMDb)</label>
+
+          <div class="space-y-1">
+            <label class="text-[11px] font-semibold text-slate-400 block">حداقل امتیاز IMDb:</label>
+            <select
+              v-model.number="filterStore.minImdbRating"
+              class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2 text-xs text-slate-200 focus:outline-none focus:border-amber-500"
+            >
+              <option v-for="v in imdbSteps" :key="v" :value="v">{{ imdbLabel(v) }}</option>
+            </select>
+          </div>
+
+          <div class="grid grid-cols-2 gap-2">
+            <div class="space-y-1">
+              <label class="text-[11px] font-semibold text-slate-400 block">Rotten Tomatoes:</label>
+              <select
+                v-model.number="filterStore.minRtScore"
+                class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2 text-xs text-slate-200 focus:outline-none focus:border-amber-500"
+              >
+                <option v-for="v in criticScoreSteps" :key="v" :value="v">{{ percentLabel(v) }}</option>
+              </select>
+            </div>
+            <div class="space-y-1">
+              <label class="text-[11px] font-semibold text-slate-400 block">Metacritic:</label>
+              <select
+                v-model.number="filterStore.minMetascore"
+                class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2 text-xs text-slate-200 focus:outline-none focus:border-amber-500"
+              >
+                <option v-for="v in criticScoreSteps" :key="v" :value="v">{{ percentLabel(v) }}</option>
+              </select>
+            </div>
+          </div>
+
+          <p class="text-[10px] leading-relaxed text-slate-500">
+            عنوان‌های بدون داده OMDb هنگام فعال بودن این فیلترها نمایش داده نمی‌شوند.
+          </p>
         </div>
 
         <!-- Genres Chips -->

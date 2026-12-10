@@ -23,6 +23,7 @@ const navItems = [
   { name: 'تقویم', path: '/', icon: 'calendar' },
   { name: 'جستجو و فیلتر', path: '/search', icon: 'search' },
   { name: 'لیست‌ها', path: '/lists', icon: 'bookmark' },
+  { name: 'نظرسنجی', path: '/poll', icon: 'star' },
   { name: 'تنظیمات', path: '/settings', icon: 'settings' }
 ];
 </script>

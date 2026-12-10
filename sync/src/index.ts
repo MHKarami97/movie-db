@@ -1,10 +1,12 @@
 import * as path from 'node:path';
 import { CONFIG } from './config.js';
 import { TmdbClient } from './client/TmdbClient.js';
+import { OmdbClient } from './client/OmdbClient.js';
 import { DiscoverService } from './services/DiscoverService.js';
 import { TitleFetcher } from './services/TitleFetcher.js';
 import { RefreshScheduler } from './services/RefreshScheduler.js';
 import { Normalizer } from './services/Normalizer.js';
+import { OmdbEnricher } from './services/OmdbEnricher.js';
 import { SearchIndexBuilder } from './services/SearchIndexBuilder.js';
 import { FacetBuilder } from './services/FacetBuilder.js';
 import { JsonStore } from './storage/JsonStore.js';
@@ -122,16 +124,25 @@ export async function runSync(options?: {
     }
 
     try {
-      if (item.type === 'movie') {
-        const detail = await titleFetcher.fetchMovie(item.id, targetDate.getTime());
-        titlesMap.set(`movie-${item.id}`, detail);
-        jsonStore.writeTitleDetail(detail);
-      } else {
-        const detail = await titleFetcher.fetchTv(item.id, windowStart, targetDate.getTime());
-        titlesMap.set(`tv-${item.id}`, detail);
-        jsonStore.writeTitleDetail(detail);
+      const key = `${item.type}-${item.id}`;
+      const previous = titlesMap.get(key);
+
+      const detail =
+        item.type === 'movie'
+          ? await titleFetcher.fetchMovie(item.id, targetDate.getTime())
+          : await titleFetcher.fetchTv(item.id, windowStart, targetDate.getTime());
+
+      // Re-fetching a title from TMDB replaces the whole record. Keep the
+      // OMDb enrichment so a normal refresh does not throw away the scores and
+      // make the next run spend its quota on the same titles again.
+      if (previous && previous.omdb !== undefined) {
+        detail.omdb = previous.omdb;
+        detail.omdbCheckedAt = previous.omdbCheckedAt;
       }
-      refreshedKeys.add(`${item.type}-${item.id}`);
+
+      titlesMap.set(key, detail);
+      jsonStore.writeTitleDetail(detail);
+      refreshedKeys.add(key);
     } catch (err: unknown) {
       console.warn(`[sync] Failed to fetch ${item.type}/${item.id}:`, err);
     }
@@ -159,6 +170,29 @@ export async function runSync(options?: {
     jsonStore.writeTitleDetail(title);
   }
   console.log(`[sync] Popularity stored for ${popularityUpdates} non-refreshed title(s).`);
+
+  // Enrich titles with OMDb data (RT / Metacritic / IMDb scores, awards,
+  // box office...). This is a best-effort step: a missing key, a quota limit
+  // or a broken response must never fail the catalog sync.
+  try {
+    const omdbClient = new OmdbClient();
+    if (!omdbClient.isEnabled()) {
+      console.warn('[sync] OMDB_API_KEY is not set; skipping OMDb enrichment.');
+    } else {
+      const enricher = new OmdbEnricher(omdbClient);
+      const { result, changed } = await enricher.enrich(allActiveTitles);
+      for (const title of changed) {
+        jsonStore.writeTitleDetail(title);
+      }
+      console.log(
+        `[sync] OMDb: eligible=${result.eligible} attempted=${result.attempted} ` +
+          `enriched=${result.enriched} missing=${result.missing} failed=${result.failed} ` +
+          `skipped=${result.skipped}${result.stoppedEarly ? ' (stopped early)' : ''}.`
+      );
+    }
+  } catch (err) {
+    console.warn('[sync] OMDb enrichment failed; continuing without it:', err);
+  }
 
   // Generate calendar items
   console.log(`[sync] Generating calendar entries...`);

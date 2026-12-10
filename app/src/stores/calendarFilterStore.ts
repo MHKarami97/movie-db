@@ -20,6 +20,12 @@ export interface CalendarFilters {
   minTrailerRating: number;
   /** TMDB popularity of the title (0 = no limit). */
   minPopularity: number;
+  /** OMDb / IMDb score, 0..10 (0 = no limit). */
+  minImdbRating: number;
+  /** Rotten Tomatoes Tomatometer, 0..100 (0 = no limit). */
+  minRtScore: number;
+  /** Metacritic Metascore, 0..100 (0 = no limit). */
+  minMetascore: number;
 }
 
 const STORAGE_KEY = 'calendar_filters_v3';
@@ -43,7 +49,10 @@ export function createDefaultCalendarFilters(): CalendarFilters {
     minTrailerLikes: 0,
     maxTrailerDislikes: 0,
     minTrailerRating: 0,
-    minPopularity: 0
+    minPopularity: 0,
+    minImdbRating: 0,
+    minRtScore: 0,
+    minMetascore: 0
   };
 }
 
@@ -69,7 +78,10 @@ export function sanitizeCalendarFilters(raw: Partial<CalendarFilters> | null): C
     minTrailerLikes: toLimit(raw.minTrailerLikes),
     maxTrailerDislikes: toLimit(raw.maxTrailerDislikes),
     minTrailerRating: toLimit(raw.minTrailerRating),
-    minPopularity: toLimit(raw.minPopularity)
+    minPopularity: toLimit(raw.minPopularity),
+    minImdbRating: toLimit(raw.minImdbRating),
+    minRtScore: toLimit(raw.minRtScore),
+    minMetascore: toLimit(raw.minMetascore)
   };
 }
 
@@ -118,6 +130,12 @@ export function matchesCalendarFilters(filters: CalendarFilters, item: CalendarI
   if (filters.minTrailerRating > 0 && (!trailer || trailer.rating < filters.minTrailerRating)) return false;
   if (filters.minPopularity > 0 && (item.popularity ?? 0) < filters.minPopularity) return false;
 
+  // External scores come from OMDb. A title without that data cannot prove it
+  // meets a positive threshold, so it is excluded (same rule as trailer stats).
+  if (filters.minImdbRating > 0 && (item.imdbRating ?? 0) < filters.minImdbRating) return false;
+  if (filters.minRtScore > 0 && (item.rtScore ?? 0) < filters.minRtScore) return false;
+  if (filters.minMetascore > 0 && (item.metascore ?? 0) < filters.minMetascore) return false;
+
   return true;
 }
 
@@ -143,6 +161,9 @@ export const useCalendarFilterStore = defineStore('calendarFilter', () => {
     if (filters.maxTrailerDislikes > 0) count++;
     if (filters.minTrailerRating > 0) count++;
     if (filters.minPopularity > 0) count++;
+    if (filters.minImdbRating > 0) count++;
+    if (filters.minRtScore > 0) count++;
+    if (filters.minMetascore > 0) count++;
     return count;
   });
 

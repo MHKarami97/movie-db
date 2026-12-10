@@ -79,6 +79,8 @@ watch(() => route.params.id, () => {
   loadTitle();
 });
 
+const omdb = computed(() => title.value?.omdb ?? null);
+
 const primaryTrailer = computed(() => {
   // The stats file stores the trailer that the numbers belong to; prefer it so
   // the link and the statistics always match.
@@ -398,6 +400,79 @@ function getPoster(path: string | null): string {
             </p>
             <p class="text-[10px] leading-relaxed text-slate-500">
               آخرین به‌روزرسانی: {{ formatStatsDate(trailerStats.statsAt) }} — دیسلایک و امتیاز تخمینی هستند.
+            </p>
+          </div>
+
+          <div
+            v-if="omdb"
+            class="rounded-2xl border border-slate-800 bg-slate-900/40 p-4 sm:p-5 space-y-4 text-xs"
+          >
+            <div class="flex items-center justify-between gap-2 pb-3 border-b border-slate-800">
+              <h3 class="text-sm font-bold text-slate-100 flex items-center gap-2">
+                <SvgIcon name="star" size="14" class-name="text-amber-400" />
+                <span>امتیازهای جهانی (OMDb)</span>
+              </h3>
+              <span class="text-[10px] text-slate-500">منتقدان و کاربران</span>
+            </div>
+
+            <div class="grid grid-cols-3 gap-2">
+              <div v-if="omdb.imdbRating !== undefined" class="rounded-xl border border-slate-800 bg-slate-950/60 p-2.5 text-center">
+                <span class="block text-[10px] text-slate-400">IMDb</span>
+                <span class="mt-0.5 block text-base font-extrabold text-amber-300">
+                  {{ PersianUtils.toPersianDigits(omdb.imdbRating) }}
+                </span>
+                <span class="block text-[9px] text-slate-500">از ۱۰</span>
+              </div>
+              <div v-if="omdb.rtScore !== undefined" class="rounded-xl border border-slate-800 bg-slate-950/60 p-2.5 text-center">
+                <span class="block text-[10px] text-slate-400">Rotten Tomatoes</span>
+                <span class="mt-0.5 block text-base font-extrabold text-rose-300">
+                  {{ PersianUtils.toPersianDigits(omdb.rtScore) }}٪
+                </span>
+                <span class="block text-[9px] text-slate-500">منتقدان</span>
+              </div>
+              <div v-if="omdb.metascore !== undefined" class="rounded-xl border border-slate-800 bg-slate-950/60 p-2.5 text-center">
+                <span class="block text-[10px] text-slate-400">Metacritic</span>
+                <span class="mt-0.5 block text-base font-extrabold text-cyan-300">
+                  {{ PersianUtils.toPersianDigits(omdb.metascore) }}
+                </span>
+                <span class="block text-[9px] text-slate-500">از ۱۰۰</span>
+              </div>
+            </div>
+
+            <div class="space-y-2 border-t border-slate-800 pt-3">
+              <div v-if="omdb.rated" class="flex items-center justify-between gap-3">
+                <span class="shrink-0 text-slate-400">رده سنی:</span>
+                <span class="font-semibold text-slate-200" dir="ltr">{{ omdb.rated }}</span>
+              </div>
+              <div v-if="omdb.awards" class="space-y-1">
+                <span class="block text-slate-400">جوایز:</span>
+                <span class="block leading-relaxed text-slate-200" dir="ltr">{{ omdb.awards }}</span>
+              </div>
+              <div v-if="omdb.boxOffice" class="flex items-center justify-between gap-3">
+                <span class="shrink-0 text-slate-400">فروش گیشه:</span>
+                <span class="font-semibold text-emerald-300" dir="ltr">{{ omdb.boxOffice }}</span>
+              </div>
+              <div v-if="omdb.director" class="space-y-1">
+                <span class="block text-slate-400">کارگردان:</span>
+                <span class="block text-slate-200" dir="ltr">{{ omdb.director }}</span>
+              </div>
+              <div v-if="omdb.writers.length > 0" class="space-y-1">
+                <span class="block text-slate-400">نویسندگان:</span>
+                <span class="block leading-relaxed text-slate-200" dir="ltr">{{ omdb.writers.join(', ') }}</span>
+              </div>
+              <div v-if="omdb.production" class="space-y-1">
+                <span class="block text-slate-400">شرکت تولید:</span>
+                <span class="block text-slate-200" dir="ltr">{{ omdb.production }}</span>
+              </div>
+              <div v-if="omdb.imdbVotes" class="flex items-center justify-between gap-3">
+                <span class="shrink-0 text-slate-400">تعداد رأی IMDb:</span>
+                <span class="font-semibold text-slate-200">{{ formatCount(omdb.imdbVotes) }}</span>
+              </div>
+            </div>
+
+            <p class="text-[10px] leading-relaxed text-slate-500">
+              منبع: OMDb — Rotten Tomatoes درصد نظر منتقدان است و با امتیاز کاربران TMDB یکی نیست.
+              آخرین به‌روزرسانی: {{ formatStatsDate(omdb.fetchedAt) }}
             </p>
           </div>
 

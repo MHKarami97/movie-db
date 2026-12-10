@@ -1,6 +1,7 @@
-import { openDB, IDBPDatabase } from 'idb';
+import { IDBPDatabase } from 'idb';
 import { IListRepository } from './interfaces.js';
 import { CustomList, ListItemRecord, MediaType } from '../types/index.js';
+import { openUserDatabase } from './UserDatabase.js';
 
 interface FavoriteStoreItem extends ListItemRecord {
   key: string; // `${type}_${id}`
@@ -10,16 +11,7 @@ export class ListRepository implements IListRepository {
   private dbPromise: Promise<IDBPDatabase>;
 
   constructor() {
-    this.dbPromise = openDB('movie_db_user_data', 1, {
-      upgrade(db) {
-        if (!db.objectStoreNames.contains('favorites')) {
-          db.createObjectStore('favorites', { keyPath: 'key' });
-        }
-        if (!db.objectStoreNames.contains('custom_lists')) {
-          db.createObjectStore('custom_lists', { keyPath: 'id' });
-        }
-      }
-    });
+    this.dbPromise = openUserDatabase();
   }
 
   public async getFavorites(): Promise<ListItemRecord[]> {
@@ -151,7 +143,8 @@ export class ListRepository implements IListRepository {
 
   public async importBackup(jsonString: string): Promise<void> {
     const parsed = JSON.parse(jsonString);
-    if (!parsed || parsed.version !== 1) {
+    // v2 adds the profile and poll entries; the list part has the same shape.
+    if (!parsed || (parsed.version !== 1 && parsed.version !== 2)) {
       throw new Error('فایل پشتیبان نامعتبر یا ناسازگار است.');
     }
 
@@ -165,6 +158,8 @@ export class ListRepository implements IListRepository {
             key: `${fav.type}_${fav.id}`,
             type: fav.type,
             id: fav.id,
+            title: typeof fav.title === 'string' ? fav.title : undefined,
+            posterPath: typeof fav.posterPath === 'string' ? fav.posterPath : null,
             addedAt: fav.addedAt || Date.now(),
             watched: Boolean(fav.watched)
           });

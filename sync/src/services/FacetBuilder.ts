@@ -93,7 +93,10 @@ export class FacetBuilder {
         inCinemaNotOnline: isInCinemaNotOnline,
         status: t.status,
         releaseTypes: Array.from(releaseTypesSet),
-        popularity: t.popularity
+        popularity: t.popularity,
+        imdbRating: t.omdb?.imdbRating,
+        rtScore: t.omdb?.rtScore,
+        metascore: t.omdb?.metascore
       });
     }
 

@@ -22,6 +22,8 @@ const releaseTypes = [
 ];
 const voteSteps = [0, 10, 50, 100, 500, 1000];
 const popularitySteps = [0, 5, 10, 25, 50, 100, 250];
+const imdbSteps = [0, 5, 6, 6.5, 7, 7.5, 8, 8.5, 9];
+const criticScoreSteps = [0, 50, 60, 70, 75, 80, 85, 90];
 const viewSteps = [0, 100, 1000, 10_000, 100_000, 1_000_000];
 const likeSteps = [0, 100, 500, 1000, 5000, 10_000, 50_000];
 const dislikeSteps = [0, 100, 500, 1000, 5000, 10_000];
@@ -42,6 +44,14 @@ function atLeastLabel(value: number): string {
 
 function atMostLabel(value: number): string {
   return value === 0 ? 'بدون محدودیت' : `${PersianUtils.toPersianDigits(compactNumber(value))} یا کمتر`;
+}
+
+function imdbLabel(value: number): string {
+  return value === 0 ? 'بدون محدودیت' : `${PersianUtils.toPersianDigits(value)} از ۱۰ یا بیشتر`;
+}
+
+function percentLabel(value: number): string {
+  return value === 0 ? 'بدون محدودیت' : `${PersianUtils.toPersianDigits(value)}٪ یا بیشتر`;
 }
 
 function handleKeydown(e: KeyboardEvent): void {
@@ -186,6 +196,47 @@ onUnmounted(() => {
             <select id="cal-filter-popularity" v-model.number="filterStore.filters.minPopularity" :class="selectClass">
               <option v-for="p in popularitySteps" :key="p" :value="p">{{ atLeastLabel(p) }}</option>
             </select>
+          </div>
+
+          <div class="space-y-3 rounded-xl border border-slate-800 bg-slate-950/40 p-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="flex items-center gap-1.5 text-xs font-bold text-slate-300">
+                <SvgIcon name="star" size="13" class-name="text-amber-400" />
+                <span>امتیازهای جهانی (OMDb)</span>
+              </span>
+              <span class="text-[10px] text-slate-500">اختیاری</span>
+            </div>
+
+            <div class="space-y-1">
+              <label class="block text-[11px] font-semibold text-slate-400" for="cal-filter-imdb">حداقل امتیاز IMDb</label>
+              <select
+                id="cal-filter-imdb"
+                v-model.number="filterStore.filters.minImdbRating"
+                :class="selectClass"
+              >
+                <option v-for="v in imdbSteps" :key="v" :value="v">{{ imdbLabel(v) }}</option>
+              </select>
+            </div>
+
+            <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+              <div class="space-y-1">
+                <label class="block text-[11px] font-semibold text-slate-400" for="cal-filter-rt">حداقل Rotten Tomatoes</label>
+                <select id="cal-filter-rt" v-model.number="filterStore.filters.minRtScore" :class="selectClass">
+                  <option v-for="v in criticScoreSteps" :key="v" :value="v">{{ percentLabel(v) }}</option>
+                </select>
+              </div>
+
+              <div class="space-y-1">
+                <label class="block text-[11px] font-semibold text-slate-400" for="cal-filter-metascore">حداقل Metacritic</label>
+                <select id="cal-filter-metascore" v-model.number="filterStore.filters.minMetascore" :class="selectClass">
+                  <option v-for="v in criticScoreSteps" :key="v" :value="v">{{ percentLabel(v) }}</option>
+                </select>
+              </div>
+            </div>
+
+            <p class="text-[10px] leading-relaxed text-slate-500">
+              امتیاز Rotten Tomatoes از نظر منتقدان و Metacritic از میانگین نقدهاست. عنوان‌های بدون این داده‌ها هنگام فعال بودن این فیلترها نمایش داده نمی‌شوند.
+            </p>
           </div>
 
           <div class="space-y-3 rounded-xl border border-slate-800 bg-slate-950/40 p-3">

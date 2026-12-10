@@ -17,6 +17,21 @@ export interface SyncConfig {
   minMovieRuntimeMinutes: number;
   maxPagesPerSlice: number;
   trailerStats: TrailerStatsConfig;
+  omdb: OmdbConfig;
+}
+
+export interface OmdbConfig {
+  /** How long a successful or "not found" OMDb lookup is trusted. */
+  ttlDays: number;
+  /** Maximum OMDb lookups per sync run (the free key allows ~1000/day). */
+  budgetPerRun: number;
+  requestTimeoutMs: number;
+  maxRetries: number;
+  baseRetryDelayMs: number;
+  /** Minimum delay between two OMDb requests (free keys are rate limited). */
+  minRequestIntervalMs: number;
+  /** Abort the enrichment early when this many requests fail in a row. */
+  maxConsecutiveFailures: number;
 }
 
 export interface TrailerStatsConfig {
@@ -67,5 +82,16 @@ export const CONFIG: SyncConfig = {
     baseRetryDelayMs: 2000,
     maxConsecutiveRateLimits: 5,
     maxRunMs: 10 * 60 * 1000
+  },
+  omdb: {
+    ttlDays: 7,
+    // The free key allows ~1000 requests per day. Keep a safety margin for
+    // manual runs and retries; the remaining titles are picked up next run.
+    budgetPerRun: 400,
+    requestTimeoutMs: 10000,
+    maxRetries: 2,
+    baseRetryDelayMs: 1500,
+    minRequestIntervalMs: 250,
+    maxConsecutiveFailures: 10
   }
 };

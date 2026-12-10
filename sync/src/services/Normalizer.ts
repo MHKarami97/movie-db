@@ -219,6 +219,9 @@ export class Normalizer {
     const countries = title.countries.map((c) => c.code);
     const providers = this.collectProviderIds(title);
     const hasTrailer = this.hasTrailer(title);
+    const imdbRating = title.omdb?.imdbRating;
+    const rtScore = title.omdb?.rtScore;
+    const metascore = title.omdb?.metascore;
 
     if (title.type === 'movie') {
       // Find all distinct release dates across configured regions
@@ -262,7 +265,10 @@ export class Normalizer {
             countries,
             providers,
             hasTrailer,
-            popularity: title.popularity
+            popularity: title.popularity,
+            imdbRating,
+            rtScore,
+            metascore
           });
         }
       }
@@ -291,7 +297,10 @@ export class Normalizer {
           countries,
           providers,
           hasTrailer,
-          popularity: title.popularity
+          popularity: title.popularity,
+          imdbRating,
+          rtScore,
+          metascore
         });
       }
     }

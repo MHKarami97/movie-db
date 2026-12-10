@@ -75,6 +75,9 @@ jobs:
         continue-on-error: true
         env:
           TMDB_READ_TOKEN: ${{ secrets.TMDB_READ_TOKEN }}
+          # Optional: enables OMDb enrichment (RT / IMDb / Metacritic ...).
+          # Without it the sync still runs and simply skips that step.
+          OMDB_API_KEY: ${{ secrets.OMDB_API_KEY }}
           SYNC_REFRESH_BUDGET: ${{ github.event.inputs.refresh_budget }}
         run: |
           node sync/dist/index.js

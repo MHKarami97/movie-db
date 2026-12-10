@@ -202,6 +202,9 @@ export class DataRepository implements IDataRepository {
         rating: 8.2,
         voteCount: 5400,
         popularity: 128.4,
+        imdbRating: 8.5,
+        rtScore: 92,
+        metascore: 79,
         genreIds: [878, 12],
         originalLanguage: 'en',
         hasTrailer: true
@@ -299,7 +302,24 @@ export class DataRepository implements IDataRepository {
         rating: 8.2,
         voteCount: 5400,
         popularity: 128.4,
-        fetchedAt: Date.now()
+        fetchedAt: Date.now(),
+        omdb: {
+          imdbId: 'tt15239678',
+          rated: 'PG-13',
+          runtimeMinutes: 166,
+          genres: ['Action', 'Adventure', 'Drama'],
+          director: 'Denis Villeneuve',
+          writers: ['Denis Villeneuve', 'Jon Spaihts', 'Frank Herbert'],
+          actors: ['Timothée Chalamet', 'Zendaya', 'Rebecca Ferguson'],
+          awards: 'Won 2 Oscars. 73 wins & 175 nominations total',
+          imdbRating: 8.5,
+          imdbVotes: 560000,
+          rtScore: 92,
+          metascore: 79,
+          boxOffice: '$282,144,358',
+          fetchedAt: Date.now()
+        },
+        omdbCheckedAt: Date.now()
       };
     }
     return null;
@@ -336,7 +356,11 @@ export class DataRepository implements IDataRepository {
           hasTrailer: true,
           inCinemaNotOnline: false,
           status: 'Released',
-          releaseTypes: ['theatrical', 'digital']
+          releaseTypes: ['theatrical', 'digital'],
+          popularity: 128.4,
+          imdbRating: 8.5,
+          rtScore: 92,
+          metascore: 79
         }
       ],
       dictionaries: {

@@ -23,6 +23,11 @@ const routes: RouteRecordRaw[] = [
     component: () => import('../views/ListsView.vue')
   },
   {
+    path: '/poll',
+    name: 'poll',
+    component: () => import('../views/PollView.vue')
+  },
+  {
     path: '/settings',
     name: 'settings',
     component: () => import('../views/SettingsView.vue')

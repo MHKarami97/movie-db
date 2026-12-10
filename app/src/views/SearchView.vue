@@ -86,7 +86,7 @@ function getPoster(path: string | null | undefined): string {
         <SvgIcon name="filter" size="18" className="text-amber-400" />
         <span class="hidden sm:inline">فیلترها</span>
         <span
-          v-if="filterStore.selectedGenres.length > 0 || filterStore.minRating > 0 || filterStore.inCinemaNotOnline"
+          v-if="filterStore.selectedGenres.length > 0 || filterStore.minRating > 0 || filterStore.inCinemaNotOnline || filterStore.minImdbRating > 0 || filterStore.minRtScore > 0 || filterStore.minMetascore > 0"
           class="h-2 w-2 rounded-full bg-amber-400"
         ></span>
       </button>
@@ -198,7 +198,7 @@ function getPoster(path: string | null | undefined): string {
             <option v-for="o in SORT_OPTIONS" :key="o.key" :value="o.key">{{ o.label }}</option>
           </select>
         <button
-          v-if="filterStore.selectedGenres.length > 0 || filterStore.minRating > 0 || filterStore.inCinemaNotOnline"
+          v-if="filterStore.selectedGenres.length > 0 || filterStore.minRating > 0 || filterStore.inCinemaNotOnline || filterStore.minImdbRating > 0 || filterStore.minRtScore > 0 || filterStore.minMetascore > 0"
           type="button"
           @click="filterStore.resetFilters()"
           class="text-xs text-amber-400 hover:underline"

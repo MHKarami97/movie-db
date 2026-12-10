@@ -21,6 +21,36 @@ export interface CalendarItem {
   providers: number[];
   hasTrailer: boolean;
   popularity?: number;
+  /** OMDb / IMDb score (0..10), when available. */
+  imdbRating?: number;
+  /** Rotten Tomatoes Tomatometer (0..100), when available. */
+  rtScore?: number;
+  /** Metacritic Metascore (0..100), when available. */
+  metascore?: number;
+}
+
+/**
+ * Compact subset of the OMDb response. OMDb is used for scores and facts that
+ * TMDB does not expose (RT, Metacritic, IMDb votes, awards, box office...).
+ */
+export interface OmdbData {
+  imdbId: string;
+  rated?: string;
+  released?: string;
+  runtimeMinutes?: number;
+  genres: string[];
+  director?: string;
+  writers: string[];
+  actors: string[];
+  plot?: string;
+  awards?: string;
+  imdbRating?: number;
+  imdbVotes?: number;
+  rtScore?: number;
+  metascore?: number;
+  boxOffice?: string;
+  production?: string;
+  fetchedAt: number;
 }
 
 export interface RegionReleaseDates {
@@ -181,6 +211,10 @@ export interface TitleDetail {
   fetchedAt: number;
   schemaVersion?: number;
   primaryTrailer?: PrimaryTrailer | null;
+  /** OMDb enrichment; `null` means "asked, but no data was found". */
+  omdb?: OmdbData | null;
+  /** Epoch ms of the last OMDb lookup (successful or not found). */
+  omdbCheckedAt?: number;
 
   // TV specific
   seasons?: TvSeasonSummary[];
@@ -209,6 +243,9 @@ export interface CompactFilterRecord {
   status: string;
   releaseTypes: string[];
   popularity?: number;
+  imdbRating?: number;
+  rtScore?: number;
+  metascore?: number;
 }
 
 export interface FacetDictionaries {

@@ -89,9 +89,23 @@ describe('Normalizer', () => {
     expect(Normalizer.hasTrailer(normalized)).toBe(true);
     expect(normalized.watchProviders['US'].flatrate[0].name).toBe('Netflix');
 
+    normalized.omdb = {
+      imdbId: 'tt1375666',
+      genres: ['Action'],
+      writers: [],
+      actors: [],
+      imdbRating: 8.8,
+      rtScore: 87,
+      metascore: 74,
+      fetchedAt: 0
+    };
+
     const calendarItems = Normalizer.toCalendarItems(normalized);
     expect(calendarItems.length).toBeGreaterThan(0);
     expect(calendarItems.every((item) => item.popularity === 123.456)).toBe(true);
+    expect(calendarItems.every((item) => item.imdbRating === 8.8)).toBe(true);
+    expect(calendarItems.every((item) => item.rtScore === 87)).toBe(true);
+    expect(calendarItems.every((item) => item.metascore === 74)).toBe(true);
   });
 
   it('does not treat clips or featurettes as a trailer', () => {

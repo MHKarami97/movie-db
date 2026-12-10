@@ -8,13 +8,14 @@ const navItems = [
   { name: 'تقویم', path: '/', icon: 'calendar' },
   { name: 'جستجو', path: '/search', icon: 'search' },
   { name: 'لیست‌ها', path: '/lists', icon: 'bookmark' },
+  { name: 'نظرسنجی', path: '/poll', icon: 'star' },
   { name: 'تنظیمات', path: '/settings', icon: 'settings' }
 ];
 </script>
 
 <template>
   <nav class="fixed bottom-0 inset-x-0 z-40 border-t border-slate-800 bg-slate-950/95 backdrop-blur-lg pb-safe md:hidden">
-    <div class="grid grid-cols-4 h-16">
+    <div class="grid grid-cols-5 h-16">
       <router-link
         v-for="item in navItems"
         :key="item.path"

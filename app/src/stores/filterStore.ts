@@ -38,6 +38,9 @@ export const useFilterStore = defineStore('filter', () => {
   const inCinemaNotOnline = ref<boolean>(false);
   const hasTrailer = ref<boolean>(false);
   const selectedReleaseType = ref<string>('');
+  const minImdbRating = ref<number>(0);
+  const minRtScore = ref<number>(0);
+  const minMetascore = ref<number>(0);
 
   async function loadFacets() {
     if (titles.value.length > 0) return;
@@ -59,6 +62,9 @@ export const useFilterStore = defineStore('filter', () => {
       if (t.year > 0 && (t.year < yearFrom.value || t.year > yearTo.value)) return false;
       if (inCinemaNotOnline.value && !t.inCinemaNotOnline) return false;
       if (hasTrailer.value && !t.hasTrailer) return false;
+      if (minImdbRating.value > 0 && (t.imdbRating ?? 0) < minImdbRating.value) return false;
+      if (minRtScore.value > 0 && (t.rtScore ?? 0) < minRtScore.value) return false;
+      if (minMetascore.value > 0 && (t.metascore ?? 0) < minMetascore.value) return false;
 
       if (selectedGenres.value.length > 0) {
         const hasAllGenres = selectedGenres.value.every((gId) => t.genres.includes(gId));
@@ -91,6 +97,9 @@ export const useFilterStore = defineStore('filter', () => {
     inCinemaNotOnline.value = false;
     hasTrailer.value = false;
     selectedReleaseType.value = '';
+    minImdbRating.value = 0;
+    minRtScore.value = 0;
+    minMetascore.value = 0;
   }
 
   return {
@@ -110,6 +119,9 @@ export const useFilterStore = defineStore('filter', () => {
     inCinemaNotOnline,
     hasTrailer,
     selectedReleaseType,
+    minImdbRating,
+    minRtScore,
+    minMetascore,
     filteredTitles,
     sortKey,
     sortedTitles,
