@@ -2,6 +2,7 @@
 import { computed } from 'vue';
 import { TitleFacts } from '../../services/TitleFacts.js';
 import { WorkerClient } from '../../services/WorkerClient.js';
+import { trailerPagePath, videoTypeLabel } from '../../services/TrailerCatalog.js';
 import { TitleDetail } from '../../types/index.js';
 import CollapsibleSection from '../common/CollapsibleSection.vue';
 import PosterImage from '../common/PosterImage.vue';
@@ -41,9 +42,14 @@ const heading = 'mb-3 text-sm font-bold text-slate-100';
     <CollapsibleSection v-if="title.videos.length" title="ویدیوها" :count="title.videos.length">
       <ul class="space-y-1.5">
         <li v-for="v in title.videos" :key="v.key">
-          <a :href="`https://www.youtube.com/watch?v=${v.key}`" target="_blank" rel="noopener noreferrer" class="block truncate" dir="ltr">
-            ▶ {{ v.name }} ({{ v.type }})
-          </a>
+          <router-link
+            :to="trailerPagePath(title.type, title.id, v.key)"
+            class="flex items-center gap-1.5 rounded-lg px-1.5 py-1 text-slate-300 transition hover:bg-slate-800/60 hover:text-amber-300"
+          >
+            <span class="shrink-0 text-amber-400">▶</span>
+            <span class="min-w-0 truncate" dir="auto">{{ v.name }}</span>
+            <span class="shrink-0 text-[10px] text-slate-500">{{ videoTypeLabel(v.type) }}</span>
+          </router-link>
         </li>
       </ul>
     </CollapsibleSection>

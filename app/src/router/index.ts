@@ -13,6 +13,11 @@ const routes: RouteRecordRaw[] = [
     component: () => import('../views/TitleDetailView.vue')
   },
   {
+    path: '/trailer/:type/:id/:key',
+    name: 'title-trailer',
+    component: () => import('../views/TrailerDetailView.vue')
+  },
+  {
     path: '/search',
     name: 'search',
     component: () => import('../views/SearchView.vue')

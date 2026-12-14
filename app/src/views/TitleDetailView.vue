@@ -18,6 +18,7 @@ import SeasonList from '../components/title/SeasonList.vue';
 import BaseModal from '../components/common/BaseModal.vue';
 import ReviewEditor from '../components/review/ReviewEditor.vue';
 import { TitleFacts } from '../services/TitleFacts.js';
+import { trailerPagePath } from '../services/TrailerCatalog.js';
 import TitleExtras from '../components/title/TitleExtras.vue';
 import TitleActions from '../components/title/TitleActions.vue';
 import AddToListModal from '../components/title/AddToListModal.vue';
@@ -107,6 +108,12 @@ const primaryTrailer = computed(() => {
     null
   );
 });
+
+const primaryTrailerPath = computed(() =>
+  primaryTrailer.value
+    ? trailerPagePath(mediaType.value, titleId.value, primaryTrailer.value.key)
+    : ''
+);
 
 function compactNumber(value: number): string {
   const trim = (n: number): string => n.toFixed(1).replace(/\.0$/, '');
@@ -324,16 +331,14 @@ function getPoster(path: string | null): string {
                 <SvgIcon name="play" size="14" class-name="text-red-500" />
                 <span>آمار تریلر یوتیوب</span>
               </h3>
-              <a
-                v-if="primaryTrailer"
-                :href="`https://www.youtube.com/watch?v=${primaryTrailer.key}`"
-                target="_blank"
-                rel="noopener noreferrer"
+              <router-link
+                v-if="primaryTrailer && primaryTrailerPath"
+                :to="primaryTrailerPath"
                 class="inline-flex items-center gap-1 text-[11px] font-semibold text-amber-400 hover:underline"
               >
-                <span>تماشا</span>
-                <SvgIcon name="external-link" size="11" />
-              </a>
+                <span>صفحه تریلر</span>
+                <SvgIcon name="chevron-left" size="11" />
+              </router-link>
             </div>
 
             <div class="grid grid-cols-2 gap-2.5">
