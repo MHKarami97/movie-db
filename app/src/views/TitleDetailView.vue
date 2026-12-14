@@ -111,18 +111,6 @@ function formatCount(value: number): string {
   return PersianUtils.toPersianDigits(compactNumber(value));
 }
 
-function formatStatsDate(epochMs: number): string {
-  try {
-    return new Date(epochMs).toLocaleDateString('fa-IR', {
-      year: 'numeric',
-      month: 'long',
-      day: 'numeric'
-    });
-  } catch {
-    return '';
-  }
-}
-
 function getBackdrop(path: string | null): string {
   // w780 is enough for the blurred hero; avoids a larger original-size fetch.
   return workerClient.getImageUrl('w780', path);
