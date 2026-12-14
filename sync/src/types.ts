@@ -312,6 +312,8 @@ export interface AnalysisVideo {
   thumbnail: string;
   /** Canonical watch URL. */
   link: string;
+  /** Length in seconds, read from yt-dlp; `null` until it has been read. */
+  duration: number | null;
   /**
    * View count from the third-party Return YouTube Dislike API, never from
    * YouTube itself. `null` until the stats pass has fetched it.

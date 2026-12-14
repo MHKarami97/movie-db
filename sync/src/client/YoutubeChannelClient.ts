@@ -20,11 +20,14 @@ type FetchLike = (url: string, init?: RequestInit) => Promise<Response>;
  *    returns every upload; it is used the first time a channel is mirrored.
  *  - `fetchLatest` reads the official RSS/Atom feed, which only exposes the
  *    latest ~15 uploads; it is used for the 12-hourly refresh afterwards.
+ *  - `fetchDurations` fills in the length of videos, because the RSS feed does
+ *    not carry it.
  *  - `resolveChannelId` reads the channel page once to turn an `@handle` into
  *    the `UC...` id the RSS feed needs.
  *
  * View, like and dislike counts are never taken from YouTube: they come from
  * the third-party Return YouTube Dislike API in the stats pass of the job.
+ * Length in seconds does come from yt-dlp, which reads it from the video itself.
  */
 export class YoutubeChannelClient {
   private readonly fetchImpl: FetchLike;
@@ -33,6 +36,7 @@ export class YoutubeChannelClient {
   private readonly baseRetryDelayMs: number;
   private readonly ytDlpPath: string;
   private readonly archiveTimeoutMs: number;
+  private readonly durationTimeoutMs: number;
   private readonly log: (message: string) => void;
 
   constructor(options?: {
@@ -42,6 +46,7 @@ export class YoutubeChannelClient {
     baseRetryDelayMs?: number;
     ytDlpPath?: string;
     archiveTimeoutMs?: number;
+    durationTimeoutMs?: number;
     log?: (message: string) => void;
   }) {
     this.fetchImpl = options?.fetchImpl ?? fetch;
@@ -50,6 +55,7 @@ export class YoutubeChannelClient {
     this.baseRetryDelayMs = options?.baseRetryDelayMs ?? CONFIG.analysis.baseRetryDelayMs;
     this.ytDlpPath = (options?.ytDlpPath ?? process.env.YTDLP_PATH ?? CONFIG.analysis.ytDlpPath).trim();
     this.archiveTimeoutMs = options?.archiveTimeoutMs ?? CONFIG.analysis.archiveTimeoutMs;
+    this.durationTimeoutMs = options?.durationTimeoutMs ?? CONFIG.analysis.durationTimeoutMs;
     this.log = options?.log ?? (() => undefined);
   }
 
@@ -80,7 +86,20 @@ export class YoutubeChannelClient {
    */
   public async fetchArchive(channelUrl: string): Promise<YoutubeFeed> {
     const url = channelVideosUrl(channelUrl);
-    const json = await this.runYtDlp(url);
+    const json = await this.execYtDlp(
+      [
+        '--flat-playlist',
+        '--dump-single-json',
+        '--no-warnings',
+        '--ignore-errors',
+        '--extractor-args',
+        'youtubetab:approximate_date',
+        ...this.ytDlpNetworkArgs(),
+        url
+      ],
+      this.archiveTimeoutMs,
+      url
+    );
     const feed = parseYtDlpChannel(json, channelUrl);
 
     if (feed.videos.length === 0) {
@@ -91,21 +110,48 @@ export class YoutubeChannelClient {
     return feed;
   }
 
-  private runYtDlp(url: string): Promise<string> {
-    const args = [
-      '--flat-playlist',
-      '--dump-single-json',
-      '--no-warnings',
-      '--ignore-errors',
-      '--extractor-args',
-      'youtubetab:approximate_date',
-      '--retries',
-      '3',
-      '--socket-timeout',
-      '30',
-      url
-    ];
+  /**
+   * Reads the length of specific videos with one `yt-dlp` process. Used to
+   * backfill the duration of videos appended from the RSS feed, which does not
+   * carry it. Unknown lengths come back as `null`; the whole map is empty if
+   * yt-dlp is unavailable, so the caller keeps `null` and retries next run.
+   */
+  public async fetchDurations(ids: string[], timeoutMs?: number): Promise<Map<string, number | null>> {
+    const result = new Map<string, number | null>();
+    const unique = Array.from(new Set(ids.filter((id) => /^[0-9A-Za-z_-]{6,20}$/.test(id))));
+    if (unique.length === 0) return result;
 
+    const urls = unique.map((id) => `https://www.youtube.com/watch?v=${id}`);
+    const stdout = await this.execYtDlp(
+      [
+        '--skip-download',
+        '--no-warnings',
+        '--ignore-errors',
+        '--print',
+        '%(id)s\t%(duration)s',
+        ...this.ytDlpNetworkArgs(),
+        ...urls
+      ],
+      timeoutMs ?? this.durationTimeoutMs,
+      urls[0],
+      // A single unavailable video can make yt-dlp exit non-zero even though
+      // the other lines are fine; keep whatever was printed.
+      true
+    );
+
+    return parseYtDlpDurations(stdout);
+  }
+
+  private ytDlpNetworkArgs(): string[] {
+    return ['--retries', '3', '--socket-timeout', '30'];
+  }
+
+  private execYtDlp(
+    args: string[],
+    timeoutMs: number,
+    label: string,
+    tolerateFailure = false
+  ): Promise<string> {
     return new Promise((resolve, reject) => {
       let stdout = '';
       let stderr = '';
@@ -117,8 +163,8 @@ export class YoutubeChannelClient {
         if (settled) return;
         settled = true;
         child.kill();
-        reject(new Error(`yt-dlp timed out after ${this.archiveTimeoutMs}ms for ${url}`));
-      }, this.archiveTimeoutMs);
+        reject(new Error(`yt-dlp timed out after ${timeoutMs}ms for ${label}`));
+      }, timeoutMs);
 
       child.stdout?.on('data', (chunk: Buffer) => {
         stdout += chunk.toString('utf8');
@@ -146,10 +192,10 @@ export class YoutubeChannelClient {
         if (settled) return;
         settled = true;
         clearTimeout(timer);
-        if (code !== 0) {
+        if (code !== 0 && !tolerateFailure) {
           reject(
             new Error(
-              `yt-dlp exited with code ${code} for ${url}: ${stderr.trim().slice(0, 300)}`
+              `yt-dlp exited with code ${code} for ${label}: ${stderr.trim().slice(0, 300)}`
             )
           );
           return;
@@ -266,6 +312,8 @@ export function parseYoutubeFeed(xml: string): YoutubeFeed {
       publishedAt,
       thumbnail,
       link,
+      // The Atom feed has no length; the job backfills it with yt-dlp.
+      duration: null,
       views: null,
       likes: null,
       dislikes: null,
@@ -283,6 +331,7 @@ interface YtDlpEntry {
   title?: string;
   timestamp?: number | null;
   upload_date?: string | null;
+  duration?: number | null;
 }
 
 interface YtDlpChannel {
@@ -316,6 +365,10 @@ export function parseYtDlpChannel(raw: string, channelUrl: string): YoutubeFeed 
     seen.add(id);
 
     const publishedAt = toIsoFromTimestamp(entry.timestamp) || toIsoFromUploadDate(entry.upload_date);
+    const duration =
+      typeof entry.duration === 'number' && Number.isFinite(entry.duration) && entry.duration > 0
+        ? Math.round(entry.duration)
+        : null;
 
     videos.push({
       id,
@@ -323,6 +376,7 @@ export function parseYtDlpChannel(raw: string, channelUrl: string): YoutubeFeed 
       publishedAt,
       thumbnail: `https://i.ytimg.com/vi/${id}/mqdefault.jpg`,
       link: `https://www.youtube.com/watch?v=${id}`,
+      duration,
       views: null,
       likes: null,
       dislikes: null,
@@ -334,6 +388,23 @@ export function parseYtDlpChannel(raw: string, channelUrl: string): YoutubeFeed 
   const channelId = (json.channel_id ?? '').trim() || resolveChannelIdFromHtml(channelUrl) || '';
 
   return { channelId, channelTitle, videos };
+}
+
+/**
+ * Parses the `%(id)s\t%(duration)s` lines printed by `yt-dlp --print`.
+ * `NA` (or any non-positive number) becomes `null`; malformed lines are
+ * skipped.
+ */
+export function parseYtDlpDurations(stdout: string): Map<string, number | null> {
+  const result = new Map<string, number | null>();
+  for (const line of stdout.split(/\r?\n/)) {
+    const [rawId, rawDuration] = line.split('\t');
+    const id = (rawId ?? '').trim();
+    if (!/^[0-9A-Za-z_-]{6,20}$/.test(id)) continue;
+    const seconds = Number(rawDuration);
+    result.set(id, Number.isFinite(seconds) && seconds > 0 ? Math.round(seconds) : null);
+  }
+  return result;
 }
 
 function toIsoFromTimestamp(value: number | null | undefined): string {

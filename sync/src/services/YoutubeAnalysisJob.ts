@@ -16,6 +16,8 @@ export interface AnalysisFeedClient {
   fetchLatest(channelId: string): Promise<YoutubeFeed>;
   /** Full archive straight from YouTube; optional so simple fakes keep working. */
   fetchArchive?(channelUrl: string): Promise<YoutubeFeed>;
+  /** Lengths for specific videos; optional so simple fakes keep working. */
+  fetchDurations?(ids: string[]): Promise<Map<string, number | null>>;
 }
 
 /** The subset of the stats client the job needs; lets tests inject a fake. */
@@ -35,6 +37,7 @@ export interface YoutubeAnalysisJobOptions {
   statsTtlHours?: number;
   statsBudgetPerRun?: number;
   statsMaxRunMs?: number;
+  durationBudgetPerRun?: number;
 }
 
 export interface YoutubeAnalysisJobResult {
@@ -44,6 +47,7 @@ export interface YoutubeAnalysisJobResult {
   failed: number;
   written: number;
   statsFetched: number;
+  durationsFetched: number;
 }
 
 interface MergeResult {
@@ -58,7 +62,8 @@ interface MergeResult {
  * The first run of a channel reads its whole uploads list from YouTube through
  * `yt-dlp`; later runs only read the ~15 latest feed entries and append the
  * genuinely new ones. View/like/dislike counts come from the third-party
- * Return YouTube Dislike API in a separate, budgeted pass.
+ * Return YouTube Dislike API in a separate, budgeted pass. Video lengths come
+ * from yt-dlp in another bounded pass, because the feed does not report them.
  *
  * Each channel is isolated: resolving or downloading one channel can fail
  * without touching the others, and the previous file is kept so a temporary
@@ -72,6 +77,7 @@ export class YoutubeAnalysisJob {
   private readonly statsTtlHours: number;
   private readonly statsBudgetPerRun: number;
   private readonly statsMaxRunMs: number;
+  private readonly durationBudgetPerRun: number;
   private readonly now: Date;
   private readonly dryRun: boolean;
   private readonly log: (message: string) => void;
@@ -94,6 +100,7 @@ export class YoutubeAnalysisJob {
     this.statsTtlHours = options.statsTtlHours ?? CONFIG.analysis.stats.ttlHours;
     this.statsBudgetPerRun = options.statsBudgetPerRun ?? CONFIG.analysis.stats.budgetPerRun;
     this.statsMaxRunMs = options.statsMaxRunMs ?? CONFIG.analysis.stats.maxRunMs;
+    this.durationBudgetPerRun = options.durationBudgetPerRun ?? CONFIG.analysis.durationBudgetPerRun;
     this.now = options.now ?? new Date();
     this.dryRun = options.dryRun ?? false;
   }
@@ -105,6 +112,7 @@ export class YoutubeAnalysisJob {
     let failed = 0;
     let written = 0;
     let statsFetched = 0;
+    let durationsFetched = 0;
     let statsBudgetLeft = this.statsBudgetPerRun;
 
     for (const config of this.channels) {
@@ -134,6 +142,9 @@ export class YoutubeAnalysisJob {
 
         const merged = mergeVideos(existing?.videos ?? [], feed.videos);
 
+        const durations = await this.refreshDurations(merged.videos, this.durationBudgetPerRun);
+        durationsFetched += durations;
+
         const fetched = await this.refreshStats(merged.videos, statsBudgetLeft);
         statsFetched += fetched;
         statsBudgetLeft -= fetched;
@@ -157,7 +168,7 @@ export class YoutubeAnalysisJob {
 
         this.log(
           `${config.slug}: ${merged.videos.length} video(s) stored ` +
-            `(+${merged.added} new, ${merged.updated} updated, ${fetched} stats).`
+            `(+${merged.added} new, ${merged.updated} updated, ${durations} durations, ${fetched} stats).`
         );
       } catch (err) {
         failed++;
@@ -176,10 +187,39 @@ export class YoutubeAnalysisJob {
 
     this.log(
       `Done. channels=${summaries.length} added=${added} updated=${updated} ` +
-        `stats=${statsFetched} failed=${failed} written=${written} dryRun=${this.dryRun}`
+        `durations=${durationsFetched} stats=${statsFetched} failed=${failed} written=${written} dryRun=${this.dryRun}`
     );
 
-    return { index, added, updated, failed, written, statsFetched };
+    return { index, added, updated, failed, written, statsFetched, durationsFetched };
+  }
+
+  /**
+   * Fills the length of videos that do not have one yet. The RSS feed never
+   * reports it, so new uploads rely on this pass. It is bounded per run and a
+   * failure only leaves `null` behind, which is retried next run.
+   */
+  private async refreshDurations(videos: AnalysisVideo[], budget: number): Promise<number> {
+    if (!this.client.fetchDurations || budget <= 0) return 0;
+
+    const targets = videos.filter((video) => video.duration == null).slice(0, budget);
+    if (targets.length === 0) return 0;
+
+    try {
+      const durations = await this.client.fetchDurations(targets.map((video) => video.id));
+      let filled = 0;
+      for (const video of targets) {
+        const seconds = durations.get(video.id);
+        if (typeof seconds === 'number' && seconds > 0) {
+          video.duration = seconds;
+          filled++;
+        }
+      }
+      return filled;
+    } catch (err) {
+      const message = err instanceof Error ? err.message : String(err);
+      this.log(`duration backfill failed: ${message}`);
+      return 0;
+    }
   }
 
   /**
@@ -245,19 +285,23 @@ export function mergeVideos(existing: AnalysisVideo[], incoming: AnalysisVideo[]
 
     // Never lose facts we already stored and never reset the original publish
     // date. Stats are owned by the stats pass, so they are always carried over.
+    const duration =
+      typeof video.duration === 'number' && video.duration > 0 ? video.duration : previous.duration;
     const next: AnalysisVideo = {
       ...previous,
       title: video.title || previous.title,
       publishedAt: previous.publishedAt || video.publishedAt,
       thumbnail: video.thumbnail || previous.thumbnail,
-      link: video.link || previous.link
+      link: video.link || previous.link,
+      duration
     };
 
     if (
       next.title !== previous.title ||
       next.publishedAt !== previous.publishedAt ||
       next.thumbnail !== previous.thumbnail ||
-      next.link !== previous.link
+      next.link !== previous.link ||
+      next.duration !== previous.duration
     ) {
       byId.set(video.id, next);
       updated++;
@@ -280,6 +324,7 @@ function sanitizeVideo(video: AnalysisVideo): AnalysisVideo {
     publishedAt: video.publishedAt ?? '',
     thumbnail: video.thumbnail ?? '',
     link: video.link ?? '',
+    duration: typeof video.duration === 'number' && video.duration > 0 ? video.duration : null,
     views: typeof video.views === 'number' ? video.views : null,
     likes: typeof video.likes === 'number' ? video.likes : null,
     dislikes: typeof video.dislikes === 'number' ? video.dislikes : null,

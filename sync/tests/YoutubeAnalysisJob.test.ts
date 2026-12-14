@@ -6,6 +6,7 @@ import {
   channelVideosUrl,
   parseYoutubeFeed,
   parseYtDlpChannel,
+  parseYtDlpDurations,
   resolveChannelIdFromHtml,
   YoutubeFeed
 } from '../src/client/YoutubeChannelClient.js';
@@ -41,7 +42,7 @@ afterEach(() => {
 function video(
   id: string,
   publishedAt: string,
-  stats: Partial<Pick<AnalysisVideo, 'views' | 'likes' | 'dislikes' | 'statsAt'>> = {}
+  extra: Partial<Pick<AnalysisVideo, 'views' | 'likes' | 'dislikes' | 'statsAt' | 'duration'>> = {}
 ): AnalysisVideo {
   return {
     id,
@@ -49,10 +50,11 @@ function video(
     publishedAt,
     thumbnail: `https://i.ytimg.com/vi/${id}/mqdefault.jpg`,
     link: `https://www.youtube.com/watch?v=${id}`,
-    views: stats.views ?? null,
-    likes: stats.likes ?? null,
-    dislikes: stats.dislikes ?? null,
-    statsAt: stats.statsAt ?? 0
+    duration: extra.duration ?? null,
+    views: extra.views ?? null,
+    likes: extra.likes ?? null,
+    dislikes: extra.dislikes ?? null,
+    statsAt: extra.statsAt ?? 0
   };
 }
 
@@ -84,10 +86,21 @@ class FakeClient implements AnalysisFeedClient {
   public archiveByUrl = new Map<string, YoutubeFeed>();
   public failLatestOnce = false;
   public failArchiveOnce = false;
+  public durationRequests: string[][] = [];
+  public durations = new Map<string, number | null>();
+  public failDurations = false;
 
   public async resolveChannelId(channelUrl: string): Promise<string> {
     this.resolved.push(channelUrl);
     return CHANNEL_ID;
+  }
+
+  public async fetchDurations(ids: string[]): Promise<Map<string, number | null>> {
+    this.durationRequests.push(ids);
+    if (this.failDurations) throw new Error('yt-dlp unavailable');
+    const result = new Map<string, number | null>();
+    for (const id of ids) result.set(id, this.durations.get(id) ?? null);
+    return result;
   }
 
   public async fetchLatest(channelId: string): Promise<YoutubeFeed> {
@@ -136,7 +149,10 @@ describe('YoutubeAnalysisJob', () => {
     client.archiveByUrl.set(channels[0].url, {
       channelId: CHANNEL_ID,
       channelTitle: 'Filmbaz',
-      videos: [video('a', '2026-01-02T00:00:00+00:00'), video('b', '2026-01-01T00:00:00+00:00')]
+      videos: [
+        video('a', '2026-01-02T00:00:00+00:00', { duration: 754 }),
+        video('b', '2026-01-01T00:00:00+00:00', { duration: 61 })
+      ]
     });
 
     const result = await new YoutubeAnalysisJob({
@@ -158,6 +174,7 @@ describe('YoutubeAnalysisJob', () => {
     );
     expect(channelFile.channel).toMatchObject({ slug: 'filmbaz', title: 'Filmbaz', id: CHANNEL_ID });
     expect(channelFile.videos.map((v: AnalysisVideo) => v.id)).toEqual(['a', 'b']);
+    expect(channelFile.videos.map((v: AnalysisVideo) => v.duration)).toEqual([754, 61]);
 
     const index = JSON.parse(fs.readFileSync(path.join(dataDir, 'analysis', 'channels.json'), 'utf-8'));
     expect(index.channels).toHaveLength(1);
@@ -329,6 +346,94 @@ describe('analysis stats pass', () => {
   });
 });
 
+describe('analysis duration pass', () => {
+  it('backfills the duration of videos appended from the feed', async () => {
+    const dataDir = tempDir();
+    const channelFile = writeChannelFile(dataDir, [
+      video('old', '2025-12-01T00:00:00+00:00', { duration: 300 })
+    ]);
+
+    const client = new FakeClient();
+    client.feedByChannel.set(CHANNEL_ID, {
+      channelId: CHANNEL_ID,
+      channelTitle: 'Filmbaz',
+      videos: [video('new', '2026-01-02T00:00:00+00:00')]
+    });
+    client.durations.set('new', 642);
+
+    const result = await new YoutubeAnalysisJob({
+      dataDir,
+      client,
+      statsClient: new FakeStats(),
+      channels: [channels[0]],
+      now: new Date('2026-01-03T00:00:00Z'),
+      log: () => undefined
+    }).run();
+
+    expect(client.durationRequests).toEqual([['new']]);
+    expect(result.durationsFetched).toBe(1);
+    const stored = JSON.parse(fs.readFileSync(channelFile, 'utf-8'));
+    expect(stored.videos.map((v: AnalysisVideo) => [v.id, v.duration])).toEqual([
+      ['new', 642],
+      ['old', 300]
+    ]);
+  });
+
+  it('keeps null and still writes the channel when the backfill fails', async () => {
+    const dataDir = tempDir();
+    const channelFile = writeChannelFile(dataDir, [video('old', '2025-12-01T00:00:00+00:00')]);
+
+    const client = new FakeClient();
+    client.feedByChannel.set(CHANNEL_ID, {
+      channelId: CHANNEL_ID,
+      channelTitle: 'Filmbaz',
+      videos: [video('old', '2025-12-01T00:00:00+00:00')]
+    });
+    client.failDurations = true;
+
+    const result = await new YoutubeAnalysisJob({
+      dataDir,
+      client,
+      statsClient: new FakeStats(),
+      channels: [channels[0]],
+      now: new Date('2026-01-03T00:00:00Z'),
+      log: () => undefined
+    }).run();
+
+    expect(result.failed).toBe(0);
+    expect(result.durationsFetched).toBe(0);
+    const stored = JSON.parse(fs.readFileSync(channelFile, 'utf-8'));
+    expect(stored.videos[0].duration).toBeNull();
+  });
+
+  it('respects the per-run duration budget', async () => {
+    const dataDir = tempDir();
+    const client = new FakeClient();
+    client.archiveByUrl.set(channels[0].url, {
+      channelId: CHANNEL_ID,
+      channelTitle: 'Filmbaz',
+      videos: [
+        video('a', '2026-01-02T00:00:00+00:00'),
+        video('b', '2026-01-01T00:00:00+00:00')
+      ]
+    });
+    client.durations.set('a', 100).set('b', 200);
+
+    const result = await new YoutubeAnalysisJob({
+      dataDir,
+      client,
+      statsClient: new FakeStats(),
+      durationBudgetPerRun: 1,
+      channels: [channels[0]],
+      now: new Date('2026-01-03T00:00:00Z'),
+      log: () => undefined
+    }).run();
+
+    expect(client.durationRequests).toEqual([['a']]);
+    expect(result.durationsFetched).toBe(1);
+  });
+});
+
 describe('mergeVideos', () => {
   it('drops fields that are no longer stored, such as the old description', () => {
     const legacy = {
@@ -353,6 +458,24 @@ describe('mergeVideos', () => {
     const merged = mergeVideos([stored], [video('a', '2026-01-01T00:00:00+00:00')]);
 
     expect(merged.videos[0]).toMatchObject({ views: 5, likes: 2, dislikes: 1, statsAt: 123 });
+  });
+
+  it('keeps the stored duration when the feed omits it', () => {
+    const stored = video('a', '2026-01-01T00:00:00+00:00', { duration: 480 });
+
+    const merged = mergeVideos([stored], [video('a', '2026-01-01T00:00:00+00:00')]);
+
+    expect(merged.videos[0].duration).toBe(480);
+    expect(merged.updated).toBe(0);
+  });
+
+  it('takes a better duration from the archive and reports the update', () => {
+    const stored = video('a', '2026-01-01T00:00:00+00:00');
+
+    const merged = mergeVideos([stored], [video('a', '2026-01-01T00:00:00+00:00', { duration: 480 })]);
+
+    expect(merged.videos[0].duration).toBe(480);
+    expect(merged.updated).toBe(1);
   });
 });
 
@@ -399,6 +522,7 @@ describe('YouTube feed parsing', () => {
       publishedAt: '2026-01-02T10:00:00+00:00',
       thumbnail: 'https://i.ytimg.com/vi/abc123/hqdefault.jpg',
       link: 'https://www.youtube.com/watch?v=abc123',
+      duration: null,
       views: null,
       likes: null,
       dislikes: null,
@@ -412,8 +536,8 @@ describe('YouTube feed parsing', () => {
       channel_id: CHANNEL_ID,
       channel: 'Filmbaz',
       entries: [
-        { id: 'vidAAAAAAAA', title: 'First', timestamp: 1767225600 },
-        { id: 'vidBBBBBBBB', title: 'Second', upload_date: '20251201' },
+        { id: 'vidAAAAAAAA', title: 'First', timestamp: 1767225600, duration: 754 },
+        { id: 'vidBBBBBBBB', title: 'Second', upload_date: '20251201', duration: 61.4 },
         { id: 'vidCCCCCCCC', title: 'Undated' },
         { id: 'bad id!', title: 'Skipped' },
         null
@@ -429,9 +553,21 @@ describe('YouTube feed parsing', () => {
     expect(feed.videos[1].publishedAt).toBe('2025-12-01T00:00:00+00:00');
     expect(feed.videos[2].publishedAt).toBe('');
     expect(feed.videos[0].thumbnail).toBe('https://i.ytimg.com/vi/vidAAAAAAAA/mqdefault.jpg');
+    expect(feed.videos.map((v) => v.duration)).toEqual([754, 61, null]);
   });
 
   it('rejects invalid yt-dlp JSON', () => {
     expect(() => parseYtDlpChannel('not json', 'https://www.youtube.com/@Filmbaz')).toThrow(/invalid JSON/);
+  });
+
+  it('parses the duration lines printed by yt-dlp', () => {
+    const stdout = ['vidAAAAAAAA\t754', 'vidBBBBBBBB\tNA', 'vidCCCCCCCC\t0', 'garbage line'].join('\n');
+
+    const durations = parseYtDlpDurations(stdout);
+
+    expect(durations.get('vidAAAAAAAA')).toBe(754);
+    expect(durations.get('vidBBBBBBBB')).toBeNull();
+    expect(durations.get('vidCCCCCCCC')).toBeNull();
+    expect(durations.size).toBe(3);
   });
 });

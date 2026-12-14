@@ -96,9 +96,9 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Install yt-dlp for the full channel archive
-        # Only the first run of a channel needs the full list; the 12-hourly
-        # refresh uses the public RSS feed and does not call yt-dlp.
+      - name: Install yt-dlp for the channel archive and video lengths
+        # The first run of a channel needs the full list; later runs only need
+        # it to read the length of videos the RSS feed cannot report.
         run: |
           python -m pip install --upgrade pip
           python -m pip install -U yt-dlp
@@ -110,7 +110,8 @@ jobs:
         # analysis/<slug>.json per channel. A channel that fails keeps its
         # previous file and never stops the catalog sync or other channels.
         # The first run reads the whole uploads list from YouTube via yt-dlp;
-        # later runs only append the ~15 latest feed entries.
+        # later runs only append the ~15 latest feed entries, then fill in the
+        # length of the new ones (the feed does not carry it).
         continue-on-error: true
         timeout-minutes: 20
         run: |

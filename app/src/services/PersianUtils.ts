@@ -45,4 +45,16 @@ export class PersianUtils {
     if (gapDays > 0) return `${this.toPersianDigits(gapDays)} روز پس از اکران سینمایی`;
     return `${this.toPersianDigits(Math.abs(gapDays))} روز پیش از اکران`;
   }
+
+  /** `754` → `۱۲:۳۴`; `3725` → `۱:۰۲:۰۵`. Empty for an unknown length. */
+  public static formatClockDuration(seconds: number | null | undefined): string {
+    if (seconds === null || seconds === undefined || seconds <= 0) return '';
+    const total = Math.round(seconds);
+    const hours = Math.floor(total / 3600);
+    const minutes = Math.floor((total % 3600) / 60);
+    const secs = total % 60;
+    const pad = (value: number): string => String(value).padStart(2, '0');
+    const clock = hours > 0 ? `${hours}:${pad(minutes)}:${pad(secs)}` : `${minutes}:${pad(secs)}`;
+    return this.toPersianDigits(clock);
+  }
 }

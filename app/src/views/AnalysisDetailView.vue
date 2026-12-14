@@ -17,13 +17,16 @@ const workerClient = new WorkerClient();
 
 const channelFile = ref<AnalysisChannelFile | null>(null);
 const loading = ref(true);
-// The player is open by default; YouTube is filtered in Iran, so it degrades to
-// a poster if the embed never loads.
+// The player is open by default; YouTube is filtered in Iran, so the embed is
+// only rendered after a reachability probe, and degrades to a poster otherwise.
 const embedOpen = ref(true);
-const embedStatus = ref<'loading' | 'loaded' | 'failed'>('loading');
+type EmbedStatus = 'probe' | 'loading' | 'loaded' | 'failed';
+const embedStatus = ref<EmbedStatus>('probe');
 const coverFailed = ref(false);
 let embedTimer: ReturnType<typeof setTimeout> | null = null;
-const EMBED_TIMEOUT_MS = 8000;
+let embedProbeToken = 0;
+const EMBED_PROBE_TIMEOUT_MS = 5000;
+const EMBED_LOAD_TIMEOUT_MS = 8000;
 
 const slug = computed(() => String(route.params.slug || ''));
 const videoId = computed(() => String(route.params.videoId || ''));
@@ -156,6 +159,10 @@ function formatCount(value: number | null): string {
           <span v-if="video.publishedAt" class="flex items-center gap-1">
             <SvgIcon name="calendar" size="12" />
             {{ formatDate(video.publishedAt) }}
+          </span>
+          <span v-if="video.duration" class="flex items-center gap-1">
+            <SvgIcon name="clock" size="12" />
+            {{ PersianUtils.formatClockDuration(video.duration) }}
           </span>
           <span v-if="video.views != null" class="flex items-center gap-1">
             <SvgIcon name="eye" size="12" />

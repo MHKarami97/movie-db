@@ -6,7 +6,8 @@ import SearchableDropdown from '../common/SearchableDropdown.vue';
 import {
   AnalysisFilters,
   countActiveAnalysisFilters,
-  createDefaultAnalysisFilters
+  createDefaultAnalysisFilters,
+  formatDurationLabel
 } from './analysisFilters.js';
 
 const props = defineProps<{ open: boolean; resultCount: number }>();
@@ -16,6 +17,7 @@ const filters = defineModel<AnalysisFilters>({ required: true });
 const viewSteps = [0, 100, 500, 1000, 5000, 10_000, 50_000, 100_000, 500_000, 1_000_000];
 const likeSteps = [0, 10, 50, 100, 500, 1000, 5000, 10_000, 50_000, 100_000];
 const dislikeSteps = [0, 10, 50, 100, 500, 1000, 5000, 10_000, 50_000];
+const durationSteps = [0, 60, 180, 300, 600, 900, 1200, 1800, 2700, 3600, 5400, 7200];
 
 type DropdownOption = { value: number; label: string; keywords?: string };
 
@@ -48,6 +50,21 @@ function numberOptions(
 const viewOptions = numberOptions(viewSteps, atLeastLabel);
 const likeOptions = numberOptions(likeSteps, atLeastLabel);
 const dislikeOptions = numberOptions(dislikeSteps, atMostLabel);
+
+function durationOptions(label: (value: number) => string): DropdownOption[] {
+  return durationSteps.map((value) => ({
+    value,
+    label: label(value),
+    keywords: value === 0 ? 'همه هر بدون محدودیت' : PersianUtils.toPersianDigits(value)
+  }));
+}
+
+const minDurationOptions = durationOptions((value) =>
+  value === 0 ? 'بدون محدودیت' : `${formatDurationLabel(value)} یا بیشتر`
+);
+const maxDurationOptions = durationOptions((value) =>
+  value === 0 ? 'بدون محدودیت' : `${formatDurationLabel(value)} یا کمتر`
+);
 
 const activeCount = computed(() => countActiveAnalysisFilters(filters.value));
 
@@ -120,8 +137,8 @@ onUnmounted(() => {
         <div class="flex-1 space-y-5 overflow-y-auto p-4 pb-6">
           <div class="rounded-xl border border-slate-800 bg-slate-950/40 p-3">
             <p class="text-[11px] leading-relaxed text-slate-400">
-              این فیلترها بر اساس آمار بازدید، لایک و دیسلایک سرویس Return YouTube Dislike عمل می‌کنند.
-              ویدیوهایی که هنوز آمارشان گرفته نشده، هنگام فعال بودن این فیلترها نمایش داده نمی‌شوند.
+              این فیلترها بر اساس آمار بازدید، لایک و دیسلایک سرویس Return YouTube Dislike و مدت ویدیو عمل می‌کنند.
+              ویدیوهایی که هنوز آمار یا مدتشان ثبت نشده، هنگام فعال بودن این فیلترها نمایش داده نمی‌شوند.
             </p>
           </div>
 
@@ -165,6 +182,36 @@ onUnmounted(() => {
               aria-label="حداکثر دیسلایک"
               @update:model-value="setFilter('maxDislikes', $event)"
             />
+          </div>
+
+          <div class="space-y-3 border-t border-slate-800 pt-4">
+            <div class="space-y-2">
+              <label class="block text-xs font-bold text-slate-400" for="analysis-filter-min-duration">حداقل مدت</label>
+              <SearchableDropdown
+                id="analysis-filter-min-duration"
+                :active="props.open"
+                :model-value="filters.minDuration"
+                :options="minDurationOptions"
+                placeholder="بدون محدودیت"
+                search-placeholder="جستجوی مدت..."
+                aria-label="حداقل مدت ویدیو"
+                @update:model-value="setFilter('minDuration', $event)"
+              />
+            </div>
+
+            <div class="space-y-2">
+              <label class="block text-xs font-bold text-slate-400" for="analysis-filter-max-duration">حداکثر مدت</label>
+              <SearchableDropdown
+                id="analysis-filter-max-duration"
+                :active="props.open"
+                :model-value="filters.maxDuration"
+                :options="maxDurationOptions"
+                placeholder="بدون محدودیت"
+                search-placeholder="جستجوی مدت..."
+                aria-label="حداکثر مدت ویدیو"
+                @update:model-value="setFilter('maxDuration', $event)"
+              />
+            </div>
           </div>
         </div>
 

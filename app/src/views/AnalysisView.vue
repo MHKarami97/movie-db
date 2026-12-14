@@ -497,6 +497,12 @@ function thumbnailUrl(video: AnalysisVideo): string {
               >
                 دیده‌ام
               </span>
+              <span
+                v-if="row.video.duration"
+                class="absolute bottom-2 left-2 rounded-md bg-black/80 px-1.5 py-0.5 text-[10px] font-bold tabular-nums text-slate-100"
+              >
+                {{ PersianUtils.formatClockDuration(row.video.duration) }}
+              </span>
             </router-link>
 
             <div class="min-w-0 flex-1 space-y-2.5">
@@ -511,6 +517,10 @@ function thumbnailUrl(video: AnalysisVideo): string {
                 <span v-if="row.video.publishedAt" class="flex items-center gap-1">
                   <SvgIcon name="calendar" size="12" />
                   {{ formatDate(row.video.publishedAt) }}
+                </span>
+                <span v-if="row.video.duration" class="flex items-center gap-1">
+                  <SvgIcon name="clock" size="12" />
+                  {{ PersianUtils.formatClockDuration(row.video.duration) }}
                 </span>
                 <span v-if="row.video.views != null" class="flex items-center gap-1">
                   <SvgIcon name="eye" size="12" />

@@ -34,6 +34,13 @@ export interface AnalysisConfig {
   ytDlpPath: string;
   /** Soft timeout for the whole archive extraction. */
   archiveTimeoutMs: number;
+  /**
+   * Videos whose length is unknown (the RSS feed never carries it) are
+   * backfilled with yt-dlp; this caps the batch per run.
+   */
+  durationBudgetPerRun: number;
+  /** Soft timeout for one duration backfill batch. */
+  durationTimeoutMs: number;
   requestTimeoutMs: number;
   maxRetries: number;
   baseRetryDelayMs: number;
@@ -145,6 +152,10 @@ export const CONFIG: SyncConfig = {
     // supplies the latest uploads.
     ytDlpPath: 'yt-dlp',
     archiveTimeoutMs: 10 * 60 * 1000,
+    // The RSS feed only reports title/date, so new videos get their length
+    // from yt-dlp. A small batch per run keeps the extra work bounded.
+    durationBudgetPerRun: 25,
+    durationTimeoutMs: 5 * 60 * 1000,
     requestTimeoutMs: 20000,
     maxRetries: 2,
     baseRetryDelayMs: 2000,

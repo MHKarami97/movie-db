@@ -350,6 +350,8 @@ export interface AnalysisVideo {
   publishedAt: string;
   thumbnail: string;
   link: string;
+  /** Length in seconds from yt-dlp; `null` until it has been read. */
+  duration: number | null;
   /** View count from Return YouTube Dislike, never from YouTube itself. */
   views: number | null;
   likes: number | null;
