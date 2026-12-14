@@ -10,9 +10,16 @@ import { useInfiniteScroll } from '../composables/useInfiniteScroll.js';
 import EmptyState from '../components/common/EmptyState.vue';
 import SvgIcon from '../components/common/SvgIcon.vue';
 import AnalysisControls from '../components/analysis/AnalysisControls.vue';
+import AnalysisFilterDrawer from '../components/analysis/AnalysisFilterDrawer.vue';
+import {
+  AnalysisFilters,
+  countActiveAnalysisFilters,
+  createDefaultAnalysisFilters,
+  matchesAnalysisFilters
+} from '../components/analysis/analysisFilters.js';
 
 type FilterTab = 'all' | 'watched' | 'unwatched' | 'rated';
-type SortMode = 'newest' | 'oldest' | 'rating' | 'views';
+type SortMode = 'newest' | 'oldest' | 'rating' | 'views' | 'likes';
 
 interface VideoRow {
   video: AnalysisVideo;
@@ -39,6 +46,18 @@ const searchQuery = ref('');
 const activeFilter = ref<FilterTab>('all');
 const sortBy = ref<SortMode>('newest');
 const listTop = ref<HTMLElement | null>(null);
+const filters = ref<AnalysisFilters>(createDefaultAnalysisFilters());
+const showFilters = ref(false);
+
+const activeFilterCount = computed(() => countActiveAnalysisFilters(filters.value));
+
+const sortOptions: ReadonlyArray<{ key: SortMode; label: string }> = [
+  { key: 'newest', label: 'تازه‌ترین' },
+  { key: 'oldest', label: 'قدیمی‌ترین' },
+  { key: 'views', label: 'بازدید' },
+  { key: 'likes', label: 'لایک' },
+  { key: 'rating', label: 'امتیاز من' }
+];
 
 const channelCache = new Map<string, AnalysisChannelFile>();
 
@@ -133,6 +152,7 @@ const filteredRows = computed<VideoRow[]>(() => {
     if (activeFilter.value === 'watched' && !row.watched) return false;
     if (activeFilter.value === 'unwatched' && row.watched) return false;
     if (activeFilter.value === 'rated' && row.rating === null) return false;
+    if (!matchesAnalysisFilters(filters.value, row.video)) return false;
 
     if (query) {
       const haystack = PersianUtils.normalizePersianText(row.video.title);
@@ -150,6 +170,10 @@ const filteredRows = computed<VideoRow[]>(() => {
       const diff = (b.video.views ?? -1) - (a.video.views ?? -1);
       if (diff !== 0) return diff;
     }
+    if (sortBy.value === 'likes') {
+      const diff = (b.video.likes ?? -1) - (a.video.likes ?? -1);
+      if (diff !== 0) return diff;
+    }
     if (sortBy.value === 'oldest') {
       return a.video.publishedAt.localeCompare(b.video.publishedAt);
     }
@@ -163,7 +187,7 @@ const { visibleCount, reset: resetVisible } = useInfiniteScroll(
 );
 const visibleRows = computed(() => filteredRows.value.slice(0, visibleCount.value));
 
-watch([activeSlug, activeFilter, searchQuery, sortBy], resetVisible);
+watch([activeSlug, activeFilter, searchQuery, sortBy, filters], resetVisible, { deep: true });
 
 const totals = computed(() => {
   const rated = rows.value.filter((row) => row.rating !== null);
@@ -200,6 +224,7 @@ function formatViews(views: number | null): string {
 function clearFilters(): void {
   searchQuery.value = '';
   activeFilter.value = 'all';
+  filters.value = createDefaultAnalysisFilters();
 }
 
 function youtubeUrl(video: AnalysisVideo): string {
@@ -362,20 +387,53 @@ function thumbnailUrl(video: AnalysisVideo): string {
           </button>
         </div>
 
-        <div class="flex flex-wrap items-center justify-between gap-3">
-          <h3 class="text-sm font-bold text-slate-200">
-            {{ activeChannelTitle }}
-          </h3>
-          <select
-            v-model="sortBy"
-            aria-label="مرتب‌سازی تحلیل‌ها"
-            class="rounded-lg border border-slate-800 bg-slate-900 py-1 pr-2 text-xs text-slate-200"
-          >
-            <option value="newest">تازه‌ترین</option>
-            <option value="oldest">قدیمی‌ترین</option>
-            <option value="rating">امتیاز من</option>
-            <option value="views">بیشترین بازدید</option>
-          </select>
+        <div class="space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <h3 class="min-w-0 truncate text-sm font-bold text-slate-200">
+              {{ activeChannelTitle }}
+            </h3>
+            <button
+              type="button"
+              class="inline-flex shrink-0 items-center gap-2 rounded-xl border border-slate-800 bg-slate-950 px-3 py-2 text-xs font-semibold text-slate-200 transition hover:border-slate-700"
+              aria-label="فیلتر تحلیل‌ها"
+              @click="showFilters = true"
+            >
+              <SvgIcon name="filter" size="14" class-name="shrink-0 text-amber-400" />
+              <span class="whitespace-nowrap">فیلترها</span>
+              <span
+                v-if="activeFilterCount > 0"
+                class="shrink-0 rounded-full bg-amber-500 px-1.5 text-[10px] font-bold leading-4 text-slate-950"
+              >
+                {{ PersianUtils.toPersianDigits(activeFilterCount) }}
+              </span>
+            </button>
+          </div>
+
+          <div class="space-y-1.5">
+            <span class="block text-[11px] font-bold text-slate-400">مرتب‌سازی</span>
+            <div
+              class="flex flex-wrap gap-1 rounded-xl border border-slate-800 bg-slate-950 p-1"
+              role="tablist"
+              aria-label="مرتب‌سازی تحلیل‌ها"
+            >
+              <button
+                v-for="option in sortOptions"
+                :key="option.key"
+                type="button"
+                role="tab"
+                :aria-selected="sortBy === option.key"
+                class="flex-1 whitespace-nowrap rounded-lg px-2.5 py-1.5 text-[11px] font-medium transition sm:text-xs"
+                :class="
+                  sortBy === option.key
+                    ? 'bg-amber-500 font-bold text-slate-950 shadow-sm'
+                    : 'text-slate-400 hover:text-slate-200'
+                "
+                @click="sortBy = option.key"
+              >
+                {{ option.label }}
+              </button>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -492,5 +550,12 @@ function thumbnailUrl(video: AnalysisVideo): string {
         </div>
       </div>
     </template>
+
+    <AnalysisFilterDrawer
+      v-model="filters"
+      :open="showFilters"
+      :result-count="filteredRows.length"
+      @close="showFilters = false"
+    />
   </div>
 </template>

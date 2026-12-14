@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, onMounted, ref, watch } from 'vue';
+import { computed, onMounted, onUnmounted, ref, watch } from 'vue';
 import { useRoute } from 'vue-router';
 import { AnalysisChannelFile, AnalysisVideo } from '../types/index.js';
 import { DataRepository } from '../services/DataRepository.js';
@@ -17,7 +17,13 @@ const workerClient = new WorkerClient();
 
 const channelFile = ref<AnalysisChannelFile | null>(null);
 const loading = ref(true);
-const embedOpen = ref(false);
+// The player is open by default; YouTube is filtered in Iran, so it degrades to
+// a poster if the embed never loads.
+const embedOpen = ref(true);
+const embedStatus = ref<'loading' | 'loaded' | 'failed'>('loading');
+const coverFailed = ref(false);
+let embedTimer: ReturnType<typeof setTimeout> | null = null;
+const EMBED_TIMEOUT_MS = 8000;
 
 const slug = computed(() => String(route.params.slug || ''));
 const videoId = computed(() => String(route.params.videoId || ''));
@@ -41,16 +47,51 @@ const thumbnailUrl = computed(() =>
 
 async function load(): Promise<void> {
   loading.value = true;
-  embedOpen.value = false;
+  coverFailed.value = false;
   try {
     channelFile.value = slug.value ? await dataRepo.getAnalysisChannel(slug.value) : null;
   } finally {
     loading.value = false;
+    startEmbedWatch();
   }
+}
+
+/**
+ * The embed is open by default, but YouTube may be unreachable without a VPN.
+ * If the iframe never reports a load, swap it for the poster so the page does
+ * not keep a blank black box.
+ */
+function clearEmbedTimer(): void {
+  if (embedTimer !== null) {
+    clearTimeout(embedTimer);
+    embedTimer = null;
+  }
+}
+
+function startEmbedWatch(): void {
+  clearEmbedTimer();
+  embedStatus.value = 'loading';
+  if (!embedOpen.value) return;
+  embedTimer = setTimeout(() => {
+    embedTimer = null;
+    if (embedStatus.value === 'loading') embedStatus.value = 'failed';
+  }, EMBED_TIMEOUT_MS);
+}
+
+function onEmbedLoad(): void {
+  clearEmbedTimer();
+  embedStatus.value = 'loaded';
+}
+
+function retryEmbed(): void {
+  embedStatus.value = 'loading';
+  startEmbedWatch();
 }
 
 onMounted(load);
 watch([slug, videoId], load);
+watch(embedOpen, startEmbedWatch);
+onUnmounted(clearEmbedTimer);
 
 function formatDate(iso: string): string {
   if (!iso) return '';
@@ -93,14 +134,18 @@ function formatCount(value: number | null): string {
 
     <template v-else>
       <!-- Cover: the thumbnail is the first thing on the page. -->
-      <div class="overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/40">
+      <div class="relative overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/40">
         <img
-          v-if="thumbnailUrl"
+          v-if="thumbnailUrl && !coverFailed"
           :src="thumbnailUrl"
           :alt="video.title"
           crossorigin="anonymous"
           class="aspect-video w-full object-cover"
+          @error="coverFailed = true"
         />
+        <div v-else class="flex aspect-video w-full items-center justify-center bg-slate-900">
+          <SvgIcon name="play" size="40" class-name="text-slate-700" />
+        </div>
       </div>
 
       <div class="space-y-2">
@@ -162,8 +207,9 @@ function formatCount(value: number | null): string {
           </button>
 
           <div v-if="embedOpen" class="mt-3 overflow-hidden rounded-xl border border-slate-800 bg-black">
-            <div class="aspect-video w-full">
+            <div class="relative aspect-video w-full">
               <iframe
+                v-if="embedStatus !== 'failed'"
                 :src="embedUrl"
                 :title="video.title"
                 class="h-full w-full"
@@ -171,7 +217,41 @@ function formatCount(value: number | null): string {
                 referrerpolicy="strict-origin-when-cross-origin"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 allowfullscreen
+                @load="onEmbedLoad"
               ></iframe>
+
+              <!-- Fallback poster when the embed cannot load (e.g. no VPN). -->
+              <div v-else class="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-slate-950 px-4 text-center">
+                <img
+                  v-if="thumbnailUrl && !coverFailed"
+                  :src="thumbnailUrl"
+                  :alt="video.title"
+                  crossorigin="anonymous"
+                  class="absolute inset-0 h-full w-full object-cover opacity-40"
+                  @error="coverFailed = true"
+                />
+                <div class="relative z-10 flex flex-col items-center gap-2">
+                  <SvgIcon name="play" size="34" class-name="text-slate-500" />
+                  <p class="text-xs font-bold text-slate-300">پخش‌کننده در دسترس نیست</p>
+                  <p class="max-w-xs text-[11px] leading-5 text-slate-400">
+                    برای پخش داخلی به VPN نیاز است. می‌توانید دوباره تلاش کنید یا ویدیو را در یوتیوب ببینید.
+                  </p>
+                  <button
+                    type="button"
+                    class="rounded-lg border border-slate-700 bg-slate-800 px-3 py-1.5 text-[11px] font-bold text-slate-200 transition hover:bg-slate-700"
+                    @click="retryEmbed"
+                  >
+                    تلاش دوباره
+                  </button>
+                </div>
+              </div>
+
+              <div
+                v-if="embedStatus === 'loading'"
+                class="pointer-events-none absolute inset-0 flex items-center justify-center bg-slate-950/70"
+              >
+                <div class="h-6 w-6 animate-spin rounded-full border-2 border-slate-700 border-t-amber-400" aria-hidden="true"></div>
+              </div>
             </div>
           </div>
         </div>
