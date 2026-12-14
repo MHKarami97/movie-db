@@ -259,7 +259,7 @@ function formatDate(iso: string): string {
       <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-3 text-center">
         <span class="block text-[10px] text-slate-400">میانگین امتیاز من</span>
         <span class="mt-1 block text-lg font-extrabold text-violet-300">
-          {{ scopeStats.average === null ? '—' : PersianUtils.toPersianDigits(scopeStats.average) }}
+          {{ scopeStats.average === null ? '-' : PersianUtils.toPersianDigits(scopeStats.average) }}
         </span>
       </div>
     </div>
@@ -395,7 +395,7 @@ function formatDate(iso: string): string {
         <span class="text-[11px] text-slate-500">
           نمایش {{ PersianUtils.toPersianDigits(visibleRows.length) }} از
           {{ PersianUtils.toPersianDigits(filteredRows.length) }} فیلم
-          <template v-if="visibleRows.length < filteredRows.length"> — برای دیدن بقیه به پایین اسکرول کنید</template>
+          <template v-if="visibleRows.length < filteredRows.length"> - برای دیدن بقیه به پایین اسکرول کنید</template>
         </span>
       </div>
     </div>

@@ -19,15 +19,20 @@ const heading = 'mb-3 text-sm font-bold text-slate-100';
   <div class="space-y-4 text-xs text-slate-300">
     <section :class="box">
       <h3 :class="heading">مشخصات اثر</h3>
-      <dl class="grid gap-5 sm:grid-cols-2">
-        <div v-for="f in facts" :key="f.label" class="min-w-0">
-          <dt class="text-slate-400">{{ f.label }}</dt>
-          <dd class="break-words text-slate-200" dir="auto">{{ f.value }}</dd>
+      <dl class="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+        <div v-for="f in facts" :key="f.label" class="min-w-0 rounded-xl border border-slate-800 bg-slate-950/50 px-3 py-2">
+          <dt class="text-[10px] font-medium text-slate-400">{{ f.label }}</dt>
+          <dd class="mt-0.5 break-words text-right text-[13px] font-semibold text-slate-100" dir="auto">{{ f.value }}</dd>
         </div>
       </dl>
-      <p v-if="actors.length" class="mt-3" dir="auto">{{ actors.join(', ') }}</p>
-      <div class="mt-3 flex flex-wrap gap-3">
-        <a v-for="l in links" :key="l.label" :href="l.value" target="_blank" rel="noopener noreferrer" class="font-bold text-amber-400">{{ l.label }}</a>
+      <div v-if="actors.length" class="mt-2 min-w-0 rounded-xl border border-slate-800 bg-slate-950/50 px-3 py-2">
+        <span class="block text-[10px] font-medium text-slate-400">بازیگران</span>
+        <p class="mt-0.5 break-words text-right text-[13px] font-semibold text-slate-100" dir="auto">{{ actors.join(', ') }}</p>
+      </div>
+      <div v-if="links.length" class="mt-3 flex flex-wrap items-center gap-2">
+        <span class="text-[10px] text-slate-500">پیوندها:</span>
+        <a v-for="l in links" :key="l.label" :href="l.value" target="_blank" rel="noopener noreferrer"
+          class="rounded-md bg-slate-800 px-2 py-1 text-[11px] font-bold text-amber-400 transition hover:bg-slate-700">{{ l.label }}</a>
       </div>
     </section>
 

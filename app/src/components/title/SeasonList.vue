@@ -51,7 +51,7 @@ function toggleSeason(seasonNumber: number) {
 
     <p v-if="nextEpisode?.overview" class="text-xs text-slate-300" dir="auto">{{ nextEpisode.overview }}</p>
     <div v-if="lastEpisode" class="rounded-xl border border-slate-800 p-3 text-xs text-slate-300">
-      <strong>آخرین قسمت: فصل {{ PersianUtils.toPersianDigits(lastEpisode.seasonNumber) }}، قسمت {{ PersianUtils.toPersianDigits(lastEpisode.episodeNumber) }} — {{ lastEpisode.name }}</strong>
+      <strong>آخرین قسمت: فصل {{ PersianUtils.toPersianDigits(lastEpisode.seasonNumber) }}، قسمت {{ PersianUtils.toPersianDigits(lastEpisode.episodeNumber) }} - {{ lastEpisode.name }}</strong>
       <p dir="auto">{{ lastEpisode.overview }}</p>
     </div>
 

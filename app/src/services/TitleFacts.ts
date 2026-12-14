@@ -29,7 +29,7 @@ export class TitleFacts {
 
     const rows: [string, string | undefined][] = [
       ['ژانر', join(t.genres.map((g) => g.name)) ?? join(o?.genres)],
-      ['مدت', runtime ? `${fa(runtime)} دقیقه` : undefined],
+      ['مدت', runtime ? `${runtime} min` : undefined],
       ['تاریخ انتشار', t.theatricalDate ?? t.digitalDate ?? o?.released],
       ['سال', o?.year],
       ['رده سنی', x?.certification ?? o?.rated],
@@ -46,7 +46,7 @@ export class TitleFacts {
       ['تعداد فصل', fa(x?.seasonsCount ?? o?.totalSeasons)],
       ['تعداد قسمت', fa(x?.episodesCount)],
       ['آخرین پخش', x?.lastAirDate],
-      ['انتشار دیسک (OMDb)', o?.dvd],
+      ['انتشار دیسک', o?.dvd],
       ['فاصله اکران تا آنلاین', join(gaps)]
     ];
 

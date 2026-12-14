@@ -1,7 +1,9 @@
 <script setup lang="ts">
-import { computed, watch } from 'vue';
+import { computed, ref, watch } from 'vue';
 import ChartCard from '../components/report/ChartCard.vue';
+import MonthlyChart from '../components/report/MonthlyChart.vue';
 import EmptyState from '../components/common/EmptyState.vue';
+import SvgIcon from '../components/common/SvgIcon.vue';
 import { useInfiniteScroll } from '../composables/useInfiniteScroll.js';
 import { Period, useWatchReport } from '../composables/useWatchReport.js';
 import { PersianUtils } from '../services/PersianUtils.js';
@@ -9,9 +11,14 @@ import { DIMENSIONS } from '../services/report/dimensions.js';
 import { ReportBuilder } from '../services/report/ReportBuilder.js';
 
 const { period, filters, titles, monthly, loading, failed, toggleFilter, load } = useWatchReport();
-const { visibleCount, reset } = useInfiniteScroll(() => titles.value.length, 20);
+const showList = ref(false);
+// Scrolling only pages while the list is open, so it always starts at 20 items.
+const { visibleCount, reset } = useInfiniteScroll(() => (showList.value ? titles.value.length : 0), 20);
 const visible = computed(() => titles.value.slice(0, visibleCount.value));
 watch([period, filters], () => reset());
+watch(showList, (open) => {
+  if (open) reset();
+});
 
 const periods: { key: Period; label: string }[] = [
   { key: 'all', label: 'همه' },
@@ -19,7 +26,7 @@ const periods: { key: Period; label: string }[] = [
   { key: 'month', label: 'این ماه' }
 ];
 
-const fa = (v: number | string | null | undefined) => PersianUtils.toPersianDigits(v ?? '—');
+const fa = (v: number | string | null | undefined) => PersianUtils.toPersianDigits(v ?? '-');
 const hours = (m: number) => fa(`${Math.floor(m / 60)} ساعت و ${m % 60} دقیقه`);
 
 const charts = computed(() =>
@@ -43,12 +50,11 @@ const cards = computed(() => {
     ['سریال', fa(list.length - movies.length)],
     ['زمان تماشای فیلم', hours(minutes)],
     ['میانگین مدت', hours(timed.length ? Math.round(minutes / timed.length) : 0)],
-    ['طولانی‌ترین', byRuntime[0]?.title ?? '—'],
-    ['کوتاه‌ترین', byRuntime.at(-1)?.title ?? '—'],
+    ['طولانی‌ترین', byRuntime[0]?.title ?? '-'],
+    ['کوتاه‌ترین', byRuntime.at(-1)?.title ?? '-'],
     ['میانگین امتیاز من', fa(avg(list.map((t) => t.rating)))],
     ['دارای نظر', fa(list.filter((t) => t.comment.trim()).length)],
     ['میانگین IMDb', fa(avg(list.map((t) => t.detail?.omdb?.imdbRating)))],
-    ['میانگین TMDB', fa(avg(list.map((t) => t.detail?.rating)))],
     ['میانگین Rotten Tomatoes', fa(avg(list.map((t) => t.detail?.omdb?.rtScore)))],
     ['میانگین Metacritic', fa(avg(list.map((t) => t.detail?.omdb?.metascore)))],
     ['میانگین محبوبیت', fa(avg(list.map((t) => t.detail?.popularity)))],
@@ -91,25 +97,53 @@ const cards = computed(() => {
         </div>
       </div>
 
-      <ChartCard title="تماشا در ۱۲ ماه اخیر" type="column" :items="monthly" />
+      <MonthlyChart title="تماشا در ۱۲ ماه اخیر" :items="monthly" />
 
       <div class="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
         <ChartCard v-for="c in charts" :key="c.key" :title="c.label" :type="c.chart" :items="c.items"
           :selected="filters[c.key]" @select="toggleFilter(c.key, $event)" />
       </div>
 
-      <ul class="grid gap-2 md:grid-cols-2">
-        <li v-for="t in visible" :key="`${t.type}_${t.id}`" class="min-w-0 rounded-xl border border-slate-800 bg-slate-900/40 p-3 text-xs text-slate-400">
-          <router-link :to="`/title/${t.type}/${t.id}`" class="block truncate text-sm font-bold text-slate-100">
-            {{ t.title || 'بدون نام' }}
-          </router-link>
-          <p>{{ t.detail?.genres.map((g) => g.name).join('، ') }}</p>
-          <p>امتیاز من: {{ fa(t.rating) }} · IMDb: {{ fa(t.detail?.omdb?.imdbRating) }} · مدت: {{ fa(t.detail?.runtime) }}</p>
-          <p v-if="t.detail?.omdb?.awards" dir="auto">{{ t.detail.omdb.awards }}</p>
-          <p v-if="t.detail?.omdb?.boxOffice">فروش: {{ t.detail.omdb.boxOffice }}</p>
-          <p v-if="t.comment" class="mt-1 whitespace-pre-line text-slate-300">{{ t.comment }}</p>
-        </li>
-      </ul>
+      <section class="overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/40">
+        <button
+          type="button"
+          class="flex w-full items-center justify-between gap-3 p-4 text-right transition hover:bg-slate-800/40"
+          :aria-expanded="showList"
+          aria-controls="watched-titles-list"
+          @click="showList = !showList"
+        >
+          <span class="flex min-w-0 items-center gap-2 text-sm font-bold text-slate-100">
+            <SvgIcon name="film" size="16" class-name="text-amber-400" />
+            <span class="truncate">لیست فیلم‌های دیده‌شده</span>
+            <span class="shrink-0 rounded-full bg-slate-800 px-2 py-0.5 text-[11px] font-bold text-amber-300">
+              {{ fa(titles.length) }}
+            </span>
+          </span>
+          <span class="flex shrink-0 items-center gap-1.5 text-[11px] font-bold text-slate-400">
+            {{ showList ? 'بستن' : 'نمایش' }}
+            <SvgIcon name="chevron-down" size="14" :class-name="showList ? 'rotate-180 transition' : 'transition'" />
+          </span>
+        </button>
+
+        <div v-if="showList" id="watched-titles-list" class="border-t border-slate-800 p-3">
+          <ul class="grid gap-2 md:grid-cols-2">
+            <li v-for="t in visible" :key="`${t.type}_${t.id}`" class="min-w-0 rounded-xl border border-slate-800 bg-slate-950/40 p-3 text-xs text-slate-400">
+              <router-link :to="`/title/${t.type}/${t.id}`" class="block truncate text-sm font-bold text-slate-100">
+                {{ t.title || 'بدون نام' }}
+              </router-link>
+              <p>{{ t.detail?.genres.map((g) => g.name).join('، ') }}</p>
+              <p>امتیاز من: {{ fa(t.rating) }} · IMDb: {{ fa(t.detail?.omdb?.imdbRating) }} · مدت: {{ fa(t.detail?.runtime) }}</p>
+              <p v-if="t.detail?.omdb?.awards" dir="auto">{{ t.detail.omdb.awards }}</p>
+              <p v-if="t.detail?.omdb?.boxOffice">فروش: {{ t.detail.omdb.boxOffice }}</p>
+              <p v-if="t.comment" class="mt-1 whitespace-pre-line text-slate-300">{{ t.comment }}</p>
+            </li>
+          </ul>
+          <p class="py-3 text-center text-[11px] text-slate-500">
+            نمایش {{ fa(visible.length) }} از {{ fa(titles.length) }} فیلم
+            <template v-if="visible.length < titles.length"> - برای دیدن بقیه به پایین اسکرول کنید</template>
+          </p>
+        </div>
+      </section>
     </template>
   </div>
 </template>
