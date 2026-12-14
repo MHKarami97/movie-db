@@ -14,6 +14,7 @@ import SvgIcon from '../components/common/SvgIcon.vue';
 import EmptyState from '../components/common/EmptyState.vue';
 
 type PollTab = 'all' | 'reviewed' | 'watched' | 'pending';
+type SortMode = 'date' | 'rating' | 'name';
 
 interface PollRow {
   item: CalendarItem;
@@ -107,7 +108,13 @@ async function loadPollItems(): Promise<void> {
   }
 }
 
-const sortBy = ref<'date' | 'rating' | 'name'>('date');
+const sortBy = ref<SortMode>('date');
+
+const sortOptions: ReadonlyArray<{ key: SortMode; label: string }> = [
+  { key: 'date', label: 'تاریخ انتشار' },
+  { key: 'rating', label: 'امتیاز من' },
+  { key: 'name', label: 'نام' }
+];
 
 /** Saved titles outside the three-month window are listed too. */
 const rows = computed<PollRow[]>(() => {
@@ -318,14 +325,40 @@ function formatDate(iso: string): string {
         </button>
       </div>
 
-      <div class="flex items-center justify-between gap-3">
-        <h3 class="text-sm font-bold text-slate-200">فیلم‌های اخیر و ثبت‌شده‌های من</h3>
-        <select v-model="sortBy" aria-label="مرتب‌سازی" class="rounded-lg border border-slate-800 bg-slate-900 py-1 pr-2 text-xs">
-          <option value="date">تاریخ انتشار</option>
-          <option value="rating">امتیاز من</option>
-          <option value="name">نام</option>
-        </select>
-        <span class="text-[10px] text-slate-500">{{ windowLabel }}</span>
+      <div class="space-y-2.5">
+        <div class="min-w-0">
+          <h3 class="truncate text-sm font-bold text-slate-200">فیلم‌های اخیر و ثبت‌شده‌های من</h3>
+          <p v-if="windowLabel" class="mt-0.5 flex items-center gap-1 text-[11px] text-slate-500">
+            <SvgIcon name="calendar" size="12" class-name="shrink-0" />
+            <span class="truncate">{{ windowLabel }}</span>
+          </p>
+        </div>
+
+        <div class="space-y-1.5">
+          <span class="block text-[11px] font-bold text-slate-400">مرتب‌سازی</span>
+          <div
+            class="flex flex-wrap gap-1 rounded-xl border border-slate-800 bg-slate-950 p-1"
+            role="tablist"
+            aria-label="مرتب‌سازی نظرسنجی"
+          >
+            <button
+              v-for="option in sortOptions"
+              :key="option.key"
+              type="button"
+              role="tab"
+              :aria-selected="sortBy === option.key"
+              class="flex-1 whitespace-nowrap rounded-lg px-2.5 py-1.5 text-[11px] font-medium transition sm:text-xs"
+              :class="
+                sortBy === option.key
+                  ? 'bg-amber-500 font-bold text-slate-950 shadow-sm'
+                  : 'text-slate-400 hover:text-slate-200'
+              "
+              @click="sortBy = option.key"
+            >
+              {{ option.label }}
+            </button>
+          </div>
+        </div>
       </div>
     </div>
 
