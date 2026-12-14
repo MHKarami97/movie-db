@@ -21,6 +21,11 @@ function addWorkerPreconnect(): void {
       const link = document.createElement('link');
       link.rel = rel;
       link.href = origin;
+      // Images are requested with crossorigin="anonymous" (CORS mode). Without
+      // a matching anonymous preconnect the browser opens a separate
+      // connection for them, so the warm socket would be wasted and the first
+      // posters would still pay for a fresh DNS + TLS handshake.
+      link.crossOrigin = 'anonymous';
       document.head.appendChild(link);
     }
   } catch {
