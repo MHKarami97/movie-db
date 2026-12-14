@@ -36,6 +36,8 @@ const loaded = ref(false);
 const failed = ref(false);
 const attempt = ref(0);
 const retryNonce = ref(0);
+/** Set once the full-size request has failed and a smaller variant is tried. */
+const usingFallback = ref(false);
 
 const previewLoaded = ref(false);
 const previewAttempt = ref(0);
@@ -44,12 +46,29 @@ const previewNonce = ref(0);
 let retryTimer: ReturnType<typeof setTimeout> | undefined;
 let previewRetryTimer: ReturnType<typeof setTimeout> | undefined;
 
-const effectiveSrc = computed(() => props.src);
+/**
+ * The next smaller TMDB size of the same artwork, used when the requested one
+ * cannot be delivered. On some routes a response over ~90 KB is cut off, so a
+ * w500 that never arrives still becomes a usable w342/w185 instead of an empty
+ * card.
+ */
+const fallbackSrc = computed(() => {
+  const match = props.src.match(IMAGE_SIZE_PATTERN);
+  if (!match) return '';
+
+  const current = Number(match[1].replace(/\D/g, ''));
+  const smaller = [92, 154, 185, 342, 500, 780, 1280].filter((width) => width < current).pop();
+  return smaller ? props.src.replace(match[0], `/w${smaller}/`) : '';
+});
+
+const effectiveSrc = computed(() =>
+  usingFallback.value && fallbackSrc.value ? fallbackSrc.value : props.src
+);
 const imgKey = computed(() => `${effectiveSrc.value}::${retryNonce.value}`);
 
 /** Width of the size segment in the requested URL, when it has one. */
 const requestedWidth = computed(() => {
-  const match = props.src.match(IMAGE_SIZE_PATTERN);
+  const match = effectiveSrc.value.match(IMAGE_SIZE_PATTERN);
   return match ? Number(match[1].replace(/\D/g, '')) : null;
 });
 
@@ -77,9 +96,9 @@ const previewKey = computed(() => `${previewSrc.value}::${previewNonce.value}`);
  * thumbnails can then download w92/w154 instead of the full w185/w500 image.
  */
 const srcset = computed(() => {
-  if (!props.src) return undefined;
+  if (!effectiveSrc.value) return undefined;
 
-  const match = props.src.match(IMAGE_SIZE_PATTERN);
+  const match = effectiveSrc.value.match(IMAGE_SIZE_PATTERN);
   if (!match) return undefined;
 
   const currentWidth = Number(match[1].replace(/\D/g, ''));
@@ -89,7 +108,7 @@ const srcset = computed(() => {
   if (widths.length < 2) return undefined;
 
   return widths
-    .map((width) => `${props.src.replace(match[0], `/w${width}/`)} ${width}w`)
+    .map((width) => `${effectiveSrc.value.replace(match[0], `/w${width}/`)} ${width}w`)
     .join(', ');
 });
 
@@ -149,6 +168,16 @@ function handleError(): void {
   clearRetryTimer();
 
   if (attempt.value >= MAX_RETRIES) {
+    // The requested size never arrived. Try the next smaller variant once: a
+    // truncated large body is a network limit, not a missing poster.
+    if (!usingFallback.value && fallbackSrc.value) {
+      usingFallback.value = true;
+      attempt.value = 0;
+      loaded.value = false;
+      retryNonce.value += 1;
+      return;
+    }
+
     // Keep the <img> in the DOM so "Open image in new tab" still works and a
     // late network success can still paint. Only stop auto-retrying.
     failed.value = true;
@@ -186,6 +215,7 @@ function reset(): void {
   failed.value = false;
   attempt.value = 0;
   retryNonce.value = 0;
+  usingFallback.value = false;
   previewLoaded.value = false;
   previewAttempt.value = 0;
   previewNonce.value = 0;

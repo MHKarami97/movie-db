@@ -127,8 +127,12 @@ function formatCount(value: number): string {
 }
 
 function getBackdrop(path: string | null): string {
-  // w780 is enough for the blurred hero; avoids a larger original-size fetch.
-  return workerClient.getImageUrl('w780', path);
+  // The hero backdrop sits at 25% opacity behind a gradient, so w300 is plenty.
+  // Larger variants (w780+) are 120-300 KB, and on some routes to Cloudflare
+  // (Frankfurt from Iran) any response over ~90 KB is cut off mid-body, which
+  // left the image loading forever. Keeping every image under that size avoids
+  // the problem entirely.
+  return workerClient.getImageUrl('w300', path);
 }
 
 function getPoster(path: string | null): string {
