@@ -72,10 +72,19 @@ export function youtubeEmbedUrl(videoKey: string): string {
   return `https://www.youtube.com/embed/${encodeURIComponent(videoKey)}?rel=0`;
 }
 
+/**
+ * The mirror's DASH proxy answers the player's byte-range requests with the
+ * whole file, so the DASH source never buffers: the page stays grey while only
+ * the audio track is heard. Requesting one fixed progressive quality makes the
+ * player use the muxed 360p MP4 (`itag=18`) instead of DASH, which carries
+ * both picture and sound.
+ */
+const INVIDIOUS_QUALITY = 'medium';
+
 export function invidiousWatchUrl(videoKey: string): string {
-  return `${INVIDIOUS_BASE_URL}/watch?v=${encodeURIComponent(videoKey)}`;
+  return `${INVIDIOUS_BASE_URL}/watch?v=${encodeURIComponent(videoKey)}&quality=${INVIDIOUS_QUALITY}`;
 }
 
 export function invidiousEmbedUrl(videoKey: string): string {
-  return `${INVIDIOUS_BASE_URL}/embed/${encodeURIComponent(videoKey)}`;
+  return `${INVIDIOUS_BASE_URL}/embed/${encodeURIComponent(videoKey)}?quality=${INVIDIOUS_QUALITY}`;
 }

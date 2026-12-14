@@ -7,7 +7,6 @@ import { WorkerClient } from '../services/WorkerClient.js';
 import { JalaliDateService } from '../services/JalaliDateService.js';
 import { PersianUtils } from '../services/PersianUtils.js';
 import {
-  INVIDIOUS_BASE_URL,
   buildTrailerPlaylist,
   invidiousWatchUrl,
   trailerPagePath,

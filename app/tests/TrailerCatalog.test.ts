@@ -59,11 +59,12 @@ describe('TrailerCatalog', () => {
     expect(youtubeEmbedUrl('Way9Dexny3w')).toBe(
       'https://www.youtube.com/embed/Way9Dexny3w?rel=0'
     );
+    // A fixed progressive quality keeps the player off the broken DASH proxy.
     expect(invidiousWatchUrl('Way9Dexny3w')).toBe(
-      `${INVIDIOUS_BASE_URL}/watch?v=Way9Dexny3w`
+      `${INVIDIOUS_BASE_URL}/watch?v=Way9Dexny3w&quality=medium`
     );
     expect(invidiousEmbedUrl('Way9Dexny3w')).toBe(
-      `${INVIDIOUS_BASE_URL}/embed/Way9Dexny3w`
+      `${INVIDIOUS_BASE_URL}/embed/Way9Dexny3w?quality=medium`
     );
   });
 
