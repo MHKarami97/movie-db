@@ -4,6 +4,7 @@ import { TitleFacts } from '../../services/TitleFacts.js';
 import { WorkerClient } from '../../services/WorkerClient.js';
 import { TitleDetail } from '../../types/index.js';
 import CollapsibleSection from '../common/CollapsibleSection.vue';
+import PosterImage from '../common/PosterImage.vue';
 
 const props = defineProps<{ title: TitleDetail }>();
 const images = new WorkerClient();
@@ -74,10 +75,28 @@ const heading = 'mb-3 text-sm font-bold text-slate-100';
       title="فیلم و سریال‌های پیشنهادی"
       :count="title.extra.recommendations.length"
     >
-      <div class="grid grid-cols-3 gap-2 sm:grid-cols-4 lg:grid-cols-6">
-        <router-link v-for="r in title.extra.recommendations" :key="`${r.type}_${r.id}`" :to="`/title/${r.type}/${r.id}`" class="min-w-0">
-          <img v-if="r.posterPath" :src="image('w185', r.posterPath)" :alt="r.title" loading="lazy" decoding="async" crossorigin="anonymous" class="aspect-[2/3] w-full rounded-xl object-cover" />
-          <span class="mt-1 block truncate" dir="auto">{{ r.title }}</span>
+      <div class="grid grid-cols-3 gap-2.5 sm:grid-cols-4 lg:grid-cols-6">
+        <router-link
+          v-for="r in title.extra.recommendations"
+          :key="`${r.type}_${r.id}`"
+          :to="`/title/${r.type}/${r.id}`"
+          class="group min-w-0 overflow-hidden rounded-xl border border-slate-800 bg-slate-950/40 transition hover:border-amber-500/40 hover:bg-slate-900"
+        >
+          <div class="relative aspect-[2/3] overflow-hidden">
+            <PosterImage
+              :src="r.posterPath ? image('w185', r.posterPath) : ''"
+              :alt="r.title"
+              :icon-size="28"
+              sizes="(max-width: 640px) 30vw, 160px"
+              class="transition duration-300 group-hover:scale-[1.03]"
+            />
+            <span class="absolute right-1.5 top-1.5 rounded-md bg-slate-950/80 px-1.5 py-0.5 text-[9px] font-bold text-slate-300 backdrop-blur-sm">
+              {{ r.type === 'movie' ? 'فیلم' : 'سریال' }}
+            </span>
+          </div>
+          <p class="truncate px-2 py-1.5 text-[11px] font-bold text-slate-100 transition group-hover:text-amber-300" dir="auto" :title="r.title">
+            {{ r.title }}
+          </p>
         </router-link>
       </div>
     </CollapsibleSection>
