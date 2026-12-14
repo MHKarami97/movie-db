@@ -27,13 +27,32 @@ export interface AnalysisConfig {
   /** YouTube channels mirrored into `analysis/<slug>.json` on the data branch. */
   channels: AnalysisChannelConfig[];
   /**
-   * Maximum API pages read per channel (50 videos per page). Only used when
-   * `YOUTUBE_API_KEY` is configured; the RSS feed has a fixed ~15 entry limit.
+   * `yt-dlp` executable used to read a channel's full video list from YouTube
+   * the first time it is mirrored. No YouTube API key is involved. Override
+   * with the `YTDLP_PATH` environment variable.
    */
-  maxPages: number;
+  ytDlpPath: string;
+  /** Soft timeout for the whole archive extraction. */
+  archiveTimeoutMs: number;
   requestTimeoutMs: number;
   maxRetries: number;
   baseRetryDelayMs: number;
+  stats: AnalysisStatsConfig;
+}
+
+export interface AnalysisStatsConfig {
+  /** A video's view/like numbers are refreshed at most this often. */
+  ttlHours: number;
+  /** Maximum stats lookups per run; the third-party API has no SLA. */
+  budgetPerRun: number;
+  concurrency: number;
+  minRequestIntervalMs: number;
+  requestTimeoutMs: number;
+  maxRetries: number;
+  baseRetryDelayMs: number;
+  maxConsecutiveRateLimits: number;
+  /** Soft time budget for the stats pass of one run. */
+  maxRunMs: number;
 }
 
 export interface OmdbConfig {
@@ -120,11 +139,27 @@ export const CONFIG: SyncConfig = {
         fallbackTitle: 'Filmbaz'
       }
     ],
+    // yt-dlp reads the channel's /videos tab straight from YouTube, so the
+    // full archive needs no API key and no third-party instance. It is only
+    // required the first time a channel is mirrored; afterwards the RSS feed
+    // supplies the latest uploads.
+    ytDlpPath: 'yt-dlp',
+    archiveTimeoutMs: 10 * 60 * 1000,
     requestTimeoutMs: 20000,
     maxRetries: 2,
     baseRetryDelayMs: 2000,
-    // 40 pages = 2000 uploads, far beyond any channel we mirror. The free
-    // YouTube quota (10,000 units/day) allows ~100 such pages.
-    maxPages: 40
+    stats: {
+      // Refresh weekly: view and like counts move slowly, and the job runs
+      // every 12 hours, so a short TTL would re-fetch thousands of videos.
+      ttlHours: 168,
+      budgetPerRun: 200,
+      concurrency: 3,
+      minRequestIntervalMs: 300,
+      requestTimeoutMs: 10000,
+      maxRetries: 2,
+      baseRetryDelayMs: 2000,
+      maxConsecutiveRateLimits: 5,
+      maxRunMs: 8 * 60 * 1000
+    }
   }
 };

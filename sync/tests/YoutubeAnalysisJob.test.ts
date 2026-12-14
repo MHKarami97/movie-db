@@ -2,8 +2,19 @@ import * as fs from 'node:fs';
 import * as os from 'node:os';
 import * as path from 'node:path';
 import { afterEach, describe, expect, it } from 'vitest';
-import { parseYoutubeFeed, resolveChannelIdFromHtml, YoutubeChannelClient, YoutubeFeed } from '../src/client/YoutubeChannelClient.js';
-import { AnalysisFeedClient, YoutubeAnalysisJob } from '../src/services/YoutubeAnalysisJob.js';
+import {
+  channelVideosUrl,
+  parseYoutubeFeed,
+  parseYtDlpChannel,
+  resolveChannelIdFromHtml,
+  YoutubeFeed
+} from '../src/client/YoutubeChannelClient.js';
+import {
+  AnalysisFeedClient,
+  AnalysisStatsClient,
+  mergeVideos,
+  YoutubeAnalysisJob
+} from '../src/services/YoutubeAnalysisJob.js';
 import { AnalysisChannelConfig, AnalysisVideo } from '../src/types.js';
 
 const CHANNEL_ID = 'UCabcdefghijklmnopqrstuv';
@@ -27,23 +38,52 @@ afterEach(() => {
   }
 });
 
-function video(id: string, publishedAt: string, views: number | null = 100): AnalysisVideo {
+function video(
+  id: string,
+  publishedAt: string,
+  stats: Partial<Pick<AnalysisVideo, 'views' | 'likes' | 'dislikes' | 'statsAt'>> = {}
+): AnalysisVideo {
   return {
     id,
     title: `Video ${id}`,
-    description: `Description ${id}`,
     publishedAt,
     thumbnail: `https://i.ytimg.com/vi/${id}/mqdefault.jpg`,
-    views,
-    link: `https://www.youtube.com/watch?v=${id}`
+    link: `https://www.youtube.com/watch?v=${id}`,
+    views: stats.views ?? null,
+    likes: stats.likes ?? null,
+    dislikes: stats.dislikes ?? null,
+    statsAt: stats.statsAt ?? 0
   };
+}
+
+function writeChannelFile(dataDir: string, videos: AnalysisVideo[]): string {
+  const file = path.join(dataDir, 'analysis', 'filmbaz.json');
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(
+    file,
+    JSON.stringify({
+      generatedAt: '2026-01-01T00:00:00.000Z',
+      channel: {
+        id: CHANNEL_ID,
+        slug: 'filmbaz',
+        title: 'Filmbaz',
+        handle: '@Filmbaz',
+        url: 'https://www.youtube.com/@Filmbaz'
+      },
+      videos
+    })
+  );
+  return file;
 }
 
 class FakeClient implements AnalysisFeedClient {
   public resolved: string[] = [];
-  public fetched: string[] = [];
+  public latest: string[] = [];
+  public archives: string[] = [];
   public feedByChannel = new Map<string, YoutubeFeed>();
-  public failFetchOnce = false;
+  public archiveByUrl = new Map<string, YoutubeFeed>();
+  public failLatestOnce = false;
+  public failArchiveOnce = false;
 
   public async resolveChannelId(channelUrl: string): Promise<string> {
     this.resolved.push(channelUrl);
@@ -51,22 +91,49 @@ class FakeClient implements AnalysisFeedClient {
   }
 
   public async fetchLatest(channelId: string): Promise<YoutubeFeed> {
-    this.fetched.push(channelId);
-    if (this.failFetchOnce) {
-      this.failFetchOnce = false;
+    this.latest.push(channelId);
+    if (this.failLatestOnce) {
+      this.failLatestOnce = false;
       throw new Error('feed unavailable');
     }
     const feed = this.feedByChannel.get(channelId);
     if (!feed) throw new Error(`no feed for ${channelId}`);
     return feed;
   }
+
+  public async fetchArchive(channelUrl: string): Promise<YoutubeFeed> {
+    this.archives.push(channelUrl);
+    if (this.failArchiveOnce) {
+      this.failArchiveOnce = false;
+      throw new Error('archive unavailable');
+    }
+    const feed = this.archiveByUrl.get(channelUrl);
+    if (!feed) throw new Error(`no archive for ${channelUrl}`);
+    return feed;
+  }
+}
+
+class FakeStats implements AnalysisStatsClient {
+  public requested: string[] = [];
+  public failIds = new Set<string>();
+  public circuitOpen = false;
+
+  public isCircuitOpen(): boolean {
+    return this.circuitOpen;
+  }
+
+  public async fetch(videoId: string): Promise<{ views: number; likes: number; dislikes: number }> {
+    this.requested.push(videoId);
+    if (this.failIds.has(videoId)) throw new Error('stats unavailable');
+    return { views: 1000, likes: 100, dislikes: 10 };
+  }
 }
 
 describe('YoutubeAnalysisJob', () => {
-  it('writes one file per channel plus a channels index', async () => {
+  it('reads the full archive on the first run and writes one file per channel plus an index', async () => {
     const dataDir = tempDir();
     const client = new FakeClient();
-    client.feedByChannel.set(CHANNEL_ID, {
+    client.archiveByUrl.set(channels[0].url, {
       channelId: CHANNEL_ID,
       channelTitle: 'Filmbaz',
       videos: [video('a', '2026-01-02T00:00:00+00:00'), video('b', '2026-01-01T00:00:00+00:00')]
@@ -75,11 +142,14 @@ describe('YoutubeAnalysisJob', () => {
     const result = await new YoutubeAnalysisJob({
       dataDir,
       client,
+      statsClient: new FakeStats(),
       channels: [channels[0]],
       now: new Date('2026-01-03T00:00:00Z'),
       log: () => undefined
     }).run();
 
+    expect(client.archives).toEqual([channels[0].url]);
+    expect(client.latest).toHaveLength(0);
     expect(result.added).toBe(2);
     expect(result.failed).toBe(0);
 
@@ -94,66 +164,49 @@ describe('YoutubeAnalysisJob', () => {
     expect(index.channels[0]).toMatchObject({ slug: 'filmbaz', videoCount: 2, lastVideoAt: '2026-01-02T00:00:00+00:00' });
   });
 
-  it('appends new videos and keeps videos that left the feed', async () => {
+  it('only reads the latest feed once a channel file exists and appends new videos', async () => {
     const dataDir = tempDir();
-    const channelFile = path.join(dataDir, 'analysis', 'filmbaz.json');
-    fs.mkdirSync(path.dirname(channelFile), { recursive: true });
-    fs.writeFileSync(
-      channelFile,
-      JSON.stringify({
-        generatedAt: '2026-01-01T00:00:00.000Z',
-        channel: {
-          id: CHANNEL_ID,
-          slug: 'filmbaz',
-          title: 'Filmbaz',
-          handle: '@Filmbaz',
-          url: 'https://www.youtube.com/@Filmbaz'
-        },
-        videos: [video('old', '2025-12-01T00:00:00+00:00', 500)]
-      })
-    );
+    const channelFile = writeChannelFile(dataDir, [
+      video('old', '2025-12-01T00:00:00+00:00', { views: 500, statsAt: Date.parse('2026-01-02T00:00:00Z') })
+    ]);
 
     const client = new FakeClient();
     client.feedByChannel.set(CHANNEL_ID, {
       channelId: CHANNEL_ID,
       channelTitle: 'Filmbaz',
-      videos: [video('new', '2026-01-02T00:00:00+00:00', 10)]
+      videos: [video('new', '2026-01-02T00:00:00+00:00')]
     });
 
     const result = await new YoutubeAnalysisJob({
       dataDir,
       client,
+      statsClient: new FakeStats(),
       channels: [channels[0]],
       now: new Date('2026-01-03T00:00:00Z'),
       log: () => undefined
     }).run();
 
+    expect(client.latest).toEqual([CHANNEL_ID]);
+    expect(client.archives).toHaveLength(0);
     expect(result.added).toBe(1);
     const stored = JSON.parse(fs.readFileSync(channelFile, 'utf-8'));
     expect(stored.videos.map((v: AnalysisVideo) => v.id)).toEqual(['new', 'old']);
     expect(stored.videos[1].views).toBe(500);
   });
 
-  it('does not touch the channel data and keeps the old file when a channel fails', async () => {
+  it('keeps the old file when a channel fails', async () => {
     const dataDir = tempDir();
-    const firstFile = path.join(dataDir, 'analysis', 'filmbaz.json');
-    fs.mkdirSync(path.dirname(firstFile), { recursive: true });
-    const previous = {
-      generatedAt: '2026-01-01T00:00:00.000Z',
-      channel: {
-        id: CHANNEL_ID,
-        slug: 'filmbaz',
-        title: 'Filmbaz',
-        handle: '@Filmbaz',
-        url: 'https://www.youtube.com/@Filmbaz'
-      },
-      videos: [video('old', '2025-12-01T00:00:00+00:00')]
-    };
-    fs.writeFileSync(firstFile, JSON.stringify(previous));
+    const firstFile = writeChannelFile(dataDir, [video('old', '2025-12-01T00:00:00+00:00')]);
+    const previous = fs.readFileSync(firstFile, 'utf-8');
 
     const client = new FakeClient();
-    client.failFetchOnce = true;
+    client.failLatestOnce = true;
     client.feedByChannel.set(CHANNEL_ID, {
+      channelId: CHANNEL_ID,
+      channelTitle: 'Second',
+      videos: [video('second-video', '2026-01-02T00:00:00+00:00')]
+    });
+    client.archiveByUrl.set(channels[1].url, {
       channelId: CHANNEL_ID,
       channelTitle: 'Second',
       videos: [video('second-video', '2026-01-02T00:00:00+00:00')]
@@ -162,14 +215,14 @@ describe('YoutubeAnalysisJob', () => {
     const result = await new YoutubeAnalysisJob({
       dataDir,
       client,
+      statsClient: new FakeStats(),
       channels,
       now: new Date('2026-01-03T00:00:00Z'),
       log: () => undefined
     }).run();
 
     expect(result.failed).toBe(1);
-    // The failing channel reused its stored id, so only the feed call failed.
-    expect(fs.readFileSync(firstFile, 'utf-8')).toBe(JSON.stringify(previous));
+    expect(fs.readFileSync(firstFile, 'utf-8')).toBe(previous);
     expect(result.index.channels.map((c) => c.slug)).toEqual(['filmbaz', 'second']);
   });
 
@@ -180,149 +233,142 @@ describe('YoutubeAnalysisJob', () => {
     const result = await new YoutubeAnalysisJob({
       dataDir,
       client,
+      statsClient: new FakeStats(),
       channels: [channels[0]],
       dryRun: true,
       log: () => undefined
     }).run();
 
-    expect(client.fetched).toHaveLength(0);
+    expect(client.latest).toHaveLength(0);
+    expect(client.archives).toHaveLength(0);
     expect(client.resolved).toHaveLength(0);
     expect(result.written).toBe(0);
     expect(fs.existsSync(path.join(dataDir, 'analysis'))).toBe(false);
   });
 });
 
-function playlistItem(id: string, publishedAt: string, channelTitle = 'Filmbaz') {
-  return {
-    snippet: {
-      title: `Video ${id}`,
-      description: `Description ${id}`,
-      publishedAt,
-      channelTitle,
-      resourceId: { videoId: id },
-      thumbnails: { high: { url: `https://i.ytimg.com/vi/${id}/hqdefault.jpg` } }
-    },
-    contentDetails: { videoPublishedAt: publishedAt }
-  };
-}
+describe('analysis stats pass', () => {
+  it('stores view, like and dislike counts from the stats client', async () => {
+    const dataDir = tempDir();
+    const client = new FakeClient();
+    client.archiveByUrl.set(channels[0].url, {
+      channelId: CHANNEL_ID,
+      channelTitle: 'Filmbaz',
+      videos: [video('a', '2026-01-02T00:00:00+00:00')]
+    });
+    const stats = new FakeStats();
 
-function jsonResponse(body: unknown): Response {
-  return new Response(JSON.stringify(body), {
-    status: 200,
-    headers: { 'content-type': 'application/json' }
-  });
-}
-
-describe('YouTube Data API full archive', () => {
-  it('pages through the uploads playlist and attaches view counts', async () => {
-    const requests: string[] = [];
-
-    const fetchImpl = async (url: string): Promise<Response> => {
-      requests.push(url);
-
-      if (url.includes('/playlistItems')) {
-        const pageToken = new URL(url).searchParams.get('pageToken');
-        if (!pageToken) {
-          return jsonResponse({
-            items: [
-              playlistItem('vidAAAAAAAA', '2026-02-01T00:00:00Z'),
-              playlistItem('vidBBBBBBBB', '2026-01-01T00:00:00Z')
-            ],
-            nextPageToken: 'page-2'
-          });
-        }
-        return jsonResponse({ items: [playlistItem('vidCCCCCCCC', '2025-12-01T00:00:00Z')] });
-      }
-
-      return jsonResponse({
-        items: [
-          { id: 'vidAAAAAAAA', statistics: { viewCount: '1500' } },
-          { id: 'vidBBBBBBBB', statistics: { viewCount: '90' } },
-          { id: 'vidCCCCCCCC', statistics: { viewCount: '7' } }
-        ]
-      });
-    };
-
-    const client = new YoutubeChannelClient({
-      fetchImpl,
-      apiKey: 'test-key',
+    await new YoutubeAnalysisJob({
+      dataDir,
+      client,
+      statsClient: stats,
+      channels: [channels[0]],
+      now: new Date('2026-01-03T00:00:00Z'),
       log: () => undefined
+    }).run();
+
+    const stored = JSON.parse(fs.readFileSync(path.join(dataDir, 'analysis', 'filmbaz.json'), 'utf-8'));
+    expect(stats.requested).toEqual(['a']);
+    expect(stored.videos[0]).toMatchObject({
+      views: 1000,
+      likes: 100,
+      dislikes: 10,
+      statsAt: Date.parse('2026-01-03T00:00:00Z')
     });
-
-    const feed = await client.fetchAll(CHANNEL_ID);
-
-    expect(feed.channelTitle).toBe('Filmbaz');
-    expect(feed.videos.map((video) => video.id)).toEqual(['vidAAAAAAAA', 'vidBBBBBBBB', 'vidCCCCCCCC']);
-    expect(feed.videos[0]).toMatchObject({
-      publishedAt: '2026-02-01T00:00:00+00:00',
-      views: 1500,
-      thumbnail: 'https://i.ytimg.com/vi/vidAAAAAAAA/hqdefault.jpg',
-      link: 'https://www.youtube.com/watch?v=vidAAAAAAAA'
-    });
-
-    const playlistRequests = requests.filter((url) => url.includes('/playlistItems'));
-    expect(playlistRequests).toHaveLength(2);
-    expect(playlistRequests[0]).toContain('playlistId=UUabcdefghijklmnopqrstuv');
-    expect(decodeURIComponent(playlistRequests[0])).toContain('key=test-key');
   });
 
-  it('redacts the API key from request errors', async () => {
-    const fetchImpl = async (): Promise<Response> => new Response('denied', { status: 403 });
+  it('respects the per-run stats budget', async () => {
+    const dataDir = tempDir();
+    const client = new FakeClient();
+    client.archiveByUrl.set(channels[0].url, {
+      channelId: CHANNEL_ID,
+      channelTitle: 'Filmbaz',
+      videos: [video('a', '2026-01-02T00:00:00+00:00'), video('b', '2026-01-01T00:00:00+00:00')]
+    });
+    const stats = new FakeStats();
 
-    const client = new YoutubeChannelClient({
-      fetchImpl,
-      apiKey: 'super-secret-key',
-      maxRetries: 0,
+    const result = await new YoutubeAnalysisJob({
+      dataDir,
+      client,
+      statsClient: stats,
+      statsBudgetPerRun: 1,
+      channels: [channels[0]],
+      now: new Date('2026-01-03T00:00:00Z'),
       log: () => undefined
+    }).run();
+
+    expect(result.statsFetched).toBe(1);
+    expect(stats.requested).toEqual(['a']);
+  });
+
+  it('keeps the previous numbers when a stats lookup fails', async () => {
+    const dataDir = tempDir();
+    const channelFile = writeChannelFile(dataDir, [
+      video('old', '2025-12-01T00:00:00+00:00', { views: 500, likes: 50, dislikes: 5, statsAt: 0 })
+    ]);
+    const client = new FakeClient();
+    client.feedByChannel.set(CHANNEL_ID, {
+      channelId: CHANNEL_ID,
+      channelTitle: 'Filmbaz',
+      videos: [video('old', '2025-12-01T00:00:00+00:00')]
     });
+    const stats = new FakeStats();
+    stats.failIds.add('old');
 
-    await expect(client.fetchAll(CHANNEL_ID)).rejects.toThrow(/key=\*\*\*/);
-    await expect(client.fetchAll(CHANNEL_ID)).rejects.not.toThrow(/super-secret-key/);
-  });
-
-  it('falls back to the RSS feed when no API key is configured', async () => {
-    const urls: string[] = [];
-    const fetchImpl = async (url: string): Promise<Response> => {
-      urls.push(url);
-      return new Response(`<feed><title>Filmbaz</title></feed>`, { status: 200 });
-    };
-    const client = new YoutubeChannelClient({ fetchImpl, apiKey: '' });
-    const feed = await client.fetchAll(CHANNEL_ID);
-
-    expect(urls).toHaveLength(1);
-    expect(urls[0]).toContain('feeds/videos.xml');
-    expect(feed.channelTitle).toBe('Filmbaz');
-  });
-
-  it('keeps the videos when only the view-count request fails', async () => {
-    const fetchImpl = async (url: string): Promise<Response> => {
-      if (url.includes('/playlistItems')) {
-        return jsonResponse({ items: [playlistItem('vidAAAAAAAA', '2026-02-01T00:00:00Z')] });
-      }
-      return new Response('nope', { status: 403 });
-    };
-
-    const client = new YoutubeChannelClient({
-      fetchImpl,
-      apiKey: 'test-key',
-      maxRetries: 0,
+    await new YoutubeAnalysisJob({
+      dataDir,
+      client,
+      statsClient: stats,
+      channels: [channels[0]],
+      now: new Date('2026-01-03T00:00:00Z'),
       log: () => undefined
-    });
+    }).run();
 
-    const feed = await client.fetchAll(CHANNEL_ID);
-
-    expect(feed.videos.map((video) => video.id)).toEqual(['vidAAAAAAAA']);
-    expect(feed.videos[0].views).toBeNull();
+    const stored = JSON.parse(fs.readFileSync(channelFile, 'utf-8'));
+    expect(stored.videos[0]).toMatchObject({ views: 500, likes: 50, dislikes: 5, statsAt: 0 });
   });
 });
 
-describe('YouTube feed parsing', () => {  it('resolves a channel id from the channel page', () => {
+describe('mergeVideos', () => {
+  it('drops fields that are no longer stored, such as the old description', () => {
+    const legacy = {
+      ...video('a', '2026-01-01T00:00:00+00:00'),
+      description: 'legacy description'
+    } as unknown as AnalysisVideo;
+
+    const merged = mergeVideos([legacy], [video('a', '2026-01-01T00:00:00+00:00')]);
+
+    expect(merged.videos[0]).not.toHaveProperty('description');
+    expect(merged.updated).toBe(0);
+  });
+
+  it('keeps stored stats when the feed omits them', () => {
+    const stored = video('a', '2026-01-01T00:00:00+00:00', {
+      views: 5,
+      likes: 2,
+      dislikes: 1,
+      statsAt: 123
+    });
+
+    const merged = mergeVideos([stored], [video('a', '2026-01-01T00:00:00+00:00')]);
+
+    expect(merged.videos[0]).toMatchObject({ views: 5, likes: 2, dislikes: 1, statsAt: 123 });
+  });
+});
+
+describe('YouTube feed parsing', () => {
+  it('resolves a channel id from the channel page', () => {
     const html = '<script>{"externalId":"UCabcdefghijklmnopqrstuv","channelId":"UCabcdefghijklmnopqrstuv"}</script>';
     expect(resolveChannelIdFromHtml(html)).toBe(CHANNEL_ID);
     expect(resolveChannelIdFromHtml('<html></html>')).toBeNull();
   });
 
-  it('parses titles, thumbnails, views and entities', () => {
+  it('builds the videos-tab URL', () => {
+    expect(channelVideosUrl('https://www.youtube.com/@Filmbaz')).toBe('https://www.youtube.com/@Filmbaz/videos');
+    expect(channelVideosUrl('https://www.youtube.com/@Filmbaz/videos/')).toBe('https://www.youtube.com/@Filmbaz/videos');
+  });
+
+  it('parses titles, thumbnails and entities without description or views', () => {
     const xml = `<?xml version="1.0" encoding="UTF-8"?>
       <feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/">
         <title>Filmbaz &amp; Friends</title>
@@ -350,11 +396,42 @@ describe('YouTube feed parsing', () => {  it('resolves a channel id from the cha
     expect(feed.videos[0]).toEqual({
       id: 'abc123',
       title: 'New "Trailer"',
-      description: 'Line 1\nLine 2',
       publishedAt: '2026-01-02T10:00:00+00:00',
       thumbnail: 'https://i.ytimg.com/vi/abc123/hqdefault.jpg',
-      views: 1234,
-      link: 'https://www.youtube.com/watch?v=abc123'
+      link: 'https://www.youtube.com/watch?v=abc123',
+      views: null,
+      likes: null,
+      dislikes: null,
+      statsAt: 0
     });
+    expect(feed.videos[0]).not.toHaveProperty('description');
+  });
+
+  it('normalises a yt-dlp channel dump, using approximate dates', () => {
+    const raw = JSON.stringify({
+      channel_id: CHANNEL_ID,
+      channel: 'Filmbaz',
+      entries: [
+        { id: 'vidAAAAAAAA', title: 'First', timestamp: 1767225600 },
+        { id: 'vidBBBBBBBB', title: 'Second', upload_date: '20251201' },
+        { id: 'vidCCCCCCCC', title: 'Undated' },
+        { id: 'bad id!', title: 'Skipped' },
+        null
+      ]
+    });
+
+    const feed = parseYtDlpChannel(raw, 'https://www.youtube.com/@Filmbaz');
+
+    expect(feed.channelId).toBe(CHANNEL_ID);
+    expect(feed.channelTitle).toBe('Filmbaz');
+    expect(feed.videos.map((v) => v.id)).toEqual(['vidAAAAAAAA', 'vidBBBBBBBB', 'vidCCCCCCCC']);
+    expect(feed.videos[0].publishedAt).toBe('2026-01-01T00:00:00+00:00');
+    expect(feed.videos[1].publishedAt).toBe('2025-12-01T00:00:00+00:00');
+    expect(feed.videos[2].publishedAt).toBe('');
+    expect(feed.videos[0].thumbnail).toBe('https://i.ytimg.com/vi/vidAAAAAAAA/mqdefault.jpg');
+  });
+
+  it('rejects invalid yt-dlp JSON', () => {
+    expect(() => parseYtDlpChannel('not json', 'https://www.youtube.com/@Filmbaz')).toThrow(/invalid JSON/);
   });
 });

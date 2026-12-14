@@ -91,17 +91,28 @@ jobs:
         run: |
           node sync/dist/stats.js
 
+      - name: Set up Python for yt-dlp
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install yt-dlp for the full channel archive
+        # Only the first run of a channel needs the full list; the 12-hourly
+        # refresh uses the public RSS feed and does not call yt-dlp.
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -U yt-dlp
+          yt-dlp --version
+
       - name: Sync YouTube analysis channels
         id: analysis_sync
-        # Independent again: reads each configured channel feed and writes one
+        # Independent again: reads each configured channel and writes one
         # analysis/<slug>.json per channel. A channel that fails keeps its
         # previous file and never stops the catalog sync or other channels.
-        # With YOUTUBE_API_KEY the whole uploads playlist is paged; without it
-        # only the ~15 latest videos of the public RSS feed are available.
+        # The first run reads the whole uploads list from YouTube via yt-dlp;
+        # later runs only append the ~15 latest feed entries.
         continue-on-error: true
-        timeout-minutes: 10
-        env:
-          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        timeout-minutes: 20
         run: |
           node sync/dist/analysis.js
 

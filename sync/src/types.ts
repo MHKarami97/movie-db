@@ -307,14 +307,21 @@ export interface AnalysisVideo {
   /** YouTube video id. */
   id: string;
   title: string;
-  description: string;
   /** ISO date reported by the channel feed. */
   publishedAt: string;
   thumbnail: string;
-  /** Real view count when the feed exposes it. */
-  views: number | null;
   /** Canonical watch URL. */
   link: string;
+  /**
+   * View count from the third-party Return YouTube Dislike API, never from
+   * YouTube itself. `null` until the stats pass has fetched it.
+   */
+  views: number | null;
+  likes: number | null;
+  /** Estimated by the third-party service; YouTube hides dislike counts. */
+  dislikes: number | null;
+  /** Epoch ms of the last successful stats fetch; 0 when never fetched. */
+  statsAt: number;
 }
 
 export interface AnalysisChannelInfo {

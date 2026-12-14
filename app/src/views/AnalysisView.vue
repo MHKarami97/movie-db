@@ -135,7 +135,7 @@ const filteredRows = computed<VideoRow[]>(() => {
     if (activeFilter.value === 'rated' && row.rating === null) return false;
 
     if (query) {
-      const haystack = `${PersianUtils.normalizePersianText(row.video.title)} ${PersianUtils.normalizePersianText(row.video.description)}`;
+      const haystack = PersianUtils.normalizePersianText(row.video.title);
       if (!haystack.includes(query)) return false;
     }
     return true;
@@ -317,7 +317,7 @@ function thumbnailUrl(video: AnalysisVideo): string {
           <input
             v-model="searchQuery"
             type="search"
-            placeholder="جستجو در عنوان و توضیح تحلیل‌ها..."
+            placeholder="جستجو در عنوان تحلیل‌ها..."
             class="w-full rounded-2xl border border-slate-800 bg-slate-900 py-3 pr-11 pl-10 text-sm text-slate-100 placeholder-slate-500 shadow-lg focus:border-amber-500 focus:outline-none"
             aria-label="جستجو در تحلیل‌ها"
           />
@@ -454,7 +454,7 @@ function thumbnailUrl(video: AnalysisVideo): string {
                   <SvgIcon name="calendar" size="12" />
                   {{ formatDate(row.video.publishedAt) }}
                 </span>
-                <span v-if="row.video.views !== null" class="flex items-center gap-1">
+                <span v-if="row.video.views != null" class="flex items-center gap-1">
                   <SvgIcon name="eye" size="12" />
                   {{ formatViews(row.video.views) }}
                 </span>

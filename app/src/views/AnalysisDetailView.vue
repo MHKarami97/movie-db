@@ -61,6 +61,11 @@ function formatViews(views: number | null): string {
   if (views === null || views === undefined) return '';
   return `${PersianUtils.toPersianDigits(views.toLocaleString('en-US'))} بازدید`;
 }
+
+function formatCount(value: number | null): string {
+  if (value === null || value === undefined) return '';
+  return PersianUtils.toPersianDigits(value.toLocaleString('en-US'));
+}
 </script>
 
 <template>
@@ -107,9 +112,17 @@ function formatViews(views: number | null): string {
             <SvgIcon name="calendar" size="12" />
             {{ formatDate(video.publishedAt) }}
           </span>
-          <span v-if="video.views !== null" class="flex items-center gap-1">
+          <span v-if="video.views != null" class="flex items-center gap-1">
             <SvgIcon name="eye" size="12" />
             {{ formatViews(video.views) }}
+          </span>
+          <span v-if="video.likes != null" class="flex items-center gap-1">
+            <SvgIcon name="star" size="12" />
+            {{ formatCount(video.likes) }} لایک
+          </span>
+          <span v-if="video.dislikes != null" class="flex items-center gap-1">
+            <SvgIcon name="close" size="12" />
+            {{ formatCount(video.dislikes) }} دیسلایک
           </span>
         </div>
         <h1 class="text-lg font-black leading-8 text-slate-100 sm:text-xl" dir="auto">{{ video.title }}</h1>
@@ -123,13 +136,6 @@ function formatViews(views: number | null): string {
           size="md"
         />
       </div>
-
-      <section v-if="video.description" class="rounded-2xl border border-slate-800 bg-slate-900/40 p-4">
-        <h2 class="mb-2 text-sm font-bold text-slate-100">توضیحات</h2>
-        <p class="whitespace-pre-line break-words text-xs leading-7 text-slate-300" dir="auto">
-          {{ video.description }}
-        </p>
-      </section>
 
       <!-- In-site playback: explicit opt-in, because YouTube is filtered locally. -->
       <section class="overflow-hidden rounded-2xl border border-amber-500/30 bg-amber-500/5">

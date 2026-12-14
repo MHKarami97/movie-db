@@ -1,3 +1,4 @@
+import { spawn } from 'node:child_process';
 import { CONFIG } from '../config.js';
 import { AnalysisVideo } from '../types.js';
 
@@ -10,30 +11,28 @@ export interface YoutubeFeed {
 const USER_AGENT =
   'Mozilla/5.0 (compatible; movie-db-analysis-sync/1.0; +https://github.com/mhkarami97/movie-db)';
 
-const API_BASE = 'https://www.googleapis.com/youtube/v3';
-
 type FetchLike = (url: string, init?: RequestInit) => Promise<Response>;
 
 /**
- * Reads a public YouTube channel.
+ * Reads the video list of a public YouTube channel without an API key.
  *
- * Two sources are supported:
- *  - the public feed (RSS/Atom) needs no key but only exposes the latest ~15
- *    uploads, so it can never build a full archive;
- *  - the Data API v3 (`YOUTUBE_API_KEY`) can page through the whole uploads
- *    playlist, which is what `fetchAll` uses when a key is configured.
+ *  - `fetchArchive` runs `yt-dlp` against the channel's `/videos` tab and
+ *    returns every upload; it is used the first time a channel is mirrored.
+ *  - `fetchLatest` reads the official RSS/Atom feed, which only exposes the
+ *    latest ~15 uploads; it is used for the 12-hourly refresh afterwards.
+ *  - `resolveChannelId` reads the channel page once to turn an `@handle` into
+ *    the `UC...` id the RSS feed needs.
  *
- * The channel page is used once to resolve the `@handle` to a channel id.
- * Uploads are appended to our own list and older rows are kept forever, so
- * nothing already synced is lost when it falls out of the feed.
+ * View, like and dislike counts are never taken from YouTube: they come from
+ * the third-party Return YouTube Dislike API in the stats pass of the job.
  */
 export class YoutubeChannelClient {
   private readonly fetchImpl: FetchLike;
   private readonly timeoutMs: number;
   private readonly maxRetries: number;
   private readonly baseRetryDelayMs: number;
-  private readonly apiKey: string;
-  private readonly maxPages: number;
+  private readonly ytDlpPath: string;
+  private readonly archiveTimeoutMs: number;
   private readonly log: (message: string) => void;
 
   constructor(options?: {
@@ -41,16 +40,16 @@ export class YoutubeChannelClient {
     timeoutMs?: number;
     maxRetries?: number;
     baseRetryDelayMs?: number;
-    apiKey?: string;
-    maxPages?: number;
+    ytDlpPath?: string;
+    archiveTimeoutMs?: number;
     log?: (message: string) => void;
   }) {
     this.fetchImpl = options?.fetchImpl ?? fetch;
     this.timeoutMs = options?.timeoutMs ?? CONFIG.analysis.requestTimeoutMs;
     this.maxRetries = options?.maxRetries ?? CONFIG.analysis.maxRetries;
     this.baseRetryDelayMs = options?.baseRetryDelayMs ?? CONFIG.analysis.baseRetryDelayMs;
-    this.apiKey = (options?.apiKey ?? process.env.YOUTUBE_API_KEY ?? '').trim();
-    this.maxPages = options?.maxPages ?? CONFIG.analysis.maxPages;
+    this.ytDlpPath = (options?.ytDlpPath ?? process.env.YTDLP_PATH ?? CONFIG.analysis.ytDlpPath).trim();
+    this.archiveTimeoutMs = options?.archiveTimeoutMs ?? CONFIG.analysis.archiveTimeoutMs;
     this.log = options?.log ?? (() => undefined);
   }
 
@@ -70,91 +69,94 @@ export class YoutubeChannelClient {
   }
 
   /**
-   * Returns every upload of the channel when `YOUTUBE_API_KEY` is configured,
-   * and falls back to the ~15 latest feed entries otherwise.
+   * Reads every upload of the channel straight from YouTube through `yt-dlp`.
+   *
+   * `--flat-playlist` keeps it to one request per page instead of one per
+   * video, and `youtubetab:approximate_date` turns the relative "2 years ago"
+   * labels into an approximate absolute date so the list can be sorted.
+   *
+   * A failure throws, so the caller keeps whatever it already stored instead
+   * of persisting a half-read archive.
    */
-  public async fetchAll(channelId: string): Promise<YoutubeFeed> {
-    if (!this.apiKey) {
-      this.log('YOUTUBE_API_KEY is not set; only the latest ~15 videos are available from the feed.');
-      return this.fetchLatest(channelId);
+  public async fetchArchive(channelUrl: string): Promise<YoutubeFeed> {
+    const url = channelVideosUrl(channelUrl);
+    const json = await this.runYtDlp(url);
+    const feed = parseYtDlpChannel(json, channelUrl);
+
+    if (feed.videos.length === 0) {
+      throw new Error(`yt-dlp returned no videos for ${channelUrl}`);
     }
 
-    const playlistId = toUploadsPlaylistId(channelId);
-    const videos: AnalysisVideo[] = [];
-    const seen = new Set<string>();
-    let channelTitle = '';
-    let pageToken = '';
-    let page = 0;
-
-    do {
-      const params = new URLSearchParams({
-        part: 'snippet,contentDetails',
-        playlistId,
-        maxResults: '50'
-      });
-      if (pageToken) params.set('pageToken', pageToken);
-
-      const json = await this.requestJson<PlaylistItemsResponse>(
-        `${API_BASE}/playlistItems?${params.toString()}`
-      );
-      const items = Array.isArray(json.items) ? json.items : [];
-
-      for (const item of items) {
-        const parsed = parsePlaylistItem(item);
-        if (!parsed) continue;
-        const { channelTitle: itemChannelTitle, ...video } = parsed;
-        if (seen.has(video.id)) continue;
-        seen.add(video.id);
-        videos.push(video);
-        channelTitle = channelTitle || itemChannelTitle;
-      }
-
-      pageToken = typeof json.nextPageToken === 'string' ? json.nextPageToken : '';
-      page++;
-    } while (pageToken && page < this.maxPages);
-
-    if (pageToken) {
-      this.log(`stopped after ${this.maxPages} page(s); older uploads will be picked up on later runs.`);
-    }
-
-    await this.attachViewCounts(videos);
-
-    return { channelId, channelTitle: channelTitle || 'YouTube channel', videos };
+    this.log(`archive read: ${feed.videos.length} video(s) from ${url}`);
+    return feed;
   }
 
-  /**
-   * View counts are not part of `playlistItems`; they come from `videos.list`
-   * (1 quota unit per 50 ids). A failure here only drops the counts, it must
-   * not fail the whole channel sync.
-   */
-  private async attachViewCounts(videos: AnalysisVideo[]): Promise<void> {
-    for (let index = 0; index < videos.length; index += 50) {
-      const chunk = videos.slice(index, index + 50);
-      const params = new URLSearchParams({
-        part: 'statistics',
-        id: chunk.map((video) => video.id).join(','),
-        maxResults: '50'
+  private runYtDlp(url: string): Promise<string> {
+    const args = [
+      '--flat-playlist',
+      '--dump-single-json',
+      '--no-warnings',
+      '--ignore-errors',
+      '--extractor-args',
+      'youtubetab:approximate_date',
+      '--retries',
+      '3',
+      '--socket-timeout',
+      '30',
+      url
+    ];
+
+    return new Promise((resolve, reject) => {
+      let stdout = '';
+      let stderr = '';
+      let settled = false;
+
+      const child = spawn(this.ytDlpPath, args, { windowsHide: true });
+
+      const timer = setTimeout(() => {
+        if (settled) return;
+        settled = true;
+        child.kill();
+        reject(new Error(`yt-dlp timed out after ${this.archiveTimeoutMs}ms for ${url}`));
+      }, this.archiveTimeoutMs);
+
+      child.stdout?.on('data', (chunk: Buffer) => {
+        stdout += chunk.toString('utf8');
+      });
+      child.stderr?.on('data', (chunk: Buffer) => {
+        stderr += chunk.toString('utf8');
       });
 
-      try {
-        const json = await this.requestJson<VideosResponse>(`${API_BASE}/videos?${params.toString()}`);
-        const items = Array.isArray(json.items) ? json.items : [];
-        const counts = new Map<string, number>();
-        for (const item of items) {
-          const views = Number(item?.statistics?.viewCount);
-          if (typeof item?.id === 'string' && Number.isFinite(views)) {
-            counts.set(item.id, views);
-          }
+      child.on('error', (err: NodeJS.ErrnoException) => {
+        if (settled) return;
+        settled = true;
+        clearTimeout(timer);
+        if (err.code === 'ENOENT') {
+          reject(
+            new Error(
+              `yt-dlp was not found ("${this.ytDlpPath}"). Install it or set YTDLP_PATH to its executable.`
+            )
+          );
+          return;
         }
-        for (const video of chunk) {
-          const views = counts.get(video.id);
-          if (views !== undefined) video.views = views;
+        reject(err);
+      });
+
+      child.on('close', (code) => {
+        if (settled) return;
+        settled = true;
+        clearTimeout(timer);
+        if (code !== 0) {
+          reject(
+            new Error(
+              `yt-dlp exited with code ${code} for ${url}: ${stderr.trim().slice(0, 300)}`
+            )
+          );
+          return;
         }
-      } catch (err) {
-        const message = err instanceof Error ? err.message : String(err);
-        this.log(`view counts unavailable for ${chunk.length} video(s): ${message}`);
-      }
-    }
+        resolve(stdout);
+      });
+    });
   }
 
   private async requestText(url: string, accept: string): Promise<string> {
@@ -174,7 +176,7 @@ export class YoutubeChannelClient {
 
         if (response.status === 429 || response.status >= 500) {
           if (attempt > this.maxRetries) {
-            throw new Error(`YouTube request failed [${response.status}] for ${this.redact(url)}`);
+            throw new Error(`YouTube request failed [${response.status}] for ${url}`);
           }
           const retryAfter = Number(response.headers.get('Retry-After'));
           await this.sleep(this.retryDelayMs(attempt, retryAfter));
@@ -182,9 +184,7 @@ export class YoutubeChannelClient {
         }
 
         if (!response.ok) {
-          throw new Error(
-            `YouTube request failed [${response.status} ${response.statusText}] for ${this.redact(url)}`
-          );
+          throw new Error(`YouTube request failed [${response.status} ${response.statusText}] for ${url}`);
         }
 
         return await response.text();
@@ -204,26 +204,15 @@ export class YoutubeChannelClient {
     return this.baseRetryDelayMs * Math.pow(2, attempt);
   }
 
-  private async requestJson<T>(pathWithQuery: string): Promise<T> {
-    // YouTube Data API v3 documents the API key as the `key` query parameter,
-    // so it is passed that way and then redacted from every error message.
-    const url = `${pathWithQuery}&key=${encodeURIComponent(this.apiKey)}`;
-    const text = await this.requestText(url, 'application/json');
-    try {
-      return JSON.parse(text) as T;
-    } catch {
-      throw new Error(`YouTube API returned invalid JSON for ${this.redact(url)}`);
-    }
-  }
-
-  /** Keeps the API key out of logs and thrown messages. */
-  private redact(value: string): string {
-    return this.apiKey ? value.split(this.apiKey).join('***') : value;
-  }
-
   private sleep(ms: number): Promise<void> {
     return new Promise((resolve) => setTimeout(resolve, ms));
   }
+}
+
+/** The `/videos` tab is the uploads list; other tabs (shorts, live) are skipped. */
+export function channelVideosUrl(channelUrl: string): string {
+  const base = channelUrl.trim().replace(/\/+$/, '');
+  return base.endsWith('/videos') ? base : `${base}/videos`;
 }
 
 /** The channel page embeds the canonical channel id in several places. */
@@ -262,13 +251,11 @@ export function parseYoutubeFeed(xml: string): YoutubeFeed {
     seen.add(id);
 
     const title = decodeXmlEntities(tagText(entry, 'media:title') ?? tagText(entry, 'title') ?? '').trim();
-    const description = decodeXmlEntities(tagText(entry, 'media:description') ?? '').trim();
     const publishedAt = (tagText(entry, 'published') ?? '').trim();
 
     const thumbnail =
       entry.match(/<media:thumbnail\s+url="([^"]+)"/i)?.[1] ??
       `https://i.ytimg.com/vi/${id}/mqdefault.jpg`;
-    const viewsRaw = entry.match(/<media:statistics\s+views="(\d+)"/i)?.[1];
     const link =
       entry.match(/<link\s+rel="alternate"\s+href="([^"]+)"/i)?.[1] ??
       `https://www.youtube.com/watch?v=${id}`;
@@ -276,11 +263,13 @@ export function parseYoutubeFeed(xml: string): YoutubeFeed {
     videos.push({
       id,
       title: title || id,
-      description,
       publishedAt,
       thumbnail,
-      views: viewsRaw !== undefined ? Number(viewsRaw) : null,
-      link
+      link,
+      views: null,
+      likes: null,
+      dislikes: null,
+      statsAt: 0
     });
   }
 
@@ -289,66 +278,80 @@ export function parseYoutubeFeed(xml: string): YoutubeFeed {
   return { channelId, channelTitle, videos };
 }
 
-interface PlaylistItemThumbnail {
-  url?: string;
+interface YtDlpEntry {
+  id?: string;
+  title?: string;
+  timestamp?: number | null;
+  upload_date?: string | null;
 }
 
-interface PlaylistItem {
-  snippet?: {
-    title?: string;
-    description?: string;
-    publishedAt?: string;
-    channelTitle?: string;
-    resourceId?: { videoId?: string };
-    thumbnails?: Record<string, PlaylistItemThumbnail>;
-  };
-  contentDetails?: { videoPublishedAt?: string };
+interface YtDlpChannel {
+  channel_id?: string;
+  channel?: string;
+  uploader?: string;
+  title?: string;
+  entries?: Array<YtDlpEntry | null>;
 }
 
-interface PlaylistItemsResponse {
-  items?: PlaylistItem[];
-  nextPageToken?: string;
+/**
+ * Normalises the `yt-dlp --dump-single-json` payload of a channel's videos
+ * tab. Entries without a usable id are skipped; entries without a date keep
+ * an empty `publishedAt` rather than inventing one.
+ */
+export function parseYtDlpChannel(raw: string, channelUrl: string): YoutubeFeed {
+  let json: YtDlpChannel;
+  try {
+    json = JSON.parse(raw) as YtDlpChannel;
+  } catch {
+    throw new Error(`yt-dlp returned invalid JSON for ${channelUrl}`);
+  }
+
+  const videos: AnalysisVideo[] = [];
+  const seen = new Set<string>();
+
+  for (const entry of Array.isArray(json.entries) ? json.entries : []) {
+    if (!entry) continue;
+    const id = typeof entry.id === 'string' ? entry.id.trim() : '';
+    if (!/^[0-9A-Za-z_-]{6,20}$/.test(id) || seen.has(id)) continue;
+    seen.add(id);
+
+    const publishedAt = toIsoFromTimestamp(entry.timestamp) || toIsoFromUploadDate(entry.upload_date);
+
+    videos.push({
+      id,
+      title: (entry.title ?? '').trim() || id,
+      publishedAt,
+      thumbnail: `https://i.ytimg.com/vi/${id}/mqdefault.jpg`,
+      link: `https://www.youtube.com/watch?v=${id}`,
+      views: null,
+      likes: null,
+      dislikes: null,
+      statsAt: 0
+    });
+  }
+
+  const channelTitle = (json.channel ?? json.uploader ?? json.title ?? '').trim() || 'YouTube channel';
+  const channelId = (json.channel_id ?? '').trim() || resolveChannelIdFromHtml(channelUrl) || '';
+
+  return { channelId, channelTitle, videos };
 }
 
-interface VideosResponse {
-  items?: Array<{ id?: string; statistics?: { viewCount?: string } }>;
+function toIsoFromTimestamp(value: number | null | undefined): string {
+  if (typeof value !== 'number' || !Number.isFinite(value) || value <= 0) return '';
+  const date = new Date(value * 1000);
+  if (Number.isNaN(date.getTime())) return '';
+  return date.toISOString().replace(/\.\d{3}Z$/, '+00:00');
 }
 
-/** `UC...` is the channel id; its uploads playlist is the same id with `UU`. */
-export function toUploadsPlaylistId(channelId: string): string {
-  return channelId.startsWith('UC') ? `UU${channelId.slice(2)}` : channelId;
+function toIsoFromUploadDate(value: string | null | undefined): string {
+  if (typeof value !== 'string') return '';
+  const match = /^(\d{4})(\d{2})(\d{2})$/.exec(value);
+  if (!match) return '';
+  return `${match[1]}-${match[2]}-${match[3]}T00:00:00+00:00`;
 }
 
-function parsePlaylistItem(item: PlaylistItem): (AnalysisVideo & { channelTitle: string }) | null {
-  const snippet = item.snippet;
-  const id = snippet?.resourceId?.videoId ?? '';
-  if (!/^[0-9A-Za-z_-]{6,20}$/.test(id)) return null;
-
-  const thumbnails = snippet?.thumbnails ?? {};
-  const thumbnail =
-    thumbnails.high?.url ??
-    thumbnails.medium?.url ??
-    thumbnails.default?.url ??
-    `https://i.ytimg.com/vi/${id}/mqdefault.jpg`;
-
-  return {
-    id,
-    title: (snippet?.title ?? '').trim() || id,
-    description: (snippet?.description ?? '').trim(),
-    publishedAt: normalizeIso(item.contentDetails?.videoPublishedAt ?? snippet?.publishedAt ?? ''),
-    thumbnail,
-    views: null,
-    link: `https://www.youtube.com/watch?v=${id}`,
-    channelTitle: (snippet?.channelTitle ?? '').trim()
-  };
-}
-
-/** The API uses `...Z`; the RSS feed uses `...+00:00`. Keep one shape. */
-function normalizeIso(value: string): string {
-  return value.endsWith('Z') ? `${value.slice(0, -1)}+00:00` : value;
-}
-
-function tagText(xml: string, tag: string): string | null {  const escaped = tag.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+function tagText(xml: string, tag: string): string | null {
+  const escaped = tag.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   const match = xml.match(new RegExp(`<${escaped}(?:\\s[^>]*)?>([\\s\\S]*?)</${escaped}>`, 'i'));
   return match ? match[1] : null;
 }

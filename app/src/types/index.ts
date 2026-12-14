@@ -346,12 +346,17 @@ export interface PollEntry {
 export interface AnalysisVideo {
   id: string;
   title: string;
-  description: string;
-  /** ISO date reported by the channel feed. */
+  /** ISO date; may be empty when the archive has no exact date. */
   publishedAt: string;
   thumbnail: string;
-  views: number | null;
   link: string;
+  /** View count from Return YouTube Dislike, never from YouTube itself. */
+  views: number | null;
+  likes: number | null;
+  /** Estimated; YouTube hides dislike counts. */
+  dislikes: number | null;
+  /** Epoch ms of the last successful stats fetch; 0 when never fetched. */
+  statsAt: number;
 }
 
 export interface AnalysisChannelInfo {
