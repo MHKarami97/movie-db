@@ -2,6 +2,8 @@ import { createApp } from 'vue';
 import { createPinia } from 'pinia';
 import App from './App.vue';
 import { router } from './router/index.js';
+import { scheduleImageWarmup } from './services/ImageWarmup.js';
+import { warmUpcomingImages } from './services/ImageWarmupSources.js';
 import './style.css';
 
 const LEGACY_CACHES = ['tmdb-image-cache'];
@@ -95,3 +97,6 @@ app.mount('#app');
 
 void removeLegacyCaches();
 registerServiceWorker();
+// Warm the posters and thumbnails of the screens behind the next tab tap while
+// the browser is idle. Slow or data-saving connections are skipped inside.
+scheduleImageWarmup(warmUpcomingImages);
