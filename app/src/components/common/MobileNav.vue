@@ -12,20 +12,29 @@ const navItems = [
   { name: 'گزارش', path: '/report', icon: 'eye' },
   { name: 'تحلیل', path: '/analysis', icon: 'analysis' }
 ];
+
+function isActive(path: string): boolean {
+  return path === '/' ? route.path === '/' : route.path.startsWith(path);
+}
 </script>
 
 <template>
-  <nav class="fixed bottom-0 inset-x-0 z-40 border-t border-slate-800 bg-slate-950/95 backdrop-blur-lg pb-safe md:hidden">
-    <div class="grid grid-cols-6 h-16">
+  <nav
+    class="fixed inset-x-3 z-40 md:hidden"
+    style="bottom: calc(0.75rem + env(safe-area-inset-bottom, 0px));"
+  >
+    <div
+      class="mobile-nav-glass grid grid-cols-6 gap-1 rounded-[26px] border border-slate-800/80 bg-slate-900/60 p-1.5 shadow-2xl shadow-black/50 backdrop-blur-2xl"
+    >
       <router-link
         v-for="item in navItems"
         :key="item.path"
         :to="item.path"
-        class="flex flex-col items-center justify-center min-h-[44px] gap-1 transition select-none"
+        class="flex min-h-[52px] select-none flex-col items-center justify-center gap-1 rounded-[20px] py-2 transition-colors duration-200"
         :class="[
-          route.path === item.path
-            ? 'text-amber-400 font-semibold'
-            : 'text-slate-400 hover:text-slate-200'
+          isActive(item.path)
+            ? 'bg-amber-400/10 font-semibold text-amber-300'
+            : 'text-slate-400 hover:bg-white/5 hover:text-slate-200'
         ]"
       >
         <SvgIcon :name="item.icon" size="20" />

@@ -188,6 +188,15 @@ html.light .via-slate-950\/80 {
   --tw-gradient-via: rgba(248, 250, 252, 0.85) !important;
 }
 
+/* Frosted bottom navigation: translucent in dark mode, milky in light mode. */
+.mobile-nav-glass {
+  background-color: rgba(15, 23, 42, 0.62);
+}
+
+html.light .mobile-nav-glass {
+  background-color: rgba(255, 255, 255, 0.72) !important;
+}
+
 /* Safe area for mobile devices */
 .pb-safe {
   padding-bottom: env(safe-area-inset-bottom, 1rem);

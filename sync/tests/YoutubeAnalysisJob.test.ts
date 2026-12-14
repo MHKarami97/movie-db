@@ -2,7 +2,7 @@ import * as fs from 'node:fs';
 import * as os from 'node:os';
 import * as path from 'node:path';
 import { afterEach, describe, expect, it } from 'vitest';
-import { parseYoutubeFeed, resolveChannelIdFromHtml, YoutubeFeed } from '../src/client/YoutubeChannelClient.js';
+import { parseYoutubeFeed, resolveChannelIdFromHtml, YoutubeChannelClient, YoutubeFeed } from '../src/client/YoutubeChannelClient.js';
 import { AnalysisFeedClient, YoutubeAnalysisJob } from '../src/services/YoutubeAnalysisJob.js';
 import { AnalysisChannelConfig, AnalysisVideo } from '../src/types.js';
 
@@ -192,8 +192,131 @@ describe('YoutubeAnalysisJob', () => {
   });
 });
 
-describe('YouTube feed parsing', () => {
-  it('resolves a channel id from the channel page', () => {
+function playlistItem(id: string, publishedAt: string, channelTitle = 'Filmbaz') {
+  return {
+    snippet: {
+      title: `Video ${id}`,
+      description: `Description ${id}`,
+      publishedAt,
+      channelTitle,
+      resourceId: { videoId: id },
+      thumbnails: { high: { url: `https://i.ytimg.com/vi/${id}/hqdefault.jpg` } }
+    },
+    contentDetails: { videoPublishedAt: publishedAt }
+  };
+}
+
+function jsonResponse(body: unknown): Response {
+  return new Response(JSON.stringify(body), {
+    status: 200,
+    headers: { 'content-type': 'application/json' }
+  });
+}
+
+describe('YouTube Data API full archive', () => {
+  it('pages through the uploads playlist and attaches view counts', async () => {
+    const requests: string[] = [];
+
+    const fetchImpl = async (url: string): Promise<Response> => {
+      requests.push(url);
+
+      if (url.includes('/playlistItems')) {
+        const pageToken = new URL(url).searchParams.get('pageToken');
+        if (!pageToken) {
+          return jsonResponse({
+            items: [
+              playlistItem('vidAAAAAAAA', '2026-02-01T00:00:00Z'),
+              playlistItem('vidBBBBBBBB', '2026-01-01T00:00:00Z')
+            ],
+            nextPageToken: 'page-2'
+          });
+        }
+        return jsonResponse({ items: [playlistItem('vidCCCCCCCC', '2025-12-01T00:00:00Z')] });
+      }
+
+      return jsonResponse({
+        items: [
+          { id: 'vidAAAAAAAA', statistics: { viewCount: '1500' } },
+          { id: 'vidBBBBBBBB', statistics: { viewCount: '90' } },
+          { id: 'vidCCCCCCCC', statistics: { viewCount: '7' } }
+        ]
+      });
+    };
+
+    const client = new YoutubeChannelClient({
+      fetchImpl,
+      apiKey: 'test-key',
+      log: () => undefined
+    });
+
+    const feed = await client.fetchAll(CHANNEL_ID);
+
+    expect(feed.channelTitle).toBe('Filmbaz');
+    expect(feed.videos.map((video) => video.id)).toEqual(['vidAAAAAAAA', 'vidBBBBBBBB', 'vidCCCCCCCC']);
+    expect(feed.videos[0]).toMatchObject({
+      publishedAt: '2026-02-01T00:00:00+00:00',
+      views: 1500,
+      thumbnail: 'https://i.ytimg.com/vi/vidAAAAAAAA/hqdefault.jpg',
+      link: 'https://www.youtube.com/watch?v=vidAAAAAAAA'
+    });
+
+    const playlistRequests = requests.filter((url) => url.includes('/playlistItems'));
+    expect(playlistRequests).toHaveLength(2);
+    expect(playlistRequests[0]).toContain('playlistId=UUabcdefghijklmnopqrstuv');
+    expect(decodeURIComponent(playlistRequests[0])).toContain('key=test-key');
+  });
+
+  it('redacts the API key from request errors', async () => {
+    const fetchImpl = async (): Promise<Response> => new Response('denied', { status: 403 });
+
+    const client = new YoutubeChannelClient({
+      fetchImpl,
+      apiKey: 'super-secret-key',
+      maxRetries: 0,
+      log: () => undefined
+    });
+
+    await expect(client.fetchAll(CHANNEL_ID)).rejects.toThrow(/key=\*\*\*/);
+    await expect(client.fetchAll(CHANNEL_ID)).rejects.not.toThrow(/super-secret-key/);
+  });
+
+  it('falls back to the RSS feed when no API key is configured', async () => {
+    const urls: string[] = [];
+    const fetchImpl = async (url: string): Promise<Response> => {
+      urls.push(url);
+      return new Response(`<feed><title>Filmbaz</title></feed>`, { status: 200 });
+    };
+    const client = new YoutubeChannelClient({ fetchImpl, apiKey: '' });
+    const feed = await client.fetchAll(CHANNEL_ID);
+
+    expect(urls).toHaveLength(1);
+    expect(urls[0]).toContain('feeds/videos.xml');
+    expect(feed.channelTitle).toBe('Filmbaz');
+  });
+
+  it('keeps the videos when only the view-count request fails', async () => {
+    const fetchImpl = async (url: string): Promise<Response> => {
+      if (url.includes('/playlistItems')) {
+        return jsonResponse({ items: [playlistItem('vidAAAAAAAA', '2026-02-01T00:00:00Z')] });
+      }
+      return new Response('nope', { status: 403 });
+    };
+
+    const client = new YoutubeChannelClient({
+      fetchImpl,
+      apiKey: 'test-key',
+      maxRetries: 0,
+      log: () => undefined
+    });
+
+    const feed = await client.fetchAll(CHANNEL_ID);
+
+    expect(feed.videos.map((video) => video.id)).toEqual(['vidAAAAAAAA']);
+    expect(feed.videos[0].views).toBeNull();
+  });
+});
+
+describe('YouTube feed parsing', () => {  it('resolves a channel id from the channel page', () => {
     const html = '<script>{"externalId":"UCabcdefghijklmnopqrstuv","channelId":"UCabcdefghijklmnopqrstuv"}</script>';
     expect(resolveChannelIdFromHtml(html)).toBe(CHANNEL_ID);
     expect(resolveChannelIdFromHtml('<html></html>')).toBeNull();

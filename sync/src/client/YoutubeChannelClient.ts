@@ -10,33 +10,48 @@ export interface YoutubeFeed {
 const USER_AGENT =
   'Mozilla/5.0 (compatible; movie-db-analysis-sync/1.0; +https://github.com/mhkarami97/movie-db)';
 
+const API_BASE = 'https://www.googleapis.com/youtube/v3';
+
 type FetchLike = (url: string, init?: RequestInit) => Promise<Response>;
 
 /**
- * Reads a public YouTube channel without an API key:
- *  - the channel page is used once to resolve the `@handle` to a channel id,
- *  - the public channel feed (RSS/Atom) is then polled for the latest uploads.
+ * Reads a public YouTube channel.
  *
- * The feed only exposes the latest entries, which is enough for a job that runs
- * every 12 hours: uploads are appended to our own list and older rows are kept
- * forever, so nothing already synced is lost when it falls out of the feed.
+ * Two sources are supported:
+ *  - the public feed (RSS/Atom) needs no key but only exposes the latest ~15
+ *    uploads, so it can never build a full archive;
+ *  - the Data API v3 (`YOUTUBE_API_KEY`) can page through the whole uploads
+ *    playlist, which is what `fetchAll` uses when a key is configured.
+ *
+ * The channel page is used once to resolve the `@handle` to a channel id.
+ * Uploads are appended to our own list and older rows are kept forever, so
+ * nothing already synced is lost when it falls out of the feed.
  */
 export class YoutubeChannelClient {
   private readonly fetchImpl: FetchLike;
   private readonly timeoutMs: number;
   private readonly maxRetries: number;
   private readonly baseRetryDelayMs: number;
+  private readonly apiKey: string;
+  private readonly maxPages: number;
+  private readonly log: (message: string) => void;
 
   constructor(options?: {
     fetchImpl?: FetchLike;
     timeoutMs?: number;
     maxRetries?: number;
     baseRetryDelayMs?: number;
+    apiKey?: string;
+    maxPages?: number;
+    log?: (message: string) => void;
   }) {
     this.fetchImpl = options?.fetchImpl ?? fetch;
     this.timeoutMs = options?.timeoutMs ?? CONFIG.analysis.requestTimeoutMs;
     this.maxRetries = options?.maxRetries ?? CONFIG.analysis.maxRetries;
     this.baseRetryDelayMs = options?.baseRetryDelayMs ?? CONFIG.analysis.baseRetryDelayMs;
+    this.apiKey = (options?.apiKey ?? process.env.YOUTUBE_API_KEY ?? '').trim();
+    this.maxPages = options?.maxPages ?? CONFIG.analysis.maxPages;
+    this.log = options?.log ?? (() => undefined);
   }
 
   public async resolveChannelId(channelUrl: string): Promise<string> {
@@ -52,6 +67,94 @@ export class YoutubeChannelClient {
     const url = `https://www.youtube.com/feeds/videos.xml?channel_id=${encodeURIComponent(channelId)}`;
     const xml = await this.requestText(url, 'application/atom+xml, application/xml, text/xml');
     return parseYoutubeFeed(xml);
+  }
+
+  /**
+   * Returns every upload of the channel when `YOUTUBE_API_KEY` is configured,
+   * and falls back to the ~15 latest feed entries otherwise.
+   */
+  public async fetchAll(channelId: string): Promise<YoutubeFeed> {
+    if (!this.apiKey) {
+      this.log('YOUTUBE_API_KEY is not set; only the latest ~15 videos are available from the feed.');
+      return this.fetchLatest(channelId);
+    }
+
+    const playlistId = toUploadsPlaylistId(channelId);
+    const videos: AnalysisVideo[] = [];
+    const seen = new Set<string>();
+    let channelTitle = '';
+    let pageToken = '';
+    let page = 0;
+
+    do {
+      const params = new URLSearchParams({
+        part: 'snippet,contentDetails',
+        playlistId,
+        maxResults: '50'
+      });
+      if (pageToken) params.set('pageToken', pageToken);
+
+      const json = await this.requestJson<PlaylistItemsResponse>(
+        `${API_BASE}/playlistItems?${params.toString()}`
+      );
+      const items = Array.isArray(json.items) ? json.items : [];
+
+      for (const item of items) {
+        const parsed = parsePlaylistItem(item);
+        if (!parsed) continue;
+        const { channelTitle: itemChannelTitle, ...video } = parsed;
+        if (seen.has(video.id)) continue;
+        seen.add(video.id);
+        videos.push(video);
+        channelTitle = channelTitle || itemChannelTitle;
+      }
+
+      pageToken = typeof json.nextPageToken === 'string' ? json.nextPageToken : '';
+      page++;
+    } while (pageToken && page < this.maxPages);
+
+    if (pageToken) {
+      this.log(`stopped after ${this.maxPages} page(s); older uploads will be picked up on later runs.`);
+    }
+
+    await this.attachViewCounts(videos);
+
+    return { channelId, channelTitle: channelTitle || 'YouTube channel', videos };
+  }
+
+  /**
+   * View counts are not part of `playlistItems`; they come from `videos.list`
+   * (1 quota unit per 50 ids). A failure here only drops the counts, it must
+   * not fail the whole channel sync.
+   */
+  private async attachViewCounts(videos: AnalysisVideo[]): Promise<void> {
+    for (let index = 0; index < videos.length; index += 50) {
+      const chunk = videos.slice(index, index + 50);
+      const params = new URLSearchParams({
+        part: 'statistics',
+        id: chunk.map((video) => video.id).join(','),
+        maxResults: '50'
+      });
+
+      try {
+        const json = await this.requestJson<VideosResponse>(`${API_BASE}/videos?${params.toString()}`);
+        const items = Array.isArray(json.items) ? json.items : [];
+        const counts = new Map<string, number>();
+        for (const item of items) {
+          const views = Number(item?.statistics?.viewCount);
+          if (typeof item?.id === 'string' && Number.isFinite(views)) {
+            counts.set(item.id, views);
+          }
+        }
+        for (const video of chunk) {
+          const views = counts.get(video.id);
+          if (views !== undefined) video.views = views;
+        }
+      } catch (err) {
+        const message = err instanceof Error ? err.message : String(err);
+        this.log(`view counts unavailable for ${chunk.length} video(s): ${message}`);
+      }
+    }
   }
 
   private async requestText(url: string, accept: string): Promise<string> {
@@ -71,7 +174,7 @@ export class YoutubeChannelClient {
 
         if (response.status === 429 || response.status >= 500) {
           if (attempt > this.maxRetries) {
-            throw new Error(`YouTube request failed [${response.status}] for ${url}`);
+            throw new Error(`YouTube request failed [${response.status}] for ${this.redact(url)}`);
           }
           const retryAfter = Number(response.headers.get('Retry-After'));
           await this.sleep(this.retryDelayMs(attempt, retryAfter));
@@ -79,7 +182,9 @@ export class YoutubeChannelClient {
         }
 
         if (!response.ok) {
-          throw new Error(`YouTube request failed [${response.status} ${response.statusText}] for ${url}`);
+          throw new Error(
+            `YouTube request failed [${response.status} ${response.statusText}] for ${this.redact(url)}`
+          );
         }
 
         return await response.text();
@@ -97,6 +202,23 @@ export class YoutubeChannelClient {
       return retryAfterSeconds * 1000;
     }
     return this.baseRetryDelayMs * Math.pow(2, attempt);
+  }
+
+  private async requestJson<T>(pathWithQuery: string): Promise<T> {
+    // YouTube Data API v3 documents the API key as the `key` query parameter,
+    // so it is passed that way and then redacted from every error message.
+    const url = `${pathWithQuery}&key=${encodeURIComponent(this.apiKey)}`;
+    const text = await this.requestText(url, 'application/json');
+    try {
+      return JSON.parse(text) as T;
+    } catch {
+      throw new Error(`YouTube API returned invalid JSON for ${this.redact(url)}`);
+    }
+  }
+
+  /** Keeps the API key out of logs and thrown messages. */
+  private redact(value: string): string {
+    return this.apiKey ? value.split(this.apiKey).join('***') : value;
   }
 
   private sleep(ms: number): Promise<void> {
@@ -167,8 +289,66 @@ export function parseYoutubeFeed(xml: string): YoutubeFeed {
   return { channelId, channelTitle, videos };
 }
 
-function tagText(xml: string, tag: string): string | null {
-  const escaped = tag.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+interface PlaylistItemThumbnail {
+  url?: string;
+}
+
+interface PlaylistItem {
+  snippet?: {
+    title?: string;
+    description?: string;
+    publishedAt?: string;
+    channelTitle?: string;
+    resourceId?: { videoId?: string };
+    thumbnails?: Record<string, PlaylistItemThumbnail>;
+  };
+  contentDetails?: { videoPublishedAt?: string };
+}
+
+interface PlaylistItemsResponse {
+  items?: PlaylistItem[];
+  nextPageToken?: string;
+}
+
+interface VideosResponse {
+  items?: Array<{ id?: string; statistics?: { viewCount?: string } }>;
+}
+
+/** `UC...` is the channel id; its uploads playlist is the same id with `UU`. */
+export function toUploadsPlaylistId(channelId: string): string {
+  return channelId.startsWith('UC') ? `UU${channelId.slice(2)}` : channelId;
+}
+
+function parsePlaylistItem(item: PlaylistItem): (AnalysisVideo & { channelTitle: string }) | null {
+  const snippet = item.snippet;
+  const id = snippet?.resourceId?.videoId ?? '';
+  if (!/^[0-9A-Za-z_-]{6,20}$/.test(id)) return null;
+
+  const thumbnails = snippet?.thumbnails ?? {};
+  const thumbnail =
+    thumbnails.high?.url ??
+    thumbnails.medium?.url ??
+    thumbnails.default?.url ??
+    `https://i.ytimg.com/vi/${id}/mqdefault.jpg`;
+
+  return {
+    id,
+    title: (snippet?.title ?? '').trim() || id,
+    description: (snippet?.description ?? '').trim(),
+    publishedAt: normalizeIso(item.contentDetails?.videoPublishedAt ?? snippet?.publishedAt ?? ''),
+    thumbnail,
+    views: null,
+    link: `https://www.youtube.com/watch?v=${id}`,
+    channelTitle: (snippet?.channelTitle ?? '').trim()
+  };
+}
+
+/** The API uses `...Z`; the RSS feed uses `...+00:00`. Keep one shape. */
+function normalizeIso(value: string): string {
+  return value.endsWith('Z') ? `${value.slice(0, -1)}+00:00` : value;
+}
+
+function tagText(xml: string, tag: string): string | null {  const escaped = tag.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   const match = xml.match(new RegExp(`<${escaped}(?:\\s[^>]*)?>([\\s\\S]*?)</${escaped}>`, 'i'));
   return match ? match[1] : null;
 }

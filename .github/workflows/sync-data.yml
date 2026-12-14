@@ -96,8 +96,12 @@ jobs:
         # Independent again: reads each configured channel feed and writes one
         # analysis/<slug>.json per channel. A channel that fails keeps its
         # previous file and never stops the catalog sync or other channels.
+        # With YOUTUBE_API_KEY the whole uploads playlist is paged; without it
+        # only the ~15 latest videos of the public RSS feed are available.
         continue-on-error: true
         timeout-minutes: 10
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: |
           node sync/dist/analysis.js
 

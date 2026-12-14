@@ -5,6 +5,7 @@ import { AnalysisChannelFile, AnalysisVideo } from '../types/index.js';
 import { DataRepository } from '../services/DataRepository.js';
 import { JalaliDateService } from '../services/JalaliDateService.js';
 import { PersianUtils } from '../services/PersianUtils.js';
+import { WorkerClient } from '../services/WorkerClient.js';
 import EmptyState from '../components/common/EmptyState.vue';
 import SvgIcon from '../components/common/SvgIcon.vue';
 import AnalysisControls from '../components/analysis/AnalysisControls.vue';
@@ -12,6 +13,7 @@ import AnalysisControls from '../components/analysis/AnalysisControls.vue';
 const route = useRoute();
 const dataRepo = new DataRepository();
 const dateService = new JalaliDateService();
+const workerClient = new WorkerClient();
 
 const channelFile = ref<AnalysisChannelFile | null>(null);
 const loading = ref(true);
@@ -30,6 +32,11 @@ const youtubeUrl = computed(() =>
 
 const embedUrl = computed(() =>
   video.value ? `https://www.youtube.com/embed/${encodeURIComponent(video.value.id)}?rel=0` : ''
+);
+
+/** Thumbnails go through the worker, because `i.ytimg.com` is blocked locally. */
+const thumbnailUrl = computed(() =>
+  video.value ? workerClient.getYoutubeThumbnailUrl(video.value.id, 'hqdefault') : ''
 );
 
 async function load(): Promise<void> {
@@ -67,8 +74,8 @@ function formatViews(views: number | null): string {
     </router-link>
 
     <div v-if="loading" class="space-y-4">
-      <div class="h-8 w-2/3 animate-pulse rounded-lg bg-slate-900"></div>
       <div class="aspect-video w-full animate-pulse rounded-2xl border border-slate-800 bg-slate-900/50"></div>
+      <div class="h-8 w-2/3 animate-pulse rounded-lg bg-slate-900"></div>
       <div class="h-24 animate-pulse rounded-2xl border border-slate-800 bg-slate-900/50"></div>
     </div>
 
@@ -80,6 +87,17 @@ function formatViews(views: number | null): string {
     />
 
     <template v-else>
+      <!-- Cover: the thumbnail is the first thing on the page. -->
+      <div class="overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/40">
+        <img
+          v-if="thumbnailUrl"
+          :src="thumbnailUrl"
+          :alt="video.title"
+          crossorigin="anonymous"
+          class="aspect-video w-full object-cover"
+        />
+      </div>
+
       <div class="space-y-2">
         <div class="flex flex-wrap items-center gap-2 text-[11px] text-slate-400">
           <router-link to="/analysis" class="font-bold text-amber-300 hover:text-amber-200">
@@ -95,16 +113,6 @@ function formatViews(views: number | null): string {
           </span>
         </div>
         <h1 class="text-lg font-black leading-8 text-slate-100 sm:text-xl" dir="auto">{{ video.title }}</h1>
-        <a
-          :href="youtubeUrl"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="inline-flex items-center justify-center gap-2 rounded-xl bg-rose-600 px-4 py-2.5 text-xs font-bold text-white transition hover:bg-rose-500"
-        >
-          <SvgIcon name="play" size="15" />
-          <span>تماشا در یوتیوب</span>
-          <SvgIcon name="external-link" size="14" />
-        </a>
       </div>
 
       <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-4">
@@ -116,6 +124,13 @@ function formatViews(views: number | null): string {
         />
       </div>
 
+      <section v-if="video.description" class="rounded-2xl border border-slate-800 bg-slate-900/40 p-4">
+        <h2 class="mb-2 text-sm font-bold text-slate-100">توضیحات</h2>
+        <p class="whitespace-pre-line break-words text-xs leading-7 text-slate-300" dir="auto">
+          {{ video.description }}
+        </p>
+      </section>
+
       <!-- In-site playback: explicit opt-in, because YouTube is filtered locally. -->
       <section class="overflow-hidden rounded-2xl border border-amber-500/30 bg-amber-500/5">
         <div class="space-y-2 p-4">
@@ -125,7 +140,7 @@ function formatViews(views: number | null): string {
           </h2>
           <p class="text-xs leading-6 text-amber-200/90">
             پخش ویدیو در داخل سایت از سرورهای یوتیوب انجام می‌شود و ممکن است بدون VPN در دسترس نباشد.
-            اگر ویدیو در این بخش باز نشد، از دکمه «تماشا در یوتیوب» استفاده کنید.
+            اگر ویدیو در این بخش باز نشد، از دکمه «تماشا در یوتیوب» در پایین همین صفحه استفاده کنید.
           </p>
         </div>
 
@@ -156,12 +171,17 @@ function formatViews(views: number | null): string {
         </div>
       </section>
 
-      <section v-if="video.description" class="rounded-2xl border border-slate-800 bg-slate-900/40 p-4">
-        <h2 class="mb-2 text-sm font-bold text-slate-100">توضیحات</h2>
-        <p class="whitespace-pre-line break-words text-xs leading-7 text-slate-300" dir="auto">
-          {{ video.description }}
-        </p>
-      </section>
+      <!-- Primary action, full width at the end of the page. -->
+      <a
+        :href="youtubeUrl"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="flex w-full items-center justify-center gap-2 rounded-2xl bg-rose-600 px-5 py-4 text-sm font-black text-white transition hover:bg-rose-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rose-400"
+      >
+        <SvgIcon name="play" size="18" />
+        <span>تماشا در یوتیوب</span>
+        <SvgIcon name="external-link" size="16" />
+      </a>
     </template>
   </div>
 </template>

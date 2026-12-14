@@ -13,6 +13,8 @@ import { AnalysisStore } from '../storage/AnalysisStore.js';
 export interface AnalysisFeedClient {
   resolveChannelId(channelUrl: string): Promise<string>;
   fetchLatest(channelId: string): Promise<YoutubeFeed>;
+  /** Full archive; optional so simple fakes keep working. */
+  fetchAll?(channelId: string): Promise<YoutubeFeed>;
 }
 
 export interface YoutubeAnalysisJobOptions {
@@ -56,10 +58,10 @@ export class YoutubeAnalysisJob {
   constructor(options: YoutubeAnalysisJobOptions) {
     this.store = new AnalysisStore(options.dataDir);
     this.channels = options.channels ?? CONFIG.analysis.channels;
-    this.client = options.client ?? new YoutubeChannelClient();
+    this.log = options.log ?? ((message) => console.log(`[analysis] ${message}`));
+    this.client = options.client ?? new YoutubeChannelClient({ log: this.log });
     this.now = options.now ?? new Date();
     this.dryRun = options.dryRun ?? false;
-    this.log = options.log ?? ((message) => console.log(`[analysis] ${message}`));
   }
 
   public async run(): Promise<YoutubeAnalysisJobResult> {
@@ -80,7 +82,9 @@ export class YoutubeAnalysisJob {
 
       try {
         const channelId = existing?.channel.id || (await this.client.resolveChannelId(config.url));
-        const feed = await this.client.fetchLatest(channelId);
+        const feed = this.client.fetchAll
+          ? await this.client.fetchAll(channelId)
+          : await this.client.fetchLatest(channelId);
         const merged = mergeVideos(existing?.videos ?? [], feed.videos);
 
         const file: AnalysisChannelFile = {

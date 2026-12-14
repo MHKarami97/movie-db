@@ -26,6 +26,11 @@ export interface SyncConfig {
 export interface AnalysisConfig {
   /** YouTube channels mirrored into `analysis/<slug>.json` on the data branch. */
   channels: AnalysisChannelConfig[];
+  /**
+   * Maximum API pages read per channel (50 videos per page). Only used when
+   * `YOUTUBE_API_KEY` is configured; the RSS feed has a fixed ~15 entry limit.
+   */
+  maxPages: number;
   requestTimeoutMs: number;
   maxRetries: number;
   baseRetryDelayMs: number;
@@ -117,6 +122,9 @@ export const CONFIG: SyncConfig = {
     ],
     requestTimeoutMs: 20000,
     maxRetries: 2,
-    baseRetryDelayMs: 2000
+    baseRetryDelayMs: 2000,
+    // 40 pages = 2000 uploads, far beyond any channel we mirror. The free
+    // YouTube quota (10,000 units/day) allows ~100 such pages.
+    maxPages: 40
   }
 };
