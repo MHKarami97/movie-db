@@ -15,103 +15,148 @@ permissions:
 jobs:
   export:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
 
     steps:
-      - name: Setup Python
+      - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Setup Deno
-        uses: denoland/setup-deno@v2
-        with:
-          deno-version: v2.x
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -U yt-dlp
 
-      - name: Install yt-dlp
-        run: pip install --upgrade yt-dlp
-
-      - name: Extract Videos
-        id: extract
+      - name: Extract channel videos
         env:
           CHANNEL_URL: ${{ inputs.channel_url }}
         run: |
-          python - <<'PY'
+          mkdir -p output
+
+          python <<'PY'
           import json
           import os
           import re
-          from pathlib import Path
           from datetime import datetime, timezone
           from urllib.parse import urlparse
+
           from yt_dlp import YoutubeDL
 
-          url = os.environ["CHANNEL_URL"].strip()
-          if not url.startswith(("https://", "http://")):
-              url = "https://" + url
 
-          parsed = urlparse(url)
+          def get_channel_url(url):
+              parsed = urlparse(url.strip())
 
-          if parsed.netloc.lower() not in (
-              "youtube.com", "www.youtube.com", "m.youtube.com"
-          ):
-              raise ValueError("Invalid YouTube channel URL")
+              if parsed.scheme not in ("http", "https"):
+                  raise ValueError("Channel URL must start with http:// or https://")
 
-          path = parsed.path.rstrip("/")
+              if parsed.netloc.lower() not in (
+                  "youtube.com",
+                  "www.youtube.com",
+                  "m.youtube.com",
+              ):
+                  raise ValueError("Only YouTube channel URLs are supported.")
 
-          if not path or path.startswith(("/watch", "/playlist", "/shorts/")):
-              raise ValueError("Please enter a channel URL")
+              path = parsed.path.rstrip("/")
 
-          channel_url = "https://www.youtube.com" + path
+              if not path:
+                  raise ValueError("Invalid YouTube channel URL.")
 
-          if not path.endswith("/videos"):
-              channel_url += "/videos"
+              if path.endswith("/videos"):
+                  path = path[:-7].rstrip("/")
 
-          options = {
-              "quiet": False,
-              "ignoreerrors": True,
-              "extract_flat": False,
-              "skip_download": True,
-              "noplaylist": False,
-              "extractor_retries": 5,
-              "retries": 5,
-              "socket_timeout": 30,
-          }
+              return f"https://www.youtube.com{path}"
 
-          with YoutubeDL(options) as ydl:
-              info = ydl.extract_info(channel_url, download=False)
 
-          if not info:
-              raise RuntimeError("Channel extraction failed")
+          def get_channel_slug(info, channel_url):
+              uploader_id = info.get("uploader_id") or ""
+              channel = info.get("channel") or info.get("uploader") or ""
 
-          def iso_date(entry):
-              timestamp = (
-                  entry.get("release_timestamp")
-                  or entry.get("timestamp")
-              )
+              if uploader_id.startswith("@"):
+                  slug = uploader_id[1:]
+              elif channel.startswith("@"):
+                  slug = channel[1:]
+              else:
+                  path = urlparse(channel_url).path.strip("/")
+                  slug = path.split("/")[0].lstrip("@")
 
-              if timestamp is not None:
+              slug = re.sub(r"[^a-zA-Z0-9_-]", "", slug).lower()
+
+              return slug or "youtube-channel"
+
+
+          def get_channel_id(info):
+              channel_id = info.get("channel_id")
+
+              if channel_id:
+                  return channel_id
+
+              info_id = info.get("id") or ""
+
+              if info_id.startswith("UC"):
+                  return info_id
+
+              return None
+
+
+          def get_published_at(entry):
+              upload_date = entry.get("upload_date")
+
+              if upload_date:
+                  try:
+                      return datetime.strptime(
+                          upload_date, "%Y%m%d"
+                      ).replace(
+                          tzinfo=timezone.utc
+                      ).isoformat(timespec="seconds")
+                  except ValueError:
+                      pass
+
+              timestamp = entry.get("release_timestamp") or entry.get("timestamp")
+
+              if timestamp:
                   return datetime.fromtimestamp(
                       timestamp, timezone.utc
                   ).isoformat(timespec="seconds")
 
-              upload_date = entry.get("upload_date")
-
-              if upload_date:
-                  return datetime.strptime(
-                      upload_date, "%Y%m%d"
-                  ).replace(
-                      tzinfo=timezone.utc
-                  ).isoformat(timespec="seconds")
-
               return None
 
+
+          channel_url = get_channel_url(os.environ["CHANNEL_URL"])
+
+          options = {
+              "quiet": False,
+              "no_warnings": False,
+              "ignoreerrors": True,
+              "extract_flat": "in_playlist",
+              "skip_download": True,
+              "noplaylist": False,
+              "extractor_retries": 2,
+              "retries": 2,
+              "socket_timeout": 30,
+          }
+
+          print(f"Extracting channel: {channel_url}")
+
+          with YoutubeDL(options) as ydl:
+              info = ydl.extract_info(
+                  f"{channel_url}/videos",
+                  download=False
+              )
+
+          if not info:
+              raise RuntimeError("Could not extract channel information.")
+
+          entries = info.get("entries") or []
           videos = []
 
-          for entry in info.get("entries") or []:
-              if not entry or not entry.get("id"):
+          for entry in entries:
+              if not entry:
                   continue
 
-              video_id = entry["id"]
+              video_id = entry.get("id")
+
+              if not video_id:
+                  continue
 
               thumbnails = entry.get("thumbnails") or []
               thumbnail = entry.get("thumbnail")
@@ -123,7 +168,7 @@ jobs:
                   "description": entry.get("description") or "",
                   "id": video_id,
                   "link": f"https://www.youtube.com/watch?v={video_id}",
-                  "publishedAt": iso_date(entry),
+                  "publishedAt": get_published_at(entry),
                   "thumbnail": thumbnail or (
                       f"https://i.ytimg.com/vi/{video_id}/hqdefault.jpg"
                   ),
@@ -131,60 +176,31 @@ jobs:
                   "views": entry.get("view_count"),
               })
 
-          if not videos:
-              raise RuntimeError("No videos found")
+          channel_slug = get_channel_slug(info, channel_url)
 
-          uploader_id = info.get("uploader_id") or ""
-          channel_id = info.get("channel_id") or ""
-          channel_title = (
-              info.get("channel")
-              or info.get("uploader")
-              or info.get("title")
-              or "YouTube Channel"
-          )
-
-          url_handle = path.split("/")[0]
-
-          handle = (
-              uploader_id if uploader_id.startswith("@")
-              else url_handle if url_handle.startswith("@")
-              else ""
-          )
-
-          slug_source = handle.lstrip("@") if handle else (
-              uploader_id or channel_id or channel_title
-          )
-
-          slug = re.sub(
-              r"[^a-zA-Z0-9_-]+", "-", slug_source.lower()
-          ).strip("-_") or "youtube-channel"
-
-          canonical_url = (
-              info.get("channel_url")
-              or "https://www.youtube.com" + path.split("/videos")[0]
-          )
+          channel_data = {
+              "handle": (
+                  info.get("uploader_id")
+                  if (info.get("uploader_id") or "").startswith("@")
+                  else None
+              ),
+              "id": get_channel_id(info),
+              "slug": channel_slug,
+              "title": info.get("channel") or info.get("uploader") or channel_slug,
+              "url": channel_url,
+          }
 
           result = {
-              "channel": {
-                  "handle": handle,
-                  "id": channel_id,
-                  "slug": slug,
-                  "title": channel_title,
-                  "url": canonical_url,
-              },
+              "channel": channel_data,
               "generatedAt": datetime.now(
                   timezone.utc
-              ).isoformat(
-                  timespec="milliseconds"
-              ).replace("+00:00", "Z"),
+              ).isoformat(timespec="milliseconds").replace("+00:00", "Z"),
               "videos": videos,
           }
 
-          Path("output").mkdir(exist_ok=True)
+          output_file = f"output/{channel_slug}.json"
 
-          filename = f"output/{slug}.json"
-
-          with open(filename, "w", encoding="utf-8") as file:
+          with open(output_file, "w", encoding="utf-8") as file:
               json.dump(
                   result,
                   file,
@@ -192,17 +208,21 @@ jobs:
                   indent=2
               )
 
-          with open(os.environ["GITHUB_OUTPUT"], "a") as file:
-              file.write(f"slug={slug}\n")
+          print("----------------------------------------")
+          print(f"Channel: {channel_data['title']}")
+          print(f"Channel ID: {channel_data['id']}")
+          print(f"Videos extracted: {len(videos)}")
+          print(f"Output file: {output_file}")
+          print("----------------------------------------")
 
-          print(f"Channel: {channel_title}")
-          print(f"Videos: {len(videos)}")
-          print(f"Output: {filename}")
+          if not videos:
+              raise RuntimeError("No videos were extracted.")
           PY
 
-      - name: Upload JSON
+      - name: Upload JSON artifact
         uses: actions/upload-artifact@v4
         with:
-          name: ${{ steps.extract.outputs.slug }}
-          path: output/${{ steps.extract.outputs.slug }}.json
+          name: youtube-${{ github.run_id }}
+          path: output/*.json
+          if-no-files-found: error
           retention-days: 30
