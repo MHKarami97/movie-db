@@ -38,13 +38,6 @@ const heading = 'mb-3 text-sm font-bold text-slate-100';
       </div>
     </section>
 
-    <section v-if="title.keywords.length" :class="box">
-      <h3 :class="heading">کلیدواژه‌ها</h3>
-      <div class="flex flex-wrap gap-1.5">
-        <span v-for="k in title.keywords" :key="k" class="rounded-md bg-slate-800 px-2 py-0.5">{{ k }}</span>
-      </div>
-    </section>
-
     <CollapsibleSection v-if="title.videos.length" title="ویدیوها" :count="title.videos.length">
       <ul class="space-y-1.5">
         <li v-for="v in title.videos" :key="v.key">

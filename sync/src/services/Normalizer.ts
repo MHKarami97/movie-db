@@ -457,7 +457,7 @@ export class Normalizer {
 
   private static extractCast(cast?: any[]): CastMember[] {
     if (!cast || !Array.isArray(cast)) return [];
-    return cast.slice(0, 10).map((c) => ({
+    return cast.map((c) => ({
       id: c.id,
       name: c.name,
       character: c.character || '',

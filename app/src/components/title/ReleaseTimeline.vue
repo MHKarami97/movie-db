@@ -3,6 +3,7 @@ import { DEFAULT_REGION, RegionPolicy } from '../../config/regions.js';
 import { ref, computed, watch } from 'vue';
 import { RegionReleaseDates } from '../../types/index.js';
 import { JalaliDateService } from '../../services/JalaliDateService.js';
+import CollapsibleSection from '../common/CollapsibleSection.vue';
 
 const props = defineProps<{
   releaseDates: Record<string, RegionReleaseDates>;
@@ -84,13 +85,13 @@ const timelineSteps = computed(() => {
 </script>
 
 <template>
-  <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-4 sm:p-5 space-y-4 overflow-hidden">
-    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-slate-800/60">
-      <h3 class="text-sm font-bold text-slate-100 flex items-center gap-2">
-        <span class="h-2 w-2 rounded-full bg-amber-400 shrink-0"></span>
-        <span>خط زمان انتشار و اکران</span>
-      </h3>
-
+  <CollapsibleSection
+    title="خط زمان انتشار و اکران"
+    open
+    persist-key="title-release-timeline"
+    accent="bg-amber-400"
+  >
+    <template #actions>
       <!-- Region Switcher -->
       <div v-if="availableRegions.length > 1" class="flex flex-wrap items-center gap-1 bg-slate-950 p-1 rounded-xl border border-slate-800 text-xs w-fit max-w-full">
         <button
@@ -104,7 +105,7 @@ const timelineSteps = computed(() => {
           {{ RegionPolicy.labelOf(reg) }}
         </button>
       </div>
-    </div>
+    </template>
 
     <!-- Timeline List -->
     <div v-if="timelineSteps.length > 0" class="relative border-r-2 border-slate-800 space-y-5 my-3 mr-2 sm:mr-3">
@@ -132,5 +133,5 @@ const timelineSteps = computed(() => {
     <div v-else class="text-xs text-slate-400 py-3 text-center">
       تاریخ اکران دقیقی برای منطقه {{ RegionPolicy.labelOf(activeRegion) }} ثبت نشده است.
     </div>
-  </div>
+  </CollapsibleSection>
 </template>

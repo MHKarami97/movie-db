@@ -42,7 +42,7 @@ export class WorkerNormalizer {
       keywords: (raw.keywords?.keywords || raw.keywords?.results || [])
         .map((k: any) => k.name)
         .filter(Boolean),
-      cast: (raw.credits?.cast || []).slice(0, 10).map((c: any) => ({
+      cast: (raw.credits?.cast || []).map((c: any) => ({
         id: c.id,
         name: c.name,
         character: c.character || '',
@@ -157,7 +157,7 @@ export class WorkerNormalizer {
       keywords: (raw.keywords?.results || raw.keywords?.keywords || [])
         .map((k: any) => k.name)
         .filter(Boolean),
-      cast: (raw.credits?.cast || []).slice(0, 10).map((c: any) => ({
+      cast: (raw.credits?.cast || []).map((c: any) => ({
         id: c.id,
         name: c.name,
         character: c.character || '',

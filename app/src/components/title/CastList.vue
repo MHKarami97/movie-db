@@ -2,6 +2,7 @@
 import { CastMember } from '../../types/index.js';
 import { WorkerClient } from '../../services/WorkerClient.js';
 import PosterImage from '../common/PosterImage.vue';
+import CollapsibleSection from '../common/CollapsibleSection.vue';
 
 defineProps<{
   cast: CastMember[];
@@ -16,13 +17,15 @@ function getProfile(path: string | null): string {
 </script>
 
 <template>
-  <div v-if="cast.length > 0" class="space-y-3">
-    <h3 class="text-sm font-bold text-slate-100 flex items-center gap-2">
-      <span class="h-2 w-2 rounded-full bg-amber-400"></span>
-      <span>بازیگران اصلی</span>
-    </h3>
-
-    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3">
+  <CollapsibleSection
+    v-if="cast.length > 0"
+    title="بازیگران"
+    :count="cast.length"
+    open
+    persist-key="title-cast"
+    accent="bg-amber-400"
+  >
+    <div class="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-5">
       <div
         v-for="member in cast"
         :key="member.id"
@@ -46,5 +49,5 @@ function getProfile(path: string | null): string {
         </span>
       </div>
     </div>
-  </div>
+  </CollapsibleSection>
 </template>

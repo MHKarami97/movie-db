@@ -66,7 +66,8 @@ export const CONFIG: SyncConfig = {
   configuredRegions: ['US', 'GB', 'CN', 'AE'],
   // Bump to force every stored title to be re-fetched (e.g. after fixing normalization).
   // v3: adds `popularity`, richer `videos` and `primaryTrailer`.
-  titleSchemaVersion: 4,
+  // v5: stores the full cast list instead of the first 10 billing entries.
+  titleSchemaVersion: 5,
   tmdbApiBaseUrl: 'https://api.themoviedb.org/3',
   minPopularity: 1.0,
   minVoteCountPast: 5,

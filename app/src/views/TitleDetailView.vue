@@ -403,6 +403,16 @@ function getPoster(path: string | null): string {
             </div>
           </div>
 
+          <div v-if="title.keywords.length" class="rounded-2xl border border-slate-800 bg-slate-900/40 p-4 sm:p-5 space-y-3 text-xs">
+            <h3 class="text-sm font-bold text-slate-100 flex items-center gap-2">
+              <span class="h-2 w-2 rounded-full bg-amber-400 shrink-0"></span>
+              <span>کلیدواژه‌ها</span>
+            </h3>
+            <div class="flex flex-wrap gap-1.5">
+              <span v-for="k in title.keywords" :key="k" class="rounded-md bg-slate-800 px-2 py-0.5 text-[11px] text-slate-300">{{ k }}</span>
+            </div>
+          </div>
+
         </div>
       </div>
 

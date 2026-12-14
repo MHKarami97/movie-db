@@ -3,6 +3,7 @@ import { DEFAULT_REGION, RegionPolicy } from '../../config/regions.js';
 import { ref, computed, watch } from 'vue';
 import { RegionWatchProviders } from '../../types/index.js';
 import { WorkerClient } from '../../services/WorkerClient.js';
+import CollapsibleSection from '../common/CollapsibleSection.vue';
 
 const props = defineProps<{
   watchProviders: Record<string, RegionWatchProviders>;
@@ -31,13 +32,13 @@ function getLogo(path: string): string {
 </script>
 
 <template>
-  <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-4 sm:p-5 space-y-4 overflow-hidden">
-    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-slate-800/60">
-      <h3 class="text-sm font-bold text-slate-100 flex items-center gap-2">
-        <span class="h-2 w-2 rounded-full bg-cyan-400 shrink-0"></span>
-        <span>پلتفرم‌های تماشا و استریم آنلاین</span>
-      </h3>
-
+  <CollapsibleSection
+    title="پلتفرم‌های تماشا و استریم آنلاین"
+    open
+    persist-key="title-watch-providers"
+    accent="bg-cyan-400"
+  >
+    <template #actions>
       <!-- Region Switcher -->
       <div v-if="availableRegions.length > 1" class="flex flex-wrap items-center gap-1 bg-slate-950 p-1 rounded-xl border border-slate-800 text-xs w-fit max-w-full">
         <button
@@ -51,7 +52,7 @@ function getLogo(path: string): string {
           {{ RegionPolicy.labelOf(reg) }}
         </button>
       </div>
-    </div>
+    </template>
 
     <!-- Providers Content -->
     <div v-if="activeProviderData" class="space-y-4">
@@ -132,9 +133,9 @@ function getLogo(path: string): string {
       پلتفرم پخشی برای منطقه {{ RegionPolicy.labelOf(activeRegion) }} ثبت نشده است.
     </div>
 
-    <p class="text-[10px] text-slate-400">
+    <p class="mt-3 text-[10px] text-slate-400">
       منبع داده پلتفرم‌ها: JustWatch
       <a v-if="activeProviderData?.link" :href="activeProviderData.link" target="_blank" rel="noopener noreferrer" class="mr-2 text-cyan-400">مشاهده لینک‌ها</a>
     </p>
-  </div>
+  </CollapsibleSection>
 </template>
