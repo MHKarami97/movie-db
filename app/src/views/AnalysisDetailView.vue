@@ -60,10 +60,26 @@ async function load(): Promise<void> {
 }
 
 /**
- * The embed is open by default, but YouTube may be unreachable without a VPN.
- * If the iframe never reports a load, swap it for the poster so the page does
- * not keep a blank black box.
+ * The embed is open by default, but YouTube is unreachable without a VPN and
+ * the iframe would show the browser's "refused to connect" page. A `no-cors`
+ * request (opaque response, no CORS needed) tells us whether the host answers
+ * at all: it rejects on a refused/blocked connection. Only when it succeeds do
+ * we render the iframe; otherwise the poster stays in its place.
  */
+async function probeEmbedReachable(): Promise<boolean> {
+  if (!embedUrl.value) return false;
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), EMBED_PROBE_TIMEOUT_MS);
+  try {
+    await fetch(embedUrl.value, { mode: 'no-cors', cache: 'no-store', signal: controller.signal });
+    return true;
+  } catch {
+    return false;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 function clearEmbedTimer(): void {
   if (embedTimer !== null) {
     clearTimeout(embedTimer);
@@ -73,12 +89,23 @@ function clearEmbedTimer(): void {
 
 function startEmbedWatch(): void {
   clearEmbedTimer();
-  embedStatus.value = 'loading';
+  const token = ++embedProbeToken;
+  embedStatus.value = 'probe';
   if (!embedOpen.value) return;
-  embedTimer = setTimeout(() => {
-    embedTimer = null;
-    if (embedStatus.value === 'loading') embedStatus.value = 'failed';
-  }, EMBED_TIMEOUT_MS);
+
+  void probeEmbedReachable().then((reachable) => {
+    // A newer video/open/retry superseded this probe.
+    if (token !== embedProbeToken || !embedOpen.value) return;
+    if (!reachable) {
+      embedStatus.value = 'failed';
+      return;
+    }
+    embedStatus.value = 'loading';
+    embedTimer = setTimeout(() => {
+      embedTimer = null;
+      if (embedStatus.value === 'loading') embedStatus.value = 'failed';
+    }, EMBED_LOAD_TIMEOUT_MS);
+  });
 }
 
 function onEmbedLoad(): void {
@@ -87,14 +114,16 @@ function onEmbedLoad(): void {
 }
 
 function retryEmbed(): void {
-  embedStatus.value = 'loading';
   startEmbedWatch();
 }
 
 onMounted(load);
 watch([slug, videoId], load);
 watch(embedOpen, startEmbedWatch);
-onUnmounted(clearEmbedTimer);
+onUnmounted(() => {
+  embedProbeToken++;
+  clearEmbedTimer();
+});
 
 function formatDate(iso: string): string {
   if (!iso) return '';
@@ -216,19 +245,18 @@ function formatCount(value: number | null): string {
           <div v-if="embedOpen" class="mt-3 overflow-hidden rounded-xl border border-slate-800 bg-black">
             <div class="relative aspect-video w-full">
               <iframe
-                v-if="embedStatus !== 'failed'"
+                v-if="embedStatus === 'loading' || embedStatus === 'loaded'"
                 :src="embedUrl"
                 :title="video.title"
                 class="h-full w-full"
-                loading="lazy"
                 referrerpolicy="strict-origin-when-cross-origin"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 allowfullscreen
                 @load="onEmbedLoad"
               ></iframe>
 
-              <!-- Fallback poster when the embed cannot load (e.g. no VPN). -->
-              <div v-else class="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-slate-950 px-4 text-center">
+              <!-- Fallback poster when YouTube cannot be reached (e.g. no VPN). -->
+              <div v-else-if="embedStatus === 'failed'" class="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-slate-950 px-4 text-center">
                 <img
                   v-if="thumbnailUrl && !coverFailed"
                   :src="thumbnailUrl"
@@ -254,7 +282,7 @@ function formatCount(value: number | null): string {
               </div>
 
               <div
-                v-if="embedStatus === 'loading'"
+                v-if="embedStatus === 'probe' || embedStatus === 'loading'"
                 class="pointer-events-none absolute inset-0 flex items-center justify-center bg-slate-950/70"
               >
                 <div class="h-6 w-6 animate-spin rounded-full border-2 border-slate-700 border-t-amber-400" aria-hidden="true"></div>
