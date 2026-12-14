@@ -84,6 +84,14 @@ watch(() => route.params.id, () => {
 
 const omdb = computed(() => title.value?.omdb ?? null);
 
+// The card is split into a scores grid and a details block; both the grid and
+// the divider before details are omitted when the API has nothing to show.
+const hasOmdbScores = computed(() => {
+  const o = omdb.value;
+  return Boolean(o && (o.imdbRating !== undefined || o.rtScore !== undefined || o.metascore !== undefined));
+});
+const hasOmdbDetails = computed(() => Boolean(omdb.value?.awards || omdb.value?.imdbVotes));
+
 const primaryTrailer = computed(() => {
   // The stats file stores the trailer that the numbers belong to; prefer it so
   // the link and the statistics always match.
@@ -367,7 +375,7 @@ function getPoster(path: string | null): string {
               <span class="text-[10px] text-slate-500">منتقدان و کاربران</span>
             </div>
 
-            <div class="grid grid-cols-3 gap-2">
+            <div v-if="hasOmdbScores" class="grid grid-cols-3 gap-2">
               <div v-if="omdb.imdbRating !== undefined" class="rounded-xl border border-slate-800 bg-slate-950/60 p-2.5 text-center">
                 <span class="block text-[10px] text-slate-400">IMDb</span>
                 <span class="mt-0.5 block text-base font-extrabold text-amber-300">
@@ -391,7 +399,7 @@ function getPoster(path: string | null): string {
               </div>
             </div>
 
-            <div class="space-y-2 border-t border-slate-800 pt-3">
+            <div v-if="hasOmdbDetails" class="space-y-2" :class="hasOmdbScores ? 'border-t border-slate-800 pt-3' : ''">
               <div v-if="omdb.awards" class="space-y-1">
                 <span class="block text-slate-400">جوایز:</span>
                 <span class="block leading-relaxed text-slate-200" dir="ltr">{{ omdb.awards }}</span>

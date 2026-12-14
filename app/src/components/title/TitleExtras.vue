@@ -54,15 +54,6 @@ const heading = 'mb-3 text-sm font-bold text-slate-100';
       </div>
     </CollapsibleSection>
 
-    <section v-if="title.extra?.reviews.length" :class="box">
-      <h3 :class="heading">نقد کاربران TMDB</h3>
-      <details v-for="r in title.extra.reviews" :key="r.url" class="border-t border-slate-800 py-2">
-        <summary class="cursor-pointer font-bold">{{ r.author }}</summary>
-        <p class="mt-2 whitespace-pre-line leading-relaxed" dir="auto">{{ r.content }}</p>
-        <a :href="r.url" target="_blank" rel="noopener noreferrer" class="text-amber-400">متن کامل</a>
-      </details>
-    </section>
-
     <CollapsibleSection
       v-if="title.extra?.recommendations.length"
       title="فیلم و سریال‌های پیشنهادی"
