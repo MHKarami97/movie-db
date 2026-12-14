@@ -137,7 +137,7 @@ onUnmounted(() => {
         <div class="flex-1 space-y-5 overflow-y-auto p-4 pb-6">
           <div class="rounded-xl border border-slate-800 bg-slate-950/40 p-3">
             <p class="text-[11px] leading-relaxed text-slate-400">
-              این فیلترها بر اساس آمار بازدید، لایک و دیسلایک سرویس Return YouTube Dislike و مدت ویدیو عمل می‌کنند.
+              این فیلترها بر اساس آمار بازدید، لایک و دیسلایک سرویس یوتیوب و مدت ویدیو عمل می‌کنند.
               ویدیوهایی که هنوز آمار یا مدتشان ثبت نشده، هنگام فعال بودن این فیلترها نمایش داده نمی‌شوند.
             </p>
           </div>
