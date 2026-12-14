@@ -10,7 +10,7 @@ const navItems = [
   { name: 'لیست‌ها', path: '/lists', icon: 'bookmark' },
   { name: 'نظرسنجی', path: '/poll', icon: 'star' },
   { name: 'گزارش', path: '/report', icon: 'eye' },
-  { name: 'تنظیمات', path: '/settings', icon: 'settings' }
+  { name: 'تحلیل', path: '/analysis', icon: 'analysis' }
 ];
 </script>
 

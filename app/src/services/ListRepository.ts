@@ -143,8 +143,9 @@ export class ListRepository implements IListRepository {
 
   public async importBackup(jsonString: string): Promise<void> {
     const parsed = JSON.parse(jsonString);
-    // v2 adds the profile and poll entries; the list part has the same shape.
-    if (!parsed || (parsed.version !== 1 && parsed.version !== 2)) {
+    // v2 adds the profile and poll entries, v3 the analysis marks; the list
+    // part has the same shape in all versions.
+    if (!parsed || (parsed.version !== 1 && parsed.version !== 2 && parsed.version !== 3)) {
       throw new Error('فایل پشتیبان نامعتبر یا ناسازگار است.');
     }
 

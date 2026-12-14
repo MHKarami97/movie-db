@@ -303,6 +303,58 @@ export interface MetaData {
   };
 }
 
+export interface AnalysisVideo {
+  /** YouTube video id. */
+  id: string;
+  title: string;
+  description: string;
+  /** ISO date reported by the channel feed. */
+  publishedAt: string;
+  thumbnail: string;
+  /** Real view count when the feed exposes it. */
+  views: number | null;
+  /** Canonical watch URL. */
+  link: string;
+}
+
+export interface AnalysisChannelInfo {
+  id: string;
+  slug: string;
+  title: string;
+  handle: string;
+  url: string;
+}
+
+export interface AnalysisChannelFile {
+  generatedAt: string;
+  channel: AnalysisChannelInfo;
+  videos: AnalysisVideo[];
+}
+
+export interface AnalysisChannelSummary {
+  slug: string;
+  title: string;
+  handle: string;
+  url: string;
+  channelId: string;
+  videoCount: number;
+  lastVideoAt: string | null;
+}
+
+export interface AnalysisIndexFile {
+  generatedAt: string;
+  channels: AnalysisChannelSummary[];
+}
+
+export interface AnalysisChannelConfig {
+  /** Stable, filesystem-safe identifier (`analysis/<slug>.json`). */
+  slug: string;
+  handle: string;
+  url: string;
+  /** Shown until the feed reports the real channel title. */
+  fallbackTitle: string;
+}
+
 export interface SearchIndexDoc {
   id: string; // `${type}-${id}`
   title: string;

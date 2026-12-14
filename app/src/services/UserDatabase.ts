@@ -6,7 +6,7 @@ import { openDB, IDBPDatabase } from 'idb';
  * open the same database with different version numbers.
  */
 const DB_NAME = 'movie_db_user_data';
-const DB_VERSION = 2;
+const DB_VERSION = 3;
 
 let dbPromise: Promise<IDBPDatabase> | null = null;
 
@@ -22,6 +22,10 @@ export function openUserDatabase(): Promise<IDBPDatabase> {
         }
         if (!db.objectStoreNames.contains('poll_entries')) {
           db.createObjectStore('poll_entries', { keyPath: 'key' });
+        }
+        // v3: seen / rating marks for the YouTube analysis section.
+        if (!db.objectStoreNames.contains('analysis_entries')) {
+          db.createObjectStore('analysis_entries', { keyPath: 'key' });
         }
       }
     });

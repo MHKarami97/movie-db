@@ -142,6 +142,24 @@ export default defineConfig({
             }
           },
           {
+            // CacheFirst for the Worker's YouTube thumbnail proxy. These are
+            // cached for offline use just like TMDB posters; the worker holds
+            // the authoritative 30-day edge copy.
+            urlPattern: /.*\/ytimg\/.*/i,
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'yt-thumb-cache-v1',
+              expiration: {
+                maxEntries: 1000,
+                maxAgeSeconds: 2592000, // 30 days
+                purgeOnQuotaError: true
+              },
+              cacheableResponse: {
+                statuses: [200]
+              }
+            }
+          },
+          {
             // NetworkFirst with short timeout for Worker API calls
             urlPattern: /.*\/api\/(title|search).*/i,
             handler: 'NetworkFirst',

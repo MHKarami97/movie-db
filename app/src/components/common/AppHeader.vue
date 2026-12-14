@@ -25,7 +25,7 @@ const navItems = [
   { name: 'لیست‌ها', path: '/lists', icon: 'bookmark' },
   { name: 'نظرسنجی', path: '/poll', icon: 'star' },
   { name: 'گزارش', path: '/report', icon: 'eye' },
-  { name: 'تنظیمات', path: '/settings', icon: 'settings' }
+  { name: 'تحلیل', path: '/analysis', icon: 'analysis' }
 ];
 </script>
 
@@ -63,6 +63,21 @@ const navItems = [
 
       <!-- Quick Actions -->
       <div class="flex items-center gap-2">
+        <!-- Settings -->
+        <router-link
+          to="/settings"
+          class="flex h-10 w-10 items-center justify-center rounded-lg border transition"
+          :class="
+            route.path === '/settings'
+              ? 'border-amber-500/40 bg-amber-500/10 text-amber-400'
+              : 'border-slate-800 bg-slate-900 text-slate-300 hover:text-slate-100 hover:bg-slate-800'
+          "
+          title="تنظیمات"
+          aria-label="تنظیمات"
+        >
+          <SvgIcon name="settings" size="18" />
+        </router-link>
+
         <!-- Theme Toggle -->
         <button
           type="button"

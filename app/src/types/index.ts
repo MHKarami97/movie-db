@@ -341,3 +341,56 @@ export interface PollEntry {
   /** Epoch ms of the moment it was marked watched; absent on older entries. */
   watchedAt?: number;
 }
+
+/** One video mirrored from a YouTube channel by the sync job. */
+export interface AnalysisVideo {
+  id: string;
+  title: string;
+  description: string;
+  /** ISO date reported by the channel feed. */
+  publishedAt: string;
+  thumbnail: string;
+  views: number | null;
+  link: string;
+}
+
+export interface AnalysisChannelInfo {
+  id: string;
+  slug: string;
+  title: string;
+  handle: string;
+  url: string;
+}
+
+export interface AnalysisChannelFile {
+  generatedAt: string;
+  channel: AnalysisChannelInfo;
+  videos: AnalysisVideo[];
+}
+
+export interface AnalysisChannelSummary {
+  slug: string;
+  title: string;
+  handle: string;
+  url: string;
+  channelId: string;
+  videoCount: number;
+  lastVideoAt: string | null;
+}
+
+export interface AnalysisIndexFile {
+  generatedAt: string;
+  channels: AnalysisChannelSummary[];
+}
+
+/** Local-only mark for one analysis video (seen + personal rating). */
+export interface AnalysisEntry {
+  videoId: string;
+  channelSlug: string;
+  title: string;
+  watched: boolean;
+  /** 1..5, or null when the user has not rated the video. */
+  rating: number | null;
+  updatedAt: number;
+  watchedAt?: number;
+}

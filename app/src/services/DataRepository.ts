@@ -1,5 +1,7 @@
 import { IDataRepository } from './interfaces.js';
 import {
+  AnalysisChannelFile,
+  AnalysisIndexFile,
   CalendarItem,
   FacetsData,
   KnownId,
@@ -88,13 +90,41 @@ export class DataRepository implements IDataRepository {
   }
 
   /**
+   * Analysis data is written by the sync job as one JSON file per channel plus
+   * a small index. Missing files are a normal state (the job may not have run
+   * yet), so they return `null` instead of throwing.
+   */
+  public async getAnalysisIndex(): Promise<AnalysisIndexFile | null> {
+    try {
+      const res = await fetch(`${this.baseUrl}/analysis/channels.json`);
+      if (!res.ok) return null;
+      const data = (await res.json()) as AnalysisIndexFile;
+      if (!data || !Array.isArray(data.channels)) return null;
+      return data;
+    } catch {
+      return null;
+    }
+  }
+
+  public async getAnalysisChannel(slug: string): Promise<AnalysisChannelFile | null> {
+    try {
+      const res = await fetch(`${this.baseUrl}/analysis/${encodeURIComponent(slug)}.json`);
+      if (!res.ok) return null;
+      const data = (await res.json()) as AnalysisChannelFile;
+      if (!data || !data.channel || !Array.isArray(data.videos)) return null;
+      return data;
+    } catch {
+      return null;
+    }
+  }
+
+  /**
    * Trailer statistics live in a separate file because they come from a
    * different service and are refreshed independently. The promise is cached
    * for the session so month navigation does not re-download it; failures are
    * not cached so a later load can retry.
    */
-  public async getTrailerStats(): Promise<TrailerStatsFile | null> {
-    if (!this.trailerStatsPromise) {
+  public async getTrailerStats(): Promise<TrailerStatsFile | null> {    if (!this.trailerStatsPromise) {
       this.trailerStatsPromise = this.fetchTrailerStats().then((result) => {
         if (!result) this.trailerStatsPromise = null;
         return result;

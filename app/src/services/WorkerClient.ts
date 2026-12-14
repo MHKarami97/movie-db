@@ -1,4 +1,4 @@
-import { IWorkerClient } from './interfaces.js';
+import { IWorkerClient, YoutubeThumbQuality } from './interfaces.js';
 import { MediaType, TitleDetail } from '../types/index.js';
 
 export class WorkerClient implements IWorkerClient {
@@ -17,6 +17,17 @@ export class WorkerClient implements IWorkerClient {
       return `https://image.tmdb.org/t/p/${size}${cleanPath}`;
     }
     return `${this.workerUrl}/img/${size}${cleanPath}`;
+  }
+
+  public getYoutubeThumbnailUrl(videoId: string, quality: YoutubeThumbQuality = 'mqdefault'): string {
+    if (!videoId) return '';
+    const file = `${quality}.jpg`;
+    if (!this.workerUrl) {
+      // Direct YouTube fallback if worker URL is not configured. It will not
+      // load from Iran, but there is nothing else to fall back to.
+      return `https://i.ytimg.com/vi/${videoId}/${file}`;
+    }
+    return `${this.workerUrl}/ytimg/${encodeURIComponent(videoId)}/${file}`;
   }
 
   public async getTitleDetail(type: MediaType, id: number): Promise<TitleDetail> {

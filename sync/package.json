@@ -9,8 +9,11 @@
     "start": "node dist/index.js",
     "stats": "node dist/stats.js",
     "stats:dry": "node dist/stats.js --dry-run",
+    "analysis": "node dist/analysis.js",
+    "analysis:dry": "node dist/analysis.js --dry-run",
     "dev": "tsx src/index.ts",
     "dev:stats": "tsx src/stats.ts",
+    "dev:analysis": "tsx src/analysis.ts",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest"

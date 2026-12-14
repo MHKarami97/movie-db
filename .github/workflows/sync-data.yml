@@ -91,6 +91,16 @@ jobs:
         run: |
           node sync/dist/stats.js
 
+      - name: Sync YouTube analysis channels
+        id: analysis_sync
+        # Independent again: reads each configured channel feed and writes one
+        # analysis/<slug>.json per channel. A channel that fails keeps its
+        # previous file and never stops the catalog sync or other channels.
+        continue-on-error: true
+        timeout-minutes: 10
+        run: |
+          node sync/dist/analysis.js
+
       - name: Report step outcomes
         if: always()
         run: |
@@ -99,6 +109,7 @@ jobs:
             echo "| --- | --- |"
             echo "| TMDB catalog sync | ${{ steps.tmdb_sync.outcome }} |"
             echo "| Trailer statistics | ${{ steps.trailer_stats.outcome }} |"
+            echo "| Analysis channels | ${{ steps.analysis_sync.outcome }} |"
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Commit and Push to Data Branch

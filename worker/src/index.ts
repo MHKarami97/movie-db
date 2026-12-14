@@ -2,6 +2,7 @@ import { Hono } from 'hono';
 import { cors } from 'hono/cors';
 import { WorkerBindings } from './config.js';
 import { imageRoute } from './routes/image.js';
+import { youtubeThumbRoute } from './routes/youtubeThumb.js';
 import { titleRoute } from './routes/title.js';
 import { searchRoute } from './routes/search.js';
 
@@ -38,6 +39,7 @@ app.get('/health', (c) => {
 
 // Mount routes
 app.route('/', imageRoute);
+app.route('/', youtubeThumbRoute);
 app.route('/', titleRoute);
 app.route('/', searchRoute);
 

@@ -247,7 +247,7 @@ async function handleFileSelected(e: Event): Promise<void> {
           <SvgIcon name="bookmark" size="16" className="text-amber-400" />
           <span>پشتیبان‌گیری و بازیابی داده‌های من</span>
         </h3>
-        <p class="text-xs text-slate-400 leading-relaxed">علاقه‌مندی‌ها، لیست‌های شخصی، نظرات خصوصی و نام پروفایل را به‌صورت یک فایل JSON ذخیره یا بازیابی کنید.</p>
+        <p class="text-xs text-slate-400 leading-relaxed">علاقه‌مندی‌ها، لیست‌های شخصی، نظرات خصوصی، تحلیل‌های دیده‌شده و نام پروفایل را به‌صورت یک فایل JSON ذخیره یا بازیابی کنید.</p>
 
         <input ref="fileInput" type="file" accept=".json" class="hidden" @change="handleFileSelected" />
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
@@ -396,6 +396,10 @@ async function handleFileSelected(e: Event): Promise<void> {
           <div class="flex items-center gap-2 rounded-xl border border-slate-800 bg-slate-950/60 px-3 py-2 text-[11px] text-slate-300">
             <SvgIcon name="download" size="14" className="text-amber-400" />
             <span>نصب به‌عنوان اپلیکیشن و استفاده آفلاین</span>
+          </div>
+          <div class="flex items-center gap-2 rounded-xl border border-slate-800 bg-slate-950/60 px-3 py-2 text-[11px] text-slate-300">
+            <SvgIcon name="analysis" size="14" className="text-amber-400" />
+            <span>آرشیو تحلیل‌های یوتیوب با علامت دیده‌شده و امتیاز</span>
           </div>
         </div>
       </div>

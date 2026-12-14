@@ -1,4 +1,6 @@
 import {
+  AnalysisChannelFile,
+  AnalysisIndexFile,
   CalendarItem,
   CustomList,
   FacetsData,
@@ -18,10 +20,20 @@ export interface IDataRepository {
   getSearchIndex(): Promise<string>;
   getFacets(): Promise<FacetsData>;
   getTrailerStats(): Promise<TrailerStatsFile | null>;
+  getAnalysisIndex(): Promise<AnalysisIndexFile | null>;
+  getAnalysisChannel(slug: string): Promise<AnalysisChannelFile | null>;
 }
+
+/** Always-available YouTube thumbnail files the worker proxy accepts. */
+export type YoutubeThumbQuality = 'default' | 'mqdefault' | 'hqdefault' | 'sddefault';
 
 export interface IWorkerClient {
   getImageUrl(size: string, path: string | null): string;
+  /**
+   * Builds a URL for a YouTube thumbnail. It goes through the worker (and its
+   * edge cache) because `i.ytimg.com` is blocked in Iran.
+   */
+  getYoutubeThumbnailUrl(videoId: string, quality?: YoutubeThumbQuality): string;
   getTitleDetail(type: MediaType, id: number): Promise<TitleDetail>;
   searchLive(query: string): Promise<{ results: any[] }>;
 }

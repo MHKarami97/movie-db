@@ -1,0 +1,167 @@
+<script setup lang="ts">
+import { computed, onMounted, ref, watch } from 'vue';
+import { useRoute } from 'vue-router';
+import { AnalysisChannelFile, AnalysisVideo } from '../types/index.js';
+import { DataRepository } from '../services/DataRepository.js';
+import { JalaliDateService } from '../services/JalaliDateService.js';
+import { PersianUtils } from '../services/PersianUtils.js';
+import EmptyState from '../components/common/EmptyState.vue';
+import SvgIcon from '../components/common/SvgIcon.vue';
+import AnalysisControls from '../components/analysis/AnalysisControls.vue';
+
+const route = useRoute();
+const dataRepo = new DataRepository();
+const dateService = new JalaliDateService();
+
+const channelFile = ref<AnalysisChannelFile | null>(null);
+const loading = ref(true);
+const embedOpen = ref(false);
+
+const slug = computed(() => String(route.params.slug || ''));
+const videoId = computed(() => String(route.params.videoId || ''));
+
+const video = computed<AnalysisVideo | null>(
+  () => channelFile.value?.videos.find((item) => item.id === videoId.value) ?? null
+);
+
+const youtubeUrl = computed(() =>
+  video.value ? video.value.link || `https://www.youtube.com/watch?v=${video.value.id}` : ''
+);
+
+const embedUrl = computed(() =>
+  video.value ? `https://www.youtube.com/embed/${encodeURIComponent(video.value.id)}?rel=0` : ''
+);
+
+async function load(): Promise<void> {
+  loading.value = true;
+  embedOpen.value = false;
+  try {
+    channelFile.value = slug.value ? await dataRepo.getAnalysisChannel(slug.value) : null;
+  } finally {
+    loading.value = false;
+  }
+}
+
+onMounted(load);
+watch([slug, videoId], load);
+
+function formatDate(iso: string): string {
+  if (!iso) return '';
+  return dateService.formatJalali(iso);
+}
+
+function formatViews(views: number | null): string {
+  if (views === null || views === undefined) return '';
+  return `${PersianUtils.toPersianDigits(views.toLocaleString('en-US'))} بازدید`;
+}
+</script>
+
+<template>
+  <div class="mx-auto max-w-4xl space-y-5">
+    <router-link
+      to="/analysis"
+      class="inline-flex items-center gap-1.5 text-xs font-bold text-slate-400 transition hover:text-amber-300"
+    >
+      <SvgIcon name="chevron-right" size="14" />
+      <span>بازگشت به تحلیل‌ها</span>
+    </router-link>
+
+    <div v-if="loading" class="space-y-4">
+      <div class="h-8 w-2/3 animate-pulse rounded-lg bg-slate-900"></div>
+      <div class="aspect-video w-full animate-pulse rounded-2xl border border-slate-800 bg-slate-900/50"></div>
+      <div class="h-24 animate-pulse rounded-2xl border border-slate-800 bg-slate-900/50"></div>
+    </div>
+
+    <EmptyState
+      v-else-if="!video"
+      icon="play"
+      title="این تحلیل پیدا نشد"
+      description="ممکن است فایل کانال یا این ویدیو هنوز همگام نشده باشد. فهرست تحلیل‌ها را بررسی کنید."
+    />
+
+    <template v-else>
+      <div class="space-y-2">
+        <div class="flex flex-wrap items-center gap-2 text-[11px] text-slate-400">
+          <router-link to="/analysis" class="font-bold text-amber-300 hover:text-amber-200">
+            {{ channelFile?.channel.title }}
+          </router-link>
+          <span v-if="video.publishedAt" class="flex items-center gap-1">
+            <SvgIcon name="calendar" size="12" />
+            {{ formatDate(video.publishedAt) }}
+          </span>
+          <span v-if="video.views !== null" class="flex items-center gap-1">
+            <SvgIcon name="eye" size="12" />
+            {{ formatViews(video.views) }}
+          </span>
+        </div>
+        <h1 class="text-lg font-black leading-8 text-slate-100 sm:text-xl" dir="auto">{{ video.title }}</h1>
+        <a
+          :href="youtubeUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center justify-center gap-2 rounded-xl bg-rose-600 px-4 py-2.5 text-xs font-bold text-white transition hover:bg-rose-500"
+        >
+          <SvgIcon name="play" size="15" />
+          <span>تماشا در یوتیوب</span>
+          <SvgIcon name="external-link" size="14" />
+        </a>
+      </div>
+
+      <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-4">
+        <AnalysisControls
+          :channel-slug="slug"
+          :video-id="video.id"
+          :title="video.title"
+          size="md"
+        />
+      </div>
+
+      <!-- In-site playback: explicit opt-in, because YouTube is filtered locally. -->
+      <section class="overflow-hidden rounded-2xl border border-amber-500/30 bg-amber-500/5">
+        <div class="space-y-2 p-4">
+          <h2 class="flex items-center gap-2 text-sm font-bold text-amber-200">
+            <SvgIcon name="info" size="16" />
+            <span>نمایش داخلی ویدیو</span>
+          </h2>
+          <p class="text-xs leading-6 text-amber-200/90">
+            پخش ویدیو در داخل سایت از سرورهای یوتیوب انجام می‌شود و ممکن است بدون VPN در دسترس نباشد.
+            اگر ویدیو در این بخش باز نشد، از دکمه «تماشا در یوتیوب» استفاده کنید.
+          </p>
+        </div>
+
+        <div class="border-t border-amber-500/20 p-4">
+          <button
+            type="button"
+            class="flex w-full items-center justify-between gap-3 rounded-xl border border-amber-500/30 bg-slate-950/40 px-3 py-2.5 text-xs font-bold text-amber-200 transition hover:border-amber-500/60"
+            :aria-expanded="embedOpen"
+            @click="embedOpen = !embedOpen"
+          >
+            <span>{{ embedOpen ? 'بستن پخش‌کننده' : 'نمایش ویدیو در همین صفحه' }}</span>
+            <SvgIcon name="chevron-down" size="14" :class-name="embedOpen ? 'rotate-180 transition' : 'transition'" />
+          </button>
+
+          <div v-if="embedOpen" class="mt-3 overflow-hidden rounded-xl border border-slate-800 bg-black">
+            <div class="aspect-video w-full">
+              <iframe
+                :src="embedUrl"
+                :title="video.title"
+                class="h-full w-full"
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section v-if="video.description" class="rounded-2xl border border-slate-800 bg-slate-900/40 p-4">
+        <h2 class="mb-2 text-sm font-bold text-slate-100">توضیحات</h2>
+        <p class="whitespace-pre-line break-words text-xs leading-7 text-slate-300" dir="auto">
+          {{ video.description }}
+        </p>
+      </section>
+    </template>
+  </div>
+</template>

@@ -1,3 +1,5 @@
+import type { AnalysisChannelConfig } from './types.js';
+
 export interface SyncConfig {
   schemaVersion: number;
   yearsPast: number;
@@ -18,6 +20,15 @@ export interface SyncConfig {
   maxPagesPerSlice: number;
   trailerStats: TrailerStatsConfig;
   omdb: OmdbConfig;
+  analysis: AnalysisConfig;
+}
+
+export interface AnalysisConfig {
+  /** YouTube channels mirrored into `analysis/<slug>.json` on the data branch. */
+  channels: AnalysisChannelConfig[];
+  requestTimeoutMs: number;
+  maxRetries: number;
+  baseRetryDelayMs: number;
 }
 
 export interface OmdbConfig {
@@ -94,5 +105,18 @@ export const CONFIG: SyncConfig = {
     baseRetryDelayMs: 1500,
     minRequestIntervalMs: 250,
     maxConsecutiveFailures: 10
+  },
+  analysis: {
+    channels: [
+      {
+        slug: 'filmbaz',
+        handle: '@Filmbaz',
+        url: 'https://www.youtube.com/@Filmbaz',
+        fallbackTitle: 'Filmbaz'
+      }
+    ],
+    requestTimeoutMs: 20000,
+    maxRetries: 2,
+    baseRetryDelayMs: 2000
   }
 };

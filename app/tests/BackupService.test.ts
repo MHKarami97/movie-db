@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { BackupService } from '../src/services/BackupService.js';
 import { readStoredProfile, writeStoredProfile } from '../src/services/ProfileStorage.js';
-import { CustomList, ListItemRecord, PollEntry } from '../src/types/index.js';
+import { AnalysisEntry, CustomList, ListItemRecord, PollEntry } from '../src/types/index.js';
 
 class FakeStorage {
   private readonly data = new Map<string, unknown>();
@@ -46,21 +46,36 @@ class FakePollRepository {
   }
 }
 
+class FakeAnalysisRepository {
+  public entries: AnalysisEntry[] = [];
+  public imported: unknown = null;
+
+  public async getAll(): Promise<AnalysisEntry[]> {
+    return this.entries;
+  }
+
+  public async importEntries(rawEntries: unknown): Promise<void> {
+    this.imported = rawEntries;
+  }
+}
+
 function createService() {
   const storage = new FakeStorage();
   const listRepo = new FakeListRepository();
   const pollRepo = new FakePollRepository();
+  const analysisRepo = new FakeAnalysisRepository();
   const service = new BackupService(
     listRepo as never,
     pollRepo as never,
-    storage as never
+    storage as never,
+    analysisRepo as never
   );
-  return { service, storage, listRepo, pollRepo };
+  return { service, storage, listRepo, pollRepo, analysisRepo };
 }
 
 describe('BackupService', () => {
-  it('exports a version 2 file with lists, poll entries and profile', async () => {
-    const { service, listRepo, pollRepo, storage } = createService();
+  it('exports a version 3 file with lists, poll entries, analysis marks and profile', async () => {
+    const { service, listRepo, pollRepo, analysisRepo, storage } = createService();
     writeStoredProfile({ name: '  محمد  ' }, storage as never);
     listRepo.favorites = [{ type: 'movie', id: 1, addedAt: 10, watched: true }];
     pollRepo.entries = [
@@ -76,18 +91,50 @@ describe('BackupService', () => {
         updatedAt: 20
       }
     ];
+    analysisRepo.entries = [
+      {
+        channelSlug: 'filmbaz',
+        videoId: 'abc123',
+        title: 'Video',
+        watched: true,
+        rating: 5,
+        updatedAt: 30
+      }
+    ];
 
     const parsed = JSON.parse(await service.exportBackup());
 
-    expect(parsed.version).toBe(2);
+    expect(parsed.version).toBe(3);
     expect(parsed.profile.name).toBe('محمد');
     expect(parsed.favorites).toHaveLength(1);
     expect(parsed.pollEntries).toHaveLength(1);
+    expect(parsed.analysisEntries).toHaveLength(1);
+    expect(parsed.analysisEntries[0]).toMatchObject({ channelSlug: 'filmbaz', videoId: 'abc123', watched: true });
     expect(typeof parsed.exportedAt).toBe('string');
   });
 
+  it('imports a version 3 file into lists, poll entries, analysis marks and profile', async () => {
+    const { service, listRepo, pollRepo, analysisRepo, storage } = createService();
+
+    await service.importBackup(
+      JSON.stringify({
+        version: 3,
+        profile: { name: 'علی' },
+        favorites: [],
+        customLists: [],
+        pollEntries: [{ type: 'movie', id: 5, rating: 3, watched: true }],
+        analysisEntries: [{ channelSlug: 'filmbaz', videoId: 'abc123', watched: true, rating: 4 }]
+      })
+    );
+
+    expect(listRepo.imported).toContain('"version":3');
+    expect(pollRepo.imported).toHaveLength(1);
+    expect(analysisRepo.imported).toHaveLength(1);
+    expect(readStoredProfile(storage as never).name).toBe('علی');
+  });
+
   it('imports a version 2 file into lists, poll entries and profile', async () => {
-    const { service, listRepo, pollRepo, storage } = createService();
+    const { service, listRepo, pollRepo, analysisRepo, storage } = createService();
 
     await service.importBackup(
       JSON.stringify({
@@ -101,11 +148,12 @@ describe('BackupService', () => {
 
     expect(listRepo.imported).toContain('"version":2');
     expect(pollRepo.imported).toHaveLength(1);
+    expect(analysisRepo.imported).toBeNull();
     expect(readStoredProfile(storage as never).name).toBe('علی');
   });
 
   it('still accepts version 1 files without touching poll entries or profile', async () => {
-    const { service, listRepo, pollRepo, storage } = createService();
+    const { service, listRepo, pollRepo, analysisRepo, storage } = createService();
 
     await service.importBackup(
       JSON.stringify({ version: 1, favorites: [{ type: 'tv', id: 2 }], customLists: [] })
@@ -113,6 +161,7 @@ describe('BackupService', () => {
 
     expect(listRepo.imported).toContain('"version":1');
     expect(pollRepo.imported).toBeNull();
+    expect(analysisRepo.imported).toBeNull();
     expect(readStoredProfile(storage as never).name).toBe('');
   });
 
