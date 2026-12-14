@@ -11,9 +11,23 @@ import SvgIcon from '../components/common/SvgIcon.vue';
 
 const settingsStore = useSettingsStore();
 const dateService = new JalaliDateService();
+const cacheMessage = ref<{ ok: boolean; text: string } | null>(null);
 
 onMounted(() => {
   settingsStore.loadMeta();
+
+  // The clear-cache action reloads the page, so its confirmation has to be
+  // read back from sessionStorage or the screen would look untouched. The data
+  // tab is reopened because that is where the button (and the message) lives.
+  try {
+    if (sessionStorage.getItem('cache-cleared-at')) {
+      sessionStorage.removeItem('cache-cleared-at');
+      activeTab.value = 'data';
+      cacheMessage.value = { ok: true, text: 'کش تصاویر و داده‌ها پاک شد و برنامه از نو بارگذاری شد.' };
+    }
+  } catch {
+    // sessionStorage can be blocked; there is simply no confirmation to show.
+  }
 });
 
 const listStore = useListStore();
@@ -50,6 +64,17 @@ const tabs: ReadonlyArray<{ key: SettingsTab; label: string; icon: string }> = [
   { key: 'data', label: 'داده‌ها و پشتیبان', icon: 'download' },
   { key: 'about', label: 'درباره ما', icon: 'info' }
 ];
+
+async function handleClearCache(): Promise<void> {
+  cacheMessage.value = { ok: true, text: 'در حال پاکسازی کش…' };
+  const cleared = await settingsStore.clearCache();
+  if (!cleared) {
+    cacheMessage.value = {
+      ok: false,
+      text: 'برای پاکسازی کش، اتصال اینترنت لازم است.'
+    };
+  }
+}
 
 async function handleExport(): Promise<void> {
   const json = await backupService.exportBackup();
@@ -302,15 +327,24 @@ async function handleFileSelected(e: Event): Promise<void> {
         </div>
 
         <div class="flex flex-col gap-3 pt-2 sm:flex-row sm:items-center sm:justify-between">
-          <p class="text-xs text-slate-400">در صورت بروز مشکل در تصاویر یا فونت‌ها، کش را پاک کنید.</p>
+          <p class="text-xs text-slate-400">در صورت بروز مشکل در تصاویر یا داده‌ها، کش را پاک کنید. تنظیمات و لیست‌های شما حفظ می‌شوند.</p>
           <button
             type="button"
-            @click="settingsStore.clearCache()"
-            class="shrink-0 px-4 py-2 rounded-xl border border-rose-500/30 bg-rose-500/10 hover:bg-rose-500/20 text-rose-300 text-xs font-bold transition"
+            :disabled="settingsStore.clearingCache"
+            @click="handleClearCache()"
+            class="shrink-0 px-4 py-2 rounded-xl border border-rose-500/30 bg-rose-500/10 hover:bg-rose-500/20 text-rose-300 text-xs font-bold transition disabled:cursor-wait disabled:opacity-60"
           >
-            پاکسازی کامل کش
+            {{ settingsStore.clearingCache ? 'در حال پاکسازی…' : 'پاکسازی کش تصاویر و داده‌ها' }}
           </button>
         </div>
+        <p
+          v-if="cacheMessage"
+          class="text-xs"
+          :class="cacheMessage.ok ? 'text-emerald-400' : 'text-rose-400'"
+          role="status"
+        >
+          {{ cacheMessage.text }}
+        </p>
       </div>
     </div>
 
