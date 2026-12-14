@@ -60,6 +60,18 @@
       "id": 1894409,
       "name": "Christian Font",
       "profilePath": "/fxR8nTA0rGBVFU6SW3hTl7sP8Oa.jpg"
+    },
+    {
+      "character": "Martín",
+      "id": 4060069,
+      "name": "Federico Formento",
+      "profilePath": null
+    },
+    {
+      "character": "Dora",
+      "id": 2749606,
+      "name": "Natalia Chiarelli",
+      "profilePath": "/kvUyeSbMCXIg8Ny7Mv1rn7XUOkK.jpg"
     }
   ],
   "companies": [
@@ -90,7 +102,106 @@
     "imdbId": "tt43706402",
     "wikidataId": "Q141206090"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/4pXBWLKMew7Xmtq3OgMQxTHp060.jpg",
+      "/fLEnfHktKYknG2Lm3EMs0Sfnyx8.jpg",
+      "/qrVIyFFIjqvTEAzkTvyjfQf6jI2.jpg",
+      "/sr4z6ULrcI7AkjMFtscIWANRUCx.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Daniela Goggi"
+    ],
+    "networks": [],
+    "posters": [
+      "/hnr0QkZSDLlrJTvU2ecco65wcHo.jpg",
+      "/eiJnBtdCY4jQxipN0ShDQwresEM.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 714888,
+        "posterPath": "/nmh7vD2eDVRqFJoCpEzVcfGcPPf.jpg",
+        "title": "Argentina 1985",
+        "type": "movie"
+      },
+      {
+        "id": 514575,
+        "posterPath": "/k1SEABHjk34flsBQigm9ygMuUM4.jpg",
+        "title": "A Twelve-Year Night",
+        "type": "movie"
+      },
+      {
+        "id": 136735,
+        "posterPath": "/8GOf6nwrnaGu6mNv8VdVkD42lzL.jpg",
+        "title": "The Snitch Cartel",
+        "type": "movie"
+      },
+      {
+        "id": 336845,
+        "posterPath": "/j2iCc5fjyJvKRQAW7d6XWwDFzmr.jpg",
+        "title": "Cleveland Abduction",
+        "type": "movie"
+      },
+      {
+        "id": 457799,
+        "posterPath": "/a7dVwEBU3vupg3hZQMeyL6ksz0F.jpg",
+        "title": "Extremely Wicked, Shockingly Evil and Vile",
+        "type": "movie"
+      },
+      {
+        "id": 574376,
+        "posterPath": "/3WEJAWFusNeZIJDNYxeIPytuZ1g.jpg",
+        "title": "Eye for an Eye",
+        "type": "movie"
+      },
+      {
+        "id": 1118028,
+        "posterPath": "/rWI9nlFB1bMWlU7xExJ4WmkQUyV.jpg",
+        "title": "The Red Virgin",
+        "type": "movie"
+      },
+      {
+        "id": 188761,
+        "posterPath": "/3ZwX3U4eRQBB8ZWTjsxAmnikk1J.jpg",
+        "title": "The German Doctor",
+        "type": "movie"
+      },
+      {
+        "id": 605542,
+        "posterPath": "/gB2itwKca8jKk0SAkWV3NUkzmYu.jpg",
+        "title": "Lost in the Night",
+        "type": "movie"
+      },
+      {
+        "id": 352161,
+        "posterPath": "/m6iPqGhtIAgGRQcfqxSYbRrlK3F.jpg",
+        "title": "The Clan",
+        "type": "movie"
+      },
+      {
+        "id": 1020662,
+        "posterPath": "/3u1idRG0En5tilIhsgiHl9D06OL.jpg",
+        "title": "Inside Man",
+        "type": "movie"
+      },
+      {
+        "id": 169917,
+        "posterPath": "/euPgyPsiNFp6gOBB7nUFxvN5ZaY.jpg",
+        "title": "A Walk Among the Tombstones",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Juan Cavoti Caterbona",
+      "Daniela Goggi",
+      "Josefina Licitra",
+      "Tamara Talesnik",
+      "Donna Tefa"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -107,7 +218,13 @@
     }
   ],
   "id": 1471168,
-  "keywords": [],
+  "keywords": [
+    "argentina",
+    "true crime",
+    "medical scandal",
+    "crime drama",
+    "ricardo barreda"
+  ],
   "languages": [
     {
       "code": "es",
@@ -142,7 +259,7 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Barreda",
   "overview": "A fictionalized drama film based on one of the most shocking crimes in Argentina's history. In 1992, Ricardo Barreda was an unassuming dentist, brutally murdered his wife, mother-in-law, and two adult daughters in their family home. Branding himself as a victim, Ricardo Barreda ignited a media storm and fueled a national scandal.",
-  "popularity": 2.1248,
+  "popularity": 2.6039,
   "posterPath": "/hnr0QkZSDLlrJTvU2ecco65wcHo.jpg",
   "primaryTrailer": null,
   "rating": 7.1,
@@ -177,7 +294,7 @@
     }
   },
   "runtime": 105,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "El Asesino Que Dividió A Un País",
   "theatricalDate": null,

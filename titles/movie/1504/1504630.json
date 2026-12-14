@@ -39,6 +39,12 @@
     },
     {
       "character": "",
+      "id": 6691948,
+      "name": "Karthik Ranjini",
+      "profilePath": null
+    },
+    {
+      "character": "",
       "id": 3152506,
       "name": "Tarak Ponnappa",
       "profilePath": "/aDIglGyZgmTbrLbva0vtgy96K3X.jpg"
@@ -79,7 +85,99 @@
   "externalIds": {
     "imdbId": "tt37454145"
   },
-  "fetchedAt": 1794071861044,
+  "extra": {
+    "backdrops": [
+      "/eomkOPUAGgNoTXhgvcgkrBtTBGF.jpg",
+      "/9izlbZYeFAciUgUFRY1hrXPEDc2.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Rawindra Pulle"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 595743,
+        "posterPath": "/6Y9fl8tD1xtyUrOHV2MkCYTpzgi.jpg",
+        "title": "SAS: Red Notice",
+        "type": "movie"
+      },
+      {
+        "id": 1387382,
+        "posterPath": "/cbryTyaWdqrKpQCw6K7zm2jrB5v.jpg",
+        "title": "Hunting Season",
+        "type": "movie"
+      },
+      {
+        "id": 1024627,
+        "posterPath": "/uj6BjK7OXSCDhg0AjC2duL34vwQ.jpg",
+        "title": "The System",
+        "type": "movie"
+      },
+      {
+        "id": 848123,
+        "posterPath": "/ipn8khVVC4eToWiGf89WF9J5PJn.jpg",
+        "title": "Black Site",
+        "type": "movie"
+      },
+      {
+        "id": 74998,
+        "posterPath": "/fJCBxeeKLmxOG2TS4ewhalSb9ur.jpg",
+        "title": "Seeking Justice",
+        "type": "movie"
+      },
+      {
+        "id": 999205,
+        "posterPath": "/8ZfKo5349nEssW0n2wqNf4vPtbZ.jpg",
+        "title": "Stowaway",
+        "type": "movie"
+      },
+      {
+        "id": 534530,
+        "posterPath": "/bbJG9h7zP7EiiE9kSy49e0PjoAA.jpg",
+        "title": "Aravinda Sametha... Veera Raghava",
+        "type": "movie"
+      },
+      {
+        "id": 970347,
+        "posterPath": "/6PCnxKZZIVRanWb710pNpYVkCSw.jpg",
+        "title": "The Killer",
+        "type": "movie"
+      },
+      {
+        "id": 1319951,
+        "posterPath": "/uSi5qNogYZDjvqOk4TeVeUghCWD.jpg",
+        "title": "40 Acres",
+        "type": "movie"
+      },
+      {
+        "id": 721452,
+        "posterPath": "/i4kPwXPlM1iy8Jf3S1uuLuwqQAV.jpg",
+        "title": "One Night in Bangkok",
+        "type": "movie"
+      },
+      {
+        "id": 1217379,
+        "posterPath": "/f9hkaCIha8hIhRo0XXShhcosrPH.jpg",
+        "title": "Hellhound",
+        "type": "movie"
+      },
+      {
+        "id": 48129,
+        "posterPath": "/w4sxXgXpALEDFexRZE9cb3j8bb2.jpg",
+        "title": "Run",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Rawindra Pulle",
+      "Hanu Raghavapudi",
+      "Raj Kumar Kandamudi"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -118,8 +216,9 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "మైసా",
   "overview": "Unafraid of war and unwilling to stop until she finds that one answer. She carries no doubts. Only the ache of an answer she's searched her whole life.",
-  "popularity": 2.231,
+  "popularity": 1.3389,
   "posterPath": "/rJa7VbffwJcGatv7bFISTlma5FQ.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -140,19 +239,15 @@
     "US": {
       "digitalDate": null,
       "gapDays": null,
-      "theatricalDate": "2026-11-27"
+      "theatricalDate": null
     }
   },
-  "releaseDates": {
-    "US": {
-      "theatrical": "2026-11-27"
-    }
-  },
+  "releaseDates": {},
   "runtime": 157,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
-  "theatricalDate": "2026-11-27",
+  "theatricalDate": null,
   "title": "Mysaa",
   "translations": {},
   "type": "movie",

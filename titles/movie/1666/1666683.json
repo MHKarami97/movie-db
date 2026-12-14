@@ -60,6 +60,42 @@
       "id": 6235146,
       "name": "Berthe Ngbolo",
       "profilePath": null
+    },
+    {
+      "character": "100$",
+      "id": 6235147,
+      "name": "Miguel Mbiguimale",
+      "profilePath": null
+    },
+    {
+      "character": "Showrunner",
+      "id": 6235149,
+      "name": "Blessing Diaba",
+      "profilePath": null
+    },
+    {
+      "character": "Hermine",
+      "id": 6235150,
+      "name": "Ludmila Fada",
+      "profilePath": null
+    },
+    {
+      "character": "Veyzo",
+      "id": 6235151,
+      "name": "Eudes Gadzo",
+      "profilePath": null
+    },
+    {
+      "character": "KMJ",
+      "id": 6235153,
+      "name": "Archippe Marvine",
+      "profilePath": null
+    },
+    {
+      "character": "KMJ",
+      "id": 6235154,
+      "name": "Japhet Koundjia",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -91,7 +127,7 @@
     },
     {
       "code": "CD",
-      "name": "Congo"
+      "name": "Democratic Republic of the Congo (Kinshasa)"
     },
     {
       "code": "FR",
@@ -107,7 +143,106 @@
     "imdbId": "tt41592086",
     "wikidataId": "Q139690162"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/mCF79jj7s5KZAyqxvNGJxEnF32P.jpg",
+      "/9sxpnxEbOjd4Lt5d5iM0jczUikH.jpg",
+      "/97cKgdiBUogQHuk40O2a9fSKymv.jpg",
+      "/6s6rRJLOImuNVPbA597UNYairL2.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Rafiki Fariala"
+    ],
+    "networks": [],
+    "posters": [
+      "/s4Sek2gAudKh9AO9f8q1zQDX2uj.jpg",
+      "/A4jNUwJ0Oea7MDTZOLtd74RVJMq.jpg",
+      "/yhtZIuAC1o0iHEnJTGClMrRsK4k.jpg",
+      "/rL3W1OmGiNn5jzpJOfs9TaJxPwG.jpg",
+      "/A2m5hsJiEuvZFY1kvPlcvxAeqNR.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 18197,
+        "posterPath": "/kzhyruFxY4Z5Ert8M9tuM2MV8dd.jpg",
+        "title": "Running on Empty",
+        "type": "movie"
+      },
+      {
+        "id": 422619,
+        "posterPath": "/nTd0PBJkA1HLM9yImDnRZDzGAwb.jpg",
+        "title": "Jonathan",
+        "type": "movie"
+      },
+      {
+        "id": 393457,
+        "posterPath": "/8NvnB8aeWQvBEz2ruN4g313j991.jpg",
+        "title": "Fences",
+        "type": "movie"
+      },
+      {
+        "id": 804406,
+        "posterPath": "/cgampq63AqCrza6bnvmWqCcvCzY.jpg",
+        "title": "The Piano Lesson",
+        "type": "movie"
+      },
+      {
+        "id": 802219,
+        "posterPath": "/1lQftpEARVVB9op4TaYiIbactzG.jpg",
+        "title": "Bob Marley: One Love",
+        "type": "movie"
+      },
+      {
+        "id": 15397,
+        "posterPath": "/cPoiPR15ylyBCNIr9zmUAzEb1Jm.jpg",
+        "title": "I Am David",
+        "type": "movie"
+      },
+      {
+        "id": 29989,
+        "posterPath": "/lRKQ0CXJF1cIO1kc2XqdWptbaAX.jpg",
+        "title": "Skin",
+        "type": "movie"
+      },
+      {
+        "id": 11465,
+        "posterPath": "/pyIecESYLsE1Lv2qpM7PWI4ZBKH.jpg",
+        "title": "Great Balls of Fire!",
+        "type": "movie"
+      },
+      {
+        "id": 206284,
+        "posterPath": "/1woGP3DCEyfPuifRPSkrwDanOQm.jpg",
+        "title": "Grace Unplugged",
+        "type": "movie"
+      },
+      {
+        "id": 614934,
+        "posterPath": "/qBOKWqAFbveZ4ryjJJwbie6tXkQ.jpg",
+        "title": "Elvis",
+        "type": "movie"
+      },
+      {
+        "id": 1032425,
+        "posterPath": "/h5rP0l3n6y8GNMuPVrUANKnQkSY.jpg",
+        "title": "The Dead Don't Hurt",
+        "type": "movie"
+      },
+      {
+        "id": 630566,
+        "posterPath": "/2YvT3pdGngzpbAuxamTz4ZlabnT.jpg",
+        "title": "Clouds",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Rafiki Fariala",
+      "Tommy Baron"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -120,7 +255,19 @@
     }
   ],
   "id": 1666683,
-  "keywords": [],
+  "keywords": [
+    "civil war",
+    "musician",
+    "congo",
+    "imprisonment",
+    "exam",
+    "teenage boy",
+    "odd job",
+    "central african republic",
+    "following one's dream",
+    "aspiring rapper",
+    "siblings"
+  ],
   "languages": [
     {
       "code": "fr",
@@ -139,11 +286,47 @@
       "name": "Swahili"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Gloria Ambacko",
+      "Bradley Fiomona Dembeasset",
+      "Rosiana Kotozia"
+    ],
+    "awards": "1 win & 1 nomination total",
+    "country": "Italy, Central African Republic, The Democratic Republic of Congo, France, Congo",
+    "director": "Rafiki Fariala",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt41592086",
+    "imdbRating": 4.7,
+    "imdbVotes": 20,
+    "plot": "Robert dreams of a career in music, but civil war is tearing his country apart. When his parents are thrown into prison, he is left to look after his siblings, juggling daily life and determined to follow his dream.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOGU5NzAxMzQtODkzNy00NTJjLWExMmItODg0YmIzNzE4MmQxXkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "released": "15 May 2026",
+    "runtimeMinutes": 95,
+    "writers": [
+      "Tommy Baron",
+      "Rafiki Fariala"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Congo Boy",
   "overview": "Bangui, Central African Republic. 17 year-old Robert dreams of a career in music, but civil war is tearing the country apart. When both his parents are thrown into prison, he is left to look after his four younger siblings on his own, juggling daily life, odd jobs, school exams and concert stages, determined to follow his dream.",
-  "popularity": 1.5936,
+  "popularity": 2.0667,
   "posterPath": "/s4Sek2gAudKh9AO9f8q1zQDX2uj.jpg",
-  "rating": 0,
+  "primaryTrailer": {
+    "key": "MZIcLNFK4rU",
+    "language": "en",
+    "name": "CONGO BOY Trailer | TIFF 2026",
+    "official": true,
+    "publishedAt": "2026-08-04",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 6.6,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -178,7 +361,7 @@
     }
   },
   "runtime": 91,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -188,11 +371,14 @@
   "videos": [
     {
       "key": "MZIcLNFK4rU",
+      "language": "en",
       "name": "CONGO BOY Trailer | TIFF 2026",
       "official": true,
+      "publishedAt": "2026-08-04",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 0,
+  "voteCount": 7,
   "watchProviders": {}
 }

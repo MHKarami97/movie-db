@@ -18,7 +18,100 @@
   "externalIds": {
     "imdbId": "tt38772301"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/pmwKsYwcm9bMay3EOLE9ET0W2HE.jpg",
+      "/m0ZfEwRe1pVNZcUI3DXQahLKgdb.jpg",
+      "/sj3tIKJPtjgeIkc3CKYKCEdgCsN.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Gabriel Osorio"
+    ],
+    "networks": [],
+    "posters": [
+      "/2OD1YPtyczGfEYp3es7C2JIJNPk.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 789708,
+        "posterPath": "/3vm7LOe7DhkiA7umBhslQy9MdkY.jpg",
+        "title": "Hilda and the Mountain King",
+        "type": "movie"
+      },
+      {
+        "id": 21250,
+        "posterPath": "/af0H9v4XUotReBCsLnOptBamVRY.jpg",
+        "title": "Charlotte's Web 2: Wilbur's Great Adventure",
+        "type": "movie"
+      },
+      {
+        "id": 805051,
+        "posterPath": "/ArjU46Pq0TaPVhvjedZ0zfT82qM.jpg",
+        "title": "Welcome to Smelliville",
+        "type": "movie"
+      },
+      {
+        "id": 587563,
+        "posterPath": "/9M8tTHbYFrGxCXxNMvAkvRbhtER.jpg",
+        "title": "Kensuke's Kingdom",
+        "type": "movie"
+      },
+      {
+        "id": 610445,
+        "posterPath": "/tozlkmWRBT7orZIVnX6nSs7QQbI.jpg",
+        "title": "Mosley",
+        "type": "movie"
+      },
+      {
+        "id": 523366,
+        "posterPath": "/ucDrOXUrVnr9X3ZmXP2Q68HDIHr.jpg",
+        "title": "Dragon Rider",
+        "type": "movie"
+      },
+      {
+        "id": 791523,
+        "posterPath": "/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+        "title": "Wildwood",
+        "type": "movie"
+      },
+      {
+        "id": 35927,
+        "posterPath": "/iKc7iG1vfD22ciOQZDlSqJol5Ir.jpg",
+        "title": "Babar: The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 10199,
+        "posterPath": "/6bBzgQ1uJabDHeGR9QvKrHvHYzG.jpg",
+        "title": "The Tale of Despereaux",
+        "type": "movie"
+      },
+      {
+        "id": 14499,
+        "posterPath": "/3C5JsV8Id21pVfOAmWBZjrMZ6GZ.jpg",
+        "title": "Mio in the Land of Faraway",
+        "type": "movie"
+      },
+      {
+        "id": 427143,
+        "posterPath": "/6dknXo3Ny4J97eBRs9XKVwQc8fH.jpg",
+        "title": "Elena and the Secret of Avalor",
+        "type": "movie"
+      },
+      {
+        "id": 41216,
+        "posterPath": "/qweKCtPdnIP2uGp1PgWZyCV7gzj.jpg",
+        "title": "Legend of the Guardians: The Owls of Ga'Hoole",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Gabriel Osorio"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -39,7 +132,16 @@
     }
   ],
   "id": 1300862,
-  "keywords": [],
+  "keywords": [
+    "kidnapping",
+    "solidarity",
+    "allegory",
+    "fascism",
+    "dictatorship",
+    "courage",
+    "enforced disappearance",
+    "desaparecidos"
+  ],
   "languages": [
     {
       "code": "en",
@@ -48,7 +150,7 @@
   ],
   "originalTitle": "Kona, una gata valiente",
   "overview": "Teenage forest cat Kona decides to face her fears and search for her missing mother, who was kidnapped by the circus long ago. She is joined on her journey by Colin, an abandoned guard dog pup, and Bernard, a runaway old circus bear, who are also searching for their own families.",
-  "popularity": 0.6827,
+  "popularity": 0.5839,
   "posterPath": "/2OD1YPtyczGfEYp3es7C2JIJNPk.jpg",
   "primaryTrailer": {
     "key": "1vA8750S--M",
@@ -84,7 +186,7 @@
   },
   "releaseDates": {},
   "runtime": 93,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

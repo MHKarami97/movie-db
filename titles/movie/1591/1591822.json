@@ -60,6 +60,18 @@
       "id": 5544070,
       "name": "Myah Daniels",
       "profilePath": null
+    },
+    {
+      "character": "Officer Quint",
+      "id": 5865506,
+      "name": "Conrad Wyld",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 21315,
+      "name": "Eric Roberts",
+      "profilePath": "/NiWg1TaUcal7xn1ZQeyA2dLd5F.jpg"
     }
   ],
   "companies": [
@@ -87,14 +99,115 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2025-12-08",
   "externalIds": {
-    "imdbId": "tt37693714"
+    "imdbId": "tt37693714",
+    "wikidataId": "Q138390274"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/quQeahjlVgqIxL3WjNFwRaKQcNX.jpg",
+      "/ymYZ4p5LzKcbyMsgvlv7pSfV98K.jpg",
+      "/fvwdiZxfVX48El5xhScCHM8ae7e.jpg",
+      "/yghePGgWeHWBJCQppuJDMNkM44x.jpg",
+      "/vKyMvApi9YltDfLpGwaxAXVTO6N.jpg"
+    ],
+    "collection": "Pandora (Asylum) Collection",
+    "creators": [],
+    "directors": [
+      "Canyon Prince"
+    ],
+    "homepage": "http://www.theasylum.cc",
+    "networks": [],
+    "posters": [
+      "/13YU9zVOD6unuZuiLapZTXQql4G.jpg",
+      "/xiVr4V5Ilj4ZbBofrd7OWo071d2.jpg",
+      "/3UymOB6IQGHimculT30UT4BIuDX.jpg",
+      "/yXSLqIPXTcxJHDi937monvPiqz2.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 487186,
+        "posterPath": "/liLQ8EFzHN06eFZ9KQMDK6cmGaK.jpg",
+        "title": "Halo: Nightfall",
+        "type": "movie"
+      },
+      {
+        "id": 776561,
+        "posterPath": "/xJtBlQIJaioDugwl5ZQbgrMRSi5.jpg",
+        "title": "Strawberry Mansion",
+        "type": "movie"
+      },
+      {
+        "id": 348350,
+        "posterPath": "/4oD6VEccFkorEBTEDXtpLAaz0Rl.jpg",
+        "title": "Solo: A Star Wars Story",
+        "type": "movie"
+      },
+      {
+        "id": 181812,
+        "posterPath": "/db32LaOibwEliAmSL2jjDF6oDdj.jpg",
+        "title": "Star Wars: The Rise of Skywalker",
+        "type": "movie"
+      },
+      {
+        "id": 118340,
+        "posterPath": "/r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg",
+        "title": "Guardians of the Galaxy",
+        "type": "movie"
+      },
+      {
+        "id": 188927,
+        "posterPath": "/wI5VghYNYLktDRPUa5rrVcVA1h7.jpg",
+        "title": "Star Trek Beyond",
+        "type": "movie"
+      },
+      {
+        "id": 487509,
+        "posterPath": "/ayJCf4MI00lO55hOXVaKGVotEDX.jpg",
+        "title": "F.R.E.D.I.",
+        "type": "movie"
+      },
+      {
+        "id": 412656,
+        "posterPath": "/xAYGdGBGptNkisXRpmhZSry6SPF.jpg",
+        "title": "Chaos Walking",
+        "type": "movie"
+      },
+      {
+        "id": 934632,
+        "posterPath": "/95gnJZIk2rEkMO0Ch46x5CVjnms.jpg",
+        "title": "Rebel Moon - Part Two: The Scargiver",
+        "type": "movie"
+      },
+      {
+        "id": 10921,
+        "posterPath": "/bG8H9cnusrothe1HixryGGvSo9S.jpg",
+        "title": "Babylon 5: The River of Souls",
+        "type": "movie"
+      },
+      {
+        "id": 72545,
+        "posterPath": "/hLZHJjsZ83Wfn3MRteNb6ew0WC7.jpg",
+        "title": "Journey 2: The Mysterious Island",
+        "type": "movie"
+      },
+      {
+        "id": 15289,
+        "posterPath": "/vJfaGrtbugADGYdlmtI6xfWxfpB.jpg",
+        "title": "Babylon 5: The Lost Tales - Voices in the Dark",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Joe Roche"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": 3,
   "genres": [
     {
@@ -118,11 +231,46 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Eric Roberts",
+      "Erika K. Marks",
+      "Jordan Iverach"
+    ],
+    "country": "United States",
+    "director": "Canyon Prince",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "imdbId": "tt37693714",
+    "imdbVotes": 15,
+    "language": "English",
+    "plot": "Decades after humanity's first contact with Pandora, a new expedition returns to harvest what's left of the planet's resources-only to discover that the alien species is preparing to strike back against Earth.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOWJhOGYwY2EtODUyNS00YjE3LThkODEtYmMyN2IxNzA3Y2VhXkEyXkFqcGc@._V1_SX300.jpg",
+    "rated": "TV-14",
+    "released": "08 Dec 2025",
+    "runtimeMinutes": 85,
+    "writers": [],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Pandora: Fire and Ice",
   "overview": "Decades after humanity's first contact with Pandora, a new expedition returns to harvest what's left of the planet's resources-only to discover that the alien species is preparing to strike back against Earth.",
-  "popularity": 1.6865,
+  "popularity": 1.6167,
   "posterPath": "/13YU9zVOD6unuZuiLapZTXQql4G.jpg",
-  "rating": 5,
+  "primaryTrailer": {
+    "key": "R9_kepmOuvA",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2025-12-05",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 5.1,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -152,7 +300,7 @@
     }
   },
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "They're coming For Earth.",
   "theatricalDate": "2025-12-05",
@@ -162,12 +310,15 @@
   "videos": [
     {
       "key": "R9_kepmOuvA",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2025-12-05",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 10,
+  "voteCount": 11,
   "watchProviders": {
     "US": {
       "ads": [

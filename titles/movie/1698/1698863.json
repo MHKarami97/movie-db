@@ -1,5 +1,5 @@
 {
-  "backdropPath": "/mPy1xSASQ9NYWJdAGx2C2sOsnNw.jpg",
+  "backdropPath": "/z7OIUoVHZjB7aixSWR5FTAUoYTt.jpg",
   "cast": [
     {
       "character": "Odysseus",
@@ -72,14 +72,114 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-07-03",
   "externalIds": {
-    "imdbId": "tt41605854"
+    "imdbId": "tt41605854",
+    "wikidataId": "Q142184621"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/z7OIUoVHZjB7aixSWR5FTAUoYTt.jpg",
+      "/mPy1xSASQ9NYWJdAGx2C2sOsnNw.jpg",
+      "/dQ1svqZ5z5KaxRgUpscf5lKWs4u.jpg",
+      "/v79FwTv2Dz9p5uRvfa8WgKNIsyO.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Marcel Walz"
+    ],
+    "networks": [],
+    "posters": [
+      "/b0z3ViIC5AkbJoqxmTpqyjgmoJs.jpg",
+      "/fg2Eb1w9IckPQXF3gPUFvtxu1Ox.jpg",
+      "/xBHCRB7zLIW41w8QskfwJhm32YF.jpg",
+      "/fXgFgtzAohNSwSFfrIDgVZX5FGx.jpg",
+      "/ax81fBFisybfV5syZ6pGaHwCCUB.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 81005,
+        "posterPath": "/9jSI7saUX9Qz0JLh19jX2ulEwL7.jpg",
+        "title": "Jack the Giant Slayer",
+        "type": "movie"
+      },
+      {
+        "id": 18224,
+        "posterPath": "/aFxHUekr0n4ZHRD4tnzow3oqLBK.jpg",
+        "title": "Bionicle 3: Web of Shadows",
+        "type": "movie"
+      },
+      {
+        "id": 458576,
+        "posterPath": "/1UCOF11QCw8kcqvce8LKOO6pimh.jpg",
+        "title": "Monster Hunter",
+        "type": "movie"
+      },
+      {
+        "id": 55872,
+        "posterPath": "/3D9irZok7EQ2pLoJLwbVBdedEpQ.jpg",
+        "title": "Tarzan and the Amazons",
+        "type": "movie"
+      },
+      {
+        "id": 58,
+        "posterPath": "/uXEqmloGyP7UXAiphJUu2v2pcuE.jpg",
+        "title": "Pirates of the Caribbean: Dead Man's Chest",
+        "type": "movie"
+      },
+      {
+        "id": 258489,
+        "posterPath": "/eJrfz178xBGlxjDGxnBXTzWWa4w.jpg",
+        "title": "The Legend of Tarzan",
+        "type": "movie"
+      },
+      {
+        "id": 487186,
+        "posterPath": "/liLQ8EFzHN06eFZ9KQMDK6cmGaK.jpg",
+        "title": "Halo: Nightfall",
+        "type": "movie"
+      },
+      {
+        "id": 13064,
+        "posterPath": "/4TPCzvOoQmmParPjgHCiqqiVYIJ.jpg",
+        "title": "Airborne",
+        "type": "movie"
+      },
+      {
+        "id": 118340,
+        "posterPath": "/r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg",
+        "title": "Guardians of the Galaxy",
+        "type": "movie"
+      },
+      {
+        "id": 285,
+        "posterPath": "/jGWpG4YhpQwVmjyHEGkxEkeRf0S.jpg",
+        "title": "Pirates of the Caribbean: At World's End",
+        "type": "movie"
+      },
+      {
+        "id": 39373,
+        "posterPath": "/wSrOPgDqdLuqL5cmQ0AgJ1FtUpg.jpg",
+        "title": "Jack Hunter and the Star of Heaven",
+        "type": "movie"
+      },
+      {
+        "id": 1016414,
+        "posterPath": "/tdp4Ahg8BgpLqPFIi7LLMwqiDt.jpg",
+        "title": "Street Fighter: Assassin's Fist The Movie",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Joshua Pruett"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -96,7 +196,11 @@
     }
   ],
   "id": 1698863,
-  "keywords": [],
+  "keywords": [
+    "mockbuster",
+    "disgusted",
+    "embarrassed"
+  ],
   "languages": [
     {
       "code": "en",
@@ -130,9 +234,18 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "The Odyssey",
   "overview": "Based on the Ancient Greek epic. After ten years of war, King Odysseus sets sail for Ithaca, eager to reunite with his beloved. But his journey home is far more treacherous than the battlefield, as he must face deadly monsters and vengeful gods to survive.",
-  "popularity": 3.1935,
+  "popularity": 3.7193,
   "posterPath": "/b0z3ViIC5AkbJoqxmTpqyjgmoJs.jpg",
-  "rating": 3.9,
+  "primaryTrailer": {
+    "key": "wD5w48WT3uo",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-07-01",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 4,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -161,7 +274,7 @@
     }
   },
   "runtime": 86,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "The most epic voyage of all time!",
   "theatricalDate": null,
@@ -171,13 +284,77 @@
   "videos": [
     {
       "key": "wD5w48WT3uo",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-07-01",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 753,
+  "voteCount": 788,
   "watchProviders": {
+    "GB": {
+      "ads": [],
+      "buy": [
+        {
+          "id": 2,
+          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name": "Apple TV Store"
+        },
+        {
+          "id": 35,
+          "logoPath": "/872dfVu1biZISJ8rO143CZZutPR.png",
+          "name": "Rakuten TV"
+        },
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        },
+        {
+          "id": 130,
+          "logoPath": "/nNkZ1JKe6vNhzti14KiKEUWHE6H.png",
+          "name": "Sky Store"
+        }
+      ],
+      "flatrate": [
+        {
+          "id": 9,
+          "logoPath": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "id": 2100,
+          "logoPath": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1698863-the-odyssey/watch?locale=GB",
+      "rent": [
+        {
+          "id": 2,
+          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name": "Apple TV Store"
+        },
+        {
+          "id": 35,
+          "logoPath": "/872dfVu1biZISJ8rO143CZZutPR.png",
+          "name": "Rakuten TV"
+        },
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        },
+        {
+          "id": 130,
+          "logoPath": "/nNkZ1JKe6vNhzti14KiKEUWHE6H.png",
+          "name": "Sky Store"
+        }
+      ]
+    },
     "US": {
       "ads": [
         {

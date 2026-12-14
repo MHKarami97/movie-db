@@ -38,14 +38,110 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-03-16",
   "externalIds": {
     "imdbId": "tt39345599"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/q3VkiqQi7syrVANAK8PjgIry0Vx.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Louie Psihoyos",
+      "Josh Murphy"
+    ],
+    "homepage": "https://opsociety.org/theplasticdetox/the-film/",
+    "networks": [],
+    "posters": [
+      "/1FuExEaXy9ejGGm6VHCdirvk6zg.jpg",
+      "/lltML74nj0XRdJ4f1J3YCrQcoTj.jpg",
+      "/y8S8SbEGjPuT2x9mUnpXl71XK3V.jpg",
+      "/v1KBmsNRhBzThBiIWbIQovIqa4D.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1115191,
+        "posterPath": "/2s6Pe9l2NJMFDiscCIx7DwjDJMT.jpg",
+        "title": "Poisoned: The Dirty Truth About Your Food",
+        "type": "movie"
+      },
+      {
+        "id": 64288,
+        "posterPath": "/v3SC1ztIEpo41AvF5frURCdvLOx.jpg",
+        "title": "Forks Over Knives",
+        "type": "movie"
+      },
+      {
+        "id": 250657,
+        "posterPath": "/tiS6NjxcMzui3AMgOanQFrQnYUA.jpg",
+        "title": "Fed Up",
+        "type": "movie"
+      },
+      {
+        "id": 1401905,
+        "posterPath": "/2M0CF7UsbpQ45xGuVRhExAhUWBj.jpg",
+        "title": "Don't Die: The Man Who Wants to Live Forever",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 89708,
+        "posterPath": "/qodkea4k0pNUmNTl5TJO2PdTqgW.jpg",
+        "title": "Samsara",
+        "type": "movie"
+      },
+      {
+        "id": 128216,
+        "posterPath": "/aVDtDW3qP0je1Cy87GDfijG9W4c.jpg",
+        "title": "Stories We Tell",
+        "type": "movie"
+      },
+      {
+        "id": 463088,
+        "posterPath": "/eufF3xEif5EZ1gTjdubw3KWh9xU.jpg",
+        "title": "The Game Changers",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 11420,
+        "posterPath": "/aN7LHIKHkq6x16a4pXlaiB7PHiP.jpg",
+        "title": "The Corporation",
+        "type": "movie"
+      },
+      {
+        "id": 603106,
+        "posterPath": "/dfxi1TZ5OwYMoz4OWjuQlcxI3VQ.jpg",
+        "title": "Capital in the Twenty-First Century",
+        "type": "movie"
+      },
+      {
+        "id": 13364,
+        "posterPath": "/4FSBT712p6OwawSqLCkloNSqMaM.jpg",
+        "title": "Deliver Us from Evil",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Mark Monroe"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -54,18 +150,60 @@
     }
   ],
   "id": 1636918,
-  "keywords": [],
+  "keywords": [
+    "food poisoning",
+    "fertility test",
+    "healthy food",
+    "fertility",
+    "health documentary",
+    "plastic contamination",
+    "plastic pollution",
+    "food safety",
+    "food documentary"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Shanna Swan",
+      "Monique Tavares",
+      "Bruno Pereira"
+    ],
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Documentary"
+    ],
+    "imdbId": "tt39345599",
+    "plot": "Six couples with unexplained infertility reduce their plastic exposure to improve their chances of conceiving.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMzBmNTRjMDQtYTg3MS00YmEyLTg4M2YtNWZlZDdkNmY0ZWJhXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "16 Mar 2026",
+    "runtimeMinutes": 90,
+    "writers": [
+      "Mark Monroe",
+      "Courtney Quirin",
+      "Laura Wagner"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "The Plastic Detox",
   "overview": "This eye-opening documentary follows six couples with unexplained infertility as they lower their exposure to plastics in hopes it helps them conceive.",
-  "popularity": 1.1089,
+  "popularity": 1.5487,
   "posterPath": "/1FuExEaXy9ejGGm6VHCdirvk6zg.jpg",
-  "rating": 6.9,
+  "primaryTrailer": {
+    "key": "Esd8PEWlt9w",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-02-12",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 6.8,
   "regionGaps": {
     "AE": {
       "digitalDate": "2026-03-16",
@@ -97,7 +235,7 @@
     }
   },
   "runtime": 92,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -107,12 +245,15 @@
   "videos": [
     {
       "key": "Esd8PEWlt9w",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-02-12",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 18,
+  "voteCount": 21,
   "watchProviders": {
     "AE": {
       "ads": [],

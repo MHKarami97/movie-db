@@ -60,6 +60,24 @@
       "id": 4823353,
       "name": "Priti Shroff",
       "profilePath": null
+    },
+    {
+      "character": "Mishty Sikdar",
+      "id": 6429322,
+      "name": "Myrah Shivan",
+      "profilePath": null
+    },
+    {
+      "character": "Nisha Mitra",
+      "id": 6493041,
+      "name": "Amayira Sharma",
+      "profilePath": null
+    },
+    {
+      "character": "Govind",
+      "id": 4704123,
+      "name": "Somnath Mandal",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -85,7 +103,103 @@
     "imdbId": "tt33354945",
     "wikidataId": "Q141142556"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/sT5WVT8LzvDwIbfy9BGXK0fvf3s.jpg",
+      "/7CpkNz9r3R0ZxsqCg3mdZ5ahnMJ.jpg",
+      "/3z33uIftqBlaZSiAastdmUbo6Le.jpg",
+      "/3KKpZKwiGfEOvZJyuINc2HrolCx.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Devashish Makhija"
+    ],
+    "homepage": "https://www.netflix.com/title/81787058",
+    "networks": [],
+    "posters": [
+      "/ipmPaFp5ZANVxGqcROIJqlQOK3m.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1387382,
+        "posterPath": "/cbryTyaWdqrKpQCw6K7zm2jrB5v.jpg",
+        "title": "Hunting Season",
+        "type": "movie"
+      },
+      {
+        "id": 999205,
+        "posterPath": "/8ZfKo5349nEssW0n2wqNf4vPtbZ.jpg",
+        "title": "Stowaway",
+        "type": "movie"
+      },
+      {
+        "id": 1024627,
+        "posterPath": "/uj6BjK7OXSCDhg0AjC2duL34vwQ.jpg",
+        "title": "The System",
+        "type": "movie"
+      },
+      {
+        "id": 848123,
+        "posterPath": "/ipn8khVVC4eToWiGf89WF9J5PJn.jpg",
+        "title": "Black Site",
+        "type": "movie"
+      },
+      {
+        "id": 435036,
+        "posterPath": "/sMi0sz3qnj2xBdT0tfHlqnw5zIh.jpg",
+        "title": "A Crooked Somebody",
+        "type": "movie"
+      },
+      {
+        "id": 682401,
+        "posterPath": "/4BqMeSSPaC7spmj4Zl7htiigCkV.jpg",
+        "title": "Ek Villain Returns",
+        "type": "movie"
+      },
+      {
+        "id": 74998,
+        "posterPath": "/fJCBxeeKLmxOG2TS4ewhalSb9ur.jpg",
+        "title": "Seeking Justice",
+        "type": "movie"
+      },
+      {
+        "id": 1172009,
+        "posterPath": "/kn28W24slBLyGr8ZIZnxNE5YZrY.jpg",
+        "title": "The Black Book",
+        "type": "movie"
+      },
+      {
+        "id": 48129,
+        "posterPath": "/w4sxXgXpALEDFexRZE9cb3j8bb2.jpg",
+        "title": "Run",
+        "type": "movie"
+      },
+      {
+        "id": 695282,
+        "posterPath": "/16JXKkATNiSKouOhxyg9lkHBag9.jpg",
+        "title": "Take Back",
+        "type": "movie"
+      },
+      {
+        "id": 628847,
+        "posterPath": "/6tpAPeuuqbVnYWWPoOLEDLSBU7a.jpg",
+        "title": "Trap House",
+        "type": "movie"
+      },
+      {
+        "id": 595743,
+        "posterPath": "/6Y9fl8tD1xtyUrOHV2MkCYTpzgi.jpg",
+        "title": "SAS: Red Notice",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Kanika Dhillon"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -102,7 +216,9 @@
     }
   ],
   "id": 1355228,
-  "keywords": [],
+  "keywords": [
+    "hindi"
+  ],
   "languages": [
     {
       "code": "hi",
@@ -138,7 +254,7 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "गांधारी",
   "overview": "When a mother loses her eyesight and her daughter in a kidnapping, she takes matters into her own hands to hunt down those responsible.",
-  "popularity": 3.4136,
+  "popularity": 3.5544,
   "posterPath": "/hCHei97aPYCCsh4vicz9X0wmdFV.jpg",
   "primaryTrailer": {
     "key": "TRyBiPD1bUc",
@@ -181,7 +297,7 @@
     }
   },
   "runtime": 117,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

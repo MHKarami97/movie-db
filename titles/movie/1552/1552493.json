@@ -96,7 +96,7 @@
     },
     {
       "code": "HK",
-      "name": "Hong Kong"
+      "name": "Hong Kong SAR China"
     },
     {
       "code": "IN",
@@ -109,7 +109,100 @@
     "instagramId": "khadamthemovie",
     "wikidataId": "Q141368034"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/3wZmVqOrmHOB8j83LmpAbyNwWnE.jpg",
+      "/yXNCzewi3iCqPPiZOEgXqJooDSH.jpg",
+      "/zSZziP4mgBcJWxNLotziaVPQHSv.jpg",
+      "/aHjVQot1AGJ08m3TyAwG2Xi5fwr.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Shamyl Othman"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 493922,
+        "posterPath": "/4GFPuL14eXi66V96xBWY73Y9PfR.jpg",
+        "title": "Hereditary",
+        "type": "movie"
+      },
+      {
+        "id": 930600,
+        "posterPath": "/og1FteMFRInoQnlZeWqEn8XpXHh.jpg",
+        "title": "The Deliverance",
+        "type": "movie"
+      },
+      {
+        "id": 1339206,
+        "posterPath": "/t45V9B1kSvwVpupWie1t9e1YWXe.jpg",
+        "title": "The Surrender",
+        "type": "movie"
+      },
+      {
+        "id": 24740,
+        "posterPath": "/aUm4Jn9q55OhdHVzYWAUBXNY4G7.jpg",
+        "title": "The Entity",
+        "type": "movie"
+      },
+      {
+        "id": 18256,
+        "posterPath": "/rZv3aUkNngyZeiCgAjOEF5n0tve.jpg",
+        "title": "Castle Freak",
+        "type": "movie"
+      },
+      {
+        "id": 1278950,
+        "posterPath": "/uubL8yvtEBjz3V7DFQHjCuSQO8w.jpg",
+        "title": "The Ritual",
+        "type": "movie"
+      },
+      {
+        "id": 681986,
+        "posterPath": "/mA6Vztb6ZkcQq8GiOpePWqQGMDy.jpg",
+        "title": "The Last Thing Mary Saw",
+        "type": "movie"
+      },
+      {
+        "id": 13549,
+        "posterPath": "/2ipG69lXOjGMX7F7qxJQzUoiUsd.jpg",
+        "title": "Burnt Offerings",
+        "type": "movie"
+      },
+      {
+        "id": 102780,
+        "posterPath": "/kFkfRnXz6Rk9tAKgUznJH1FURQ6.jpg",
+        "title": "Byzantium",
+        "type": "movie"
+      },
+      {
+        "id": 9378,
+        "posterPath": "/6yrrddjIjx0ElCRZp5pTZeqrj3k.jpg",
+        "title": "Thir13en Ghosts",
+        "type": "movie"
+      },
+      {
+        "id": 740925,
+        "posterPath": "/bZUostLcCZYgcuBuAjmuSkBggiQ.jpg",
+        "title": "No One Gets Out Alive",
+        "type": "movie"
+      },
+      {
+        "id": 371560,
+        "posterPath": "/hoR1TAxIkO1rRHu3F7cWzKZqxq.jpg",
+        "title": "The Eyes of My Mother",
+        "type": "movie"
+      }
+    ],
+    "revenue": 1266141,
+    "reviews": [],
+    "writers": [
+      "Fariza Azlina"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -126,17 +219,59 @@
     }
   ],
   "id": 1552493,
-  "keywords": [],
+  "keywords": [
+    "supernatural",
+    "inheritance",
+    "female protagonist",
+    "slave",
+    "haunted",
+    "derogatory"
+  ],
   "languages": [
     {
       "code": "ms",
       "name": "Malay"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Aghniny Haque",
+      "Remy Ishak",
+      "Siti Khadijah Halim"
+    ],
+    "country": "Malaysia, Indonesia, Hong Kong, India",
+    "director": "Shamyl Othman",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama",
+      "Horror",
+      "Thriller"
+    ],
+    "imdbId": "tt38267329",
+    "language": "Malay",
+    "plot": "Melor, who is forced to inherit her family's inheritance. As a result, she must race against time to save her daughter from a dark entity that is beginning to take over her life.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDRjYjE3NWItOWVmMy00MGQ4LThmYmQtOGVkM2NkYjcwZmI2XkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "released": "11 Jun 2026",
+    "runtimeMinutes": 118,
+    "writers": [
+      "Fariza Azlina"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Khadam",
   "overview": "After her mother's death, a woman inherits a supernatural entity that mirrors her in perfect form — then begins taking over her role as wife and mother.",
-  "popularity": 1.327,
+  "popularity": 1.102,
   "posterPath": "/qYgUZPSOjlytVpf6q5tZVZFBop1.jpg",
+  "primaryTrailer": {
+    "key": "3obN2mY8A1I",
+    "language": "en",
+    "name": "KHADAM (OFFICIAL TRAILER) AKAN DATANG",
+    "official": true,
+    "publishedAt": "2026-05-14",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.7,
   "regionGaps": {
     "AE": {
@@ -162,7 +297,7 @@
   },
   "releaseDates": {},
   "runtime": 118,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Don't be a master.",
   "theatricalDate": null,
@@ -172,26 +307,38 @@
   "videos": [
     {
       "key": "ueUB6xluTfI",
+      "language": "en",
       "name": "DI SEBALIK TABIR KHADAM | DI PAWAGAM 11 JUN 2026",
       "official": false,
+      "publishedAt": "2026-06-18",
+      "size": 1080,
       "type": "Behind the Scenes"
     },
     {
       "key": "T8OpDWG9rUs",
+      "language": "en",
       "name": "Khadam | Official Trailer | Akan Datang Di Pawagam GSC pada 2026",
       "official": true,
+      "publishedAt": "2026-05-14",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "3obN2mY8A1I",
+      "language": "en",
       "name": "KHADAM (OFFICIAL TRAILER) AKAN DATANG",
       "official": true,
+      "publishedAt": "2026-05-14",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "Z6a6cbi1kWc",
+      "language": "en",
       "name": "Khadam Teaser Trailer 2026",
       "official": false,
+      "publishedAt": "2026-04-09",
+      "size": 1080,
       "type": "Teaser"
     }
   ],

@@ -60,6 +60,18 @@
       "id": 208380,
       "name": "Jonathan Spencer",
       "profilePath": "/ct6OotRwZJV0rO1TI4HgqDOWjDC.jpg"
+    },
+    {
+      "character": "Kismetta Devotee",
+      "id": 1386301,
+      "name": "Rebecca Chulew",
+      "profilePath": "/csHJLrC3AHCO7e9ib7N8tgMf00L.jpg"
+    },
+    {
+      "character": "Corporate Man",
+      "id": 1371878,
+      "name": "Miles Doleac",
+      "profilePath": "/4HHuFlSdiln7KE5bm1SlsVEVjR1.jpg"
     }
   ],
   "companies": [
@@ -89,7 +101,101 @@
   "externalIds": {
     "imdbId": "tt27808561"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/jWL6Rf3t8DaXbgwZ7W0NLct8F6B.jpg",
+      "/DLu0xuOMWLxnCWLw5yVGWiqwwt.jpg",
+      "/bEDY92kX6BN2lFvriGnYhZtBEYl.jpg",
+      "/10w1zWfyCfErh2XlfuFbkrFE5rf.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Em Johnson"
+    ],
+    "networks": [],
+    "posters": [
+      "/xNuvgL8775Gz58ejL8I7sSkU6vG.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1020696,
+        "posterPath": "/zeiwFQzyMNp6JBwCfSspG5ZcoLp.jpg",
+        "title": "Play Dead",
+        "type": "movie"
+      },
+      {
+        "id": 543917,
+        "posterPath": "/u9UfbDVilnhT3fa82aTFs3O0TsA.jpg",
+        "title": "Bloodline",
+        "type": "movie"
+      },
+      {
+        "id": 1251717,
+        "posterPath": "/shKGDGrwqmc9x2aTJcQszoXinq0.jpg",
+        "title": "Vicious",
+        "type": "movie"
+      },
+      {
+        "id": 739901,
+        "posterPath": "/tDmWqD80zzxQZhgSzDEOW2llS0L.jpg",
+        "title": "The Possessed",
+        "type": "movie"
+      },
+      {
+        "id": 930600,
+        "posterPath": "/og1FteMFRInoQnlZeWqEn8XpXHh.jpg",
+        "title": "The Deliverance",
+        "type": "movie"
+      },
+      {
+        "id": 1130276,
+        "posterPath": "/7AfBMebJS8mEtSV5ymdxEPpgvXb.jpg",
+        "title": "Succubus",
+        "type": "movie"
+      },
+      {
+        "id": 623520,
+        "posterPath": "/r7U6HTvhFV6z9bvIyPydJeVI3Ao.jpg",
+        "title": "Z",
+        "type": "movie"
+      },
+      {
+        "id": 551994,
+        "posterPath": "/aV9n5MyLZQsoXNfbZG5OOf16IkP.jpg",
+        "title": "The Shed",
+        "type": "movie"
+      },
+      {
+        "id": 1162858,
+        "posterPath": "/kE6FV8Lc9Aqir6OlgaNgnbFcy9E.jpg",
+        "title": "The Other",
+        "type": "movie"
+      },
+      {
+        "id": 1014574,
+        "posterPath": "/nRxVqv9KQsF9QEIHp0sLCXOSF6v.jpg",
+        "title": "Drawn Into the Night",
+        "type": "movie"
+      },
+      {
+        "id": 257117,
+        "posterPath": "/sbLeLo1cfJW2ySXslEA6G7y0vb0.jpg",
+        "title": "Blood Punch",
+        "type": "movie"
+      },
+      {
+        "id": 14397,
+        "posterPath": "/mxs3ox33B3IWs6jMAS3EZ0TckXm.jpg",
+        "title": "Whisper",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Em Johnson"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -102,7 +208,10 @@
     }
   ],
   "id": 1337187,
-  "keywords": [],
+  "keywords": [
+    "delusional",
+    "body horror"
+  ],
   "languages": [
     {
       "code": "en",
@@ -111,7 +220,7 @@
   ],
   "originalTitle": "The Designer",
   "overview": "Gerry's need for an identity pushes her to join the massive multi-level marketing company, Kismetta, opening her up to a world of chaos that succumbs her to her own delusional reality.",
-  "popularity": 3.9471,
+  "popularity": 2.3946,
   "posterPath": "/xNuvgL8775Gz58ejL8I7sSkU6vG.jpg",
   "primaryTrailer": {
     "key": "ZHD0Wtgk9nQ",
@@ -122,7 +231,7 @@
     "size": 1080,
     "type": "Trailer"
   },
-  "rating": 7.2,
+  "rating": 6.8,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -151,7 +260,7 @@
     }
   },
   "runtime": 105,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -169,7 +278,7 @@
       "type": "Trailer"
     }
   ],
-  "voteCount": 7,
+  "voteCount": 8,
   "watchProviders": {
     "US": {
       "ads": [],

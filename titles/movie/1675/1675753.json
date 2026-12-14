@@ -18,7 +18,96 @@
   "externalIds": {
     "imdbId": "tt43224704"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/d2zD6FoH5g7uOBZ3UXZoXltPjbn.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "August Pflugfelder"
+    ],
+    "networks": [],
+    "posters": [
+      "/3ieJYbG7w57JqVi6CCfe6hB6eAH.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 84309,
+        "posterPath": "/6CbjWJpB4TowXNXykRoUzqvyfVH.jpg",
+        "title": "Marina Abramović: The Artist Is Present",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 936643,
+        "posterPath": "/pQOLNPHe4rwXl3RpKNa0VWjYNLR.jpg",
+        "title": "Marvel Studios Assembled: The Making of Hawkeye",
+        "type": "movie"
+      },
+      {
+        "id": 869250,
+        "posterPath": "/kKG9gieki5wgEcVXLfnX1lbOcrO.jpg",
+        "title": "Being James Bond",
+        "type": "movie"
+      },
+      {
+        "id": 1214667,
+        "posterPath": "/78yTLvtsMntVN1cLfzBuZj870pe.jpg",
+        "title": "Making Squid Game: The Challenge",
+        "type": "movie"
+      },
+      {
+        "id": 1492608,
+        "posterPath": "/mNEJdx9WSXeyMmkuQfTeY4zouNx.jpg",
+        "title": "John Candy: I Like Me",
+        "type": "movie"
+      },
+      {
+        "id": 352197,
+        "posterPath": "/qAeaTynkC8WPgna0UTTnb0WGswq.jpg",
+        "title": "Heart of a Dog",
+        "type": "movie"
+      },
+      {
+        "id": 939356,
+        "posterPath": "/fBJ5ZjFJ6IHQWz90SsW80PizVlF.jpg",
+        "title": "Marvel Studios Assembled: The Making of Eternals",
+        "type": "movie"
+      },
+      {
+        "id": 603106,
+        "posterPath": "/dfxi1TZ5OwYMoz4OWjuQlcxI3VQ.jpg",
+        "title": "Capital in the Twenty-First Century",
+        "type": "movie"
+      },
+      {
+        "id": 1015606,
+        "posterPath": "/vQGgvXjoMZf8x1m3BHsMxVXPyck.jpg",
+        "title": "Obi-Wan Kenobi: A Jedi's Return",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -34,10 +123,30 @@
       "name": "German"
     }
   ],
+  "omdb": {
+    "actors": [],
+    "country": "Germany",
+    "director": "August Pflugfelder",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Documentary"
+    ],
+    "imdbId": "tt43224704",
+    "language": "German",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTE2NDNhZTItNDA5Mi00NmMzLThhYzAtNjc5NmE1ZGJhM2E5XkEyXkFqcGc@._V1_QL75_UY414_CR6,0,280,414_.jpg",
+    "released": "10 May 2026",
+    "runtimeMinutes": 83,
+    "writers": [
+      "August Pflugfelder"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Hundertzwölf",
   "overview": "Who picks up when you dial 112? In Berlin, it’s the staff at the fire department’s massive emergency call center. Newcomers are finding their way or giving up, while veterans provide support from the background. Anything can happen at any moment. And then New Year’s Eve arrives.",
-  "popularity": 0.3027,
+  "popularity": 3.7616,
   "posterPath": "/8gqRLFHHVRO4wDY2WcVWUZB7ZMz.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -63,7 +172,7 @@
   },
   "releaseDates": {},
   "runtime": 83,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

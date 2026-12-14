@@ -60,6 +60,18 @@
       "id": 5477920,
       "name": "Alexandra Lomeli",
       "profilePath": null
+    },
+    {
+      "character": "Toilet Man",
+      "id": 5477921,
+      "name": "Sean Anderson",
+      "profilePath": null
+    },
+    {
+      "character": "Alex",
+      "id": 2449588,
+      "name": "Evan Lucas",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -80,7 +92,101 @@
     "imdbId": "tt30342445",
     "wikidataId": "Q135418368"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/bp62ZgNJT7i82vdKJd5tWPUAGqb.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "B. Robert Anderson",
+      "J. Markus Anderson"
+    ],
+    "networks": [],
+    "posters": [
+      "/rBwjNvNw8EA63kWds8oifQI5pgr.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 63510,
+        "posterPath": "/iId4ABGALLN6gF1OoYW8KGiG25V.jpg",
+        "title": "Jo Jo Dancer, Your Life Is Calling",
+        "type": "movie"
+      },
+      {
+        "id": 433503,
+        "posterPath": "/5D9mvVo7nJ7YYZXoNKQiABYAR55.jpg",
+        "title": "The House of Tomorrow",
+        "type": "movie"
+      },
+      {
+        "id": 607430,
+        "posterPath": "/6ZemGof32GQRpAMfIK9Q2VFJdwt.jpg",
+        "title": "Nine Days",
+        "type": "movie"
+      },
+      {
+        "id": 898308,
+        "posterPath": "/v1mtYW0qShlS3YFy10D8GqTk6LI.jpg",
+        "title": "Darby and the Dead",
+        "type": "movie"
+      },
+      {
+        "id": 1220515,
+        "posterPath": "/uDMrdPAQHjvbSxFiYrWWVE3dYrD.jpg",
+        "title": "Treasure",
+        "type": "movie"
+      },
+      {
+        "id": 358364,
+        "posterPath": "/8nn3m1wyu3woLg2tW1CAr44q53K.jpg",
+        "title": "Split",
+        "type": "movie"
+      },
+      {
+        "id": 1319951,
+        "posterPath": "/uSi5qNogYZDjvqOk4TeVeUghCWD.jpg",
+        "title": "40 Acres",
+        "type": "movie"
+      },
+      {
+        "id": 833257,
+        "posterPath": "/ziDXGs2Up7o51Lp55zAeyrQo6JH.jpg",
+        "title": "Juniper",
+        "type": "movie"
+      },
+      {
+        "id": 149509,
+        "posterPath": "/e0dxYV4AdJMlZnRyoMiZR6bckuu.jpg",
+        "title": "Horns",
+        "type": "movie"
+      },
+      {
+        "id": 1161617,
+        "posterPath": "/4PeJrEYkngzkksUCGHr1b6bEAa0.jpg",
+        "title": "Code 3",
+        "type": "movie"
+      },
+      {
+        "id": 88057,
+        "posterPath": "/lRDn3rLSYPiLPurOOWYy3iCMFet.jpg",
+        "title": "A Beginner's Guide to Endings",
+        "type": "movie"
+      },
+      {
+        "id": 172631,
+        "posterPath": "/RiUNV96HPP14OfB7ILEOe2Vj26.jpg",
+        "title": "Family Weekend",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "B. Robert Anderson",
+      "J. Markus Anderson"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -101,7 +207,7 @@
   "languages": [],
   "originalTitle": "If You Should Leave Before Me",
   "overview": "Mark and Joshua, a married couple, face a devastating loss that strains their relationship. To escape grief, they focus on their unconventional jobs as guides for the recently deceased, leading them to the afterlife.",
-  "popularity": 0.9616,
+  "popularity": 0.6949,
   "posterPath": "/rBwjNvNw8EA63kWds8oifQI5pgr.jpg",
   "primaryTrailer": {
     "key": "gPZpwVgE-hY",
@@ -144,7 +250,7 @@
     }
   },
   "runtime": 116,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2027-02-12",

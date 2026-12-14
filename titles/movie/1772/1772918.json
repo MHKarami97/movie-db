@@ -60,6 +60,60 @@
       "id": 1403993,
       "name": "Jiří Hána",
       "profilePath": "/fgORvPk56lUm6KNHz9SspKwiF8s.jpg"
+    },
+    {
+      "character": "",
+      "id": 1815784,
+      "name": "Nelly Řehořová",
+      "profilePath": "/v5DdwmIaRb2FtIhXvk1xCUV5aYU.jpg"
+    },
+    {
+      "character": "",
+      "id": 2612547,
+      "name": "Tomáš Kyselka",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 1288636,
+      "name": "Andrea Černá",
+      "profilePath": "/zhxEnNY0KM6U3yliDx3BtIHvVWl.jpg"
+    },
+    {
+      "character": "",
+      "id": 5897430,
+      "name": "Anežka Ployharová",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 5146015,
+      "name": "Mia Anna Macharáčková",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 2117731,
+      "name": "Jakub Volák",
+      "profilePath": "/qIfQUx4bkUD5Skh3v6Jeg1BgNjP.jpg"
+    },
+    {
+      "character": "",
+      "id": 6485526,
+      "name": "Tereza Juppová",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6485527,
+      "name": "Oliver Jupp",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6485528,
+      "name": "Karel Schutt",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -79,7 +133,94 @@
   "externalIds": {
     "imdbId": "tt44567365"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Ivo Macharáček"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 33321,
+        "posterPath": "/eJ6ciRPyZrAMjlEoJDbSZjw5uxB.jpg",
+        "title": "The Dirt Bike Kid",
+        "type": "movie"
+      },
+      {
+        "id": 555457,
+        "posterPath": "/vIFyMT7HIUdfYPqgjsFsXlbaVZx.jpg",
+        "title": "Four Kids and It",
+        "type": "movie"
+      },
+      {
+        "id": 1047431,
+        "posterPath": "/tJgCmwkf2ytEHYHv8vH3QtRGVPW.jpg",
+        "title": "Prancer: A Christmas Tale",
+        "type": "movie"
+      },
+      {
+        "id": 41362,
+        "posterPath": "/txLRWBOjPISJ8NNypcNqeejMs2b.jpg",
+        "title": "Princess",
+        "type": "movie"
+      },
+      {
+        "id": 830027,
+        "posterPath": "/uXq56XNfgRgBdCW65K6goiMUr3o.jpg",
+        "title": "A Fairy Tale After All",
+        "type": "movie"
+      },
+      {
+        "id": 72984,
+        "posterPath": "/t7JGa8XRHtBgDcIOnQp9ZMJu5yr.jpg",
+        "title": "Hansel and Gretel",
+        "type": "movie"
+      },
+      {
+        "id": 476389,
+        "posterPath": "/1g9R5lpmJ77kRcx4agxc3oIzN1C.jpg",
+        "title": "Anastasia: Once Upon a Time",
+        "type": "movie"
+      },
+      {
+        "id": 39345,
+        "posterPath": "/35bR7hYwUNzNF0HNFxM3rv5OxtS.jpg",
+        "title": "Casper Meets Wendy",
+        "type": "movie"
+      },
+      {
+        "id": 25132,
+        "posterPath": "/mgVuriiCXK1cGoXzZD7kO9w28DF.jpg",
+        "title": "Shorts",
+        "type": "movie"
+      },
+      {
+        "id": 487047,
+        "posterPath": "/q7Bsubh0n3PqjgCCj5UgXKN0fuJ.jpg",
+        "title": "A Witches' Ball",
+        "type": "movie"
+      },
+      {
+        "id": 528911,
+        "posterPath": "/nurw4kqyu2krOMbkQoKiZTMhEWJ.jpg",
+        "title": "Alex & Me",
+        "type": "movie"
+      },
+      {
+        "id": 1358305,
+        "posterPath": "/wZDLyFkI9YtBg1lSL4G9RUtCYIg.jpg",
+        "title": "A Tooth Fairy Tale",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Ivo Macharáček"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -101,8 +242,9 @@
   ],
   "originalTitle": "Líné království",
   "overview": "",
-  "popularity": 1.0168,
+  "popularity": 0.8447,
   "posterPath": null,
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -128,7 +270,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,

@@ -60,6 +60,48 @@
       "id": 77183,
       "name": "Oh Tae-kyung",
       "profilePath": "/xde1lSXPGhqEHL8DzLIn3YtuLhb.jpg"
+    },
+    {
+      "character": "Gi-tae",
+      "id": 4105575,
+      "name": "Byun Jin-su",
+      "profilePath": "/obSxDEnNTxxOZdGxCY0cBLnYpmc.jpg"
+    },
+    {
+      "character": "Coach Han",
+      "id": 145932,
+      "name": "Sung Il",
+      "profilePath": "/6viHJd0o12DzASUOxt8GcvXbOjF.jpg"
+    },
+    {
+      "character": "Doctor",
+      "id": 4047197,
+      "name": "Seo Suk-kyu",
+      "profilePath": "/otD7AbTlnU2wASORzKWsEB0LbGh.jpg"
+    },
+    {
+      "character": "Nurse",
+      "id": 3030311,
+      "name": "Choi Ye-eun",
+      "profilePath": "/wXpugDLBjijGY2dEU1hHLOBbaZF.jpg"
+    },
+    {
+      "character": "Nurse",
+      "id": 3038587,
+      "name": "Kim Sun-hoa",
+      "profilePath": "/9Ns6lP21WnnDdBvjYTY23CKqThq.jpg"
+    },
+    {
+      "character": "Caregiver",
+      "id": 2980283,
+      "name": "Jung Seo-in",
+      "profilePath": "/5wycNBdS2sKkAzqU9p3X6gdCoLs.jpg"
+    },
+    {
+      "character": "Detective",
+      "id": 6282188,
+      "name": "Park Jae-han",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -89,7 +131,102 @@
   "externalIds": {
     "imdbId": "tt39157851"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/1MpXuLGp6ZzEvhjF0MREKH3mG2z.jpg",
+      "/bQjeP3rTMap3PNBgUwWL4iRCqjG.jpg",
+      "/gBVEg8JzrVYedWaCmaVgLekQNzl.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Han Sang-wook"
+    ],
+    "networks": [],
+    "posters": [
+      "/75PExPbTrI79UvHMUZcAmexaMcl.jpg",
+      "/p1hdhXVkEXbgzdC77yv3bm8JF4P.jpg",
+      "/mGp4Sm217B6FljrvEdNnzsxwHvG.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 58959,
+        "posterPath": "/jpdclGx9P6P67YYUrh8x7XU9II.jpg",
+        "title": "A Better Tomorrow",
+        "type": "movie"
+      },
+      {
+        "id": 24747,
+        "posterPath": "/wzbV4jsCWZqOEAmyjjGemLNZbK7.jpg",
+        "title": "Bobby Jones: Stroke of Genius",
+        "type": "movie"
+      },
+      {
+        "id": 550958,
+        "posterPath": "/qcRIVBS5pGDV2ZeKJZtVDQsgCxm.jpg",
+        "title": "Holy Lands",
+        "type": "movie"
+      },
+      {
+        "id": 19819,
+        "posterPath": "/tO71i4Ob64tchCRBB5MoqonPKAF.jpg",
+        "title": "Blue Chips",
+        "type": "movie"
+      },
+      {
+        "id": 69557,
+        "posterPath": "/5llEDfwte6SnAd2grP065N95yeo.jpg",
+        "title": "The Pumpkin Eater",
+        "type": "movie"
+      },
+      {
+        "id": 463158,
+        "posterPath": "/sb7Pr5mS4l37gWOWcwVaFNclhZh.jpg",
+        "title": "My Dinner with Hervé",
+        "type": "movie"
+      },
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 565341,
+        "posterPath": "/dXkv8lkX9gdJyUxxrulJ2PWzidI.jpg",
+        "title": "The Sound of Silence",
+        "type": "movie"
+      },
+      {
+        "id": 544415,
+        "posterPath": "/416Pzzz2xzkSEOdiGMz1EOrKcBm.jpg",
+        "title": "Tigertail",
+        "type": "movie"
+      },
+      {
+        "id": 159389,
+        "posterPath": "/3FF9YFuVvh5t393NxfME47wxqrZ.jpg",
+        "title": "TalhotBlond",
+        "type": "movie"
+      },
+      {
+        "id": 92283,
+        "posterPath": "/o494qtKJgd5IU21sMjdc5tTd7fQ.jpg",
+        "title": "I Never Sang for My Father",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Han Sang-wook"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -107,7 +244,7 @@
   ],
   "originalTitle": "허들",
   "overview": "High school hurdler Seo-yeon dreams of going pro, but when her father suffers a sudden stroke, she becomes his sole caregiver, confronting harsh realities that threaten her future.",
-  "popularity": 0.9161,
+  "popularity": 0.6226,
   "posterPath": "/75PExPbTrI79UvHMUZcAmexaMcl.jpg",
   "primaryTrailer": null,
   "rating": 5.4,
@@ -135,7 +272,7 @@
   },
   "releaseDates": {},
   "runtime": 103,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "So, who's gonna protect me?",
   "theatricalDate": null,

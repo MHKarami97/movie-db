@@ -60,6 +60,60 @@
       "id": 2244033,
       "name": "Aneurin Pascoe",
       "profilePath": "/mOJvL3zcL6p6JT9oPNqm3NRwDe.jpg"
+    },
+    {
+      "character": "British Soldier #2",
+      "id": 6348719,
+      "name": "David Mortimer",
+      "profilePath": null
+    },
+    {
+      "character": "British Soldier #3",
+      "id": 6348726,
+      "name": "Jason Daley",
+      "profilePath": null
+    },
+    {
+      "character": "Older Grace",
+      "id": 730171,
+      "name": "Pamela Matthews",
+      "profilePath": "/ryQ7uy47ojgVnVQSEyUkmyUQTVn.jpg"
+    },
+    {
+      "character": "Wujj Dark Spirit",
+      "id": 3350081,
+      "name": "Orin Dash",
+      "profilePath": null
+    },
+    {
+      "character": "Young Grace",
+      "id": 6348733,
+      "name": "Ainsley Cope",
+      "profilePath": null
+    },
+    {
+      "character": "Young Mise'l",
+      "id": 6348735,
+      "name": "Skyler Cope",
+      "profilePath": null
+    },
+    {
+      "character": "Young Antle",
+      "id": 6348736,
+      "name": "Atuen MacIsaac",
+      "profilePath": null
+    },
+    {
+      "character": "Ancestor",
+      "id": 6182254,
+      "name": "Raven Elwell Stephens",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 3176239,
+      "name": "Cherish Violet Blood",
+      "profilePath": "/lQYTEdPBpmgMJdyyzoK3uhV9RrX.jpg"
     }
   ],
   "companies": [
@@ -99,7 +153,104 @@
     "imdbId": "tt32352280",
     "wikidataId": "Q135443263"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/oifkFpbFcMeeUQ0X2ojL8aci73j.jpg",
+      "/e4X8tD0w8QESeliWNucWPnWcxi3.jpg",
+      "/aUzu5ZGOPAvjYhSpUxueOsCglgr.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Bretten Hannam"
+    ],
+    "networks": [],
+    "posters": [
+      "/lozVkhb2ShU9TTUOvymhYEaQx4d.jpg",
+      "/uCVkgAVgGh5ivak6N88FQmzr6c4.jpg",
+      "/sK7b2USoubZVzdnYyIjxNMthv0t.jpg",
+      "/iGSdQld4FcAl4zszI1qXcck9277.jpg",
+      "/q3jbcvDpMOCuxXgngdgvJTl8ilV.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 346687,
+        "posterPath": "/krupbFlSTnnKIjpRryrg2CTdeIL.jpg",
+        "title": "The Water Man",
+        "type": "movie"
+      },
+      {
+        "id": 527400,
+        "posterPath": "/vwa0DgR2tHMouIDTJWje2k7Pp30.jpg",
+        "title": "Come Away",
+        "type": "movie"
+      },
+      {
+        "id": 99494,
+        "posterPath": "/oC9ZK2SqxZq2Zae6ouZZ3C2VxPk.jpg",
+        "title": "Hideaways",
+        "type": "movie"
+      },
+      {
+        "id": 321068,
+        "posterPath": "/n75lUF6T2uvy1ZhVyjmdfaTfDT5.jpg",
+        "title": "Mythica: A Quest for Heroes",
+        "type": "movie"
+      },
+      {
+        "id": 896536,
+        "posterPath": "/qYyEelO4JfOwE0Ui5KsrCE0O8UA.jpg",
+        "title": "The Legend of Ochi",
+        "type": "movie"
+      },
+      {
+        "id": 1047431,
+        "posterPath": "/tJgCmwkf2ytEHYHv8vH3QtRGVPW.jpg",
+        "title": "Prancer: A Christmas Tale",
+        "type": "movie"
+      },
+      {
+        "id": 830027,
+        "posterPath": "/uXq56XNfgRgBdCW65K6goiMUr3o.jpg",
+        "title": "A Fairy Tale After All",
+        "type": "movie"
+      },
+      {
+        "id": 406052,
+        "posterPath": "/4FuJBCigOtMDd5NsvcjYkaDKEWa.jpg",
+        "title": "Mostly Ghostly 3: One Night in Doom House",
+        "type": "movie"
+      },
+      {
+        "id": 1217345,
+        "posterPath": "/6mabVBqKWdGbBKgUz6YK4G6Caws.jpg",
+        "title": "Girl Haunts Boy",
+        "type": "movie"
+      },
+      {
+        "id": 112949,
+        "posterPath": "/2CbJ3HTb6SFbMeguYH52UQSHOwY.jpg",
+        "title": "Safe Haven",
+        "type": "movie"
+      },
+      {
+        "id": 51532,
+        "posterPath": "/sma7B0TJNGfXMzi5Ob9HZOsmsP8.jpg",
+        "title": "Prince Charming",
+        "type": "movie"
+      },
+      {
+        "id": 1241921,
+        "posterPath": "/uMAkmQlKthQpTMiyPAKOYK3JnMs.jpg",
+        "title": "A Big Bold Beautiful Journey",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Bretten Hannam"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -112,7 +263,10 @@
     }
   ],
   "id": 1339435,
-  "keywords": [],
+  "keywords": [
+    "indigenous",
+    "mi’kmaw"
+  ],
   "languages": [
     {
       "code": "en",
@@ -123,9 +277,29 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Glen Gould",
+      "Brandon Oakes",
+      "Forrest Goodluck"
+    ],
+    "awards": "1 nomination total",
+    "country": "Canada, Belgium",
+    "director": "Bretten Hannam",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Fantasy",
+      "Thriller"
+    ],
+    "imdbId": "tt32352280",
+    "plot": "Siblings Mise'l and Antle, who were close as children, but trauma from their upbringing has caused them to drift apart as adults. When they are both haunted by a malevolent spirit of bones and rot, the siblings are forced to reunite.",
+    "writers": [],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Sk+te'kmujue'katik",
   "overview": "Haunted by the past, siblings Mise’l and Antle are destined to reunite and join forces against a dark spirit that emerges from their shared childhood. Once inseparable, their fractured relationship set by years of silence and a violent episode rooted in homophobia, is tested as they must return to Sk+te’kmujue’kati (the Place of Ghosts) a forest steeped in ancestral memory where time bends. What initiates from trauma soon transforms into an odyssey of healing, as Mise’l and Antle confront their caretaker’s cruelty, the weight of family secrets, and their own deepest fears.",
-  "popularity": 1.2925,
+  "popularity": 1.4247,
   "posterPath": "/lozVkhb2ShU9TTUOvymhYEaQx4d.jpg",
   "primaryTrailer": {
     "key": "wzi6bbP041U",
@@ -168,7 +342,7 @@
     }
   },
   "runtime": 89,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Bury the past",
   "theatricalDate": null,

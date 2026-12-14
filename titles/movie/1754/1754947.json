@@ -1,5 +1,5 @@
 {
-  "backdropPath": null,
+  "backdropPath": "/1sX0F2aqvPSmEYB85CRV8b7YSCb.jpg",
   "cast": [
     {
       "character": "Natasha Lloyd",
@@ -73,14 +73,108 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt43674919"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/1sX0F2aqvPSmEYB85CRV8b7YSCb.jpg",
+      "/b3eEAgE8TIjHyGE1zkvAHBtfC8P.jpg"
+    ],
+    "certification": "G",
+    "creators": [],
+    "directors": [
+      "Nicholas Humphries"
+    ],
+    "homepage": "https://www.greatamericanfamily.com/movie/christmas-wrapped-in-love/",
+    "networks": [],
+    "posters": [
+      "/7MjMF6XW3jELQpXPWthzPtPiNo2.jpg",
+      "/6sfvRehuJoJdNp196xkzJMZnniq.jpg",
+      "/3Cd8aCL3fpL7RO0GZfWhkpFBX8x.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 971503,
+        "posterPath": "/d6ncfmoJksPy7ApH587XOmHcN5x.jpg",
+        "title": "A Merry Christmas Wish",
+        "type": "movie"
+      },
+      {
+        "id": 795980,
+        "posterPath": "/50dVUPdEI1qWhiTnIWN3NIZqftn.jpg",
+        "title": "As Luck Would Have It",
+        "type": "movie"
+      },
+      {
+        "id": 1012669,
+        "posterPath": "/xO9hRWjxEGVzwC14QwD28SlYQOM.jpg",
+        "title": "A Prince in Paradise",
+        "type": "movie"
+      },
+      {
+        "id": 1026941,
+        "posterPath": "/oxA95knlryWfwtR52kb7sKGNSsy.jpg",
+        "title": "Christmas at the Drive-In",
+        "type": "movie"
+      },
+      {
+        "id": 881853,
+        "posterPath": "/rKaJoJlrrxn1lTVoukWtysjyIjn.jpg",
+        "title": "The Enchanted Christmas Cake",
+        "type": "movie"
+      },
+      {
+        "id": 961769,
+        "posterPath": "/mmVZsiEYIN4AtRUCSJSIAZ8idjM.jpg",
+        "title": "Catering Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 410315,
+        "posterPath": "/lyWtlPVrL5vuSfTNqwOXhHHSh8k.jpg",
+        "title": "The Mistletoe Promise",
+        "type": "movie"
+      },
+      {
+        "id": 366018,
+        "posterPath": "/uetNOoUIwmeavHYnimc8B9tnDOq.jpg",
+        "title": "A Christmas Melody",
+        "type": "movie"
+      },
+      {
+        "id": 525452,
+        "posterPath": "/wQvrNB7XnC8rHP8tbHyiPCjEYqK.jpg",
+        "title": "Marrying Mr. Darcy",
+        "type": "movie"
+      },
+      {
+        "id": 627478,
+        "posterPath": "/4SIcl29jOLaiAHxXkHpBsfVZvlz.jpg",
+        "title": "Grounded for Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 746034,
+        "posterPath": "/7VyM9eU0MoP4KA81meqt7UJoZAP.jpg",
+        "title": "Never Kiss a Man in a Christmas Sweater",
+        "type": "movie"
+      },
+      {
+        "id": 1142767,
+        "posterPath": "/uXjZ75x4hoR3FaSnGfot1PKQasV.jpg",
+        "title": "Bringing Christmas Home",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -98,11 +192,17 @@
   ],
   "id": 1754947,
   "keywords": [],
-  "languages": [],
+  "languages": [
+    {
+      "code": "en",
+      "name": "English"
+    }
+  ],
   "originalTitle": "Christmas Wrapped in Love",
   "overview": "Natasha Lloyd has built a unique business helping clients locate thoughtful, one-of-a-kind gifts for the people they love. When overworked surgeon Ryan Bartlett finds himself tasked with purchasing meaningful Christmas gifts for his entire family, he hires Natasha for help. To uncover the perfect presents, Natasha agrees to pose as Ryan’s girlfriend and spend the holiday season getting to know his family. What begins as a professional arrangement soon becomes something much more as Natasha discovers the true meaning of family, belonging, and love at Christmas.",
-  "popularity": 0.738,
-  "posterPath": null,
+  "popularity": 1.3185,
+  "posterPath": "/7MjMF6XW3jELQpXPWthzPtPiNo2.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -132,8 +232,8 @@
     }
   },
   "runtime": 84,
-  "schemaVersion": 2,
-  "status": "In Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "Christmas Wrapped in Love",
@@ -141,5 +241,25 @@
   "type": "movie",
   "videos": [],
   "voteCount": 0,
-  "watchProviders": {}
+  "watchProviders": {
+    "US": {
+      "ads": [],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 278,
+          "logoPath": "/qAccuffS0YOegynkbRchQeBrw7W.png",
+          "name": "Pure Flix"
+        },
+        {
+          "id": 2433,
+          "logoPath": "/jQJseCPOtpMj1f5WWhXSSMOEdwG.png",
+          "name": "Great American Pure Flix Amazon Channel"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1754947-christmas-wrapped-in-love/watch?locale=US",
+      "rent": []
+    }
+  }
 }

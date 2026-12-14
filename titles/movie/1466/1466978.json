@@ -93,7 +93,98 @@
     "imdbId": "tt36607196",
     "wikidataId": "Q138504452"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/xARODsZfG2mP95UGTi5ojGu2iF.jpg",
+      "/lcOCFJN4fEnRu8LQLJ2druxMrBL.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Zahir Omar"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1353117,
+        "posterPath": "/9rCBCm9cyI4JfLEhx3EncyncMR3.jpg",
+        "title": "Home Sweet Home: Rebirth",
+        "type": "movie"
+      },
+      {
+        "id": 1312833,
+        "posterPath": "/janjdSMrTRGtPrI1p9uOX66jv7x.jpg",
+        "title": "A Knight's War",
+        "type": "movie"
+      },
+      {
+        "id": 20481,
+        "posterPath": "/1ChluYH0BEvJo3gtYoFHnMZI660.jpg",
+        "title": "Nightbreed",
+        "type": "movie"
+      },
+      {
+        "id": 513268,
+        "posterPath": "/xoaqGblOmZ3wliJJHjTG5dR9jKV.jpg",
+        "title": "Body Cam",
+        "type": "movie"
+      },
+      {
+        "id": 26480,
+        "posterPath": "/xPhesvQhGKxTsiLsdZFvKabVzlp.jpg",
+        "title": "The Legend of the 7 Golden Vampires",
+        "type": "movie"
+      },
+      {
+        "id": 44698,
+        "posterPath": "/LmdVqM8DrCZmcghCyPZDHLI1Xm.jpg",
+        "title": "The Evil",
+        "type": "movie"
+      },
+      {
+        "id": 1043197,
+        "posterPath": "/qa5aZpO8tQqhlDaE0flalS1TuIS.jpg",
+        "title": "Dust Bunny",
+        "type": "movie"
+      },
+      {
+        "id": 324670,
+        "posterPath": "/5yprxs7ZyBr58RsTQJrKCVmqk8X.jpg",
+        "title": "Spectral",
+        "type": "movie"
+      },
+      {
+        "id": 225285,
+        "posterPath": "/uqQT68BJ2Skiuk5S2elmvAijmfJ.jpg",
+        "title": "Blackwood",
+        "type": "movie"
+      },
+      {
+        "id": 28148,
+        "posterPath": "/6uUMJelRS3CGFehLyspQOS1R4z6.jpg",
+        "title": "Ninja III: The Domination",
+        "type": "movie"
+      },
+      {
+        "id": 795522,
+        "posterPath": "/9uERhKRCtgDztLsx5Pg36j61rqC.jpg",
+        "title": "The Spine of Night",
+        "type": "movie"
+      },
+      {
+        "id": 739901,
+        "posterPath": "/tDmWqD80zzxQZhgSzDEOW2llS0L.jpg",
+        "title": "The Possessed",
+        "type": "movie"
+      }
+    ],
+    "revenue": 550741,
+    "reviews": [],
+    "writers": [
+      "June Tan"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -118,16 +209,52 @@
     }
   ],
   "id": 1466978,
-  "keywords": [],
+  "keywords": [
+    "police",
+    "hunter",
+    "supernatural",
+    "mythology",
+    "jinn",
+    "demon",
+    "hunting",
+    "dark fantasy",
+    "demon hunter",
+    "haunted",
+    "supernatural horror"
+  ],
   "languages": [
     {
       "code": "ms",
       "name": "Malay"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Remy Ishak",
+      "Norreen Iman",
+      "Fabian Loo"
+    ],
+    "country": "Malaysia",
+    "director": "Zahir Omar",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Fantasy"
+    ],
+    "imdbId": "tt36607196",
+    "language": "Malay",
+    "plot": "An elite police officer who is also a jinn hunter, facing the threat of creatures from the supernatural while investigating a series of gruesome murders leading to an epic battle against the Jinn King for the sake of balance betwe...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BY2YyNTg5NTktYmY5Zi00MjA0LTljMjUtODkzM2U2N2E3ZGU5XkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "02 Apr 2026",
+    "runtimeMinutes": 120,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Mikael: Pemburu Dua Alam",
   "overview": "An elite police officer who is also a jinn hunter, facing the threat of creatures from the supernatural while investigating a series of gruesome murders leading to an epic battle against the Jinn King for the sake of balance between the two worlds.",
-  "popularity": 1.54,
+  "popularity": 1.5621,
   "posterPath": "/77dQfPgZA0FDRU7SnLjwTNenf9c.jpg",
   "primaryTrailer": {
     "key": "YHu9bViAJ8Y",
@@ -163,7 +290,7 @@
   },
   "releaseDates": {},
   "runtime": 120,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

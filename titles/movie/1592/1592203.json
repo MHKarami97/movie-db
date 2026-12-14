@@ -85,7 +85,109 @@
     "imdbId": "tt38672581",
     "wikidataId": "Q136231348"
   },
-  "fetchedAt": 1793504874718,
+  "extra": {
+    "backdrops": [
+      "/uVADYkJi5YpIEs0WW0yfXdCV1Oj.jpg",
+      "/c7uFZuJDG5hyS8NiuLv1NcVdbMf.jpg",
+      "/ueRyNd9P2Bf0iMmbQw4oieOEPsq.jpg",
+      "/44byTOmQ5sLmBJDLYixfjn2ngmO.jpg",
+      "/3iN5YHV2qSgDQKaSG9f5UXEaYe2.jpg",
+      "/dEhcxp9jTYcGYBPUmTBfNRFA1jG.jpg",
+      "/yC8TxV5dNYsGTX5kXJV7FworJFm.jpg",
+      "/iEhKZYCJH1OB3DVciWlvo4ejGF4.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Erik Leijonborg"
+    ],
+    "homepage": "https://reinvent.dk/catalogue/doctor-glas/",
+    "networks": [],
+    "posters": [
+      "/avvo9Q1qUrbPcWdeYQUwmSwmJah.jpg",
+      "/ZyGry1dnMmMnN7Zeyz783ko3XY.jpg",
+      "/uPQ5TkzZl3emPgQASD6M1o4paN6.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 721452,
+        "posterPath": "/i4kPwXPlM1iy8Jf3S1uuLuwqQAV.jpg",
+        "title": "One Night in Bangkok",
+        "type": "movie"
+      },
+      {
+        "id": 916605,
+        "posterPath": "/bSqpOGzaKBdGkBLmcm1JJIVryYy.jpg",
+        "title": "The Infernal Machine",
+        "type": "movie"
+      },
+      {
+        "id": 50380,
+        "posterPath": "/5nWDXa8zOK0Jf2dVjBtUgmsw8fs.jpg",
+        "title": "Lockdown",
+        "type": "movie"
+      },
+      {
+        "id": 253849,
+        "posterPath": "/6bsz5CNrgw84xsx0FTnrDt8Yuub.jpg",
+        "title": "John Doe: Vigilante",
+        "type": "movie"
+      },
+      {
+        "id": 40814,
+        "posterPath": "/tstF6JMrZe75AdEAoPejwPrDfMA.jpg",
+        "title": "Crimes of Passion",
+        "type": "movie"
+      },
+      {
+        "id": 28054,
+        "posterPath": "/vydIE7nizxO04ER9EcDdbdaHh8c.jpg",
+        "title": "Suburbia",
+        "type": "movie"
+      },
+      {
+        "id": 24026,
+        "posterPath": "/fB8Vqq4KnCVKCAIwYRLG1WdauFi.jpg",
+        "title": "Johan Falk: Brothers in Arms",
+        "type": "movie"
+      },
+      {
+        "id": 758935,
+        "posterPath": "/kWOXx85fcVm408Cpg0Tw5NhDA4f.jpg",
+        "title": "Blindfire",
+        "type": "movie"
+      },
+      {
+        "id": 399256,
+        "posterPath": "/1qbonhVXGKTEH6JenZRqc1XNz1D.jpg",
+        "title": "The Ghoul",
+        "type": "movie"
+      },
+      {
+        "id": 627076,
+        "posterPath": "/1XixAUZcBhdqxqkDAimbZQcLnHE.jpg",
+        "title": "Savage",
+        "type": "movie"
+      },
+      {
+        "id": 1007427,
+        "posterPath": "/gZFSc3BqUyAvuakHSs7qaWJZnGN.jpg",
+        "title": "Night Train",
+        "type": "movie"
+      },
+      {
+        "id": 256474,
+        "posterPath": "/zLqmFJWiXnkhKFmx1dbsARwNWgu.jpg",
+        "title": "In the Blood",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Isac Calmroth",
+      "Erik Leijonborg"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -109,11 +211,45 @@
       "name": "Swedish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Isac Calmroth",
+      "Christian Fandango Sundgren",
+      "Thea Sofie Loch Næss"
+    ],
+    "country": "Sweden",
+    "director": "Erik Leijonborg",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Thriller"
+    ],
+    "imdbId": "tt38672581",
+    "language": "Swedish",
+    "plot": "A reclusive doctor who scorns shallow society meets a fashion designer in an unhappy marriage. As he attempts to rescue her from her troubled relationship, they become entangled in deception and dangerous power dynamics.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDYyM2M0ZmMtNTQ2Zi00Zjg5LWExOTUtYmM0YzBlNGExNTJiXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "27 Feb 2026",
+    "writers": [
+      "Isac Calmroth",
+      "Erik Leijonborg",
+      "Hjalmar Söderberg"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Doktor Glas",
   "overview": "The lonely doctor Gabriel Glas despises society's superficiality - until the fashion designer Helga enters his life. She's trapped in a destructive marriage, and Gabriel sees his chance to save her. Soon, they are caught in a web of lies, desire, and power. The deeper Gabriel is drawn into the relationship, the more moral boundaries he crosses - with catastrophic consequences.",
-  "popularity": 1.5462,
+  "popularity": 1.7431,
   "posterPath": "/ZyGry1dnMmMnN7Zeyz783ko3XY.jpg",
-  "rating": 7.6,
+  "primaryTrailer": {
+    "key": "w5W2ZuBzlvo",
+    "language": "en",
+    "name": "DOCTOR GLAS - Official HD Trailer - Only In Cinemas",
+    "official": true,
+    "publishedAt": "2026-07-10",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 7.2,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -138,7 +274,7 @@
   },
   "releaseDates": {},
   "runtime": 110,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -148,11 +284,14 @@
   "videos": [
     {
       "key": "w5W2ZuBzlvo",
+      "language": "en",
       "name": "DOCTOR GLAS - Official HD Trailer - Only In Cinemas",
       "official": true,
+      "publishedAt": "2026-07-10",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 5,
+  "voteCount": 6,
   "watchProviders": {}
 }

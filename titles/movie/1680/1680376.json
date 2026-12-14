@@ -77,7 +77,99 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/cPP0M8xXOe43nOekHsQrkLfYqPE.jpg",
+      "/lEMfR9ByLm5riMGdz9QaSIzWhFc.jpg",
+      "/bcSC7sOm3ukaszE5Okmutr5ViGG.jpg",
+      "/4HrCDvga2i5oeJxPJNzDROjrWg3.jpg",
+      "/vZHoIPyE45LEjKwCRZsuUv4zfsT.jpg",
+      "/7OFCUmFLCqYjSz4fNtmGLStmffi.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Tancrède Ramonet"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1076708,
+        "posterPath": "/dIZ3SzuT3YuAWX1fjdxDevbwQBX.jpg",
+        "title": "Music by John Williams",
+        "type": "movie"
+      },
+      {
+        "id": 653567,
+        "posterPath": "/z1HiEB1UEfdA5fPkngekjQ2vlCC.jpg",
+        "title": "Miss Americana",
+        "type": "movie"
+      },
+      {
+        "id": 1400784,
+        "posterPath": "/9dNDTnc2KsX7g73V5l1D0YCAQqa.jpg",
+        "title": "Selena y Los Dinos: A Family's Legacy",
+        "type": "movie"
+      },
+      {
+        "id": 1445363,
+        "posterPath": "/2K2NH5dforjT9kLcUC0eeBpdZkC.jpg",
+        "title": "EPiC: Elvis Presley in Concert",
+        "type": "movie"
+      },
+      {
+        "id": 1447853,
+        "posterPath": "/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
+        "title": "Oasis: Don't Look Back in Anger",
+        "type": "movie"
+      },
+      {
+        "id": 19082,
+        "posterPath": "/lqOo4nyRS56Goi8InZqLFKGEJR5.jpg",
+        "title": "No Direction Home: Bob Dylan",
+        "type": "movie"
+      },
+      {
+        "id": 1226841,
+        "posterPath": "/jDz4wFujk94tQP9Sx6EMKDULvkn.jpg",
+        "title": "The Greatest Night in Pop",
+        "type": "movie"
+      },
+      {
+        "id": 853088,
+        "posterPath": "/m0f9sDiwYlEtfhUWxc5F2ZW7wfq.jpg",
+        "title": "Happier Than Ever: A Love Letter to Los Angeles",
+        "type": "movie"
+      },
+      {
+        "id": 512191,
+        "posterPath": "/kTMIYVGKeXsIcVumZvyapkhvQiY.jpg",
+        "title": "Howard",
+        "type": "movie"
+      },
+      {
+        "id": 957457,
+        "posterPath": "/tJCZI1tO0sYIV0mGo0Awcr996vm.jpg",
+        "title": "Moonage Daydream",
+        "type": "movie"
+      },
+      {
+        "id": 1642859,
+        "posterPath": "/yZqhFJDenLfgF1VygOOCNmAdS1P.jpg",
+        "title": "Iron Maiden: Burning Ambition",
+        "type": "movie"
+      },
+      {
+        "id": 229296,
+        "posterPath": "/WxwzHNSumoYLP15QppvomGJJYr.jpg",
+        "title": "Justin Bieber's Believe",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -90,7 +182,22 @@
     }
   ],
   "id": 1680376,
-  "keywords": [],
+  "keywords": [
+    "composer",
+    "alcohol",
+    "musician",
+    "artist",
+    "success",
+    "addiction",
+    "portrait of an artist",
+    "music documentary",
+    "french music",
+    "life and career",
+    "testimony",
+    "famous song",
+    "documentary portrait",
+    "french singer"
+  ],
   "languages": [
     {
       "code": "fr",
@@ -99,8 +206,9 @@
   ],
   "originalTitle": "Renaud, à cœur perdu",
   "overview": "",
-  "popularity": 0.7493,
+  "popularity": 0.6789,
   "posterPath": "/uufxUa271K3HeY3pBSy4yqvbtky.jpg",
+  "primaryTrailer": null,
   "rating": 8.1,
   "regionGaps": {
     "AE": {
@@ -126,7 +234,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

@@ -60,6 +60,24 @@
       "id": 204964,
       "name": "Paula Boudreau",
       "profilePath": "/dG8J9RfmenQraa5JZC7d7Dizdpa.jpg"
+    },
+    {
+      "character": "Young Johanna",
+      "id": 2936546,
+      "name": "Brooklyn Marshall",
+      "profilePath": null
+    },
+    {
+      "character": "Elaine’s Mother",
+      "id": 2971005,
+      "name": "Sekyoung Lee",
+      "profilePath": null
+    },
+    {
+      "character": "Gargoyle",
+      "id": 1930822,
+      "name": "Sayla de Goede",
+      "profilePath": "/ncTGaVevrFAh4WCDKMoeSCIcSo5.jpg"
     }
   ],
   "companies": [
@@ -80,7 +98,103 @@
     "imdbId": "tt31474395",
     "wikidataId": "Q140171505"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [
+      "/3vnk1VkxzdG9p9HaQNE9QDXLcv4.jpg",
+      "/jyjZFiNizEezm0LJJx0h5TKN7FD.jpg"
+    ],
+    "budget": 860000,
+    "creators": [],
+    "directors": [
+      "Mark O'Brien"
+    ],
+    "homepage": "https://www.vortexpix.com/the-voices-of-our-mother",
+    "networks": [],
+    "posters": [
+      "/dCz8sklLZHKLVaZqUMAgiGE6OKz.jpg",
+      "/mY48wwPVfAb4YKhwHAvQqtCFzck.jpg",
+      "/fD0wfZifpJQGOTPboSVXQ3XI3DV.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 13549,
+        "posterPath": "/2ipG69lXOjGMX7F7qxJQzUoiUsd.jpg",
+        "title": "Burnt Offerings",
+        "type": "movie"
+      },
+      {
+        "id": 448194,
+        "posterPath": "/3ET9MWmIx2ny2KP5mqY9ceb0WxF.jpg",
+        "title": "Pyewacket",
+        "type": "movie"
+      },
+      {
+        "id": 758724,
+        "posterPath": "/2DFkiExCtXcmpepQiLgkSQhxZu8.jpg",
+        "title": "The Cellar",
+        "type": "movie"
+      },
+      {
+        "id": 797815,
+        "posterPath": "/2p9ATFUEiXT75LmMsSCBicnpX8e.jpg",
+        "title": "Martyrs Lane",
+        "type": "movie"
+      },
+      {
+        "id": 28156,
+        "posterPath": "/ovk7WxoO5Bu970qGCQuF6DgrwZw.jpg",
+        "title": "The Baby",
+        "type": "movie"
+      },
+      {
+        "id": 47553,
+        "posterPath": "/aLhx6RsJOYocRR6kJE1094utwWS.jpg",
+        "title": "Twice-Told Tales",
+        "type": "movie"
+      },
+      {
+        "id": 17898,
+        "posterPath": "/52CvWYuJyWcMTPvsfcmsxaVHi7f.jpg",
+        "title": "Silver Bullet",
+        "type": "movie"
+      },
+      {
+        "id": 29403,
+        "posterPath": "/yWIO2LYQvluWSIWNYqEGmqcmynf.jpg",
+        "title": "The Night Walker",
+        "type": "movie"
+      },
+      {
+        "id": 39890,
+        "posterPath": "/xdM3QYjzzjuMy0cqlDNfet1BQhL.jpg",
+        "title": "The City of the Dead",
+        "type": "movie"
+      },
+      {
+        "id": 39261,
+        "posterPath": "/jP0G5M0MNEPKkcnjaMerO6AxelQ.jpg",
+        "title": "The House That Dripped Blood",
+        "type": "movie"
+      },
+      {
+        "id": 40387,
+        "posterPath": "/uuWf1nMHYkKegwJB0iOzbPuiKkO.jpg",
+        "title": "Night Watch",
+        "type": "movie"
+      },
+      {
+        "id": 329020,
+        "posterPath": "/mGETWBPMDHgpdFVsJf8cYGsPWnz.jpg",
+        "title": "Extraordinary Tales",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Mark O'Brien"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": null,
   "genres": [
     {
@@ -89,16 +203,46 @@
     }
   ],
   "id": 1250512,
-  "keywords": [],
+  "keywords": [
+    "child abuse",
+    "family drama",
+    "ill mother",
+    "patricide",
+    "matriarch",
+    "ancestral"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Sheila McCarthy",
+      "Georgina Reilly",
+      "Mark O&apos;Brien"
+    ],
+    "director": "Mark O&apos;Brien",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Horror"
+    ],
+    "imdbId": "tt31474395",
+    "plot": "When a family matriarch falls seriously ill, relatives gather and discover their shared ancestral ties bind them in unexpected ways.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNWU2YzZjYjgtMWY1MS00OWVkLWFhYWQtYWJlMzFlNWFlYTNhXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "released": "11 Apr 2026",
+    "rtScore": 70,
+    "runtimeMinutes": 93,
+    "writers": [
+      "Mark O&apos;Brien"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "The Voices of Our Mother",
   "overview": "When a family matriarch falls seriously ill, relatives gather and discover their shared ancestral ties bind them in unexpected ways.",
-  "popularity": 1.6198,
+  "popularity": 1.5465,
   "posterPath": "/dCz8sklLZHKLVaZqUMAgiGE6OKz.jpg",
   "primaryTrailer": {
     "key": "yupFYNF5mgw",
@@ -142,7 +286,7 @@
     }
   },
   "runtime": 93,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

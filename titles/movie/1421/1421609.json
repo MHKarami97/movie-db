@@ -60,6 +60,12 @@
       "id": 1982712,
       "name": "Zhang Zixian",
       "profilePath": "/gK4Nn7mGze3VL0lSzfFTTxnzdZ4.jpg"
+    },
+    {
+      "character": "Uncle Liu",
+      "id": 1627288,
+      "name": "Kong Lianshun",
+      "profilePath": "/dAqV16WmglYw1c2DwBERYrkI5Zz.jpg"
     }
   ],
   "companies": [
@@ -99,7 +105,104 @@
   "externalIds": {
     "imdbId": "tt37803799"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/tRg0CIV7HQVKcdd2Jabv4GdhEVF.jpg",
+      "/u9T3biJiduiJlQ0PSnEp9KQOMNv.jpg",
+      "/zg0HghaZClVpB8Ldd6HGJEjaRih.jpg",
+      "/cpUYr4WkYx8YT9n40q2QMQIXN6Q.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Xiao Luxi"
+    ],
+    "networks": [],
+    "posters": [
+      "/jv5NlASaYmGkaIad07g0iu0s75B.jpg",
+      "/lRlJyCP6MN4maJ1WITVqxhB6sfe.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 43535,
+        "posterPath": "/2Jorj80Y4EVEAPDRVVdDXKSVUTw.jpg",
+        "title": "A Simple Twist of Fate",
+        "type": "movie"
+      },
+      {
+        "id": 13490,
+        "posterPath": "/1VzS2bkQHVcIxSeBJifOx65oxHK.jpg",
+        "title": "Welcome Home Roscoe Jenkins",
+        "type": "movie"
+      },
+      {
+        "id": 119738,
+        "posterPath": "/lR1ssqRzslQx9WtTOKnfgqbNB1y.jpg",
+        "title": "Thunderstruck",
+        "type": "movie"
+      },
+      {
+        "id": 13579,
+        "posterPath": "/mrejNUR8giaAYIJkaLztELRrVXe.jpg",
+        "title": "The Longshots",
+        "type": "movie"
+      },
+      {
+        "id": 1153110,
+        "posterPath": "/260GDjmYf2A9W09RRo5FwUueQ3Y.jpg",
+        "title": "Bookworm",
+        "type": "movie"
+      },
+      {
+        "id": 1793,
+        "posterPath": "/wYOmBIJwliiu43CwWqx79f8Zp8Z.jpg",
+        "title": "Max Dugan Returns",
+        "type": "movie"
+      },
+      {
+        "id": 46925,
+        "posterPath": "/etxC3zXOFWPHBxDEhBMqiwMj4CM.jpg",
+        "title": "Six Pack",
+        "type": "movie"
+      },
+      {
+        "id": 1029119,
+        "posterPath": "/hjVIpMS8gOEaLB87kpgEOqdDCrk.jpg",
+        "title": "Minions & More Volume 1",
+        "type": "movie"
+      },
+      {
+        "id": 592834,
+        "posterPath": "/n2C6jRK9PtPIs99RQhKtqGlsnsO.jpg",
+        "title": "My Spy",
+        "type": "movie"
+      },
+      {
+        "id": 347688,
+        "posterPath": "/nTkQZPXZl9yx3tfPS9TSDZBdhHC.jpg",
+        "title": "Scooby-Doo! and KISS: Rock and Roll Mystery",
+        "type": "movie"
+      },
+      {
+        "id": 57517,
+        "posterPath": "/sDNJBqwrfZg02CHjRQOy0sodasG.jpg",
+        "title": "First Dog",
+        "type": "movie"
+      },
+      {
+        "id": 9583,
+        "posterPath": "/hI05FJ8wgPROHQgLtfJ4ZuH3l4b.jpg",
+        "title": "Divine Secrets of the Ya-Ya Sisterhood",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Wu Fuli",
+      "Zhang Yuxin",
+      "Xiao Luxi"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": 70,
   "genres": [
     {
@@ -125,7 +228,7 @@
   ],
   "originalTitle": "我的妈耶",
   "overview": "An 18-year-old discovers his late mother’s diary and begins piecing together the exuberant, complicated life she once led.",
-  "popularity": 0.9072,
+  "popularity": 0.9056,
   "posterPath": "/jv5NlASaYmGkaIad07g0iu0s75B.jpg",
   "primaryTrailer": {
     "key": "cgT2jbsYDYI",
@@ -167,7 +270,7 @@
     }
   },
   "runtime": 121,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-04-03",

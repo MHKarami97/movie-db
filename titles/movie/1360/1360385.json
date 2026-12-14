@@ -60,6 +60,12 @@
       "id": 1326237,
       "name": "Ned Van Zandt",
       "profilePath": "/lJK2Bk79xhP133piZ03p4d6rsD0.jpg"
+    },
+    {
+      "character": "",
+      "id": 4957516,
+      "name": "Eve Jade Halford",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -90,7 +96,99 @@
     "imdbId": "tt33253151",
     "wikidataId": "Q131428403"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/qK5Cwa3FIVe50hCT8wG9ZiTMloO.jpg",
+      "/1V9KnKqr9d9ibGS5B5V9dIoytxr.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Rachel Rose"
+    ],
+    "networks": [],
+    "posters": [
+      "/xFFnbhUIddss60t9LQuouqdMcuU.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 758679,
+        "posterPath": "/6EtPToJlGpjyuIxkIoztnBXYFgJ.jpg",
+        "title": "Mothers' Instinct",
+        "type": "movie"
+      },
+      {
+        "id": 790867,
+        "posterPath": "/kyv8tPXx3mKchYzVmA3VckKoJDi.jpg",
+        "title": "The Eternal Daughter",
+        "type": "movie"
+      },
+      {
+        "id": 554230,
+        "posterPath": "/t1oLNRFixpFOVsyz1HCqCUW3wiW.jpg",
+        "title": "The Lost Daughter",
+        "type": "movie"
+      },
+      {
+        "id": 1037035,
+        "posterPath": "/i4qK3vQS4MD8OKhIkqSe3UK6OuH.jpg",
+        "title": "Janet Planet",
+        "type": "movie"
+      },
+      {
+        "id": 831395,
+        "posterPath": "/zrd6blans3SqghHSxPAl7tqnaOf.jpg",
+        "title": "Tuesday",
+        "type": "movie"
+      },
+      {
+        "id": 68430,
+        "posterPath": "/yZ5va4MN4AMNhkRM0bl7VuvZjpE.jpg",
+        "title": "Paradise",
+        "type": "movie"
+      },
+      {
+        "id": 714195,
+        "posterPath": "/wuBA3LxAwlzo1a90PHredvnPfRg.jpg",
+        "title": "A Mouthful of Air",
+        "type": "movie"
+      },
+      {
+        "id": 394117,
+        "posterPath": "/5QnDxdJg1fi6uMSkSi4x8tHsltm.jpg",
+        "title": "The Florida Project",
+        "type": "movie"
+      },
+      {
+        "id": 1127628,
+        "posterPath": "/iLamE7RrYElb0AuzAjqNuN2Sq8X.jpg",
+        "title": "The Thing with Feathers",
+        "type": "movie"
+      },
+      {
+        "id": 157351,
+        "posterPath": "/z98jqAlVlnXyYnTlC95Na8FQXHF.jpg",
+        "title": "The Truth About Emanuel",
+        "type": "movie"
+      },
+      {
+        "id": 314127,
+        "posterPath": "/6lQSthsrAN4l4MUX6yF0pXcmqXx.jpg",
+        "title": "A Wife's Nightmare",
+        "type": "movie"
+      },
+      {
+        "id": 574151,
+        "posterPath": "/42Y8lRpaNZBMvzz1Rnv7RSQfqNs.jpg",
+        "title": "Love You to Death",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Rachel Rose"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -99,7 +197,27 @@
     }
   ],
   "id": 1360385,
-  "keywords": [],
+  "keywords": [
+    "based on novel or book",
+    "identity",
+    "writer's block",
+    "grief",
+    "teenage girl",
+    "summer",
+    "teenage daughter",
+    "motherhood",
+    "mother daughter relationship",
+    "female writer",
+    "ny",
+    "virginia woolf",
+    "grieving mother",
+    "mothers",
+    "a single day",
+    "labor nurse",
+    "delivery nurse",
+    "summer day",
+    "postpartum"
+  ],
   "languages": [
     {
       "code": "en",
@@ -108,7 +226,7 @@
   ],
   "originalTitle": "The Last Day",
   "overview": "Over a single summer day in New York, the lives of two mothers briefly entwine. Julia, a writer and mother, is unsettled by creative stagnation, unprocessed grief, and the approach of her daughter’s adolescence. An unexpected encounter with Taylor—a labor and delivery nurse in the midst of a postpartum crisis—pushes Julia to reconsider the life she has built, and whether she can rediscover herself within it.",
-  "popularity": 1.0277,
+  "popularity": 0.7113,
   "posterPath": "/xFFnbhUIddss60t9LQuouqdMcuU.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -140,7 +258,7 @@
     }
   },
   "runtime": 99,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

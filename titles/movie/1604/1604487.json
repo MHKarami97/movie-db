@@ -60,6 +60,48 @@
       "id": 5899817,
       "name": "Prabuddh Dyma",
       "profilePath": null
+    },
+    {
+      "character": "Saee (Voice)",
+      "id": 5899819,
+      "name": "Dolly Mithiawala",
+      "profilePath": null
+    },
+    {
+      "character": "Saee",
+      "id": 4595665,
+      "name": "Kiara Sadh",
+      "profilePath": null
+    },
+    {
+      "character": "Amrita",
+      "id": 5899820,
+      "name": "Dipika  Pandey",
+      "profilePath": null
+    },
+    {
+      "character": "Casting Director 1",
+      "id": 5899821,
+      "name": "Tejas Sawant",
+      "profilePath": null
+    },
+    {
+      "character": "Maira",
+      "id": 5899824,
+      "name": "Maira Dharti Mehra",
+      "profilePath": null
+    },
+    {
+      "character": "Casting Assistant",
+      "id": 5899826,
+      "name": "Rahul Mohan Dama",
+      "profilePath": null
+    },
+    {
+      "character": "Pranay Ajgaonkar",
+      "id": 5899829,
+      "name": "Amrut Gaikwad",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -84,7 +126,102 @@
   "externalIds": {
     "instagramId": "@theauditionfilmfestival2025"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/hB1t79Cm2tcKdy1YSNrxvZCd8vS.jpg",
+      "/iVXforkQZIg8pYxncNWLlsJ30dm.jpg",
+      "/6T9t29N9MMjPDb2S7Px4yBl5GlS.jpg",
+      "/gNb5K50RL3y9muqYI9quWHto4rC.jpg"
+    ],
+    "budget": 27807,
+    "creators": [],
+    "directors": [
+      "Manas Shashidharan Jacob"
+    ],
+    "networks": [],
+    "posters": [
+      "/2gfU7rNQopquBFyuAU4Cdt0gbuj.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 641,
+        "posterPath": "/a1BrBoErndBAYEZZEJaotIJ6CE1.jpg",
+        "title": "Requiem for a Dream",
+        "type": "movie"
+      },
+      {
+        "id": 1636891,
+        "posterPath": "/kQbmqipH7YvmILnB0PF8faOEcUp.jpg",
+        "title": "Mexicali",
+        "type": "movie"
+      },
+      {
+        "id": 51216,
+        "posterPath": "/b1Nq1gKCp7JhwkCzmb5x9XGkmLu.jpg",
+        "title": "Ghulam",
+        "type": "movie"
+      },
+      {
+        "id": 266038,
+        "posterPath": "/wY97sQ22x5k9zGwhWPFNuDsD9Sf.jpg",
+        "title": "Titli",
+        "type": "movie"
+      },
+      {
+        "id": 37403,
+        "posterPath": "/d9OfOqRTrW5FX1dhDPwaMNqm6GB.jpg",
+        "title": "Agneepath",
+        "type": "movie"
+      },
+      {
+        "id": 54890,
+        "posterPath": "/hSNbvyrRbfAxz29yJSz7bJ1Ujuu.jpg",
+        "title": "Dhobi Ghat",
+        "type": "movie"
+      },
+      {
+        "id": 436932,
+        "posterPath": "/kvL3CZRILLJ9STxRadGXI0MOeac.jpg",
+        "title": "Jawbone",
+        "type": "movie"
+      },
+      {
+        "id": 550,
+        "posterPath": "/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg",
+        "title": "Fight Club",
+        "type": "movie"
+      },
+      {
+        "id": 475214,
+        "posterPath": "/wndlhQGs0KAwQFhaKTVgPd9lkgM.jpg",
+        "title": "Farming",
+        "type": "movie"
+      },
+      {
+        "id": 31524,
+        "posterPath": "/uO8QoA7LS1Q2nr6iK7PSz7xR1um.jpg",
+        "title": "Sarfarosh",
+        "type": "movie"
+      },
+      {
+        "id": 14705,
+        "posterPath": "/ofEpYDV9M0g8juMAWiPwUqW69W7.jpg",
+        "title": "Omkara",
+        "type": "movie"
+      },
+      {
+        "id": 50627,
+        "posterPath": "/5JpKFEp9niY90Qgz7xhcIGAOifK.jpg",
+        "title": "The King of Marvin Gardens",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Manas Shashidharan Jacob"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -93,7 +230,12 @@
     }
   ],
   "id": 1604487,
-  "keywords": [],
+  "keywords": [
+    "audition",
+    "struggling actor",
+    "mental health",
+    "diwali"
+  ],
   "languages": [
     {
       "code": "en",
@@ -110,8 +252,9 @@
   ],
   "originalTitle": "The Audition",
   "overview": "A struggling actor, Nikhil Dagga , 31 stands at the brink of surrender. Broke and beaten down, he retreats to a claustrophobic Mumbai apartment where intrusive neighbors and mounting debts test his resolve. When his final chance at redemption collapses, one desperate, late-night performance becomes an unexpected act of rebellion.",
-  "popularity": 0.8909,
+  "popularity": 1.4059,
   "posterPath": "/2gfU7rNQopquBFyuAU4Cdt0gbuj.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -137,7 +280,7 @@
   },
   "releaseDates": {},
   "runtime": 91,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,

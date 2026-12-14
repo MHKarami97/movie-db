@@ -60,6 +60,66 @@
       "id": 68368,
       "name": "Leslie Malton",
       "profilePath": "/sC8tgPm1jF73u2eeK2ZiZ9uI3MA.jpg"
+    },
+    {
+      "character": "Gabriella Annunziata",
+      "id": 2460602,
+      "name": "Sára Korbelová",
+      "profilePath": "/5dRPCDcvQ1gr6pY40jcp0U2TZWL.jpg"
+    },
+    {
+      "character": "Red Carpet Host",
+      "id": 1316592,
+      "name": "Steven Gätjen",
+      "profilePath": "/4mCkEUgCeHtfsVnbwyjwPePTWAt.jpg"
+    },
+    {
+      "character": "Notary",
+      "id": 49108,
+      "name": "Hyun Wanner",
+      "profilePath": "/xRAMUPTN4u0VRfZs9mglXes4Nqw.jpg"
+    },
+    {
+      "character": "Receptionist",
+      "id": 4273342,
+      "name": "Krista Tcherneva",
+      "profilePath": "/4Nx9QlgSeLYtfrCFJRC21ep868Q.jpg"
+    },
+    {
+      "character": "Boutique Seller",
+      "id": 5869456,
+      "name": "Pati Valpati",
+      "profilePath": "/9jjT4snp060gLbr6TBWEoQR7pa6.jpg"
+    },
+    {
+      "character": "Reporter #1",
+      "id": 3104024,
+      "name": "Alexander Prince Osei",
+      "profilePath": "/u27pVeDSRlMZ0pn8xwgHmDFzqWe.jpg"
+    },
+    {
+      "character": "Reporter #2",
+      "id": 5771507,
+      "name": "Jonas Brunstein",
+      "profilePath": "/nlR7CziNa82O13Yd7NgJjRRI3bn.jpg"
+    },
+    {
+      "character": "Gym Trainer",
+      "id": 2130205,
+      "name": "Stanislav Callas",
+      "profilePath": "/fiTOWrPrzOloBXiD2O88hfdNxxa.jpg"
+    },
+    {
+      "character": "Woman from Club",
+      "id": 6583060,
+      "name": "Andrea Miková",
+      "profilePath": null
+    },
+    {
+      "character": "Woman in Restaurant",
+      "id": 3524970,
+      "name": "Dominika Hašková",
+      "profilePath": "/XBdhtDbHUlnfoFHC7rqWok3Hwo.jpg"
     }
   ],
   "companies": [
@@ -67,12 +127,30 @@
       "id": 99996,
       "logoPath": "/liznTlaTMPe5rcFO5wSTSJAzyKj.png",
       "name": "Bavaria Fiction"
+    },
+    {
+      "id": 107108,
+      "logoPath": "/5mxc7uNtFOZm2ly0BxixxGPvPlb.png",
+      "name": "Wattpad"
+    },
+    {
+      "id": 317253,
+      "logoPath": null,
+      "name": "WEBTOON Entertainment"
     }
   ],
   "countries": [
     {
       "code": "DE",
       "name": "Germany"
+    },
+    {
+      "code": "CA",
+      "name": "Canada"
+    },
+    {
+      "code": "US",
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-10-28",
@@ -80,7 +158,114 @@
     "imdbId": "tt37180686",
     "wikidataId": "Q141439891"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/hbz4aeVsjnKb2HRoFbbr46Egh8y.jpg",
+      "/4yhMroSvsvdYjZGx6T575aTkyB8.jpg",
+      "/5aM6VbwVSFSzAkndENRj5qPk0fI.jpg",
+      "/7KGt51UrEX6bfke8XNMeJ0DmEDZ.jpg",
+      "/6fpA69MtfyrnoXH5aJHMmW0SOmu.jpg",
+      "/dw5G9bYehBz2DrQeY6zrBM2SYrn.jpg",
+      "/umDu9Kwovtdtg2IKoSVQLCipgMQ.jpg",
+      "/n3VWaNuqpyUfVBilXI5SiC7QEZ8.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Sergej Moya"
+    ],
+    "homepage": "https://www.amazon.com/gp/video/detail/B0HKXGTVDS",
+    "networks": [],
+    "posters": [
+      "/s9syckECnUYhKePQ1A0DC0mFVZ9.jpg",
+      "/skWi0Q50mHqCTGVc32NS4UdNOwe.jpg",
+      "/oFYDW8cgvedzLZuE5sceplckRTV.jpg",
+      "/9RkvLd07rrPllGD8Ya7B616CQkT.jpg",
+      "/lPdcVbtg4kaXyd8mWejzLrRa2qW.jpg",
+      "/zYrO6Ftg9gqKTU5LdzPjg7db0Mz.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 65869,
+        "posterPath": "/sTexeAs91LXC3qp8SbI73pYsqVr.jpg",
+        "title": "Attraction",
+        "type": "movie"
+      },
+      {
+        "id": 168259,
+        "posterPath": "/wurKlC3VKUgcfsn0K51MJYEleS2.jpg",
+        "title": "Furious 7",
+        "type": "movie"
+      },
+      {
+        "id": 375846,
+        "posterPath": "/hlJSkTnCZsotjOJjAA5jrdckH0o.jpg",
+        "title": "Bad Sister",
+        "type": "movie"
+      },
+      {
+        "id": 594694,
+        "posterPath": "/8Zeeuo6MANQanNiiKEk91OQpuzn.jpg",
+        "title": "Paris, Wine & Romance",
+        "type": "movie"
+      },
+      {
+        "id": 1300116,
+        "posterPath": "/mduZ3YRKele4rHhrse7b7B3d44b.jpg",
+        "title": "Fall for Me",
+        "type": "movie"
+      },
+      {
+        "id": 25284,
+        "posterPath": "/kK8IiJDkz2Tv6DwaK60vJVHKH85.jpg",
+        "title": "The Last Seduction",
+        "type": "movie"
+      },
+      {
+        "id": 205588,
+        "posterPath": "/sYKzETDzreQKKazVj11J4Oy5Wgt.jpg",
+        "title": "Our Kind of Traitor",
+        "type": "movie"
+      },
+      {
+        "id": 1991,
+        "posterPath": "/vtu6H4NWnQVqEp3aanUq3hNeeot.jpg",
+        "title": "Death Proof",
+        "type": "movie"
+      },
+      {
+        "id": 9615,
+        "posterPath": "/46xqGOwHbh2TH2avWSw3SMXph4E.jpg",
+        "title": "The Fast and the Furious: Tokyo Drift",
+        "type": "movie"
+      },
+      {
+        "id": 11092,
+        "posterPath": "/jSPWptOsqU1nxXQe6muSPB0kD3c.jpg",
+        "title": "Presumed Innocent",
+        "type": "movie"
+      },
+      {
+        "id": 294793,
+        "posterPath": "/g4tMniKxol1TBJrHlAtiDjjlx4Q.jpg",
+        "title": "All the Old Knives",
+        "type": "movie"
+      },
+      {
+        "id": 73454,
+        "posterPath": "/nvU6uTwSpMpitM6mnuYXb1LgxxX.jpg",
+        "title": "X",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Chris Silber",
+      "Malina Nwabuonwor",
+      "Tamara Lush"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -93,7 +278,19 @@
     }
   ],
   "id": 1596275,
-  "keywords": [],
+  "keywords": [
+    "based on novel or book",
+    "racing",
+    "debt",
+    "formula one (f1)",
+    "ulterior motive dating",
+    "frankfurt, germany",
+    "mourning and healing",
+    "contract lovers",
+    "fake relationship",
+    "female mechanic",
+    "amalfi coast"
+  ],
   "languages": [
     {
       "code": "de",
@@ -123,10 +320,19 @@
   },
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "Drive – The Pretenders",
-  "overview": "A young race car mechanic fakes an engagement with racing's most scandalous star - officially for his reputation, secretly for her own shot behind the wheel. But soon the lie threatens to destroy everything - including what's already become so much more than just a deal.",
-  "popularity": 16.4883,
+  "overview": "A young mechanic fakes an engagement with racing's most scandalous star — officially for his reputation, secretly for her own shot behind the wheel. But soon the lie threatens to destroy everything — including what's already become so much more than just a deal.",
+  "popularity": 13.4675,
   "posterPath": "/s9syckECnUYhKePQ1A0DC0mFVZ9.jpg",
-  "rating": 7.9,
+  "primaryTrailer": {
+    "key": "-sV69CJwUwU",
+    "language": "en",
+    "name": "Official Trailer [Subtitled]",
+    "official": true,
+    "publishedAt": "2026-10-19",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 7.5,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -155,22 +361,27 @@
     }
   },
   "runtime": 103,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "Drive - The Pretenders",
-  "translations": {},
+  "translations": {
+    "faTitle": "رانندگی - مدعیان"
+  },
   "type": "movie",
   "videos": [
     {
       "key": "-sV69CJwUwU",
+      "language": "en",
       "name": "Official Trailer [Subtitled]",
       "official": true,
+      "publishedAt": "2026-10-19",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 51,
+  "voteCount": 206,
   "watchProviders": {
     "AE": {
       "ads": [],

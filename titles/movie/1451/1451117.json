@@ -60,6 +60,36 @@
       "id": 5391324,
       "name": "Syllvester Gabrielsson Juhasz",
       "profilePath": null
+    },
+    {
+      "character": "Thorbjørn",
+      "id": 5692330,
+      "name": "Max Vorreiter Jensen",
+      "profilePath": null
+    },
+    {
+      "character": "Oscar",
+      "id": 4052684,
+      "name": "Villads Gawron Christrup",
+      "profilePath": "/uo71KJUUKPFN0BPAzHEisJjb5Pz.jpg"
+    },
+    {
+      "character": "Leah's mother",
+      "id": 1441076,
+      "name": "Julie Sven Thalund",
+      "profilePath": null
+    },
+    {
+      "character": "Karoline",
+      "id": 5692331,
+      "name": "Zere Celik",
+      "profilePath": null
+    },
+    {
+      "character": "Yasmin",
+      "id": 5692333,
+      "name": "Lara Kandemir",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -80,7 +110,102 @@
     "imdbId": "tt37980762",
     "wikidataId": "Q139514481"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/inXlEuRLZXYqHiyZ0UOcNEQZipE.jpg",
+      "/bMTAv7s0Uethl8Yze62RWYHKncO.jpg",
+      "/q5HClhVrMkCYpnIniQjDthKMQv2.jpg",
+      "/lYhKxXyYT5xbqlcrHzu7Fh2G5NV.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Emilie Thalund"
+    ],
+    "networks": [],
+    "posters": [
+      "/fo4lioZVIUV60JRX7CYAA1skmnO.jpg",
+      "/rsKMM9j9Nc1laSKWDS32EuBTFtQ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 591629,
+        "posterPath": "/uGLbtsn1yzRMe8rTVN8jGo4naYf.jpg",
+        "title": "Lady Driver",
+        "type": "movie"
+      },
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 113294,
+        "posterPath": "/wrsIUs4esWv3oncNpRI4ERon4bF.jpg",
+        "title": "Fast Girls",
+        "type": "movie"
+      },
+      {
+        "id": 283698,
+        "posterPath": "/pSLlzA8bJWaLjrm7F7IAhJiHNVi.jpg",
+        "title": "Hungry Hearts",
+        "type": "movie"
+      },
+      {
+        "id": 565348,
+        "posterPath": "/y2nzyAsOufAhqEEhsr0ArTCQBPz.jpg",
+        "title": "Adopt a Highway",
+        "type": "movie"
+      },
+      {
+        "id": 33570,
+        "posterPath": "/nyOdft1lgrcCQANnfYMMCwZ7RIB.jpg",
+        "title": "Ice Castles",
+        "type": "movie"
+      },
+      {
+        "id": 13074,
+        "posterPath": "/rJKTZf2QIhUwvqsfkher1JlLCdZ.jpg",
+        "title": "Resurrecting the Champ",
+        "type": "movie"
+      },
+      {
+        "id": 430446,
+        "posterPath": "/oucoXiLsc07YryywgjddmU3YoDV.jpg",
+        "title": "Come Sunday",
+        "type": "movie"
+      },
+      {
+        "id": 544415,
+        "posterPath": "/416Pzzz2xzkSEOdiGMz1EOrKcBm.jpg",
+        "title": "Tigertail",
+        "type": "movie"
+      },
+      {
+        "id": 829503,
+        "posterPath": "/xP1GXV1gms9b5BpHZP7S8qs8FO.jpg",
+        "title": "Gigi & Nate",
+        "type": "movie"
+      },
+      {
+        "id": 22477,
+        "posterPath": "/gTsFkvUt9wrGOZh6JNDSFd2LIBT.jpg",
+        "title": "September",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Marianne Lentz"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -98,7 +223,7 @@
   ],
   "originalTitle": "Vægtløs",
   "overview": "Fifteen-year-old Lea is spending her summer at a health camp tucked between the forest and the sea. Her new roommate, Sasha, is everything Lea wishes she could be: bold, magnetic, and unafraid to take up space in the world. While Sasha flirts with the local boys, Lea’s gaze is fixed on Rune, the camp’s charming instructor. When Rune reciprocates her attention, something awakens within Lea; an unfamiliar yet thrilling desire.",
-  "popularity": 1.253,
+  "popularity": 0.8731,
   "posterPath": "/fo4lioZVIUV60JRX7CYAA1skmnO.jpg",
   "primaryTrailer": null,
   "rating": 6.2,
@@ -130,7 +255,7 @@
     }
   },
   "runtime": 93,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

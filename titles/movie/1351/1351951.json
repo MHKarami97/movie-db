@@ -41,7 +41,7 @@
       "character": "Self",
       "id": 1776,
       "name": "Francis Ford Coppola",
-      "profilePath": "/IwGgkmW6IoJ9vuNF0T9CU3FYUX.jpg"
+      "profilePath": "/aKu99RyqE6Hoxu3d65YPqqG1fvW.jpg"
     },
     {
       "character": "Self",
@@ -60,6 +60,36 @@
       "id": 1385904,
       "name": "Autumn Durald Arkapaw",
       "profilePath": "/2cMQdPzaiqDsYpkSW3C6HuP6WuD.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 25598,
+      "name": "Paul Greengrass",
+      "profilePath": "/35y15k2QAgLUwXQ9R60DPeftCbB.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 55493,
+      "name": "Brady Corbet",
+      "profilePath": "/o5RVawgYeKSzMt8o0VLg38ulHZX.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 137427,
+      "name": "Denis Villeneuve",
+      "profilePath": "/433lXlkdMGXzrpwnKM4Ul1sln15.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 2518227,
+      "name": "Celine Song",
+      "profilePath": "/y3LRIOp63f96fCSf2eTANgY8bQU.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 1884,
+      "name": "Steven Soderbergh",
+      "profilePath": "/y8JlSDcQzd7gAaKyxFpExupMwDz.jpg"
     }
   ],
   "companies": [
@@ -98,7 +128,100 @@
   "externalIds": {
     "imdbId": "tt35675151"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/hczMhhGODkEel0RT2qolXZiuvCO.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Barnaby Thompson"
+    ],
+    "networks": [],
+    "posters": [
+      "/7TPQU077reWUWm8db8wUGnjLl6H.jpg",
+      "/6I1xlVvS2ejBCnJ4SNpgtFhrAKb.jpg",
+      "/LUS5zxixGgsmwrDQayEEwFJsBt.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 130824,
+        "posterPath": "/tDaxB5juEGwXD7oZwh8IXsnisar.jpg",
+        "title": "As I Was Moving Ahead Occasionally I Saw Brief Glimpses of Beauty",
+        "type": "movie"
+      },
+      {
+        "id": 1400780,
+        "posterPath": "/5AFbcDGT78cLZTyHTSDBohczjuO.jpg",
+        "title": "Come See Me in the Good Light",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 77171,
+        "posterPath": "/86RnCFzHPTLw7vqCDlnWgsdzesJ.jpg",
+        "title": "More Brains! A Return to the Living Dead",
+        "type": "movie"
+      },
+      {
+        "id": 961722,
+        "posterPath": "/cVdkjqmIipF2DCvDwt16BRv7e9o.jpg",
+        "title": "Sidney",
+        "type": "movie"
+      },
+      {
+        "id": 588199,
+        "posterPath": "/l30ZaYiaDjNwyLYLqv3rl5XgCXn.jpg",
+        "title": "In Search of the Last Action Heroes",
+        "type": "movie"
+      },
+      {
+        "id": 1723460,
+        "posterPath": "/9CmyFXKqQRVbGGxyJE6kp7fhrHa.jpg",
+        "title": "A Toxic Love Story",
+        "type": "movie"
+      },
+      {
+        "id": 53367,
+        "posterPath": "/71HnWfOoUwHAlBzPHG5HYxPSmsE.jpg",
+        "title": "Charlie: The Life and Art of Charles Chaplin",
+        "type": "movie"
+      },
+      {
+        "id": 72680,
+        "posterPath": "/gffJgLXQJUGAhIodvzormubuLHU.jpg",
+        "title": "The Curse of the Dragon",
+        "type": "movie"
+      },
+      {
+        "id": 1246596,
+        "posterPath": "/3clopfmZ8x6s1reWC6fxgXkysZz.jpg",
+        "title": "The Walking Dead: The Return",
+        "type": "movie"
+      },
+      {
+        "id": 29047,
+        "posterPath": "/wQd4tf308KGwbUZeoDLPxgYqhiv.jpg",
+        "title": "The Kid Stays in the Picture",
+        "type": "movie"
+      },
+      {
+        "id": 94623,
+        "posterPath": "/kv3tPDvWyGTQ2Nb66LTXwK18iXR.jpg",
+        "title": "Directed by John Ford",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Barnaby Thompson"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -107,16 +230,48 @@
     }
   ],
   "id": 1351951,
-  "keywords": [],
+  "keywords": [
+    "filmmaking",
+    "historical documentary"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Wes Anderson",
+      "Autumn Durald Arkapaw",
+      "Cate Blanchett"
+    ],
+    "awards": "1 nomination total",
+    "country": "United Kingdom, United States",
+    "director": "Barnaby Thompson",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Documentary"
+    ],
+    "imdbId": "tt35675151",
+    "imdbRating": 6.8,
+    "imdbVotes": 8,
+    "language": "English",
+    "plot": "The life of British filmmaker David Lean, from his strict upbringing to becoming a master of epic cinema. Features rare archival footage and insights from contemporary directors.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZWYxZWRkNWQtN2JmZC00Njc2LTljMWQtYWIyN2ZlZTZjY2EzXkEyXkFqcGc@._V1_QL75_UY562_CR162,0,380,562_.jpg",
+    "released": "17 May 2026",
+    "rtScore": 100,
+    "runtimeMinutes": 104,
+    "writers": [
+      "Peregrine Kitchener-Fellowes",
+      "Barnaby Thompson"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Maverick: The Epic Adventures of David Lean",
   "overview": "Profiles the double Oscar winner, who helmed some of the most well-respected movies of all time, via never-before-seen archive and contributions from leading film directors. Haunted by the shadow of his dismissive father and his puritan upbringing, Lean was married six times, and he created layered and complex narratives in his work while struggling to find connection and meaning in his personal life.",
-  "popularity": 1.0997,
+  "popularity": 2.2857,
   "posterPath": "/7TPQU077reWUWm8db8wUGnjLl6H.jpg",
   "primaryTrailer": null,
   "rating": 8,
@@ -151,7 +306,7 @@
     }
   },
   "runtime": 104,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-12-04",

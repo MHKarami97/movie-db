@@ -60,6 +60,18 @@
       "id": 3284510,
       "name": "Marie Schoenbock",
       "profilePath": "/xHbUo58p6OAb4pYPgPdWtlNkUWB.jpg"
+    },
+    {
+      "character": "Père Bernier",
+      "id": 5351567,
+      "name": "Laurent Arnold",
+      "profilePath": null
+    },
+    {
+      "character": "Kamel Toubal",
+      "id": 1511290,
+      "name": "Fayssal Benhamed",
+      "profilePath": "/1ClJFNg2fosWrJFsyjcAZyJuoFY.jpg"
     }
   ],
   "companies": [
@@ -84,7 +96,99 @@
   "externalIds": {
     "imdbId": "tt39374468"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/rVlMbnSuuiOzlFdyuuOrdLs10C7.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Méliane Marcaggi"
+    ],
+    "networks": [],
+    "posters": [
+      "/sUm0lOnGrFQJmfqjh5A0BGaI27o.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 333658,
+        "posterPath": "/xj2wTGex2P9sEbMILBG9iOebc4A.jpg",
+        "title": "Seeds of Yesterday",
+        "type": "movie"
+      },
+      {
+        "id": 1027497,
+        "posterPath": "/ra2UvHNvZ1oaneSa96I48G4sQ9N.jpg",
+        "title": "Hello",
+        "type": "movie"
+      },
+      {
+        "id": 783508,
+        "posterPath": "/6H2nRC9GaFQNpMSzY54tGnGorNr.jpg",
+        "title": "Crossword Mysteries: Terminal Descent",
+        "type": "movie"
+      },
+      {
+        "id": 90098,
+        "posterPath": "/3cDsOsGomlrFFG1VUT3def7koMm.jpg",
+        "title": "Scum",
+        "type": "movie"
+      },
+      {
+        "id": 98431,
+        "posterPath": "/xEHelrqC5AFnHSjPFR8XoIF0b7z.jpg",
+        "title": "Witness Protection",
+        "type": "movie"
+      },
+      {
+        "id": 28486,
+        "posterPath": "/fVC7KS1LSKJ18yGqk8a6CfGOCuY.jpg",
+        "title": "The Hound of the Baskervilles",
+        "type": "movie"
+      },
+      {
+        "id": 661329,
+        "posterPath": "/p6XxEalyrxAaXEWrBP7ZUxq9sbS.jpg",
+        "title": "Riddled with Deceit: A Martha's Vineyard Mystery",
+        "type": "movie"
+      },
+      {
+        "id": 784410,
+        "posterPath": "/7AC6r7wgq8gToysiVSZYlRnB4Rs.jpg",
+        "title": "Crossword Mysteries: Riddle Me Dead",
+        "type": "movie"
+      },
+      {
+        "id": 1079346,
+        "posterPath": "/toEJOPYvM7Na0XwM8exg8aHq553.jpg",
+        "title": "5lbs of Pressure",
+        "type": "movie"
+      },
+      {
+        "id": 540880,
+        "posterPath": "/dqxaCN9NFe0epEjZY4QIpxhU9yQ.jpg",
+        "title": "A Sister's Secret",
+        "type": "movie"
+      },
+      {
+        "id": 392625,
+        "posterPath": "/5cKtGbgxh47bROQx7raEGG8ZwfD.jpg",
+        "title": "Flower Shop Mystery: Snipped in the Bud",
+        "type": "movie"
+      },
+      {
+        "id": 58105,
+        "posterPath": "/n9dqpOjKNt7V3wlGaFiJuYPsfF7.jpg",
+        "title": "Amanda Knox: Murder on Trial in Italy",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jérôme Reybaud",
+      "Sébastien Paris"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -110,8 +214,9 @@
   ],
   "originalTitle": "Les Murmures de la forêt",
   "overview": "",
-  "popularity": 0.7986,
+  "popularity": 0.8879,
   "posterPath": "/zMup1MrHkyq0mDsgHcK0AFQMUsc.jpg",
+  "primaryTrailer": null,
   "rating": 4.3,
   "regionGaps": {
     "AE": {
@@ -137,7 +242,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

@@ -18,7 +18,108 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/nnbFvDIutuEcQm3baj5BlrV4j2P.jpg",
+      "/yg7aJ31dJkoAQQ1L9Za9EymIEWI.jpg"
+    ],
+    "budget": 5000,
+    "creators": [],
+    "directors": [
+      "Alonzo Rodriguez"
+    ],
+    "networks": [],
+    "posters": [
+      "/nicV7r3hvlP39avWYxPXX64NFc0.jpg",
+      "/ipSMy7DaBaHR2CRz5N268ZZbaaE.jpg",
+      "/jZxSfidLk2Y11RDfcxOIbYbsj3O.jpg",
+      "/niGO9gro9eOoPBY7CY8D75G1hwv.jpg",
+      "/oR8xwU5l09UAlhm1Wqhef8Y50kX.jpg",
+      "/lrtVnKu73I2ViVzCYKAW9Hseofv.jpg",
+      "/6w3bKkQndfTgZtrl91LEVWL4Tfl.jpg",
+      "/bk8KxpCHdgK7vW9d17FWHr684WE.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 19052,
+        "posterPath": "/sHbII8OHz2uoyOpPAVYe0LIJcdN.jpg",
+        "title": "Light It Up",
+        "type": "movie"
+      },
+      {
+        "id": 1145725,
+        "posterPath": "/pYrmTaOnMgvS59OKSxkCSrhISoL.jpg",
+        "title": "Tyler Perry's Duplicity",
+        "type": "movie"
+      },
+      {
+        "id": 423087,
+        "posterPath": "/wgHFllRwPp5CUVbWNmQGX6lRBWt.jpg",
+        "title": "6 Below: Miracle on the Mountain",
+        "type": "movie"
+      },
+      {
+        "id": 1027497,
+        "posterPath": "/ra2UvHNvZ1oaneSa96I48G4sQ9N.jpg",
+        "title": "Hello",
+        "type": "movie"
+      },
+      {
+        "id": 339849,
+        "posterPath": "/w5WJMJ6DWPFK0Gx0Ongh0FZBAlK.jpg",
+        "title": "Not Without Hope",
+        "type": "movie"
+      },
+      {
+        "id": 67530,
+        "posterPath": "/27iADagjEjBvO3Lg10QGmzVSpLf.jpg",
+        "title": "The Lords of Discipline",
+        "type": "movie"
+      },
+      {
+        "id": 32075,
+        "posterPath": "/6Wx9oZ7WUoootNLv70EDq6nyDqW.jpg",
+        "title": "A Dry White Season",
+        "type": "movie"
+      },
+      {
+        "id": 22423,
+        "posterPath": "/fUpxydE70PNWr7Tu5WpefNnTv2i.jpg",
+        "title": "Guilty by Suspicion",
+        "type": "movie"
+      },
+      {
+        "id": 846956,
+        "posterPath": "/gMtIlf5hq9RwiUtq8dFdrX8aRGK.jpg",
+        "title": "Rogue Agent",
+        "type": "movie"
+      },
+      {
+        "id": 1387382,
+        "posterPath": "/cbryTyaWdqrKpQCw6K7zm2jrB5v.jpg",
+        "title": "Hunting Season",
+        "type": "movie"
+      },
+      {
+        "id": 1305717,
+        "posterPath": "/cgZjpqRQt9sk6XMCwZ3B1NPAaoy.jpg",
+        "title": "Hunting Grounds",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Alonzo Rodriguez",
+      "Angelina Holland"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -40,8 +141,9 @@
   ],
   "originalTitle": "Forever Won't Wait",
   "overview": "A young drifter suffering from an identity crisis finds himself reunited with his estranged childhood friend, leading them on a journey that challenges everything they know about themselves.",
-  "popularity": 0.1762,
+  "popularity": 0.1324,
   "posterPath": "/nicV7r3hvlP39avWYxPXX64NFc0.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -67,7 +169,7 @@
   },
   "releaseDates": {},
   "runtime": 100,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "You can't run from your past forever.",
   "theatricalDate": null,

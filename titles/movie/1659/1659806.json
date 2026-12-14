@@ -60,6 +60,18 @@
       "id": 4603826,
       "name": "Micah Leonard",
       "profilePath": null
+    },
+    {
+      "character": "David",
+      "id": 6103691,
+      "name": "Ian Webb",
+      "profilePath": null
+    },
+    {
+      "character": "The Rabisu",
+      "id": 6103690,
+      "name": "Ben Henderson",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -85,7 +97,106 @@
     "imdbId": "tt34382183",
     "instagramId": "rabisufilm"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/jdTaZVePiKpfSsDX0ZASkgDM7Um.jpg",
+      "/4gCf5Z0PEH5dkBtVySYnU2uVN77.jpg",
+      "/7nkC9ClBnX3CiXxpQ1Wez0XHI5G.jpg",
+      "/oUd6eFxwTYtIOeu9nDSeWwYPMB5.jpg",
+      "/6qpE2Dno69MWxBWeKfhDXur27Uf.jpg"
+    ],
+    "budget": 1000000,
+    "creators": [],
+    "directors": [
+      "Chris Copier"
+    ],
+    "networks": [],
+    "posters": [
+      "/oxhLnTOva0MqwHpS9QG9kkTh4DB.jpg",
+      "/AbpVdK8VcHcWUZ8Ct1huvo3DhJ4.jpg",
+      "/humREhRcM1ahsuoW7WPyNFhZn5i.jpg",
+      "/lGqGgg3v9rM9ZjLtfMqNFE93apE.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 753453,
+        "posterPath": "/9fSogEkqDfJQTuGHsTFloQz3Tw8.jpg",
+        "title": "V/H/S/94",
+        "type": "movie"
+      },
+      {
+        "id": 23827,
+        "posterPath": "/tmclkEpjeo4Zu564gf3KrwIOuKw.jpg",
+        "title": "Paranormal Activity",
+        "type": "movie"
+      },
+      {
+        "id": 50698,
+        "posterPath": "/nctQM0luxJV4MaZyupzmP4epFIF.jpg",
+        "title": "Grave Encounters",
+        "type": "movie"
+      },
+      {
+        "id": 1022128,
+        "posterPath": "/wSfQ0JEjoeVeVCQR3bmMLl6xBHK.jpg",
+        "title": "Don't Look at the Demon",
+        "type": "movie"
+      },
+      {
+        "id": 272692,
+        "posterPath": "/r1LrvbUsQHn8ByJIOoeI76F6jR0.jpg",
+        "title": "The Possession of Michael King",
+        "type": "movie"
+      },
+      {
+        "id": 1083381,
+        "posterPath": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
+        "title": "Backrooms",
+        "type": "movie"
+      },
+      {
+        "id": 1510745,
+        "posterPath": "/xFpBNcG3Dlr8mYF5Kz9Tizs3Pxn.jpg",
+        "title": "Bodycam",
+        "type": "movie"
+      },
+      {
+        "id": 49396,
+        "posterPath": "/daLoku3ViXkUKOJB9X39v72KlDq.jpg",
+        "title": "The Haunted",
+        "type": "movie"
+      },
+      {
+        "id": 1480387,
+        "posterPath": "/2PFgFMnrdCPXWiZl1PUvky7Mo9D.jpg",
+        "title": "undertone",
+        "type": "movie"
+      },
+      {
+        "id": 18781,
+        "posterPath": "/dTfL0YbTa7S59vZYmWbk6UofHkI.jpg",
+        "title": "The Haunting in Connecticut",
+        "type": "movie"
+      },
+      {
+        "id": 443319,
+        "posterPath": "/q0BbjmTPSqF1QnZxHNc1GQ4JIHc.jpg",
+        "title": "Phoenix Forgotten",
+        "type": "movie"
+      },
+      {
+        "id": 814889,
+        "posterPath": "/3EpZ2ksjijmdr8BhISP03PYzNFW.jpg",
+        "title": "Never Let Go",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Chris Copier"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -94,7 +205,11 @@
     }
   ],
   "id": 1659806,
-  "keywords": [],
+  "keywords": [
+    "paranormal investigation",
+    "found footage",
+    "abandoned warehouse"
+  ],
   "languages": [
     {
       "code": "en",
@@ -103,9 +218,18 @@
   ],
   "originalTitle": "Rabisu: Curse of the Demon",
   "overview": "A group of paranormal hunters chase a lead for an urn holding an ancient spirit. In an abandoned warehouse, the group quickly realizes that what was supposed to be just another one of their videos, could end up having deadly consequences.",
-  "popularity": 0.8596,
+  "popularity": 0.9406,
   "posterPath": "/oxhLnTOva0MqwHpS9QG9kkTh4DB.jpg",
-  "rating": 3.4,
+  "primaryTrailer": {
+    "key": "RijPPPFD8TU",
+    "language": "en",
+    "name": "RABISU: Curse of the Demon OFFICIAL TRAILER",
+    "official": false,
+    "publishedAt": "2025-11-19",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 3.8,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -134,7 +258,7 @@
     }
   },
   "runtime": 80,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "People die. The camera doesn’t cut.",
   "theatricalDate": "2026-01-14",
@@ -144,12 +268,15 @@
   "videos": [
     {
       "key": "RijPPPFD8TU",
+      "language": "en",
       "name": "RABISU: Curse of the Demon OFFICIAL TRAILER",
       "official": false,
+      "publishedAt": "2025-11-19",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 6,
+  "voteCount": 7,
   "watchProviders": {
     "GB": {
       "ads": [

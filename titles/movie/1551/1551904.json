@@ -60,6 +60,18 @@
       "id": 2619811,
       "name": "Jim Ewing",
       "profilePath": null
+    },
+    {
+      "character": "Martin",
+      "id": 5709700,
+      "name": "Phillip Hunting",
+      "profilePath": null
+    },
+    {
+      "character": "The Skipper",
+      "id": 5709701,
+      "name": "Barry Pender",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -79,7 +91,98 @@
   "externalIds": {
     "imdbId": "tt30413842"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/x8uMYJvLoTi3AepmcYhr6on6EbW.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Sam Voutas"
+    ],
+    "networks": [],
+    "posters": [
+      "/537htJ3ON6EU8pr3t0uaAWln37u.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 44801,
+        "posterPath": "/48RNciPt5K9myWDPcfNhLWUYLgf.jpg",
+        "title": "Real Men",
+        "type": "movie"
+      },
+      {
+        "id": 696806,
+        "posterPath": "/wFjboE0aFZNbVOF05fzrka9Fqyx.jpg",
+        "title": "The Adam Project",
+        "type": "movie"
+      },
+      {
+        "id": 1410,
+        "posterPath": "/aiqLBiH0IWrog2Q78dZTT8Ad9Sp.jpg",
+        "title": "Dark Star",
+        "type": "movie"
+      },
+      {
+        "id": 32568,
+        "posterPath": "/laTLoNZB7Ar3ZDoQmspBDVa5mbC.jpg",
+        "title": "The Man in the White Suit",
+        "type": "movie"
+      },
+      {
+        "id": 12921,
+        "posterPath": "/rScplcvRHX7o7XK88SFb5mddo8y.jpg",
+        "title": "Strange Brew",
+        "type": "movie"
+      },
+      {
+        "id": 84329,
+        "posterPath": "/602vUwe1GPmaRvcrT3OQWqH1Nm1.jpg",
+        "title": "Robot & Frank",
+        "type": "movie"
+      },
+      {
+        "id": 393877,
+        "posterPath": "/nYEEmFFlT5jVbe8xfCP6WVwhKN2.jpg",
+        "title": "A.R.C.H.I.E.",
+        "type": "movie"
+      },
+      {
+        "id": 596053,
+        "posterPath": "/gPF67nMClP8ZUIvHhaOZe5F0V9K.jpg",
+        "title": "Max Winslow and The House of Secrets",
+        "type": "movie"
+      },
+      {
+        "id": 27590,
+        "posterPath": "/8qHvL1w0NYemVeppB1UKlAd1pS0.jpg",
+        "title": "Gotcha!",
+        "type": "movie"
+      },
+      {
+        "id": 487083,
+        "posterPath": "/7V1N8vMPNDw6be3MDiA4DC0s4Bv.jpg",
+        "title": "Paradise Hills",
+        "type": "movie"
+      },
+      {
+        "id": 17803,
+        "posterPath": "/xK3d7mT6D7v2y8jp5Kv7c9FXzen.jpg",
+        "title": "12:01",
+        "type": "movie"
+      },
+      {
+        "id": 487509,
+        "posterPath": "/ayJCf4MI00lO55hOXVaKGVotEDX.jpg",
+        "title": "F.R.E.D.I.",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Sam Voutas"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -105,8 +208,17 @@
   ],
   "originalTitle": "Yesterday Island",
   "overview": "When failed novelist Amos agrees to mind his friend's research station on a remote island for just one day, he expects solitude and a chance to break his writer's block. But when his friend fails to return, Amos discovers he has been deliberately trapped in a bizarre time loop. In a desperate attempt to escape \"yesterday\", Amos coaxes his ex-wife onto the island, but instead strands them both there. To ensure their own freedom, the two must scheme to invite their most dislikeable friends to the island, with unforeseen and messy consequences. A quirky dark comedy about second chances, petty revenge, and the ultimate importance of forgiveness.",
-  "popularity": 1.2289,
+  "popularity": 0.8856,
   "posterPath": "/537htJ3ON6EU8pr3t0uaAWln37u.jpg",
+  "primaryTrailer": {
+    "key": "hCatFSIqE9E",
+    "language": "en",
+    "name": "Yesterday Island | Official Trailer",
+    "official": true,
+    "publishedAt": "2026-07-13",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -136,7 +248,7 @@
     }
   },
   "runtime": 91,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Meet. Swap. Repeat.",
   "theatricalDate": null,
@@ -146,8 +258,11 @@
   "videos": [
     {
       "key": "hCatFSIqE9E",
+      "language": "en",
       "name": "Yesterday Island | Official Trailer",
       "official": true,
+      "publishedAt": "2026-07-13",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

@@ -65,14 +65,106 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2025-12-03",
   "externalIds": {
     "imdbId": "tt39099229"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/y0cXfdAAiYPP71oaZ4CGORvYDBn.jpg"
+    ],
+    "certification": "PG",
+    "creators": [],
+    "directors": [
+      "Michael Steed"
+    ],
+    "homepage": "https://www.netflix.com/title/81948025",
+    "networks": [],
+    "posters": [
+      "/jHEgYm0zSlqAduZy86Bf9Qg7v7.jpg",
+      "/lL2rATQzSdxBG76TJ11h04vnAtY.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1461714,
+        "posterPath": "/6KpfMouMavYr1UwTz6612YhYjbs.jpg",
+        "title": "My Mom Jayne",
+        "type": "movie"
+      },
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 936643,
+        "posterPath": "/pQOLNPHe4rwXl3RpKNa0VWjYNLR.jpg",
+        "title": "Marvel Studios Assembled: The Making of Hawkeye",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 961722,
+        "posterPath": "/cVdkjqmIipF2DCvDwt16BRv7e9o.jpg",
+        "title": "Sidney",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 1492608,
+        "posterPath": "/mNEJdx9WSXeyMmkuQfTeY4zouNx.jpg",
+        "title": "John Candy: I Like Me",
+        "type": "movie"
+      },
+      {
+        "id": 787923,
+        "posterPath": "/p71YgDQk5sFHTqF3FBygLPmZEX5.jpg",
+        "title": "Marvel's Behind the Mask",
+        "type": "movie"
+      },
+      {
+        "id": 668800,
+        "posterPath": "/sHVeVCNhlY2asvoGsSMP5HOLbCI.jpg",
+        "title": "David Byrne's American Utopia",
+        "type": "movie"
+      },
+      {
+        "id": 1214667,
+        "posterPath": "/78yTLvtsMntVN1cLfzBuZj870pe.jpg",
+        "title": "Making Squid Game: The Challenge",
+        "type": "movie"
+      },
+      {
+        "id": 14201,
+        "posterPath": "/rdzIiZmJ4lCSO48cNt3rViWk3CH.jpg",
+        "title": "The U.S. vs. John Lennon",
+        "type": "movie"
+      },
+      {
+        "id": 1015606,
+        "posterPath": "/vQGgvXjoMZf8x1m3BHsMxVXPyck.jpg",
+        "title": "Obi-Wan Kenobi: A Jedi's Return",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -90,9 +182,18 @@
   ],
   "originalTitle": "With Love, Meghan: Holiday Celebration",
   "overview": "'Tis the season! Meghan shares her favorite holiday traditions, seasonal crafts and family recipes with friends old and new in this festive special.",
-  "popularity": 1.0178,
+  "popularity": 0.9978,
   "posterPath": "/jHEgYm0zSlqAduZy86Bf9Qg7v7.jpg",
-  "rating": 3.3,
+  "primaryTrailer": {
+    "key": "Of7e-7cGl9k",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2025-11-19",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 3.1,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -121,7 +222,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Embracing traditions and making new ones.",
   "theatricalDate": null,
@@ -131,12 +232,15 @@
   "videos": [
     {
       "key": "Of7e-7cGl9k",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2025-11-19",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 12,
+  "voteCount": 13,
   "watchProviders": {
     "AE": {
       "ads": [],

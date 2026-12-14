@@ -60,6 +60,12 @@
       "id": 6454915,
       "name": "Cédric Fouda",
       "profilePath": null
+    },
+    {
+      "character": "Louvre receptionist",
+      "id": 1328524,
+      "name": "Gauthier de Fauconval",
+      "profilePath": "/iPt5ACVrHzZPV5SjNGUXD7Nv6KG.jpg"
     }
   ],
   "companies": [
@@ -93,7 +99,96 @@
   "externalIds": {
     "imdbId": "tt38840888"
   },
-  "fetchedAt": 1794864638140,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Ludovic Bernard"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 957325,
+        "posterPath": "/w2mhMAkKKIfwhmnpwUicJPAHpN1.jpg",
+        "title": "The Tiger and The President",
+        "type": "movie"
+      },
+      {
+        "id": 139820,
+        "posterPath": "/z4KpZ7lQZFzKjALh8OpfgH2Jnmx.jpg",
+        "title": "Goltzius & the Pelican Company",
+        "type": "movie"
+      },
+      {
+        "id": 19753,
+        "posterPath": "/z4gspFa639yUWLSyefP5yCxKgRi.jpg",
+        "title": "Start the Revolution Without Me",
+        "type": "movie"
+      },
+      {
+        "id": 400608,
+        "posterPath": "/qVThhskXZZHDfj4m8jOx2CxIVIW.jpg",
+        "title": "Bo Burnham: Make Happy",
+        "type": "movie"
+      },
+      {
+        "id": 517596,
+        "posterPath": "/ykIpbOWvqx3Jz6oMFss5ldIVkfU.jpg",
+        "title": "Adam Sandler: 100% Fresh",
+        "type": "movie"
+      },
+      {
+        "id": 17829,
+        "posterPath": "/aSAR6nbRbAWOdcXz51LQsrMsTjS.jpg",
+        "title": "A Song Is Born",
+        "type": "movie"
+      },
+      {
+        "id": 145349,
+        "posterPath": "/4TrWYJSjnJARUNo4jT5PfeIuUFW.jpg",
+        "title": "Jesu, Joy of Man's Desiring",
+        "type": "movie"
+      },
+      {
+        "id": 8435,
+        "posterPath": "/ww8nEKv3gPOfIkRMGS2A3j566Fr.jpg",
+        "title": "A Cock and Bull Story",
+        "type": "movie"
+      },
+      {
+        "id": 24109,
+        "posterPath": "/obBXkCU29eRzbVX5erjrAxugOpN.jpg",
+        "title": "Fun with Dick and Jane",
+        "type": "movie"
+      },
+      {
+        "id": 1417677,
+        "posterPath": "/vBdVi94tI9AH3oNgNtVuHc6vYu7.jpg",
+        "title": "Bill Burr: Drop Dead Years",
+        "type": "movie"
+      },
+      {
+        "id": 86705,
+        "posterPath": "/ufE8KAkLQT9u91AgDSc5Oxa3DjW.jpg",
+        "title": "John Mulaney: New in Town",
+        "type": "movie"
+      },
+      {
+        "id": 624932,
+        "posterPath": "/onTLKNYvTQ7f86LQZEj6EAUmpjt.jpg",
+        "title": "Dave Chappelle: Sticks & Stones",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Ludovic Bernard",
+      "Pierre Coré",
+      "Mazarine Pingeot"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -115,8 +210,9 @@
   ],
   "originalTitle": "Avis de tempête",
   "overview": "",
-  "popularity": 0.759,
+  "popularity": 1.0723,
   "posterPath": "/bKNSX1bHJv9mlTa77CwqWQ9pDsC.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -142,8 +238,8 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
-  "status": "Post Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "Avis de tempête",

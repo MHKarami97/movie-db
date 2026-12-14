@@ -61,7 +61,112 @@
     "imdbId": "tt30834999",
     "wikidataId": "Q124850759"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [
+      "/zC6PVkXlTKDhThohbLl2qycCcjI.jpg",
+      "/yh6G6me5zPVFNLM6g9870J0VieU.jpg",
+      "/dg5wIzhEkF51jYodvy03jpOYoFv.jpg",
+      "/nCGjvCv837O077uZkkp5PPR9L8R.jpg",
+      "/wXMsCAtOr27zaZLb1Nv63JFpQiV.jpg",
+      "/v3gDiL3hpiD96KRuL5BXf7BFW3T.jpg",
+      "/7kbmiHiKpofTxHerlfqbHXd4L9Z.jpg",
+      "/maAx43LmGFvN1ZGk0e2MMSRAphs.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Benjamin Finkel"
+    ],
+    "networks": [],
+    "posters": [
+      "/cTXGUz1Mle56A6vAK2GAf1j8Wtn.jpg",
+      "/djcFHUBF7PxB5vxtSVYWkMyeksb.jpg",
+      "/rQ58nnGx5FiSM4Gr3MaNnbTxaLb.jpg",
+      "/lAWfCILL4YK68qOWM1TjJvpq5s0.jpg",
+      "/ynzx1cmbQvmUd12qGfQ31UFUt8V.jpg",
+      "/c98FCm9879yG5HjTts3VgZGHdMd.jpg",
+      "/bM7lmnGAVxqICi35ZYflVQFPIN7.jpg",
+      "/54rHBcXvGnGAg0CAJ2jogfq7L1V.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1339206,
+        "posterPath": "/t45V9B1kSvwVpupWie1t9e1YWXe.jpg",
+        "title": "The Surrender",
+        "type": "movie"
+      },
+      {
+        "id": 371560,
+        "posterPath": "/hoR1TAxIkO1rRHu3F7cWzKZqxq.jpg",
+        "title": "The Eyes of My Mother",
+        "type": "movie"
+      },
+      {
+        "id": 814889,
+        "posterPath": "/3EpZ2ksjijmdr8BhISP03PYzNFW.jpg",
+        "title": "Never Let Go",
+        "type": "movie"
+      },
+      {
+        "id": 772973,
+        "posterPath": "/p1hH2FXEUHuY5kzm9bEBxEmdD8D.jpg",
+        "title": "The Inhabitant",
+        "type": "movie"
+      },
+      {
+        "id": 623520,
+        "posterPath": "/r7U6HTvhFV6z9bvIyPydJeVI3Ao.jpg",
+        "title": "Z",
+        "type": "movie"
+      },
+      {
+        "id": 392818,
+        "posterPath": "/b7DWSZeP9Rxbmoase8RaIg6I369.jpg",
+        "title": "The Transfiguration",
+        "type": "movie"
+      },
+      {
+        "id": 761563,
+        "posterPath": "/fs8RXnnJkYKo53R8A6eakzcTTHj.jpg",
+        "title": "Medusa",
+        "type": "movie"
+      },
+      {
+        "id": 1364953,
+        "posterPath": "/tD9yi1i2t6cgXDrqaBRzjUy7bEX.jpg",
+        "title": "Mārama",
+        "type": "movie"
+      },
+      {
+        "id": 32051,
+        "posterPath": "/4ezD93ytLd8707j3Qvg53Mpz5ff.jpg",
+        "title": "Race with the Devil",
+        "type": "movie"
+      },
+      {
+        "id": 387399,
+        "posterPath": "/igBeJLSb6bt1cSqd4ndWnKCdi4w.jpg",
+        "title": "We Go On",
+        "type": "movie"
+      },
+      {
+        "id": 1020696,
+        "posterPath": "/zeiwFQzyMNp6JBwCfSspG5ZcoLp.jpg",
+        "title": "Play Dead",
+        "type": "movie"
+      },
+      {
+        "id": 319326,
+        "posterPath": "/iPPJqFjtJBOHXLDgPBLirQW5o7l.jpg",
+        "title": "Dreams in the Witch House",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Benjamin Finkel"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": 0,
   "genres": [
     {
@@ -74,7 +179,10 @@
     }
   ],
   "id": 1229906,
-  "keywords": [],
+  "keywords": [
+    "grave",
+    "shocking"
+  ],
   "languages": [
     {
       "code": "en",
@@ -108,7 +216,7 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Family",
   "overview": "A 10-year-old girl begins to believe her parents are trying to kill her. Convinced a sinister spirit is to blame, she spirals into a haunting fantasy world that mirrors her deepest fears.",
-  "popularity": 3.9838,
+  "popularity": 2.7904,
   "posterPath": "/cTXGUz1Mle56A6vAK2GAf1j8Wtn.jpg",
   "primaryTrailer": {
     "key": "iSMs7CnxA5g",
@@ -150,7 +258,7 @@
     }
   },
   "runtime": 95,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "We hurt the ones we love.",
   "theatricalDate": "2026-09-25",
@@ -168,7 +276,7 @@
       "type": "Trailer"
     }
   ],
-  "voteCount": 21,
+  "voteCount": 22,
   "watchProviders": {
     "US": {
       "ads": [],

@@ -60,6 +60,12 @@
       "id": 5582594,
       "name": "Latoya Cameron",
       "profilePath": null
+    },
+    {
+      "character": "Teenage Sydney",
+      "id": 3888954,
+      "name": "Adelaide Bass",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -77,14 +83,107 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-01-16",
   "externalIds": {
     "imdbId": "tt36734810"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/lvCePLvpk7DIrxgWqusZCetjwT7.jpg",
+      "/bfJKTikdbE3AhwvIgcM4fHZbzyW.jpg"
+    ],
+    "certification": "G",
+    "creators": [],
+    "directors": [
+      "John Lyde"
+    ],
+    "networks": [],
+    "posters": [
+      "/fpjjF8rBI071HMZfLYXdoQHYxYk.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1421990,
+        "posterPath": "/yZWcrfj3mFf9LGItIFwa7DSkedz.jpg",
+        "title": "The Baltimorons",
+        "type": "movie"
+      },
+      {
+        "id": 611114,
+        "posterPath": "/mkE8z7x5Ab94gN3CtormERYIz8B.jpg",
+        "title": "I Met a Girl",
+        "type": "movie"
+      },
+      {
+        "id": 22215,
+        "posterPath": "/b35rv11ebJdqCe5chVmSUZ0RIlX.jpg",
+        "title": "Chéri",
+        "type": "movie"
+      },
+      {
+        "id": 18417,
+        "posterPath": "/4rBrYRkB7btGex5Bs0yOpqBZgsR.jpg",
+        "title": "The Other Sister",
+        "type": "movie"
+      },
+      {
+        "id": 39467,
+        "posterPath": "/xzddUnxNOs1DTyygqojRRYkPG6C.jpg",
+        "title": "Still Breathing",
+        "type": "movie"
+      },
+      {
+        "id": 14834,
+        "posterPath": "/8gmdToawg8gaSe9yWZjQ10v7noL.jpg",
+        "title": "Not Easily Broken",
+        "type": "movie"
+      },
+      {
+        "id": 38222,
+        "posterPath": "/maUgkAqcTTBpMbZoxUmuxtb9mzk.jpg",
+        "title": "On a Clear Day You Can See Forever",
+        "type": "movie"
+      },
+      {
+        "id": 881209,
+        "posterPath": "/rK4jb2t3J98IXjY9O3nc8bX9yqt.jpg",
+        "title": "Happiness for Beginners",
+        "type": "movie"
+      },
+      {
+        "id": 31016,
+        "posterPath": "/oJuZGjMUKsYJXSkLXdOZ9CePJhg.jpg",
+        "title": "Sidewalks of New York",
+        "type": "movie"
+      },
+      {
+        "id": 90214,
+        "posterPath": "/g4b3tEgmPSq7mZ7db1r9i5jHEHV.jpg",
+        "title": "Cosi",
+        "type": "movie"
+      },
+      {
+        "id": 12890,
+        "posterPath": "/igIl4RKxOEYvhQGKCvM6vCRMiVm.jpg",
+        "title": "Smart People",
+        "type": "movie"
+      },
+      {
+        "id": 6463,
+        "posterPath": "/obnOuFa2yJRorRM3rab3rXZFfEh.jpg",
+        "title": "Other People's Money",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Melanie Stone"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -101,8 +200,19 @@
     }
   ],
   "id": 1621114,
-  "keywords": [],
-  "languages": [],
+  "keywords": [
+    "therapy",
+    "counseling",
+    "collapse",
+    "rare condition",
+    "rare medical condition"
+  ],
+  "languages": [
+    {
+      "code": "en",
+      "name": "English"
+    }
+  ],
   "omdb": {
     "actors": [
       "Aubrey Reynolds",
@@ -124,9 +234,18 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Sleeping Beauty Next Door",
   "overview": "Sydney's rare condition makes her collapse whenever emotions run high-especially in love. When her charming new neighbor Taylor steals her heart, she must fight to stay awake long enough to turn her dream romance into reality.",
-  "popularity": 2.6932,
+  "popularity": 2.0303,
   "posterPath": "/fpjjF8rBI071HMZfLYXdoQHYxYk.jpg",
-  "rating": 8.5,
+  "primaryTrailer": {
+    "key": "SHMdaWKTXR0",
+    "language": "en",
+    "name": "Sleeping Beauty Next Door Official Trailer | Aubrey Reynolds | Jake Stormoen | Adam Johnson",
+    "official": true,
+    "publishedAt": "2025-12-11",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 7.8,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -155,15 +274,25 @@
     }
   },
   "runtime": 98,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "Sleeping Beauty Next Door",
   "translations": {},
   "type": "movie",
-  "videos": [],
-  "voteCount": 5,
+  "videos": [
+    {
+      "key": "SHMdaWKTXR0",
+      "language": "en",
+      "name": "Sleeping Beauty Next Door Official Trailer | Aubrey Reynolds | Jake Stormoen | Adam Johnson",
+      "official": true,
+      "publishedAt": "2025-12-11",
+      "size": 1080,
+      "type": "Trailer"
+    }
+  ],
+  "voteCount": 6,
   "watchProviders": {
     "US": {
       "ads": [
@@ -176,11 +305,6 @@
           "id": 538,
           "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
           "name": "Plex"
-        },
-        {
-          "id": 2077,
-          "logoPath": "/1gC0K43JMyMtVpqczxvwBp0pkxn.png",
-          "name": "Plex Channel"
         },
         {
           "id": 73,
@@ -200,7 +324,18 @@
           "name": "Fandango At Home"
         }
       ],
-      "flatrate": [],
+      "flatrate": [
+        {
+          "id": 9,
+          "logoPath": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "id": 2100,
+          "logoPath": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
       "free": [
         {
           "id": 212,

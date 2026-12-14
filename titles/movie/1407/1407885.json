@@ -60,6 +60,24 @@
       "id": 6004649,
       "name": "Dimitri Arditya Hardjana",
       "profilePath": null
+    },
+    {
+      "character": "Batik (motion capture)",
+      "id": 3550325,
+      "name": "Almanzo Konoralma",
+      "profilePath": "/rISAtFTZqFSyYlr9Gax8XEH0VHR.jpg"
+    },
+    {
+      "character": "Petya (motion capture)",
+      "id": 6004651,
+      "name": "Rika Kenja",
+      "profilePath": null
+    },
+    {
+      "character": "Yoman (motion capture)",
+      "id": 3538311,
+      "name": "Satrio Towel",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -116,7 +134,108 @@
     "instagramId": "pelangidimars",
     "wikidataId": "Q137044949"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/gR2N46c4d9ef32CasfFPwARbIHr.jpg",
+      "/qvbyqb3Obh3W0D8PNXdQ4BSAf3O.jpg",
+      "/hyxin8wLEmjizk30pICpw4ZK2Je.jpg",
+      "/spDsIWqkUkIG6uDEFVAN67SZ2UX.jpg",
+      "/r7cL0advPVkoR9Y6DhZpNjoxjlg.jpg",
+      "/53T5ICpCkVCCwon7nDo1ReP49uL.jpg",
+      "/wBnRYpKrF8nKh3Ufmyl2AAEslUL.jpg",
+      "/618M73vtkR29u4brpel1vb256H3.jpg"
+    ],
+    "budget": 300000,
+    "creators": [],
+    "directors": [
+      "Upie Guava"
+    ],
+    "networks": [],
+    "posters": [
+      "/z8WR5OvENBgRYgfujQACZPemLVX.jpg",
+      "/3QvSHULXjhnxk5cOKU06IYG2iCy.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 487509,
+        "posterPath": "/ayJCf4MI00lO55hOXVaKGVotEDX.jpg",
+        "title": "F.R.E.D.I.",
+        "type": "movie"
+      },
+      {
+        "id": 158852,
+        "posterPath": "/kziYpr5Nfw60P0My8aj1sgCEqed.jpg",
+        "title": "Tomorrowland",
+        "type": "movie"
+      },
+      {
+        "id": 1884,
+        "posterPath": "/4GrECLKaJhYA6ooSTOG0XEuPnSl.jpg",
+        "title": "The Ewok Adventure",
+        "type": "movie"
+      },
+      {
+        "id": 441183,
+        "posterPath": "/zbQQrOclR6G4r3T3EuOjp0f6VG9.jpg",
+        "title": "Light of My Life",
+        "type": "movie"
+      },
+      {
+        "id": 7450,
+        "posterPath": "/el2iHk3LTJWfEnwrvcRkvWY501G.jpg",
+        "title": "Titan A.E.",
+        "type": "movie"
+      },
+      {
+        "id": 2267,
+        "posterPath": "/jnLXcQFx4hSKDNG1P6RMz4v5jje.jpg",
+        "title": "The Last Mimzy",
+        "type": "movie"
+      },
+      {
+        "id": 419704,
+        "posterPath": "/xBHvZcjRiWyobQ9kxBhO6B2dtRI.jpg",
+        "title": "Ad Astra",
+        "type": "movie"
+      },
+      {
+        "id": 16248,
+        "posterPath": "/87huhTOQijJy0pLhusZfest1MoZ.jpg",
+        "title": "D.A.R.Y.L.",
+        "type": "movie"
+      },
+      {
+        "id": 157336,
+        "posterPath": "/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+        "title": "Interstellar",
+        "type": "movie"
+      },
+      {
+        "id": 49529,
+        "posterPath": "/lCxz1Yus07QCQQCb6I0Dr3Lmqpx.jpg",
+        "title": "John Carter",
+        "type": "movie"
+      },
+      {
+        "id": 593026,
+        "posterPath": "/v8vHnMjLPaclzxDWTnGzcwC19tT.jpg",
+        "title": "The Adventures of Jurassic Pet",
+        "type": "movie"
+      },
+      {
+        "id": 700391,
+        "posterPath": "/rzRb63TldOKdKydCvWJM8B6EkPM.jpg",
+        "title": "65",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Alim Sudio",
+      "Upie Guava"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -137,7 +256,24 @@
     }
   ],
   "id": 1407885,
-  "keywords": [],
+  "keywords": [
+    "galaxy",
+    "future",
+    "daughter",
+    "mother",
+    "planet mars",
+    "technology",
+    "earth",
+    "father",
+    "space",
+    "planet",
+    "robot",
+    "astronaut",
+    "stone",
+    "mineral",
+    "water",
+    "child"
+  ],
   "languages": [
     {
       "code": "id",
@@ -148,9 +284,32 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Keinaya Messi Gusti",
+      "Lutesha",
+      "Rio Dewanto"
+    ],
+    "country": "Indonesia",
+    "director": "Upie Guava",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "imdbId": "tt31078765",
+    "language": "Indonesian",
+    "plot": "Pelangi, an Indonesian child born on Mars. Together with her robot friends, she embarks on a great journey that will determine the future of Earth. Can they overcome it?",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOGE5YTJjNzQtMjE3YS00NzQxLWI1MzItNWMzY2I2M2Q1MDg2XkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "20 Mar 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Pelangi di Mars",
   "overview": "Pelangi is an Indonesian child born on Mars. Together with her robot friends, she embarks on a great journey that will determine the future of Earth. Can they overcome it?",
-  "popularity": 1.5281,
+  "popularity": 1.4433,
   "posterPath": "/z8WR5OvENBgRYgfujQACZPemLVX.jpg",
   "primaryTrailer": {
     "key": "9LpDXdHgbYo",
@@ -161,7 +320,7 @@
     "size": 1080,
     "type": "Trailer"
   },
-  "rating": 5,
+  "rating": 5.6,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -193,7 +352,7 @@
     }
   },
   "runtime": 112,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -265,6 +424,6 @@
       "type": "Teaser"
     }
   ],
-  "voteCount": 6,
+  "voteCount": 7,
   "watchProviders": {}
 }

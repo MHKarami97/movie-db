@@ -59,7 +59,79 @@
       "character": "Conchita",
       "id": 5509199,
       "name": "Susagna Navó",
-      "profilePath": "/7qZJWzAKKOqVZhDoOe0fUei7dAI.jpg"
+      "profilePath": null
+    },
+    {
+      "character": "Almudena",
+      "id": 1657951,
+      "name": "Alba Florejachs",
+      "profilePath": "/8qSHB6tNmVBTstetNX9WkSwgMLU.jpg"
+    },
+    {
+      "character": "Presentadora",
+      "id": 5305740,
+      "name": "Elisenda Roca",
+      "profilePath": "/fdpCNWfJVWYyJbakaUYjcWSru7M.jpg"
+    },
+    {
+      "character": "Concursante Televisión",
+      "id": 3953924,
+      "name": "Jordi Herreros",
+      "profilePath": null
+    },
+    {
+      "character": "Indigente",
+      "id": 4576315,
+      "name": "Jordi Borràs",
+      "profilePath": null
+    },
+    {
+      "character": "Paciente",
+      "id": 4791122,
+      "name": "Luis Miguel Pardo",
+      "profilePath": null
+    },
+    {
+      "character": "Zombie Farmacia",
+      "id": 1602315,
+      "name": "Toni Sans",
+      "profilePath": null
+    },
+    {
+      "character": "Camarera",
+      "id": 992040,
+      "name": "Olga Iglesias",
+      "profilePath": null
+    },
+    {
+      "character": "Señor Ventanilla",
+      "id": 945850,
+      "name": "Gustavo Ferrada",
+      "profilePath": null
+    },
+    {
+      "character": "Clienta Agencia",
+      "id": 1367764,
+      "name": "Rina Ota",
+      "profilePath": "/g0yCFvNX3kBuLRrxUp1V6L4F7K0.jpg"
+    },
+    {
+      "character": "Ayudante Farmacia",
+      "id": 6489272,
+      "name": "Sheila Jones",
+      "profilePath": null
+    },
+    {
+      "character": "Taxista",
+      "id": 5020087,
+      "name": "Umair Asif",
+      "profilePath": null
+    },
+    {
+      "character": "Operadora \"Tu Día de Suerte\"",
+      "id": 6489274,
+      "name": "Nicole Cano",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -94,7 +166,97 @@
     "imdbId": "tt36120705",
     "wikidataId": "Q138678954"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "María Ripoll"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 367613,
+        "posterPath": "/5khUZ1QWNUNd9Ryq56kRbDU1959.jpg",
+        "title": "The Night My Mother Killed My Father",
+        "type": "movie"
+      },
+      {
+        "id": 1498036,
+        "posterPath": "/bG87VicPzkGtlrl9v2oXS56oeIL.jpg",
+        "title": "Three Too Many",
+        "type": "movie"
+      },
+      {
+        "id": 661677,
+        "posterPath": "/uSwCLbElGgz7HzWEHwnSfQtP2OC.jpg",
+        "title": "So Much Love to Give",
+        "type": "movie"
+      },
+      {
+        "id": 317925,
+        "posterPath": "/AinFWAtZFif4SociC1yRTqkk8WQ.jpg",
+        "title": "A la mala",
+        "type": "movie"
+      },
+      {
+        "id": 67884,
+        "posterPath": "/wSrMT1YrcMH4NdzH7IdJaQzgzJc.jpg",
+        "title": "Chinese Take-Away",
+        "type": "movie"
+      },
+      {
+        "id": 437297,
+        "posterPath": "/c0UfnzFW7Vk7qX2rYij2G5ahB1z.jpg",
+        "title": "Lord, Give Me Patience",
+        "type": "movie"
+      },
+      {
+        "id": 7288,
+        "posterPath": "/mCQ4oO9djqcthBRD3ftTnR8qSP7.jpg",
+        "title": "Duplex",
+        "type": "movie"
+      },
+      {
+        "id": 596054,
+        "posterPath": "/9MaAzW8sERDcIEYORE7jzeCew3P.jpg",
+        "title": "Heroic Losers",
+        "type": "movie"
+      },
+      {
+        "id": 772071,
+        "posterPath": "/9hPa1NDUZCjGBDt0nvg4hnWis7W.jpg",
+        "title": "When I'm Young",
+        "type": "movie"
+      },
+      {
+        "id": 892068,
+        "posterPath": "/k6JFR8Yc5Y2ylS2mK42Gd1gbblY.jpg",
+        "title": "The Kids Are Alright 2",
+        "type": "movie"
+      },
+      {
+        "id": 399896,
+        "posterPath": "/24X7BJzbgjYWKZBIsajJuR5ec5G.jpg",
+        "title": "Class Rank",
+        "type": "movie"
+      },
+      {
+        "id": 45332,
+        "posterPath": "/pyPhqYYnmCkd56LKOG99r1TMbqT.jpg",
+        "title": "To Hell With The Ugly",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "María Ripoll",
+      "Araceli Álvarez de Sotomayor",
+      "Olga Iglesias",
+      "Germán Aparicio"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -112,9 +274,10 @@
   ],
   "originalTitle": "El fantasma de mi mujer",
   "overview": "Fernando's perfect life with wife María and mistress Julia shatters when Julia claims she accidentally killed María. After reporting María missing, Fernando receives a call from her - and his nightmare begins.",
-  "popularity": 0.813,
+  "popularity": 0.7857,
   "posterPath": "/c2eVAJ8wMtk8bRGiEAPQH3id8nq.jpg",
-  "rating": 4.8,
+  "primaryTrailer": null,
+  "rating": 5,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -139,7 +302,7 @@
   },
   "releaseDates": {},
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "When love is forever... and beyond.",
   "theatricalDate": null,
@@ -147,6 +310,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 5,
+  "voteCount": 6,
   "watchProviders": {}
 }

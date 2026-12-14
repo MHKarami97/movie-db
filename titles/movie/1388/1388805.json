@@ -82,7 +82,110 @@
     "imdbId": "tt43442522",
     "wikidataId": "Q140930504"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/uL1HCc4wmcFcSr1zS3kXX3CNUeE.jpg",
+      "/sEpHqsxIhAo7Q7fNZ4G60RxUgrP.jpg",
+      "/cY9firlXQiOZBugy6d96ivjMojE.jpg",
+      "/3jpqWfDYKIQBjBNQmerwHLzWg2U.jpg",
+      "/q1gxy21PZw0sjQDPvPmOkIKcca3.jpg",
+      "/3SqpYDWjRg6BJj9bnSUgzs5lbfK.jpg",
+      "/aQyDYEuscnN2SbeC50Rilmgho8f.jpg",
+      "/ymcL7hYH1Gssi7uBNHLcKuJz7Xx.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Joe Hahn"
+    ],
+    "homepage": "https://unshattermovie.com",
+    "networks": [],
+    "posters": [
+      "/kHNrz7DBVPrtyMhJxmBm2poS2l9.jpg",
+      "/sqVlD8OoqEkcczRNWmnPjmhXh1M.jpg",
+      "/lmwKM5KQAmtX4qtLO9PPxcBdTkI.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 19105,
+        "posterPath": "/3Qfao6dEKEVxLWbX2ALqoge182o.jpg",
+        "title": "Iron Maiden: Flight 666",
+        "type": "movie"
+      },
+      {
+        "id": 1642859,
+        "posterPath": "/yZqhFJDenLfgF1VygOOCNmAdS1P.jpg",
+        "title": "Iron Maiden: Burning Ambition",
+        "type": "movie"
+      },
+      {
+        "id": 1447853,
+        "posterPath": "/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
+        "title": "Oasis: Don't Look Back in Anger",
+        "type": "movie"
+      },
+      {
+        "id": 13576,
+        "posterPath": "/8GvQzHFSqr9KhyVxLEpB5dXPOWG.jpg",
+        "title": "Michael Jackson's This Is It",
+        "type": "movie"
+      },
+      {
+        "id": 40534,
+        "posterPath": "/gUgLeFsVDuOQdzZkLW4IRw0FICb.jpg",
+        "title": "Jonas Brothers: The Concert Experience",
+        "type": "movie"
+      },
+      {
+        "id": 617773,
+        "posterPath": "/aT5lsPynkYhDgFZH48jdNLobnZY.jpg",
+        "title": "Western Stars",
+        "type": "movie"
+      },
+      {
+        "id": 730009,
+        "posterPath": "/yyodIRVfyXXC9Z4Lq3b1u9ZqL4E.jpg",
+        "title": "The Bee Gees: How Can You Mend a Broken Heart",
+        "type": "movie"
+      },
+      {
+        "id": 479626,
+        "posterPath": "/obVlatSLP94kmml5UaCjLsdWPWG.jpg",
+        "title": "Avicii: True Stories",
+        "type": "movie"
+      },
+      {
+        "id": 67675,
+        "posterPath": "/y5NCu183zREb4XmHSB6QP3K7TH2.jpg",
+        "title": "Glee: The Concert Movie",
+        "type": "movie"
+      },
+      {
+        "id": 1226841,
+        "posterPath": "/jDz4wFujk94tQP9Sx6EMKDULvkn.jpg",
+        "title": "The Greatest Night in Pop",
+        "type": "movie"
+      },
+      {
+        "id": 61488,
+        "posterPath": "/9t11iPy8Mo5O4yHorqcKXXDLwtt.jpg",
+        "title": "Foo Fighters: Back and Forth",
+        "type": "movie"
+      },
+      {
+        "id": 229296,
+        "posterPath": "/WxwzHNSumoYLP15QppvomGJJYr.jpg",
+        "title": "Justin Bieber's Believe",
+        "type": "movie"
+      }
+    ],
+    "revenue": 1542921,
+    "reviews": [],
+    "writers": [
+      "Igor Kovalik"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -95,7 +198,16 @@
     }
   ],
   "id": 1388805,
-  "keywords": [],
+  "keywords": [
+    "comeback",
+    "reunion",
+    "rock music",
+    "aftercreditsstinger",
+    "music production",
+    "nu metal",
+    "music documentary",
+    "rock musicians"
+  ],
   "languages": [
     {
       "code": "en",
@@ -128,7 +240,7 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "LINKIN PARK: UNSHATTER",
   "overview": "After a seven-year hiatus following the devastating loss of their beloved bandmate Chester Bennington, LINKIN PARK'S remaining members struggled to find their way forward. Their shared history and enduring friendship, combined with the fresh perspective of two new band members Emily Armstrong and Colin Brittain spark a renewed creative energy that leads them on a transformative journey of artistic reinvention. Following the band from intimate 2022 studio sessions through their explosive FROM ZERO album release and concert in São Paulo, this documentary weaves together rare vault footage, electrifying performances from sold-out shows, and candid interviews with band members and fans—capturing the raw, honest story of what it means to start over.",
-  "popularity": 2.6835,
+  "popularity": 2.4761,
   "posterPath": "/kHNrz7DBVPrtyMhJxmBm2poS2l9.jpg",
   "primaryTrailer": {
     "key": "K9Lpxc7bVTM",
@@ -172,7 +284,7 @@
     }
   },
   "runtime": 108,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "The hardest part of ending is starting again.",
   "theatricalDate": "2026-09-30",

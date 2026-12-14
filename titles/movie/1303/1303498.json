@@ -60,6 +60,30 @@
       "id": 5296455,
       "name": "Eugene Ace Banks",
       "profilePath": null
+    },
+    {
+      "character": "Mr. Peterson",
+      "id": 5296456,
+      "name": "Paul Gordon",
+      "profilePath": null
+    },
+    {
+      "character": "Chad",
+      "id": 2364332,
+      "name": "Jacob Gregor",
+      "profilePath": null
+    },
+    {
+      "character": "Justin",
+      "id": 5720113,
+      "name": "Neil Bloom",
+      "profilePath": null
+    },
+    {
+      "character": "Dakota",
+      "id": 3588405,
+      "name": "Ian Erickson",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -80,7 +104,107 @@
     "imdbId": "tt30304841",
     "wikidataId": "Q139619762"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/tsr2bliRfVD6kFvG2d5L6DVrxGF.jpg",
+      "/wHCUnHvMHLYP31vcIFwnq84mgri.jpg",
+      "/6fYPTcemMtYq3imYbsmP5byOwIP.jpg",
+      "/2NvrhL32SG3e8LoAcw8wKNBguYu.jpg",
+      "/zIGE2OwBhzcwAed5ZHmG83Jkmt3.jpg",
+      "/iPzWKd9rY0tabRw2aGD5iJX2n1B.jpg",
+      "/t1i0icbCTJRE8NROHFsAc3ylVpU.jpg"
+    ],
+    "budget": 750000,
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Brandon Daley"
+    ],
+    "networks": [],
+    "posters": [
+      "/dCLWCSbqcb9bfOixZokehjimIKK.jpg",
+      "/aCO1R97tKCeeYWGGGtja2nEV3GI.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 24109,
+        "posterPath": "/obBXkCU29eRzbVX5erjrAxugOpN.jpg",
+        "title": "Fun with Dick and Jane",
+        "type": "movie"
+      },
+      {
+        "id": 26509,
+        "posterPath": "/wUjoDOY3SnPePgYmsfE8f25wHS3.jpg",
+        "title": "The Bed Sitting Room",
+        "type": "movie"
+      },
+      {
+        "id": 54540,
+        "posterPath": "/k3IHj3utp8m0X1KpNHyfOIsypE1.jpg",
+        "title": "Beverly Hills Chihuahua 2",
+        "type": "movie"
+      },
+      {
+        "id": 73527,
+        "posterPath": "/ectbHu5dtNFNIgnTAhmyqxG55yo.jpg",
+        "title": "Genius",
+        "type": "movie"
+      },
+      {
+        "id": 590872,
+        "posterPath": "/cGGBMp1VD2LhfKsoQbFAoz4hFmv.jpg",
+        "title": "Nate Bargatze: The Tennessee Kid",
+        "type": "movie"
+      },
+      {
+        "id": 45523,
+        "posterPath": "/8mJMrrT4tkfZLMFvKQ0Hq6jlXbp.jpg",
+        "title": "Louis C.K.: Hilarious",
+        "type": "movie"
+      },
+      {
+        "id": 70076,
+        "posterPath": "/bS8rba4By9UqGQ5EtiO7VWhBM7M.jpg",
+        "title": "Lying to Be Perfect",
+        "type": "movie"
+      },
+      {
+        "id": 616700,
+        "posterPath": "/pxDekfQeobu7zONfRGzA5vy0RxL.jpg",
+        "title": "Whitney Cummings: Can I Touch It?",
+        "type": "movie"
+      },
+      {
+        "id": 24918,
+        "posterPath": "/qw0yZKqdWyakNRasQ3NvEiRyZpN.jpg",
+        "title": "The Twelve Chairs",
+        "type": "movie"
+      },
+      {
+        "id": 15278,
+        "posterPath": "/7bP66TCKWPTsiER72xgyKUsjg82.jpg",
+        "title": "CB4",
+        "type": "movie"
+      },
+      {
+        "id": 505159,
+        "posterPath": "/AdL5Vu9GcBlyC9T9bowojEOFs8X.jpg",
+        "title": "Chris Rock: Tamborine",
+        "type": "movie"
+      },
+      {
+        "id": 1128604,
+        "posterPath": "/lFDPyo6mdooNcHvgy17gz1GEjg4.jpg",
+        "title": "Snoopy Presents: One-of-a-Kind Marcie",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Brandon Daley"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": 39,
   "genres": [
     {
@@ -93,7 +217,18 @@
     }
   ],
   "id": 1303498,
-  "keywords": [],
+  "keywords": [
+    "dark comedy",
+    "down syndrome",
+    "addiction",
+    "disabled",
+    "disability",
+    "investing",
+    "bitcoin",
+    "crypto-currencies",
+    "nudity",
+    "crypto"
+  ],
   "languages": [
     {
       "code": "en",
@@ -102,7 +237,7 @@
   ],
   "originalTitle": "$POSITIONS",
   "overview": "A man tries to save his family from the throes of poverty by investing their savings into speculative cryptocurrencies. His life soon becomes an anxiety-inducing nightmare as his investment strategy turns into a full-blown gambling addiction.",
-  "popularity": 0.6637,
+  "popularity": 0.7909,
   "posterPath": "/dCLWCSbqcb9bfOixZokehjimIKK.jpg",
   "primaryTrailer": {
     "key": "HGboj1JYUtk",
@@ -144,7 +279,7 @@
     }
   },
   "runtime": 97,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-04-03",

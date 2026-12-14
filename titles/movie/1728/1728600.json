@@ -1,11 +1,108 @@
 {
   "backdropPath": null,
-  "cast": [],
+  "cast": [
+    {
+      "character": "Mae Damiee",
+      "id": 6251413,
+      "name": "Sarah Forndron",
+      "profilePath": "/nY9qaiBorauLJOLxHHOxOCt6Mmy.jpg"
+    }
+  ],
   "companies": [],
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Sarah Forndron"
+    ],
+    "networks": [],
+    "posters": [
+      "/8VnXW2WkxvYqGd5miVOqR7RzrB7.jpg",
+      "/5G8RytTZevLbNj4n2V4WrXxtxUg.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1019404,
+        "posterPath": "/qgsjF2QmnCUi3GGsoAUyoOrvOgn.jpg",
+        "title": "The Wasp",
+        "type": "movie"
+      },
+      {
+        "id": 1145725,
+        "posterPath": "/pYrmTaOnMgvS59OKSxkCSrhISoL.jpg",
+        "title": "Tyler Perry's Duplicity",
+        "type": "movie"
+      },
+      {
+        "id": 846956,
+        "posterPath": "/gMtIlf5hq9RwiUtq8dFdrX8aRGK.jpg",
+        "title": "Rogue Agent",
+        "type": "movie"
+      },
+      {
+        "id": 43549,
+        "posterPath": "/zy6hJYii2PJfMRoUBlULhfuLsgL.jpg",
+        "title": "The Experiment",
+        "type": "movie"
+      },
+      {
+        "id": 489243,
+        "posterPath": "/cx7CuTtcJvjZAP6ZFWoxylCXKFP.jpg",
+        "title": "The Hummingbird Project",
+        "type": "movie"
+      },
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 405050,
+        "posterPath": "/kqXK1EI5G5yVEQNyrbakWeewZ7F.jpg",
+        "title": "Bad Girl",
+        "type": "movie"
+      },
+      {
+        "id": 423087,
+        "posterPath": "/wgHFllRwPp5CUVbWNmQGX6lRBWt.jpg",
+        "title": "6 Below: Miracle on the Mountain",
+        "type": "movie"
+      },
+      {
+        "id": 30669,
+        "posterPath": "/oyc5fDw1tBaE0d258sBNc9674WM.jpg",
+        "title": "Devil's Pond",
+        "type": "movie"
+      },
+      {
+        "id": 893086,
+        "posterPath": "/mXJ2xI7B0Z9WxDjyv18anPsOxeE.jpg",
+        "title": "The Good Neighbor",
+        "type": "movie"
+      },
+      {
+        "id": 339849,
+        "posterPath": "/w5WJMJ6DWPFK0Gx0Ongh0FZBAlK.jpg",
+        "title": "Not Without Hope",
+        "type": "movie"
+      },
+      {
+        "id": 574207,
+        "posterPath": "/7fojgblOYLelv0yi9OczouCfR16.jpg",
+        "title": "The Operative",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Sarah Forndron"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -19,11 +116,17 @@
   ],
   "id": 1728600,
   "keywords": [],
-  "languages": [],
+  "languages": [
+    {
+      "code": "en",
+      "name": "English"
+    }
+  ],
   "originalTitle": "Mr. Smith",
-  "overview": "After developing a dark obsession with his teenage daughter's classmate, a history teacher attempts to get closer to her by manipulating those around them. Driven by delusion, he recklessly destroys his own family by invading her life, refusing to see the horror he is inflicting, forcing the girl's father to take matters into his own hands.",
-  "popularity": 0.1999,
-  "posterPath": "/8VnXW2WkxvYqGd5miVOqR7RzrB7.jpg",
+  "overview": "After developing a dark obsession with his teenage daughter's classmate, a history teacher attempts to get closer to her by manipulating those around them. Noticing that her classmate's father is seemingly showing up everywhere in her life, the girl is too scared to seek help for the horrifying reality she is facing: she is being stalked by the most likeable person in every room.",
+  "popularity": 0.0737,
+  "posterPath": "/5G8RytTZevLbNj4n2V4WrXxtxUg.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -53,9 +156,9 @@
     }
   },
   "runtime": 104,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Planned",
-  "tagline": "",
+  "tagline": "It'll be our little secret.",
   "theatricalDate": "2028-10-08",
   "title": "Mr. Smith",
   "translations": {},

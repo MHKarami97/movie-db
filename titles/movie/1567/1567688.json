@@ -31,7 +31,104 @@
   "externalIds": {
     "imdbId": "tt36303056"
   },
-  "fetchedAt": 1794071861044,
+  "extra": {
+    "backdrops": [
+      "/8kiI7O8EHGBxRZy93XLjSYSaVXt.jpg",
+      "/rXswP8D7rYQcptQebwpioWw2j88.jpg",
+      "/8dsYvBzGhiQibycXgj5t54ZJVnW.jpg",
+      "/Af1kBmCz50Tjgu1nu1UwcsvEa6b.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Andreas Pichler"
+    ],
+    "networks": [],
+    "posters": [
+      "/q8UezdbA8D6Xxy9RsDcwTd3nffO.jpg",
+      "/fcr7GRUefgFAtLdF3bXg38CVmxi.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 1096228,
+        "posterPath": "/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
+        "title": "Musk",
+        "type": "movie"
+      },
+      {
+        "id": 603106,
+        "posterPath": "/dfxi1TZ5OwYMoz4OWjuQlcxI3VQ.jpg",
+        "title": "Capital in the Twenty-First Century",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 1752355,
+        "posterPath": "/em19DrMkLSinf04NEhiRxTnVupI.jpg",
+        "title": "Schumacher ’94 – The Birth of a Legend",
+        "type": "movie"
+      },
+      {
+        "id": 14201,
+        "posterPath": "/rdzIiZmJ4lCSO48cNt3rViWk3CH.jpg",
+        "title": "The U.S. vs. John Lennon",
+        "type": "movie"
+      },
+      {
+        "id": 1214667,
+        "posterPath": "/78yTLvtsMntVN1cLfzBuZj870pe.jpg",
+        "title": "Making Squid Game: The Challenge",
+        "type": "movie"
+      },
+      {
+        "id": 869250,
+        "posterPath": "/kKG9gieki5wgEcVXLfnX1lbOcrO.jpg",
+        "title": "Being James Bond",
+        "type": "movie"
+      },
+      {
+        "id": 1461714,
+        "posterPath": "/6KpfMouMavYr1UwTz6612YhYjbs.jpg",
+        "title": "My Mom Jayne",
+        "type": "movie"
+      },
+      {
+        "id": 377462,
+        "posterPath": "/nFmg2G4IJ0x9mALXkYFN8Gw0Dw5.jpg",
+        "title": "O.J.: Made in America",
+        "type": "movie"
+      },
+      {
+        "id": 217316,
+        "posterPath": "/nIHvkb3M1B9TnaiaABsfTzmFMYP.jpg",
+        "title": "1",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Andreas Pichler",
+      "Anne von Petersdorff",
+      "Christian Beetz"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -51,10 +148,39 @@
       "name": "German"
     }
   ],
+  "omdb": {
+    "actors": [
+      "John Bernal",
+      "Lukasz Krupski",
+      "Elon Musk"
+    ],
+    "awards": "1 nomination total",
+    "country": "Germany",
+    "director": "Andreas Pichler",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Documentary"
+    ],
+    "imdbId": "tt36303056",
+    "imdbRating": 6.8,
+    "imdbVotes": 336,
+    "plot": "Leaked Tesla data reveals Musk's pattern: announcing grand plans, pushing execution regardless of accuracy or human impact. Based on 100GB of internal documents from whistleblower Lukasz Krupski.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGUxMGYyM2YtMTg4ZS00MjBjLThlNmItN2Y0Y2VhYWIyMzFmXkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "released": "12 Mar 2026",
+    "runtimeMinutes": 90,
+    "writers": [
+      "Christian Beetz",
+      "Andreas Pichler",
+      "Anne von Petersdorff"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Elon Musk Uncovered: Das Tesla-Experiment",
   "overview": "It's 2014 and tech billionaire Elon Musk unveils his plans for a self-driving car in front of an enthusiastic audience. What consumers don't know is that Tesla's \"autopilot\" function is far from road-ready, and new owners are being used to improve the software by providing their data. A fatal accident in Florida triggers a protracted lawsuit to hold Tesla accountable. And it's not the only incident. Shocking footage from dashcams and security cameras shows the ruthlessness of Tesla cars suddenly braking or accelerating—and the crashes that follow. Then, an employee leaks thousands of documents containing complaints from users.",
-  "popularity": 1.1983,
+  "popularity": 1.2505,
   "posterPath": "/q8UezdbA8D6Xxy9RsDcwTd3nffO.jpg",
+  "primaryTrailer": null,
   "rating": 8.1,
   "regionGaps": {
     "AE": {
@@ -80,7 +206,7 @@
   },
   "releaseDates": {},
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

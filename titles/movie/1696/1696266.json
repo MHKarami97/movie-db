@@ -55,7 +55,99 @@
     "imdbId": "tt42702735",
     "wikidataId": "Q140547321"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/3M4Ps0XUYPlcrF7Ah8oEUTa3o6n.jpg",
+      "/tXlwYoj887TRI9gCmUQ0WC0gUP1.jpg",
+      "/bvysCeAF9gFqT4GBonVIQCscySP.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Louis Bélanger"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 27834,
+        "posterPath": "/qembyZYP4BSGoh9djmh8ga2nVfG.jpg",
+        "title": "CQ",
+        "type": "movie"
+      },
+      {
+        "id": 18499,
+        "posterPath": "/j5Bi5lr7Z2tr9fEJI0YuS0AS2iG.jpg",
+        "title": "The Decline of the American Empire",
+        "type": "movie"
+      },
+      {
+        "id": 419459,
+        "posterPath": "/p7RVsyi67S95RyNJjX99E1MaOsA.jpg",
+        "title": "Landline",
+        "type": "movie"
+      },
+      {
+        "id": 829774,
+        "posterPath": "/zXr6AziPii0NFpbTANNpLrOPxRP.jpg",
+        "title": "Somewhere in Queens",
+        "type": "movie"
+      },
+      {
+        "id": 41273,
+        "posterPath": "/75pDH2mQRduyq8RUI48Ni8QlguF.jpg",
+        "title": "On Tour",
+        "type": "movie"
+      },
+      {
+        "id": 37189,
+        "posterPath": "/rN3XHSal61JWXjuzhoPBZMxhy7e.jpg",
+        "title": "Four Adventures of Reinette and Mirabelle",
+        "type": "movie"
+      },
+      {
+        "id": 31459,
+        "posterPath": "/xmnZQwgNoTuzPr65QwLAEpFu9UP.jpg",
+        "title": "It Runs in the Family",
+        "type": "movie"
+      },
+      {
+        "id": 1369286,
+        "posterPath": "/rCESGHvM0XCPoTUMkqG7E9pDYPq.jpg",
+        "title": "What is Love?",
+        "type": "movie"
+      },
+      {
+        "id": 43844,
+        "posterPath": "/a1GhF3nkGC3fb6Hnj9l6tyiKkl7.jpg",
+        "title": "The Baker's Wife",
+        "type": "movie"
+      },
+      {
+        "id": 28059,
+        "posterPath": "/7PdRbG09K9JHYyOwwCSn3OdJb0N.jpg",
+        "title": "SubUrbia",
+        "type": "movie"
+      },
+      {
+        "id": 633954,
+        "posterPath": "/cBhkSwZpb3QpUwFuFdWAXTqWAtS.jpg",
+        "title": "The Guide to the Perfect Family",
+        "type": "movie"
+      },
+      {
+        "id": 25355,
+        "posterPath": "/9Z84G7mn8eS7WxiHr5CrXRrneaF.jpg",
+        "title": "Irma Vep",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Louis Bélanger",
+      "François Avard"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -75,9 +167,29 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Pier-Luc Funk",
+      "Rémy Girard",
+      "Claude Legault"
+    ],
+    "country": "Canada",
+    "director": "Louis Bélanger",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt42702735",
+    "language": "French",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTRkMTk0ODctMGVhNy00ZmNhLWJmNTUtODFiNmFiNTI1MWE3XkEyXkFqcGc@._V1_QL75_UX280_CR0,22,280,280_.jpg",
+    "released": "16 Jul 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "125, Rue des Malaises",
   "overview": "Before leaving, Laurent Perrier wants to settle his affairs and ensure nothing is left unresolved.",
-  "popularity": 1.4529,
+  "popularity": 1.8492,
   "posterPath": "/jg8GH7BvGabIgeckyPHU5kwYijz.jpg",
   "primaryTrailer": {
     "key": "1j3fvg5OX44",
@@ -113,7 +225,7 @@
   },
   "releaseDates": {},
   "runtime": 94,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Every family has its secrets",
   "theatricalDate": null,

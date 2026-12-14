@@ -26,27 +26,15 @@
       "profilePath": null
     },
     {
-      "character": "",
-      "id": 4450303,
-      "name": "Massimo Scola",
-      "profilePath": "/8MWdena8INC7n0026n9VycXjFxW.jpg"
-    },
-    {
-      "character": "",
-      "id": 2745357,
-      "name": "Carmen Lorenzo",
+      "character": "Fotografo",
+      "id": 2355280,
+      "name": "Paolo Braghetto",
       "profilePath": null
     },
     {
-      "character": "",
-      "id": 6320175,
-      "name": "Marianna Caporali",
-      "profilePath": null
-    },
-    {
-      "character": "",
-      "id": 6320176,
-      "name": "Filippo Sottoriva",
+      "character": "Inviata Mediaset",
+      "id": 6701580,
+      "name": "Sarah Biacchi",
       "profilePath": null
     }
   ],
@@ -57,11 +45,6 @@
       "name": "Notorious Pictures"
     },
     {
-      "id": 19079,
-      "logoPath": "/3hskOJPppWrWq7gZaBJzP7aFB9.png",
-      "name": "Sky"
-    },
-    {
       "id": 1677,
       "logoPath": "/dI1xprCsOhTe1MSJcW0TEn9McrG.png",
       "name": "Mediaset"
@@ -70,6 +53,16 @@
       "id": 301536,
       "logoPath": null,
       "name": "Fondazione Giulia Cecchettin"
+    },
+    {
+      "id": 21649,
+      "logoPath": "/6Ji6E59Wt9O4VA6nqwAd6RW7ijs.png",
+      "name": "Sky Cinema"
+    },
+    {
+      "id": 14016,
+      "logoPath": "/snclwsIZQbgvqYCBJP8fqNlCA5y.png",
+      "name": "MiC"
     }
   ],
   "countries": [
@@ -83,7 +76,98 @@
     "imdbId": "tt38984314",
     "wikidataId": "Q141514483"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/uIztlFaiWBy0tOLPPmJtFeINliV.jpg",
+      "/ea1mun9JHrpZ4JwxxOd1Btq9ZPH.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Paola Randi"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 108211,
+        "posterPath": "/2VVkS2gy8sWtqr5R8Y7hDVIDcav.jpg",
+        "title": "The Elizabeth Smart Story",
+        "type": "movie"
+      },
+      {
+        "id": 630382,
+        "posterPath": "/acegb881gcQFZmbh3JvYbuxWSiN.jpg",
+        "title": "Aspromonte: Land of The Forgotten",
+        "type": "movie"
+      },
+      {
+        "id": 538362,
+        "posterPath": "/rwPgE6fLxuJmPWi8fFjgENJMAjr.jpg",
+        "title": "On My Skin",
+        "type": "movie"
+      },
+      {
+        "id": 1013869,
+        "posterPath": "/kdk0lLZdvtG3QbKYHp1chcIEGEV.jpg",
+        "title": "Finally Dawn",
+        "type": "movie"
+      },
+      {
+        "id": 614292,
+        "posterPath": "/k2NTmlJkdHhEZtKGQhQz5ovozAB.jpg",
+        "title": "Bad Tales",
+        "type": "movie"
+      },
+      {
+        "id": 481847,
+        "posterPath": "/uXsHOFJ81VHgNdJ0NqAbGC6907f.jpg",
+        "title": "I Am Elizabeth Smart",
+        "type": "movie"
+      },
+      {
+        "id": 413337,
+        "posterPath": "/uLH92vwvTlOjnSCG5JqJtH1fT9p.jpg",
+        "title": "Girl in the Box",
+        "type": "movie"
+      },
+      {
+        "id": 565348,
+        "posterPath": "/y2nzyAsOufAhqEEhsr0ArTCQBPz.jpg",
+        "title": "Adopt a Highway",
+        "type": "movie"
+      },
+      {
+        "id": 58658,
+        "posterPath": "/4QnOjIUR58Yficc6fuJtrJFPKOJ.jpg",
+        "title": "The Day of the Owl",
+        "type": "movie"
+      },
+      {
+        "id": 571473,
+        "posterPath": "/4ogeHK6bHctmkJ4y2Bc1fAIEed9.jpg",
+        "title": "5 Is the Perfect Number",
+        "type": "movie"
+      },
+      {
+        "id": 24653,
+        "posterPath": "/2ubdrvMHcRTFzkUdmSIuvupLqRS.jpg",
+        "title": "The Consequences of Love",
+        "type": "movie"
+      },
+      {
+        "id": 45799,
+        "posterPath": "/zHCK2Czp4kx8TSaU7Hyh2UYFUOc.jpg",
+        "title": "Everybody's Fine",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Lisa Nur Sultan",
+      "Paola Randi"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -92,7 +176,9 @@
     }
   ],
   "id": 1583853,
-  "keywords": [],
+  "keywords": [
+    "true crime"
+  ],
   "languages": [
     {
       "code": "it",
@@ -122,9 +208,10 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Se domani non torno",
   "overview": "It follows the tragic life of Giulia Cecchettin, starting from the private pain of her father, Gino Cecchettin, and culminating in a cinematic story that stems from the book of the victim's father, entitled Dear Giulia.",
-  "popularity": 2.8881,
+  "popularity": 1.8089,
   "posterPath": "/yfnAxbirYCIm1qP9ZT9LjYIj6DQ.jpg",
-  "rating": 0,
+  "primaryTrailer": null,
+  "rating": 7.5,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -148,8 +235,8 @@
     }
   },
   "releaseDates": {},
-  "runtime": null,
-  "schemaVersion": 2,
+  "runtime": 107,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -157,6 +244,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 0,
+  "voteCount": 58,
   "watchProviders": {}
 }

@@ -84,7 +84,101 @@
   "externalIds": {
     "imdbId": "tt38535599"
   },
-  "fetchedAt": 1794337910228,
+  "extra": {
+    "backdrops": [
+      "/fQG8Qcxi5aroCNfKK2gM6sBF2b8.jpg"
+    ],
+    "certification": "R",
+    "collection": "Popeye (ITN STUDIOS) - Collection",
+    "creators": [],
+    "directors": [
+      "William Stead"
+    ],
+    "networks": [],
+    "posters": [
+      "/hGJH2tSCRpcxRETAKTO80R9r02j.jpg",
+      "/3StKagvOBAranwkdYKgvVJps8c3.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1426297,
+        "posterPath": "/ixWeYfvXT9AbfM0QPb9kwbVLbLV.jpg",
+        "title": "Play Dead",
+        "type": "movie"
+      },
+      {
+        "id": 808396,
+        "posterPath": "/5kiLS9nsSJxDdlYUyYGiSUt8Fi8.jpg",
+        "title": "God Is a Bullet",
+        "type": "movie"
+      },
+      {
+        "id": 687340,
+        "posterPath": "/ve3xYpDIUTLSvwcUErd82T4JSJq.jpg",
+        "title": "Abigail Haunting",
+        "type": "movie"
+      },
+      {
+        "id": 1029281,
+        "posterPath": "/kWNCRgt3ocv19bYO0sk7TRuZuFY.jpg",
+        "title": "Strange Darling",
+        "type": "movie"
+      },
+      {
+        "id": 554636,
+        "posterPath": "/ibPT9S9zA2Q3ung84PRrBoUdPa3.jpg",
+        "title": "Reborn",
+        "type": "movie"
+      },
+      {
+        "id": 1356236,
+        "posterPath": "/hBJdzKPeDaC96AzlrtMWBomYSZV.jpg",
+        "title": "Saint Catherine",
+        "type": "movie"
+      },
+      {
+        "id": 899294,
+        "posterPath": "/5NpXoAi3nEQkEgLO09nmotPfyNa.jpg",
+        "title": "Frank and Penelope",
+        "type": "movie"
+      },
+      {
+        "id": 1241674,
+        "posterPath": "/aC892vhMsNwcIUX5UfrsTSy9IL9.jpg",
+        "title": "The Last Breath",
+        "type": "movie"
+      },
+      {
+        "id": 1242937,
+        "posterPath": "/nhhJkYau8nQMFgauvOudDjwj9vA.jpg",
+        "title": "The Dreadful",
+        "type": "movie"
+      },
+      {
+        "id": 741613,
+        "posterPath": "/6e53nMgW5pXBMCc6AMvnXLWspFJ.jpg",
+        "title": "The Boy Behind the Door",
+        "type": "movie"
+      },
+      {
+        "id": 1010755,
+        "posterPath": "/dWi4D1rUX1Pg4MaafpwwssqJ9lv.jpg",
+        "title": "The Strangers: Chapter 3",
+        "type": "movie"
+      },
+      {
+        "id": 10665,
+        "posterPath": "/gwsg4qFmLOvlhwXj4OZuxfFUdP0.jpg",
+        "title": "The Strangers",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Craig McLearie"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -102,8 +196,17 @@
   ],
   "originalTitle": "Popeye 4 : Resurrection",
   "overview": "A fanatical cult resurrects Popeye, convinced they can bend his legendary strength to their will. Instead, he rises furious and uncontrollable, cutting a violent path through anyone who summoned him. As chaos spreads and the cult’s plan collapses, one determined survivor must confront the unstoppable sailor and end his rampage once and for all in this explosive finale.",
-  "popularity": 0.8826,
+  "popularity": 0.6728,
   "posterPath": "/3StKagvOBAranwkdYKgvVJps8c3.jpg",
+  "primaryTrailer": {
+    "key": "jnlFpqBa3oc",
+    "language": "en",
+    "name": "POPEYE 4: Resurrection (2026) - Trailer",
+    "official": true,
+    "publishedAt": "2026-03-25",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 5.9,
   "regionGaps": {
     "AE": {
@@ -133,7 +236,7 @@
     }
   },
   "runtime": 75,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "the epic conclusion has arrived",
   "theatricalDate": null,
@@ -143,8 +246,11 @@
   "videos": [
     {
       "key": "jnlFpqBa3oc",
+      "language": "en",
       "name": "POPEYE 4: Resurrection (2026) - Trailer",
       "official": true,
+      "publishedAt": "2026-03-25",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

@@ -103,7 +103,108 @@
   "externalIds": {
     "imdbId": "tt7395324"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/yWMnvMUiWlN1bbP4Em1psNjhyXd.jpg",
+      "/ojiMEHSmSt0PsdoRTHrdQ7IFClT.jpg",
+      "/lLGP4UNI4KFO6n7ljLUzNypFygL.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Simeon Halligan"
+    ],
+    "networks": [],
+    "posters": [
+      "/tiLqp9ML5lTpmERlRj16jwMfuFL.jpg",
+      "/iqCDDco2gUey2xDmhWqZ6O6smJc.jpg",
+      "/9Nysr3PzUVdevMEJDW8iIdB4Z8w.jpg",
+      "/6P1Z4a5Cv2If7SBKAyUDKWDX7zU.jpg",
+      "/6w6G0zpmQhn7X4MfOKjuJZPmbxM.jpg",
+      "/wnkJEMgN1Rcur5BoofyM9ndIF7s.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 966822,
+        "posterPath": "/8uolIihwip3a0OtQ5gLhjSh8URA.jpg",
+        "title": "Unit 234",
+        "type": "movie"
+      },
+      {
+        "id": 225285,
+        "posterPath": "/uqQT68BJ2Skiuk5S2elmvAijmfJ.jpg",
+        "title": "Blackwood",
+        "type": "movie"
+      },
+      {
+        "id": 287084,
+        "posterPath": "/dHXH9Gzk14am6KFFG7B3W60P5R4.jpg",
+        "title": "The Town That Dreaded Sundown",
+        "type": "movie"
+      },
+      {
+        "id": 1142414,
+        "posterPath": "/46Um9OTHNA390mMxwpSSc2m35Zp.jpg",
+        "title": "Cheat",
+        "type": "movie"
+      },
+      {
+        "id": 1018247,
+        "posterPath": "/x3G3CCvLYy4EoLuhuUB9YlReFIN.jpg",
+        "title": "MK Ultra",
+        "type": "movie"
+      },
+      {
+        "id": 31652,
+        "posterPath": "/dCPzsNt2Hznkr54J6wfGzpnE1Z4.jpg",
+        "title": "The Mean Season",
+        "type": "movie"
+      },
+      {
+        "id": 1128377,
+        "posterPath": "/rnrrZfFiUIpL00wUh15OBKStnDD.jpg",
+        "title": "In Cold Light",
+        "type": "movie"
+      },
+      {
+        "id": 656940,
+        "posterPath": "/fNQUUrtlN79pDIMAPigX8NUvNW2.jpg",
+        "title": "Body Brokers",
+        "type": "movie"
+      },
+      {
+        "id": 899294,
+        "posterPath": "/5NpXoAi3nEQkEgLO09nmotPfyNa.jpg",
+        "title": "Frank and Penelope",
+        "type": "movie"
+      },
+      {
+        "id": 13483,
+        "posterPath": "/xqooV6lR1Kdx4Q52Sim0aGbDTYP.jpg",
+        "title": "Awake",
+        "type": "movie"
+      },
+      {
+        "id": 14397,
+        "posterPath": "/mxs3ox33B3IWs6jMAS3EZ0TckXm.jpg",
+        "title": "Whisper",
+        "type": "movie"
+      },
+      {
+        "id": 916605,
+        "posterPath": "/bSqpOGzaKBdGkBLmcm1JJIVryYy.jpg",
+        "title": "The Infernal Machine",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Dean Lines",
+      "Simeon Halligan",
+      "Ray Bogdanovich"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": 4,
   "genres": [
     {
@@ -119,11 +220,44 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Jeremy Piven",
+      "Tim McInnerny",
+      "Nicholas Farrell"
+    ],
+    "country": "United Kingdom",
+    "director": "Simeon Halligan",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Thriller"
+    ],
+    "imdbId": "tt7395324",
+    "plot": "When an unemployed reporter is hypnotized as part of a past life regression event, he wakes not with memories of life as royalty or some other glamorous person, but instead finds himself haunted by the memories of a serial killer.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYWM3NWQ2MWMtZGM1OC00MGQ4LWJiMTgtZGVkMzc3Njc3YWJkXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "09 Oct 2025",
+    "runtimeMinutes": 96,
+    "writers": [
+      "Ray Bogdanovich",
+      "Dean Lines"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Past Life",
   "overview": "When an unemployed reporter is hypnotized as part of a past life regression event, he wakes not with memories of life as royalty or some other glamorous person, but instead finds himself haunted by the memories of a serial killer.",
-  "popularity": 1.1534,
+  "popularity": 1.122,
   "posterPath": "/tiLqp9ML5lTpmERlRj16jwMfuFL.jpg",
-  "rating": 5.3,
+  "primaryTrailer": {
+    "key": "-BXM3z0CGQ4",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-02-20",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 6,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -158,7 +292,7 @@
     }
   },
   "runtime": 100,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Some memories are deadly.",
   "theatricalDate": "2026-03-20",
@@ -168,12 +302,15 @@
   "videos": [
     {
       "key": "-BXM3z0CGQ4",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-02-20",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 6,
+  "voteCount": 7,
   "watchProviders": {
     "GB": {
       "ads": [],
@@ -199,7 +336,18 @@
           "name": "Sky Store"
         }
       ],
-      "flatrate": [],
+      "flatrate": [
+        {
+          "id": 99,
+          "logoPath": "/58O6yqUFM6qoOiBNAddJs7xNKc.png",
+          "name": "Shudder"
+        },
+        {
+          "id": 204,
+          "logoPath": "/yb4PbHPVpvJ2JizOuZoJSLXsjcG.png",
+          "name": "Shudder Amazon Channel"
+        }
+      ],
       "free": [],
       "link": "https://www.themoviedb.org/movie/1533222-past-life/watch?locale=GB",
       "rent": [
@@ -254,7 +402,18 @@
           "name": "Fandango At Home"
         }
       ],
-      "flatrate": [],
+      "flatrate": [
+        {
+          "id": 2383,
+          "logoPath": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name": "Philo"
+        },
+        {
+          "id": 99,
+          "logoPath": "/58O6yqUFM6qoOiBNAddJs7xNKc.png",
+          "name": "Shudder"
+        }
+      ],
       "free": [
         {
           "id": 212,

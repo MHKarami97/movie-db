@@ -89,7 +89,112 @@
     "imdbId": "tt34378250",
     "wikidataId": "Q134114137"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/zD8AaOuVE0YCXixuTztxsWnIGfM.jpg",
+      "/o4LNshlrbwNFmyiYs77PFULxjYG.jpg",
+      "/eeeYmXA5MpGdWtpFx6LCYsAj71t.jpg",
+      "/7Ky0JJhd23Idrjv9LxGBv3yd4mC.jpg",
+      "/k8PxcZpJIxUySTxr7gENqGYHUX4.jpg",
+      "/4ATeMElO9zBqppFPJ4oq5S19CIG.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Mark Heyman"
+    ],
+    "homepage": "https://www.vert-ent.com/library/pendulum",
+    "networks": [],
+    "posters": [
+      "/zspiaAnb9UPvmo3q1tPbqNSR0NI.jpg",
+      "/io2w1IcXJOC5JdgOtEukGkV4dw4.jpg",
+      "/shu3m0eShymGekTJW3X5ffEhlLB.jpg",
+      "/oAjHDlaGHHWVZ0OcnadHPm8YIE.jpg",
+      "/kxnDvN5Cm3IMPHuC5mEHuXNu4OI.jpg",
+      "/yaBpBul3BGLCaktYNsqEE6LsqEH.jpg",
+      "/uiTu2mchhaVzKtjDKvHfLJHEW3B.jpg",
+      "/vdrexOVzQcLHwkJGpJlKl4cJE8R.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 306947,
+        "posterPath": "/esubm23z8N5JUA1wQ5yLSjLicDx.jpg",
+        "title": "The Invitation",
+        "type": "movie"
+      },
+      {
+        "id": 547565,
+        "posterPath": "/rqs2CXpc4d5FzeP1EZCYItAVo81.jpg",
+        "title": "The Night House",
+        "type": "movie"
+      },
+      {
+        "id": 41505,
+        "posterPath": "/3GWyCrlyYU1gOEP0knib8IDuQtc.jpg",
+        "title": "6 Souls",
+        "type": "movie"
+      },
+      {
+        "id": 1089123,
+        "posterPath": "/nEWbEBs8BalwasA4Un8rll3kauT.jpg",
+        "title": "Daddy's Head",
+        "type": "movie"
+      },
+      {
+        "id": 474764,
+        "posterPath": "/yake2myhbW7c6dKbmwYDy1i40bm.jpg",
+        "title": "The Lodge",
+        "type": "movie"
+      },
+      {
+        "id": 28942,
+        "posterPath": "/zSEt4QXRI4Gypd9xvzvucOmPNl5.jpg",
+        "title": "The Brood",
+        "type": "movie"
+      },
+      {
+        "id": 423108,
+        "posterPath": "/xbSuFiJbbBWCkyCCKIMfuDCA4yV.jpg",
+        "title": "The Conjuring: The Devil Made Me Do It",
+        "type": "movie"
+      },
+      {
+        "id": 310131,
+        "posterPath": "/zap5hpFCWSvdWSuPGAQyjUv2wAC.jpg",
+        "title": "The Witch",
+        "type": "movie"
+      },
+      {
+        "id": 458723,
+        "posterPath": "/ux2dU1jQ2ACIMShzB3yP93Udpzc.jpg",
+        "title": "Us",
+        "type": "movie"
+      },
+      {
+        "id": 74725,
+        "posterPath": "/qwT2I3ons0oD58jIppKmd4qLtvB.jpg",
+        "title": "Kill List",
+        "type": "movie"
+      },
+      {
+        "id": 1272837,
+        "posterPath": "/kK1BGkG3KAvWB0WMV1DfOx9yTMZ.jpg",
+        "title": "28 Years Later: The Bone Temple",
+        "type": "movie"
+      },
+      {
+        "id": 882598,
+        "posterPath": "/aPqcQwu4VGEewPhagWNncDbJ9Xp.jpg",
+        "title": "Smile",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Mark Heyman"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -102,7 +207,17 @@
     }
   ],
   "id": 1380163,
-  "keywords": [],
+  "keywords": [
+    "aftermath",
+    "paranoia",
+    "new mexico",
+    "new age",
+    "spirituality",
+    "trust",
+    "retreat",
+    "young couple",
+    "post traumatic growth"
+  ],
   "languages": [
     {
       "code": "en",
@@ -133,7 +248,7 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Pendulum",
   "overview": "As Abigail falls under the spell of a new-age retreat leader, Patrick's paranoia and fear intensifies. Is he losing his wife to a cult, or losing his mind? He must determine what's real before it’s too late.",
-  "popularity": 2.3577,
+  "popularity": 2.7962,
   "posterPath": "/zspiaAnb9UPvmo3q1tPbqNSR0NI.jpg",
   "primaryTrailer": {
     "key": "0z9o6EP6wvw",
@@ -173,7 +288,7 @@
     }
   },
   "runtime": 109,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "Surrender completely.",
   "theatricalDate": "2027-01-01",

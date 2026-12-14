@@ -70,7 +70,96 @@
   "externalIds": {
     "imdbId": "tt40398957"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [
+      "/hYj6z0w2fJd4VCrwwTerwtpR3i2.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Cheng Liang"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 8284,
+        "posterPath": "/5e4hjFt3V8LTUXPxvZ2plPpgGLk.jpg",
+        "title": "The Limits of Control",
+        "type": "movie"
+      },
+      {
+        "id": 365719,
+        "posterPath": "/xU22p0KtllkBTEYdAi9xM428SNa.jpg",
+        "title": "The Witness",
+        "type": "movie"
+      },
+      {
+        "id": 628847,
+        "posterPath": "/6tpAPeuuqbVnYWWPoOLEDLSBU7a.jpg",
+        "title": "Trap House",
+        "type": "movie"
+      },
+      {
+        "id": 1227816,
+        "posterPath": "/vfEG79SQIg3p6B8rBLVeIo2BBhb.jpg",
+        "title": "Red Right Hand",
+        "type": "movie"
+      },
+      {
+        "id": 835112,
+        "posterPath": "/1MGcMWgxYPFrBMjIAHcQqmsOIGS.jpg",
+        "title": "Ted Bundy: American Boogeyman",
+        "type": "movie"
+      },
+      {
+        "id": 1024627,
+        "posterPath": "/uj6BjK7OXSCDhg0AjC2duL34vwQ.jpg",
+        "title": "The System",
+        "type": "movie"
+      },
+      {
+        "id": 1146344,
+        "posterPath": "/u9ebASTgYomEuSeAIL1siPpJxiy.jpg",
+        "title": "Misdirection",
+        "type": "movie"
+      },
+      {
+        "id": 1180906,
+        "posterPath": "/6MpAklfzhbIqonqt54MyGciDTjS.jpg",
+        "title": "Desert Dawn",
+        "type": "movie"
+      },
+      {
+        "id": 27004,
+        "posterPath": "/e5B7nG6xREL6lNnS34ZoAvXbB9l.jpg",
+        "title": "Ca$h",
+        "type": "movie"
+      },
+      {
+        "id": 21594,
+        "posterPath": "/1RwM1jUx5XV4Q9DxcOVubmk5laH.jpg",
+        "title": "The Blue Gardenia",
+        "type": "movie"
+      },
+      {
+        "id": 974453,
+        "posterPath": "/urQRTWxekNi6OS7RP5vWblEssQj.jpg",
+        "title": "Absolution",
+        "type": "movie"
+      },
+      {
+        "id": 20637,
+        "posterPath": "/gCaWBW6qQ0otWliRi0Gs4bAzgDX.jpg",
+        "title": "Panic",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Cheng Liang"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": 60,
   "genres": [
     {
@@ -90,9 +179,36 @@
       "name": "Chinese"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Yuchang Peng",
+      "Yuxi Ding",
+      "Enxi Deng"
+    ],
+    "country": "China",
+    "director": "Liang Cheng",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "imdbId": "tt40398957",
+    "imdbRating": 5.9,
+    "imdbVotes": 23,
+    "language": "Chinese",
+    "plot": "Two genius teenagers, Liu Quanlong and Chen Lun, from vastly different backgrounds, are unexpectedly swapped in life. Their lives mirror each other, and an adventure of destiny begins. GAME START.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjdkMjdlOTQtNGE2OC00MjQxLTk5MmUtZjIxYTI5YmZiODdmXkEyXkFqcGc@._V1_QL75_UY562_CR11,0,380,562_.jpg",
+    "released": "04 Apr 2026",
+    "runtimeMinutes": 96,
+    "writers": [
+      "Liang Cheng"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "天才游戏",
   "overview": "The story tells the story of Liu Quan Long, a lowly born and independent struggling young man who got the opportunity to exchange his life with a boy from another class in a famous university. Unexpectedly, what was waiting for him was a thrilling game.  Liu Quan Long is an impoverished young man who can't afford to go to university but has a great talent. Before meeting Chen Lun, he was an Internet cafe administrator outside the university who would never be noticed.  Chen Lun has a distinguished family and studied at an elite university just across the street from an internet cafe, but he had no intention of going to school. In order to cope with his parents abroad, he offered Liu Quan Long an invitation to the game of \"identity exchange\" and asked Liu Quan Long to replace him.",
-  "popularity": 1.1297,
+  "popularity": 1.0571,
   "posterPath": "/9hXg73Gosne5bLHbo23Bh0oGR1R.jpg",
   "primaryTrailer": null,
   "rating": 5.2,
@@ -125,7 +241,7 @@
     }
   },
   "runtime": 96,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-04-04",

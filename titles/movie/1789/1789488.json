@@ -60,6 +60,30 @@
       "id": 3400197,
       "name": "Jenna Briggs",
       "profilePath": null
+    },
+    {
+      "character": "Mark the Receptionist",
+      "id": 1519703,
+      "name": "Robert Michael Anderson",
+      "profilePath": "/vOrlsZl81UrlfdH1JrFzmDLL4O7.jpg"
+    },
+    {
+      "character": "Danny",
+      "id": 4867267,
+      "name": "Timothy Mantil",
+      "profilePath": null
+    },
+    {
+      "character": "Uber Driver",
+      "id": 6528926,
+      "name": "Zach Blaesi",
+      "profilePath": null
+    },
+    {
+      "character": "Bicyclist",
+      "id": 6528927,
+      "name": "Topher Booth",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -72,7 +96,98 @@
   "countries": [],
   "digitalDate": "2027-04-30",
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "budget": 6000,
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Jesse Eastman"
+    ],
+    "networks": [],
+    "posters": [
+      "/gBWqzIJTat91skNdwmuJA6Ke85d.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 433503,
+        "posterPath": "/5D9mvVo7nJ7YYZXoNKQiABYAR55.jpg",
+        "title": "The House of Tomorrow",
+        "type": "movie"
+      },
+      {
+        "id": 436459,
+        "posterPath": "/uJMknKxZagbhAYiiMjEaFnsZzRR.jpg",
+        "title": "Almost Friends",
+        "type": "movie"
+      },
+      {
+        "id": 27834,
+        "posterPath": "/qembyZYP4BSGoh9djmh8ga2nVfG.jpg",
+        "title": "CQ",
+        "type": "movie"
+      },
+      {
+        "id": 419459,
+        "posterPath": "/p7RVsyi67S95RyNJjX99E1MaOsA.jpg",
+        "title": "Landline",
+        "type": "movie"
+      },
+      {
+        "id": 172631,
+        "posterPath": "/RiUNV96HPP14OfB7ILEOe2Vj26.jpg",
+        "title": "Family Weekend",
+        "type": "movie"
+      },
+      {
+        "id": 673159,
+        "posterPath": "/y5QXP7qdwtPRiZy6cQTjRoaTXuW.jpg",
+        "title": "Hooking Up",
+        "type": "movie"
+      },
+      {
+        "id": 259956,
+        "posterPath": "/h2V85AL6bt5jQi7rLHKy9CSLlFd.jpg",
+        "title": "About Alex",
+        "type": "movie"
+      },
+      {
+        "id": 833257,
+        "posterPath": "/ziDXGs2Up7o51Lp55zAeyrQo6JH.jpg",
+        "title": "Juniper",
+        "type": "movie"
+      },
+      {
+        "id": 95755,
+        "posterPath": "/z7j98OiCC6v0gOXJ9VF5t2kV169.jpg",
+        "title": "Small Apartments",
+        "type": "movie"
+      },
+      {
+        "id": 1161617,
+        "posterPath": "/4PeJrEYkngzkksUCGHr1b6bEAa0.jpg",
+        "title": "Code 3",
+        "type": "movie"
+      },
+      {
+        "id": 1245859,
+        "posterPath": "/uF2qGFP5uL7UWk9h1xDZpWV2P8t.jpg",
+        "title": "Savage House",
+        "type": "movie"
+      },
+      {
+        "id": 305937,
+        "posterPath": "/rwhlCAW285XyDdN0PRlKYxzp68g.jpg",
+        "title": "The Racer",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jesse Eastman"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -94,8 +209,9 @@
   ],
   "originalTitle": "CANVASES",
   "overview": "An anthology film about the messiness of love and being human.",
-  "popularity": 0.6473,
+  "popularity": 0.349,
   "posterPath": "/gBWqzIJTat91skNdwmuJA6Ke85d.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -125,7 +241,7 @@
     }
   },
   "runtime": 74,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,

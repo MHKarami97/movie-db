@@ -60,6 +60,66 @@
       "id": 6240814,
       "name": "Neydan Ricardo",
       "profilePath": null
+    },
+    {
+      "character": "Gloria",
+      "id": 6240815,
+      "name": "Bianca Vergara",
+      "profilePath": null
+    },
+    {
+      "character": "Imelda",
+      "id": 6240816,
+      "name": "Celina Alejandra Guzmán",
+      "profilePath": null
+    },
+    {
+      "character": "Pitufo",
+      "id": 6240817,
+      "name": "Alejandro Vázquez",
+      "profilePath": null
+    },
+    {
+      "character": "Ezequiel",
+      "id": 6240818,
+      "name": "Bryan Licon Morales",
+      "profilePath": null
+    },
+    {
+      "character": "El Memín",
+      "id": 6240819,
+      "name": "Luis Guillén",
+      "profilePath": null
+    },
+    {
+      "character": "El Chompiras",
+      "id": 6240820,
+      "name": "Julian Ríos Hernández",
+      "profilePath": null
+    },
+    {
+      "character": "Prócoro",
+      "id": 6240821,
+      "name": "Manuel Alvarado",
+      "profilePath": null
+    },
+    {
+      "character": "Trailero",
+      "id": 6240822,
+      "name": "Carlos Baeza",
+      "profilePath": null
+    },
+    {
+      "character": "El Talegas",
+      "id": 6240823,
+      "name": "Carlos Mata",
+      "profilePath": null
+    },
+    {
+      "character": "Joven Tatuado",
+      "id": 6240824,
+      "name": "Christian Oberlin",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -110,7 +170,107 @@
     "imdbId": "tt37660509",
     "wikidataId": "Q135686753"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/hcPbtkReett3egrOnQRII2PqqvK.jpg",
+      "/rG4l5ICADDRUduB7MnehoZCdmBP.jpg",
+      "/zIdAIzMf8FY7FtGLI2YTcVTmpeL.jpg",
+      "/rjGSQKTA6SlbF9YtPDGw65HzqqG.jpg",
+      "/14AFQP9YsGxVVHgUSLP8CEIqCGK.jpg",
+      "/5HuHvXKpTrOr2jPceLLC5wyg0Fx.jpg",
+      "/eDISHt5bp5Yja9jtafKt56gYvuy.jpg",
+      "/2HNvyzG0vsuB6jnCaH4Yv5NbEw6.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "David Pablos"
+    ],
+    "networks": [],
+    "posters": [
+      "/u169hcLX3OsM9eRs4wtIzi0ymGZ.jpg",
+      "/iLYxr0OqWZiFJsJJxsTzWA7GBgq.jpg",
+      "/8hL6aEwPfAsrSVLvbfZ3QA7I7gA.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 40814,
+        "posterPath": "/tstF6JMrZe75AdEAoPejwPrDfMA.jpg",
+        "title": "Crimes of Passion",
+        "type": "movie"
+      },
+      {
+        "id": 1084409,
+        "posterPath": "/oKsS2mUf87ClNjrruq8s0aXrDSb.jpg",
+        "title": "A Talent for Murder",
+        "type": "movie"
+      },
+      {
+        "id": 605542,
+        "posterPath": "/gB2itwKca8jKk0SAkWV3NUkzmYu.jpg",
+        "title": "Lost in the Night",
+        "type": "movie"
+      },
+      {
+        "id": 928270,
+        "posterPath": "/rtbZAMcriHlHmB24GhBRlLa29dA.jpg",
+        "title": "Heatwave",
+        "type": "movie"
+      },
+      {
+        "id": 30888,
+        "posterPath": "/ochA71smYq0mNuoHUvDdjycCclx.jpg",
+        "title": "The Coming of Sin",
+        "type": "movie"
+      },
+      {
+        "id": 435036,
+        "posterPath": "/sMi0sz3qnj2xBdT0tfHlqnw5zIh.jpg",
+        "title": "A Crooked Somebody",
+        "type": "movie"
+      },
+      {
+        "id": 846433,
+        "posterPath": "/pXC8JJbfnRWtbD8i2yKFqqWEO4X.jpg",
+        "title": "The Enforcer",
+        "type": "movie"
+      },
+      {
+        "id": 642803,
+        "posterPath": "/28bglTF4bqQwyXWoS8pawIY5AOT.jpg",
+        "title": "Òlòtūré",
+        "type": "movie"
+      },
+      {
+        "id": 893086,
+        "posterPath": "/mXJ2xI7B0Z9WxDjyv18anPsOxeE.jpg",
+        "title": "The Good Neighbor",
+        "type": "movie"
+      },
+      {
+        "id": 721452,
+        "posterPath": "/i4kPwXPlM1iy8Jf3S1uuLuwqQAV.jpg",
+        "title": "One Night in Bangkok",
+        "type": "movie"
+      },
+      {
+        "id": 18900,
+        "posterPath": "/sPEvsif5Y70mfVvtU39iOyrVJdF.jpg",
+        "title": "In Cold Blood",
+        "type": "movie"
+      },
+      {
+        "id": 340540,
+        "posterPath": "/494Xmj3goZd4qPSCb6giqwzjlow.jpg",
+        "title": "Erótica",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "David Pablos"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -127,18 +287,55 @@
     }
   ],
   "id": 1517123,
-  "keywords": [],
+  "keywords": [
+    "prostitute",
+    "male homosexuality",
+    "lgbt",
+    "paranoid",
+    "malicious",
+    "gay theme",
+    "intimate",
+    "provocative",
+    "romantic"
+  ],
   "languages": [
     {
       "code": "es",
       "name": "Spanish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Victor Prieto Simental",
+      "Osvaldo Sanchez"
+    ],
+    "awards": "1 nomination total",
+    "country": "Mexico, France",
+    "director": "David Pablos",
+    "fetchedAt": 1797453698632,
+    "genres": [],
+    "imdbId": "tt37660509",
+    "language": "Spanish",
+    "plot": "A drifter who sleeps with truckers meets a reserved driver and joins him hauling freight across northern Mexico. As they grow closer on the road, the drifter's past threatens them both.",
+    "runtimeMinutes": 93,
+    "writers": [],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "En el camino",
   "overview": "Veneno, a rebellious young drifter, frequents roadside diners where he sleeps with truck drivers. Urgently needing a ride, he meets Muñeco, a hard-edged driver who keeps to himself. He convinces Muñeco to take him deep into the hyper-masculine world of long-haul trucking across the north of Mexico. As they travel together and an unexpected intimacy builds between them, shadows from Veneno’s past resurface, putting both their lives at risk.",
-  "popularity": 1.8205,
+  "popularity": 1.6784,
   "posterPath": "/u169hcLX3OsM9eRs4wtIzi0ymGZ.jpg",
-  "rating": 8.4,
+  "primaryTrailer": {
+    "key": "vDFkdSdYiEs",
+    "language": "en",
+    "name": "On The Road | Official US Trailer UHD | Strand Releasing",
+    "official": true,
+    "publishedAt": "2026-09-24",
+    "size": 2160,
+    "type": "Trailer"
+  },
+  "rating": 8.3,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -167,7 +364,7 @@
     }
   },
   "runtime": 93,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-10-28",
@@ -177,17 +374,23 @@
   "videos": [
     {
       "key": "vDFkdSdYiEs",
+      "language": "en",
       "name": "On The Road | Official US Trailer UHD | Strand Releasing",
       "official": true,
+      "publishedAt": "2026-09-24",
+      "size": 2160,
       "type": "Trailer"
     },
     {
       "key": "92gV-ObLHos",
+      "language": "en",
       "name": "ON THE ROAD International Trailer",
       "official": true,
+      "publishedAt": "2025-08-26",
+      "size": 2160,
       "type": "Trailer"
     }
   ],
-  "voteCount": 78,
+  "voteCount": 82,
   "watchProviders": {}
 }

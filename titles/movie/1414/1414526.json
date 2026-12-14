@@ -60,6 +60,18 @@
       "id": 1384886,
       "name": "Estéban",
       "profilePath": "/amXtFeWybKgSn6kd1D9rgm6V1Vp.jpg"
+    },
+    {
+      "character": "",
+      "id": 5079,
+      "name": "Gilbert Melki",
+      "profilePath": "/f1TwBvQV0vJTzpws5EL4On9Fb9n.jpg"
+    },
+    {
+      "character": "An eccentric client",
+      "id": 3879834,
+      "name": "Justine Tristan Dartois",
+      "profilePath": "/wGlhtSC6nLbSRyQ8wbU0CouVM54.jpg"
     }
   ],
   "companies": [
@@ -104,7 +116,104 @@
     "imdbId": "tt35659369",
     "wikidataId": "Q140566538"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/huCxVMUYNKRswRoF1TuHCpArZlF.jpg",
+      "/h3aEvb0AAmgEI8K8zZbL9ThiCOT.jpg",
+      "/2kv967mfEEIpjax74OcdpybvlbI.jpg",
+      "/w4qw6Xxv8looA5GeXrViBeIBEbV.jpg",
+      "/fKfS1P8mSv1MDyASCfNzSp2QpA8.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Léa Domenach"
+    ],
+    "networks": [],
+    "posters": [
+      "/f3mhBK3d3XrQdjntQ4P6R3v7BIf.jpg",
+      "/fwpqKQy2O1q7N9phbqmJWRwyLbq.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 34461,
+        "posterPath": "/GaiN6EjIlY6wiPynV5XAG1mCrX.jpg",
+        "title": "Alice's Adventures in Wonderland",
+        "type": "movie"
+      },
+      {
+        "id": 338958,
+        "posterPath": "/uyNLq2Dc3s4IOdcYTU8ZtM2lTjb.jpg",
+        "title": "Disenchanted",
+        "type": "movie"
+      },
+      {
+        "id": 10353,
+        "posterPath": "/c1xMb4GfTuyKSRUoeewBF27dtKa.jpg",
+        "title": "The Visitors II: The Corridors of Time",
+        "type": "movie"
+      },
+      {
+        "id": 73191,
+        "posterPath": "/mKGGzL6o27cOurOO0gCUopDCxts.jpg",
+        "title": "The Nutcracker",
+        "type": "movie"
+      },
+      {
+        "id": 407655,
+        "posterPath": "/qtxOA6Sb8lK1PfRiwduxYVuzaEv.jpg",
+        "title": "A Cinderella Story: If the Shoe Fits",
+        "type": "movie"
+      },
+      {
+        "id": 18973,
+        "posterPath": "/5vjqG69ktqkWjmrzdUKuRDDcJF4.jpg",
+        "title": "Cinderfella",
+        "type": "movie"
+      },
+      {
+        "id": 25898,
+        "posterPath": "/iN8B54ymwiLJmnbz5iluqbsit1e.jpg",
+        "title": "Babes in Toyland",
+        "type": "movie"
+      },
+      {
+        "id": 826953,
+        "posterPath": "/gXyv8pAHhJGhTS1MkQf96VHUAVO.jpg",
+        "title": "Better Nate Than Ever",
+        "type": "movie"
+      },
+      {
+        "id": 37719,
+        "posterPath": "/A4YDGfJwaG7aMxDVrVJsOHJ7ufK.jpg",
+        "title": "A Night at the Opera",
+        "type": "movie"
+      },
+      {
+        "id": 405314,
+        "posterPath": "/fo9LoPjqK7wLv7g7zZM1LcnqsVg.jpg",
+        "title": "My Little Pony: Equestria Girls - Legend of Everfree",
+        "type": "movie"
+      },
+      {
+        "id": 438747,
+        "posterPath": "/zj82L9maBSW6CAVZltBoFBSuTk1.jpg",
+        "title": "Tangled: Before Ever After",
+        "type": "movie"
+      },
+      {
+        "id": 22586,
+        "posterPath": "/f5YvIPrkJ9HCsNbgzWJJyxXVNhj.jpg",
+        "title": "The Swan Princess",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Léa Domenach",
+      "Clémence Dargent"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -121,7 +230,16 @@
     }
   ],
   "id": 1414526,
-  "keywords": [],
+  "keywords": [
+    "sexuality",
+    "marriage",
+    "musical",
+    "romcom",
+    "renaissance",
+    "musical adaptation",
+    "fantasy",
+    "french"
+  ],
   "languages": [
     {
       "code": "fr",
@@ -130,7 +248,7 @@
   ],
   "originalTitle": "Peau d'homme",
   "overview": "In 1480, or thereabouts, as Princess Blanche prepares to unite with the handsome prince of a neighboring kingdom, her father decides to marry her to Melchior, his coarse army commander whom she barely knows. Devastated, she asks for the help of her godmother, who reveals that she is in possession of a mysterious “skin” which, once worn, will allow Blanche to become a man and thus get to know her fiancé incognito.",
-  "popularity": 0.8967,
+  "popularity": 0.7702,
   "posterPath": "/f3mhBK3d3XrQdjntQ4P6R3v7BIf.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -158,7 +276,7 @@
   },
   "releaseDates": {},
   "runtime": 104,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

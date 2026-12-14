@@ -60,6 +60,12 @@
       "id": 4068720,
       "name": "Alessia Franchin",
       "profilePath": null
+    },
+    {
+      "character": "Bojan",
+      "id": 2971924,
+      "name": "Livio Pacella",
+      "profilePath": "/6pEYIxmvDaGHdFiE30qv8xNhZKM.jpg"
     }
   ],
   "companies": [
@@ -129,7 +135,104 @@
     "imdbId": "tt38813823",
     "wikidataId": "Q137717822"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/wxCNqufTJVRZh8KKonmdsKUa0H5.jpg",
+      "/7pb2w9DjRMz60ZnZYMdlLuvRPaK.jpg",
+      "/oIasXEZRc0flIF5xmm96lWuLEEs.jpg",
+      "/x0dxEEKTH84CoV1YONl3YpgYmK9.jpg",
+      "/pnhmPj9Yc58ZHFhvKaAYO4wFgnl.jpg",
+      "/1ZdSV0P52LzSH4QPcAMMyo7yohy.jpg",
+      "/5JCMDqyVYMNP6Nfj7mI2U3nHcRY.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Matteo Oleotto"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1570488,
+        "posterPath": "/zvsNAohDHRWcGvbPSD7r3WojpKb.jpg",
+        "title": "A Dog's Perfect Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 858408,
+        "posterPath": "/eYWdLZCS9W1Xli9bynzFSddLx02.jpg",
+        "title": "Dog Gone",
+        "type": "movie"
+      },
+      {
+        "id": 41496,
+        "posterPath": "/gHV1B2wNGahuMCH7ST3osXGs2Cf.jpg",
+        "title": "A Dog Year",
+        "type": "movie"
+      },
+      {
+        "id": 24251,
+        "posterPath": "/iwbvzY1jwcxbJOoP17bAgOTBr30.jpg",
+        "title": "I Want a Dog for Christmas, Charlie Brown",
+        "type": "movie"
+      },
+      {
+        "id": 25059,
+        "posterPath": "/kfYawa9SF9MQ3ae0TXAfhDLFGv7.jpg",
+        "title": "Homeward Bound II: Lost in San Francisco",
+        "type": "movie"
+      },
+      {
+        "id": 673159,
+        "posterPath": "/y5QXP7qdwtPRiZy6cQTjRoaTXuW.jpg",
+        "title": "Hooking Up",
+        "type": "movie"
+      },
+      {
+        "id": 83186,
+        "posterPath": "/k6IvmVvfsoIL8HNVusb4oAQr6Rk.jpg",
+        "title": "Wrong",
+        "type": "movie"
+      },
+      {
+        "id": 761548,
+        "posterPath": "/2MJo65VVurU1GKqr0oDHBim0as4.jpg",
+        "title": "Pups Alone",
+        "type": "movie"
+      },
+      {
+        "id": 27985,
+        "posterPath": "/bHtNHOiSmfX1KlJwc9Jvc8sYcjB.jpg",
+        "title": "Far from Home: The Adventures of Yellow Dog",
+        "type": "movie"
+      },
+      {
+        "id": 39180,
+        "posterPath": "/29iKqRGRcNqhrT710ohxVq5WwcE.jpg",
+        "title": "See Spot Run",
+        "type": "movie"
+      },
+      {
+        "id": 54540,
+        "posterPath": "/k3IHj3utp8m0X1KpNHyfOIsypE1.jpg",
+        "title": "Beverly Hills Chihuahua 2",
+        "type": "movie"
+      },
+      {
+        "id": 42269,
+        "posterPath": "/zGGWYpiKNwjpKxelPxOMqJnUgDs.jpg",
+        "title": "We All Loved Each Other So Much",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Matteo Oleotto",
+      "Salvatore De Mola",
+      "Pierpaolo Piciarelli"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -142,19 +245,51 @@
     }
   ],
   "id": 1558049,
-  "keywords": [],
+  "keywords": [
+    "reward",
+    "lost dog"
+  ],
   "languages": [
     {
       "code": "it",
       "name": "Italian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Giuseppe Battiston",
+      "Alessia Franchin",
+      "Vlasto Ivanovic"
+    ],
+    "country": "Italy, Slovenia",
+    "director": "Matteo Oleotto",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Thriller"
+    ],
+    "imdbId": "tt38813823",
+    "imdbVotes": 44,
+    "language": "Italian",
+    "plot": "The Christmas that we all know with the lights, the fir tree and the manger, is not the same of Petra and Jure, two brothers who live below zero. Used to freezing temperatures they wonder if there is an escape for people like them?",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDRmODFiZjUtMWVjMi00NTM4LTkwOGUtMjZkNWYxNmYyNzlhXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "08 Jan 2026",
+    "runtimeMinutes": 101,
+    "writers": [
+      "Salvatore De Mola",
+      "Matteo Oleotto",
+      "Pier Paolo Piciarelli"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Ultimo schiaffo",
   "overview": "Siblings Petra and Jure want to re-purpose their old lakeside house. To raise money for such a venture, they get involved in the search for a lost dog, hoping to get a substantial financial reward. They cross paths with the ruthless entrepreneur Nicola. When their plan turns sour, Christmas turns into a nightmare riddled with slaps and plot twists.",
-  "popularity": 0.7904,
+  "popularity": 1.2033,
   "posterPath": "/n2sbQqpS0e1C0YpIGdJ0C2CDQIB.jpg",
   "primaryTrailer": null,
-  "rating": 7.3,
+  "rating": 6.8,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -179,7 +314,7 @@
   },
   "releaseDates": {},
   "runtime": 100,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -187,6 +322,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 5,
+  "voteCount": 6,
   "watchProviders": {}
 }

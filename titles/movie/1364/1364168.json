@@ -55,7 +55,97 @@
     "imdbId": "tt33451030",
     "wikidataId": "Q141659870"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/fZET7t09TAgxFw80tYzqBsjtjb6.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Manu Herrera"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1356236,
+        "posterPath": "/hBJdzKPeDaC96AzlrtMWBomYSZV.jpg",
+        "title": "Saint Catherine",
+        "type": "movie"
+      },
+      {
+        "id": 1029235,
+        "posterPath": "/qpdFKDvJS7oLKTcBLXOaMwUESbs.jpg",
+        "title": "Azrael",
+        "type": "movie"
+      },
+      {
+        "id": 715123,
+        "posterPath": "/bXLVZGgLgd7OwbfP6fC5GCfrxuD.jpg",
+        "title": "Books of Blood",
+        "type": "movie"
+      },
+      {
+        "id": 785759,
+        "posterPath": "/a6JHz23BOfbzWxL5JsrBWQHqMuh.jpg",
+        "title": "Two Witches",
+        "type": "movie"
+      },
+      {
+        "id": 2662,
+        "posterPath": "/29c2qgXmSREosLBevOILEuMWzQC.jpg",
+        "title": "House of 1000 Corpses",
+        "type": "movie"
+      },
+      {
+        "id": 30694,
+        "posterPath": "/nhQwgcIDD5XcKWLMLyrgqY4bFZd.jpg",
+        "title": "The Resurrected",
+        "type": "movie"
+      },
+      {
+        "id": 808396,
+        "posterPath": "/5kiLS9nsSJxDdlYUyYGiSUt8Fi8.jpg",
+        "title": "God Is a Bullet",
+        "type": "movie"
+      },
+      {
+        "id": 874728,
+        "posterPath": "/5TcVPNaoIlfQHJchqYQ7mehBcaH.jpg",
+        "title": "The Secret of Sinchanee",
+        "type": "movie"
+      },
+      {
+        "id": 1426297,
+        "posterPath": "/ixWeYfvXT9AbfM0QPb9kwbVLbLV.jpg",
+        "title": "Play Dead",
+        "type": "movie"
+      },
+      {
+        "id": 609972,
+        "posterPath": "/wRy3SwJFE55iL2bfKqECzP2qyrd.jpg",
+        "title": "Paranormal Activity: Next of Kin",
+        "type": "movie"
+      },
+      {
+        "id": 9003,
+        "posterPath": "/3Z0oPHyLnk3Vx6ZMC1MiVwIrKhO.jpg",
+        "title": "Hellraiser",
+        "type": "movie"
+      },
+      {
+        "id": 354251,
+        "posterPath": "/ehXtB1jlMx8FBlsX9JLhSQkvlZp.jpg",
+        "title": "Southbound",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Javier Fernández Moratalla",
+      "Manu Herrera"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -64,7 +154,10 @@
     }
   ],
   "id": 1364168,
-  "keywords": [],
+  "keywords": [
+    "ritual sacrifice",
+    "1990s"
+  ],
   "languages": [
     {
       "code": "es",
@@ -73,7 +166,7 @@
   ],
   "originalTitle": "El ritual de Lily",
   "overview": "Four friends travel to an isolated house to perform a witchcraft ritual.",
-  "popularity": 0.6676,
+  "popularity": 0.5479,
   "posterPath": "/ryRhUfyF9j4Ty01gnZyZkJCshTs.jpg",
   "primaryTrailer": null,
   "rating": 5.6,
@@ -108,7 +201,7 @@
     }
   },
   "runtime": 105,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

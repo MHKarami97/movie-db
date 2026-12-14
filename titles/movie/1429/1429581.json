@@ -93,7 +93,105 @@
     "imdbId": "tt43622004",
     "wikidataId": "Q140363103"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/cP0o5mz8bbfb5jz4xBL4mIxR3h9.jpg",
+      "/zdhf2D7BTjR7zZYQF9PjatOR0ww.jpg",
+      "/2AZbbqhJdRsOJhOavkUMFLqBllU.jpg",
+      "/4ecM3inxnQx7X31qpoom6WkEdYS.jpg",
+      "/5JVlhBaEuG7lmc67XP7PuH7I4U.jpg",
+      "/c5BY7xxAKmntQDHJs62OMii81yc.jpg",
+      "/azHPsIjY9Hoa33iHJWGI3heZHTt.jpg"
+    ],
+    "collection": "Ducobu Collection",
+    "creators": [],
+    "directors": [
+      "Élie Semoun"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 864388,
+        "posterPath": "/8j9iIwxFal1Nq8NY4MSLC6Y6bLE.jpg",
+        "title": "Mickey's Tale of Two Witches",
+        "type": "movie"
+      },
+      {
+        "id": 1564831,
+        "posterPath": "/bLBhICyMLetKIzLg6rKHiUp9kaL.jpg",
+        "title": "Tombé du ciel",
+        "type": "movie"
+      },
+      {
+        "id": 119738,
+        "posterPath": "/lR1ssqRzslQx9WtTOKnfgqbNB1y.jpg",
+        "title": "Thunderstruck",
+        "type": "movie"
+      },
+      {
+        "id": 39345,
+        "posterPath": "/35bR7hYwUNzNF0HNFxM3rv5OxtS.jpg",
+        "title": "Casper Meets Wendy",
+        "type": "movie"
+      },
+      {
+        "id": 823609,
+        "posterPath": "/fD3w59S1e3otqTMQDzxLq24khUf.jpg",
+        "title": "Monster Family 2",
+        "type": "movie"
+      },
+      {
+        "id": 256051,
+        "posterPath": "/c9gj9VpmV1uMwulYdPTxyQFBsHi.jpg",
+        "title": "Curious George: A Halloween Boo Fest",
+        "type": "movie"
+      },
+      {
+        "id": 481084,
+        "posterPath": "/q1epO0eO8DWu8Vo8tPfvVlzW48T.jpg",
+        "title": "The Addams Family",
+        "type": "movie"
+      },
+      {
+        "id": 398929,
+        "posterPath": "/xN6pPLlCDDXYhRhLm9KPPJKdOAh.jpg",
+        "title": "Alibi.com",
+        "type": "movie"
+      },
+      {
+        "id": 763873,
+        "posterPath": "/7RbSSHD0MqQ4SmopPQBRBO0xuix.jpg",
+        "title": "Under Wraps",
+        "type": "movie"
+      },
+      {
+        "id": 936061,
+        "posterPath": "/y5HIC0ZdKYYp50frsFXPLG9hGEc.jpg",
+        "title": "Under Wraps 2",
+        "type": "movie"
+      },
+      {
+        "id": 22643,
+        "posterPath": "/82qQAp7rcAwVnW12xbkVImp0unP.jpg",
+        "title": "Mickey's House of Villains",
+        "type": "movie"
+      },
+      {
+        "id": 17681,
+        "posterPath": "/ljEEGImypBFGoXU7eZSTo4vE9nC.jpg",
+        "title": "Scooby-Doo! and the Witch's Ghost",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Élie Semoun",
+      "Marc de Chauveron",
+      "Guy Laurent"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -106,16 +204,45 @@
     }
   ],
   "id": 1429581,
-  "keywords": [],
+  "keywords": [
+    "halloween night"
+  ],
   "languages": [
     {
       "code": "fr",
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Elie Semoun",
+      "Émilie Caen",
+      "Frédérique Bel"
+    ],
+    "country": "France, Belgium",
+    "director": "Elie Semoun",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt43622004",
+    "imdbRating": 4.7,
+    "imdbVotes": 26,
+    "language": "French",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYmNjMWYyNDktODJlMC00YTg3LWI3MjktNzk1MWU5YmNhYjk3XkEyXkFqcGc@._V1_QL75_UY562_CR17,0,380,562_.jpg",
+    "released": "07 Oct 2026",
+    "runtimeMinutes": 90,
+    "writers": [
+      "Marc de Chauveron",
+      "Benoît Drousie",
+      "Bernard Godisiabois"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Ducobu et le fantôme de Saint-Potache",
   "overview": "It’s Halloween, and Ducobu is back for an adventure filled with laughter and mystery! Professor Latouche and Miss Rateau move into a house haunted by the ghost of Anatole, the biggest dunce in the history of Saint-Potache School. This mischievous ghost will drag Ducobu, Léonie, their parents, and Kitrish into a series of hilarious and unexpected adventures. But beware: on Halloween, anything can happen!",
-  "popularity": 1.3416,
+  "popularity": 1.1851,
   "posterPath": "/cajEgiVkKPuayykvcLlXeaSRdyp.jpg",
   "primaryTrailer": null,
   "rating": 5.4,
@@ -143,7 +270,7 @@
   },
   "releaseDates": {},
   "runtime": 90,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

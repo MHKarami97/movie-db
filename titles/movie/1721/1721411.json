@@ -18,6 +18,12 @@
       "id": 6310050,
       "name": "James Kubera",
       "profilePath": null
+    },
+    {
+      "character": "Soho George",
+      "id": 6203947,
+      "name": "George Skeggs",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -35,7 +41,97 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Toulouse MacDonnell"
+    ],
+    "networks": [],
+    "posters": [
+      "/m4COcQkrtsGJ57uRciuER5Pmeh9.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 119738,
+        "posterPath": "/lR1ssqRzslQx9WtTOKnfgqbNB1y.jpg",
+        "title": "Thunderstruck",
+        "type": "movie"
+      },
+      {
+        "id": 27590,
+        "posterPath": "/8qHvL1w0NYemVeppB1UKlAd1pS0.jpg",
+        "title": "Gotcha!",
+        "type": "movie"
+      },
+      {
+        "id": 42213,
+        "posterPath": "/maTu2lDmlrFwM1hS1tPYYXsHT6N.jpg",
+        "title": "The Big Fix",
+        "type": "movie"
+      },
+      {
+        "id": 14550,
+        "posterPath": "/lBVjTP8Cb66GBabUBQaBUtV6OqD.jpg",
+        "title": "The Dream Team",
+        "type": "movie"
+      },
+      {
+        "id": 15659,
+        "posterPath": "/mk3enoeLNRXRnYGxKcvPXYY1xci.jpg",
+        "title": "Foul Play",
+        "type": "movie"
+      },
+      {
+        "id": 353595,
+        "posterPath": "/x7RowYDdokZgb8yW2cAlOS70JiK.jpg",
+        "title": "LEGO DC Comics Super Heroes: Justice League - Attack of the Legion of Doom!",
+        "type": "movie"
+      },
+      {
+        "id": 592834,
+        "posterPath": "/n2C6jRK9PtPIs99RQhKtqGlsnsO.jpg",
+        "title": "My Spy",
+        "type": "movie"
+      },
+      {
+        "id": 43960,
+        "posterPath": "/iU1jCuzySjhgMYqT86NIVI6fSaX.jpg",
+        "title": "Drake & Josh Go Hollywood",
+        "type": "movie"
+      },
+      {
+        "id": 763873,
+        "posterPath": "/7RbSSHD0MqQ4SmopPQBRBO0xuix.jpg",
+        "title": "Under Wraps",
+        "type": "movie"
+      },
+      {
+        "id": 596053,
+        "posterPath": "/gPF67nMClP8ZUIvHhaOZe5F0V9K.jpg",
+        "title": "Max Winslow and The House of Secrets",
+        "type": "movie"
+      },
+      {
+        "id": 1029119,
+        "posterPath": "/hjVIpMS8gOEaLB87kpgEOqdDCrk.jpg",
+        "title": "Minions & More Volume 1",
+        "type": "movie"
+      },
+      {
+        "id": 1137350,
+        "posterPath": "/iXxIUVqpQAlyy98UjUlzjkMYuj6.jpg",
+        "title": "The Phoenician Scheme",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Toulouse MacDonnell",
+      "James Kubera"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -52,7 +148,9 @@
     }
   ],
   "id": 1721411,
-  "keywords": [],
+  "keywords": [
+    "mafia"
+  ],
   "languages": [
     {
       "code": "en",
@@ -61,8 +159,17 @@
   ],
   "originalTitle": "Allegro",
   "overview": "Join two Soho sleuths on an ultra stylised  crime caper grindhouse epic, unraveling the mystery and origin of... none other than...Doctor Krushnikov!!!",
-  "popularity": 0.0852,
+  "popularity": 0.1465,
   "posterPath": "/m4COcQkrtsGJ57uRciuER5Pmeh9.jpg",
+  "primaryTrailer": {
+    "key": "CDH4rW8FmsY",
+    "language": "en",
+    "name": "Pikachunes | Nervous | S.K.Films music video",
+    "official": false,
+    "publishedAt": "2025-12-20",
+    "size": 1080,
+    "type": "Teaser"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -92,7 +199,7 @@
     }
   },
   "runtime": 100,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "Cavallo. Kubera. Krushnikov.",
   "theatricalDate": "2027-07-02",
@@ -102,26 +209,38 @@
   "videos": [
     {
       "key": "lOx0lAoz9yw",
+      "language": "en",
       "name": "I CRUSH YOU 8 | 4K",
       "official": false,
+      "publishedAt": "2026-05-16",
+      "size": 2160,
       "type": "Clip"
     },
     {
       "key": "jKT8R_Jri8A",
+      "language": "en",
       "name": "I CRUSH YOU !V: GOOD",
       "official": false,
+      "publishedAt": "2026-02-28",
+      "size": 720,
       "type": "Clip"
     },
     {
       "key": "s1OW8nzQ_sk",
+      "language": "en",
       "name": "I CRUSH YOU III: TIMES!",
       "official": false,
+      "publishedAt": "2026-02-21",
+      "size": 720,
       "type": "Clip"
     },
     {
       "key": "CDH4rW8FmsY",
+      "language": "en",
       "name": "Pikachunes | Nervous | S.K.Films music video",
       "official": false,
+      "publishedAt": "2025-12-20",
+      "size": 1080,
       "type": "Teaser"
     }
   ],

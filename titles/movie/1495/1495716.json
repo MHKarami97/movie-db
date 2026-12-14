@@ -60,6 +60,18 @@
       "id": 1552971,
       "name": "Lee Seung-yeon",
       "profilePath": "/QW6r6j5rTfzFDIgVFbFtRu95Y8.jpg"
+    },
+    {
+      "character": "Ha-rin",
+      "id": 2943789,
+      "name": "Kim Gyu-nam",
+      "profilePath": "/gVORU78rQ1Rb9vacV0gwl9kFJLL.jpg"
+    },
+    {
+      "character": "Grandfather",
+      "id": 3881362,
+      "name": "Kim A-cheon",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -82,7 +94,105 @@
     "twitterId": "AppTheHorror_0",
     "wikidataId": "Q141728353"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/w2AmdI6RRSP3SoSNHVoCcdzy3gD.jpg",
+      "/A2iRBVV3u2LKfaF1ozEem1bUC7O.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Hyung Seul-woo",
+      "Lee Sang-min",
+      "Sun Jong-hoon",
+      "Son Min-zun",
+      "Ko Hee-seop",
+      "Kim Seung-tae"
+    ],
+    "networks": [],
+    "posters": [
+      "/frNYON93jmD7YyaZoeXPEQrYURD.jpg",
+      "/5la7xGY6ipZBGg1yYdmDhPcpsf4.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 842033,
+        "posterPath": "/gLd1aJmAaNvLM8SwkD3cGVYIrTO.jpg",
+        "title": "Ghost Mansion",
+        "type": "movie"
+      },
+      {
+        "id": 284063,
+        "posterPath": "/etX8PQrO0lak1WXhlBmiJh15CdY.jpg",
+        "title": "Mourning Grave",
+        "type": "movie"
+      },
+      {
+        "id": 1461254,
+        "posterPath": "/bOl0rJ86WWxVYlQlGttHhHuYiPQ.jpg",
+        "title": "Salmokji: Whispering Water",
+        "type": "movie"
+      },
+      {
+        "id": 551994,
+        "posterPath": "/aV9n5MyLZQsoXNfbZG5OOf16IkP.jpg",
+        "title": "The Shed",
+        "type": "movie"
+      },
+      {
+        "id": 32170,
+        "posterPath": "/6YDFXt6TIq4k1SmwNxCbagTtZiN.jpg",
+        "title": "Voice",
+        "type": "movie"
+      },
+      {
+        "id": 602508,
+        "posterPath": "/bn3fXKmDe3fssntJ776lleJakn3.jpg",
+        "title": "Warning: Do Not Play",
+        "type": "movie"
+      },
+      {
+        "id": 54117,
+        "posterPath": "/jhi6iI4CqQwWI97GKmYdpRg4HGq.jpg",
+        "title": "Three",
+        "type": "movie"
+      },
+      {
+        "id": 40387,
+        "posterPath": "/uuWf1nMHYkKegwJB0iOzbPuiKkO.jpg",
+        "title": "Night Watch",
+        "type": "movie"
+      },
+      {
+        "id": 329020,
+        "posterPath": "/mGETWBPMDHgpdFVsJf8cYGsPWnz.jpg",
+        "title": "Extraordinary Tales",
+        "type": "movie"
+      },
+      {
+        "id": 32051,
+        "posterPath": "/4ezD93ytLd8707j3Qvg53Mpz5ff.jpg",
+        "title": "Race with the Devil",
+        "type": "movie"
+      },
+      {
+        "id": 29448,
+        "posterPath": "/Au2FDOXYYYGRFQei67Ei5B4a9s0.jpg",
+        "title": "The Uninvited",
+        "type": "movie"
+      },
+      {
+        "id": 1419229,
+        "posterPath": "/7YZ0JRRD7mt8Ov9eIEGWMbDybx2.jpg",
+        "title": "Silent Zone",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Lee Sang-min"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -95,17 +205,42 @@
     }
   ],
   "id": 1495716,
-  "keywords": [],
+  "keywords": [
+    "anthology",
+    "horror anthology"
+  ],
   "languages": [
     {
       "code": "ko",
       "name": "Korean"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Kim Gyu-nam",
+      "Ye-Eun Lim",
+      "Anupam Tripathi"
+    ],
+    "country": "South Korea",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Horror"
+    ],
+    "imdbId": "tt38961056",
+    "language": "Korean",
+    "plot": "The vengeful spirits of female victims use the app as a portal to the world of the living to carry out bloody revenge.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjgzZjljNjMtNDE3MS00NWIxLTgwMDYtNDg2OTUzMjZiODlkXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "18 Feb 2026",
+    "runtimeMinutes": 117,
+    "writers": [],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "귀신 부르는 앱: 영",
   "overview": "When the app is launched, a ghost appears. Developed by four young adults, the app becomes the centerpiece of a livestream where they venture into a supposedly haunted mountain to prove its authenticity—only to meet a grim fate.",
-  "popularity": 1.8784,
+  "popularity": 2.0073,
   "posterPath": "/frNYON93jmD7YyaZoeXPEQrYURD.jpg",
+  "primaryTrailer": null,
   "rating": 5.4,
   "regionGaps": {
     "AE": {
@@ -131,7 +266,7 @@
   },
   "releaseDates": {},
   "runtime": 88,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "The ones who shold never be sean... are now visible.",
   "theatricalDate": null,

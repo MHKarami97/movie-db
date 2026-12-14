@@ -60,6 +60,30 @@
       "id": 6269013,
       "name": "Thalia Heffernan",
       "profilePath": null
+    },
+    {
+      "character": "Frankie Brennan",
+      "id": 1829248,
+      "name": "Darren Cahill",
+      "profilePath": "/8H3lAn6ZTqhJZs9bNhnfqPMSyBv.jpg"
+    },
+    {
+      "character": "Agnes",
+      "id": 3733724,
+      "name": "Tara McCarthy",
+      "profilePath": null
+    },
+    {
+      "character": "Sean",
+      "id": 2369471,
+      "name": "David Fawaz",
+      "profilePath": "/aNnyD885dsmPwsqfNO50DDHRXN1.jpg"
+    },
+    {
+      "character": "Coroner Deidre",
+      "id": 4321309,
+      "name": "Rose Henderson",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -84,7 +108,104 @@
   "externalIds": {
     "imdbId": "tt43746294"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/1xYD1YgR6nRNWa65q2A4hDwCQak.jpg",
+      "/51gyux2xdvLWEBTNsYhKYt31S7p.jpg",
+      "/4gIjWwZkraAaiOIy7IlXw626VQ6.jpg"
+    ],
+    "collection": "Haunted Harmony Mysteries Collection",
+    "creators": [],
+    "directors": [
+      "Ali Liebert"
+    ],
+    "homepage": "https://www.hallmarkchannel.com/haunted-harmony-mysteries-prelude-to-a-wedding",
+    "networks": [],
+    "posters": [
+      "/bJRd0DEvnmcyisjKig7SpyvZtGP.jpg",
+      "/cLVKFbVkNfbXnIvZZzzmhr9VMmO.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 639289,
+        "posterPath": "/rkFB81pZF0iJLxM0Hd4LzOXcIaO.jpg",
+        "title": "Crossword Mysteries: Abracadaver",
+        "type": "movie"
+      },
+      {
+        "id": 793465,
+        "posterPath": "/ujQEazbtIX9WnbXE9ZyJClabFiL.jpg",
+        "title": "Aurora Teagarden Mysteries: Til Death Do Us Part",
+        "type": "movie"
+      },
+      {
+        "id": 661329,
+        "posterPath": "/p6XxEalyrxAaXEWrBP7ZUxq9sbS.jpg",
+        "title": "Riddled with Deceit: A Martha's Vineyard Mystery",
+        "type": "movie"
+      },
+      {
+        "id": 793425,
+        "posterPath": "/5iMpl5atiDdG8GHZTAHPOhPDhGt.jpg",
+        "title": "Aurora Teagarden Mysteries: How to Con A Con",
+        "type": "movie"
+      },
+      {
+        "id": 606462,
+        "posterPath": "/zzrV6Zf06GmQuNxtHOzmJImtYjx.jpg",
+        "title": "Mystery 101: Playing Dead",
+        "type": "movie"
+      },
+      {
+        "id": 494466,
+        "posterPath": "/bkNm43jTxBuv46SKUOtIS5enFpA.jpg",
+        "title": "Last Scene Alive: An Aurora Teagarden Mystery",
+        "type": "movie"
+      },
+      {
+        "id": 457470,
+        "posterPath": "/zkPwgc3w4Bf65TNKN0GvtGZjQNL.jpg",
+        "title": "Site Unseen: An Emma Fielding Mystery",
+        "type": "movie"
+      },
+      {
+        "id": 784410,
+        "posterPath": "/7AC6r7wgq8gToysiVSZYlRnB4Rs.jpg",
+        "title": "Crossword Mysteries: Riddle Me Dead",
+        "type": "movie"
+      },
+      {
+        "id": 422842,
+        "posterPath": "/dMYCo0WGq3dmRQAxodGfVSi5MU.jpg",
+        "title": "Hailey Dean Mysteries: Murder, With Love",
+        "type": "movie"
+      },
+      {
+        "id": 681638,
+        "posterPath": "/s0Jh029ZNtTmjEG8X4DUblFN8nl.jpg",
+        "title": "Aurora Teagarden Mysteries: Heist and Seek",
+        "type": "movie"
+      },
+      {
+        "id": 910765,
+        "posterPath": "/76U8bHFPFXgfsdqLNOuNOzTk5tA.jpg",
+        "title": "Aurora Teagarden Mysteries: Haunted By Murder",
+        "type": "movie"
+      },
+      {
+        "id": 590123,
+        "posterPath": "/wIJ9u8pL2Pi7bAfDto4mLTy9i9.jpg",
+        "title": "Aurora Teagarden Mysteries: A Very Foul Play",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Tim James",
+      "Nick Hopkins"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -104,11 +225,41 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Tamera Mowry-Housley",
+      "Risteard Cooper",
+      "Marco Grazzini"
+    ],
+    "country": "Canada",
+    "director": "Ali Liebert",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Mystery"
+    ],
+    "imdbId": "tt43746294",
+    "imdbRating": 7.1,
+    "imdbVotes": 314,
+    "language": "English",
+    "plot": "When Gethsemane is invited to play at a wedding, she and Eamon find themselves involved in the death of a member of the bridal party.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYTQ1ODkwNTYtMWFmOC00Y2I4LThjYmYtZTY2ZGEyOTQ5MjlhXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "rated": "TV-PG",
+    "released": "05 Sep 2026",
+    "runtimeMinutes": 84,
+    "writers": [
+      "Alexia Gordon",
+      "Nick Hopkins",
+      "Tim James"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Haunted Harmony Mysteries: Prelude to a Wedding",
   "overview": "When Gethsemane is invited to play at a wedding, she and Eamon find themselves involved in the death of a member of the bridal party.",
-  "popularity": 0.8732,
+  "popularity": 1.317,
   "posterPath": "/cLVKFbVkNfbXnIvZZzzmhr9VMmO.jpg",
-  "rating": 8.3,
+  "primaryTrailer": null,
+  "rating": 8.6,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -140,7 +291,7 @@
     }
   },
   "runtime": 84,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -148,7 +299,7 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 7,
+  "voteCount": 10,
   "watchProviders": {
     "US": {
       "ads": [],

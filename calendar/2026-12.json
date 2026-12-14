@@ -13,7 +13,7 @@
     "imdbRating": 7.4,
     "originalLanguage": "en",
     "originalTitle": "Bad Monkey",
-    "popularity": 83.7275,
+    "popularity": 116.8164,
     "posterPath": "/lUGG3lxIF3f2N796t4aHmxDhLK5.jpg",
     "providers": [
       350,
@@ -73,7 +73,7 @@
     "id": 271084,
     "originalLanguage": "fr",
     "originalTitle": "Tom et Lola",
-    "popularity": 4.7557,
+    "popularity": 7.9219,
     "posterPath": "/8t5ybB00JfoaC3bsvHCXfLOb3Ub.jpg",
     "providers": [
       291,
@@ -103,7 +103,7 @@
     "id": 294607,
     "originalLanguage": "en",
     "originalTitle": "Trinity",
-    "popularity": 41.4685,
+    "popularity": 30.2225,
     "posterPath": "/OoiXvujjQXpfbrVqu0hdJjsAbF.jpg",
     "providers": [],
     "rating": 0,
@@ -124,7 +124,7 @@
     "id": 296278,
     "originalLanguage": "fr",
     "originalTitle": "Pitago Stop",
-    "popularity": 2.5498,
+    "popularity": 3.6204,
     "posterPath": "/fLITk40doigPcKYX8s3SbXvk6R0.jpg",
     "providers": [],
     "rating": 0,
@@ -144,7 +144,7 @@
     "imdbRating": 9.3,
     "originalLanguage": "en",
     "originalTitle": "The Bald and the Beautiful with Trixie and Katya",
-    "popularity": 9.043,
+    "popularity": 9.5371,
     "posterPath": "/3PDJzD29SKLt9xdyekzyA7Mc83B.jpg",
     "providers": [],
     "rating": 0,
@@ -167,7 +167,7 @@
     "id": 342176,
     "originalLanguage": "en",
     "originalTitle": "Crossing borders",
-    "popularity": 0.6675,
+    "popularity": 1.2386,
     "posterPath": "/ehokOPjPNNLu84lI8GYomcHRCR3.jpg",
     "providers": [],
     "rating": 0,
@@ -209,6 +209,29 @@
   },
   {
     "countries": [
+      "BZ"
+    ],
+    "date": "2026-12-01",
+    "genreIds": [
+      27
+    ],
+    "hasTrailer": false,
+    "id": 1408850,
+    "originalLanguage": "en",
+    "originalTitle": "The Haunting",
+    "popularity": 0.8446,
+    "posterPath": "/lGZrMjrFQX79R7JEgT6NDQW2DkR.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "digital"
+    ],
+    "title": "The Haunting",
+    "type": "movie",
+    "voteCount": 0
+  },
+  {
+    "countries": [
       "AR",
       "US"
     ],
@@ -221,9 +244,11 @@
     "id": 1426451,
     "originalLanguage": "es",
     "originalTitle": "Risa y la cabina del viento",
-    "popularity": 1.3949,
+    "popularity": 1.9908,
     "posterPath": "/spXydlcZIHs2u8cKuyimNwTXtqJ.jpg",
-    "providers": [],
+    "providers": [
+      201
+    ],
     "rating": 8.3,
     "releaseTypes": [
       "digital"
@@ -269,7 +294,7 @@
     "id": 1443151,
     "originalLanguage": "en",
     "originalTitle": "Double Trouble",
-    "popularity": 1.9339,
+    "popularity": 2.6887,
     "posterPath": "/2ecp59fHPF5Uq6vRQ6CJtyx4iAp.jpg",
     "providers": [
       2,
@@ -304,7 +329,7 @@
     "id": 1540678,
     "originalLanguage": "en",
     "originalTitle": "How to Kill Your Family On Christmas",
-    "popularity": 1.4254,
+    "popularity": 1.1339,
     "posterPath": "/9zEKSV7fc1yVOwgN9UlDk0RlYwo.jpg",
     "providers": [],
     "rating": 0,
@@ -330,20 +355,50 @@
     "imdbRating": 5.1,
     "originalLanguage": "en",
     "originalTitle": "The Night Driver",
-    "popularity": 5.4615,
+    "popularity": 3.0922,
     "posterPath": "/56zHwAljfyon2gQk2q1Ha3p8LsT.jpg",
     "providers": [
       10,
-      2
+      2,
+      212
     ],
-    "rating": 8.4,
+    "rating": 7.5,
     "releaseTypes": [
       "digital",
       "premiere"
     ],
     "title": "The Night Driver",
     "type": "movie",
-    "voteCount": 10
+    "voteCount": 29
+  },
+  {
+    "countries": [
+      "US"
+    ],
+    "date": "2026-12-01",
+    "genreIds": [
+      99
+    ],
+    "hasTrailer": true,
+    "id": 1596266,
+    "imdbRating": 8,
+    "originalLanguage": "en",
+    "originalTitle": "Seized",
+    "popularity": 2.8609,
+    "posterPath": "/urer0sUAMuerqJ5j8TxZPCyKCOW.jpg",
+    "providers": [
+      1825,
+      1899
+    ],
+    "rating": 5.7,
+    "releaseTypes": [
+      "digital",
+      "premiere"
+    ],
+    "rtScore": 100,
+    "title": "Seized",
+    "type": "movie",
+    "voteCount": 5
   },
   {
     "countries": [
@@ -374,22 +429,24 @@
     ],
     "date": "2026-12-01",
     "genreIds": [
-      16
+      16,
+      12,
+      28
     ],
     "hasTrailer": false,
     "id": 1690637,
     "originalLanguage": "en",
     "originalTitle": "Canine Royale",
-    "popularity": 2.8874,
+    "popularity": 2.7633,
     "posterPath": "/kfb6qT0qFTE8FMnJquEDJFxjUbP.jpg",
     "providers": [],
-    "rating": 0,
+    "rating": 1,
     "releaseTypes": [
       "digital"
     ],
     "title": "Canine Royale",
     "type": "movie",
-    "voteCount": 0
+    "voteCount": 1
   },
   {
     "countries": [
@@ -471,7 +528,7 @@
     "id": 1814100,
     "originalLanguage": "en",
     "originalTitle": "Craig Simons Is James Acaster",
-    "popularity": 1.6431,
+    "popularity": 1.9056,
     "posterPath": "/toXElOl1RIjEWaFBYqW36NaG8dA.jpg",
     "providers": [],
     "rating": 0,
@@ -553,7 +610,7 @@
     "imdbRating": 4.6,
     "originalLanguage": "en",
     "originalTitle": "Hollywoods",
-    "popularity": 2.5015,
+    "popularity": 1.358,
     "posterPath": "/fqa1cvsxgY950snlJJskoyuiOB.jpg",
     "providers": [],
     "rating": 0,
@@ -574,7 +631,7 @@
     "id": 1866581,
     "originalLanguage": "en",
     "originalTitle": "Hillsborough Road",
-    "popularity": 0.7173,
+    "popularity": 0.752,
     "posterPath": "/wIBXFEBoeWt6B5FzHF4VSt6SA3h.jpg",
     "providers": [],
     "rating": 0,
@@ -666,7 +723,7 @@
     "imdbRating": 7.4,
     "originalLanguage": "zh",
     "originalTitle": "心機",
-    "popularity": 9.7385,
+    "popularity": 8.7332,
     "posterPath": "/8y0nC8IibkJNaPFELjEqxh3MbiK.jpg",
     "providers": [],
     "rating": 9,
@@ -694,7 +751,7 @@
     "metascore": 44,
     "originalLanguage": "en",
     "originalTitle": "The Man with the Bag",
-    "popularity": 108.7455,
+    "popularity": 62.9033,
     "posterPath": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
     "providers": [
       119,
@@ -722,7 +779,7 @@
     "id": 1337055,
     "originalLanguage": "en",
     "originalTitle": "Perfectly Imperfect",
-    "popularity": 1.3194,
+    "popularity": 0.9116,
     "posterPath": "/qo3KUNbQGhXr1JVyFFNkINy5mGt.jpg",
     "providers": [],
     "rating": 0,
@@ -735,53 +792,31 @@
   },
   {
     "countries": [
-      "CA"
-    ],
-    "date": "2026-12-02",
-    "genreIds": [
-      35,
-      18
-    ],
-    "hasTrailer": false,
-    "id": 1528721,
-    "originalLanguage": "en",
-    "originalTitle": "Castration Movie ⅗ Year of the Hyaena",
-    "popularity": 1.8979,
-    "posterPath": "/eK37SoEOj1P2RRSBifoHPueUcuh.jpg",
-    "providers": [],
-    "rating": 0,
-    "releaseTypes": [
-      "digital",
-      "premiere"
-    ],
-    "title": "Castration Movie ⅗ Year of the Hyaena",
-    "type": "movie",
-    "voteCount": 0
-  },
-  {
-    "countries": [
       "US"
     ],
     "date": "2026-12-02",
     "genreIds": [
-      878,
       10749,
-      35
+      35,
+      14
     ],
     "hasTrailer": true,
     "id": 1588626,
     "originalLanguage": "en",
     "originalTitle": "In a Holidaze",
-    "popularity": 27.0892,
-    "posterPath": "/fLgaNOlDG4pduslaeXJcaokanQ8.jpg",
-    "providers": [],
-    "rating": 0,
+    "popularity": 19.5044,
+    "posterPath": "/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
+    "providers": [
+      8,
+      1796
+    ],
+    "rating": 6.2,
     "releaseTypes": [
       "digital"
     ],
     "title": "In a Holidaze",
     "type": "movie",
-    "voteCount": 0
+    "voteCount": 134
   },
   {
     "countries": [
@@ -796,7 +831,7 @@
     "imdbRating": 6.5,
     "originalLanguage": "ja",
     "originalTitle": "THE ORIGIN OF ULTRAMAN",
-    "popularity": 2.8733,
+    "popularity": 3.7647,
     "posterPath": "/uzdFqMlymwy6j2xSdCyJNVFwL2E.jpg",
     "providers": [
       8,
@@ -843,7 +878,7 @@
     "id": 1753884,
     "originalLanguage": "en",
     "originalTitle": "The Four: No One Fights Alone",
-    "popularity": 0.7617,
+    "popularity": 1.1098,
     "posterPath": "/wrbg0vWOZNuGT1E6PLSdzFkHlte.jpg",
     "providers": [],
     "rating": 0,
@@ -851,6 +886,37 @@
       "theatrical"
     ],
     "title": "The Four: No One Fights Alone",
+    "type": "movie",
+    "voteCount": 0
+  },
+  {
+    "countries": [
+      "CA"
+    ],
+    "date": "2026-12-02",
+    "genreIds": [
+      10749,
+      10751,
+      10770
+    ],
+    "hasTrailer": false,
+    "id": 1771940,
+    "originalLanguage": "en",
+    "originalTitle": "Yes, Christmas",
+    "popularity": 2.3164,
+    "posterPath": "/jTtz6NpakVptYIiQmZcSy5EkeB1.jpg",
+    "providers": [
+      9,
+      2100,
+      2427,
+      613,
+      1898
+    ],
+    "rating": 0,
+    "releaseTypes": [
+      "digital"
+    ],
+    "title": "Yes, Christmas",
     "type": "movie",
     "voteCount": 0
   },
@@ -867,7 +933,7 @@
     "imdbRating": 6.2,
     "originalLanguage": "es",
     "originalTitle": "Marcos: Otro mundo es posible",
-    "popularity": 2.5997,
+    "popularity": 1.862,
     "posterPath": "/s0hU0nhbCKbTYZDDrhwzfbcrg1M.jpg",
     "providers": [
       8,
@@ -939,7 +1005,7 @@
     "imdbRating": 9,
     "originalLanguage": "hi",
     "originalTitle": "पंचायत",
-    "popularity": 33.4375,
+    "popularity": 28.4038,
     "posterPath": "/88SrKf1qnkhiCUp4HYkETyWPuoy.jpg",
     "providers": [
       119,
@@ -968,7 +1034,7 @@
     "id": 221681,
     "originalLanguage": "en",
     "originalTitle": "ROH on HonorClub",
-    "popularity": 22.1057,
+    "popularity": 19.6888,
     "posterPath": "/gOB56XzE6PqoaXixFGeM6pN7dWD.jpg",
     "providers": [],
     "rating": 8,
@@ -1015,7 +1081,7 @@
     "id": 288672,
     "originalLanguage": "en",
     "originalTitle": "Pride and Prejudice",
-    "popularity": 32.3547,
+    "popularity": 29.234,
     "posterPath": "/48gkikPDZm2IP1zdaboOPpELRwX.jpg",
     "providers": [],
     "rating": 0,
@@ -1062,7 +1128,7 @@
     "id": 1198746,
     "originalLanguage": "en",
     "originalTitle": "Above the Below",
-    "popularity": 6.8012,
+    "popularity": 4.4433,
     "posterPath": "/f9muAWuy6QOX6aLtX4la2alQr6n.jpg",
     "providers": [],
     "rating": 4.9,
@@ -1086,16 +1152,16 @@
     "id": 1301248,
     "originalLanguage": "tr",
     "originalTitle": "2 Aile Arasında",
-    "popularity": 183.6329,
+    "popularity": 67.6584,
     "posterPath": "/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg",
     "providers": [],
-    "rating": 7.9,
+    "rating": 6.8,
     "releaseTypes": [
       "theatrical"
     ],
     "title": "Between 2 Families",
     "type": "movie",
-    "voteCount": 8
+    "voteCount": 10
   },
   {
     "countries": [
@@ -1111,7 +1177,7 @@
     "id": 1395627,
     "originalLanguage": "te",
     "originalTitle": "వృషకర్మ",
-    "popularity": 22.5517,
+    "popularity": 13.6319,
     "posterPath": "/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
     "providers": [],
     "rating": 6.5,
@@ -1135,7 +1201,7 @@
     "id": 1402181,
     "originalLanguage": "ta",
     "originalTitle": "சீன்",
-    "popularity": 105.2742,
+    "popularity": 46.2774,
     "posterPath": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
     "providers": [
       8,
@@ -1147,7 +1213,7 @@
     ],
     "title": "Scene",
     "type": "movie",
-    "voteCount": 41
+    "voteCount": 43
   },
   {
     "countries": [],
@@ -1185,7 +1251,7 @@
     "id": 1479018,
     "originalLanguage": "en",
     "originalTitle": "Art of Murder",
-    "popularity": 1.7675,
+    "popularity": 1.5735,
     "posterPath": "/ysRgGnsEhzCLjV9bBNtDxQU1lze.jpg",
     "providers": [
       9,
@@ -1203,6 +1269,33 @@
   },
   {
     "countries": [
+      "AT",
+      "DE",
+      "ES"
+    ],
+    "date": "2026-12-03",
+    "genreIds": [
+      16,
+      14,
+      10751
+    ],
+    "hasTrailer": true,
+    "id": 1572116,
+    "originalLanguage": "en",
+    "originalTitle": "Monster Mia",
+    "popularity": 2.3051,
+    "posterPath": "/t6XnZqHGq6dCLixjHTjEb0q73tX.jpg",
+    "providers": [],
+    "rating": 7.5,
+    "releaseTypes": [
+      "theatrical"
+    ],
+    "title": "Monster Mia",
+    "type": "movie",
+    "voteCount": 11
+  },
+  {
+    "countries": [
       "JP"
     ],
     "date": "2026-12-03",
@@ -1210,20 +1303,23 @@
       10749,
       35
     ],
-    "hasTrailer": false,
+    "hasTrailer": true,
     "id": 1591961,
     "originalLanguage": "ja",
     "originalTitle": "僕の狂ったフェミ彼女",
-    "popularity": 11.0148,
+    "popularity": 11.1541,
     "posterPath": "/wifnHZrBBmCdV3qlnFNQVoOV2su.jpg",
-    "providers": [],
-    "rating": 0,
+    "providers": [
+      8,
+      1796
+    ],
+    "rating": 6.4,
     "releaseTypes": [
       "digital"
     ],
     "title": "My Crazy Feminist Girlfriend",
     "type": "movie",
-    "voteCount": 0
+    "voteCount": 17
   },
   {
     "countries": [
@@ -1231,23 +1327,26 @@
     ],
     "date": "2026-12-03",
     "genreIds": [
-      18,
-      53
+      53,
+      18
     ],
     "hasTrailer": true,
     "id": 1616675,
     "originalLanguage": "id",
-    "originalTitle": "Tajemnice",
-    "popularity": 16.435,
-    "posterPath": "/eOfVfMIKDZPmdOQUJZu6PwVDFkY.jpg",
-    "providers": [],
-    "rating": 0,
+    "originalTitle": "Secrets",
+    "popularity": 10.063,
+    "posterPath": "/pyfRUmKa0m74Te86Cem5tJk1GM6.jpg",
+    "providers": [
+      8,
+      1796
+    ],
+    "rating": 7.6,
     "releaseTypes": [
       "digital"
     ],
     "title": "Secrets",
     "type": "movie",
-    "voteCount": 0
+    "voteCount": 19
   },
   {
     "countries": [],
@@ -1257,7 +1356,7 @@
     "id": 1639037,
     "originalLanguage": "en",
     "originalTitle": "Goodnight, Operator",
-    "popularity": 0.7413,
+    "popularity": 1.2412,
     "posterPath": "/hxxeKSRYEojhlT2kSz5YnSeR2k9.jpg",
     "providers": [],
     "rating": 0,
@@ -1269,26 +1368,28 @@
     "voteCount": 0
   },
   {
-    "countries": [],
+    "countries": [
+      "IN"
+    ],
     "date": "2026-12-03",
     "genreIds": [
-      53
+      10749,
+      18
     ],
-    "hasTrailer": true,
-    "id": 1767284,
-    "imdbRating": 4.3,
-    "originalLanguage": "en",
-    "originalTitle": "Scorpion",
-    "popularity": 16.9493,
-    "posterPath": "/dOO8M71ROj5V8gsC2O2gRt52YDV.jpg",
+    "hasTrailer": false,
+    "id": 1713050,
+    "originalLanguage": "te",
+    "originalTitle": "అలియాస్ రుక్మిణీ",
+    "popularity": 3.0604,
+    "posterPath": "/sbm8Rcs9ba0jVO7eAB0efNq6qMi.jpg",
     "providers": [],
-    "rating": 0,
+    "rating": 6,
     "releaseTypes": [
       "theatrical"
     ],
-    "title": "Scorpion",
+    "title": "Alias Rukmini",
     "type": "movie",
-    "voteCount": 0
+    "voteCount": 1
   },
   {
     "countries": [
@@ -1301,20 +1402,24 @@
       35,
       10749
     ],
-    "hasTrailer": false,
+    "hasTrailer": true,
     "id": 1768108,
     "originalLanguage": "en",
     "originalTitle": "The Christmas Ornament Library",
-    "popularity": 2.6565,
-    "posterPath": null,
-    "providers": [],
-    "rating": 0,
+    "popularity": 2.1632,
+    "posterPath": "/n47ZghMcV2ZbKFt7LRNEMJuyJ5I.jpg",
+    "providers": [
+      257,
+      278,
+      2433
+    ],
+    "rating": 7,
     "releaseTypes": [
       "digital"
     ],
     "title": "The Christmas Ornament Library",
     "type": "movie",
-    "voteCount": 0
+    "voteCount": 1
   },
   {
     "countries": [
@@ -1329,16 +1434,19 @@
     "id": 1780359,
     "originalLanguage": "pt",
     "originalTitle": "Jão: Memórias Póstumas",
-    "popularity": 1.6316,
+    "popularity": 1.3625,
     "posterPath": "/zlFKybFTTuQJVHClDfvX4BLbypi.jpg",
-    "providers": [],
-    "rating": 10,
+    "providers": [
+      8,
+      1796
+    ],
+    "rating": 8.8,
     "releaseTypes": [
       "digital"
     ],
     "title": "Jão: Tales from the Void",
     "type": "movie",
-    "voteCount": 1
+    "voteCount": 4
   },
   {
     "countries": [
@@ -1352,7 +1460,7 @@
     "id": 1818957,
     "originalLanguage": "en",
     "originalTitle": "Gianmarco Soresi: God Forbid",
-    "popularity": 1.6396,
+    "popularity": 0.9906,
     "posterPath": "/5XPrQ0Ls5UNNyaK0SOn4na4kM8g.jpg",
     "providers": [],
     "rating": 5,
@@ -1371,7 +1479,7 @@
     "id": 1828745,
     "originalLanguage": "en",
     "originalTitle": "Prince: 3121 Las Vegas Live",
-    "popularity": 1.227,
+    "popularity": 1.2853,
     "posterPath": "/6HCxwebALmNKyRk3xbn5Kxo2P5v.jpg",
     "providers": [],
     "rating": 0,
@@ -1394,7 +1502,7 @@
     "id": 1851847,
     "originalLanguage": "en",
     "originalTitle": "Strike Gold",
-    "popularity": 1.7001,
+    "popularity": 1.1279,
     "posterPath": "/uTJsqlCWkqdCr6h92K9SxuMW7cr.jpg",
     "providers": [],
     "rating": 0,
@@ -1442,7 +1550,7 @@
     "imdbRating": 7.5,
     "originalLanguage": "en",
     "originalTitle": "P-Valley",
-    "popularity": 32.1683,
+    "popularity": 29.2051,
     "posterPath": "/qAuKjGNbcwdhbpxSciak8BFjQ5F.jpg",
     "providers": [
       2141,
@@ -1505,7 +1613,7 @@
     "id": 123317,
     "originalLanguage": "de",
     "originalTitle": "Expedition in die Heimat",
-    "popularity": 8.1224,
+    "popularity": 7.0354,
     "posterPath": null,
     "providers": [],
     "rating": 0,
@@ -1586,7 +1694,7 @@
     "imdbRating": 6.4,
     "originalLanguage": "en",
     "originalTitle": "It's Florida, Man.",
-    "popularity": 19.791,
+    "popularity": 14.6698,
     "posterPath": "/yrGQwoY9XUglAlCDzsIlr3ws4pM.jpg",
     "providers": [
       1825,
@@ -1665,7 +1773,7 @@
     "metascore": 48,
     "originalLanguage": "en",
     "originalTitle": "Violent Night 2",
-    "popularity": 36.6357,
+    "popularity": 26.6763,
     "posterPath": "/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
     "providers": [],
     "rating": 6.9,
@@ -1696,7 +1804,7 @@
     "metascore": 47,
     "originalLanguage": "en",
     "originalTitle": "The Cat in the Hat",
-    "popularity": 23.3447,
+    "popularity": 22.1608,
     "posterPath": "/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
     "providers": [],
     "rating": 7.3,
@@ -1723,7 +1831,7 @@
     "id": 1125627,
     "originalLanguage": "en",
     "originalTitle": "DreamQuil",
-    "popularity": 6.5192,
+    "popularity": 3.7689,
     "posterPath": "/jiTZ0Ti3p7jfI80h6ppGSdqIuBt.jpg",
     "providers": [
       2,
@@ -1762,7 +1870,7 @@
     "imdbRating": 5.9,
     "originalLanguage": "en",
     "originalTitle": "Flavia",
-    "popularity": 4.0149,
+    "popularity": 3.7088,
     "posterPath": "/xwm7TGTmQcM2PkVvMxTjpYYk600.jpg",
     "providers": [
       29,
@@ -1794,7 +1902,7 @@
     "imdbRating": 8,
     "originalLanguage": "fr",
     "originalTitle": "La Bataille de Gaulle : J'écris ton nom",
-    "popularity": 6.8794,
+    "popularity": 6.393,
     "posterPath": "/297x0HIqSCp19pN9wlduK9PONRv.jpg",
     "providers": [
       2,
@@ -1827,7 +1935,7 @@
     "id": 1198746,
     "originalLanguage": "en",
     "originalTitle": "Above the Below",
-    "popularity": 6.8012,
+    "popularity": 4.4433,
     "posterPath": "/f9muAWuy6QOX6aLtX4la2alQr6n.jpg",
     "providers": [],
     "rating": 4.9,
@@ -1853,7 +1961,7 @@
     "id": 1213227,
     "originalLanguage": "ta",
     "originalTitle": "ட்ரெயின்",
-    "popularity": 5.2855,
+    "popularity": 3.5827,
     "posterPath": "/kdR0jx7i8AmRn3UijWLb9j7osi2.jpg",
     "providers": [],
     "rating": 8,
@@ -1879,7 +1987,7 @@
     "imdbRating": 6.9,
     "originalLanguage": "fr",
     "originalTitle": "Les Misérables",
-    "popularity": 27.2969,
+    "popularity": 17.8243,
     "posterPath": "/tY3CoBNTCpvJayVRLqIIGDa4Ep8.jpg",
     "providers": [],
     "rating": 7,
@@ -1889,7 +1997,7 @@
     ],
     "title": "Les Misérables",
     "type": "movie",
-    "voteCount": 94
+    "voteCount": 96
   },
   {
     "countries": [
@@ -1907,7 +2015,7 @@
     "id": 1287520,
     "originalLanguage": "en",
     "originalTitle": "November 1963",
-    "popularity": 6.3597,
+    "popularity": 8.1842,
     "posterPath": "/aJdGySccVwjH0F4QMbNziOnIukZ.jpg",
     "providers": [],
     "rating": 5.9,
@@ -1917,7 +2025,7 @@
     "rtScore": 32,
     "title": "November 1963",
     "type": "movie",
-    "voteCount": 7
+    "voteCount": 9
   },
   {
     "countries": [
@@ -1932,11 +2040,9 @@
     "id": 1299329,
     "originalLanguage": "en",
     "originalTitle": "Josephine",
-    "popularity": 9.1094,
+    "popularity": 6.7119,
     "posterPath": "/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg",
-    "providers": [
-      7
-    ],
+    "providers": [],
     "rating": 8.5,
     "releaseTypes": [
       "theatrical",
@@ -1945,7 +2051,7 @@
     "rtScore": 95,
     "title": "Josephine",
     "type": "movie",
-    "voteCount": 14
+    "voteCount": 15
   },
   {
     "countries": [
@@ -1960,7 +2066,7 @@
     "id": 1337187,
     "originalLanguage": "en",
     "originalTitle": "The Designer",
-    "popularity": 3.9471,
+    "popularity": 2.3946,
     "posterPath": "/xNuvgL8775Gz58ejL8I7sSkU6vG.jpg",
     "providers": [
       10,
@@ -1969,13 +2075,13 @@
       192,
       7
     ],
-    "rating": 7.2,
+    "rating": 6.8,
     "releaseTypes": [
       "digital"
     ],
     "title": "The Designer",
     "type": "movie",
-    "voteCount": 7
+    "voteCount": 8
   },
   {
     "countries": [
@@ -1991,7 +2097,7 @@
     "imdbRating": 4.8,
     "originalLanguage": "en",
     "originalTitle": "Crawlers",
-    "popularity": 7.8533,
+    "popularity": 7.0497,
     "posterPath": "/lNXeEpg4yLSRwXwOeR5lbPgwbqL.jpg",
     "providers": [
       2,
@@ -2009,7 +2115,7 @@
     "rtScore": 63,
     "title": "Crawlers",
     "type": "movie",
-    "voteCount": 75
+    "voteCount": 79
   },
   {
     "countries": [
@@ -2025,20 +2131,20 @@
     "id": 1379537,
     "originalLanguage": "en",
     "originalTitle": "The Gallerist",
-    "popularity": 43.1403,
+    "popularity": 20.1968,
     "posterPath": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
     "providers": [
       8,
       1796
     ],
-    "rating": 6.3,
+    "rating": 6.2,
     "releaseTypes": [
       "digital"
     ],
     "rtScore": 45,
     "title": "The Gallerist",
     "type": "movie",
-    "voteCount": 95
+    "voteCount": 120
   },
   {
     "countries": [
@@ -2053,10 +2159,10 @@
     "id": 1452168,
     "originalLanguage": "en",
     "originalTitle": "Behemoth!",
-    "popularity": 20.7191,
+    "popularity": 16.5689,
     "posterPath": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
     "providers": [],
-    "rating": 7,
+    "rating": 6.9,
     "releaseTypes": [
       "theatrical",
       "premiere"
@@ -2064,7 +2170,7 @@
     "rtScore": 79,
     "title": "Behemoth!",
     "type": "movie",
-    "voteCount": 42
+    "voteCount": 48
   },
   {
     "countries": [
@@ -2081,7 +2187,7 @@
     "metascore": 77,
     "originalLanguage": "en",
     "originalTitle": "I See Buildings Fall Like Lightning",
-    "popularity": 3.0619,
+    "popularity": 2.8027,
     "posterPath": "/jBPmzJX3Q2KMpwD4wUdBij0dDow.jpg",
     "providers": [],
     "rating": 5,
@@ -2108,7 +2214,7 @@
     "id": 1475768,
     "originalLanguage": "hi",
     "originalTitle": "मातृभूमि",
-    "popularity": 6.7855,
+    "popularity": 4.985,
     "posterPath": "/tC1SLTB8IOvVDqAArFpU1uy8QBl.jpg",
     "providers": [],
     "rating": 0,
@@ -2131,7 +2237,7 @@
     "id": 1489396,
     "originalLanguage": "hi",
     "originalTitle": "ईथा",
-    "popularity": 13.4791,
+    "popularity": 10.7521,
     "posterPath": "/fWyiD2s9bxwbpEv18FRDNNwStp4.jpg",
     "providers": [],
     "rating": 6,
@@ -2149,7 +2255,6 @@
     ],
     "date": "2026-12-04",
     "genreIds": [
-      12,
       16,
       35,
       10751
@@ -2158,14 +2263,46 @@
     "id": 1519780,
     "originalLanguage": "en",
     "originalTitle": "Diary of a Wimpy Kid Christmas: The Getaway",
-    "popularity": 18.3126,
-    "posterPath": "/q6SR12TFod8m2izUb3b9eUCn7b.jpg",
-    "providers": [],
-    "rating": 0,
+    "popularity": 14.6368,
+    "posterPath": "/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
+    "providers": [
+      337
+    ],
+    "rating": 6.5,
     "releaseTypes": [
       "digital"
     ],
     "title": "Diary of a Wimpy Kid Christmas: The Getaway",
+    "type": "movie",
+    "voteCount": 16
+  },
+  {
+    "countries": [
+      "US"
+    ],
+    "date": "2026-12-04",
+    "genreIds": [
+      53
+    ],
+    "hasTrailer": true,
+    "id": 1572423,
+    "originalLanguage": "en",
+    "originalTitle": "Games We Play",
+    "popularity": 1.2403,
+    "posterPath": "/s817qPF555GM6eUZrx2y7dV7Av6.jpg",
+    "providers": [
+      10,
+      2,
+      3,
+      192,
+      7,
+      538
+    ],
+    "rating": 0,
+    "releaseTypes": [
+      "digital"
+    ],
+    "title": "Games We Play",
     "type": "movie",
     "voteCount": 0
   },
@@ -2179,17 +2316,73 @@
     ],
     "hasTrailer": true,
     "id": 1596282,
+    "imdbRating": 7.8,
+    "metascore": 83,
     "originalLanguage": "fa",
     "originalTitle": "The Friend's House is Here",
-    "popularity": 1.5588,
-    "posterPath": "/zo4rofwJQqdQPrjzA3bA4UVXCIK.jpg",
+    "popularity": 1.6757,
+    "posterPath": "/3kEVTOT1LPKzMUQpRiWefACixp4.jpg",
     "providers": [],
     "rating": 0,
     "releaseTypes": [
       "theatrical",
       "premiere"
     ],
+    "rtScore": 97,
     "title": "The Friend's House is Here",
+    "type": "movie",
+    "voteCount": 0
+  },
+  {
+    "countries": [
+      "CA"
+    ],
+    "date": "2026-12-04",
+    "genreIds": [
+      27,
+      35
+    ],
+    "hasTrailer": true,
+    "id": 1629109,
+    "imdbRating": 7.7,
+    "originalLanguage": "en",
+    "originalTitle": "Unholy Night",
+    "popularity": 7.7129,
+    "posterPath": "/81ihdQpZDOfsKCQQrsGYLnGMkhu.jpg",
+    "providers": [
+      99,
+      204,
+      2383
+    ],
+    "rating": 6.7,
+    "releaseTypes": [
+      "digital"
+    ],
+    "rtScore": 62,
+    "title": "Unholy Night",
+    "type": "movie",
+    "voteCount": 11
+  },
+  {
+    "countries": [
+      "RU"
+    ],
+    "date": "2026-12-04",
+    "genreIds": [
+      18
+    ],
+    "hasTrailer": false,
+    "id": 1677956,
+    "originalLanguage": "ru",
+    "originalTitle": "Как пережить брак",
+    "popularity": 1.2144,
+    "posterPath": "/sb1KZdjSyMM2FJO3hHwiK3rrGpo.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "premiere"
+    ],
+    "title": "How to Survive a Marriage",
     "type": "movie",
     "voteCount": 0
   },
@@ -2206,16 +2399,16 @@
     "id": 1713050,
     "originalLanguage": "te",
     "originalTitle": "అలియాస్ రుక్మిణీ",
-    "popularity": 4.9268,
-    "posterPath": "/uPjaz6v4Ti8GZQQFihK1rjrFH3A.jpg",
+    "popularity": 3.0604,
+    "posterPath": "/sbm8Rcs9ba0jVO7eAB0efNq6qMi.jpg",
     "providers": [],
-    "rating": 0,
+    "rating": 6,
     "releaseTypes": [
       "theatrical"
     ],
     "title": "Alias Rukmini",
     "type": "movie",
-    "voteCount": 0
+    "voteCount": 1
   },
   {
     "countries": [
@@ -2230,19 +2423,22 @@
     "id": 1732479,
     "metascore": 77,
     "originalLanguage": "en",
-    "originalTitle": "14th",
-    "popularity": 6.626,
+    "originalTitle": "14TH",
+    "popularity": 5.8493,
     "posterPath": "/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg",
-    "providers": [],
-    "rating": 0,
+    "providers": [
+      8,
+      1796
+    ],
+    "rating": 5.9,
     "releaseTypes": [
       "digital",
       "premiere"
     ],
     "rtScore": 82,
-    "title": "14th",
+    "title": "14TH",
     "type": "movie",
-    "voteCount": 0
+    "voteCount": 19
   },
   {
     "countries": [
@@ -2315,6 +2511,32 @@
     "voteCount": 0
   },
   {
+    "countries": [
+      "KR"
+    ],
+    "date": "2026-12-04",
+    "genreIds": [
+      16,
+      10751
+    ],
+    "hasTrailer": true,
+    "id": 1791250,
+    "originalLanguage": "ko",
+    "originalTitle": "아기상어 크리스마스 스페셜: 산타 선발 대회",
+    "popularity": 1.5241,
+    "posterPath": "/nZm0EwA8Q5sjLRjoHOzSuwkjwBQ.jpg",
+    "providers": [
+      10
+    ],
+    "rating": 0,
+    "releaseTypes": [
+      "theatrical"
+    ],
+    "title": "Baby Shark Christmas Special: The Santa Contest",
+    "type": "movie",
+    "voteCount": 0
+  },
+  {
     "countries": [],
     "date": "2026-12-04",
     "genreIds": [
@@ -2325,19 +2547,21 @@
     "id": 1796104,
     "originalLanguage": "en",
     "originalTitle": "Omega",
-    "popularity": 45.8206,
+    "popularity": 41.2775,
     "posterPath": "/cr6tn46uLEk5WgNBUcn6S87TJUF.jpg",
     "providers": [
       2,
-      10
+      10,
+      3,
+      7
     ],
-    "rating": 5.8,
+    "rating": 6,
     "releaseTypes": [
       "digital"
     ],
     "title": "Omega",
     "type": "movie",
-    "voteCount": 8
+    "voteCount": 24
   },
   {
     "countries": [
@@ -2373,7 +2597,7 @@
     "id": 1824685,
     "originalLanguage": "es",
     "originalTitle": "Who Killed the Banker’s Widow?",
-    "popularity": 4.5903,
+    "popularity": 3.9133,
     "posterPath": null,
     "providers": [],
     "rating": 0,
@@ -2418,7 +2642,7 @@
     "id": 1828989,
     "originalLanguage": "en",
     "originalTitle": "Midnight ‘96",
-    "popularity": 0.722,
+    "popularity": 0.8142,
     "posterPath": "/sKyyW7mQJvZrsgbCcELyWwHl3xb.jpg",
     "providers": [],
     "rating": 0,
@@ -2441,7 +2665,7 @@
     "id": 1847797,
     "originalLanguage": "en",
     "originalTitle": "Breaking Spencer Matthews",
-    "popularity": 1.4943,
+    "popularity": 1.3374,
     "posterPath": "/uG5H9JWyz6TUphpEEjScixG6Z4v.jpg",
     "providers": [
       15
@@ -2466,7 +2690,7 @@
     "id": 1853966,
     "originalLanguage": "en",
     "originalTitle": "余生有你",
-    "popularity": 1.5464,
+    "popularity": 1.2457,
     "posterPath": "/5MeGTg0c0zxTRDX0Z9WDRUYeApq.jpg",
     "providers": [],
     "rating": 0,
@@ -2509,7 +2733,7 @@
     "id": 1860352,
     "originalLanguage": "yo",
     "originalTitle": "Jagun Jagun 2 (War of Warriors)",
-    "popularity": 5.3283,
+    "popularity": 3.0799,
     "posterPath": "/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg",
     "providers": [],
     "rating": 6.5,
@@ -2545,6 +2769,31 @@
   },
   {
     "countries": [
+      "US"
+    ],
+    "date": "2026-12-04",
+    "genreIds": [
+      28,
+      14,
+      878
+    ],
+    "hasTrailer": false,
+    "id": 1884240,
+    "originalLanguage": "en",
+    "originalTitle": "Doomsday Avengers",
+    "popularity": 33.4746,
+    "posterPath": "/2ucAjMiy2EKeYot1Oe9JT0t7cvJ.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "theatrical"
+    ],
+    "title": "Doomsday Avengers",
+    "type": "movie",
+    "voteCount": 0
+  },
+  {
+    "countries": [
       "AT",
       "DE",
       "CH"
@@ -2561,7 +2810,7 @@
     "imdbRating": 6.1,
     "originalLanguage": "de",
     "originalTitle": "Wetten, dass..?",
-    "popularity": 50.1737,
+    "popularity": 41.3731,
     "posterPath": "/4i8719B3j4z5U5EI1mjw3sOjBWe.jpg",
     "providers": [],
     "rating": 5.6,
@@ -2606,7 +2855,7 @@
     "id": 239334,
     "originalLanguage": "fr",
     "originalTitle": "Frenchie Shore",
-    "popularity": 9.4386,
+    "popularity": 9.1189,
     "posterPath": "/AjnQUAy49iz7BMMve0ZKIfAWxFi.jpg",
     "providers": [
       531,
@@ -2638,7 +2887,7 @@
     "id": 258862,
     "originalLanguage": "ko",
     "originalTitle": "신의 구슬",
-    "popularity": 47.6671,
+    "popularity": 36.2243,
     "posterPath": "/2mDpdgBOH52W91wgzqXtxD7ajiZ.jpg",
     "providers": [],
     "rating": 0,
@@ -2664,7 +2913,7 @@
     "id": 261305,
     "originalLanguage": "zh",
     "originalTitle": "火旺",
-    "popularity": 9.0408,
+    "popularity": 7.2707,
     "posterPath": "/wykPq7U3KZoeE1G1qp6Ub3KynQg.jpg",
     "providers": [],
     "rating": 8,
@@ -2710,7 +2959,7 @@
     "id": 302987,
     "originalLanguage": "ko",
     "originalTitle": "기프트",
-    "popularity": 19.3951,
+    "popularity": 16.6945,
     "posterPath": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
     "providers": [],
     "rating": 0,
@@ -2736,7 +2985,7 @@
     "imdbRating": 5.7,
     "originalLanguage": "zh",
     "originalTitle": "衝鋒: 火拼",
-    "popularity": 2.7372,
+    "popularity": 3.0013,
     "posterPath": "/xqu6u29ToxZos0PojcgXy2hEx9b.jpg",
     "providers": [],
     "rating": 6.9,
@@ -2765,7 +3014,7 @@
     "metascore": 70,
     "originalLanguage": "en",
     "originalTitle": "Wicker",
-    "popularity": 34.2646,
+    "popularity": 26.1691,
     "posterPath": "/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
     "providers": [
       10,
@@ -2809,6 +3058,29 @@
     "voteCount": 0
   },
   {
+    "countries": [
+      "CN"
+    ],
+    "date": "2026-12-05",
+    "genreIds": [
+      18
+    ],
+    "hasTrailer": false,
+    "id": 1546991,
+    "originalLanguage": "zh",
+    "originalTitle": "请不走的门神",
+    "popularity": 1.5097,
+    "posterPath": "/f57vc7m8n33wTlfB6u9JLp6Xi4P.jpg",
+    "providers": [],
+    "rating": 8,
+    "releaseTypes": [
+      "theatrical"
+    ],
+    "title": "IOU",
+    "type": "movie",
+    "voteCount": 1
+  },
+  {
     "countries": [],
     "date": "2026-12-05",
     "genreIds": [],
@@ -2816,8 +3088,8 @@
     "id": 1587392,
     "originalLanguage": "en",
     "originalTitle": "Precipice",
-    "popularity": 0.5983,
-    "posterPath": null,
+    "popularity": 1.5541,
+    "posterPath": "/wJriWtrpigzWX7R7kM1rHHSjo31.jpg",
     "providers": [],
     "rating": 0,
     "releaseTypes": [
@@ -2826,6 +3098,40 @@
     "title": "Precipice",
     "type": "movie",
     "voteCount": 0
+  },
+  {
+    "countries": [
+      "US"
+    ],
+    "date": "2026-12-05",
+    "genreIds": [
+      10749,
+      35,
+      10770
+    ],
+    "hasTrailer": true,
+    "id": 1594516,
+    "originalLanguage": "en",
+    "originalTitle": "Holiday Ever After: A Disney World Wish Come True",
+    "popularity": 8.4758,
+    "posterPath": "/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg",
+    "providers": [
+      591,
+      337,
+      15,
+      257,
+      2383,
+      290,
+      2058,
+      1746
+    ],
+    "rating": 7.4,
+    "releaseTypes": [
+      "digital"
+    ],
+    "title": "Holiday Ever After: A Disney World Wish Come True",
+    "type": "movie",
+    "voteCount": 56
   },
   {
     "countries": [
@@ -2840,7 +3146,7 @@
     "id": 1816195,
     "originalLanguage": "fr",
     "originalTitle": "Imelda contre-attaque",
-    "popularity": 0.2353,
+    "popularity": 0.3416,
     "posterPath": "/4ozhkPbCOkbZ9o11tEXK9gfDxIG.jpg",
     "providers": [],
     "rating": 0,
@@ -2884,7 +3190,7 @@
     "id": 1839745,
     "originalLanguage": "en",
     "originalTitle": "西游记之真假美猴王",
-    "popularity": 2.112,
+    "popularity": 1.2032,
     "posterPath": "/oyaHMf2MuIwr6aVWIF9FLCEqDxq.jpg",
     "providers": [],
     "rating": 0,
@@ -2927,9 +3233,10 @@
     ],
     "hasTrailer": true,
     "id": 1864114,
+    "imdbRating": 7.7,
     "originalLanguage": "en",
     "originalTitle": "Tapping into Christmas",
-    "popularity": 1.0842,
+    "popularity": 1.1444,
     "posterPath": "/wdcyncF2A9GZZXQ3wv4RVt7ZmaC.jpg",
     "providers": [],
     "rating": 0,
@@ -2954,7 +3261,7 @@
     "imdbRating": 7.4,
     "originalLanguage": "en",
     "originalTitle": "Ranczo",
-    "popularity": 17.8754,
+    "popularity": 16.1148,
     "posterPath": "/uxnjx2QM3BzSSeffcFZHHRHMVaq.jpg",
     "providers": [],
     "rating": 7.2,
@@ -2981,7 +3288,7 @@
     "imdbRating": 7.9,
     "originalLanguage": "en",
     "originalTitle": "Strike",
-    "popularity": 52.5134,
+    "popularity": 47.0147,
     "posterPath": "/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
     "providers": [
       629,
@@ -3040,7 +3347,7 @@
     "id": 335849,
     "originalLanguage": "gl",
     "originalTitle": "Clínica Miranda",
-    "popularity": 3.6507,
+    "popularity": 2.9119,
     "posterPath": "/rXwWDkk0fNCRhyT1xMmICJvGENc.jpg",
     "providers": [],
     "rating": 0,
@@ -3087,15 +3394,18 @@
     ],
     "hasTrailer": true,
     "id": 1013822,
+    "imdbRating": 5.4,
+    "metascore": 82,
     "originalLanguage": "bg",
     "originalTitle": "Das geträumte Abenteuer",
-    "popularity": 1.8968,
+    "popularity": 2.4581,
     "posterPath": "/aC2YiLDDs89mmb2n6Na0NbPKi0j.jpg",
     "providers": [],
     "rating": 6.1,
     "releaseTypes": [
       "premiere"
     ],
+    "rtScore": 91,
     "title": "The Dreamed Adventure",
     "type": "movie",
     "voteCount": 14
@@ -3112,7 +3422,7 @@
     "id": 1430815,
     "originalLanguage": "fr",
     "originalTitle": "Un bon petit soldat",
-    "popularity": 1.9102,
+    "popularity": 1.9484,
     "posterPath": "/8f44DSQtdo5VBZWLrAuJt4Sp5us.jpg",
     "providers": [],
     "rating": 7,
@@ -3122,6 +3432,104 @@
     "title": "A Good Little Soldier",
     "type": "movie",
     "voteCount": 26
+  },
+  {
+    "countries": [
+      "FR"
+    ],
+    "date": "2026-12-06",
+    "genreIds": [
+      18,
+      35
+    ],
+    "hasTrailer": false,
+    "id": 1563891,
+    "imdbRating": 6.5,
+    "originalLanguage": "fr",
+    "originalTitle": "Mariage au goût d'orange",
+    "popularity": 2.8741,
+    "posterPath": "/zxXlaXcxhDRaKzHEtUIO9rku1j3.jpg",
+    "providers": [],
+    "rating": 6.6,
+    "releaseTypes": [
+      "premiere"
+    ],
+    "title": "Orange-Flavoured Wedding",
+    "type": "movie",
+    "voteCount": 20
+  },
+  {
+    "countries": [
+      "IT",
+      "BR"
+    ],
+    "date": "2026-12-06",
+    "genreIds": [
+      18
+    ],
+    "hasTrailer": true,
+    "id": 1597199,
+    "originalLanguage": "it",
+    "originalTitle": "Ritorno a Buenos Aires",
+    "popularity": 1.3473,
+    "posterPath": "/2iX5Mf2xRLpL7X5ywYhEPmkzztV.jpg",
+    "providers": [],
+    "rating": 7.1,
+    "releaseTypes": [
+      "premiere"
+    ],
+    "title": "Back to Buenos Aires",
+    "type": "movie",
+    "voteCount": 17
+  },
+  {
+    "countries": [
+      "BR"
+    ],
+    "date": "2026-12-06",
+    "genreIds": [
+      18,
+      878
+    ],
+    "hasTrailer": true,
+    "id": 1616523,
+    "originalLanguage": "pt",
+    "originalTitle": "Fiz um Foguete Imaginando Que Você Vinha",
+    "popularity": 0.9752,
+    "posterPath": "/7aeK8m8917SI0MFAfHtwWMnxVNG.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "premiere"
+    ],
+    "title": "I Built a Rocket Imagining Your Arrival",
+    "type": "movie",
+    "voteCount": 0
+  },
+  {
+    "countries": [
+      "FR",
+      "MA",
+      "DE"
+    ],
+    "date": "2026-12-06",
+    "genreIds": [
+      18
+    ],
+    "hasTrailer": true,
+    "id": 1737842,
+    "originalLanguage": "fr",
+    "originalTitle": "Les Filles d'Abraham",
+    "popularity": 1.0903,
+    "posterPath": "/nv7zcx3Xg6R5lkHR0tmlGYa0BBj.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "premiere"
+    ],
+    "title": "The Daughters of Abraham",
+    "type": "movie",
+    "voteCount": 0
   },
   {
     "countries": [
@@ -3182,7 +3590,7 @@
     "imdbRating": 7.6,
     "originalLanguage": "ja",
     "originalTitle": "救命病棟24時",
-    "popularity": 34.1964,
+    "popularity": 31.3695,
     "posterPath": "/ndJNopwRr3YAswtSUpcBk2inHhy.jpg",
     "providers": [],
     "rating": 7.4,
@@ -3209,7 +3617,7 @@
     "imdbRating": 8.4,
     "originalLanguage": "ko",
     "originalTitle": "시그널",
-    "popularity": 50.3003,
+    "popularity": 37.1733,
     "posterPath": "/uIskxIo84jexPhnrzm1TpsUCI9w.jpg",
     "providers": [
       8,
@@ -3241,7 +3649,7 @@
     "id": 68628,
     "originalLanguage": "fr",
     "originalTitle": "La Villa des Cœurs brisés",
-    "popularity": 20.9567,
+    "popularity": 21.802,
     "posterPath": "/lpMow5IRhY20hDI9Wclf13yKmUy.jpg",
     "providers": [],
     "rating": 5,
@@ -3264,7 +3672,7 @@
     "id": 114565,
     "originalLanguage": "ko",
     "originalTitle": "벌거벗은 세계사",
-    "popularity": 32.1074,
+    "popularity": 31.8074,
     "posterPath": "/os1S8ncPTiM4TS9ZEg6TTHU8VdJ.jpg",
     "providers": [],
     "rating": 0,
@@ -3329,7 +3737,7 @@
     "id": 1185344,
     "originalLanguage": "en",
     "originalTitle": "The Beast",
-    "popularity": 14.8593,
+    "popularity": 10.6717,
     "posterPath": "/ocg5JfJP19fodcv5uQUApkmZMdI.jpg",
     "providers": [
       9,
@@ -3364,13 +3772,14 @@
     "imdbRating": 4.6,
     "originalLanguage": "en",
     "originalTitle": "The Passenger",
-    "popularity": 3.2172,
+    "popularity": 3.7794,
     "posterPath": "/eiVvE3ax5BRoTOihqc591e2IJT9.jpg",
     "providers": [
       1750,
       2,
       35,
       10,
+      130,
       9,
       2100,
       3,
@@ -3400,7 +3809,7 @@
     "id": 1352304,
     "originalLanguage": "fr",
     "originalTitle": "Adieu Monde Cruel",
-    "popularity": 0.5293,
+    "popularity": 0.5494,
     "posterPath": "/xH1qX01mmzkuS3kkRrV7zRHanbU.jpg",
     "providers": [],
     "rating": 5.8,
@@ -3421,9 +3830,10 @@
     ],
     "hasTrailer": false,
     "id": 1429602,
+    "imdbRating": 6.7,
     "originalLanguage": "fr",
     "originalTitle": "15/18",
-    "popularity": 1.1801,
+    "popularity": 1.4845,
     "posterPath": "/nmIQQG8IDy0WYQy79Z0N7PhRNHg.jpg",
     "providers": [],
     "rating": 6.3,
@@ -3446,7 +3856,7 @@
     "id": 1480672,
     "originalLanguage": "fr",
     "originalTitle": "Un peu avant minuit",
-    "popularity": 2.1755,
+    "popularity": 2.1225,
     "posterPath": "/9f6C9iUTpPOiRm00wJgigTPXd6.jpg",
     "providers": [],
     "rating": 6.9,
@@ -3456,6 +3866,64 @@
     "title": "One Minute to Midnight",
     "type": "movie",
     "voteCount": 8
+  },
+  {
+    "countries": [
+      "US"
+    ],
+    "date": "2026-12-07",
+    "genreIds": [
+      53,
+      80
+    ],
+    "hasTrailer": true,
+    "id": 1510517,
+    "originalLanguage": "en",
+    "originalTitle": "Atlas King",
+    "popularity": 1.0746,
+    "posterPath": "/kiqTyCJxng3X6KFiyQ4GqJa0N8e.jpg",
+    "providers": [
+      2,
+      10,
+      130,
+      7
+    ],
+    "rating": 6.3,
+    "releaseTypes": [
+      "digital"
+    ],
+    "title": "Atlas King",
+    "type": "movie",
+    "voteCount": 6
+  },
+  {
+    "countries": [
+      "US",
+      "IS"
+    ],
+    "date": "2026-12-07",
+    "genreIds": [
+      99
+    ],
+    "hasTrailer": true,
+    "id": 1596278,
+    "originalLanguage": "en",
+    "originalTitle": "Time and Water",
+    "popularity": 1.198,
+    "posterPath": "/1hksIYHtsHCG70nZKbnrYBPk600.jpg",
+    "providers": [
+      337,
+      15,
+      257,
+      2528
+    ],
+    "rating": 6.7,
+    "releaseTypes": [
+      "premiere"
+    ],
+    "title": "Time and Water",
+    "type": "movie",
+    "voteCount": 9
   },
   {
     "countries": [
@@ -3479,6 +3947,33 @@
     "title": "All the Broken Flowers",
     "type": "movie",
     "voteCount": 0
+  },
+  {
+    "countries": [
+      "US",
+      "GB"
+    ],
+    "date": "2026-12-07",
+    "genreIds": [
+      99
+    ],
+    "hasTrailer": true,
+    "id": 1755291,
+    "imdbRating": 7.9,
+    "metascore": 94,
+    "originalLanguage": "he",
+    "originalTitle": "NAZA",
+    "popularity": 14.1996,
+    "posterPath": "/AguwqW48n0hHonbZxm9HVJVB9Xy.jpg",
+    "providers": [],
+    "rating": 8,
+    "releaseTypes": [
+      "digital"
+    ],
+    "rtScore": 100,
+    "title": "NAZA",
+    "type": "movie",
+    "voteCount": 214
   },
   {
     "countries": [],
@@ -3512,7 +4007,7 @@
     "imdbRating": 4.6,
     "originalLanguage": "en",
     "originalTitle": "The Real Housewives of New Jersey",
-    "popularity": 30.3543,
+    "popularity": 28.0675,
     "posterPath": "/815ZTqNbTgHAD4PLcJstErZQwKj.jpg",
     "providers": [
       29,
@@ -3553,7 +4048,7 @@
     "imdbRating": 8,
     "originalLanguage": "en",
     "originalTitle": "Only Murders in the Building",
-    "popularity": 148.2484,
+    "popularity": 227.096,
     "posterPath": "/1yjFVQZuW8aofZ5Cgol8iImsVFp.jpg",
     "providers": [
       337,
@@ -3579,7 +4074,7 @@
     "id": 247805,
     "originalLanguage": "ko",
     "originalTitle": "틈만나면,",
-    "popularity": 20.7588,
+    "popularity": 19.789,
     "posterPath": "/dwJFjpWaBGeFidIFT9spMc2eLda.jpg",
     "providers": [
       2413,
@@ -3674,7 +4169,7 @@
     "id": 345122,
     "originalLanguage": "en",
     "originalTitle": "IKKE trykk på knappen!",
-    "popularity": 0.2923,
+    "popularity": 0.2743,
     "posterPath": null,
     "providers": [],
     "rating": 0,
@@ -3693,7 +4188,7 @@
     "id": 345124,
     "originalLanguage": "en",
     "originalTitle": "Mitt hus, mine regler",
-    "popularity": 0.2706,
+    "popularity": 0.5245,
     "posterPath": null,
     "providers": [],
     "rating": 0,
@@ -3714,9 +4209,10 @@
     ],
     "hasTrailer": false,
     "id": 1001405,
+    "imdbRating": 7.5,
     "originalLanguage": "fr",
     "originalTitle": "L'Espèce explosive",
-    "popularity": 1.1274,
+    "popularity": 1.0684,
     "posterPath": "/hOB3qNerOdWvDrJcn9rfA4SvNNs.jpg",
     "providers": [],
     "rating": 7.1,
@@ -3742,7 +4238,7 @@
     "imdbRating": 7,
     "originalLanguage": "en",
     "originalTitle": "Everybody Digs Bill Evans",
-    "popularity": 3.4292,
+    "popularity": 2.3554,
     "posterPath": "/zXZel9xntywX8PV7GgeP5fRYH33.jpg",
     "providers": [
       2,
@@ -3761,6 +4257,31 @@
     "voteCount": 6
   },
   {
+    "countries": [
+      "MX",
+      "ES",
+      "FR"
+    ],
+    "date": "2026-12-08",
+    "genreIds": [
+      18
+    ],
+    "hasTrailer": true,
+    "id": 1536433,
+    "originalLanguage": "es",
+    "originalTitle": "Chicas tristes",
+    "popularity": 1.3639,
+    "posterPath": "/linqdHyPHpoMb9Ef0lUtud44rW9.jpg",
+    "providers": [],
+    "rating": 7,
+    "releaseTypes": [
+      "premiere"
+    ],
+    "title": "Sad Girlz",
+    "type": "movie",
+    "voteCount": 12
+  },
+  {
     "countries": [],
     "date": "2026-12-08",
     "genreIds": [
@@ -3770,7 +4291,7 @@
     "id": 1736651,
     "originalLanguage": "en",
     "originalTitle": "The Test",
-    "popularity": 0.9946,
+    "popularity": 0.8622,
     "posterPath": "/cvMPS0KaYNHfn3IdiOcxJhHDPxK.jpg",
     "providers": [],
     "rating": 0,
@@ -3794,7 +4315,7 @@
     "id": 1810582,
     "originalLanguage": "en",
     "originalTitle": "Sock It to Me: The Legend of George Schlatter",
-    "popularity": 1.1783,
+    "popularity": 1.305,
     "posterPath": null,
     "providers": [],
     "rating": 0,
@@ -3813,7 +4334,7 @@
     "id": 1827061,
     "originalLanguage": "en",
     "originalTitle": "Tranny Jackass",
-    "popularity": 3.1418,
+    "popularity": 2.7128,
     "posterPath": "/ohec6u1sykzo5MPJkfOGCMteMkL.jpg",
     "providers": [],
     "rating": 0,
@@ -3855,7 +4376,7 @@
     "id": 1837853,
     "originalLanguage": "zh",
     "originalTitle": "箭",
-    "popularity": 1.2667,
+    "popularity": 0.8326,
     "posterPath": "/zyRaPEEWAb2HH9esFwhRIfqHIYZ.jpg",
     "providers": [],
     "rating": 0,
@@ -3879,7 +4400,7 @@
     "imdbRating": 7.5,
     "originalLanguage": "de",
     "originalTitle": "Maxton Hall - Die Welt zwischen uns",
-    "popularity": 48.9295,
+    "popularity": 37.5997,
     "posterPath": "/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
     "providers": [
       119,
@@ -3907,7 +4428,7 @@
     "imdbRating": 9.3,
     "originalLanguage": "en",
     "originalTitle": "Jet Lag: The Game",
-    "popularity": 16.1545,
+    "popularity": 14.1421,
     "posterPath": "/9XhuLVDsLfNV6DUQXQhgf8uRWAD.jpg",
     "providers": [],
     "rating": 9.4,
@@ -3953,7 +4474,7 @@
     "id": 334453,
     "originalLanguage": "it",
     "originalTitle": "Casa Zagato",
-    "popularity": 1.7507,
+    "popularity": 0.8517,
     "posterPath": "/ugQlcEqL8s4vEKTUKKp1uPhxCMl.jpg",
     "providers": [],
     "rating": 0,
@@ -3978,7 +4499,7 @@
     "imdbRating": 6.7,
     "originalLanguage": "pt",
     "originalTitle": "Rauls",
-    "popularity": 55.1814,
+    "popularity": 58.817,
     "posterPath": "/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
     "providers": [
       8,
@@ -4028,7 +4549,7 @@
     "id": 1412795,
     "originalLanguage": "it",
     "originalTitle": "L'estranea",
-    "popularity": 4.4951,
+    "popularity": 3.1612,
     "posterPath": "/hkpxitZPz3cKQMl2g0MxzKQdtpP.jpg",
     "providers": [],
     "rating": 7.5,
@@ -4037,7 +4558,7 @@
     ],
     "title": "The Spiral",
     "type": "movie",
-    "voteCount": 194
+    "voteCount": 198
   },
   {
     "countries": [
@@ -4058,7 +4579,7 @@
     "metascore": 68,
     "originalLanguage": "nl",
     "originalTitle": "Les Braves",
-    "popularity": 12.2794,
+    "popularity": 11.7497,
     "posterPath": "/zNXWZSpkcPIfhVuLcRFq9Pe1JU0.jpg",
     "providers": [],
     "rating": 7.5,
@@ -4069,7 +4590,7 @@
     "rtScore": 95,
     "title": "Coward",
     "type": "movie",
-    "voteCount": 38
+    "voteCount": 39
   },
   {
     "countries": [
@@ -4086,7 +4607,7 @@
     "id": 1439881,
     "originalLanguage": "en",
     "originalTitle": "Imposters",
-    "popularity": 3.3017,
+    "popularity": 4.1593,
     "posterPath": "/alMUBF4Nryh0qI3omnK5qPkciWD.jpg",
     "providers": [],
     "rating": 0,
@@ -4100,7 +4621,36 @@
   },
   {
     "countries": [
-      "NG"
+      "DK",
+      "SE",
+      "LV"
+    ],
+    "date": "2026-12-09",
+    "genreIds": [
+      18,
+      53
+    ],
+    "hasTrailer": true,
+    "id": 1511780,
+    "imdbRating": 7,
+    "metascore": 84,
+    "originalLanguage": "da",
+    "originalTitle": "Kvinde ukendt",
+    "popularity": 2.9727,
+    "posterPath": "/ly8Zf4McOMane0caBwnmuft6TTM.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "premiere"
+    ],
+    "rtScore": 95,
+    "title": "Woman Unknown",
+    "type": "movie",
+    "voteCount": 0
+  },
+  {
+    "countries": [
+      "GB"
     ],
     "date": "2026-12-09",
     "genreIds": [
@@ -4109,20 +4659,26 @@
       10749
     ],
     "hasTrailer": true,
-    "id": 1744003,
-    "originalLanguage": "yo",
-    "originalTitle": "The Secret Lives of Baba Segi's Wives",
-    "popularity": 1.8878,
-    "posterPath": "/7qdPexxBHG8XWbyqGmYzxDIJqp8.jpg",
-    "providers": [],
-    "rating": 0,
+    "id": 1528830,
+    "originalLanguage": "en",
+    "originalTitle": "Extra Geography",
+    "popularity": 5.1173,
+    "posterPath": "/yhHRpLhtaFXGYMsE5LuaRvZYs77.jpg",
+    "providers": [
+      2,
+      35,
+      10,
+      130,
+      224
+    ],
+    "rating": 6.7,
     "releaseTypes": [
-      "theatrical",
       "premiere"
     ],
-    "title": "The Secret Lives of Baba Segi's Wives",
+    "rtScore": 100,
+    "title": "Extra Geography",
     "type": "movie",
-    "voteCount": 0
+    "voteCount": 10
   },
   {
     "countries": [],
@@ -4132,7 +4688,7 @@
     "id": 1860468,
     "originalLanguage": "en",
     "originalTitle": "Alan Jackson: The Last Show",
-    "popularity": 2.0311,
+    "popularity": 1.6961,
     "posterPath": "/jr5YaxLtY2N5DDzfqWE4BolKs74.jpg",
     "providers": [],
     "rating": 0,
@@ -4178,7 +4734,7 @@
     "id": 1872685,
     "originalLanguage": "en",
     "originalTitle": "2026 Rock & Roll Hall of Fame Induction Ceremony",
-    "popularity": 1.1476,
+    "popularity": 1.7875,
     "posterPath": null,
     "providers": [],
     "rating": 0,
@@ -4203,7 +4759,7 @@
     "imdbRating": 7.9,
     "originalLanguage": "en",
     "originalTitle": "Ghosts",
-    "popularity": 76.4525,
+    "popularity": 63.6012,
     "posterPath": "/8yBQYa6AdvMY5H9CiAv0HkvF3UE.jpg",
     "providers": [
       8,
@@ -4243,7 +4799,7 @@
     "imdbRating": 8.1,
     "originalLanguage": "en",
     "originalTitle": "Very Important People",
-    "popularity": 21.3043,
+    "popularity": 18.492,
     "posterPath": "/tsmzCvow4TN9R9MGkiNhsAs0rZW.jpg",
     "providers": [
       9,
@@ -4271,7 +4827,7 @@
     "id": 270596,
     "originalLanguage": "en",
     "originalTitle": "The Murder of JonBenét Ramsey",
-    "popularity": 40.2323,
+    "popularity": 29.6955,
     "posterPath": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
     "providers": [
       8,
@@ -4297,7 +4853,7 @@
     "id": 304083,
     "originalLanguage": "zh",
     "originalTitle": "此刻的生活",
-    "popularity": 42.005,
+    "popularity": 34.5896,
     "posterPath": "/fXAGZeLTiFPr5a1aOoXQrZE2bkM.jpg",
     "providers": [],
     "rating": 5,
@@ -4343,7 +4899,7 @@
     "id": 326225,
     "originalLanguage": "pt",
     "originalTitle": "A Madrasta",
-    "popularity": 59.7558,
+    "popularity": 36.2739,
     "posterPath": "/sw44pwJl7K2j7ZI2kmLnVJzOM1M.jpg",
     "providers": [],
     "rating": 0,
@@ -4404,7 +4960,7 @@
     "id": 345398,
     "originalLanguage": "en",
     "originalTitle": "La esposa que todos subestimaron",
-    "popularity": 0.1489,
+    "popularity": 0.0863,
     "posterPath": null,
     "providers": [],
     "rating": 0,
@@ -4427,9 +4983,10 @@
     ],
     "hasTrailer": true,
     "id": 1432706,
+    "imdbRating": 5.8,
     "originalLanguage": "en",
     "originalTitle": "Bury the Devil",
-    "popularity": 1.8768,
+    "popularity": 1.9685,
     "posterPath": "/yQ3GeVsebrhOPIBhIdoSslbndEv.jpg",
     "providers": [
       2,
@@ -4446,9 +5003,60 @@
     "releaseTypes": [
       "theatrical"
     ],
+    "rtScore": 71,
     "title": "Bury the Devil",
     "type": "movie",
     "voteCount": 3
+  },
+  {
+    "countries": [
+      "IN"
+    ],
+    "date": "2026-12-10",
+    "genreIds": [
+      18,
+      28,
+      80
+    ],
+    "hasTrailer": true,
+    "id": 1503283,
+    "originalLanguage": "ta",
+    "originalTitle": "மக்கள் காவலன்",
+    "popularity": 4.5245,
+    "posterPath": "/vlMckLoefoqzdeI6YqhcYyYS6Wz.jpg",
+    "providers": [],
+    "rating": 7.4,
+    "releaseTypes": [
+      "theatrical"
+    ],
+    "title": "Makkal Kaavalan",
+    "type": "movie",
+    "voteCount": 4
+  },
+  {
+    "countries": [
+      "IN"
+    ],
+    "date": "2026-12-10",
+    "genreIds": [
+      10749,
+      35,
+      18
+    ],
+    "hasTrailer": true,
+    "id": 1619638,
+    "originalLanguage": "te",
+    "originalTitle": "ఇడుపు కాయితం",
+    "popularity": 12.3688,
+    "posterPath": "/dJ5C16tdpi1OJ5wGAlZUi3AlkAI.jpg",
+    "providers": [],
+    "rating": 4,
+    "releaseTypes": [
+      "theatrical"
+    ],
+    "title": "Idupu Kayitham",
+    "type": "movie",
+    "voteCount": 1
   },
   {
     "countries": [
@@ -4456,21 +5064,50 @@
     ],
     "date": "2026-12-10",
     "genreIds": [
-      18,
+      28,
       35
     ],
     "hasTrailer": true,
     "id": 1625106,
     "originalLanguage": "sv",
     "originalTitle": "Permafrost",
-    "popularity": 53.1647,
-    "posterPath": "/fxlJ2rbqyYSDv2dPcMq6pwutwX3.jpg",
-    "providers": [],
-    "rating": 0,
+    "popularity": 28.9273,
+    "posterPath": "/7ZDnX56F1UcXxNJCwbM9o45zkaa.jpg",
+    "providers": [
+      8,
+      1796
+    ],
+    "rating": 6.7,
     "releaseTypes": [
       "digital"
     ],
     "title": "Permafrost",
+    "type": "movie",
+    "voteCount": 43
+  },
+  {
+    "countries": [
+      "TH",
+      "NL",
+      "FR",
+      "SG"
+    ],
+    "date": "2026-12-10",
+    "genreIds": [
+      18
+    ],
+    "hasTrailer": false,
+    "id": 1730542,
+    "originalLanguage": "th",
+    "originalTitle": "ยักษ์ไหม้",
+    "popularity": 0.735,
+    "posterPath": "/1E4ZrvPzBZSTmgvNooVVVSvgagp.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "premiere"
+    ],
+    "title": "The Burning Giants",
     "type": "movie",
     "voteCount": 0
   },
@@ -4486,7 +5123,7 @@
     "id": 1829507,
     "originalLanguage": "en",
     "originalTitle": "NBC100: The Live Celebration",
-    "popularity": 2.2699,
+    "popularity": 2.8885,
     "posterPath": "/21c1eKzfZxtx5Q5Lp8M2L4fR9U8.jpg",
     "providers": [],
     "rating": 0,
@@ -4532,7 +5169,7 @@
     "id": 1861018,
     "originalLanguage": "en",
     "originalTitle": "Openers",
-    "popularity": 1.0692,
+    "popularity": 0.7873,
     "posterPath": "/1HHsyEfsdhkAMi3Mt16G391pIEp.jpg",
     "providers": [],
     "rating": 0,
@@ -4557,7 +5194,7 @@
     "id": 1867158,
     "originalLanguage": "zh",
     "originalTitle": "押运风暴",
-    "popularity": 0.8909,
+    "popularity": 0.9813,
     "posterPath": "/A4rNhVO4BZNNhz7EUfYkgSRI3zN.jpg",
     "providers": [],
     "rating": 4,
@@ -4614,7 +5251,7 @@
     "imdbRating": 7.6,
     "originalLanguage": "zh",
     "originalTitle": "镇魂街",
-    "popularity": 17.269,
+    "popularity": 16.4381,
     "posterPath": "/jD4gLx5LOjyq9otMBRBlZAdCRXG.jpg",
     "providers": [],
     "rating": 7.8,
@@ -4667,7 +5304,7 @@
     "id": 256726,
     "originalLanguage": "ko",
     "originalTitle": "천천히 강렬하게",
-    "popularity": 64.3026,
+    "popularity": 74.2831,
     "posterPath": "/yABxxATncLZstHBS0KTsrARE9M1.jpg",
     "providers": [],
     "rating": 0,
@@ -4691,7 +5328,7 @@
     "id": 257161,
     "originalLanguage": "zh",
     "originalTitle": "喜人奇妙夜",
-    "popularity": 57.2366,
+    "popularity": 52.7987,
     "posterPath": "/nQFCp0Tlfqq3NhF2kiNAGwXLfnX.jpg",
     "providers": [],
     "rating": 5.7,
@@ -4849,7 +5486,7 @@
     "id": 927711,
     "originalLanguage": "en",
     "originalTitle": "The Matadors",
-    "popularity": 1.3691,
+    "popularity": 1.5801,
     "posterPath": "/xLohASMD57zk4ocE0JHUt0uubeH.jpg",
     "providers": [],
     "rating": 0,
@@ -4877,7 +5514,7 @@
     "imdbRating": 6,
     "originalLanguage": "fr",
     "originalTitle": "In Waves",
-    "popularity": 13.3343,
+    "popularity": 9.2006,
     "posterPath": "/ry9Kj3maM9WllIe9T6C7EnS5kxI.jpg",
     "providers": [],
     "rating": 7.2,
@@ -4904,7 +5541,7 @@
     "imdbRating": 7.9,
     "originalLanguage": "en",
     "originalTitle": "Queen at Sea",
-    "popularity": 3.0716,
+    "popularity": 3.6226,
     "posterPath": "/i9EQdDVMnV6YROJmu1Vw3PNC6HB.jpg",
     "providers": [
       2,
@@ -4942,7 +5579,7 @@
     "imdbRating": 7.8,
     "originalLanguage": "fr",
     "originalTitle": "La Bataille de Gaulle : L’Âge de fer",
-    "popularity": 11.8341,
+    "popularity": 9.3996,
     "posterPath": "/ylXQDz9eAQuC785UQaz5wum2GSe.jpg",
     "providers": [
       2,
@@ -4979,7 +5616,7 @@
     "metascore": 88,
     "originalLanguage": "de",
     "originalTitle": "Rose",
-    "popularity": 5.8641,
+    "popularity": 5.765,
     "posterPath": "/4k3ph6BoeZr7IMiQx8ioEV8d9cJ.jpg",
     "providers": [],
     "rating": 7.7,
@@ -5004,7 +5641,7 @@
     "id": 1250854,
     "originalLanguage": "en",
     "originalTitle": "DUPED (The Jezebel Experience)",
-    "popularity": 0.9375,
+    "popularity": 0.8001,
     "posterPath": "/baGjpoypvlXFp0oh2PTC3R9ZjlQ.jpg",
     "providers": [],
     "rating": 0,
@@ -5031,7 +5668,7 @@
     "metascore": 57,
     "originalLanguage": "en",
     "originalTitle": "Onslaught",
-    "popularity": 11.3144,
+    "popularity": 12.7401,
     "posterPath": "/eAs7G3yFaULpfwfVdGvPo5HmFJS.jpg",
     "providers": [
       10,
@@ -5049,7 +5686,7 @@
     "rtScore": 59,
     "title": "Onslaught",
     "type": "movie",
-    "voteCount": 198
+    "voteCount": 207
   },
   {
     "countries": [
@@ -5065,7 +5702,7 @@
     "id": 1312310,
     "originalLanguage": "fr",
     "originalTitle": "Gabin",
-    "popularity": 0.8301,
+    "popularity": 0.8429,
     "posterPath": "/9N5pi1BJB6HqhOrrkK8hIJhzBSG.jpg",
     "providers": [],
     "rating": 7.1,
@@ -5075,6 +5712,41 @@
     "title": "Gabin",
     "type": "movie",
     "voteCount": 7
+  },
+  {
+    "countries": [
+      "DE"
+    ],
+    "date": "2026-12-11",
+    "genreIds": [
+      27,
+      53
+    ],
+    "hasTrailer": true,
+    "id": 1314122,
+    "imdbRating": 5.7,
+    "originalLanguage": "en",
+    "originalTitle": "Bloody Tennis",
+    "popularity": 2.6847,
+    "posterPath": "/3lc1DsvKGUEtAcd8Od0viYk327Y.jpg",
+    "providers": [
+      99,
+      2383,
+      528,
+      10,
+      2,
+      3,
+      192,
+      7
+    ],
+    "rating": 4.8,
+    "releaseTypes": [
+      "digital"
+    ],
+    "rtScore": 67,
+    "title": "Bloody Tennis",
+    "type": "movie",
+    "voteCount": 12
   },
   {
     "countries": [
@@ -5094,7 +5766,7 @@
     "metascore": 79,
     "originalLanguage": "en",
     "originalTitle": "Mārama",
-    "popularity": 2.5342,
+    "popularity": 2.4971,
     "posterPath": "/tD9yi1i2t6cgXDrqaBRzjUy7bEX.jpg",
     "providers": [
       2383,
@@ -5129,18 +5801,16 @@
     "id": 1408207,
     "originalLanguage": "en",
     "originalTitle": "Zero A.D.: The Birth of Christ",
-    "popularity": 34.907,
+    "popularity": 33.523,
     "posterPath": "/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
-    "providers": [
-      7
-    ],
-    "rating": 8.4,
+    "providers": [],
+    "rating": 7.7,
     "releaseTypes": [
       "theatrical"
     ],
     "title": "Zero A.D.: The Birth of Christ",
     "type": "movie",
-    "voteCount": 7
+    "voteCount": 11
   },
   {
     "countries": [
@@ -5157,7 +5827,7 @@
     "id": 1433601,
     "originalLanguage": "en",
     "originalTitle": "Straight Circle",
-    "popularity": 1.4976,
+    "popularity": 1.2959,
     "posterPath": "/aFrrPS7RJHkY0l36P1gXir4bP6D.jpg",
     "providers": [],
     "rating": 0,
@@ -5182,7 +5852,7 @@
     "id": 1483319,
     "originalLanguage": "fr",
     "originalTitle": "Shana",
-    "popularity": 2.4903,
+    "popularity": 2.198,
     "posterPath": "/qANoV4IaHBzJaQNu5SXt731RXwh.jpg",
     "providers": [],
     "rating": 5.8,
@@ -5223,23 +5893,25 @@
     ],
     "date": "2026-12-11",
     "genreIds": [
-      35,
-      28
+      35
     ],
     "hasTrailer": true,
     "id": 1515392,
     "originalLanguage": "en",
     "originalTitle": "Bad Day",
-    "popularity": 188.8364,
-    "posterPath": "/5oWFImTHixV6KKGe6YftXVqBn8G.jpg",
-    "providers": [],
-    "rating": 0,
+    "popularity": 141.2734,
+    "posterPath": "/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
+    "providers": [
+      8,
+      1796
+    ],
+    "rating": 6.1,
     "releaseTypes": [
       "digital"
     ],
     "title": "Bad Day",
     "type": "movie",
-    "voteCount": 0
+    "voteCount": 155
   },
   {
     "countries": [],
@@ -5287,26 +5959,82 @@
   },
   {
     "countries": [
+      "TR"
+    ],
+    "date": "2026-12-11",
+    "genreIds": [
+      35
+    ],
+    "hasTrailer": false,
+    "id": 1584720,
+    "imdbRating": 5.1,
+    "originalLanguage": "tr",
+    "originalTitle": "Recep İvedik 8 - Bölüm 1: Veresiye",
+    "popularity": 643.528,
+    "posterPath": "/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
+    "providers": [
+      337,
+      15
+    ],
+    "rating": 5.3,
+    "releaseTypes": [
+      "digital"
+    ],
+    "title": "Recep Ivedik 8 - Part 1: On Tab",
+    "type": "movie",
+    "voteCount": 16
+  },
+  {
+    "countries": [
+      "US"
+    ],
+    "date": "2026-12-11",
+    "genreIds": [
+      27,
+      53
+    ],
+    "hasTrailer": true,
+    "id": 1616344,
+    "originalLanguage": "en",
+    "originalTitle": "American Dollhouse",
+    "popularity": 1.0129,
+    "posterPath": "/5xxVZDvVPZs4If01S7r9aTCgx5k.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "premiere"
+    ],
+    "title": "American Dollhouse",
+    "type": "movie",
+    "voteCount": 0
+  },
+  {
+    "countries": [
       "ES"
     ],
     "date": "2026-12-11",
     "genreIds": [
-      53
+      9648,
+      53,
+      80
     ],
     "hasTrailer": true,
     "id": 1623160,
     "originalLanguage": "es",
     "originalTitle": "En nombre de otro",
-    "popularity": 98.9949,
-    "posterPath": "/90DQ2n1DbTsJSYowJAVynB0Kmtd.jpg",
-    "providers": [],
-    "rating": 0,
+    "popularity": 168.873,
+    "posterPath": "/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+    "providers": [
+      8,
+      1796
+    ],
+    "rating": 7.9,
     "releaseTypes": [
       "digital"
     ],
     "title": "Proxies",
     "type": "movie",
-    "voteCount": 0
+    "voteCount": 179
   },
   {
     "countries": [
@@ -5333,6 +6061,86 @@
     "voteCount": 0
   },
   {
+    "countries": [
+      "IN"
+    ],
+    "date": "2026-12-11",
+    "genreIds": [
+      18
+    ],
+    "hasTrailer": false,
+    "id": 1648189,
+    "originalLanguage": "ta",
+    "originalTitle": "அறிவு",
+    "popularity": 2.0805,
+    "posterPath": "/uTwLkB4tzKOn9PqBwxEdbYAK4MH.jpg",
+    "providers": [
+      232
+    ],
+    "rating": 0,
+    "releaseTypes": [
+      "theatrical"
+    ],
+    "title": "Arivu",
+    "type": "movie",
+    "voteCount": 0
+  },
+  {
+    "countries": [
+      "IN"
+    ],
+    "date": "2026-12-11",
+    "genreIds": [
+      27,
+      35
+    ],
+    "hasTrailer": false,
+    "id": 1654581,
+    "originalLanguage": "hi",
+    "originalTitle": "नय्यी नवेल्ली",
+    "popularity": 17.3268,
+    "posterPath": "/aZEKuzGt7ObqoKjTM4kcMd0klYy.jpg",
+    "providers": [
+      119,
+      9,
+      2100
+    ],
+    "rating": 4.4,
+    "releaseTypes": [
+      "digital"
+    ],
+    "rtScore": 19,
+    "title": "Nayyi Navelli",
+    "type": "movie",
+    "voteCount": 10
+  },
+  {
+    "countries": [
+      "FR"
+    ],
+    "date": "2026-12-11",
+    "genreIds": [
+      16,
+      35,
+      878
+    ],
+    "hasTrailer": false,
+    "id": 1668499,
+    "imdbRating": 7.5,
+    "originalLanguage": "fr",
+    "originalTitle": "Le Vertige",
+    "popularity": 1.4689,
+    "posterPath": "/qeAtnjJPO0KZ1OKITTKVkctsmwn.jpg",
+    "providers": [],
+    "rating": 6.1,
+    "releaseTypes": [
+      "premiere"
+    ],
+    "title": "Vertiginous",
+    "type": "movie",
+    "voteCount": 62
+  },
+  {
     "countries": [],
     "date": "2026-12-11",
     "genreIds": [
@@ -5342,7 +6150,7 @@
     "id": 1739210,
     "originalLanguage": "en",
     "originalTitle": "Donostia",
-    "popularity": 0.7582,
+    "popularity": 0.7835,
     "posterPath": "/qTA8MkAlNUmk7fcYnO56bblyYtV.jpg",
     "providers": [],
     "rating": 0,
@@ -5350,6 +6158,54 @@
       "digital"
     ],
     "title": "Donostia",
+    "type": "movie",
+    "voteCount": 0
+  },
+  {
+    "countries": [
+      "NG"
+    ],
+    "date": "2026-12-11",
+    "genreIds": [
+      35,
+      18,
+      10749
+    ],
+    "hasTrailer": true,
+    "id": 1744003,
+    "originalLanguage": "yo",
+    "originalTitle": "The Secret Lives of Baba Segi's Wives",
+    "popularity": 2.1885,
+    "posterPath": "/6khwtQpSPI6MfDrqekz8vMwsYlZ.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "theatrical"
+    ],
+    "title": "The Secret Lives of Baba Segi's Wives",
+    "type": "movie",
+    "voteCount": 0
+  },
+  {
+    "countries": [],
+    "date": "2026-12-11",
+    "genreIds": [],
+    "hasTrailer": true,
+    "id": 1770811,
+    "originalLanguage": "en",
+    "originalTitle": "A Mother For An Hour",
+    "popularity": 1.0283,
+    "posterPath": "/a1731cfkN7OHxDCKd9bQlV3miWO.jpg",
+    "providers": [
+      10,
+      7,
+      212
+    ],
+    "rating": 0,
+    "releaseTypes": [
+      "digital"
+    ],
+    "title": "A Mother For An Hour",
     "type": "movie",
     "voteCount": 0
   },
@@ -5366,7 +6222,7 @@
     "id": 1842604,
     "originalLanguage": "en",
     "originalTitle": "the eternal sunshine diaries: the making of the tour",
-    "popularity": 5.5446,
+    "popularity": 4.2987,
     "posterPath": "/1axfahrNnrMKjDRzhPFPFwPlorv.jpg",
     "providers": [],
     "rating": 10,
@@ -5411,7 +6267,7 @@
     "id": 278545,
     "originalLanguage": "ru",
     "originalTitle": "Райский",
-    "popularity": 6.0127,
+    "popularity": 6.3426,
     "posterPath": "/yYwf8DdQpYixRQVKhqOcy9Hl20K.jpg",
     "providers": [],
     "rating": 0,
@@ -5453,7 +6309,7 @@
     "id": 301657,
     "originalLanguage": "en",
     "originalTitle": "Mystery Wrestling",
-    "popularity": 2.0816,
+    "popularity": 2.2459,
     "posterPath": "/ucZjFp802lgj1DX53n80p81hz6q.jpg",
     "providers": [],
     "rating": 0,
@@ -5476,7 +6332,7 @@
     "id": 310818,
     "originalLanguage": "zh",
     "originalTitle": "云初令",
-    "popularity": 94.1696,
+    "popularity": 102.3641,
     "posterPath": "/w7ESXIZRr53e09X9uJ6QugUk6it.jpg",
     "providers": [],
     "rating": 7.6,
@@ -5501,7 +6357,7 @@
     "imdbRating": 8.8,
     "originalLanguage": "ur",
     "originalTitle": "در نجات",
-    "popularity": 18.9108,
+    "popularity": 13.0329,
     "posterPath": "/tp0EL2T3F4vgCI5eUsX8nWCRWX8.jpg",
     "providers": [],
     "rating": 7,
@@ -5546,6 +6402,7 @@
     "id": 922508,
     "originalLanguage": "en",
     "originalTitle": "Captain Callum: Fallen Universe",
+    "popularity": 0.6306,
     "posterPath": "/lsFBctRpj7ge8lbOoISlxK7xyFO.jpg",
     "providers": [],
     "rating": 0,
@@ -5571,7 +6428,7 @@
     "metascore": 96,
     "originalLanguage": "ko",
     "originalTitle": "가능한 사랑",
-    "popularity": 25.0046,
+    "popularity": 15.4369,
     "posterPath": "/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
     "providers": [
       8,
@@ -5584,7 +6441,7 @@
     "rtScore": 96,
     "title": "Possible Love",
     "type": "movie",
-    "voteCount": 144
+    "voteCount": 150
   },
   {
     "countries": [
@@ -5599,15 +6456,65 @@
     "id": 1609560,
     "originalLanguage": "zh",
     "originalTitle": "偷偷藏不住",
-    "popularity": 1.9371,
+    "popularity": 1.6043,
     "posterPath": "/fPP5X3xlc94r5JsGBmrQYdNb9Xv.jpg",
+    "providers": [],
+    "rating": 6,
+    "releaseTypes": [
+      "theatrical",
+      "premiere"
+    ],
+    "title": "Hidden Love",
+    "type": "movie",
+    "voteCount": 1
+  },
+  {
+    "countries": [
+      "US"
+    ],
+    "date": "2026-12-12",
+    "genreIds": [
+      27,
+      53
+    ],
+    "hasTrailer": true,
+    "id": 1616344,
+    "originalLanguage": "en",
+    "originalTitle": "American Dollhouse",
+    "popularity": 1.0129,
+    "posterPath": "/5xxVZDvVPZs4If01S7r9aTCgx5k.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "premiere"
+    ],
+    "title": "American Dollhouse",
+    "type": "movie",
+    "voteCount": 0
+  },
+  {
+    "countries": [
+      "NG"
+    ],
+    "date": "2026-12-12",
+    "genreIds": [
+      35,
+      18,
+      10749
+    ],
+    "hasTrailer": true,
+    "id": 1744003,
+    "originalLanguage": "yo",
+    "originalTitle": "The Secret Lives of Baba Segi's Wives",
+    "popularity": 2.1885,
+    "posterPath": "/6khwtQpSPI6MfDrqekz8vMwsYlZ.jpg",
     "providers": [],
     "rating": 0,
     "releaseTypes": [
       "theatrical",
       "premiere"
     ],
-    "title": "Hidden Love",
+    "title": "The Secret Lives of Baba Segi's Wives",
     "type": "movie",
     "voteCount": 0
   },
@@ -5623,7 +6530,7 @@
     "id": 1841136,
     "originalLanguage": "en",
     "originalTitle": "the eternal sunshine tour",
-    "popularity": 19.4902,
+    "popularity": 14.2254,
     "posterPath": "/o3tdDiS2Fkvs0Ci54ZZph2e5vNt.jpg",
     "providers": [],
     "rating": 8.9,
@@ -5669,7 +6576,7 @@
     "id": 1855273,
     "originalLanguage": "zh",
     "originalTitle": "王俊凯 “当·潮汐漫溢”演唱会",
-    "popularity": 0.8283,
+    "popularity": 1.1783,
     "posterPath": "/cJmCtd9HPXFXDoLCDpV8hGi9q12.jpg",
     "providers": [],
     "rating": 0,
@@ -5717,7 +6624,7 @@
     "id": 297049,
     "originalLanguage": "hi",
     "originalTitle": "Pati Patni Aur Panga – Jodiyon Ka Reality Check",
-    "popularity": 9.6355,
+    "popularity": 7.6928,
     "posterPath": "/lvNp1hUfhUxa8pIoGyoOJpHZ9Mz.jpg",
     "providers": [
       630
@@ -5744,21 +6651,24 @@
     "id": 1602653,
     "originalLanguage": "en",
     "originalTitle": "A Grand Biltmore Christmas",
-    "popularity": 5.127,
+    "popularity": 4.4632,
     "posterPath": "/8YnUZpsKKpMxY95jOzxwE09cXRD.jpg",
     "providers": [
+      29,
+      591,
       257,
+      2383,
       290,
       2058,
       1746
     ],
-    "rating": 6,
+    "rating": 7,
     "releaseTypes": [
       "digital"
     ],
     "title": "A Grand Biltmore Christmas",
     "type": "movie",
-    "voteCount": 2
+    "voteCount": 4
   },
   {
     "countries": [],
@@ -5770,7 +6680,7 @@
     "id": 1832527,
     "originalLanguage": "en",
     "originalTitle": "RAYE: THIS SYMPHONY MAY CONTAIN HOPE.",
-    "popularity": 2.9063,
+    "popularity": 2.8047,
     "posterPath": "/xgTJXpA4BmRU5RNR7tmiVaqdpGz.jpg",
     "providers": [],
     "rating": 0,
@@ -5778,6 +6688,27 @@
       "theatrical"
     ],
     "title": "RAYE: THIS SYMPHONY MAY CONTAIN HOPE.",
+    "type": "movie",
+    "voteCount": 0
+  },
+  {
+    "countries": [
+      "CN"
+    ],
+    "date": "2026-12-13",
+    "genreIds": [],
+    "hasTrailer": false,
+    "id": 1877273,
+    "originalLanguage": "en",
+    "originalTitle": "特种兵王之机械战警",
+    "popularity": 1.1741,
+    "posterPath": "/2t3S3wk6KtDFF9IGqPzGkCK0sYz.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "digital"
+    ],
+    "title": "Special Forces: RoboCop",
     "type": "movie",
     "voteCount": 0
   },
@@ -5794,7 +6725,7 @@
     "imdbRating": 6.6,
     "originalLanguage": "de",
     "originalTitle": "SOKO Potsdam",
-    "popularity": 14.8164,
+    "popularity": 16.6314,
     "posterPath": "/7GQEmRyKXLbnpX0NVVGo7IVX8OL.jpg",
     "providers": [
       209,
@@ -5870,7 +6801,7 @@
     "id": 342839,
     "originalLanguage": "hr",
     "originalTitle": "Cash or Trash",
-    "popularity": 0.4187,
+    "popularity": 0.1186,
     "posterPath": "/qsdYzJ4uGqiy8aOFpvJBgm194nE.jpg",
     "providers": [],
     "rating": 7,
@@ -5895,10 +6826,10 @@
     "id": 1279865,
     "originalLanguage": "ja",
     "originalTitle": "花緑青が明ける日に",
-    "popularity": 3.1599,
+    "popularity": 3.2743,
     "posterPath": "/4GafNuDJud38SeXWCBJjx2nJsa1.jpg",
     "providers": [],
-    "rating": 7,
+    "rating": 7.1,
     "releaseTypes": [
       "digital",
       "premiere",
@@ -5906,7 +6837,33 @@
     ],
     "title": "A New Dawn",
     "type": "movie",
-    "voteCount": 13
+    "voteCount": 14
+  },
+  {
+    "countries": [
+      "US"
+    ],
+    "date": "2026-12-14",
+    "genreIds": [
+      16,
+      28,
+      12
+    ],
+    "hasTrailer": true,
+    "id": 1389765,
+    "originalLanguage": "en",
+    "originalTitle": "Batman: Knightfall Part 2: Knightquest",
+    "popularity": 64.4639,
+    "posterPath": "/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "digital",
+      "physical"
+    ],
+    "title": "Batman: Knightfall Part 2: Knightquest",
+    "type": "movie",
+    "voteCount": 0
   },
   {
     "countries": [],
@@ -5934,6 +6891,7 @@
     "id": 1824267,
     "originalLanguage": "en",
     "originalTitle": "WWE Raw: The John Cena Classic 2026",
+    "popularity": 4.1009,
     "posterPath": null,
     "providers": [],
     "rating": 0,
@@ -5956,7 +6914,7 @@
     "id": 1841136,
     "originalLanguage": "en",
     "originalTitle": "the eternal sunshine tour",
-    "popularity": 19.4902,
+    "popularity": 14.2254,
     "posterPath": "/o3tdDiS2Fkvs0Ci54ZZph2e5vNt.jpg",
     "providers": [],
     "rating": 8.9,
@@ -5980,7 +6938,7 @@
     "id": 1863404,
     "originalLanguage": "en",
     "originalTitle": "An Ex-Hooker's Christmas Nightmare",
-    "popularity": 1.2179,
+    "popularity": 1.3107,
     "posterPath": null,
     "providers": [],
     "rating": 0,
@@ -6047,7 +7005,7 @@
     "imdbRating": 7.8,
     "originalLanguage": "en",
     "originalTitle": "Inside the Factory",
-    "popularity": 8.5779,
+    "popularity": 8.3312,
     "posterPath": "/2O8bpYekq1SIxN5EYrUnPelb7Uu.jpg",
     "providers": [
       29,
@@ -6083,7 +7041,7 @@
     "id": 131975,
     "originalLanguage": "sk",
     "originalTitle": "Nemocnica",
-    "popularity": 34.7965,
+    "popularity": 33.1254,
     "posterPath": "/oaUsI8BBoLlSJnsOCzBwJOhz5R4.jpg",
     "providers": [],
     "rating": 5,
@@ -6104,7 +7062,7 @@
     "id": 345459,
     "originalLanguage": "is",
     "originalTitle": "Skólinn",
-    "popularity": 0.1762,
+    "popularity": 0.1353,
     "posterPath": "/oZCqab3iLvsHHWnv531LaQGx1L2.jpg",
     "providers": [],
     "rating": 0,
@@ -6127,7 +7085,7 @@
     "id": 926382,
     "originalLanguage": "en",
     "originalTitle": "Cheer Bloody Murder",
-    "popularity": 0.8575,
+    "popularity": 1.5341,
     "posterPath": "/uAtx5pEvuZp7WiIyxaRE7eTY2JH.jpg",
     "providers": [],
     "rating": 0,
@@ -6152,19 +7110,145 @@
     "id": 1389765,
     "originalLanguage": "en",
     "originalTitle": "Batman: Knightfall Part 2: Knightquest",
-    "popularity": 45.3251,
-    "posterPath": "/nIc9dGVJAYtG3zMoHz8pWHmFC8B.jpg",
-    "providers": [
-      130
-    ],
-    "rating": 9.5,
+    "popularity": 64.4639,
+    "posterPath": "/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
+    "providers": [],
+    "rating": 0,
     "releaseTypes": [
       "digital",
       "physical"
     ],
     "title": "Batman: Knightfall Part 2: Knightquest",
     "type": "movie",
-    "voteCount": 2
+    "voteCount": 0
+  },
+  {
+    "countries": [
+      "CA",
+      "US",
+      "AU"
+    ],
+    "date": "2026-12-15",
+    "genreIds": [
+      35,
+      18
+    ],
+    "hasTrailer": true,
+    "id": 1528721,
+    "originalLanguage": "en",
+    "originalTitle": "Castration Movie ⅗ Year of the Hyaena",
+    "popularity": 2.8629,
+    "posterPath": "/eK37SoEOj1P2RRSBifoHPueUcuh.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "digital",
+      "premiere"
+    ],
+    "title": "Castration Movie ⅗ Year of the Hyaena",
+    "type": "movie",
+    "voteCount": 0
+  },
+  {
+    "countries": [
+      "IT"
+    ],
+    "date": "2026-12-15",
+    "genreIds": [
+      35,
+      18
+    ],
+    "hasTrailer": false,
+    "id": 1620662,
+    "originalLanguage": "it",
+    "originalTitle": "Campioni",
+    "popularity": 21.8676,
+    "posterPath": "/zLttIeKvJdJyacMRMUNknlL3QHW.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "digital"
+    ],
+    "title": "The Champs",
+    "type": "movie",
+    "voteCount": 0
+  },
+  {
+    "countries": [
+      "US"
+    ],
+    "date": "2026-12-15",
+    "genreIds": [
+      80,
+      18,
+      53
+    ],
+    "hasTrailer": false,
+    "id": 1812061,
+    "originalLanguage": "en",
+    "originalTitle": "True to the Game: Quadir's Redemption",
+    "popularity": 4.2842,
+    "posterPath": "/rB7gt1YwQ8ebtbMrFIkXPwqk5AK.jpg",
+    "providers": [
+      2303,
+      2616,
+      582,
+      633
+    ],
+    "rating": 0,
+    "releaseTypes": [
+      "digital"
+    ],
+    "title": "True to the Game: Quadir's Redemption",
+    "type": "movie",
+    "voteCount": 0
+  },
+  {
+    "countries": [
+      "US"
+    ],
+    "date": "2026-12-15",
+    "genreIds": [
+      18
+    ],
+    "hasTrailer": true,
+    "id": 1822888,
+    "imdbRating": 8.7,
+    "originalLanguage": "en",
+    "originalTitle": "The Chosen: The Three Kings",
+    "popularity": 13.1427,
+    "posterPath": "/b8IsqOqVdN5PpaiyCL3cQuxNgaf.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "digital"
+    ],
+    "title": "The Chosen: The Three Kings",
+    "type": "movie",
+    "voteCount": 0
+  },
+  {
+    "countries": [
+      "HU"
+    ],
+    "date": "2026-12-16",
+    "genreIds": [
+      10764
+    ],
+    "hasTrailer": false,
+    "id": 81969,
+    "originalLanguage": "hu",
+    "originalTitle": "Nyerő Páros",
+    "popularity": 4.6175,
+    "posterPath": "/9uFftkjfCHhEv3whMkgdgRMitoa.jpg",
+    "providers": [],
+    "rating": 5.3,
+    "releaseTypes": [
+      "tv"
+    ],
+    "title": "Nyerő Páros",
+    "type": "tv",
+    "voteCount": 3
   },
   {
     "countries": [
@@ -6193,6 +7277,29 @@
     "voteCount": 3
   },
   {
+    "countries": [
+      "CN"
+    ],
+    "date": "2026-12-16",
+    "genreIds": [
+      18
+    ],
+    "hasTrailer": false,
+    "id": 233970,
+    "originalLanguage": "en",
+    "originalTitle": "广州风云",
+    "popularity": 15.0549,
+    "posterPath": "/wui5KRLYkY7vyfF0cvl1fCawoWd.jpg",
+    "providers": [],
+    "rating": 9,
+    "releaseTypes": [
+      "tv"
+    ],
+    "title": "The Thirteen-Hongs in Canton",
+    "type": "tv",
+    "voteCount": 1
+  },
+  {
     "countries": [],
     "date": "2026-12-16",
     "genreIds": [
@@ -6203,7 +7310,7 @@
     "id": 322158,
     "originalLanguage": "fr",
     "originalTitle": "Trotro et Zaza",
-    "popularity": 0.3077,
+    "popularity": 0.2024,
     "posterPath": "/lnfX3zgfKyhRXCohrE9ONEgB6oi.jpg",
     "providers": [],
     "rating": 0,
@@ -6228,7 +7335,7 @@
     "id": 1003596,
     "originalLanguage": "en",
     "originalTitle": "Avengers: Doomsday",
-    "popularity": 410.705,
+    "popularity": 1742.7128,
     "posterPath": "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
     "providers": [],
     "rating": 8,
@@ -6238,6 +7345,29 @@
     "title": "Avengers: Doomsday",
     "type": "movie",
     "voteCount": 32
+  },
+  {
+    "countries": [
+      "US"
+    ],
+    "date": "2026-12-16",
+    "genreIds": [
+      18
+    ],
+    "hasTrailer": true,
+    "id": 1559982,
+    "originalLanguage": "en",
+    "originalTitle": "Give Me Some Sugah",
+    "popularity": 36.0938,
+    "posterPath": "/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "digital"
+    ],
+    "title": "Give Me Some Sugah",
+    "type": "movie",
+    "voteCount": 0
   },
   {
     "countries": [
@@ -6251,14 +7381,41 @@
     "id": 1780021,
     "originalLanguage": "en",
     "originalTitle": "Another Disaster Holiday",
-    "popularity": 0.9035,
+    "popularity": 11.8842,
     "posterPath": "/bEXZjPJn5jhxBbAAqkmm12gVVhj.jpg",
+    "providers": [
+      8,
+      1796
+    ],
+    "rating": 8.5,
+    "releaseTypes": [
+      "digital"
+    ],
+    "title": "Another Disaster Holiday",
+    "type": "movie",
+    "voteCount": 2
+  },
+  {
+    "countries": [
+      "GB"
+    ],
+    "date": "2026-12-16",
+    "genreIds": [
+      99,
+      80
+    ],
+    "hasTrailer": true,
+    "id": 1831555,
+    "originalLanguage": "en",
+    "originalTitle": "A Deadly Affair: The Pamela Smart Story",
+    "popularity": 10.8733,
+    "posterPath": "/ef7u388DJOgs9n0mIHI4xmO1uEv.jpg",
     "providers": [],
     "rating": 0,
     "releaseTypes": [
       "digital"
     ],
-    "title": "Another Disaster Holiday",
+    "title": "A Deadly Affair: The Pamela Smart Story",
     "type": "movie",
     "voteCount": 0
   },
@@ -6275,7 +7432,7 @@
     "imdbRating": 7.8,
     "originalLanguage": "it",
     "originalTitle": "MasterChef Italia",
-    "popularity": 19.9524,
+    "popularity": 19.601,
     "posterPath": "/wD8S0XLIrHsKzGuw5xPMjDCYYbq.jpg",
     "providers": [],
     "rating": 7.2,
@@ -6285,6 +7442,129 @@
     "title": "Masterchef Italy",
     "type": "tv",
     "voteCount": 30
+  },
+  {
+    "countries": [
+      "FR",
+      "US"
+    ],
+    "date": "2026-12-17",
+    "genreIds": [
+      99
+    ],
+    "hasTrailer": false,
+    "id": 68686,
+    "imdbRating": 8.2,
+    "originalLanguage": "en",
+    "originalTitle": "Cash Investigation",
+    "popularity": 18.4678,
+    "posterPath": "/7NS4Eyk28L0o5OSFatYDBK9KTXh.jpg",
+    "providers": [],
+    "rating": 8.4,
+    "releaseTypes": [
+      "tv"
+    ],
+    "title": "Cash Investigation",
+    "type": "tv",
+    "voteCount": 9
+  },
+  {
+    "countries": [],
+    "date": "2026-12-17",
+    "genreIds": [
+      80,
+      99
+    ],
+    "hasTrailer": false,
+    "id": 206593,
+    "originalLanguage": "en",
+    "originalTitle": "Dateline: Unforgettable",
+    "popularity": 7.9466,
+    "posterPath": "/ib7C7pvMvsxk8l4EjUsiUNqWTl1.jpg",
+    "providers": [
+      386,
+      387
+    ],
+    "rating": 7,
+    "releaseTypes": [
+      "tv"
+    ],
+    "title": "Dateline: Unforgettable",
+    "type": "tv",
+    "voteCount": 1
+  },
+  {
+    "countries": [
+      "KR"
+    ],
+    "date": "2026-12-17",
+    "genreIds": [
+      10764
+    ],
+    "hasTrailer": false,
+    "id": 207924,
+    "originalLanguage": "ko",
+    "originalTitle": "나는 SOLO, 그 후 사랑은 계속된다",
+    "popularity": 16.6224,
+    "posterPath": "/lWewcQUBpasdbfs9WLdXS9qHCDv.jpg",
+    "providers": [
+      575
+    ],
+    "rating": 7.3,
+    "releaseTypes": [
+      "tv"
+    ],
+    "title": "I am Solo, Love Forever",
+    "type": "tv",
+    "voteCount": 3
+  },
+  {
+    "countries": [
+      "LT"
+    ],
+    "date": "2026-12-17",
+    "genreIds": [
+      80
+    ],
+    "hasTrailer": false,
+    "id": 224527,
+    "originalLanguage": "lt",
+    "originalTitle": "Rimti Reikalai",
+    "popularity": 37.1909,
+    "posterPath": "/29iBiRODc9Hg4UrtFvHoZK5j6rs.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "tv"
+    ],
+    "title": "Rimti Reikalai",
+    "type": "tv",
+    "voteCount": 0
+  },
+  {
+    "countries": [
+      "CN"
+    ],
+    "date": "2026-12-17",
+    "genreIds": [
+      16,
+      10759,
+      18
+    ],
+    "hasTrailer": false,
+    "id": 230246,
+    "originalLanguage": "zh",
+    "originalTitle": "第一序列",
+    "popularity": 6.3431,
+    "posterPath": "/LM1wtCmWKg0NoifRvBCQ9nJBMf.jpg",
+    "providers": [],
+    "rating": 9.1,
+    "releaseTypes": [
+      "tv"
+    ],
+    "title": "The First Order",
+    "type": "tv",
+    "voteCount": 8
   },
   {
     "countries": [
@@ -6298,7 +7578,7 @@
     "id": 305156,
     "originalLanguage": "th",
     "originalTitle": "ลุ่มหลง",
-    "popularity": 3.8086,
+    "popularity": 10.4831,
     "posterPath": "/sUU0IiCvSwHgo1YrPmVh3k32lh.jpg",
     "providers": [],
     "rating": 0,
@@ -6321,7 +7601,7 @@
     "id": 344217,
     "originalLanguage": "ja",
     "originalTitle": "ワンフォーオール・オールフォーマーダー",
-    "popularity": 3.7101,
+    "popularity": 5.112,
     "posterPath": "/n2elc9THJkZmerl7cvc6WGfeJ8g.jpg",
     "providers": [
       344
@@ -6348,7 +7628,7 @@
     "id": 1170608,
     "originalLanguage": "en",
     "originalTitle": "Dune: Part Three",
-    "popularity": 147.1362,
+    "popularity": 406.9183,
     "posterPath": "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
     "providers": [],
     "rating": 5.6,
@@ -6358,6 +7638,55 @@
     "title": "Dune: Part Three",
     "type": "movie",
     "voteCount": 31
+  },
+  {
+    "countries": [
+      "IN"
+    ],
+    "date": "2026-12-17",
+    "genreIds": [
+      28,
+      53
+    ],
+    "hasTrailer": false,
+    "id": 1417487,
+    "originalLanguage": "hi",
+    "originalTitle": "चोर निकल के भागा २",
+    "popularity": 42.4288,
+    "posterPath": "/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+    "providers": [],
+    "rating": 1,
+    "releaseTypes": [
+      "digital"
+    ],
+    "title": "Chor Nikal Ke Bhaga 2",
+    "type": "movie",
+    "voteCount": 1
+  },
+  {
+    "countries": [
+      "US"
+    ],
+    "date": "2026-12-18",
+    "genreIds": [
+      99,
+      80,
+      10764
+    ],
+    "hasTrailer": false,
+    "id": 206386,
+    "originalLanguage": "en",
+    "originalTitle": "On Patrol: First Shift",
+    "popularity": 15.8389,
+    "posterPath": "/9WYmejW5eaiDpeC4vzSDZKZYAS.jpg",
+    "providers": [],
+    "rating": 7.4,
+    "releaseTypes": [
+      "tv"
+    ],
+    "title": "On Patrol: First Shift",
+    "type": "tv",
+    "voteCount": 8
   },
   {
     "countries": [
@@ -6372,8 +7701,10 @@
     ],
     "hasTrailer": false,
     "id": 236356,
+    "imdbRating": 8,
     "originalLanguage": "ko",
     "originalTitle": "가족계획",
+    "popularity": 15.3777,
     "posterPath": "/h5OFsjZCPyoTjLyWarFyPzMrZQp.jpg",
     "providers": [
       344,
@@ -6415,6 +7746,29 @@
   },
   {
     "countries": [
+      "FR"
+    ],
+    "date": "2026-12-18",
+    "genreIds": [
+      10767
+    ],
+    "hasTrailer": false,
+    "id": 291306,
+    "originalLanguage": "fr",
+    "originalTitle": "Tout beau tout n9uf",
+    "popularity": 17.6456,
+    "posterPath": "/atVntikh2mmTb0yvS5k3qK2WK96.jpg",
+    "providers": [],
+    "rating": 4,
+    "releaseTypes": [
+      "tv"
+    ],
+    "title": "Tout beau tout n9uf",
+    "type": "tv",
+    "voteCount": 3
+  },
+  {
+    "countries": [
       "US"
     ],
     "date": "2026-12-18",
@@ -6427,7 +7781,7 @@
     "id": 296244,
     "originalLanguage": "en",
     "originalTitle": "Frisco King",
-    "popularity": 8.4051,
+    "popularity": 51.5328,
     "posterPath": "/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
     "providers": [],
     "rating": 0,
@@ -6437,6 +7791,27 @@
     "title": "Frisco King",
     "type": "tv",
     "voteCount": 0
+  },
+  {
+    "countries": [],
+    "date": "2026-12-18",
+    "genreIds": [
+      10767
+    ],
+    "hasTrailer": false,
+    "id": 299092,
+    "originalLanguage": "fr",
+    "originalTitle": "Cyril et la famille",
+    "popularity": 15.0471,
+    "posterPath": "/zLQggAmsdUiF8QoZ57DB1Bhm5Cg.jpg",
+    "providers": [],
+    "rating": 1,
+    "releaseTypes": [
+      "tv"
+    ],
+    "title": "Cyril et la famille",
+    "type": "tv",
+    "voteCount": 1
   },
   {
     "countries": [
@@ -6494,7 +7869,7 @@
     "id": 344555,
     "originalLanguage": "en",
     "originalTitle": "카드 한 장에 우정이 흔들리는 줄은 몰랐습니다만?",
-    "popularity": 0.9617,
+    "popularity": 1.6513,
     "posterPath": null,
     "providers": [],
     "rating": 0,
@@ -6543,7 +7918,7 @@
     "id": 940009,
     "originalLanguage": "en",
     "originalTitle": "Ray Gunn",
-    "popularity": 22.6616,
+    "popularity": 89.3376,
     "posterPath": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
     "providers": [],
     "rating": 0,
@@ -6569,7 +7944,7 @@
     "id": 1003596,
     "originalLanguage": "en",
     "originalTitle": "Avengers: Doomsday",
-    "popularity": 410.705,
+    "popularity": 1742.7128,
     "posterPath": "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
     "providers": [],
     "rating": 8,
@@ -6595,7 +7970,7 @@
     "id": 1170608,
     "originalLanguage": "en",
     "originalTitle": "Dune: Part Three",
-    "popularity": 147.1362,
+    "popularity": 406.9183,
     "posterPath": "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
     "providers": [],
     "rating": 5.6,
@@ -6620,17 +7995,19 @@
     "id": 1213643,
     "originalLanguage": "en",
     "originalTitle": "Killing Castro",
-    "popularity": 3.6556,
+    "popularity": 10.1837,
     "posterPath": "/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
-    "providers": [],
-    "rating": 4.5,
+    "providers": [
+      7
+    ],
+    "rating": 4,
     "releaseTypes": [
       "digital",
       "premiere"
     ],
     "title": "Killing Castro",
     "type": "movie",
-    "voteCount": 6
+    "voteCount": 7
   },
   {
     "countries": [
@@ -6645,7 +8022,7 @@
     "id": 1393964,
     "originalLanguage": "en",
     "originalTitle": "After the Silence",
-    "popularity": 1.1294,
+    "popularity": 5.8961,
     "posterPath": "/pqSVjArHQgOcWp0fRlARMCsJJV8.jpg",
     "providers": [],
     "rating": 0,
@@ -6668,7 +8045,7 @@
     "id": 1416153,
     "originalLanguage": "en",
     "originalTitle": "Prodigal Son",
-    "popularity": 0.8259,
+    "popularity": 0.9092,
     "posterPath": "/g0bPHOmdy1qeKyFewDwh8LhaKc3.jpg",
     "providers": [],
     "rating": 0,
@@ -6694,16 +8071,88 @@
     "imdbRating": 5,
     "originalLanguage": "en",
     "originalTitle": "Frostbite",
-    "popularity": 9.6268,
+    "popularity": 6.2598,
     "posterPath": "/bo0H9q5bKJNmdmx1dupzuOQQrir.jpg",
     "providers": [],
-    "rating": 6.2,
+    "rating": 5.7,
     "releaseTypes": [
       "digital"
     ],
     "title": "Frostbite",
     "type": "movie",
-    "voteCount": 9
+    "voteCount": 12
+  },
+  {
+    "countries": [
+      "AR",
+      "ES"
+    ],
+    "date": "2026-12-18",
+    "genreIds": [
+      35
+    ],
+    "hasTrailer": false,
+    "id": 1619544,
+    "originalLanguage": "es",
+    "originalTitle": "Felicidades",
+    "popularity": 18.5362,
+    "posterPath": "/m7AgRea50I6AAtDuX0trrx6fxWs.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "digital"
+    ],
+    "title": "Crappy Birthday to You",
+    "type": "movie",
+    "voteCount": 0
+  },
+  {
+    "countries": [],
+    "date": "2026-12-18",
+    "genreIds": [
+      99,
+      80
+    ],
+    "hasTrailer": false,
+    "id": 1852796,
+    "originalLanguage": "en",
+    "originalTitle": "Love Scam Aur Dhokha: The Sukesh Chandrashekhar Story",
+    "popularity": 2.766,
+    "posterPath": "/5xy8p1vZnBDIIAxT0Z6VBnV1Pbh.jpg",
+    "providers": [
+      8,
+      1796
+    ],
+    "rating": 0,
+    "releaseTypes": [
+      "digital"
+    ],
+    "title": "Love Scam Aur Dhokha: The Sukesh Chandrashekhar Story",
+    "type": "movie",
+    "voteCount": 0
+  },
+  {
+    "countries": [],
+    "date": "2026-12-18",
+    "genreIds": [
+      9648,
+      53,
+      27
+    ],
+    "hasTrailer": false,
+    "id": 1863399,
+    "originalLanguage": "en",
+    "originalTitle": "倒“忌”时",
+    "popularity": 1.346,
+    "posterPath": "/usqQj0X3WHtsCg5VjbMk5lZyzI0.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "theatrical"
+    ],
+    "title": "倒“忌”时",
+    "type": "movie",
+    "voteCount": 0
   },
   {
     "countries": [
@@ -6719,7 +8168,7 @@
     "imdbRating": 8.6,
     "originalLanguage": "en",
     "originalTitle": "Konstantinovo raskršće",
-    "popularity": 7.4877,
+    "popularity": 7.342,
     "posterPath": "/eUez5ZGUjsgM9ntLbdjAGWjEZUK.jpg",
     "providers": [],
     "rating": 6,
@@ -6743,7 +8192,7 @@
     "id": 306583,
     "originalLanguage": "th",
     "originalTitle": "โปรดอยู่ในความคุ้มครองของป้องปืน",
-    "popularity": 2.4207,
+    "popularity": 2.0098,
     "posterPath": "/aF9RqpwbXyKPi4MVplDfxNHy0Qi.jpg",
     "providers": [],
     "rating": 0,
@@ -6766,7 +8215,7 @@
     "id": 337087,
     "originalLanguage": "en",
     "originalTitle": "Арсеньев",
-    "popularity": 8.2776,
+    "popularity": 8.4128,
     "posterPath": "/ytiyjeRUCPmwIXRtmavqTRvxMxA.jpg",
     "providers": [],
     "rating": 0,
@@ -6781,13 +8230,54 @@
     "countries": [],
     "date": "2026-12-19",
     "genreIds": [
+      99,
+      10764
+    ],
+    "hasTrailer": false,
+    "id": 345554,
+    "originalLanguage": "en",
+    "originalTitle": "单挑荒野：火之章",
+    "popularity": 0.4022,
+    "posterPath": "/ujHVySinhfjcQ1Xv4fsp4RwBfkQ.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "tv"
+    ],
+    "title": "Marooned with Ed Stafford",
+    "type": "tv",
+    "voteCount": 0
+  },
+  {
+    "countries": [],
+    "date": "2026-12-19",
+    "genreIds": [],
+    "hasTrailer": false,
+    "id": 345739,
+    "originalLanguage": "en",
+    "originalTitle": "Peaks",
+    "popularity": 0.2337,
+    "posterPath": null,
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "tv"
+    ],
+    "title": "Peaks",
+    "type": "tv",
+    "voteCount": 0
+  },
+  {
+    "countries": [],
+    "date": "2026-12-19",
+    "genreIds": [
       35
     ],
     "hasTrailer": false,
     "id": 1826877,
     "originalLanguage": "en",
     "originalTitle": "Shirley",
-    "popularity": 0.7687,
+    "popularity": 0.9262,
     "posterPath": "/tzSLJYh4uZeDN9UCrMnPmfhy0Xq.jpg",
     "providers": [],
     "rating": 0,
@@ -6798,6 +8288,30 @@
     "title": "Shirley",
     "type": "movie",
     "voteCount": 0
+  },
+  {
+    "countries": [
+      "GE"
+    ],
+    "date": "2026-12-20",
+    "genreIds": [
+      18
+    ],
+    "hasTrailer": false,
+    "id": 84134,
+    "imdbRating": 7.6,
+    "originalLanguage": "ka",
+    "originalTitle": "ჩემი ცოლის დაქალები",
+    "popularity": 29.8393,
+    "posterPath": "/rnFIou3thkIg4VNRvMFgUFd5MEs.jpg",
+    "providers": [],
+    "rating": 6.8,
+    "releaseTypes": [
+      "tv"
+    ],
+    "title": "My Wife's Girlfriends",
+    "type": "tv",
+    "voteCount": 3
   },
   {
     "countries": [
@@ -6824,6 +8338,30 @@
   },
   {
     "countries": [
+      "TR"
+    ],
+    "date": "2026-12-20",
+    "genreIds": [
+      10767,
+      35
+    ],
+    "hasTrailer": false,
+    "id": 292710,
+    "originalLanguage": "tr",
+    "originalTitle": "Arda ile Omuz Omuza",
+    "popularity": 12.7479,
+    "posterPath": "/pJcdGh9yxxWstg3m3Dw0FlIXA9e.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "tv"
+    ],
+    "title": "Arda ile Omuz Omuza",
+    "type": "tv",
+    "voteCount": 0
+  },
+  {
+    "countries": [
       "TH"
     ],
     "date": "2026-12-20",
@@ -6835,7 +8373,7 @@
     "id": 306622,
     "originalLanguage": "th",
     "originalTitle": "จำเลยจุ๊บ",
-    "popularity": 1.7855,
+    "popularity": 1.5719,
     "posterPath": "/dkOmFWpO7E2uTDRcsTUj8bt49Or.jpg",
     "providers": [],
     "rating": 0,
@@ -6856,6 +8394,7 @@
     "id": 342307,
     "originalLanguage": "ja",
     "originalTitle": "告解",
+    "popularity": 8.3321,
     "posterPath": "/1Lkx8PLlpe2NEV18OKTyZIpMpxW.jpg",
     "providers": [],
     "rating": 0,
@@ -6877,16 +8416,22 @@
     "id": 1773280,
     "originalLanguage": "en",
     "originalTitle": "An Angel in My Stocking",
-    "popularity": 5.0718,
+    "popularity": 2.6529,
     "posterPath": "/sk2kU5bXAfW3sgt8Brs8lNsfk5m.jpg",
-    "providers": [],
-    "rating": 0,
+    "providers": [
+      257,
+      2383,
+      290,
+      2058,
+      1746
+    ],
+    "rating": 5.5,
     "releaseTypes": [
       "digital"
     ],
     "title": "An Angel in My Stocking",
     "type": "movie",
-    "voteCount": 0
+    "voteCount": 2
   },
   {
     "countries": [],
@@ -6907,6 +8452,53 @@
     "title": "Amateur Hour",
     "type": "movie",
     "voteCount": 0
+  },
+  {
+    "countries": [
+      "BE"
+    ],
+    "date": "2026-12-21",
+    "genreIds": [
+      10764
+    ],
+    "hasTrailer": false,
+    "id": 62241,
+    "imdbRating": 7.2,
+    "originalLanguage": "nl",
+    "originalTitle": "Liefde voor muziek",
+    "popularity": 7.0229,
+    "posterPath": "/xronwHuE3Lono6WQVpU3TIyXhzd.jpg",
+    "providers": [],
+    "rating": 7,
+    "releaseTypes": [
+      "tv"
+    ],
+    "title": "Liefde voor muziek",
+    "type": "tv",
+    "voteCount": 1
+  },
+  {
+    "countries": [
+      "SE"
+    ],
+    "date": "2026-12-21",
+    "genreIds": [
+      10764
+    ],
+    "hasTrailer": false,
+    "id": 210802,
+    "originalLanguage": "sv",
+    "originalTitle": "Kompaniet",
+    "popularity": 22.0679,
+    "posterPath": "/8ceJqzKQ9syotUneNvgcL3kacbg.jpg",
+    "providers": [],
+    "rating": 7.5,
+    "releaseTypes": [
+      "tv"
+    ],
+    "title": "Stars in Uniform",
+    "type": "tv",
+    "voteCount": 4
   },
   {
     "countries": [
@@ -6933,6 +8525,56 @@
   },
   {
     "countries": [
+      "US"
+    ],
+    "date": "2026-12-21",
+    "genreIds": [
+      99,
+      9648
+    ],
+    "hasTrailer": true,
+    "id": 1629356,
+    "originalLanguage": "en",
+    "originalTitle": "Capturing Bigfoot",
+    "popularity": 2.9854,
+    "posterPath": "/t1ACTBkvJu6RrSmWIwOvmGvDbi1.jpg",
+    "providers": [
+      10
+    ],
+    "rating": 7.6,
+    "releaseTypes": [
+      "digital"
+    ],
+    "rtScore": 100,
+    "title": "Capturing Bigfoot",
+    "type": "movie",
+    "voteCount": 5
+  },
+  {
+    "countries": [
+      "US"
+    ],
+    "date": "2026-12-21",
+    "genreIds": [
+      99
+    ],
+    "hasTrailer": true,
+    "id": 1827575,
+    "originalLanguage": "en",
+    "originalTitle": "Untold: One Giant Upset",
+    "popularity": 1.4678,
+    "posterPath": null,
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "digital"
+    ],
+    "title": "Untold: One Giant Upset",
+    "type": "movie",
+    "voteCount": 0
+  },
+  {
+    "countries": [
       "GB",
       "US"
     ],
@@ -6945,7 +8587,7 @@
     "imdbRating": 7.5,
     "originalLanguage": "en",
     "originalTitle": "Live at the Apollo",
-    "popularity": 13.0877,
+    "popularity": 10.0626,
     "posterPath": "/wtzcn4E3O7M3ZBlcrNkmgC7p8Ir.jpg",
     "providers": [
       38,
@@ -6988,6 +8630,31 @@
   },
   {
     "countries": [
+      "CN"
+    ],
+    "date": "2026-12-23",
+    "genreIds": [
+      16,
+      10759,
+      18
+    ],
+    "hasTrailer": false,
+    "id": 297921,
+    "originalLanguage": "zh",
+    "originalTitle": "雪中悍刀行",
+    "popularity": 27.6653,
+    "posterPath": "/nR95vtYD7qiJQViDdBlAQ6HFHX4.jpg",
+    "providers": [],
+    "rating": 9,
+    "releaseTypes": [
+      "tv"
+    ],
+    "title": "Warriors Brisk in Snow",
+    "type": "tv",
+    "voteCount": 2
+  },
+  {
+    "countries": [
       "JP"
     ],
     "date": "2026-12-23",
@@ -7000,7 +8667,7 @@
     "id": 342075,
     "originalLanguage": "ja",
     "originalTitle": "ディズニー ツイステッドワンダーランド ザ アニメーション ～エピソード オブ サバナクロー～",
-    "popularity": 2.6349,
+    "popularity": 7.3661,
     "posterPath": "/62yzhQbEABzWWXeXitW0ZQBr1UV.jpg",
     "providers": [],
     "rating": 0,
@@ -7025,7 +8692,7 @@
     "id": 1260649,
     "originalLanguage": "en",
     "originalTitle": "Jumanji: Open World",
-    "popularity": 27.4033,
+    "popularity": 39.2142,
     "posterPath": "/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg",
     "providers": [],
     "rating": 0,
@@ -7056,7 +8723,7 @@
     "id": 1300926,
     "originalLanguage": "en",
     "originalTitle": "The Angry Birds Movie 3",
-    "popularity": 19.7226,
+    "popularity": 25.0501,
     "posterPath": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
     "providers": [],
     "rating": 0,
@@ -7082,17 +8749,40 @@
     "metascore": 69,
     "originalLanguage": "en",
     "originalTitle": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-    "popularity": 24.0715,
-    "posterPath": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+    "popularity": 24.561,
+    "posterPath": "/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg",
     "providers": [],
-    "rating": 7.7,
+    "rating": 7.8,
     "releaseTypes": [
       "digital"
     ],
     "rtScore": 77,
     "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
     "type": "movie",
-    "voteCount": 52
+    "voteCount": 55
+  },
+  {
+    "countries": [
+      "AU"
+    ],
+    "date": "2026-12-23",
+    "genreIds": [
+      10402
+    ],
+    "hasTrailer": false,
+    "id": 1862387,
+    "originalLanguage": "en",
+    "originalTitle": "Christmas with Delta in London",
+    "popularity": 0.6928,
+    "posterPath": "/uh9wUwPRzVVRoxJvVYRPBxQ0UKk.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "premiere"
+    ],
+    "title": "Christmas with Delta in London",
+    "type": "movie",
+    "voteCount": 0
   },
   {
     "countries": [
@@ -7108,7 +8798,7 @@
     "imdbRating": 6.8,
     "originalLanguage": "en",
     "originalTitle": "Emily in Paris",
-    "popularity": 46.8095,
+    "popularity": 40.2683,
     "posterPath": "/c0bkO416OU7YGdOFktk45H8REgL.jpg",
     "providers": [
       8,
@@ -7133,7 +8823,7 @@
     "id": 331798,
     "originalLanguage": "en",
     "originalTitle": "Doctor Who: The Childish Doctor",
-    "popularity": 1.699,
+    "popularity": 1.0994,
     "posterPath": "/e8tc5AMG8xvmhoDMesL0Fx6t0sG.jpg",
     "providers": [],
     "rating": 0,
@@ -7157,7 +8847,7 @@
     "id": 1145110,
     "originalLanguage": "hi",
     "originalTitle": "किंग",
-    "popularity": 11.0363,
+    "popularity": 17.2174,
     "posterPath": "/Aq5J3pzesN7WJLIzEkWD2b4FqV9.jpg",
     "providers": [],
     "rating": 0,
@@ -7165,6 +8855,31 @@
       "theatrical"
     ],
     "title": "King",
+    "type": "movie",
+    "voteCount": 0
+  },
+  {
+    "countries": [
+      "US"
+    ],
+    "date": "2026-12-24",
+    "genreIds": [
+      12,
+      35,
+      14
+    ],
+    "hasTrailer": true,
+    "id": 1260649,
+    "originalLanguage": "en",
+    "originalTitle": "Jumanji: Open World",
+    "popularity": 39.2142,
+    "posterPath": "/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "theatrical"
+    ],
+    "title": "Jumanji: Open World",
     "type": "movie",
     "voteCount": 0
   },
@@ -7188,7 +8903,7 @@
     "id": 1300926,
     "originalLanguage": "en",
     "originalTitle": "The Angry Birds Movie 3",
-    "popularity": 19.7226,
+    "popularity": 25.0501,
     "posterPath": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
     "providers": [],
     "rating": 0,
@@ -7227,6 +8942,30 @@
     ],
     "date": "2026-12-24",
     "genreIds": [
+      35,
+      10749
+    ],
+    "hasTrailer": false,
+    "id": 1395907,
+    "originalLanguage": "hi",
+    "originalTitle": "अधूरे हम अधूरे तुम",
+    "popularity": 1.7097,
+    "posterPath": "/bskO1SdsjPQPc4tOaayb0Z3Gpf5.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "digital"
+    ],
+    "title": "Adhure Hum Adhure Tum",
+    "type": "movie",
+    "voteCount": 0
+  },
+  {
+    "countries": [
+      "IN"
+    ],
+    "date": "2026-12-24",
+    "genreIds": [
       28,
       18
     ],
@@ -7234,7 +8973,7 @@
     "id": 1494621,
     "originalLanguage": "te",
     "originalTitle": "దాదా",
-    "popularity": 2.4587,
+    "popularity": 2.9589,
     "posterPath": "/qrxrHMOzgaHHVUYyT3jYCYHBwwz.jpg",
     "providers": [],
     "rating": 0,
@@ -7328,7 +9067,7 @@
     "imdbRating": 6.1,
     "originalLanguage": "en",
     "originalTitle": "The Weakest Link",
-    "popularity": 16.9139,
+    "popularity": 15.6644,
     "posterPath": "/zmOwXMeVWgRNmn8wVypnUZAhRgy.jpg",
     "providers": [
       38
@@ -7356,7 +9095,7 @@
     "id": 224377,
     "originalLanguage": "en",
     "originalTitle": "Harry Potter",
-    "popularity": 29.7088,
+    "popularity": 28.4075,
     "posterPath": "/AcVckVxfN169mGOgQGYe983KT1C.jpg",
     "providers": [],
     "rating": 0,
@@ -7364,6 +9103,57 @@
       "tv"
     ],
     "title": "Harry Potter",
+    "type": "tv",
+    "voteCount": 0
+  },
+  {
+    "countries": [
+      "KR"
+    ],
+    "date": "2026-12-25",
+    "genreIds": [
+      10764
+    ],
+    "hasTrailer": false,
+    "id": 247085,
+    "imdbRating": 8.4,
+    "originalLanguage": "ko",
+    "originalTitle": "연애남매",
+    "popularity": 14.1057,
+    "posterPath": "/btUOqLFRpPyyjNLVjpO8wLxwPup.jpg",
+    "providers": [
+      464,
+      2413,
+      9
+    ],
+    "rating": 7.4,
+    "releaseTypes": [
+      "tv"
+    ],
+    "title": "My Sibling's Romance",
+    "type": "tv",
+    "voteCount": 5
+  },
+  {
+    "countries": [
+      "CN"
+    ],
+    "date": "2026-12-25",
+    "genreIds": [
+      18
+    ],
+    "hasTrailer": false,
+    "id": 333482,
+    "originalLanguage": "zh",
+    "originalTitle": "恋战",
+    "popularity": 0.84,
+    "posterPath": "/5x9XjwXRQsbW1LlSER3mcjlNrQv.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "tv"
+    ],
+    "title": "Love Warriors",
     "type": "tv",
     "voteCount": 0
   },
@@ -7379,7 +9169,7 @@
     "id": 341934,
     "originalLanguage": "ja",
     "originalTitle": "アクアマン",
-    "popularity": 3.6861,
+    "popularity": 3.8079,
     "posterPath": null,
     "providers": [],
     "rating": 0,
@@ -7405,7 +9195,7 @@
     "metascore": 100,
     "originalLanguage": "fr",
     "originalTitle": "La Gradiva",
-    "popularity": 5.229,
+    "popularity": 6.6599,
     "posterPath": "/y6AkOgTEPM9nTJUOeyvHqlf6Bgp.jpg",
     "providers": [],
     "rating": 7.2,
@@ -7432,7 +9222,7 @@
     "id": 1260649,
     "originalLanguage": "en",
     "originalTitle": "Jumanji: Open World",
-    "popularity": 27.4033,
+    "popularity": 39.2142,
     "posterPath": "/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg",
     "providers": [],
     "rating": 0,
@@ -7455,7 +9245,7 @@
     "id": 1372443,
     "originalLanguage": "en",
     "originalTitle": "Mr. Irrelevant",
-    "popularity": 7.2659,
+    "popularity": 9.782,
     "posterPath": "/v9xESDLVKXw9CqzbzA7MNWs1ROT.jpg",
     "providers": [],
     "rating": 0,
@@ -7480,17 +9270,17 @@
     "id": 1391239,
     "originalLanguage": "en",
     "originalTitle": "The Debut",
-    "popularity": 15.3481,
+    "popularity": 18.7598,
     "posterPath": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
     "providers": [],
-    "rating": 6.9,
+    "rating": 6,
     "releaseTypes": [
       "theatrical",
       "premiere"
     ],
     "title": "The Debut",
     "type": "movie",
-    "voteCount": 7
+    "voteCount": 10
   },
   {
     "countries": [
@@ -7505,7 +9295,7 @@
     "id": 1421903,
     "originalLanguage": "en",
     "originalTitle": "Werwulf",
-    "popularity": 16.0632,
+    "popularity": 23.3688,
     "posterPath": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
     "providers": [],
     "rating": 0,
@@ -7529,7 +9319,7 @@
     "id": 1579433,
     "originalLanguage": "ko",
     "originalTitle": "크로스 2",
-    "popularity": 2.1145,
+    "popularity": 2.0761,
     "posterPath": "/4Yfg0RyYgGft8BdQE9npHmZb9c0.jpg",
     "providers": [],
     "rating": 0,
@@ -7574,7 +9364,7 @@
     "id": 309493,
     "originalLanguage": "hi",
     "originalTitle": "Akbar Birbal",
-    "popularity": 0.5232,
+    "popularity": 0.7767,
     "posterPath": "/4H5X30pUavRMe9WAHAnubHUWwVU.jpg",
     "providers": [],
     "rating": 0,
@@ -7582,6 +9372,30 @@
       "tv"
     ],
     "title": "Akbar Birbal",
+    "type": "tv",
+    "voteCount": 0
+  },
+  {
+    "countries": [
+      "CN"
+    ],
+    "date": "2026-12-26",
+    "genreIds": [
+      18,
+      80
+    ],
+    "hasTrailer": false,
+    "id": 327266,
+    "originalLanguage": "zh",
+    "originalTitle": "新生",
+    "popularity": 3.3942,
+    "posterPath": "/dvEAL63B7ypbxJGWf5nio20fE2O.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "tv"
+    ],
+    "title": "New Born",
     "type": "tv",
     "voteCount": 0
   },
@@ -7616,7 +9430,7 @@
     "id": 344609,
     "originalLanguage": "da",
     "originalTitle": "Bordet Fanger",
-    "popularity": 1.4996,
+    "popularity": 2.3032,
     "posterPath": null,
     "providers": [],
     "rating": 0,
@@ -7625,6 +9439,31 @@
     ],
     "title": "Bordet Fanger",
     "type": "tv",
+    "voteCount": 0
+  },
+  {
+    "countries": [
+      "CN"
+    ],
+    "date": "2026-12-26",
+    "genreIds": [
+      18,
+      36
+    ],
+    "hasTrailer": false,
+    "id": 1666330,
+    "originalLanguage": "zh",
+    "originalTitle": "恰同学少年",
+    "popularity": 1.2753,
+    "posterPath": "/2XD0C99ZovR8ihgdYkJ5lh18sDO.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "theatrical",
+      "premiere"
+    ],
+    "title": "In the Prime of Life",
+    "type": "movie",
     "voteCount": 0
   },
   {
@@ -7637,7 +9476,7 @@
     "id": 1843733,
     "originalLanguage": "en",
     "originalTitle": "The Trust",
-    "popularity": 0.8712,
+    "popularity": 1.2619,
     "posterPath": "/bzGJOec0N0Qdi00Cni6qulndMMm.jpg",
     "providers": [],
     "rating": 0,
@@ -7681,7 +9520,7 @@
     "id": 300271,
     "originalLanguage": "en",
     "originalTitle": "Break from Apocalypse",
-    "popularity": 0.6753,
+    "popularity": 0.7808,
     "posterPath": "/6dg6xGvj400xva9jhImLza07EJA.jpg",
     "providers": [],
     "rating": 0,
@@ -7726,7 +9565,7 @@
     "id": 120193,
     "originalLanguage": "no",
     "originalTitle": "Alle elsker David",
-    "popularity": 0.6352,
+    "popularity": 0.6178,
     "posterPath": "/g5kWs7qai0N4bqChxKDatEYrlch.jpg",
     "providers": [],
     "rating": 0,
@@ -7780,6 +9619,28 @@
     "voteCount": 1
   },
   {
+    "countries": [],
+    "date": "2026-12-29",
+    "genreIds": [
+      35,
+      18
+    ],
+    "hasTrailer": true,
+    "id": 27704,
+    "originalLanguage": "en",
+    "originalTitle": "Quitters",
+    "popularity": 0.8279,
+    "posterPath": "/6ocpvmgAtPHi8HVpPrdaW37o5y.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "tv"
+    ],
+    "title": "Quitters",
+    "type": "tv",
+    "voteCount": 0
+  },
+  {
     "countries": [
       "BE",
       "NL"
@@ -7793,7 +9654,7 @@
     "id": 273148,
     "originalLanguage": "nl",
     "originalTitle": "Onopgelost",
-    "popularity": 2.5183,
+    "popularity": 2.8204,
     "posterPath": "/AkBnGVkzQ1hVb400h6oXQau8DHe.jpg",
     "providers": [],
     "rating": 8,
@@ -7819,7 +9680,7 @@
     "imdbRating": 8.1,
     "originalLanguage": "sv",
     "originalTitle": "Solsidan",
-    "popularity": 25.2531,
+    "popularity": 20.3806,
     "posterPath": "/wpmda4k5Jb9Sq8TrRvaWeH6MjBS.jpg",
     "providers": [
       2296
@@ -7846,7 +9707,7 @@
     "imdbRating": 6.2,
     "originalLanguage": "en",
     "originalTitle": "Mayfair Witches",
-    "popularity": 20.3715,
+    "popularity": 17.5961,
     "posterPath": "/eDl1veju2Hf3tyFmGAedtGXb9Yv.jpg",
     "providers": [
       629,
@@ -7884,7 +9745,7 @@
     "id": 951687,
     "originalLanguage": "en",
     "originalTitle": "Narayan Pustika 2 - Endless",
-    "popularity": 0.9122,
+    "popularity": 0.8104,
     "posterPath": null,
     "providers": [],
     "rating": 0,
@@ -7908,7 +9769,7 @@
     "id": 1286030,
     "originalLanguage": "en",
     "originalTitle": "Apophis 2029",
-    "popularity": 1.5766,
+    "popularity": 2.2333,
     "posterPath": "/m4XqrmHjRXtsWLtxDO974LA4yIE.jpg",
     "providers": [
       73
@@ -7991,7 +9852,7 @@
     "imdbRating": 8,
     "originalLanguage": "ja",
     "originalTitle": "化物語",
-    "popularity": 82.6735,
+    "popularity": 76.4286,
     "posterPath": "/zCEjjb1NH3LLsWeZx47wOeqkezf.jpg",
     "providers": [
       283,
@@ -8043,7 +9904,7 @@
     "imdbRating": 8.2,
     "originalLanguage": "zh",
     "originalTitle": "完美世界",
-    "popularity": 61.8339,
+    "popularity": 63.4569,
     "posterPath": "/qy60bm9admmgpkmcPeW4BvRjjVm.jpg",
     "providers": [],
     "rating": 8,
@@ -8107,7 +9968,7 @@
     "id": 1170608,
     "originalLanguage": "en",
     "originalTitle": "Dune: Part Three",
-    "popularity": 147.1362,
+    "popularity": 406.9183,
     "posterPath": "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
     "providers": [],
     "rating": 5.6,
@@ -8138,7 +9999,7 @@
     "id": 1300926,
     "originalLanguage": "en",
     "originalTitle": "The Angry Birds Movie 3",
-    "popularity": 19.7226,
+    "popularity": 25.0501,
     "posterPath": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
     "providers": [],
     "rating": 0,
@@ -8227,7 +10088,7 @@
     "id": 1858633,
     "originalLanguage": "zh",
     "originalTitle": "五月天 5525 大電影：昨日重現",
-    "popularity": 0.689,
+    "popularity": 1.2757,
     "posterPath": "/bGbDAIwv1zQU6hV4saxA1Yli73J.jpg",
     "providers": [],
     "rating": 0,
@@ -8235,6 +10096,28 @@
       "theatrical"
     ],
     "title": "MAYDAYLAND: Encore of Yesterday",
+    "type": "movie",
+    "voteCount": 0
+  },
+  {
+    "countries": [],
+    "date": "2026-12-31",
+    "genreIds": [
+      18,
+      10749
+    ],
+    "hasTrailer": false,
+    "id": 1866931,
+    "originalLanguage": "zh",
+    "originalTitle": "见春天",
+    "popularity": 1.8606,
+    "posterPath": "/6fkXVeUmCRW2hflKxM1Q8anx1jw.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "theatrical"
+    ],
+    "title": "见春天",
     "type": "movie",
     "voteCount": 0
   }

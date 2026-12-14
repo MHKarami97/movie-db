@@ -95,7 +95,97 @@
     "instagramId": "satsujin_movie",
     "twitterId": "satsujin_movie"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/dP1o1fhM3o6POZ9n6YaBF9URWCE.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Ko Kanai"
+    ],
+    "homepage": "https://movies.kadokawa.co.jp/satsujin_no_mon/",
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 416417,
+        "posterPath": "/dVsTv0I24Z3QHTCW6aXv9QzIyT0.jpg",
+        "title": "Miss Marple: They Do It with Mirrors",
+        "type": "movie"
+      },
+      {
+        "id": 741755,
+        "posterPath": "/mc5SHXpgl8D5R6AqMF4SvS46bSA.jpg",
+        "title": "Aurora Teagarden Mysteries: Reunited and It Feels So Deadly",
+        "type": "movie"
+      },
+      {
+        "id": 6103,
+        "posterPath": "/id2wDf7mKgI5oHIRefIz31hhrXC.jpg",
+        "title": "Thirteen at Dinner",
+        "type": "movie"
+      },
+      {
+        "id": 6107,
+        "posterPath": "/2qEaWC5N5q2VcAsphXkljZlfvFH.jpg",
+        "title": "Murder in Three Acts",
+        "type": "movie"
+      },
+      {
+        "id": 1942,
+        "posterPath": "/zsZ2PAMMyBhkn5OSC8Qnror2KCA.jpg",
+        "title": "Bunny Lake Is Missing",
+        "type": "movie"
+      },
+      {
+        "id": 11904,
+        "posterPath": "/aOxVYvQoAfNSns4hW5Ah55GBzgq.jpg",
+        "title": "Young Sherlock Holmes",
+        "type": "movie"
+      },
+      {
+        "id": 661329,
+        "posterPath": "/p6XxEalyrxAaXEWrBP7ZUxq9sbS.jpg",
+        "title": "Riddled with Deceit: A Martha's Vineyard Mystery",
+        "type": "movie"
+      },
+      {
+        "id": 9944,
+        "posterPath": "/7B1HS0SqfJR1jbeHS6V0ZWdzLXP.jpg",
+        "title": "The Pelican Brief",
+        "type": "movie"
+      },
+      {
+        "id": 39204,
+        "posterPath": "/enhiUd7MOuLjKa4NkZmLaN7dDWH.jpg",
+        "title": "Detective Conan: Strategy Above the Depths",
+        "type": "movie"
+      },
+      {
+        "id": 793465,
+        "posterPath": "/ujQEazbtIX9WnbXE9ZyJClabFiL.jpg",
+        "title": "Aurora Teagarden Mysteries: Til Death Do Us Part",
+        "type": "movie"
+      },
+      {
+        "id": 910765,
+        "posterPath": "/76U8bHFPFXgfsdqLNOuNOzTk5tA.jpg",
+        "title": "Aurora Teagarden Mysteries: Haunted By Murder",
+        "type": "movie"
+      },
+      {
+        "id": 793425,
+        "posterPath": "/5iMpl5atiDdG8GHZTAHPOhPDhGt.jpg",
+        "title": "Aurora Teagarden Mysteries: How to Con A Con",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Mitsuru Tanabe"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -108,17 +198,65 @@
     }
   ],
   "id": 1677235,
-  "keywords": [],
+  "keywords": [
+    "friendship",
+    "jealousy",
+    "based on novel or book",
+    "obsession",
+    "moral ambiguity",
+    "murder",
+    "best friend",
+    "psychological thriller",
+    "childhood friends",
+    "long term relationship",
+    "psychological",
+    "suspense",
+    "mystery",
+    "twisted friendship"
+  ],
   "languages": [
     {
       "code": "ja",
       "name": "Japanese"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Kento Yamazaki",
+      "Kôhei Matsushita",
+      "Miyoko Asada"
+    ],
+    "country": "Japan",
+    "director": "Kô Kanai",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Mystery"
+    ],
+    "imdbId": "tt43673873",
+    "language": "Japanese",
+    "plot": "Kazuyuki has a man he desperately wants to kill: Osamu, a childhood acquaintance. Looking back, it seems it was always Osamu who set off the chain of misfortunes in his life. As his hatred and murderous intent gradually escalate.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzkxM2I0MGUtOGNkNy00ZTJhLTkxNjktMDE0ZGZiYjRkNWMzXkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "released": "19 Feb 2027",
+    "runtimeMinutes": 127,
+    "writers": [
+      "Keigo Higashino"
+    ],
+    "year": "2027"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "殺人の門",
   "overview": "Kazuyuki Tajima strikes up a friendship with his elementary school classmate, Osamu Kuramochi. From that moment on, a dark shadow begins to fall over his life. Following his grandmother's death, his parents divorce, and a rumor drives him out of his hometown. Each time he attempts to start over, Kuramochi reappears in his life.",
-  "popularity": 1.5792,
+  "popularity": 2.1205,
   "posterPath": "/reKfPJre09EH3ori1G7hmIK62cV.jpg",
+  "primaryTrailer": {
+    "key": "fVr3jat47Dw",
+    "language": "en",
+    "name": "映画『殺人の門』超特報映像【2027年2月19日公開】",
+    "official": true,
+    "publishedAt": "2026-04-19",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -144,7 +282,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -154,14 +292,20 @@
   "videos": [
     {
       "key": "tubNT2jDjcA",
+      "language": "en",
       "name": "BIFF2026 Trailer | 살인의 문 The Gate of Murder | 아시아영화의 창",
       "official": false,
+      "publishedAt": "2026-09-02",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "fVr3jat47Dw",
+      "language": "en",
       "name": "映画『殺人の門』超特報映像【2027年2月19日公開】",
       "official": true,
+      "publishedAt": "2026-04-19",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

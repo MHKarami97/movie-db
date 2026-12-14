@@ -60,6 +60,42 @@
       "id": 2347302,
       "name": "Guy Carleton",
       "profilePath": null
+    },
+    {
+      "character": "Louis",
+      "id": 2946781,
+      "name": "Cillian Lenaghan",
+      "profilePath": null
+    },
+    {
+      "character": "Richard",
+      "id": 1428999,
+      "name": "David Crowley",
+      "profilePath": "/oVn3p9sZMMDSuwLki6WrWK51T4X.jpg"
+    },
+    {
+      "character": "James Belton",
+      "id": 3729223,
+      "name": "Brendan Quinn",
+      "profilePath": "/hOHwDWRPtMXcyVupIIXFAZN2D7v.jpg"
+    },
+    {
+      "character": "Henry",
+      "id": 1780276,
+      "name": "Peter Gaynor",
+      "profilePath": "/tj1U0NQJp3YLyYFLLcwysG76qLx.jpg"
+    },
+    {
+      "character": "Jim",
+      "id": 1885350,
+      "name": "Marcus Lamb",
+      "profilePath": "/oING78qmynhCQSqjHMGl1Mx6Fyz.jpg"
+    },
+    {
+      "character": "Bartender",
+      "id": 5213384,
+      "name": "David Coffey Weakley",
+      "profilePath": "/nVyNH7dq9lXKhM2FtuiW2ENnva8.jpg"
     }
   ],
   "companies": [
@@ -108,7 +144,103 @@
     "imdbId": "tt34378234",
     "wikidataId": "Q138622166"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/2MSb6s5rWtoAPj31DQVCnkNujta.jpg",
+      "/2fS9yE4in0kA1bSNAypDtYhNGHR.jpg",
+      "/9vFbIMeaRmLlegOspHJ21sZkuZI.jpg",
+      "/bAxNMLtub54eO42hYqyr31rEHvK.jpg",
+      "/edHv5mLI9DYkqNZ3NfOZX2WMP7x.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Nanouk Leopold"
+    ],
+    "homepage": "https://www.flandersimage.com/titles/whitetail",
+    "networks": [],
+    "posters": [
+      "/1qatuvU5qaBbJEnQ6emdUHr2Iiq.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 669666,
+        "posterPath": "/jNhATWlOG7uUWzZOETLfEbXUkw4.jpg",
+        "title": "Home",
+        "type": "movie"
+      },
+      {
+        "id": 1212271,
+        "posterPath": "/9XTM42IJST6lwPxtK2iUwNaFvCT.jpg",
+        "title": "Eleanor the Great",
+        "type": "movie"
+      },
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 45806,
+        "posterPath": "/4GavXEdItxmP51soWRPPMVRQweV.jpg",
+        "title": "Nothing Personal",
+        "type": "movie"
+      },
+      {
+        "id": 28932,
+        "posterPath": "/yiqQHB0vZg9O6z7VvAefV3fSPqX.jpg",
+        "title": "F.I.S.T.",
+        "type": "movie"
+      },
+      {
+        "id": 38557,
+        "posterPath": "/bXIlE2QVIarVug9wpyPIz2xiWxf.jpg",
+        "title": "The River",
+        "type": "movie"
+      },
+      {
+        "id": 544415,
+        "posterPath": "/416Pzzz2xzkSEOdiGMz1EOrKcBm.jpg",
+        "title": "Tigertail",
+        "type": "movie"
+      },
+      {
+        "id": 615466,
+        "posterPath": "/4QIpIHoYdlt9ekD6mSIxe0FylpR.jpg",
+        "title": "All Together Now",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 333367,
+        "posterPath": "/eCMOtpzERbm065R03t8XbD5oogn.jpg",
+        "title": "Sky",
+        "type": "movie"
+      },
+      {
+        "id": 550958,
+        "posterPath": "/qcRIVBS5pGDV2ZeKJZtVDQsgCxm.jpg",
+        "title": "Holy Lands",
+        "type": "movie"
+      },
+      {
+        "id": 829503,
+        "posterPath": "/xP1GXV1gms9b5BpHZP7S8qs8FO.jpg",
+        "title": "Gigi & Nate",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Nanouk Leopold"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -126,7 +258,7 @@
   ],
   "originalTitle": "Whitetail",
   "overview": "When Jen's old boyfriend Oscar returns to her small town in Ireland, she is forced to face the tragedy that marked them for life.",
-  "popularity": 0.8765,
+  "popularity": 0.993,
   "posterPath": "/1qatuvU5qaBbJEnQ6emdUHr2Iiq.jpg",
   "primaryTrailer": null,
   "rating": 6.1,
@@ -158,7 +290,7 @@
     }
   },
   "runtime": 103,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

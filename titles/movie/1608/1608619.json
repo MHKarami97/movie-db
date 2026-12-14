@@ -60,6 +60,48 @@
       "id": 205560,
       "name": "Kevin O'Grady",
       "profilePath": "/yTH5u9Sdh06i9BE8W4zU54DQqwU.jpg"
+    },
+    {
+      "character": "Beth",
+      "id": 1219552,
+      "name": "Iris Quinn",
+      "profilePath": "/rajESK5oqBRX5F0YA8T78Ticg95.jpg"
+    },
+    {
+      "character": "Festival Director",
+      "id": 1368537,
+      "name": "Michael P. Northey",
+      "profilePath": "/insiJJFm8OsinNh8aa8D0grbntr.jpg"
+    },
+    {
+      "character": "Morgan",
+      "id": 2188045,
+      "name": "Alyssa Wyspianski",
+      "profilePath": "/pzuVMKNwhfWnd5YSXdBqWHilOq9.jpg"
+    },
+    {
+      "character": "Blake",
+      "id": 2438146,
+      "name": "Luke Sykes",
+      "profilePath": "/lPwqgqIVdETeNTUijnKVJXzpVy3.jpg"
+    },
+    {
+      "character": "Keith",
+      "id": 1581107,
+      "name": "Ash Lee",
+      "profilePath": "/4utuaXs7Li4puP7TcdVwq9Owhyx.jpg"
+    },
+    {
+      "character": "Julia",
+      "id": 2449996,
+      "name": "Dion Karas",
+      "profilePath": "/vQmZjZh7x3VsbYmpbnSwQDnCx5A.jpg"
+    },
+    {
+      "character": "Desk Clerk",
+      "id": 4918144,
+      "name": "Holly LaRoche",
+      "profilePath": null
     }
   ],
   "companies": [],
@@ -68,7 +110,103 @@
   "externalIds": {
     "imdbId": "tt39300784"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/8oAsm6Yc6bbDdjLtKXlC19Vb0JF.jpg",
+      "/iu8VbjWRtjPrzJgyvtTyvhwlTgI.jpg",
+      "/gYQJYgNTtO2FxX4rJSaDblVtIa5.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Michael Robison"
+    ],
+    "homepage": "https://www.hallmarkchannel.com/the-stars-between-us",
+    "networks": [],
+    "posters": [
+      "/yltItS6duf9MfSVn45oUupFu1oO.jpg",
+      "/14d3n6V7Frccx8PZnF3G6VMzfvY.jpg",
+      "/b3gjBB9ZDqEIbm6dMKOJ2bu6TQf.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 850356,
+        "posterPath": "/8i70DDfrNeVuXCIf8vcWD1HM34j.jpg",
+        "title": "Gabriel's Rapture: Part I",
+        "type": "movie"
+      },
+      {
+        "id": 971961,
+        "posterPath": "/n6uoqY6y352j0EtSXK8w4qOEwvD.jpg",
+        "title": "Gabriel's Rapture: Part III",
+        "type": "movie"
+      },
+      {
+        "id": 65869,
+        "posterPath": "/sTexeAs91LXC3qp8SbI73pYsqVr.jpg",
+        "title": "Attraction",
+        "type": "movie"
+      },
+      {
+        "id": 953553,
+        "posterPath": "/2DtnVEwBJKL5aUlLAyZASmQpWn8.jpg",
+        "title": "Gabriel's Rapture: Part II",
+        "type": "movie"
+      },
+      {
+        "id": 510938,
+        "posterPath": "/tpdLAbE4C7AMY77xFNguMX1XIb8.jpg",
+        "title": "The Matchmaker's Playbook",
+        "type": "movie"
+      },
+      {
+        "id": 630924,
+        "posterPath": "/o8XDtQQbplfbVLEa0RlQlbuXVBI.jpg",
+        "title": "Holiday Date",
+        "type": "movie"
+      },
+      {
+        "id": 465136,
+        "posterPath": "/4UnME3icxSspwL0UoGZNSyyp7Xs.jpg",
+        "title": "Every Day",
+        "type": "movie"
+      },
+      {
+        "id": 609734,
+        "posterPath": "/3FrGhwhyZdNtdZRXS6jQbFw9KYB.jpg",
+        "title": "Above the Shadows",
+        "type": "movie"
+      },
+      {
+        "id": 218425,
+        "posterPath": "/oAq4JsymeYtQHK5IqExvpBQEu4m.jpg",
+        "title": "Frequencies",
+        "type": "movie"
+      },
+      {
+        "id": 737779,
+        "posterPath": "/6ZgaL0HewMSMlvV6FHXG7VwtTMe.jpg",
+        "title": "Chateau Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 112949,
+        "posterPath": "/2CbJ3HTb6SFbMeguYH52UQSHOwY.jpg",
+        "title": "Safe Haven",
+        "type": "movie"
+      },
+      {
+        "id": 11498,
+        "posterPath": "/gXASMv3TtDshGS7QIyujN0FcWkf.jpg",
+        "title": "Dead Again",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Tim Huddleston"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -84,10 +222,40 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Sarah Drew",
+      "Matt Long"
+    ],
+    "country": "Canada",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbId": "tt39300784",
+    "language": "English",
+    "plot": "Seven years ago, Kim made a connection with a stranger during an eclipse event. Now a fledgling news reporter, Kim returns to Illinois for this year's eclipse, unaware that their paths may cross again.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjE5ZTg4YzktNmY2NC00OTdiLWE4MTQtZGVmZjdmZTIyOGM0XkEyXkFqcGc@._V1_SX300.jpg",
+    "rated": "TV-G",
+    "released": "21 Feb 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "The Stars Between Us",
   "overview": "Seven years ago, Kim made a connection with a stranger during an eclipse event. Now a fledgling news reporter, Kim returns to Illinois for this year's eclipse, unaware that their paths may cross again.",
-  "popularity": 1.585,
+  "popularity": 1.8378,
   "posterPath": "/yltItS6duf9MfSVn45oUupFu1oO.jpg",
+  "primaryTrailer": {
+    "key": "3IodJQGEjvk",
+    "language": "en",
+    "name": "Trailer",
+    "official": true,
+    "publishedAt": "2026-02-13",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 5.6,
   "regionGaps": {
     "AE": {
@@ -117,7 +285,7 @@
     }
   },
   "runtime": 84,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -127,8 +295,11 @@
   "videos": [
     {
       "key": "3IodJQGEjvk",
+      "language": "en",
       "name": "Trailer",
       "official": true,
+      "publishedAt": "2026-02-13",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

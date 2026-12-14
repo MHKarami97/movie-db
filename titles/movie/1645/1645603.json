@@ -60,6 +60,66 @@
       "id": 8186,
       "name": "Miko Hughes",
       "profilePath": "/6oBM2RVDryymOi966ZkCNEDEsws.jpg"
+    },
+    {
+      "character": "Gavin",
+      "id": 131252,
+      "name": "Adam Huss",
+      "profilePath": "/4cBTh35FwL8pyXr0FMeYCZIZLLQ.jpg"
+    },
+    {
+      "character": "Hellen",
+      "id": 727467,
+      "name": "Jon Mack",
+      "profilePath": "/6VLFPxaTZINsSqWmUpjTL5SG0P2.jpg"
+    },
+    {
+      "character": "Zombie Woman",
+      "id": 3280698,
+      "name": "Jessica Moore",
+      "profilePath": null
+    },
+    {
+      "character": "Angie",
+      "id": 1320652,
+      "name": "Maria Paris",
+      "profilePath": "/4QKKpvT0UglLFpFixK32UxKArkk.jpg"
+    },
+    {
+      "character": "Zombie Hunter",
+      "id": 2436323,
+      "name": "Josh Stone",
+      "profilePath": "/bfyUG1oXT97X5jTNylppHYELeYA.jpg"
+    },
+    {
+      "character": "Harris",
+      "id": 569165,
+      "name": "Rob Szatkowski",
+      "profilePath": "/mXK12q96rwj7XfWLq5vWvuGYll6.jpg"
+    },
+    {
+      "character": "Phil",
+      "id": 4661318,
+      "name": "Brandon Lee Ward",
+      "profilePath": null
+    },
+    {
+      "character": "John",
+      "id": 12714,
+      "name": "Zack Ward",
+      "profilePath": "/k8wBBUWKQh6ykTnO0NKrfAR0TTN.jpg"
+    },
+    {
+      "character": "Patient Zero",
+      "id": 1051793,
+      "name": "Jeff Wills",
+      "profilePath": null
+    },
+    {
+      "character": "Karen",
+      "id": 6575386,
+      "name": "Emily Rose Hitt",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -72,14 +132,112 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt33296064"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/h1x4YiBtQEGY2dMx7k0fvlErlSn.jpg"
+    ],
+    "collection": "Night of the Living Dead 3D - Collection",
+    "creators": [],
+    "directors": [
+      "Christopher Ray"
+    ],
+    "networks": [],
+    "posters": [
+      "/kXsBeCr1XpzxfNl6Agy42FdybuP.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 10331,
+        "posterPath": "/cnVAhFo8S8tVQL91RKmK53ZoXUD.jpg",
+        "title": "Night of the Living Dead",
+        "type": "movie"
+      },
+      {
+        "id": 9792,
+        "posterPath": "/2eJL1Ccr1FN3dm9OSDwyd8uaX1b.jpg",
+        "title": "The Hills Have Eyes",
+        "type": "movie"
+      },
+      {
+        "id": 11357,
+        "posterPath": "/eFSOkXF9n9hsfGv45MDsPixiOyx.jpg",
+        "title": "Halloween 4: The Return of Michael Myers",
+        "type": "movie"
+      },
+      {
+        "id": 9373,
+        "posterPath": "/781px1eOtfVt1RdIsL4Dt1s3x7R.jpg",
+        "title": "The Texas Chainsaw Massacre",
+        "type": "movie"
+      },
+      {
+        "id": 2082,
+        "posterPath": "/cD8JrfSEI4j7WVnKM1GdiYzMoUh.jpg",
+        "title": "Halloween",
+        "type": "movie"
+      },
+      {
+        "id": 924,
+        "posterPath": "/ttquyxStEEctzghtA2f4PUGprDr.jpg",
+        "title": "Dawn of the Dead",
+        "type": "movie"
+      },
+      {
+        "id": 517116,
+        "posterPath": "/haQSrjFlq30I60UVN1VsB6uRwKM.jpg",
+        "title": "Haunt",
+        "type": "movie"
+      },
+      {
+        "id": 628707,
+        "posterPath": "/vxo4qqrhz61SnAUtlHIbYPzZoBU.jpg",
+        "title": "Trick",
+        "type": "movie"
+      },
+      {
+        "id": 609972,
+        "posterPath": "/wRy3SwJFE55iL2bfKqECzP2qyrd.jpg",
+        "title": "Paranormal Activity: Next of Kin",
+        "type": "movie"
+      },
+      {
+        "id": 11675,
+        "posterPath": "/lqLXUm3oK59sGJKRH2Zjj2m3iMg.jpg",
+        "title": "Halloween H20: 20 Years Later",
+        "type": "movie"
+      },
+      {
+        "id": 610253,
+        "posterPath": "/4CclCDyQXBBgz62Qtp3CoflQE5g.jpg",
+        "title": "Halloween Kills",
+        "type": "movie"
+      },
+      {
+        "id": 2662,
+        "posterPath": "/29c2qgXmSREosLBevOILEuMWzQC.jpg",
+        "title": "House of 1000 Corpses",
+        "type": "movie"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Sierbahnn",
+        "content": "I really wish that this had been better. The movie this remakes is one of the better zombie movies of all times, and this movie does in no way do it justice. Instead, it apes off its points without contributing much of its own and manages to look cheap compared to a 1968 low-budget horror movie. It's a shame that so much effort and money was spent on this movie when clearly the result is lackluster.",
+        "url": "https://www.themoviedb.org/review/6b1d1c0a5ea1ae49e49e0ae0"
+      }
+    ],
+    "writers": [
+      "Jared Cohn"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -88,7 +246,12 @@
     }
   ],
   "id": 1645603,
-  "keywords": [],
+  "keywords": [
+    "halloween",
+    "remake",
+    "zombie",
+    "farm house"
+  ],
   "languages": [
     {
       "code": "en",
@@ -119,8 +282,9 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Night of the Living Dead",
   "overview": "A ragtag group barricade themselves in an old Pennsylvania farmhouse to remain safe from a horde of flesh-eating ghouls ravaging the Northeast.",
-  "popularity": 2.7617,
-  "posterPath": "/5l0klDtj2v4FMFOGGCEH23AQb30.jpg",
+  "popularity": 2.5914,
+  "posterPath": "/kXsBeCr1XpzxfNl6Agy42FdybuP.jpg",
+  "primaryTrailer": null,
   "rating": 4.9,
   "regionGaps": {
     "AE": {
@@ -146,22 +310,15 @@
   },
   "releaseDates": {},
   "runtime": 87,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "Night of the Living Dead",
   "translations": {},
   "type": "movie",
-  "videos": [
-    {
-      "key": "3ZfsKIKtYaA",
-      "name": "Official Trailer",
-      "official": false,
-      "type": "Trailer"
-    }
-  ],
-  "voteCount": 77,
+  "videos": [],
+  "voteCount": 81,
   "watchProviders": {
     "US": {
       "ads": [],

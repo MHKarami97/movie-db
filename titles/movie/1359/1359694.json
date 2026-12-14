@@ -88,7 +88,105 @@
     "imdbId": "tt33412851",
     "wikidataId": "Q139423060"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/eBkw8P1Ti3eMpespSWwCjs5uPQ0.jpg",
+      "/1tya2a3EwOtUf97PDRoCwapWHUz.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Mees Peijnenburg"
+    ],
+    "networks": [],
+    "posters": [
+      "/8BPinswmIZTwoSLLRAEhoc0EooH.jpg",
+      "/aO5uVJzFRv7soqJR5nSyT8Q8HYO.jpg",
+      "/t4NEp7X5umSMADfk3wmpYjXTrOw.jpg",
+      "/jVcfov3gFAcuXv9PWJ7Xckee4NE.jpg",
+      "/38pifwZKOT3KxY6BtyTTw1cf1NL.jpg",
+      "/gFqUs3a9JtKAVmI3tjhJvkHL5cx.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 69557,
+        "posterPath": "/5llEDfwte6SnAd2grP065N95yeo.jpg",
+        "title": "The Pumpkin Eater",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 82631,
+        "posterPath": "/7Repugxu8BQXMYSGpzqRrBjFRna.jpg",
+        "title": "Won't Back Down",
+        "type": "movie"
+      },
+      {
+        "id": 430446,
+        "posterPath": "/oucoXiLsc07YryywgjddmU3YoDV.jpg",
+        "title": "Come Sunday",
+        "type": "movie"
+      },
+      {
+        "id": 753,
+        "posterPath": "/qTkhxFQ0o6DEtTtPXkv4IA5M90J.jpg",
+        "title": "Faces",
+        "type": "movie"
+      },
+      {
+        "id": 1233655,
+        "posterPath": "/s1SNVyTWWmvpWK439bOrRF9xywS.jpg",
+        "title": "Omaha",
+        "type": "movie"
+      },
+      {
+        "id": 67809,
+        "posterPath": "/jIVHUZYRGW7HHirQUTen4anfYZN.jpg",
+        "title": "Normal",
+        "type": "movie"
+      },
+      {
+        "id": 333367,
+        "posterPath": "/eCMOtpzERbm065R03t8XbD5oogn.jpg",
+        "title": "Sky",
+        "type": "movie"
+      },
+      {
+        "id": 159389,
+        "posterPath": "/3FF9YFuVvh5t393NxfME47wxqrZ.jpg",
+        "title": "TalhotBlond",
+        "type": "movie"
+      },
+      {
+        "id": 550958,
+        "posterPath": "/qcRIVBS5pGDV2ZeKJZtVDQsgCxm.jpg",
+        "title": "Holy Lands",
+        "type": "movie"
+      },
+      {
+        "id": 565341,
+        "posterPath": "/dXkv8lkX9gdJyUxxrulJ2PWzidI.jpg",
+        "title": "The Sound of Silence",
+        "type": "movie"
+      },
+      {
+        "id": 467433,
+        "posterPath": "/4DwBNsU23aI3A83Mtpj2QDmmXAH.jpg",
+        "title": "A Question of Faith",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Bastiaan Kroeger",
+      "Mees Peijnenburg"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -97,7 +195,9 @@
     }
   ],
   "id": 1359694,
-  "keywords": [],
+  "keywords": [
+    "divorce"
+  ],
   "languages": [
     {
       "code": "nl",
@@ -106,7 +206,7 @@
   ],
   "originalTitle": "A Family",
   "overview": "Caught in the crossfire of their parents’ divorce, Nina and Eli are torn between loyalty, anger and a longing to be seen. Through their mirrored perspectives the same story unfolds, revealing how love can fracture and still find its way.",
-  "popularity": 0.5916,
+  "popularity": 0.5667,
   "posterPath": "/8BPinswmIZTwoSLLRAEhoc0EooH.jpg",
   "primaryTrailer": {
     "key": "pEwRflNTSmY",
@@ -142,7 +242,7 @@
   },
   "releaseDates": {},
   "runtime": 89,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

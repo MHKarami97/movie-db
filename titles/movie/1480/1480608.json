@@ -89,7 +89,99 @@
     "imdbId": "tt36932751",
     "wikidataId": "Q138480728"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/lCXaE2kVO08cVlMbfl6kVwotzM.jpg",
+      "/jvDS8NYWv0sLXFJizoE1pIbJUNU.jpg",
+      "/giTubQyWfsCKTiSAMCntrOGyVIw.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "David Serrano"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1022964,
+        "posterPath": "/of6Ds591FJTKoBHYjDFzH6jlTyK.jpg",
+        "title": "Candy Cane Lane",
+        "type": "movie"
+      },
+      {
+        "id": 1425122,
+        "posterPath": "/kGLgaDrYWmTAdRFzGP5pBquRnhO.jpg",
+        "title": "A Very Jonas Christmas Movie",
+        "type": "movie"
+      },
+      {
+        "id": 32611,
+        "posterPath": "/pPNVXVQTCgdUiIiyxxYlTTqkgiZ.jpg",
+        "title": "Babes in Toyland",
+        "type": "movie"
+      },
+      {
+        "id": 485612,
+        "posterPath": "/IsZ70nRcxS9rcWNq65IM65EsVY.jpg",
+        "title": "Christmas in the Heartland",
+        "type": "movie"
+      },
+      {
+        "id": 566565,
+        "posterPath": "/rCAZcvvbHtI9M3EQ2qGXTjdBrLQ.jpg",
+        "title": "Click & Collect",
+        "type": "movie"
+      },
+      {
+        "id": 239347,
+        "posterPath": "/m3QeiZlAbixGwddpAaEBBhThzmx.jpg",
+        "title": "Kristin's Christmas Past",
+        "type": "movie"
+      },
+      {
+        "id": 567604,
+        "posterPath": "/w6Jk8BHohhoKBUcxGeSyDQGWGWc.jpg",
+        "title": "Once Upon a Deadpool",
+        "type": "movie"
+      },
+      {
+        "id": 632856,
+        "posterPath": "/h3zAzTMs5EP3cKusOxFNGSFE1WI.jpg",
+        "title": "Spirited",
+        "type": "movie"
+      },
+      {
+        "id": 592834,
+        "posterPath": "/n2C6jRK9PtPIs99RQhKtqGlsnsO.jpg",
+        "title": "My Spy",
+        "type": "movie"
+      },
+      {
+        "id": 119738,
+        "posterPath": "/lR1ssqRzslQx9WtTOKnfgqbNB1y.jpg",
+        "title": "Thunderstruck",
+        "type": "movie"
+      },
+      {
+        "id": 372631,
+        "posterPath": "/h7pgMFwnx2dhSZypbBYdoVCV1eT.jpg",
+        "title": "Marvel Super Hero Adventures: Frost Fight!",
+        "type": "movie"
+      },
+      {
+        "id": 419680,
+        "posterPath": "/rF2IoKL0IFmumEXQFUuB8LajTYP.jpg",
+        "title": "Daddy's Home 2",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Marc Angelet",
+      "Cristina Clemente"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -102,7 +194,11 @@
     }
   ],
   "id": 1480608,
-  "keywords": [],
+  "keywords": [
+    "based on play or musical",
+    "finland",
+    "christmas"
+  ],
   "languages": [
     {
       "code": "es",
@@ -111,7 +207,7 @@
   ],
   "originalTitle": "Lapönia",
   "overview": "Two sisters reunite in Lapland for Christmas, but chaos erupts when one niece tells her cousin Santa isn't real. The revelation triggers a family clash over truth versus childhood magic, revealing hidden secrets.",
-  "popularity": 0.8436,
+  "popularity": 0.6544,
   "posterPath": "/WyzzRMZDCRtBhbNwN0inFACvhd.jpg",
   "primaryTrailer": null,
   "rating": 5.1,
@@ -139,7 +235,7 @@
   },
   "releaseDates": {},
   "runtime": 89,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

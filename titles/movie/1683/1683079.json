@@ -60,6 +60,54 @@
       "id": 1365376,
       "name": "Éric Frey",
       "profilePath": "/tMmTWcMhm2C82zgzwkAmDacck8l.jpg"
+    },
+    {
+      "character": "Isaure",
+      "id": 6407479,
+      "name": "Noémie Morel",
+      "profilePath": null
+    },
+    {
+      "character": "Manon",
+      "id": 6407481,
+      "name": "Luana Proffit",
+      "profilePath": null
+    },
+    {
+      "character": "Elsa",
+      "id": 5461645,
+      "name": "Julie Grelet",
+      "profilePath": null
+    },
+    {
+      "character": "Jennyfer",
+      "id": 6407483,
+      "name": "Jennifer Gaiwe",
+      "profilePath": null
+    },
+    {
+      "character": "Jade",
+      "id": 6407489,
+      "name": "Marie Descottes",
+      "profilePath": null
+    },
+    {
+      "character": "Marie",
+      "id": 6407490,
+      "name": "Zoé Feingold",
+      "profilePath": null
+    },
+    {
+      "character": "Le caissier",
+      "id": 6407494,
+      "name": "Arthur Garcia--Sénotier",
+      "profilePath": null
+    },
+    {
+      "character": "Évelyne",
+      "id": 6407496,
+      "name": "Véronique Le Didroux",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -80,7 +128,109 @@
     "imdbId": "tt43306462",
     "wikidataId": "Q140770607"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/bqYbkspA3B8A5DPyvbiOnKpiXMG.jpg",
+      "/oItCv5Ytjy7M4DrzWTBG1pSjBGq.jpg",
+      "/6taOBTz1Daj5dNIYS3B2mb355un.jpg",
+      "/3qVP427NTz8uSSgM4M8shXlNVcG.jpg",
+      "/haz3fhMY2eu79yu7zIbTL0gk1rL.jpg",
+      "/akdzh39v6tdbcrvzMJYnjYWKIrB.jpg",
+      "/84uLJKcG3x6ILiSuIB1CX8JCl1R.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Clément Devilliers",
+      "Armand Foëx"
+    ],
+    "networks": [],
+    "posters": [
+      "/vpbtpOZU5BWAPidkcEUcZHwXQi0.jpg",
+      "/2Kt86Pcd5fxT0qS0TlXvB2T6jzK.jpg",
+      "/1YZPr8io9POmli5j0rgQjX7pGAg.jpg",
+      "/9emQKJSFCNAkVBq7PQl6dQFV8Wa.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 41496,
+        "posterPath": "/gHV1B2wNGahuMCH7ST3osXGs2Cf.jpg",
+        "title": "A Dog Year",
+        "type": "movie"
+      },
+      {
+        "id": 845140,
+        "posterPath": "/pymhSBJJWMmzONak9rGcwUcGOH3.jpg",
+        "title": "Kitchen Brigade",
+        "type": "movie"
+      },
+      {
+        "id": 259956,
+        "posterPath": "/h2V85AL6bt5jQi7rLHKy9CSLlFd.jpg",
+        "title": "About Alex",
+        "type": "movie"
+      },
+      {
+        "id": 419459,
+        "posterPath": "/p7RVsyi67S95RyNJjX99E1MaOsA.jpg",
+        "title": "Landline",
+        "type": "movie"
+      },
+      {
+        "id": 28059,
+        "posterPath": "/7PdRbG09K9JHYyOwwCSn3OdJb0N.jpg",
+        "title": "SubUrbia",
+        "type": "movie"
+      },
+      {
+        "id": 717693,
+        "posterPath": "/5eXtK7BQMAYVktjVf78s0scMTdX.jpg",
+        "title": "Playing God",
+        "type": "movie"
+      },
+      {
+        "id": 1001736,
+        "posterPath": "/xGacUz5IkYrRtp6MEiiy3hKOte.jpg",
+        "title": "Meet the Barbarians",
+        "type": "movie"
+      },
+      {
+        "id": 547388,
+        "posterPath": "/a2WTpc0HpC2fSIFJu6fLe7oyx2t.jpg",
+        "title": "New Biz in the Hood",
+        "type": "movie"
+      },
+      {
+        "id": 498249,
+        "posterPath": "/sJJWdXTi7ybxLd3mSILD7XxwYzh.jpg",
+        "title": "Bad Seeds",
+        "type": "movie"
+      },
+      {
+        "id": 489930,
+        "posterPath": "/x4DRZfTqOlmzNWAvy4vcKWkgEGL.jpg",
+        "title": "Blindspotting",
+        "type": "movie"
+      },
+      {
+        "id": 1321412,
+        "posterPath": "/84j57nt48tBB2521lEBfQq9HARQ.jpg",
+        "title": "Ride Away",
+        "type": "movie"
+      },
+      {
+        "id": 27834,
+        "posterPath": "/qembyZYP4BSGoh9djmh8ga2nVfG.jpg",
+        "title": "CQ",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Armand Foëx",
+      "Clément Devilliers"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -93,18 +243,46 @@
     }
   ],
   "id": 1683079,
-  "keywords": [],
+  "keywords": [
+    "cheerful"
+  ],
   "languages": [
     {
       "code": "fr",
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Sara Montpetit",
+      "Louise Labèque",
+      "François Le Bris"
+    ],
+    "country": "France",
+    "director": "Clément Devilliers, Armand Foëx",
+    "fetchedAt": 1797565095603,
+    "genres": [],
+    "imdbId": "tt43306462",
+    "imdbRating": 6.8,
+    "imdbVotes": 115,
+    "language": "French",
+    "plot": "Facing their family restaurant's closure, two Breton cousins hatch a desperate rat scheme. Meanwhile, two young women rig a local beauty pageant to boost their jewelry brand. Their wild plans inevitably intersect, uniting four dre...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYmEzNzJhYTctYTRlMS00YmQ5LWE5ZjgtNmFjMWMyZjQxOTdiXkEyXkFqcGc@._V1_QL75_UY562_CR22,0,380,562_.jpg",
+    "released": "12 Aug 2026",
+    "runtimeMinutes": 81,
+    "writers": [
+      "Clément Devilliers",
+      "François Le Bris"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Un grand raccourci",
   "overview": "When their family restaurant is on the verge of closing, two cousins release rats in an attempt to set themselves up as pest control experts. That same summer, two young women rig the local beauty contest to promote their jewelry. Caught up in their chaotic schemes, these four resourceful young people searching for a better future eventually cross paths.",
-  "popularity": 1.0345,
+  "popularity": 1.1188,
   "posterPath": "/xh0ahWLy5tEUdrI4sdI4FCJ8sKH.jpg",
-  "rating": 6.9,
+  "primaryTrailer": null,
+  "rating": 6.6,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -129,7 +307,7 @@
   },
   "releaseDates": {},
   "runtime": 81,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -137,6 +315,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 13,
+  "voteCount": 16,
   "watchProviders": {}
 }

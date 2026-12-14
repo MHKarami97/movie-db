@@ -72,7 +72,95 @@
     "imdbId": "tt39390583",
     "wikidataId": "Q141443716"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Tommaso Landucci"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 58251,
+        "posterPath": "/lnHRAJ5ucoIXDRCVxfdABpK60OS.jpg",
+        "title": "Daddy Longlegs",
+        "type": "movie"
+      },
+      {
+        "id": 336000,
+        "posterPath": "/8NPP7mliHLlVMHce8SjApiRxgzm.jpg",
+        "title": "The Glass Castle",
+        "type": "movie"
+      },
+      {
+        "id": 14349,
+        "posterPath": "/sQ2YMtrzHBEVNW6fGwd45DzmHOG.jpg",
+        "title": "Sleepwalking",
+        "type": "movie"
+      },
+      {
+        "id": 323435,
+        "posterPath": "/dc70oCMrHE8hE9EOGdYZ7GjPZfn.jpg",
+        "title": "One & Two",
+        "type": "movie"
+      },
+      {
+        "id": 42420,
+        "posterPath": "/vQJtW76ln4tbOYlhkwoV1LkPy7m.jpg",
+        "title": "The Keys to the House",
+        "type": "movie"
+      },
+      {
+        "id": 41714,
+        "posterPath": "/cyPJuYz3c8kL7FcjfJDoB2o5yVt.jpg",
+        "title": "The Beautiful Country",
+        "type": "movie"
+      },
+      {
+        "id": 54752,
+        "posterPath": "/99jvmDl1fmXLeeEow06zi88PqA6.jpg",
+        "title": "Firstborn",
+        "type": "movie"
+      },
+      {
+        "id": 513243,
+        "posterPath": "/yGKJxR3hkFDxBwefTDXPseaBv6k.jpg",
+        "title": "The Etruscan Smile",
+        "type": "movie"
+      },
+      {
+        "id": 421632,
+        "posterPath": "/jecVCKLA2rttDps4jiFdtd0pA3n.jpg",
+        "title": "I'll Be Home for Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 27480,
+        "posterPath": "/xjwqAsatWpCYbUJc6iS5sCov60X.jpg",
+        "title": "Last Ride",
+        "type": "movie"
+      },
+      {
+        "id": 12615,
+        "posterPath": "/tIRmjfaLmVHjGFaIcNGD3hggvbO.jpg",
+        "title": "Death of a Salesman",
+        "type": "movie"
+      },
+      {
+        "id": 806368,
+        "posterPath": "/hYR2doH3arnX0Y6WULuBPbtaLjN.jpg",
+        "title": "The Son",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Damiano Femfert",
+      "Tommaso Landucci"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -81,7 +169,13 @@
     }
   ],
   "id": 1554129,
-  "keywords": [],
+  "keywords": [
+    "disabled child",
+    "dysfunctional family",
+    "fatherhood",
+    "uncle nephew relationship",
+    "father son relationship"
+  ],
   "languages": [
     {
       "code": "it",
@@ -90,8 +184,9 @@
   ],
   "originalTitle": "I figli della scimmia",
   "overview": "Dario, father of a disabled child, begins to receive attention from his brother's teenage son, discovering that he prefers him to his own. In the growing complicity with his nephew he finds the son he would have liked to have, he takes on the role of the father he could have been. An illusory and dangerous role-playing game that will put the entire family at risk.",
-  "popularity": 0.5281,
+  "popularity": 0.8715,
   "posterPath": "/c5tEquC2cAfxfFNIs86QmGzabmU.jpg",
+  "primaryTrailer": null,
   "rating": 6.8,
   "regionGaps": {
     "AE": {
@@ -117,7 +212,7 @@
   },
   "releaseDates": {},
   "runtime": 110,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -127,17 +222,23 @@
   "videos": [
     {
       "key": "RtsVTFWr-kM",
+      "language": "en",
       "name": "Children of the Monkey new clip official from Venice Film Festival 2026 (2/2)",
       "official": false,
+      "publishedAt": "2026-09-06",
+      "size": 1080,
       "type": "Clip"
     },
     {
       "key": "oz0Gb2rP_Ck",
+      "language": "en",
       "name": "Children of the Monkey new clip official from Venice Film Festival 2026 (1/2)",
       "official": false,
+      "publishedAt": "2026-09-06",
+      "size": 1080,
       "type": "Clip"
     }
   ],
-  "voteCount": 5,
+  "voteCount": 6,
   "watchProviders": {}
 }

@@ -74,7 +74,7 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
@@ -82,7 +82,113 @@
     "imdbId": "tt39216314",
     "wikidataId": "Q138391491"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/sEcWQzk7uTBNMrWnMGD6hfDmrEo.jpg",
+      "/oUAatlRUytg7PSendYMleGQ1Ssc.jpg",
+      "/kmsWLgOVDKGhXIWY2M8BxK0Z7ow.jpg",
+      "/mRJQtGF6QTQrfwSAB0xymX7zDGa.jpg",
+      "/zZxNy47E7mWzyUsE3Nn7vBKbaOZ.jpg",
+      "/otg8u1D8BpaGu1W8X8f8XQjUfGB.jpg",
+      "/ewpf36qryP6LKuX860dOJkT8jra.jpg",
+      "/A4AiEvV9Sbxk7FbYckBaa3DZhph.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Paul Dugdale",
+      "Farah Khalid"
+    ],
+    "homepage": "https://www.straykidsmovie.com/",
+    "networks": [],
+    "posters": [
+      "/8pi8IZ2lqJB0k0XKgh2b89OYqYd.jpg",
+      "/5CS6y60lEZCe1r0irQYJde2wiDz.jpg",
+      "/f1MvTJ25dq924ww9UOnLkj3qqs8.jpg",
+      "/qtpjFm7cyZdOeWRU6ajDBKk6FGK.jpg",
+      "/iDSkcvj9wCejVcEJacLcaSu0p8l.jpg",
+      "/1Irei0ztpiyaAPKc47JfD0zHSNz.jpg",
+      "/6JdNqQoW1QsumOgzkzBcLSDpcAe.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 730647,
+        "posterPath": "/k1VK2L971GmEevIjFbjcimxSeMx.jpg",
+        "title": "Break the Silence: The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 843388,
+        "posterPath": "/566zbgHAqxuptKwuyBX7BwbnHD0.jpg",
+        "title": "BLACKPINK: The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 1515899,
+        "posterPath": "/zfFvltKHntGBupFuubx3r61v48e.jpg",
+        "title": "Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D)",
+        "type": "movie"
+      },
+      {
+        "id": 611291,
+        "posterPath": "/7x5CguA0MxHqbSjhi14UEuK7c95.jpg",
+        "title": "Bring the Soul: The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 617773,
+        "posterPath": "/aT5lsPynkYhDgFZH48jdNLobnZY.jpg",
+        "title": "Western Stars",
+        "type": "movie"
+      },
+      {
+        "id": 1022102,
+        "posterPath": "/9pNGRpOOQpZtqMLncEcQDv86OkW.jpg",
+        "title": "BTS: Permission to Dance on Stage - LA",
+        "type": "movie"
+      },
+      {
+        "id": 553512,
+        "posterPath": "/pJKy1yvnKh8UjcuYeG3Rt35xHFA.jpg",
+        "title": "Burn the Stage: The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 229296,
+        "posterPath": "/WxwzHNSumoYLP15QppvomGJJYr.jpg",
+        "title": "Justin Bieber's Believe",
+        "type": "movie"
+      },
+      {
+        "id": 1447853,
+        "posterPath": "/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
+        "title": "Oasis: Don't Look Back in Anger",
+        "type": "movie"
+      },
+      {
+        "id": 290382,
+        "posterPath": "/oFPVC3ival04a9Yijm716QXOsCA.jpg",
+        "title": "Roger Waters The Wall",
+        "type": "movie"
+      },
+      {
+        "id": 568300,
+        "posterPath": "/1u0rtWPgYfAWmqveXOsQDvMRODD.jpg",
+        "title": "BTS World Tour: Love Yourself in Seoul",
+        "type": "movie"
+      },
+      {
+        "id": 853088,
+        "posterPath": "/m0f9sDiwYlEtfhUWxc5F2ZW7wfq.jpg",
+        "title": "Happier Than Ever: A Love Letter to Los Angeles",
+        "type": "movie"
+      }
+    ],
+    "revenue": 23465818,
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -95,7 +201,12 @@
     }
   ],
   "id": 1600421,
-  "keywords": [],
+  "keywords": [
+    "concert film",
+    "boy band",
+    "k-pop",
+    "music documentary"
+  ],
   "languages": [
     {
       "code": "ko",
@@ -131,9 +242,18 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "스트레이 키즈: 더 도미네이트 익스피리언스",
   "overview": "Featuring the global K-Pop sensation Stray Kids and a live performance from their record-breaking world tour, alongside exclusive behind-the-scenes footage and intimate interviews with the band, Stray Kids: The dominATE Experience is an epic concert film that gives fans both a spectacular front-row seat and unique access to their favourite band.",
-  "popularity": 2.7675,
+  "popularity": 1.7028,
   "posterPath": "/8pi8IZ2lqJB0k0XKgh2b89OYqYd.jpg",
-  "rating": 9.1,
+  "primaryTrailer": {
+    "key": "2R8MBgJWn4w",
+    "language": "en",
+    "name": "Official US Trailer",
+    "official": true,
+    "publishedAt": "2026-01-07",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 9.2,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -165,7 +285,7 @@
     }
   },
   "runtime": 146,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-02-06",
@@ -175,12 +295,15 @@
   "videos": [
     {
       "key": "2R8MBgJWn4w",
+      "language": "en",
       "name": "Official US Trailer",
       "official": true,
+      "publishedAt": "2026-01-07",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 71,
+  "voteCount": 78,
   "watchProviders": {
     "GB": {
       "ads": [],
@@ -208,7 +331,7 @@
       ],
       "flatrate": [],
       "free": [],
-      "link": "https://www.themoviedb.org/movie/1600421/watch?locale=GB",
+      "link": "https://www.themoviedb.org/movie/1600421-seuteulei-kijeu-deo-domineiteu-igseupilieonseu/watch?locale=GB",
       "rent": [
         {
           "id": 10,
@@ -254,7 +377,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/movie/1600421/watch?locale=US",
+      "link": "https://www.themoviedb.org/movie/1600421-seuteulei-kijeu-deo-domineiteu-igseupilieonseu/watch?locale=US",
       "rent": [
         {
           "id": 10,
@@ -280,6 +403,11 @@
           "id": 7,
           "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
           "name": "Fandango At Home"
+        },
+        {
+          "id": 538,
+          "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "name": "Plex"
         }
       ]
     }

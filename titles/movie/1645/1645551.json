@@ -17,7 +17,7 @@
       "character": "Self",
       "id": 225932,
       "name": "Ervin Nagy",
-      "profilePath": "/hYoFqekEojFGIFeXRMhOYMIQ3oR.jpg"
+      "profilePath": "/pgjT7vmpraZcpnyitYFRBJnxQzs.jpg"
     },
     {
       "character": "Self",
@@ -81,7 +81,103 @@
     "instagramId": "juno11pictures",
     "wikidataId": "Q141489444"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/o7WlgJCVD1bUN2Ig4a8Y4hWZB1n.jpg",
+      "/5rpa196hH478UOUsIfPB4kAIOOk.jpg",
+      "/TA9c5SteDq7ZEwYF8kZWAk5uMn.jpg",
+      "/4j9jbF659xY1OtB4eekPGSmqrPr.jpg",
+      "/wem29ainmx4ekaz2zKKwRKWTugv.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Tamás Yvan Topolánszky"
+    ],
+    "homepage": "https://www.eletedmozija.hu/tavasziszel",
+    "networks": [],
+    "posters": [
+      "/9mvoVo2I7HeODEjFl1ryH66sc5x.jpg",
+      "/qcxAmY1aeT3qMBE4qwMn2kks0WQ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 787923,
+        "posterPath": "/p71YgDQk5sFHTqF3FBygLPmZEX5.jpg",
+        "title": "Marvel's Behind the Mask",
+        "type": "movie"
+      },
+      {
+        "id": 23044,
+        "posterPath": "/gcsx9hJdVmfkrcC6a0qcxF01jqQ.jpg",
+        "title": "The September Issue",
+        "type": "movie"
+      },
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 13364,
+        "posterPath": "/4FSBT712p6OwawSqLCkloNSqMaM.jpg",
+        "title": "Deliver Us from Evil",
+        "type": "movie"
+      },
+      {
+        "id": 84309,
+        "posterPath": "/6CbjWJpB4TowXNXykRoUzqvyfVH.jpg",
+        "title": "Marina Abramović: The Artist Is Present",
+        "type": "movie"
+      },
+      {
+        "id": 554152,
+        "posterPath": "/fx7A8TRYL8JJ9fg0eJLk80RZOkf.jpg",
+        "title": "Coldplay: A Head Full of Dreams",
+        "type": "movie"
+      },
+      {
+        "id": 961722,
+        "posterPath": "/cVdkjqmIipF2DCvDwt16BRv7e9o.jpg",
+        "title": "Sidney",
+        "type": "movie"
+      },
+      {
+        "id": 890825,
+        "posterPath": "/8YS9oRn9rcAyBhYELFbGKk1TpFs.jpg",
+        "title": "14 Peaks: Nothing Is Impossible",
+        "type": "movie"
+      },
+      {
+        "id": 936643,
+        "posterPath": "/pQOLNPHe4rwXl3RpKNa0VWjYNLR.jpg",
+        "title": "Marvel Studios Assembled: The Making of Hawkeye",
+        "type": "movie"
+      },
+      {
+        "id": 419546,
+        "posterPath": "/tTqI2xoB7cGO7HASB22Sss6x44J.jpg",
+        "title": "HyperNormalisation",
+        "type": "movie"
+      }
+    ],
+    "revenue": 940144,
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -90,7 +186,13 @@
     }
   ],
   "id": 1645551,
-  "keywords": [],
+  "keywords": [
+    "hungary",
+    "tisza",
+    "magyar péter",
+    "tavaszi szél",
+    "ébredés"
+  ],
   "languages": [
     {
       "code": "hu",
@@ -99,9 +201,10 @@
   ],
   "originalTitle": "Tavaszi szél - az ébredés",
   "overview": "Follows the birth of a political and social movement from the inside, with Péter Magyar as its face. For more than a year, the filmmakers accompanied him on country tours, campaign sites, and background conversations, as well as being present in those quiet, intimate moments – many times in his own home – that have remained hidden from the public until now.",
-  "popularity": 0.932,
+  "popularity": 0.7869,
   "posterPath": "/9mvoVo2I7HeODEjFl1ryH66sc5x.jpg",
-  "rating": 8.2,
+  "primaryTrailer": null,
+  "rating": 8.3,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -126,7 +229,7 @@
   },
   "releaseDates": {},
   "runtime": 101,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "The Awakening",
   "theatricalDate": null,
@@ -134,6 +237,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 10,
+  "voteCount": 11,
   "watchProviders": {}
 }

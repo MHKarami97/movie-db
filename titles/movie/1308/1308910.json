@@ -60,6 +60,18 @@
       "id": 5910343,
       "name": "Hrach Mosisyan",
       "profilePath": null
+    },
+    {
+      "character": "Edgar",
+      "id": 5910344,
+      "name": "Manvel Kachatryan",
+      "profilePath": null
+    },
+    {
+      "character": "Gourgen",
+      "id": 4570173,
+      "name": "Arsen Saghatelyan",
+      "profilePath": "/g0X8Guq1K6mtuJKChLrEjqquJnB.jpg"
     }
   ],
   "companies": [
@@ -103,7 +115,105 @@
   "externalIds": {
     "imdbId": "tt35465639"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/yT93VVTM1Fj79pIbnPWPRwOVTgU.jpg",
+      "/sIXeo6XeAMGnJZfPwLTkeWOmEd5.jpg",
+      "/ecffTdsOlv06VVAQzTvBaPKHd3z.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Tamara Stepanyan"
+    ],
+    "networks": [],
+    "posters": [
+      "/1JPwgMoaETdKPxZ9dYqyomnjtrx.jpg",
+      "/nlerKOezMoJBpBcWadbh5je7UsA.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 123348,
+        "posterPath": "/ipmmn3LMpZGG5Sgv7B4jXhO2hkZ.jpg",
+        "title": "Céline",
+        "type": "movie"
+      },
+      {
+        "id": 958219,
+        "posterPath": "/yVwqbqw8VqcIc142Ig0HuJcd2if.jpg",
+        "title": "For My Country",
+        "type": "movie"
+      },
+      {
+        "id": 603055,
+        "posterPath": "/ldfpFnA5VQK5jiYrhREnhxlUgkG.jpg",
+        "title": "Bennett's War",
+        "type": "movie"
+      },
+      {
+        "id": 895659,
+        "posterPath": "/t5UGtAsH24q3t9GQpj0A7t9HXY9.jpg",
+        "title": "The Passengers of the Night",
+        "type": "movie"
+      },
+      {
+        "id": 1502759,
+        "posterPath": "/b5keZSJLDEJMGNWrht1urXmqrW5.jpg",
+        "title": "Jupiter",
+        "type": "movie"
+      },
+      {
+        "id": 44164,
+        "posterPath": "/7iRACW1bYueLZJ7CpyWMJgB1Ta4.jpg",
+        "title": "Chaos",
+        "type": "movie"
+      },
+      {
+        "id": 712120,
+        "posterPath": "/myPrG0yAJo3DhZpj8BeUTl7hwa6.jpg",
+        "title": "Red Soil",
+        "type": "movie"
+      },
+      {
+        "id": 414372,
+        "posterPath": "/kfM05D5whQjEEr4zk8GgfAL6aJI.jpg",
+        "title": "Polina",
+        "type": "movie"
+      },
+      {
+        "id": 73562,
+        "posterPath": "/pXFtIwqP4uC3SMAH4bCnwvVFqti.jpg",
+        "title": "Declaration of War",
+        "type": "movie"
+      },
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 764686,
+        "posterPath": "/ymHLBkyX7TpYyJLSIyHswrMjQgc.jpg",
+        "title": "The Divide",
+        "type": "movie"
+      },
+      {
+        "id": 408299,
+        "posterPath": "/sFQTCXF9dEZyDSai6cA286daszr.jpg",
+        "title": "Heaven Will Wait",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Tamara Stepanyan",
+      "Jihane Chouaib",
+      "Jean Breschand",
+      "Jean-Christophe Ferrari",
+      "Romy Coccia Di Ferro"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -127,9 +237,38 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Camille Cottin",
+      "Zar Amir Ebrahimi",
+      "Denis Lavant"
+    ],
+    "awards": "4 wins & 8 nominations total",
+    "country": "Armenia, France",
+    "director": "Tamara Stepanyan",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt35465639",
+    "imdbRating": 5.4,
+    "imdbVotes": 115,
+    "language": "French, Armenian, English",
+    "plot": "Celine seeks to legalize her husband Arto's death in Armenia, uncovering his lies about war service and desertion. Her quest through war-scarred lives reveals a deeper truth: how to properly lay a ghost to rest.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGQyYzViOTItM2E3ZS00ZjQ1LTgzYWYtZmZhZDJlOTQ3NWJmXkEyXkFqcGc@._V1_QL75_UY562_CR21,0,380,562_.jpg",
+    "released": "31 Dec 2025",
+    "runtimeMinutes": 104,
+    "writers": [
+      "Tamara Stepanyan",
+      "Jean-Christophe Ferrari",
+      "Jean Breschand"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Le Pays d’Arto",
   "overview": "Céline arrives in Armenia for the first time to legalize the death of Arto, her husband. She discovers that he has lied to her, that he fought in the war, usurped his identity, and that his former friends consider him a deserter. A new journey begins for her, as she encounters Arto's past: invalids from the battles of 2020, veterans of the victorious battles of the 90s, hauntings from a war that never ends. A woman chases a ghost, but how do you bury it? Can the dead be saved?",
-  "popularity": 1.3756,
+  "popularity": 1.0552,
   "posterPath": "/nlerKOezMoJBpBcWadbh5je7UsA.jpg",
   "primaryTrailer": {
     "key": "rvBYxv8GurE",
@@ -165,7 +304,7 @@
   },
   "releaseDates": {},
   "runtime": 104,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

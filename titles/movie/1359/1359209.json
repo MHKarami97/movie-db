@@ -60,6 +60,48 @@
       "id": 239349,
       "name": "Gunnel Fred",
       "profilePath": "/qpszltzBSTK0smwpfpGFJvN24um.jpg"
+    },
+    {
+      "character": "Malin Persson",
+      "id": 3863814,
+      "name": "Didi Cederström",
+      "profilePath": null
+    },
+    {
+      "character": "Hugo Öhlander",
+      "id": 1673468,
+      "name": "Julius Fleischanderl",
+      "profilePath": "/3BykjMeoMw8lyJEhTDSH1WSwSq9.jpg"
+    },
+    {
+      "character": "Tolle Öhlander",
+      "id": 544703,
+      "name": "Jonas Malmsjö",
+      "profilePath": "/8t7CFJ3DvOfNReKjH8PtbpJYEwF.jpg"
+    },
+    {
+      "character": "Lukas Eide",
+      "id": 4365896,
+      "name": "Tyrone Michele",
+      "profilePath": "/9btIt2R570qn3EC3vcMcq2QMnlR.jpg"
+    },
+    {
+      "character": "Stefan",
+      "id": 79757,
+      "name": "Ville Virtanen",
+      "profilePath": "/8MdixCyOV8YRh9YySQwXPtGPwz5.jpg"
+    },
+    {
+      "character": "Simon Rekonen",
+      "id": 5852538,
+      "name": "Victor Ståhl Segerhagen",
+      "profilePath": null
+    },
+    {
+      "character": "Singer at Jeriko Dal",
+      "id": 2226161,
+      "name": "Lujain Msoty",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -80,7 +122,102 @@
     "imdbId": "tt37828316",
     "wikidataId": "Q135648639"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/2J7H736q7uRkUoHhdvZm9gvfYxQ.jpg",
+      "/g3pqDfhxxlmhmL2G0YlPb8Mgjjc.jpg",
+      "/1vPLPjzfo7Xj4OAmaEIxlnTdZXB.jpg",
+      "/9Amk1cB9tCcn5LiO74XM80pLfZh.jpg",
+      "/dIivqeve8toQfDLF0B2qRi5gf5.jpg"
+    ],
+    "collection": "Beck Collection",
+    "creators": [],
+    "directors": [
+      "Lisa Farzaneh"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1530875,
+        "posterPath": "/4GJTUSjbCGynQo4PpTTNzzxYfBM.jpg",
+        "title": "All the Devils Are Here",
+        "type": "movie"
+      },
+      {
+        "id": 17131,
+        "posterPath": "/wMUEEEdqKWIN9BxcSFx3dlFb7i1.jpg",
+        "title": "The Glass Key",
+        "type": "movie"
+      },
+      {
+        "id": 32080,
+        "posterPath": "/xmpzuTWUEiVPsRz7kKXijNISUNq.jpg",
+        "title": "The Seven-Ups",
+        "type": "movie"
+      },
+      {
+        "id": 1128546,
+        "posterPath": "/xle6jlJ7hldgVvfXvn6WfzyYOgl.jpg",
+        "title": "Barron's Cove",
+        "type": "movie"
+      },
+      {
+        "id": 1227816,
+        "posterPath": "/vfEG79SQIg3p6B8rBLVeIo2BBhb.jpg",
+        "title": "Red Right Hand",
+        "type": "movie"
+      },
+      {
+        "id": 4959,
+        "posterPath": "/fneofXacvudxNUKyM61UtoilHRI.jpg",
+        "title": "The International",
+        "type": "movie"
+      },
+      {
+        "id": 854467,
+        "posterPath": "/8y1rfKHot8DF0cQhGvKXtYsMjNx.jpg",
+        "title": "Indemnity",
+        "type": "movie"
+      },
+      {
+        "id": 1007427,
+        "posterPath": "/gZFSc3BqUyAvuakHSs7qaWJZnGN.jpg",
+        "title": "Night Train",
+        "type": "movie"
+      },
+      {
+        "id": 60938,
+        "posterPath": "/3P6XLCD3tGtWTtktfdlGL3fnJ4t.jpg",
+        "title": "Time Without Pity",
+        "type": "movie"
+      },
+      {
+        "id": 13252,
+        "posterPath": "/8KhDbFg9STRlvrOLvaQ7PjOo7XT.jpg",
+        "title": "Cleaner",
+        "type": "movie"
+      },
+      {
+        "id": 1020662,
+        "posterPath": "/3u1idRG0En5tilIhsgiHl9D06OL.jpg",
+        "title": "Inside Man",
+        "type": "movie"
+      },
+      {
+        "id": 395458,
+        "posterPath": "/yqYwf0kPK2SaCWM80msl4nYK6U7.jpg",
+        "title": "Suburbicon",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Annika Sandahl",
+      "Fredrik Agetoft"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -104,9 +241,24 @@
       "name": "Swedish"
     }
   ],
+  "omdb": {
+    "actors": [],
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "imdbId": "tt37828316",
+    "poster": "https://m.media-amazon.com/images/M/MV5BM2I1MzQzNmEtY2U0Ny00YTg4LWEzMDUtYjY4MTEzY2QzNTE5XkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "05 Dec 2025",
+    "writers": [],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Beck 53 - Ur askan",
   "overview": "The team investigates an arson murder involving head pastor Tolle, who is found burned to death inside the Jeriko parish church. The church’s other pastor is Ellen Bengtsdotter Dahl, a childhood friend of Alex. The case quickly becomes personal, and Alex faces difficult choices as her professional duties clash with her past.",
-  "popularity": 1.1267,
+  "popularity": 1.075,
   "posterPath": "/xijgX8Nv2CHoBHav0OlsHy6xkwO.jpg",
   "primaryTrailer": {
     "key": "gX5P6bOPJCY",
@@ -142,7 +294,7 @@
   },
   "releaseDates": {},
   "runtime": 90,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

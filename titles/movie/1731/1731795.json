@@ -32,7 +32,7 @@
       "profilePath": null
     },
     {
-      "character": "The Pincushion",
+      "character": "The Knife Block",
       "id": 4712703,
       "name": "Kait Brayden",
       "profilePath": null
@@ -60,6 +60,12 @@
       "id": 3032162,
       "name": "Robbie Smith",
       "profilePath": "/6RRZJcppy0rnaIOKWF2wxlZOfyL.jpg"
+    },
+    {
+      "character": "The Guts",
+      "id": 6516862,
+      "name": "Grace Goodale",
+      "profilePath": null
     }
   ],
   "companies": [],
@@ -68,7 +74,107 @@
   "externalIds": {
     "instagramId": "rrobbbiee"
   },
-  "fetchedAt": 1793654174010,
+  "extra": {
+    "backdrops": [
+      "/dLgslcdl4KAqCOfCsmgxs6RLdWs.jpg",
+      "/cv4MoBRJ4B2zQbJVQGcpxTYtfic.jpg",
+      "/rNU0SLy9W86bner7lghTFFIYMrC.jpg"
+    ],
+    "budget": 15583,
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Robbie Smith"
+    ],
+    "networks": [],
+    "posters": [
+      "/7vqGSMs5KYGfUuS0aCdG2WRMngs.jpg",
+      "/AhJystCxLYtR31jHxUMX5UBFabF.jpg",
+      "/ruQoxYuarkymWl6MBiVOVtFAe4Q.jpg",
+      "/cqmfYMYEdOeBL8rrX286I6GG2Xw.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 11167,
+        "posterPath": "/kM4AfLIlbcuRZ621vYjyeBFkuba.jpg",
+        "title": "Peeping Tom",
+        "type": "movie"
+      },
+      {
+        "id": 86667,
+        "posterPath": "/5RdrW6vghcqyyEQ8pqeAHSxfy2k.jpg",
+        "title": "Grip of the Strangler",
+        "type": "movie"
+      },
+      {
+        "id": 37342,
+        "posterPath": "/ttiI7okdfXITHGLS2E9aijKGhOy.jpg",
+        "title": "Maniac",
+        "type": "movie"
+      },
+      {
+        "id": 707408,
+        "posterPath": "/wFaO4uc8po7uNCTSdvbqduMTyuu.jpg",
+        "title": "Rent-A-Pal",
+        "type": "movie"
+      },
+      {
+        "id": 306947,
+        "posterPath": "/esubm23z8N5JUA1wQ5yLSjLicDx.jpg",
+        "title": "The Invitation",
+        "type": "movie"
+      },
+      {
+        "id": 19345,
+        "posterPath": "/iAlUN6XFuvSz1it58aH2cuEITrt.jpg",
+        "title": "Black Widow",
+        "type": "movie"
+      },
+      {
+        "id": 15360,
+        "posterPath": "/dij60cVBL39B5t1SdGQr33APksC.jpg",
+        "title": "The Night Stalker",
+        "type": "movie"
+      },
+      {
+        "id": 32021,
+        "posterPath": "/2VD53b72fbbW90vV5lF8nox8TTR.jpg",
+        "title": "The Night Strangler",
+        "type": "movie"
+      },
+      {
+        "id": 38751,
+        "posterPath": "/jJKWfhHjDaFGSNvRnXx0Xxehhls.jpg",
+        "title": "The Man Who Cheated Himself",
+        "type": "movie"
+      },
+      {
+        "id": 17131,
+        "posterPath": "/wMUEEEdqKWIN9BxcSFx3dlFb7i1.jpg",
+        "title": "The Glass Key",
+        "type": "movie"
+      },
+      {
+        "id": 6028,
+        "posterPath": "/5rirt2BbnEDzgWfUzsAew0qHm1N.jpg",
+        "title": "The Mirror Crack'd",
+        "type": "movie"
+      },
+      {
+        "id": 623520,
+        "posterPath": "/r7U6HTvhFV6z9bvIyPydJeVI3Ao.jpg",
+        "title": "Z",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Robbie Smith",
+      "Kait Brayden",
+      "Dashiell Arkenstone"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -81,7 +187,15 @@
     }
   ],
   "id": 1731795,
-  "keywords": [],
+  "keywords": [
+    "obsession",
+    "control",
+    "loneliness",
+    "serial killer",
+    "psychological thriller",
+    "found footage",
+    "stalkers"
+  ],
   "languages": [
     {
       "code": "en",
@@ -90,8 +204,17 @@
   ],
   "originalTitle": "Crusher",
   "overview": "A documentary crew embeds itself in the quiet life of a small-town serial killer, capturing his unsettling routines. As the film moves between observational footage and the killer’s own recordings, the boundary between filmmaker and subject, and between documentation and complicity, begins to collapse.",
-  "popularity": 0.6593,
+  "popularity": 0.4896,
   "posterPath": "/7vqGSMs5KYGfUuS0aCdG2WRMngs.jpg",
+  "primaryTrailer": {
+    "key": "4_kHp-l3y5A",
+    "language": "en",
+    "name": "CRUSHER TEASER FINAL",
+    "official": true,
+    "publishedAt": "2026-11-02",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -121,7 +244,7 @@
     }
   },
   "runtime": 70,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": "2027-03-28",
@@ -131,8 +254,11 @@
   "videos": [
     {
       "key": "4_kHp-l3y5A",
+      "language": "en",
       "name": "CRUSHER TEASER FINAL",
       "official": true,
+      "publishedAt": "2026-11-02",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

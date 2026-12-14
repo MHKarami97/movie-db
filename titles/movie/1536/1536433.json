@@ -52,7 +52,7 @@
     {
       "character": "Carmen",
       "id": 1361543,
-      "name": "Andrea Jiménez Camacho",
+      "name": "Andrea Camacho",
       "profilePath": "/a2nQiVbSQD3nyEfg8D5UGJ74iDG.jpg"
     },
     {
@@ -60,6 +60,30 @@
       "id": 5989403,
       "name": "Áyax",
       "profilePath": null
+    },
+    {
+      "character": "Chanclas",
+      "id": 5989404,
+      "name": "Óscar Lever",
+      "profilePath": null
+    },
+    {
+      "character": "Raúl",
+      "id": 3338646,
+      "name": "Mario Flores",
+      "profilePath": null
+    },
+    {
+      "character": "Pedro",
+      "id": 4934646,
+      "name": "Héctor Kuri Hernández",
+      "profilePath": null
+    },
+    {
+      "character": "Carlos",
+      "id": 4476928,
+      "name": "Daniel Aranzubia",
+      "profilePath": "/yn7g2fn49zUoQEPcSH4MbZezWEP.jpg"
     }
   ],
   "companies": [
@@ -123,7 +147,109 @@
     "imdbId": "tt39311354",
     "wikidataId": "Q138412201"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/57cJShfnln2CkL4tBNpYGtxFDn4.jpg",
+      "/wzHFjDxvRtJwIjXhFSLjLc93GZD.jpg",
+      "/mLQ1P2md7rV1sOeK0BljByYUx0M.jpg",
+      "/uz4OCNdXeMgnierqPkKGbr4l059.jpg",
+      "/l6Dg3OmOOZ92oXtQkAZZbnkHGuy.jpg",
+      "/vJN38m0Rer8Z7EPsnzFm0O1Hxfc.jpg",
+      "/r0u1zHmptdR0NZFClFkPLJ6O17S.jpg",
+      "/yQ286MuQrHbwGPtzebpi7pGaeCB.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Fernanda Tovar"
+    ],
+    "networks": [],
+    "posters": [
+      "/linqdHyPHpoMb9Ef0lUtud44rW9.jpg",
+      "/daj02QrJmvhLvmVUuoxa1Srq02y.jpg",
+      "/dnOLzASDKXqszYU8eBJBGiLlluZ.jpg",
+      "/zIyp4haCPZsvypOdrArdCn37Ahu.jpg",
+      "/ymYsb8vA6y0BdM61Pk6RhosvRTw.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 253257,
+        "posterPath": "/gxquUhh9IleBnWJFoNJQmfjXqgG.jpg",
+        "title": "I Believe in Unicorns",
+        "type": "movie"
+      },
+      {
+        "id": 15058,
+        "posterPath": "/oRjQJG2PziTl2bUvzUCFS16ncfj.jpg",
+        "title": "Speak",
+        "type": "movie"
+      },
+      {
+        "id": 537681,
+        "posterPath": "/j4U3nFK1JcvfCm9SyBta2g0eTwU.jpg",
+        "title": "Giant Little Ones",
+        "type": "movie"
+      },
+      {
+        "id": 75170,
+        "posterPath": "/yNYtDMqT74sizQkpHtg1heyzFCl.jpg",
+        "title": "Third Star",
+        "type": "movie"
+      },
+      {
+        "id": 187541,
+        "posterPath": "/kVcDZluWy2vBxi1rTfZ3OOxmXLg.jpg",
+        "title": "Call Me Crazy: A Five Film",
+        "type": "movie"
+      },
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 18182,
+        "posterPath": "/zBrOirXNgvm2YsaydZhZCEiKKPJ.jpg",
+        "title": "An American Girl: Chrissa Stands Strong",
+        "type": "movie"
+      },
+      {
+        "id": 333367,
+        "posterPath": "/eCMOtpzERbm065R03t8XbD5oogn.jpg",
+        "title": "Sky",
+        "type": "movie"
+      },
+      {
+        "id": 22798,
+        "posterPath": "/iRUviw0Dxs0FZI1IcSDYFX02i8s.jpg",
+        "title": "Whip It",
+        "type": "movie"
+      },
+      {
+        "id": 1325678,
+        "posterPath": "/Av1CK61z33v2OBFLD1yF5rdRxQ1.jpg",
+        "title": "Sarah's Oil",
+        "type": "movie"
+      },
+      {
+        "id": 82631,
+        "posterPath": "/7Repugxu8BQXMYSGpzqRrBjFRna.jpg",
+        "title": "Won't Back Down",
+        "type": "movie"
+      },
+      {
+        "id": 274007,
+        "posterPath": "/jPM4wc3KLVYYi9uOG0EowwwaWZ6.jpg",
+        "title": "The Color of Rain",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Fernanda Tovar"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -132,18 +258,59 @@
     }
   ],
   "id": 1536433,
-  "keywords": [],
+  "keywords": [
+    "high school",
+    "female friendship",
+    "teenage girl",
+    "woman director",
+    "sexual assault",
+    "independent film",
+    "directorial debut"
+  ],
   "languages": [
     {
       "code": "es",
       "name": "Spanish"
     }
   ],
-  "originalTitle": "Chicas Tristes",
+  "omdb": {
+    "actors": [
+      "Rocio Guzman",
+      "Darana Alvarez",
+      "Luisa Almaguer"
+    ],
+    "awards": "1 nomination total",
+    "country": "Mexico, France, Spain",
+    "director": "Fernanda Tovar",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt39311354",
+    "imdbVotes": 30,
+    "language": "Spanish",
+    "plot": "Two teen swimmers in Mexico prep for a major competition in Brazil while dealing with trauma that transforms their friendship.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BN2QzYmY5NzItZGQ2ZS00MDUxLWIzYTItNDMwYzllZDA3MWJlXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "14 Feb 2026",
+    "runtimeMinutes": 90,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
+  "originalTitle": "Chicas tristes",
   "overview": "La Maestra and Paula are the best swimmers on their team and best friends, until an incident at a party changes everything. La Maestra, intense and unstoppable, realises that something in Paula has changed, making her sad. When the truth comes to light, the duo are faced with an impossible decision: Paula wants to keep quiet, while La Maestra wants revenge. Their friendship, previously unbreakable, will be put to the test as never before.",
-  "popularity": 1.4948,
-  "posterPath": "/daj02QrJmvhLvmVUuoxa1Srq02y.jpg",
-  "rating": 7.1,
+  "popularity": 1.3639,
+  "posterPath": "/linqdHyPHpoMb9Ef0lUtud44rW9.jpg",
+  "primaryTrailer": {
+    "key": "DxyqsyXlm8U",
+    "language": "en",
+    "name": "CHICAS TRISTES - Trailer Oficial HD",
+    "official": true,
+    "publishedAt": "2026-10-17",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 7,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -167,12 +334,15 @@
     }
   },
   "releaseDates": {
+    "CN": {
+      "premiere": "2026-12-08"
+    },
     "US": {
       "premiere": "2026-06-04"
     }
   },
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -181,12 +351,15 @@
   "type": "movie",
   "videos": [
     {
-      "key": "zg4wQcC6nU0",
-      "name": "BIFF2026 Trailer | 새드 걸즈 Sad Girlz | 플래시 포워드",
-      "official": false,
+      "key": "DxyqsyXlm8U",
+      "language": "en",
+      "name": "CHICAS TRISTES - Trailer Oficial HD",
+      "official": true,
+      "publishedAt": "2026-10-17",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 9,
+  "voteCount": 12,
   "watchProviders": {}
 }

@@ -60,6 +60,48 @@
       "id": 6337010,
       "name": "Irene Gawronski",
       "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 6337012,
+      "name": "Krystyna Podolska",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 6337013,
+      "name": "Helene Podolski",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 6337014,
+      "name": "Justina Podolski",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 3287586,
+      "name": "Louis Gabriel Podolski",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 6337016,
+      "name": "Maria Podolski",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 6337018,
+      "name": "Monika Podolski",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 6337019,
+      "name": "Waldemar Podolski",
+      "profilePath": null
     }
   ],
   "companies": [],
@@ -73,7 +115,105 @@
   "externalIds": {
     "imdbId": "tt42456008"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/8hUPAKKxU20sq8oyAUnK19zCzsi.jpg",
+      "/idcSzCMixvEZex4hsXoAC1WV8Ty.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Nicolas Berse",
+      "Simone Schillinger",
+      "Kai Sehr"
+    ],
+    "networks": [],
+    "posters": [
+      "/gy44bwe2NuHZ06kpM5HwfBAKkxP.jpg",
+      "/euscz6PC9uHa2oLybmBUtgdyafh.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 119415,
+        "posterPath": "/xNuOybVO3fFrGenvhJxrpfslF2i.jpg",
+        "title": "Roman Polanski: A Film Memoir",
+        "type": "movie"
+      },
+      {
+        "id": 1752355,
+        "posterPath": "/em19DrMkLSinf04NEhiRxTnVupI.jpg",
+        "title": "Schumacher ’94 – The Birth of a Legend",
+        "type": "movie"
+      },
+      {
+        "id": 14201,
+        "posterPath": "/rdzIiZmJ4lCSO48cNt3rViWk3CH.jpg",
+        "title": "The U.S. vs. John Lennon",
+        "type": "movie"
+      },
+      {
+        "id": 361931,
+        "posterPath": "/qdr6Jx39KErvSeQFVREjxeEK4lk.jpg",
+        "title": "Ronaldo",
+        "type": "movie"
+      },
+      {
+        "id": 936643,
+        "posterPath": "/pQOLNPHe4rwXl3RpKNa0VWjYNLR.jpg",
+        "title": "Marvel Studios Assembled: The Making of Hawkeye",
+        "type": "movie"
+      },
+      {
+        "id": 536841,
+        "posterPath": "/3eBZxi0xcXBnEYq4m4YTVf0eHWX.jpg",
+        "title": "Diego Maradona",
+        "type": "movie"
+      },
+      {
+        "id": 1492608,
+        "posterPath": "/mNEJdx9WSXeyMmkuQfTeY4zouNx.jpg",
+        "title": "John Candy: I Like Me",
+        "type": "movie"
+      },
+      {
+        "id": 855823,
+        "posterPath": "/ucNYfsbX1Z4tjMSr3waxsHMVjve.jpg",
+        "title": "Schumacher",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 1171861,
+        "posterPath": "/DJ9wKCKIprMA3krenGOhNFqofU.jpg",
+        "title": "The Last Repair Shop",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Simone Schillinger",
+      "Nicolas Berse",
+      "Cody Christensen",
+      "Kilian Lieb"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -91,8 +231,17 @@
   ],
   "originalTitle": "Poldi",
   "overview": "Footballer, entrepreneur, fan favorite and true community hero — Lukas Podolski reflects on his journey and what comes next in this intimate documentary.",
-  "popularity": 0.7996,
-  "posterPath": "/euscz6PC9uHa2oLybmBUtgdyafh.jpg",
+  "popularity": 0.7598,
+  "posterPath": "/gy44bwe2NuHZ06kpM5HwfBAKkxP.jpg",
+  "primaryTrailer": {
+    "key": "COUkUkLAIII",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-05-12",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7,
   "regionGaps": {
     "AE": {
@@ -122,7 +271,7 @@
     }
   },
   "runtime": 94,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -132,8 +281,11 @@
   "videos": [
     {
       "key": "COUkUkLAIII",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-05-12",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

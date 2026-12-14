@@ -60,6 +60,18 @@
       "id": 1279433,
       "name": "Wan Hanafi Su",
       "profilePath": "/oeVvUgrBtfcuNFsGvWcjIoCHXX2.jpg"
+    },
+    {
+      "character": "Ibu Mun",
+      "id": 111249,
+      "name": "Vanida Imran",
+      "profilePath": "/lJ1NinRqU3PPIXdrgIgiRShrjMo.jpg"
+    },
+    {
+      "character": "Umar",
+      "id": 1344453,
+      "name": "Ashraf Muslim",
+      "profilePath": "/pbcblRckfciCK3g0VUiTHNKF4Yk.jpg"
     }
   ],
   "companies": [
@@ -79,7 +91,98 @@
   "externalIds": {
     "imdbId": "tt41793327"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/avstHzee45yEG2krW6snBgfycs9.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Pierre Andre"
+    ],
+    "networks": [],
+    "posters": [
+      "/zHAB3VT1aw4mjaMC9flUwV64LMQ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 763788,
+        "posterPath": "/8RqdjlPjyN59FnMkw5nnpaRXJde.jpg",
+        "title": "Dangerous",
+        "type": "movie"
+      },
+      {
+        "id": 25266,
+        "posterPath": "/exEVWVE4WP6WktGGJFq2waVoKip.jpg",
+        "title": "Fear Is the Key",
+        "type": "movie"
+      },
+      {
+        "id": 979806,
+        "posterPath": "/3E3TAy3fSksFDJ4TS6maL9xNEgU.jpg",
+        "title": "Shades of Desire",
+        "type": "movie"
+      },
+      {
+        "id": 1251717,
+        "posterPath": "/shKGDGrwqmc9x2aTJcQszoXinq0.jpg",
+        "title": "Vicious",
+        "type": "movie"
+      },
+      {
+        "id": 543917,
+        "posterPath": "/u9UfbDVilnhT3fa82aTFs3O0TsA.jpg",
+        "title": "Bloodline",
+        "type": "movie"
+      },
+      {
+        "id": 1020696,
+        "posterPath": "/zeiwFQzyMNp6JBwCfSspG5ZcoLp.jpg",
+        "title": "Play Dead",
+        "type": "movie"
+      },
+      {
+        "id": 1241674,
+        "posterPath": "/aC892vhMsNwcIUX5UfrsTSy9IL9.jpg",
+        "title": "The Last Breath",
+        "type": "movie"
+      },
+      {
+        "id": 949484,
+        "posterPath": "/tLdUPi2h6LGmF5foza0a5PXtQRr.jpg",
+        "title": "Hounds of War",
+        "type": "movie"
+      },
+      {
+        "id": 1130276,
+        "posterPath": "/7AfBMebJS8mEtSV5ymdxEPpgvXb.jpg",
+        "title": "Succubus",
+        "type": "movie"
+      },
+      {
+        "id": 1162858,
+        "posterPath": "/kE6FV8Lc9Aqir6OlgaNgnbFcy9E.jpg",
+        "title": "The Other",
+        "type": "movie"
+      },
+      {
+        "id": 14397,
+        "posterPath": "/mxs3ox33B3IWs6jMAS3EZ0TckXm.jpg",
+        "title": "Whisper",
+        "type": "movie"
+      },
+      {
+        "id": 711705,
+        "posterPath": "/wX1t2sPKN2JGzp0rcg4sVx8fyid.jpg",
+        "title": "They Reach",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Pierre Andre"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -92,18 +195,57 @@
     }
   ],
   "id": 1671701,
-  "keywords": [],
+  "keywords": [
+    "black magic",
+    "revenge"
+  ],
   "languages": [
     {
       "code": "ms",
       "name": "Malay"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Trisha Ooi",
+      "Mawar Rashid",
+      "Khenobu"
+    ],
+    "country": "Malaysia",
+    "director": "Mohd Pierre Andre",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "imdbId": "tt41793327",
+    "imdbRating": 6.6,
+    "imdbVotes": 7,
+    "language": "Malay",
+    "plot": "Balqis grew up in suffering and betrayal. Driven by revenge, she chose a dark path without realizing that every action has a price.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMmYxYzg3MmYtZmUxMS00ZGVhLWFlYzAtNTA5N2ZjZmQwZjM1XkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "released": "21 May 2026",
+    "runtimeMinutes": 135,
+    "writers": [
+      "Mohd Pierre Andre"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Nar'sata: Sekutu Setan",
   "overview": "Balqis grew up in suffering and betrayal. Driven by revenge, she chose a dark path without realizing that every action has a price.",
-  "popularity": 1.9621,
+  "popularity": 1.4916,
   "posterPath": "/zHAB3VT1aw4mjaMC9flUwV64LMQ.jpg",
-  "rating": 7,
+  "primaryTrailer": {
+    "key": "eO91EVN7ITM",
+    "language": "en",
+    "name": "NAR'SATA: SEKUTU SETAN | OFFICIAL TRAILER | DI PAWAGAM 2026",
+    "official": false,
+    "publishedAt": "2026-02-20",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 6.1,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -128,7 +270,7 @@
   },
   "releaseDates": {},
   "runtime": 135,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -138,17 +280,23 @@
   "videos": [
     {
       "key": "D1FjptH76N8",
+      "language": "en",
       "name": "NAR'SATA: SEKUTU SETAN | FINAL TRAILER | DI PAWAGAM 21 MEI 2026",
       "official": false,
+      "publishedAt": "2026-04-21",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "eO91EVN7ITM",
+      "language": "en",
       "name": "NAR'SATA: SEKUTU SETAN | OFFICIAL TRAILER | DI PAWAGAM 2026",
       "official": false,
+      "publishedAt": "2026-02-20",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 6,
+  "voteCount": 7,
   "watchProviders": {}
 }

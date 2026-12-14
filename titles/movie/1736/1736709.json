@@ -58,7 +58,97 @@
     "imdbId": "tt38366786",
     "wikidataId": "Q140628848"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Mikel Gurrea"
+    ],
+    "networks": [],
+    "posters": [
+      "/r3mtqymqNjHaQbHqXX5snxuPUng.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 530956,
+        "posterPath": "/8xiV8j18GhWnnrfMGaDR0E5oOif.jpg",
+        "title": "All Day and a Night",
+        "type": "movie"
+      },
+      {
+        "id": 430446,
+        "posterPath": "/oucoXiLsc07YryywgjddmU3YoDV.jpg",
+        "title": "Come Sunday",
+        "type": "movie"
+      },
+      {
+        "id": 537617,
+        "posterPath": "/zaj41iC7bRdouW2xnL9shBKR0kl.jpg",
+        "title": "The Padre",
+        "type": "movie"
+      },
+      {
+        "id": 14882,
+        "posterPath": "/gHu64aEbNpkKM8Hh2NFDu45y3B6.jpg",
+        "title": "Hounddog",
+        "type": "movie"
+      },
+      {
+        "id": 39834,
+        "posterPath": "/2ypnc0Rh5MThlKPpynqu8Arp81p.jpg",
+        "title": "Violent Saturday",
+        "type": "movie"
+      },
+      {
+        "id": 20857,
+        "posterPath": "/9RMcwwnK8a9WCt8dVlwmtNsFCg3.jpg",
+        "title": "Hardball",
+        "type": "movie"
+      },
+      {
+        "id": 615466,
+        "posterPath": "/4QIpIHoYdlt9ekD6mSIxe0FylpR.jpg",
+        "title": "All Together Now",
+        "type": "movie"
+      },
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 481847,
+        "posterPath": "/uXsHOFJ81VHgNdJ0NqAbGC6907f.jpg",
+        "title": "I Am Elizabeth Smart",
+        "type": "movie"
+      },
+      {
+        "id": 941109,
+        "posterPath": "/ovZ0zq0NwRghtWI1oLaM0lWuoEw.jpg",
+        "title": "Play Dirty",
+        "type": "movie"
+      },
+      {
+        "id": 41240,
+        "posterPath": "/jYFwFOkHwWxaStR21UIgdb96Gzh.jpg",
+        "title": "Bastard Out of Carolina",
+        "type": "movie"
+      },
+      {
+        "id": 70706,
+        "posterPath": "/4TmLzB5bEUUQbFqMgWQjkDC2mUN.jpg",
+        "title": "Very Good Girls",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Mikel Gurrea",
+      "Francisco Kosterlitz"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -71,7 +161,7 @@
   "languages": [
     {
       "code": "ca",
-      "name": "Catalan"
+      "name": "Catalan; Valencian"
     },
     {
       "code": "es",
@@ -80,8 +170,9 @@
   ],
   "originalTitle": "Sants",
   "overview": "While dealing with her mother’s impending death, Lali joins a gang of thieves dedicated to stealing religious artefacts. ​",
-  "popularity": 0.8817,
+  "popularity": 0.633,
   "posterPath": "/r3mtqymqNjHaQbHqXX5snxuPUng.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -107,7 +198,7 @@
   },
   "releaseDates": {},
   "runtime": 103,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

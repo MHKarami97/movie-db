@@ -65,19 +65,117 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-08-21",
   "externalIds": {
-    "imdbId": "tt36460398"
+    "imdbId": "tt36460398",
+    "wikidataId": "Q140619794"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/qbSUXnjEMO09BT7cKsLCb1SsZid.jpg",
+      "/sHyabQhMMbHSo9zaS2AQiaMXo3D.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Nika Agiashvili"
+    ],
+    "networks": [],
+    "posters": [
+      "/kiqTyCJxng3X6KFiyQ4GqJa0N8e.jpg",
+      "/cUtCYEoM0DzqQ5gXnFbf2Ma7Nck.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 32080,
+        "posterPath": "/xmpzuTWUEiVPsRz7kKXijNISUNq.jpg",
+        "title": "The Seven-Ups",
+        "type": "movie"
+      },
+      {
+        "id": 854467,
+        "posterPath": "/8y1rfKHot8DF0cQhGvKXtYsMjNx.jpg",
+        "title": "Indemnity",
+        "type": "movie"
+      },
+      {
+        "id": 46041,
+        "posterPath": "/hWC6UXgbQZ7HNWbsD95F8gIoll5.jpg",
+        "title": "The Quiller Memorandum",
+        "type": "movie"
+      },
+      {
+        "id": 404733,
+        "posterPath": "/a0hTRjis1cxwmjOuBaS7WdDG3dj.jpg",
+        "title": "Overdrive",
+        "type": "movie"
+      },
+      {
+        "id": 27590,
+        "posterPath": "/8qHvL1w0NYemVeppB1UKlAd1pS0.jpg",
+        "title": "Gotcha!",
+        "type": "movie"
+      },
+      {
+        "id": 1093995,
+        "posterPath": "/gKNxccXBO8lAyLIxE9R6kmVI3C2.jpg",
+        "title": "Chief of Station",
+        "type": "movie"
+      },
+      {
+        "id": 492613,
+        "posterPath": "/9kX7Yew8IHsTtBsOcktA9BEjoNo.jpg",
+        "title": "The Parts You Lose",
+        "type": "movie"
+      },
+      {
+        "id": 14550,
+        "posterPath": "/lBVjTP8Cb66GBabUBQaBUtV6OqD.jpg",
+        "title": "The Dream Team",
+        "type": "movie"
+      },
+      {
+        "id": 24528,
+        "posterPath": "/qZTCweihd6H8IM2W1Bgk7M3HKrf.jpg",
+        "title": "Killer Bean Forever",
+        "type": "movie"
+      },
+      {
+        "id": 13534,
+        "posterPath": "/31pWUvnGn8ldxj4O95UuH1SOtLm.jpg",
+        "title": "How to Rob a Bank",
+        "type": "movie"
+      },
+      {
+        "id": 37821,
+        "posterPath": "/9VB8vGV4Aznf6GUc9C7a1EzGHLz.jpg",
+        "title": "Killers",
+        "type": "movie"
+      },
+      {
+        "id": 28696,
+        "posterPath": "/yVbBTzr6hkTZBNCr01RKXcTyfGu.jpg",
+        "title": "The Wild One",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Nika Agiashvili"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
       "id": 53,
       "name": "Thriller"
+    },
+    {
+      "id": 80,
+      "name": "Crime"
     }
   ],
   "id": 1510517,
@@ -88,11 +186,45 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Michael Bisping",
+      "Cuba Gooding Jr.",
+      "George Finn"
+    ],
+    "country": "United States",
+    "director": "Nika Agiashvili",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "imdbId": "tt36460398",
+    "language": "English",
+    "plot": "An ex-fighter comes home to bury his friend and joins forces with his godson to plot a heist targeting a mob boss.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOWY1MGJmZjctOWFmZi00MzhhLWJjZTYtZGQ1Y2JjMTZkZGRhXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "released": "21 Aug 2026",
+    "writers": [
+      "Nika Agiashvili"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Atlas King",
-  "overview": "Ex-fighter returns from exile to bury his best friend and confront old rivalries. Reuniting with his godson, a streetwise enforcer entangled with a powerful crime syndicate, the two hatch a high-stakes heist in a desperate bid to escape the grip of a ruthless mob bos",
-  "popularity": 1.2135,
+  "overview": "Ex-fighter returns from exile to bury his best friend and confront old rivalries. Reuniting with his godson, a streetwise enforcer entangled with a powerful crime syndicate, the two hatch a high-stakes heist in a desperate bid to escape the grip of a ruthless mob boss.",
+  "popularity": 1.0746,
   "posterPath": "/kiqTyCJxng3X6KFiyQ4GqJa0N8e.jpg",
-  "rating": 6.4,
+  "primaryTrailer": {
+    "key": "RZ_3toFBlq4",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-07-15",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 6.3,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -105,7 +237,7 @@
       "theatricalDate": null
     },
     "GB": {
-      "digitalDate": null,
+      "digitalDate": "2026-12-07",
       "gapDays": null,
       "theatricalDate": null
     },
@@ -116,12 +248,15 @@
     }
   },
   "releaseDates": {
+    "GB": {
+      "digital": "2026-12-07"
+    },
     "US": {
       "digital": "2026-08-21"
     }
   },
-  "runtime": null,
-  "schemaVersion": 2,
+  "runtime": 90,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -131,13 +266,56 @@
   "videos": [
     {
       "key": "RZ_3toFBlq4",
-      "name": "Atlas King Official Trailer (2026)",
+      "language": "en",
+      "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-07-15",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 5,
+  "voteCount": 6,
   "watchProviders": {
+    "GB": {
+      "ads": [],
+      "buy": [
+        {
+          "id": 2,
+          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name": "Apple TV Store"
+        },
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        },
+        {
+          "id": 130,
+          "logoPath": "/nNkZ1JKe6vNhzti14KiKEUWHE6H.png",
+          "name": "Sky Store"
+        }
+      ],
+      "flatrate": [],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1510517-atlas-king/watch?locale=GB",
+      "rent": [
+        {
+          "id": 2,
+          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name": "Apple TV Store"
+        },
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        },
+        {
+          "id": 130,
+          "logoPath": "/nNkZ1JKe6vNhzti14KiKEUWHE6H.png",
+          "name": "Sky Store"
+        }
+      ]
+    },
     "US": {
       "ads": [],
       "buy": [

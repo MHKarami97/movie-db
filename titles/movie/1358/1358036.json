@@ -44,7 +44,7 @@
       "profilePath": "/xOqnEsfAEgZrAXS3MzgKDVGmywS.jpg"
     },
     {
-      "character": "Guest",
+      "character": "Nasr - Guest",
       "id": 2304112,
       "name": "Diab",
       "profilePath": "/v9VuZM6XfztrsyhghMfVQR3Uu2s.jpg"
@@ -60,6 +60,42 @@
       "id": 1951969,
       "name": "Dana Hamdan",
       "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 3350488,
+      "name": "Ahmed ElAzaar",
+      "profilePath": "/c2mmJmhXfjFcV6l9V7zQ6CnvjE0.jpg"
+    },
+    {
+      "character": "",
+      "id": 3535385,
+      "name": "Hamdi Heikal",
+      "profilePath": "/ueZ0le6iIIKhsAAzh0OEWpK1CGp.jpg"
+    },
+    {
+      "character": "",
+      "id": 226837,
+      "name": "Yasser El Tobgy",
+      "profilePath": "/ibfMXbe2vGjJvdqcSh9NJLZ4wxf.jpg"
+    },
+    {
+      "character": "",
+      "id": 1167782,
+      "name": "Ismail Farghaly",
+      "profilePath": "/hfmGFbC0j7opRY4PFDrVlEKbAzk.jpg"
+    },
+    {
+      "character": "",
+      "id": 3006927,
+      "name": "Bassem Moughnieh",
+      "profilePath": "/w8HkF2hBpLPi7MLJmRtGiVvEwt2.jpg"
+    },
+    {
+      "character": "",
+      "id": 226425,
+      "name": "Moataz El Tony",
+      "profilePath": "/xnRosqFGmcj5AAEFhs7sNoRDP2B.jpg"
     }
   ],
   "companies": [
@@ -94,7 +130,101 @@
     "imdbId": "tt42876082",
     "wikidataId": "Q138683925"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/qegYXWKjk9v74EYrHsjU5TpeHQz.jpg",
+      "/wA2ACJG9fBGEPuIvaSxWC3Cx9FV.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Hussien El Menbawy"
+    ],
+    "networks": [],
+    "posters": [
+      "/w2jIg1LIH96guEEOo4GwpoSrdUm.jpg",
+      "/qbnnr16XxkuqkUji8JmTkG5KDPB.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 879444,
+        "posterPath": "/8XF5EIDUOZv1p9orukdyERvv2Qn.jpg",
+        "title": "Accident Man: Hitman's Holiday",
+        "type": "movie"
+      },
+      {
+        "id": 33152,
+        "posterPath": "/udHRTgyZa1Fh2ryrUbInDviJl6T.jpg",
+        "title": "Who Is Cletis Tout?",
+        "type": "movie"
+      },
+      {
+        "id": 227300,
+        "posterPath": "/pLmIFQu2fFB6YkYuYzBotKMFGqZ.jpg",
+        "title": "Stretch",
+        "type": "movie"
+      },
+      {
+        "id": 59917,
+        "posterPath": "/tW30OfbGhe2uFBw4cr6tKsZwCcl.jpg",
+        "title": "Cotton Comes to Harlem",
+        "type": "movie"
+      },
+      {
+        "id": 28339,
+        "posterPath": "/sQPdz28o3LmEaknwwnKB8zqqIYF.jpg",
+        "title": "Hard to Die",
+        "type": "movie"
+      },
+      {
+        "id": 14172,
+        "posterPath": "/xC4QHeyTM5KeFwNwEY1zcTiCUB3.jpg",
+        "title": "Wake of Death",
+        "type": "movie"
+      },
+      {
+        "id": 256474,
+        "posterPath": "/zLqmFJWiXnkhKFmx1dbsARwNWgu.jpg",
+        "title": "In the Blood",
+        "type": "movie"
+      },
+      {
+        "id": 1312150,
+        "posterPath": "/u54OhdSaaLBh02Y4Nf5cETkh8Ku.jpg",
+        "title": "Ricky Gervais: Mortality",
+        "type": "movie"
+      },
+      {
+        "id": 45408,
+        "posterPath": "/ri2yctGQr4DPLBODZZ2Ky2yqBoL.jpg",
+        "title": "The Protector",
+        "type": "movie"
+      },
+      {
+        "id": 763025,
+        "posterPath": "/2tkwrelJopWtF75LYyXNzk494nL.jpg",
+        "title": "Never Back Down: Revolt",
+        "type": "movie"
+      },
+      {
+        "id": 1417677,
+        "posterPath": "/vBdVi94tI9AH3oNgNtVuHc6vYu7.jpg",
+        "title": "Bill Burr: Drop Dead Years",
+        "type": "movie"
+      },
+      {
+        "id": 180894,
+        "posterPath": "/f4i1wzuyFXv6NHREAy4fPPGSH7E.jpg",
+        "title": "Ninja: Shadow of a Tear",
+        "type": "movie"
+      }
+    ],
+    "revenue": 428080,
+    "reviews": [],
+    "writers": [
+      "Ayman Wattar"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -114,9 +244,35 @@
       "name": "Arabic"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Mohamed Emam",
+      "Chico",
+      "Khaled El-Sawi"
+    ],
+    "country": "Egypt",
+    "director": "Ahmed El Badawy, Husain El-Minbawi",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Romance"
+    ],
+    "imdbId": "tt42876082",
+    "language": "Arabic",
+    "plot": "Saqr, a legendary mercenary decides to leave his dangerous double life behind and start fresh. But an unexpected encounter with Belal, a failed writer obsessed with the world of espionage, turns his plans upside down. The unlikely...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMmI2ZjI5YzAtNTkyZC00MDQ3LWFkMTktNmE0Yzc0MmM2Y2E4XkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "released": "24 Jun 2026",
+    "runtimeMinutes": 125,
+    "writers": [
+      "Ayman Wattar"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "صقر وكناريا",
   "overview": "Saqr, a legendary mercenary decides to leave his dangerous double life behind and start fresh. But an unexpected encounter with Bilal, a failed writer obsessed with the world of espionage, turns his plans upside down. The unlikely duo find themselves thrown into a thrilling yet hilarious ride that changes everything - unlike anything they’ve ever known.",
-  "popularity": 1.962,
+  "popularity": 1.5711,
   "posterPath": "/2V2CvncmHamx9cvYnXSWFzY1kqb.jpg",
   "primaryTrailer": {
     "key": "hN_GdXwCjKA",
@@ -156,7 +312,7 @@
     }
   },
   "runtime": 124,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-06-25",

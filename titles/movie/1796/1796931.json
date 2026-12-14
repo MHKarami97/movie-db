@@ -60,7 +60,100 @@
   "externalIds": {
     "imdbId": "tt45464493"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/w0lbDPvH8teklMHUqAiwrGBdioh.jpg",
+      "/7WdgdFx4cG3gbc4FT8VmFWIrWSF.jpg",
+      "/8dTrMx1mqeiT3zFd5hMfSa7lIHw.jpg",
+      "/hjS4xHCuwL9RHiGlzGpo54sAPBa.jpg",
+      "/1SnExu0ZqRJZe2avhVZEMEnhKE5.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Eeva Mägi"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 607430,
+        "posterPath": "/6ZemGof32GQRpAMfIK9Q2VFJdwt.jpg",
+        "title": "Nine Days",
+        "type": "movie"
+      },
+      {
+        "id": 1116488,
+        "posterPath": "/f2YbkFMN27uqAWqmWZmfj3CE1tF.jpg",
+        "title": "The Shepherd",
+        "type": "movie"
+      },
+      {
+        "id": 1023994,
+        "posterPath": "/xb30hkUpBm23stnVgDJGYGsC0R0.jpg",
+        "title": "Aníkúlápó",
+        "type": "movie"
+      },
+      {
+        "id": 322484,
+        "posterPath": "/f2FAIM29opSocIEvNvT7Muinga0.jpg",
+        "title": "Game of Thrones The IMAX Experience",
+        "type": "movie"
+      },
+      {
+        "id": 413337,
+        "posterPath": "/uLH92vwvTlOjnSCG5JqJtH1fT9p.jpg",
+        "title": "Girl in the Box",
+        "type": "movie"
+      },
+      {
+        "id": 29911,
+        "posterPath": "/5H86i0qE8zCAbg0vTBKG7S7I2Vi.jpg",
+        "title": "FairyTale: A True Story",
+        "type": "movie"
+      },
+      {
+        "id": 144616,
+        "posterPath": "/5MGUoGtlOK646iHo8sJLyDSrpDC.jpg",
+        "title": "Sofia the First: Once Upon a Princess",
+        "type": "movie"
+      },
+      {
+        "id": 358364,
+        "posterPath": "/8nn3m1wyu3woLg2tW1CAr44q53K.jpg",
+        "title": "Split",
+        "type": "movie"
+      },
+      {
+        "id": 58595,
+        "posterPath": "/8HUa5kRubYbnAD5UVpnhTGGgMTW.jpg",
+        "title": "Snow White and the Huntsman",
+        "type": "movie"
+      },
+      {
+        "id": 33821,
+        "posterPath": "/gOiT5YjhS7nQGoPOhaEaaEwjBxS.jpg",
+        "title": "Pinocchio",
+        "type": "movie"
+      },
+      {
+        "id": 831395,
+        "posterPath": "/zrd6blans3SqghHSxPAl7tqnaOf.jpg",
+        "title": "Tuesday",
+        "type": "movie"
+      },
+      {
+        "id": 32235,
+        "posterPath": "/jb3qheP75UgVibpnfubotrBDY5v.jpg",
+        "title": "Northfork",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Eeva Mägi"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -82,8 +175,9 @@
   ],
   "originalTitle": "Mo Amor",
   "overview": "A photographer turns a modern fairy tale into a deeply personal story of love, identity, and transformation. Princess Niina is adored by three suitors, yet remains restless, searching for something she cannot quite name. Then she sheds her crown and reveals her true self. Inviting her former lovers to a secluded summer home, the stage is set for a strange reunion where memory, myth, and reality begin to intertwine, old wounds resurface, and love takes unexpected forms.",
-  "popularity": 0.8115,
+  "popularity": 0.66,
   "posterPath": "/6uObZyxJkhj4pofWDvqA3RvBMVp.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -109,8 +203,8 @@
   },
   "releaseDates": {},
   "runtime": 78,
-  "schemaVersion": 2,
-  "status": "Post Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "Mo Amor",

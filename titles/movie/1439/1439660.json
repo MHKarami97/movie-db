@@ -60,6 +60,12 @@
       "id": 6071270,
       "name": "Akira Kawano",
       "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 6071277,
+      "name": "Toyohiko Tomioka",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -94,7 +100,106 @@
     "imdbId": "tt35919514",
     "wikidataId": "Q138583040"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/olz73f1yVWu5JlLDi8lI98Yekvl.jpg",
+      "/nNRoOgAaZjuvi1WweLud44ZoJr1.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "James Jones",
+      "Megumi Inman"
+    ],
+    "homepage": "https://releasing.dogwoof.com/fukushima",
+    "networks": [],
+    "posters": [
+      "/nL2f1g1cMPUsPmFWB71qHqjyVFd.jpg",
+      "/l3FJvi69dJKMJ8qhhyAVrqX72d6.jpg",
+      "/v18DdWWUd9ukJWhVWUQhBzCgIwV.jpg",
+      "/xwoeD9C6VtU09tJculoSVEQRUFb.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1168709,
+        "posterPath": "/hWRKHXKfu2WJGICdVpKZ0jEKsbp.jpg",
+        "title": "Einstein and the Bomb",
+        "type": "movie"
+      },
+      {
+        "id": 17181,
+        "posterPath": "/64Zh7gcfnpcfga3p36fGiEzKAqR.jpg",
+        "title": "Nanking",
+        "type": "movie"
+      },
+      {
+        "id": 14286,
+        "posterPath": "/kfOmnlwt1rrhxmxc05X3i9mHSOs.jpg",
+        "title": "Why We Fight",
+        "type": "movie"
+      },
+      {
+        "id": 8940,
+        "posterPath": "/ektR7eqmndjaYlYPciy4tJfrgh7.jpg",
+        "title": "Tyson",
+        "type": "movie"
+      },
+      {
+        "id": 246400,
+        "posterPath": "/pUmYsh07P2Bq6ip2RZmOq6mr2vF.jpg",
+        "title": "20,000 Days on Earth",
+        "type": "movie"
+      },
+      {
+        "id": 854521,
+        "posterPath": "/z5C8S5dEfwh3SDddtqwXanRojQF.jpg",
+        "title": "Django & Django: Sergio Corbucci Unchained",
+        "type": "movie"
+      },
+      {
+        "id": 28227,
+        "posterPath": "/gM3uukXhkDkfK5qNqg4IM8UWlvp.jpg",
+        "title": "Collapse",
+        "type": "movie"
+      },
+      {
+        "id": 412924,
+        "posterPath": "/gMHLEKTB22J212To1gSnundcIhH.jpg",
+        "title": "Supersonic",
+        "type": "movie"
+      },
+      {
+        "id": 34045,
+        "posterPath": "/vsxtkcidi7flgxWERBSnwtyH1JJ.jpg",
+        "title": "One Day in September",
+        "type": "movie"
+      },
+      {
+        "id": 1070032,
+        "posterPath": "/fcyCtyXabv0X8TInqoL9yq5DCdb.jpg",
+        "title": "Beyond Utopia",
+        "type": "movie"
+      },
+      {
+        "id": 836486,
+        "posterPath": "/uWwEWzjkmuNGXpMhpVsrhNNB0NV.jpg",
+        "title": "JFK Revisited: Through the Looking Glass",
+        "type": "movie"
+      },
+      {
+        "id": 56224,
+        "posterPath": "/mhEUVtXc08I8hZSbexWnilXga1p.jpg",
+        "title": "Z Channel: A Magnificent Obsession",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "James Jones",
+      "Megumi Inman"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -111,7 +216,19 @@
     }
   ],
   "id": 1439660,
-  "keywords": [],
+  "keywords": [
+    "nuclear radiation",
+    "interview",
+    "based on true story",
+    "historical event",
+    "nuclear accidents",
+    "nuclear catastrophe",
+    "nuclear reactor",
+    "fukushima disaster (2011)",
+    "nuclear disaster",
+    "field work",
+    "testimony"
+  ],
   "languages": [
     {
       "code": "en",
@@ -142,7 +259,7 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Fukushima: A Nuclear Nightmare",
   "overview": "The definitive account of Japan’s struggle as it faced a nuclear catastrophe while still reeling from the devastation of an earthquake and tsunami.",
-  "popularity": 2.4399,
+  "popularity": 2.4324,
   "posterPath": "/nL2f1g1cMPUsPmFWB71qHqjyVFd.jpg",
   "primaryTrailer": {
     "key": "aKTmUdQQoZI",
@@ -186,7 +303,7 @@
     }
   },
   "runtime": 90,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Nine days to save a nation.",
   "theatricalDate": null,

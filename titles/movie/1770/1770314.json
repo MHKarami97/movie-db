@@ -66,7 +66,95 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Winnie Jones"
+    ],
+    "networks": [],
+    "posters": [
+      "/lvE3vkBokDXgBBolVwAnI9IQmPo.jpg",
+      "/s36Qf1iFE6B769pGkoBAO6lFWR9.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 354285,
+        "posterPath": "/gvW0Ki7pEv4iZYbtGwgcvqR6s1c.jpg",
+        "title": "The Sense of an Ending",
+        "type": "movie"
+      },
+      {
+        "id": 1954,
+        "posterPath": "/ea5iv7TWMh18fOKoRGgmtcg85Gx.jpg",
+        "title": "The Butterfly Effect",
+        "type": "movie"
+      },
+      {
+        "id": 936075,
+        "posterPath": "/dueFqKLvjftnELZaGYwY7xinfaI.jpg",
+        "title": "Michael",
+        "type": "movie"
+      },
+      {
+        "id": 19904,
+        "posterPath": "/bTolBUgHeU4Tcq8HjBxL92f9wLm.jpg",
+        "title": "The Stepfather",
+        "type": "movie"
+      },
+      {
+        "id": 244536,
+        "posterPath": "/7jfSzQumy9o28Scbfs3ENf32NRt.jpg",
+        "title": "Hellion",
+        "type": "movie"
+      },
+      {
+        "id": 1485,
+        "posterPath": "/suvNK1hd7LnVhsumteyflDGlrgL.jpg",
+        "title": "Get Carter",
+        "type": "movie"
+      },
+      {
+        "id": 430231,
+        "posterPath": "/uVHPBTLb6Sj1Eso9HzyBAOMRheM.jpg",
+        "title": "The Endless",
+        "type": "movie"
+      },
+      {
+        "id": 11774,
+        "posterPath": "/r7S57FpBsCljWc9fBUo2Iy5XGew.jpg",
+        "title": "Lemony Snicket's A Series of Unfortunate Events",
+        "type": "movie"
+      },
+      {
+        "id": 37950,
+        "posterPath": "/r4XSrs6N086EU8CNm339dHRPhZg.jpg",
+        "title": "Charlie St. Cloud",
+        "type": "movie"
+      },
+      {
+        "id": 364223,
+        "posterPath": "/vlw625tmRD1qFIy4JiOZzQKc98P.jpg",
+        "title": "Strange Weather",
+        "type": "movie"
+      },
+      {
+        "id": 575773,
+        "posterPath": "/8Mg4ew6drIax6ZmeY22dxM8ujBk.jpg",
+        "title": "Rocks",
+        "type": "movie"
+      },
+      {
+        "id": 490000,
+        "posterPath": "/pSMcNOpihv6U4JlNAaxfbl2qUj7.jpg",
+        "title": "We the Animals",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [],
   "id": 1770314,
@@ -74,8 +162,9 @@
   "languages": [],
   "originalTitle": "Hand Me Downs",
   "overview": "After losing a hand-me-down zippo lighter, Jackson spirals inward, retracing memories of his older brother he’s spent years suppressing.",
-  "popularity": 0.0287,
+  "popularity": 0.0685,
   "posterPath": "/lvE3vkBokDXgBBolVwAnI9IQmPo.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -101,7 +190,7 @@
   },
   "releaseDates": {},
   "runtime": 73,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,

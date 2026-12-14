@@ -60,6 +60,12 @@
       "id": 2993217,
       "name": "Kateryna Fain",
       "profilePath": "/1ZOtnWeQZpkm5ug0HLOla7qhbQ9.jpg"
+    },
+    {
+      "character": "",
+      "id": 1916750,
+      "name": "Andrii Isaienko",
+      "profilePath": "/gaF5cD2rYHk3rAsz3o3wUB2ODZp.jpg"
     }
   ],
   "companies": [
@@ -79,7 +85,94 @@
   "externalIds": {
     "instagramId": "family.xmas.movie"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Denis Tarasov"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 259956,
+        "posterPath": "/h2V85AL6bt5jQi7rLHKy9CSLlFd.jpg",
+        "title": "About Alex",
+        "type": "movie"
+      },
+      {
+        "id": 31459,
+        "posterPath": "/xmnZQwgNoTuzPr65QwLAEpFu9UP.jpg",
+        "title": "It Runs in the Family",
+        "type": "movie"
+      },
+      {
+        "id": 673159,
+        "posterPath": "/y5QXP7qdwtPRiZy6cQTjRoaTXuW.jpg",
+        "title": "Hooking Up",
+        "type": "movie"
+      },
+      {
+        "id": 497863,
+        "posterPath": "/l1RtxOgL3AKb6NY61nWlewmyqpP.jpg",
+        "title": "Happy New Year, Colin Burstead",
+        "type": "movie"
+      },
+      {
+        "id": 829774,
+        "posterPath": "/zXr6AziPii0NFpbTANNpLrOPxRP.jpg",
+        "title": "Somewhere in Queens",
+        "type": "movie"
+      },
+      {
+        "id": 419459,
+        "posterPath": "/p7RVsyi67S95RyNJjX99E1MaOsA.jpg",
+        "title": "Landline",
+        "type": "movie"
+      },
+      {
+        "id": 28059,
+        "posterPath": "/7PdRbG09K9JHYyOwwCSn3OdJb0N.jpg",
+        "title": "SubUrbia",
+        "type": "movie"
+      },
+      {
+        "id": 88057,
+        "posterPath": "/lRDn3rLSYPiLPurOOWYy3iCMFet.jpg",
+        "title": "A Beginner's Guide to Endings",
+        "type": "movie"
+      },
+      {
+        "id": 1114926,
+        "posterPath": "/iLkefl9aLo29ALVBbViRVyLo3WF.jpg",
+        "title": "The Good Half",
+        "type": "movie"
+      },
+      {
+        "id": 300686,
+        "posterPath": "/fmjyKrH64UPndnUEkTWOOHcT5xU.jpg",
+        "title": "Chloe and Theo",
+        "type": "movie"
+      },
+      {
+        "id": 41496,
+        "posterPath": "/gHV1B2wNGahuMCH7ST3osXGs2Cf.jpg",
+        "title": "A Dog Year",
+        "type": "movie"
+      },
+      {
+        "id": 1082938,
+        "posterPath": "/6lMOpD8XVLKaB5uCsJXt1Fo7XNh.jpg",
+        "title": "On Becoming a Guinea Fowl",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Anna Halytzka"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -101,8 +194,9 @@
   ],
   "originalTitle": "Родинне свято",
   "overview": "Taras Hrynchenko, a lonely elderly war veteran, decides to cut all contacts with his family for reasons unbeknownst to anyone but himself. His eight-year-old son Mirchyk accidentally comes across a pile of unopened letters that the family has been trying to send to Taras for years, yet, as they were never able to trace him, the letters never reached their intended destination. However, after a surprising mishap, the family ultimately ends up together at the Christmas table. However, things aren't as idyllic as it seems, with the many unresolved conflicts and grievances threatening to undermine an idyllic reunion.",
-  "popularity": 1.3933,
+  "popularity": 1.3963,
   "posterPath": "/56PXif3ZPvhngEEWEjp8DIJ7GTH.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -128,7 +222,7 @@
   },
   "releaseDates": {},
   "runtime": 120,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": null,

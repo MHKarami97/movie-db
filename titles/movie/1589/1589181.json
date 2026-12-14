@@ -29,7 +29,7 @@
       "character": "Self",
       "id": 1055595,
       "name": "Coco Jones",
-      "profilePath": "/nlCyqeI93ESNFroLw8iP5TVeEPi.jpg"
+      "profilePath": "/i4UFy5QeulgDOULizd3dqIqa2dr.jpg"
     },
     {
       "character": "Self",
@@ -60,6 +60,54 @@
       "id": 161945,
       "name": "Trisha Yearwood",
       "profilePath": "/tgjLymU4Z61cZJquF5MqS8fCNwf.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 41565,
+      "name": "Nate Torrence",
+      "profilePath": "/yT9o149xPygdY0NsF9sNgiQwuru.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 1895788,
+      "name": "Trinity Jo-Li Bliss",
+      "profilePath": "/a3WQPKhMHOZ5TjdnqStTfquzVB7.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 1140237,
+      "name": "Bailey Bass",
+      "profilePath": "/jgDeNfX6PEAoMdpXmThZxM7drvn.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 566331,
+      "name": "Oona Chaplin",
+      "profilePath": "/uYnBSVKcFgw48Wxts01Dh5Gxlar.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 1559716,
+      "name": "Hillary Scott",
+      "profilePath": "/vNBDCZbgrPmZicU29jstaKeJrNb.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 3988423,
+      "name": "Maia Kealoha",
+      "profilePath": "/jqsKbBF28V2Oq5tKPR5USkNufwC.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 1559718,
+      "name": "Dave Haywood",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 1559717,
+      "name": "Charles Kelley",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -77,14 +125,104 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2025-12-02",
   "externalIds": {
     "imdbId": "tt38867449"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "certification": "PG",
+    "creators": [],
+    "directors": [
+      "Sam Wrench"
+    ],
+    "homepage": "https://abc.com/movies-and-specials/6348fcfe-241b-408a-8755-85bd07af9e8b",
+    "networks": [],
+    "posters": [
+      "/uze5Z1wcGVKYBQTmD8F1Ahby42S.jpg",
+      "/mfeQMIsbWykJBUiQaqivEcHPzs1.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 668800,
+        "posterPath": "/sHVeVCNhlY2asvoGsSMP5HOLbCI.jpg",
+        "title": "David Byrne's American Utopia",
+        "type": "movie"
+      },
+      {
+        "id": 597965,
+        "posterPath": "/b2L91hIyRSpM59ArCCJk0U02XWv.jpg",
+        "title": "The Show Must Go On: The Queen + Adam Lambert Story",
+        "type": "movie"
+      },
+      {
+        "id": 923403,
+        "posterPath": "/4MPsj31FTnfXg1NO93lzr3PqNuE.jpg",
+        "title": "The Beatles: Get Back - The Rooftop Concert",
+        "type": "movie"
+      },
+      {
+        "id": 63513,
+        "posterPath": "/o4R7ZyMAatFpCJiT2ELSwfaaCoX.jpg",
+        "title": "Lady Gaga Presents: The Monster Ball Tour at Madison Square Garden",
+        "type": "movie"
+      },
+      {
+        "id": 79201,
+        "posterPath": "/vIIrzyd2RI5uXwVtvJm28gU34kK.jpg",
+        "title": "God Bless Ozzy Osbourne",
+        "type": "movie"
+      },
+      {
+        "id": 22984,
+        "posterPath": "/30KLQduKvVzuYbqHMrWBcDHKs7O.jpg",
+        "title": "The Who: The Kids Are Alright",
+        "type": "movie"
+      },
+      {
+        "id": 1171861,
+        "posterPath": "/9BWy7bgE4nTXf7hhooFNqVBJXgU.jpg",
+        "title": "The Last Repair Shop",
+        "type": "movie"
+      },
+      {
+        "id": 90125,
+        "posterPath": "/1UQM8zsQ4HhUr4dMgDDDMBrsq5d.jpg",
+        "title": "Marley",
+        "type": "movie"
+      },
+      {
+        "id": 1226841,
+        "posterPath": "/jDz4wFujk94tQP9Sx6EMKDULvkn.jpg",
+        "title": "The Greatest Night in Pop",
+        "type": "movie"
+      },
+      {
+        "id": 554152,
+        "posterPath": "/fx7A8TRYL8JJ9fg0eJLk80RZOkf.jpg",
+        "title": "Coldplay: A Head Full of Dreams",
+        "type": "movie"
+      },
+      {
+        "id": 193524,
+        "posterPath": "/g6RMrCPKwBJpPnqqzfKjGnVxzQM.jpg",
+        "title": "The Stone Roses: Made of Stone",
+        "type": "movie"
+      },
+      {
+        "id": 412924,
+        "posterPath": "/gMHLEKTB22J212To1gSnundcIhH.jpg",
+        "title": "Supersonic",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -106,8 +244,9 @@
   ],
   "originalTitle": "The Wonderful World of Disney: Holiday Spectacular",
   "overview": "Hosted by Derek Hough, \"The Wonderful World of Disney: Holiday Spectacular\" returns for its 10th year, featuring dazzling new musical performances from Walt Disney World Resort in Florida, Disneyland Resort in California and Aulani, a Disney Resort & Spa in Ko Olina, Hawaiʻi. Narrated by Ginnifer Goodwin (voice of Judy Hopps in \"Zootopia 2\"), who carries on the tradition of sharing how the Disney Parks sparkle to life for the holidays, \"The Wonderful World of Disney: Holiday Spectacular\" airs MONDAY, DEC. 1, at 8:00 p.m. EST/PST on ABC, and streams next day on Hulu and Disney+.",
-  "popularity": 1.0153,
+  "popularity": 1.0862,
   "posterPath": "/uze5Z1wcGVKYBQTmD8F1Ahby42S.jpg",
+  "primaryTrailer": null,
   "rating": 5.5,
   "regionGaps": {
     "AE": {
@@ -138,7 +277,7 @@
     }
   },
   "runtime": 83,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -148,11 +287,48 @@
   "videos": [
     {
       "key": "vfOZLmcCccQ",
+      "language": "en",
       "name": "Veteran Surprised with Walt Disney World Family Vacation",
       "official": true,
+      "publishedAt": "2025-12-03",
+      "size": 1080,
       "type": "Clip"
     }
   ],
   "voteCount": 6,
-  "watchProviders": {}
+  "watchProviders": {
+    "GB": {
+      "ads": [],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 337,
+          "logoPath": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "name": "Disney Plus"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1589181-the-wonderful-world-of-disney-holiday-spectacular/watch?locale=GB",
+      "rent": []
+    },
+    "US": {
+      "ads": [],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 337,
+          "logoPath": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "name": "Disney Plus"
+        },
+        {
+          "id": 257,
+          "logoPath": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name": "fuboTV"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1589181-the-wonderful-world-of-disney-holiday-spectacular/watch?locale=US",
+      "rent": []
+    }
+  }
 }

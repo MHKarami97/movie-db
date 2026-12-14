@@ -78,7 +78,100 @@
     "imdbId": "tt41328385",
     "wikidataId": "Q139853495"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/rBeUElAB1KpA7x79oPs94mZWMGB.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Louis-Julien Petit"
+    ],
+    "networks": [],
+    "posters": [
+      "/pJs6gkLtToDtbSiCaq4TGucDnAl.jpg",
+      "/uKD1mk0OCqRYItrJUSN4eG3zqli.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 633954,
+        "posterPath": "/cBhkSwZpb3QpUwFuFdWAXTqWAtS.jpg",
+        "title": "The Guide to the Perfect Family",
+        "type": "movie"
+      },
+      {
+        "id": 433503,
+        "posterPath": "/5D9mvVo7nJ7YYZXoNKQiABYAR55.jpg",
+        "title": "The House of Tomorrow",
+        "type": "movie"
+      },
+      {
+        "id": 336199,
+        "posterPath": "/dZAC0ziklqOoL9MC0dfuy4JxbMU.jpg",
+        "title": "Macadam Stories",
+        "type": "movie"
+      },
+      {
+        "id": 712152,
+        "posterPath": "/nMhPX99PvJ1WaIo8CRgEyJYHJtR.jpg",
+        "title": "The Big Hit",
+        "type": "movie"
+      },
+      {
+        "id": 41930,
+        "posterPath": "/7TQmoUsKYY7UP9rDfZiXyY4Fm6X.jpg",
+        "title": "Uranus",
+        "type": "movie"
+      },
+      {
+        "id": 995408,
+        "posterPath": "/pR0PaKMr1Lrp6hAdBXxDdNFrDwf.jpg",
+        "title": "Take a Chance on Me",
+        "type": "movie"
+      },
+      {
+        "id": 1421963,
+        "posterPath": "/cG7vVbQjHmSubgLWbKdHlvQhr2V.jpg",
+        "title": "Whatever It Takes",
+        "type": "movie"
+      },
+      {
+        "id": 960042,
+        "posterPath": "/iillo9GZNKb8YwvLoDo7o4NLe98.jpg",
+        "title": "And the Party Goes On",
+        "type": "movie"
+      },
+      {
+        "id": 49685,
+        "posterPath": "/sh0VEL1VyTsSMJpw8yFBbugQ9BF.jpg",
+        "title": "I’m Going Home",
+        "type": "movie"
+      },
+      {
+        "id": 80587,
+        "posterPath": "/cKHyy1skNuNF1vRkG1g3i8l5u6N.jpg",
+        "title": "All Fired Up",
+        "type": "movie"
+      },
+      {
+        "id": 172631,
+        "posterPath": "/RiUNV96HPP14OfB7ILEOe2Vj26.jpg",
+        "title": "Family Weekend",
+        "type": "movie"
+      },
+      {
+        "id": 28059,
+        "posterPath": "/7PdRbG09K9JHYyOwwCSn3OdJb0N.jpg",
+        "title": "SubUrbia",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Louis-Julien Petit",
+      "Delphine Gleize"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -98,9 +191,29 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Anthony Bajon",
+      "Aliocha Schneider",
+      "Yvan Attal"
+    ],
+    "country": "France",
+    "director": "Louis-Julien Petit",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt41328385",
+    "language": "French",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjgxZDJiMjMtZGVhNS00NzBlLTk2YmYtYTM4ZTAxNGJlMjdmXkEyXkFqcGc@._V1_QL75_UX280_CR0,24,280,280_.jpg",
+    "released": "06 Jan 2027",
+    "writers": [],
+    "year": "2027"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "En haut de la pile",
   "overview": "Arthur and Maxime are a couple who dream of becoming parents. Facing societal judgment and legal barriers, they contemplate breaking the law to build their family. Their loved ones quickly step in to help—each bringing their own distinct convictions and ideas, though not all of them turn out to be helpful.",
-  "popularity": 1.6867,
+  "popularity": 2.7521,
   "posterPath": "/mKGleSRpjnFhnzU2vSvZwxJEuPc.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -128,7 +241,7 @@
   },
   "releaseDates": {},
   "runtime": 102,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

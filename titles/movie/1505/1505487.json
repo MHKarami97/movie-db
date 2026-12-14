@@ -5,7 +5,7 @@
       "character": "Alexandre",
       "id": 48514,
       "name": "Éric Judor",
-      "profilePath": "/iWVPgew1yPFawRTRBz7DcYI3aKt.jpg"
+      "profilePath": "/aXUAzVo2iFE5GaOArZ7LqtU8rqa.jpg"
     },
     {
       "character": "",
@@ -23,7 +23,7 @@
       "character": "",
       "id": 146085,
       "name": "Marc Labrèche",
-      "profilePath": "/jbezY0OSxzwnFVV1zl16KfIyDtg.jpg"
+      "profilePath": "/tRT4mQcK58Wyl9ptpJxq8BSDHG5.jpg"
     },
     {
       "character": "",
@@ -41,7 +41,7 @@
       "character": "Le Gamemaster",
       "id": 3292759,
       "name": "Maxime Biaggi",
-      "profilePath": "/1aI9adp5sbHnrsoPSYqQyfFMiaI.jpg"
+      "profilePath": "/rs9iX7bBgtjtnqSSc6UyGANxTtX.jpg"
     },
     {
       "character": "",
@@ -60,6 +60,18 @@
       "id": 1484768,
       "name": "Eddy Leduc",
       "profilePath": "/7g0niUS2COghM8GoXhIpAFs4ZOD.jpg"
+    },
+    {
+      "character": "L'arbre",
+      "id": 67714,
+      "name": "Ramzy Bedia",
+      "profilePath": "/fzGqj63WW6NFAK43oVjtYzVy75y.jpg"
+    },
+    {
+      "character": "",
+      "id": 3272126,
+      "name": "Jenny Letellier",
+      "profilePath": "/fh6MtVSFQyXwDiiymhGxdauYxPs.jpg"
     }
   ],
   "companies": [
@@ -109,7 +121,102 @@
     "imdbId": "tt44842464",
     "wikidataId": "Q139845131"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/wSg1Rxe4MF6LlVWmlsz8babRSs7.jpg",
+      "/tN1dn7iVcUGA7fvHlg1cZRwQlQX.jpg",
+      "/lMs5UimIbOF3DxRPUtj2dDl53Ei.jpg",
+      "/4Dgn9vKdQ6qWhjXySGqmxpgMwZv.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Éric Judor"
+    ],
+    "networks": [],
+    "posters": [
+      "/9NCGHIy6H5WJ3wvuZTp6vmBJOMp.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 18628,
+        "posterPath": "/rQkeFyDIm9f8Oj6MsmlIxShOfu2.jpg",
+        "title": "Very Happy Alexander",
+        "type": "movie"
+      },
+      {
+        "id": 1613021,
+        "posterPath": "/6SXZREznWh5vAQCcndzRuu2Q3Se.jpg",
+        "title": "Camembert",
+        "type": "movie"
+      },
+      {
+        "id": 1158616,
+        "posterPath": "/bQDjUA3Yol0Rwux2BCAyt4YYfyg.jpg",
+        "title": "Guess Who's Calling!",
+        "type": "movie"
+      },
+      {
+        "id": 1496491,
+        "posterPath": "/1RYOtCOlAV2Xeztv7nUnbFSYGpr.jpg",
+        "title": "Comédie-Française",
+        "type": "movie"
+      },
+      {
+        "id": 1000094,
+        "posterPath": "/mGrK0abxaghXBIyLosmBscD9Wb7.jpg",
+        "title": "Le Clan",
+        "type": "movie"
+      },
+      {
+        "id": 190880,
+        "posterPath": "/7FunclNlH3HjMXrSWMFUHWGy4Pp.jpg",
+        "title": "Me, Myself and Mum",
+        "type": "movie"
+      },
+      {
+        "id": 64567,
+        "posterPath": "/tD8zVuSpIfUSjmEZ0UXBeOU9Va8.jpg",
+        "title": "Dead Tired",
+        "type": "movie"
+      },
+      {
+        "id": 399896,
+        "posterPath": "/24X7BJzbgjYWKZBIsajJuR5ec5G.jpg",
+        "title": "Class Rank",
+        "type": "movie"
+      },
+      {
+        "id": 1440304,
+        "posterPath": "/wRPxSccJw6wckkBUOzM5CHd871w.jpg",
+        "title": "Tough Luck",
+        "type": "movie"
+      },
+      {
+        "id": 1266791,
+        "posterPath": "/sYOPEWwPz31cXNVPy4Q4SvdU8Kc.jpg",
+        "title": "Alter Ego",
+        "type": "movie"
+      },
+      {
+        "id": 1192195,
+        "posterPath": "/4oe6zYFrbVuKT5VFkuKD4WdMQ6G.jpg",
+        "title": "Riviera Revenge",
+        "type": "movie"
+      },
+      {
+        "id": 112198,
+        "posterPath": "/5xKkDkv506CiSp99SxmHLsnaoFs.jpg",
+        "title": "What's in a Name",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Antonin Fourlon",
+      "Cédric Prévost"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -127,9 +234,10 @@
   ],
   "originalTitle": "Le Roi du Game",
   "overview": "In conflict with his daughter Isaure, Alexandre discovers that she has been selected for the oral exam of a prestigious business school—her greatest dream. However, Isaure is nowhere to be found, lost in a weekend of medieval fantasy role-playing. To find her, Alexandre enters the game, taking on the role of a devious Game Master. But as the adventure unfolds, he realizes that he himself has been lost for years. Under the guise of \"Renard Chafouin,\" he gets a chance to reconnect with his values—and to avoid losing his daughter forever.",
-  "popularity": 1.0475,
+  "popularity": 1.0082,
   "posterPath": "/ccSbyrJUvw6JEOL3Cn9nZva4u5P.jpg",
-  "rating": 6,
+  "primaryTrailer": null,
+  "rating": 5.9,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -158,7 +266,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -166,6 +274,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 7,
+  "voteCount": 11,
   "watchProviders": {}
 }

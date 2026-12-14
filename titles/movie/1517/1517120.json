@@ -79,7 +79,105 @@
     "imdbId": "tt37660506",
     "wikidataId": "Q136529119"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/uCF49R2N4itt3w9ylCUzPLft4x7.jpg",
+      "/sYhzwgrwqLMflEqu2bMh7Xwc3Nm.jpg",
+      "/lAr2t0shcOO6ActXSz1XsLJqpPI.jpg"
+    ],
+    "budget": 653000,
+    "creators": [],
+    "directors": [
+      "Akio Fujimoto"
+    ],
+    "networks": [],
+    "posters": [
+      "/sykR3tfyn33YiwKbmxDoJi9vnlW.jpg",
+      "/luaeRvDoJqao1kKfHlU41HDW8eT.jpg",
+      "/bA29e2Rbt0xaIYpyoaN7Q248cma.jpg",
+      "/75YmwQxIc1imbClfgpuSrOrFHam.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 544415,
+        "posterPath": "/416Pzzz2xzkSEOdiGMz1EOrKcBm.jpg",
+        "title": "Tigertail",
+        "type": "movie"
+      },
+      {
+        "id": 333367,
+        "posterPath": "/eCMOtpzERbm065R03t8XbD5oogn.jpg",
+        "title": "Sky",
+        "type": "movie"
+      },
+      {
+        "id": 15397,
+        "posterPath": "/cPoiPR15ylyBCNIr9zmUAzEb1Jm.jpg",
+        "title": "I Am David",
+        "type": "movie"
+      },
+      {
+        "id": 542422,
+        "posterPath": "/xOGOYLANn5svSrbRgvkikNRdqK5.jpg",
+        "title": "Rosie",
+        "type": "movie"
+      },
+      {
+        "id": 31165,
+        "posterPath": "/2umd8KCnjamgEk9RpSUDQ9TltbW.jpg",
+        "title": "Inside I'm Dancing",
+        "type": "movie"
+      },
+      {
+        "id": 29989,
+        "posterPath": "/lRKQ0CXJF1cIO1kc2XqdWptbaAX.jpg",
+        "title": "Skin",
+        "type": "movie"
+      },
+      {
+        "id": 92620,
+        "posterPath": "/3ELrXrBXvMiURWVkYKaZBnxgMTF.jpg",
+        "title": "The Color of Friendship",
+        "type": "movie"
+      },
+      {
+        "id": 13074,
+        "posterPath": "/rJKTZf2QIhUwvqsfkher1JlLCdZ.jpg",
+        "title": "Resurrecting the Champ",
+        "type": "movie"
+      },
+      {
+        "id": 785522,
+        "posterPath": "/e8yxFPOvNmhlfUXBqiNvvpMI4t5.jpg",
+        "title": "Skater Girl",
+        "type": "movie"
+      },
+      {
+        "id": 591629,
+        "posterPath": "/uGLbtsn1yzRMe8rTVN8jGo4naYf.jpg",
+        "title": "Lady Driver",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 467433,
+        "posterPath": "/4DwBNsU23aI3A83Mtpj2QDmmXAH.jpg",
+        "title": "A Question of Faith",
+        "type": "movie"
+      }
+    ],
+    "revenue": 3500000,
+    "reviews": [],
+    "writers": [
+      "Akio Fujimoto"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -113,8 +211,17 @@
   ],
   "originalTitle": "Harà Watan",
   "overview": "In the hope of reuniting with their scattered family, four-year-old Shafi and his nine-year-old sister Somira leave a Rohingya refugee camp in Bangladesh on a perilous journey to reach Malaysia.",
-  "popularity": 1.3631,
+  "popularity": 0.7283,
   "posterPath": "/sykR3tfyn33YiwKbmxDoJi9vnlW.jpg",
+  "primaryTrailer": {
+    "key": "ZNyi9LzJkb4",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": false,
+    "publishedAt": "2025-08-28",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7,
   "regionGaps": {
     "AE": {
@@ -144,7 +251,7 @@
     }
   },
   "runtime": 99,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -154,8 +261,11 @@
   "videos": [
     {
       "key": "ZNyi9LzJkb4",
+      "language": "en",
       "name": "Official Trailer",
       "official": false,
+      "publishedAt": "2025-08-28",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

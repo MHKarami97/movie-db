@@ -85,7 +85,108 @@
     "imdbId": "tt39400541",
     "wikidataId": "Q141545678"
   },
-  "fetchedAt": 1793906464749,
+  "extra": {
+    "backdrops": [
+      "/6vGH7JZFLzFawpwCcnNweF8j3KD.jpg",
+      "/41ct7afOXTA8eLM1gnS9bW8Cyf3.jpg",
+      "/A4QFqXGybsGYK60SYSAYZJg8NFD.jpg",
+      "/yfoenuSXIqSUbh0bt0DPpCDOY4T.jpg",
+      "/wazW4ADiukObavhXHTCy7HYKzPT.jpg",
+      "/fwX7et95hJUxog4kiHevTqDfyYM.jpg",
+      "/mURpGoMTQwTpTexFn4X1sdqJFXT.jpg",
+      "/ceVUqTyzKTi63JGVmanvaOPeFwv.jpg"
+    ],
+    "certification": "PG-13",
+    "creators": [],
+    "directors": [
+      "Hiroki Kazama"
+    ],
+    "homepage": "https://www.netflix.com/title/81505776",
+    "networks": [],
+    "posters": [
+      "/fez7kLyGzpowduJapTFZZ1feCS0.jpg",
+      "/2ZiZMQQ8sn2WNlxpmR9CDy03Dv.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 4475,
+        "posterPath": "/eHN6AaAcks2c8HTVaQzJKSJLp7h.jpg",
+        "title": "The Private Lives of Pippa Lee",
+        "type": "movie"
+      },
+      {
+        "id": 1291559,
+        "posterPath": "/173FD4a0rpSF30z4CoWx6qdx8Ry.jpg",
+        "title": "Drawing Closer",
+        "type": "movie"
+      },
+      {
+        "id": 975043,
+        "posterPath": "/gspoAZ5p7G7D83OU9UFOmKICejw.jpg",
+        "title": "Which Brings Me to You",
+        "type": "movie"
+      },
+      {
+        "id": 13668,
+        "posterPath": "/mcGvcb65JdftAHxyhxd2dxCPNOa.jpg",
+        "title": "Catch and Release",
+        "type": "movie"
+      },
+      {
+        "id": 450489,
+        "posterPath": "/hkflwtWCJffdDSwg63fdDFbwOvS.jpg",
+        "title": "Irreplaceable You",
+        "type": "movie"
+      },
+      {
+        "id": 9062,
+        "posterPath": "/yCjADq9fwbdPnxMo0DKNeRGZ4YC.jpg",
+        "title": "Love Story",
+        "type": "movie"
+      },
+      {
+        "id": 746419,
+        "posterPath": "/chKMG9tzFqSkj24ejXTio156Qo0.jpg",
+        "title": "Father of the Bride",
+        "type": "movie"
+      },
+      {
+        "id": 10739,
+        "posterPath": "/bvyoWDh60R31ZE5L8TjZ8Qpv5xM.jpg",
+        "title": "Anything Else",
+        "type": "movie"
+      },
+      {
+        "id": 527641,
+        "posterPath": "/kreTuJBkUjVWePRfhHZuYfhNE1T.jpg",
+        "title": "Five Feet Apart",
+        "type": "movie"
+      },
+      {
+        "id": 745391,
+        "posterPath": "/8iQuQcGHnxlv19rb8yz9Rk8HKnk.jpg",
+        "title": "Love in Taipei",
+        "type": "movie"
+      },
+      {
+        "id": 51828,
+        "posterPath": "/n9jMwSg4IavdD8wqdYnyW5w3Mvp.jpg",
+        "title": "One Day",
+        "type": "movie"
+      },
+      {
+        "id": 9079,
+        "posterPath": "/nLVV8TETjCxWQmIip6t3HO1znVJ.jpg",
+        "title": "Dying Young",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Yoshikazu Okada"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -95,18 +196,31 @@
     {
       "id": 18,
       "name": "Drama"
+    },
+    {
+      "id": 35,
+      "name": "Comedy"
     }
   ],
   "id": 1654940,
-  "keywords": [],
+  "keywords": [
+    "based on novel or book",
+    "self-discovery",
+    "terminal illness",
+    "romance",
+    "cancer",
+    "human relationship",
+    "host",
+    "comedy",
+    "middle age",
+    "limited time",
+    "remaining years",
+    "transactional relationship"
+  ],
   "languages": [
     {
       "code": "ja",
       "name": "Japanese"
-    },
-    {
-      "code": "pt",
-      "name": "Portuguese"
     }
   ],
   "omdb": {
@@ -135,9 +249,18 @@
   "omdbCheckedAt": 1797133486846,
   "originalTitle": "余命一年、男をかう",
   "overview": "Given a year to live, frugal 40-year-old Yui finally lets herself spend: \"buying\" nightclub host Sena. What begins as a contract takes an unexpected turn.",
-  "popularity": 4.9738,
+  "popularity": 4.0867,
   "posterPath": "/fez7kLyGzpowduJapTFZZ1feCS0.jpg",
-  "rating": 6.5,
+  "primaryTrailer": {
+    "key": "WH-RRKQGdJ8",
+    "language": "en",
+    "name": "Official Trailer [Subtitled]",
+    "official": true,
+    "publishedAt": "2026-09-15",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 7,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -165,8 +288,8 @@
       "digital": "2026-11-05"
     }
   },
-  "runtime": null,
-  "schemaVersion": 2,
+  "runtime": 109,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -176,11 +299,67 @@
   "videos": [
     {
       "key": "WH-RRKQGdJ8",
-      "name": "One Year to Live, Buy a Man | Official Trailer | Netflix",
+      "language": "en",
+      "name": "Official Trailer [Subtitled]",
       "official": true,
+      "publishedAt": "2026-09-15",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 2,
-  "watchProviders": {}
+  "voteCount": 36,
+  "watchProviders": {
+    "AE": {
+      "ads": [],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 8,
+          "logoPath": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1654940-yu-ming-yi-nian-nan-okau/watch?locale=AE",
+      "rent": []
+    },
+    "GB": {
+      "ads": [],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 8,
+          "logoPath": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        },
+        {
+          "id": 1796,
+          "logoPath": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+          "name": "Netflix Standard with Ads"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1654940-yu-ming-yi-nian-nan-okau/watch?locale=GB",
+      "rent": []
+    },
+    "US": {
+      "ads": [],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 8,
+          "logoPath": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        },
+        {
+          "id": 1796,
+          "logoPath": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+          "name": "Netflix Standard with Ads"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1654940-yu-ming-yi-nian-nan-okau/watch?locale=US",
+      "rent": []
+    }
+  }
 }

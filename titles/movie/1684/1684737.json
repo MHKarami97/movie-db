@@ -60,15 +60,120 @@
       "id": 4980976,
       "name": "Blake Powell",
       "profilePath": "/nMBZ3OkMY9ASo7DDp7S7EO1nC4m.jpg"
+    },
+    {
+      "character": "Captain Andrew Houts",
+      "id": 2812699,
+      "name": "Krymis J Fernando",
+      "profilePath": null
     }
   ],
-  "companies": [],
+  "companies": [
+    {
+      "id": 1311,
+      "logoPath": "/ic2bTizdzRLDVzAvN7MXdUg3WQV.png",
+      "name": "The Asylum"
+    }
+  ],
   "countries": [],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt39830449"
   },
-  "fetchedAt": 1796307586570,
+  "extra": {
+    "backdrops": [
+      "/ilLk12H1pYmjee4jQtjRixcloQO.jpg",
+      "/bZst41HEENH5VrAHBZt6p5wTS9j.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Marcel Walz"
+    ],
+    "homepage": "https://theasylum.cc/index.php/titles/detail?id=272",
+    "networks": [],
+    "posters": [
+      "/7m7gQtWzHzazJSXoU5HuBCsxv8U.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 480823,
+        "posterPath": "/vaZgso4P0wW9IsXTzpOtfU0UxbD.jpg",
+        "title": "Dirt",
+        "type": "movie"
+      },
+      {
+        "id": 1499984,
+        "posterPath": "/qLN16AeIjS5P5Kk5B6pBi1Mh1mi.jpg",
+        "title": "Gladiator Underground",
+        "type": "movie"
+      },
+      {
+        "id": 522016,
+        "posterPath": "/xef9Ht77B2igqZv754HNdW8qZCk.jpg",
+        "title": "The 355",
+        "type": "movie"
+      },
+      {
+        "id": 1016414,
+        "posterPath": "/tdp4Ahg8BgpLqPFIi7LLMwqiDt.jpg",
+        "title": "Street Fighter: Assassin's Fist The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 13534,
+        "posterPath": "/31pWUvnGn8ldxj4O95UuH1SOtLm.jpg",
+        "title": "How to Rob a Bank",
+        "type": "movie"
+      },
+      {
+        "id": 27590,
+        "posterPath": "/8qHvL1w0NYemVeppB1UKlAd1pS0.jpg",
+        "title": "Gotcha!",
+        "type": "movie"
+      },
+      {
+        "id": 487186,
+        "posterPath": "/liLQ8EFzHN06eFZ9KQMDK6cmGaK.jpg",
+        "title": "Halo: Nightfall",
+        "type": "movie"
+      },
+      {
+        "id": 547090,
+        "posterPath": "/f33covTdn10G4IE7fJ0RbDU9l7K.jpg",
+        "title": "Cave Rescue",
+        "type": "movie"
+      },
+      {
+        "id": 39373,
+        "posterPath": "/wSrOPgDqdLuqL5cmQ0AgJ1FtUpg.jpg",
+        "title": "Jack Hunter and the Star of Heaven",
+        "type": "movie"
+      },
+      {
+        "id": 31665,
+        "posterPath": "/nfxPWtxocxrHutDpAdJhaHVEUek.jpg",
+        "title": "Barbarosa",
+        "type": "movie"
+      },
+      {
+        "id": 13064,
+        "posterPath": "/4TPCzvOoQmmParPjgHCiqqiVYIJ.jpg",
+        "title": "Airborne",
+        "type": "movie"
+      },
+      {
+        "id": 127475,
+        "posterPath": "/pkTz0NgUxn4bbNLBXPpjHlVbCgP.jpg",
+        "title": "The Revengers",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jeffery Anderson"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -84,10 +189,47 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Danielle Titus",
+      "Krymis J Fernando",
+      "Bejo Dohmen"
+    ],
+    "country": "United States",
+    "director": "Marcel Walz",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "imdbId": "tt39830449",
+    "imdbRating": 2.5,
+    "imdbVotes": 251,
+    "language": "English",
+    "plot": "A new moon caught in Earth's gravitational pull results in an Ice Age. Scientists and the military must destroy the second moon before it's too late.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODU0YWQ1YTQtOTdiMy00MDVlLTgyYzItODI2MzQ0MGRhYmM2XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "released": "28 Apr 2026",
+    "runtimeMinutes": 85,
+    "writers": [
+      "Jeffery Anderson"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Ice-Pocalypse",
   "overview": "A new moon caught in Earth's gravitational pull results in an Ice Age. Scientists and the military must destroy the second moon before it's too late.",
-  "popularity": 1.7261,
+  "popularity": 2.426,
   "posterPath": "/7m7gQtWzHzazJSXoU5HuBCsxv8U.jpg",
+  "primaryTrailer": {
+    "key": "YMoeFP1vIgs",
+    "language": "en",
+    "name": "Trailer",
+    "official": true,
+    "publishedAt": "2026-04-28",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 2.6,
   "regionGaps": {
     "AE": {
@@ -117,7 +259,7 @@
     }
   },
   "runtime": 85,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-04-28",
@@ -127,8 +269,11 @@
   "videos": [
     {
       "key": "YMoeFP1vIgs",
+      "language": "en",
       "name": "Trailer",
       "official": true,
+      "publishedAt": "2026-04-28",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

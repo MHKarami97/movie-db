@@ -60,6 +60,36 @@
       "id": 932964,
       "name": "Sandra Possani",
       "profilePath": "/5Ii0jR8EZVfLOAds7fl9NCxAk01.jpg"
+    },
+    {
+      "character": "Valdemar",
+      "id": 2594548,
+      "name": "Adriano Basegio",
+      "profilePath": "/riYDzD8wQBF8neCRjy2NvL3D7MK.jpg"
+    },
+    {
+      "character": "Melissa",
+      "id": 2340444,
+      "name": "Laila Garroni",
+      "profilePath": "/wjMJd985cnFq7lsbuo5VQeDA8yg.jpg"
+    },
+    {
+      "character": "Tâmara",
+      "id": 4405302,
+      "name": "Cecilia Guedes",
+      "profilePath": "/hEycXo7oexWgrwkZk2WVqjEP6aj.jpg"
+    },
+    {
+      "character": "Luana",
+      "id": 5947445,
+      "name": "Rafa Velho",
+      "profilePath": null
+    },
+    {
+      "character": "Encanador",
+      "id": 2094025,
+      "name": "João Pedro Fraim Monteiro",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -89,7 +119,97 @@
   "externalIds": {
     "imdbId": "tt39376546"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/nBB9VTKaj2fA9gjsvipjVhI9dnN.jpg",
+      "/xGQDI5bysg5pfB9ITn94mxS5myh.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Bruno Carboni"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 159389,
+        "posterPath": "/3FF9YFuVvh5t393NxfME47wxqrZ.jpg",
+        "title": "TalhotBlond",
+        "type": "movie"
+      },
+      {
+        "id": 67809,
+        "posterPath": "/jIVHUZYRGW7HHirQUTen4anfYZN.jpg",
+        "title": "Normal",
+        "type": "movie"
+      },
+      {
+        "id": 463158,
+        "posterPath": "/sb7Pr5mS4l37gWOWcwVaFNclhZh.jpg",
+        "title": "My Dinner with Hervé",
+        "type": "movie"
+      },
+      {
+        "id": 1212271,
+        "posterPath": "/9XTM42IJST6lwPxtK2iUwNaFvCT.jpg",
+        "title": "Eleanor the Great",
+        "type": "movie"
+      },
+      {
+        "id": 187541,
+        "posterPath": "/kVcDZluWy2vBxi1rTfZ3OOxmXLg.jpg",
+        "title": "Call Me Crazy: A Five Film",
+        "type": "movie"
+      },
+      {
+        "id": 88875,
+        "posterPath": "/hFGpoV5hDewXyBvjd44ajO58Sxw.jpg",
+        "title": "The Effect of Gamma Rays on Man-in-the-Moon Marigolds",
+        "type": "movie"
+      },
+      {
+        "id": 544415,
+        "posterPath": "/416Pzzz2xzkSEOdiGMz1EOrKcBm.jpg",
+        "title": "Tigertail",
+        "type": "movie"
+      },
+      {
+        "id": 139200,
+        "posterPath": "/jVvcYUzZUQWcW2Z08EVOjxhCfhk.jpg",
+        "title": "Hello Sister, Goodbye Life",
+        "type": "movie"
+      },
+      {
+        "id": 91551,
+        "posterPath": "/AmOfWnvFeH2Gn3qeQI8yBjKNqi6.jpg",
+        "title": "Death of a Superhero",
+        "type": "movie"
+      },
+      {
+        "id": 274007,
+        "posterPath": "/jPM4wc3KLVYYi9uOG0EowwwaWZ6.jpg",
+        "title": "The Color of Rain",
+        "type": "movie"
+      },
+      {
+        "id": 513427,
+        "posterPath": "/dHd0YS1PGxjfZCVbYi9Hetg7zZd.jpg",
+        "title": "King Lear",
+        "type": "movie"
+      },
+      {
+        "id": 80219,
+        "posterPath": "/oI6BivZQsKj5uZLsudJOke8rc1S.jpg",
+        "title": "Homeless to Harvard: The Liz Murray Story",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Okna Produções"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -102,7 +222,12 @@
     }
   ],
   "id": 1615284,
-  "keywords": [],
+  "keywords": [
+    "reflective",
+    "adoring",
+    "cliché",
+    "melodramatic"
+  ],
   "languages": [
     {
       "code": "pt",
@@ -111,8 +236,9 @@
   ],
   "originalTitle": "Caju, Meu Amigo",
   "overview": "United by their love for the same dog, two women scarred by the 2024 flood transform a silent dispute into a journey of encounter, loss, and reconstruction.",
-  "popularity": 0.4644,
+  "popularity": 0.3137,
   "posterPath": "/euYHIYx8d6sNI2FMePFXYzp0sA7.jpg",
+  "primaryTrailer": null,
   "rating": 6.8,
   "regionGaps": {
     "AE": {
@@ -138,7 +264,7 @@
   },
   "releaseDates": {},
   "runtime": 54,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

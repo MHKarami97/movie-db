@@ -60,6 +60,36 @@
       "id": 4107238,
       "name": "Akshara Singh",
       "profilePath": "/rVZCHyzMs6oxjbd9GWd381Wyvxb.jpg"
+    },
+    {
+      "character": "Paande",
+      "id": 2335893,
+      "name": "Paritosh Sand",
+      "profilePath": "/6hzwHFF5Msb7jhzEOWT8ICm5X9m.jpg"
+    },
+    {
+      "character": "Madam",
+      "id": 4835689,
+      "name": "Neha Sargam",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 4066375,
+      "name": "Ravi Mahashabde",
+      "profilePath": null
+    },
+    {
+      "character": "Gajra",
+      "id": 4900866,
+      "name": "Aadhya Barot",
+      "profilePath": null
+    },
+    {
+      "character": "Nana",
+      "id": 1904881,
+      "name": "Lalit Parimoo",
+      "profilePath": "/2J84ZbWkdullgItZndctUvYBWSe.jpg"
     }
   ],
   "companies": [
@@ -85,7 +115,103 @@
     "imdbId": "tt38840418",
     "wikidataId": "Q140471519"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/oXPQa5s46wjo5kDRt2rQ5Pjev68.jpg",
+      "/wdMiebq2kgHDNahtsNKtgBwr7U3.jpg",
+      "/1C61ul7VzTOgotXVrR40cAnBS6J.jpg",
+      "/6Nped2f3xhwqDzwIAVeqceh83fR.jpg",
+      "/cEhbGekQ5YvhkcCTDf0RQdWiRll.jpg",
+      "/qGtkU1vZxOhRTSbvsAaisK6UE6k.jpg",
+      "/o1vqFfbX8Huq190TNjoAnBkfukV.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Laxman Utekar"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 14882,
+        "posterPath": "/gHu64aEbNpkKM8Hh2NFDu45y3B6.jpg",
+        "title": "Hounddog",
+        "type": "movie"
+      },
+      {
+        "id": 413452,
+        "posterPath": "/7PcdXBLsTaZKSO2aUONgPlZVriK.jpg",
+        "title": "Cardboard Boxer",
+        "type": "movie"
+      },
+      {
+        "id": 121791,
+        "posterPath": "/gNJzPOnQ2RBr51PdULm89b4BlLx.jpg",
+        "title": "The Attack",
+        "type": "movie"
+      },
+      {
+        "id": 430446,
+        "posterPath": "/oucoXiLsc07YryywgjddmU3YoDV.jpg",
+        "title": "Come Sunday",
+        "type": "movie"
+      },
+      {
+        "id": 364223,
+        "posterPath": "/vlw625tmRD1qFIy4JiOZzQKc98P.jpg",
+        "title": "Strange Weather",
+        "type": "movie"
+      },
+      {
+        "id": 35030,
+        "posterPath": "/vgqmNCe9PKibdGpdWuhA6Ozuso.jpg",
+        "title": "The Young One",
+        "type": "movie"
+      },
+      {
+        "id": 54982,
+        "posterPath": "/4y5HWByhvOrxzPZpxvwahpeAGZA.jpg",
+        "title": "Introducing Dorothy Dandridge",
+        "type": "movie"
+      },
+      {
+        "id": 41240,
+        "posterPath": "/jYFwFOkHwWxaStR21UIgdb96Gzh.jpg",
+        "title": "Bastard Out of Carolina",
+        "type": "movie"
+      },
+      {
+        "id": 1292415,
+        "posterPath": "/7NrvUI3vnW8H3rD7ExKcTL7KRcQ.jpg",
+        "title": "Beast",
+        "type": "movie"
+      },
+      {
+        "id": 24186,
+        "posterPath": "/i7w5Q2HP3dI6UbN59l3ZL55weir.jpg",
+        "title": "The Safety of Objects",
+        "type": "movie"
+      },
+      {
+        "id": 1636891,
+        "posterPath": "/kQbmqipH7YvmILnB0PF8faOEcUp.jpg",
+        "title": "Mexicali",
+        "type": "movie"
+      },
+      {
+        "id": 32075,
+        "posterPath": "/6Wx9oZ7WUoootNLv70EDq6nyDqW.jpg",
+        "title": "A Dry White Season",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Kshitij Patwardhan",
+      "Laxman Utekar"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -121,7 +247,7 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "ईथा",
   "overview": "Vithabai Narayangaonkar, a renowned Marathi Tamasha and Lavani performer rises from humble beginnings to become one of Maharashtra's most celebrated folk theatre artists.",
-  "popularity": 13.4791,
+  "popularity": 10.7521,
   "posterPath": "/fWyiD2s9bxwbpEv18FRDNNwStp4.jpg",
   "primaryTrailer": null,
   "rating": 6,
@@ -159,7 +285,7 @@
     }
   },
   "runtime": 172,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-12-04",

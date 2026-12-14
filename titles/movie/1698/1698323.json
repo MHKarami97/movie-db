@@ -55,7 +55,98 @@
     "imdbId": "tt43509005",
     "wikidataId": "Q140620781"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/w5QpioRqnTSux93VmAcZFeVNqsd.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Eva Müller",
+      "Isabel Schneider"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 869250,
+        "posterPath": "/kKG9gieki5wgEcVXLfnX1lbOcrO.jpg",
+        "title": "Being James Bond",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 352197,
+        "posterPath": "/qAeaTynkC8WPgna0UTTnb0WGswq.jpg",
+        "title": "Heart of a Dog",
+        "type": "movie"
+      },
+      {
+        "id": 1753205,
+        "posterPath": "/n1j1JrEFcIn4RUh8RmA8Ihj1NXN.jpg",
+        "title": "Rammstein: Live in Mexico City",
+        "type": "movie"
+      },
+      {
+        "id": 1171816,
+        "posterPath": "/skfO62LOEg805x9fMYeEDQRorXP.jpg",
+        "title": "American Symphony",
+        "type": "movie"
+      },
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 209416,
+        "posterPath": "/6cUD0vmz2ZCXeejLpPXkP2hJexl.jpg",
+        "title": "Supermensch: The Legend of Shep Gordon",
+        "type": "movie"
+      },
+      {
+        "id": 936643,
+        "posterPath": "/pQOLNPHe4rwXl3RpKNa0VWjYNLR.jpg",
+        "title": "Marvel Studios Assembled: The Making of Hawkeye",
+        "type": "movie"
+      },
+      {
+        "id": 147778,
+        "posterPath": "/kWEPPZKsF3OFNZgyEoFc56I3VOr.jpg",
+        "title": "Showrunners: The Art of Running a TV Show",
+        "type": "movie"
+      },
+      {
+        "id": 631143,
+        "posterPath": "/rGPwMYUeygsUAmo0NS8IPlhQEfH.jpg",
+        "title": "QT8: The First Eight",
+        "type": "movie"
+      },
+      {
+        "id": 1492608,
+        "posterPath": "/mNEJdx9WSXeyMmkuQfTeY4zouNx.jpg",
+        "title": "John Candy: I Like Me",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Isabel Schneider",
+      "Eva Müller"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -64,17 +155,51 @@
     }
   ],
   "id": 1698323,
-  "keywords": [],
+  "keywords": [
+    "germany",
+    "1990s",
+    "2000s",
+    "comedy",
+    "tv"
+  ],
   "languages": [
     {
       "code": "de",
       "name": "German"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Maren Kroymann",
+      "Esther Schweins",
+      "Bettina Böttinger"
+    ],
+    "country": "Germany",
+    "director": "Eva Müller, Isabel Schneider",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Documentary"
+    ],
+    "imdbId": "tt43509005",
+    "imdbRating": 7,
+    "imdbVotes": 191,
+    "language": "German",
+    "plot": "An account of German TV entertainment of the 1990s as told by feminist comedians who suffered the sexism, encroachment and paternalism of a male-dominated business but made their stand and established their own celebrated shows.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMWEwYjRhYTQtMzk3OC00NDk0LTllZDgtZTc4Nzc4MjY5ZjgyXkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "released": "16 Jul 2026",
+    "runtimeMinutes": 103,
+    "writers": [
+      "Eva Müller",
+      "Isabel Schneider"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Was haben wir gelacht",
   "overview": "An entire generation of Germans was raised on male comedians. But what about their female counterparts? Maren Kroymann, Hella von Sinnen, Bettina Böttinger, Esther Schweins, and Gaby Köster look back at the way women were portrayed on TV in the 1990s and early 2000s, when jokes at women’s expense were the order of the day.",
-  "popularity": 0.6664,
+  "popularity": 1.1779,
   "posterPath": "/oaXPsfzHtYGUM38Cyw0PEeRZmty.jpg",
+  "primaryTrailer": null,
   "rating": 8.4,
   "regionGaps": {
     "AE": {
@@ -100,7 +225,7 @@
   },
   "releaseDates": {},
   "runtime": 96,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -108,6 +233,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 8,
+  "voteCount": 9,
   "watchProviders": {}
 }

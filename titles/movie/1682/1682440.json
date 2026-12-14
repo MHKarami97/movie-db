@@ -60,6 +60,18 @@
       "id": 6169548,
       "name": "Isabelle Boulton",
       "profilePath": null
+    },
+    {
+      "character": "Elliot",
+      "id": 2572555,
+      "name": "Chelsey Mark",
+      "profilePath": "/hxbVevGH3cotKYcsHlKQmvpZ2Dk.jpg"
+    },
+    {
+      "character": "Young Lorraine",
+      "id": 6169549,
+      "name": "Annabelle Mauchline",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -84,7 +96,102 @@
   "externalIds": {
     "imdbId": "tt38228065"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/jjfKyMq21sbmUCZ0xsfnJAJI13g.jpg",
+      "/cbaAom8C8rIS9V5T9nQvURznjoo.jpg",
+      "/tioF6K8aT83x03GYD5W6UO5vtXu.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Max McGuire"
+    ],
+    "networks": [],
+    "posters": [
+      "/6K0rjJSWgUpnV5kHiuW4gLfEBMf.jpg",
+      "/rzE7weX3ZFJ4L5afOYhDoVloLVq.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 971503,
+        "posterPath": "/d6ncfmoJksPy7ApH587XOmHcN5x.jpg",
+        "title": "A Merry Christmas Wish",
+        "type": "movie"
+      },
+      {
+        "id": 795980,
+        "posterPath": "/50dVUPdEI1qWhiTnIWN3NIZqftn.jpg",
+        "title": "As Luck Would Have It",
+        "type": "movie"
+      },
+      {
+        "id": 961769,
+        "posterPath": "/mmVZsiEYIN4AtRUCSJSIAZ8idjM.jpg",
+        "title": "Catering Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 881853,
+        "posterPath": "/rKaJoJlrrxn1lTVoukWtysjyIjn.jpg",
+        "title": "The Enchanted Christmas Cake",
+        "type": "movie"
+      },
+      {
+        "id": 525452,
+        "posterPath": "/wQvrNB7XnC8rHP8tbHyiPCjEYqK.jpg",
+        "title": "Marrying Mr. Darcy",
+        "type": "movie"
+      },
+      {
+        "id": 1175674,
+        "posterPath": "/p3uZr6keOKa3P5iRdIHeozactwi.jpg",
+        "title": "Coupled Up for Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 299578,
+        "posterPath": "/2RxFyWQqExYSyWsKrHqrOojIEm6.jpg",
+        "title": "A Cookie Cutter Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 809340,
+        "posterPath": "/oz71mRn4UeiE7wr7KV5mUwsncA3.jpg",
+        "title": "Her Pen Pal",
+        "type": "movie"
+      },
+      {
+        "id": 1026941,
+        "posterPath": "/oxA95knlryWfwtR52kb7sKGNSsy.jpg",
+        "title": "Christmas at the Drive-In",
+        "type": "movie"
+      },
+      {
+        "id": 315134,
+        "posterPath": "/9ozs4hUFvbnh24XG86JMWKrQz7P.jpg",
+        "title": "Surprised by Love",
+        "type": "movie"
+      },
+      {
+        "id": 1012669,
+        "posterPath": "/xO9hRWjxEGVzwC14QwD28SlYQOM.jpg",
+        "title": "A Prince in Paradise",
+        "type": "movie"
+      },
+      {
+        "id": 497411,
+        "posterPath": "/aYo2NBTFKySIRjT96fmIGSVmeWU.jpg",
+        "title": "Secret Millionaire",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Katy Breier",
+      "Erica Deutschman"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -130,10 +237,10 @@
   "omdbCheckedAt": 1797133486846,
   "originalTitle": "Christmas by the Spoonful",
   "overview": "When a food critic with no culinary abilities of her own is tasked with preparing her family's first Christmas dinner since the passing of their beloved matriarch, she is forced to enlist the help of a local French food truck owner whom she nearly put out of business with a bad review.",
-  "popularity": 3.1333,
+  "popularity": 2.2973,
   "posterPath": "/6K0rjJSWgUpnV5kHiuW4gLfEBMf.jpg",
   "primaryTrailer": null,
-  "rating": 0,
+  "rating": 6.5,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -162,7 +269,7 @@
     }
   },
   "runtime": 85,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -170,7 +277,7 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 0,
+  "voteCount": 2,
   "watchProviders": {
     "US": {
       "ads": [],
@@ -180,11 +287,6 @@
           "id": 257,
           "logoPath": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
           "name": "fuboTV"
-        },
-        {
-          "id": 2383,
-          "logoPath": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
-          "name": "Philo"
         },
         {
           "id": 278,

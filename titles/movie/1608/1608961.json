@@ -60,6 +60,24 @@
       "id": 4276319,
       "name": "Chang Hui-an",
       "profilePath": null
+    },
+    {
+      "character": "(uncredited)",
+      "id": 4627131,
+      "name": "Chong Man-kit",
+      "profilePath": null
+    },
+    {
+      "character": "(uncredited)",
+      "id": 1346797,
+      "name": "Lee Ming-yu",
+      "profilePath": null
+    },
+    {
+      "character": "(uncredited)",
+      "id": 1576783,
+      "name": "Su Ming-yen",
+      "profilePath": null
     }
   ],
   "companies": [],
@@ -71,7 +89,92 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1794158926475,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Zhu Xiang-sheng"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1723460,
+        "posterPath": "/9CmyFXKqQRVbGGxyJE6kp7fhrHa.jpg",
+        "title": "A Toxic Love Story",
+        "type": "movie"
+      },
+      {
+        "id": 565255,
+        "posterPath": "/2kQTN26M1IfK1M3rh3PKgSQmUF3.jpg",
+        "title": "Struggle: The Life and Lost Art of Szukalski",
+        "type": "movie"
+      },
+      {
+        "id": 173210,
+        "posterPath": "/xxc7xbBOFqZEE57q375UZu0JsqZ.jpg",
+        "title": "Downloaded",
+        "type": "movie"
+      },
+      {
+        "id": 1400780,
+        "posterPath": "/5AFbcDGT78cLZTyHTSDBohczjuO.jpg",
+        "title": "Come See Me in the Good Light",
+        "type": "movie"
+      },
+      {
+        "id": 21925,
+        "posterPath": "/ljUamOgAyFoUcOAmVQdoYYwmqGh.jpg",
+        "title": "Naqoyqatsi",
+        "type": "movie"
+      },
+      {
+        "id": 450945,
+        "posterPath": "/96ScsrVx2tAlWuiZYgqwcuGYdYK.jpg",
+        "title": "I Am Heath Ledger",
+        "type": "movie"
+      },
+      {
+        "id": 130824,
+        "posterPath": "/tDaxB5juEGwXD7oZwh8IXsnisar.jpg",
+        "title": "As I Was Moving Ahead Occasionally I Saw Brief Glimpses of Beauty",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 1462146,
+        "posterPath": "/sQB50PgwLfftaRdNB36eJxtH3AZ.jpg",
+        "title": "S4: The Bob Lazar Story",
+        "type": "movie"
+      },
+      {
+        "id": 621561,
+        "posterPath": "/rLQWByPlwOyLfQAoDA1t9pQaEKV.jpg",
+        "title": "Our Planet: Behind the Scenes",
+        "type": "movie"
+      },
+      {
+        "id": 936643,
+        "posterPath": "/pQOLNPHe4rwXl3RpKNa0VWjYNLR.jpg",
+        "title": "Marvel Studios Assembled: The Making of Hawkeye",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -80,17 +183,20 @@
     }
   ],
   "id": 1608961,
-  "keywords": [],
+  "keywords": [
+    "experimental"
+  ],
   "languages": [
     {
       "code": "zh",
-      "name": "Mandarin"
+      "name": "Chinese"
     }
   ],
   "originalTitle": "夕日記",
   "overview": "Graduation is approaching, marking the close of a chapter. I took my camera to Green Island, recording video letters day by day. But the camera became unruly, backup batteries went missing, and the trip began to go downhill. Typhoons arrived, and the video letters ceased... Finally, facing the sea beneath the sun, my camera non-responsive, I took a Dramamine, then boated back home.",
-  "popularity": 0.4552,
+  "popularity": 0.5886,
   "posterPath": "/77BNcZhm7HFX6O2GjVxv2irwLo9.jpg",
+  "primaryTrailer": null,
   "rating": 5,
   "regionGaps": {
     "AE": {
@@ -116,7 +222,7 @@
   },
   "releaseDates": {},
   "runtime": 44,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

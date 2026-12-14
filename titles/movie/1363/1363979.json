@@ -104,7 +104,110 @@
     "twitterId": "bokuyaba_anime",
     "wikidataId": "Q136265627"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/yfVKbukGYadDHbHIZCqSovyAtDC.jpg",
+      "/b1CO4XDNSYIZE1ev8Z72fcxJjC7.jpg",
+      "/GAE3rQOWKhq5j7uWRZugyqk8ro.jpg",
+      "/wPZyRISPvgmxPH3Ke97zLwEtnMn.jpg",
+      "/gLa1h7mbiirIK3EBMbemJMOPGMk.jpg",
+      "/hsmIubKjJfbcTl8Y4SNiIg0uva4.jpg",
+      "/jcOvdVSduFmUbjxpeZi6L0P8FQV.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Chen Dali"
+    ],
+    "networks": [],
+    "posters": [
+      "/dTstbR6AKctpI7fJoNfVfazBijH.jpg",
+      "/8aP916aOB8gvRPrL8aY9enflu3e.jpg",
+      "/kc6FyuRcqND5EQWmEyJQvTNDcO2.jpg",
+      "/mAj2zIy6aKEkX29KmLfRMpiJZyf.jpg",
+      "/txateJAnITd3KWO6c1Lq7zfbUyW.jpg",
+      "/20fNTS3aug4LAVRVEyzdRg54v6K.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 998731,
+        "posterPath": "/xjZjNaUVF9mX7ekOL3lvBUi72eQ.jpg",
+        "title": "Sasaki and Miyano: Graduation",
+        "type": "movie"
+      },
+      {
+        "id": 615165,
+        "posterPath": "/c2UTAPcfIrvgDVYzpX4R8RSV6tF.jpg",
+        "title": "Her Blue Sky",
+        "type": "movie"
+      },
+      {
+        "id": 31347,
+        "posterPath": "/doJEr8GLTZYq10jZwKLQnzPZGsy.jpg",
+        "title": "Cardcaptor Sakura: The Sealed Card",
+        "type": "movie"
+      },
+      {
+        "id": 1216221,
+        "posterPath": "/3daOEMQCOGU2n9EbUC0PICnUCek.jpg",
+        "title": "Demon Slayer: Kimetsu no Yaiba -To the Hashira Training-",
+        "type": "movie"
+      },
+      {
+        "id": 152044,
+        "posterPath": "/vPrVi40JAScg92zKEpOQPHmYrZs.jpg",
+        "title": "Puella Magi Madoka Magica the Movie Part II: Eternal",
+        "type": "movie"
+      },
+      {
+        "id": 1067282,
+        "posterPath": "/hEhGrcST85vMd63PBDgPBqih2tR.jpg",
+        "title": "Demon Slayer: Kimetsu no Yaiba -To the Swordsmith Village-",
+        "type": "movie"
+      },
+      {
+        "id": 618851,
+        "posterPath": "/dJaGPwYJh3c6EXNX8JlHBYQH0Ij.jpg",
+        "title": "Pretty Guardian Sailor Moon Eternal the Movie Part 1",
+        "type": "movie"
+      },
+      {
+        "id": 42994,
+        "posterPath": "/e0HIBRiKS5dWmXkxWvEh6JQZcc2.jpg",
+        "title": "Memories",
+        "type": "movie"
+      },
+      {
+        "id": 17566,
+        "posterPath": "/a6Nf0izdEXKvVi8T8vinuqmfMpD.jpg",
+        "title": "Brave Story",
+        "type": "movie"
+      },
+      {
+        "id": 26945,
+        "posterPath": "/qgFFwLekxzDYLjc07OqnsSShqwb.jpg",
+        "title": "Cardcaptor Sakura: The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 167313,
+        "posterPath": "/uzQRMgvt8Vo6nWlhs7sydtLHt2r.jpg",
+        "title": "Monster High: Why Do Ghouls Fall in Love?",
+        "type": "movie"
+      },
+      {
+        "id": 211755,
+        "posterPath": "/tBbr1LJn5rrP08Y16jJAKwLEECf.jpg",
+        "title": "Hunter x Hunter: Phantom Rouge",
+        "type": "movie"
+      }
+    ],
+    "revenue": 606400,
+    "reviews": [],
+    "writers": [
+      "Jukki Hanada"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": 148,
   "genres": [
     {
@@ -117,7 +220,16 @@
     }
   ],
   "id": 1363979,
-  "keywords": [],
+  "keywords": [
+    "romance",
+    "slice of life",
+    "compilation",
+    "middle school",
+    "based on manga",
+    "edited from tv series",
+    "shounen",
+    "anime"
+  ],
   "languages": [
     {
       "code": "ja",
@@ -147,7 +259,7 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "劇場版 僕の心のヤバイやつ",
   "overview": "Kyotaro Ichikawa is a painfully awkward middle school boy deep in the throes of eighth-grader syndrome, spending his days obsessed reading morbid books. His quiet, isolated world is suddenly turned upside down when Anna Yamada, the classroom star, unexpectedly steps into his life. And before he knows it, she is occupying his every day thoughts.",
-  "popularity": 2.7978,
+  "popularity": 2.8759,
   "posterPath": "/8aP916aOB8gvRPrL8aY9enflu3e.jpg",
   "primaryTrailer": {
     "key": "v4ybZMvn2-Y",
@@ -188,7 +300,7 @@
     }
   },
   "runtime": 101,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "You discovered me...",
   "theatricalDate": "2026-02-16",

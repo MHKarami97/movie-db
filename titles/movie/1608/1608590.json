@@ -84,7 +84,105 @@
     "imdbId": "tt44935585",
     "wikidataId": "Q141970153"
   },
-  "fetchedAt": 1794864638140,
+  "extra": {
+    "backdrops": [
+      "/sp5vkGrl9IZFcA8vdIgReA8A5eJ.jpg",
+      "/uC7r5Bu1ESPGHeDt7DuO0QmMnKY.jpg",
+      "/tNjG6a8SpNBZFincXawiUykprln.jpg",
+      "/hJNs9L1S8UInxrmrIOHZt57MNwK.jpg",
+      "/4IAnfkxU04QFE7AbIpthKRtOHai.jpg",
+      "/jVQrM2kGWwHB53xQOatAyiH0rxk.jpg",
+      "/vC2hELX37rYkeExMkpQKTdDz9r6.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Khalil Cherti"
+    ],
+    "networks": [],
+    "posters": [
+      "/sMYnmNKBS1OHWEH2nxK0Gla0oBL.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 270400,
+        "posterPath": "/z568idoup0lE4qxlUfQt4T1F7tO.jpg",
+        "title": "Breathe",
+        "type": "movie"
+      },
+      {
+        "id": 44164,
+        "posterPath": "/7iRACW1bYueLZJ7CpyWMJgB1Ta4.jpg",
+        "title": "Chaos",
+        "type": "movie"
+      },
+      {
+        "id": 42454,
+        "posterPath": "/lrffQNHaEKdD7ZTFlQqhxjxeFlx.jpg",
+        "title": "Vincent, Francois, Paul and the Others",
+        "type": "movie"
+      },
+      {
+        "id": 1507877,
+        "posterPath": "/xU8iyvhGQQIU9geuFxPbyNquhdX.jpg",
+        "title": "Another Day",
+        "type": "movie"
+      },
+      {
+        "id": 283698,
+        "posterPath": "/pSLlzA8bJWaLjrm7F7IAhJiHNVi.jpg",
+        "title": "Hungry Hearts",
+        "type": "movie"
+      },
+      {
+        "id": 69557,
+        "posterPath": "/5llEDfwte6SnAd2grP065N95yeo.jpg",
+        "title": "The Pumpkin Eater",
+        "type": "movie"
+      },
+      {
+        "id": 547590,
+        "posterPath": "/6LSJL2KHUAxSjDTWA5V5Cr7sNNd.jpg",
+        "title": "El Chicano",
+        "type": "movie"
+      },
+      {
+        "id": 545237,
+        "posterPath": "/mSTrRgXGzu2t1jVhTexIqwSHlk7.jpg",
+        "title": "The Nest",
+        "type": "movie"
+      },
+      {
+        "id": 333367,
+        "posterPath": "/eCMOtpzERbm065R03t8XbD5oogn.jpg",
+        "title": "Sky",
+        "type": "movie"
+      },
+      {
+        "id": 820712,
+        "posterPath": "/ddMAnYkcCXRKmTYRoDsZM6O1x1u.jpg",
+        "title": "Secret Name",
+        "type": "movie"
+      },
+      {
+        "id": 102461,
+        "posterPath": "/8dFs6OW8T8Y1R56U2YdlDDBkUPj.jpg",
+        "title": "A Single Girl",
+        "type": "movie"
+      },
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Khalil Cherti",
+      "Simon Serna"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -100,11 +198,38 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Nina Meurisse",
+      "Sofian Khammes",
+      "Jeanne Balibar"
+    ],
+    "country": "France",
+    "director": "Khalil Cherti",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt44935585",
+    "imdbRating": 5.2,
+    "imdbVotes": 6,
+    "language": "French",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOWI4N2U3NjEtZWMxZi00ZThlLTk3MDYtM2JiYTMyYTQ2NTBiXkEyXkFqcGc@._V1_QL75_UY562_CR17,0,380,562_.jpg",
+    "released": "11 Nov 2026",
+    "runtimeMinutes": 100,
+    "writers": [
+      "Khalil Cherti",
+      "Simon Serna"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Ce qui nous mène à toi",
   "overview": "Charlie and Hicham, both in their thirties, are deeply in love but unable to conceive; they are facing infertility. They embark on a journey of medically assisted reproduction. Over the course of three years—amidst hopes and disappointments—they put both their love and their bodies to the test, living through an odyssey that will profoundly transform them.",
-  "popularity": 1.2985,
+  "popularity": 1.1839,
   "posterPath": "/sMYnmNKBS1OHWEH2nxK0Gla0oBL.jpg",
-  "rating": 7,
+  "primaryTrailer": null,
+  "rating": 6.6,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -129,7 +254,7 @@
   },
   "releaseDates": {},
   "runtime": 100,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -137,6 +262,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 5,
+  "voteCount": 11,
   "watchProviders": {}
 }

@@ -38,7 +38,96 @@
     "imdbId": "tt34223576",
     "instagramId": "balance_der_film"
   },
-  "fetchedAt": 1794677631424,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Björn Schürmann"
+    ],
+    "networks": [],
+    "posters": [
+      "/7RolXzH2cneN4OtMoDB2JWDzBsX.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 9528,
+        "posterPath": "/wm3wG0qf1qhUj0xtgI0BarQpmbT.jpg",
+        "title": "Ladies in Lavender",
+        "type": "movie"
+      },
+      {
+        "id": 965150,
+        "posterPath": "/evKz85EKouVbIr51zy5fOtpNRPg.jpg",
+        "title": "Aftersun",
+        "type": "movie"
+      },
+      {
+        "id": 1554956,
+        "posterPath": "/iccroKK1eUTdCnLfmp7I3YXwAKF.jpg",
+        "title": "The Incomer",
+        "type": "movie"
+      },
+      {
+        "id": 65218,
+        "posterPath": "/5Tbbxf38c16kbfezmXkPYS2tYRN.jpg",
+        "title": "Lemonade Mouth",
+        "type": "movie"
+      },
+      {
+        "id": 1159206,
+        "posterPath": "/96O3Ol3f2veMxAxYqsML8rOumB9.jpg",
+        "title": "Father Mother Sister Brother",
+        "type": "movie"
+      },
+      {
+        "id": 1059811,
+        "posterPath": "/pq2p8ovf8PZps2HafvJaLrZK8gS.jpg",
+        "title": "Flora and Son",
+        "type": "movie"
+      },
+      {
+        "id": 27906,
+        "posterPath": "/3hGtJNKsvRmadTWpZgoK29g3Bkf.jpg",
+        "title": "Call of the Wild",
+        "type": "movie"
+      },
+      {
+        "id": 38843,
+        "posterPath": "/bW1YWFyocIY8DDgwOUroZG2FYNe.jpg",
+        "title": "Ramona and Beezus",
+        "type": "movie"
+      },
+      {
+        "id": 19051,
+        "posterPath": "/a9o3WEzGjr36YjqTnzuikxHvyET.jpg",
+        "title": "The New Adventures of Pippi Longstocking",
+        "type": "movie"
+      },
+      {
+        "id": 191,
+        "posterPath": "/wQoYYvXYaeZNsGPtP1vvvyTmuhF.jpg",
+        "title": "The State I Am In",
+        "type": "movie"
+      },
+      {
+        "id": 16618,
+        "posterPath": "/xOb7zU9334ueYGZkucQ4rdthTFb.jpg",
+        "title": "Hans Christian Andersen",
+        "type": "movie"
+      },
+      {
+        "id": 28436,
+        "posterPath": "/a2KedIReZYiPLjy1Ib89OSYo8Iv.jpg",
+        "title": "The Curse of the Cat People",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Ina-Lene Dinse"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [],
   "id": 1556894,
@@ -50,14 +139,15 @@
     },
     {
       "code": "nl",
-      "name": "Dutch"
+      "name": "Dutch; Flemish"
     }
   ],
   "originalTitle": "Balance",
   "overview": "Johannes, a moderately successful musician, receives a visit from his daughter Clara, who lives with her mother in the Netherlands. Everything is prepared for one of their usual brief encounters: the guest room is aired out, and the bathroom has been haphazardly cleaned. Clara is just passing through anyway; she’s planning to travel on to Korea the next day. But when her flight is delayed, father and daughter suddenly have more time than they know how to fill. What happens when there’s suddenly space to truly connect? Johannes suggests spending a few days at the old family cabin by the Baltic Sea. What begins euphorically becomes a journey of discovery, where music plays the leading role.",
-  "popularity": 0.5474,
+  "popularity": 0.9167,
   "posterPath": "/7RolXzH2cneN4OtMoDB2JWDzBsX.jpg",
-  "rating": 10,
+  "primaryTrailer": null,
+  "rating": 0,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -82,7 +172,7 @@
   },
   "releaseDates": {},
   "runtime": 79,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -90,6 +180,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 1,
+  "voteCount": 0,
   "watchProviders": {}
 }

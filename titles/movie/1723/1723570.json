@@ -24,14 +24,109 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-07-28",
   "externalIds": {
     "imdbId": "tt38843957"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/4X3GQW8zt29dVja3z34F2E54Row.jpg",
+      "/ylMmsuM6Dwb3Jh7fwzZbRgQO4jT.jpg",
+      "/culPCTH8izp5zoLbaCQUsLGYMXx.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Ky Newman"
+    ],
+    "homepage": "https://www.netflix.com/title/82148356",
+    "networks": [],
+    "posters": [
+      "/ouLtBhnTkpmgxzASXgMUTootCDx.jpg",
+      "/4xtEvgdpA2tkG9j27WqeO1JsoZ2.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 17159,
+        "posterPath": "/irVU3PHIdg36Rh8tSKnKCdmHLEO.jpg",
+        "title": "Eddie Murphy Raw",
+        "type": "movie"
+      },
+      {
+        "id": 1244705,
+        "posterPath": "/qiLCOoJoMrheVzbgrurjp57upf8.jpg",
+        "title": "Adam Sandler: Love You",
+        "type": "movie"
+      },
+      {
+        "id": 624932,
+        "posterPath": "/onTLKNYvTQ7f86LQZEj6EAUmpjt.jpg",
+        "title": "Dave Chappelle: Sticks & Stones",
+        "type": "movie"
+      },
+      {
+        "id": 1262852,
+        "posterPath": "/5ntu2EZsk1HDaV7OjhZJT7OumSt.jpg",
+        "title": "Jimmy Carr: Natural Born Killer",
+        "type": "movie"
+      },
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 459295,
+        "posterPath": "/bvTyPBdS4tiJ4Nv2zPnT9kAjSoD.jpg",
+        "title": "Sarah Silverman: A Speck of Dust",
+        "type": "movie"
+      },
+      {
+        "id": 517596,
+        "posterPath": "/ykIpbOWvqx3Jz6oMFss5ldIVkfU.jpg",
+        "title": "Adam Sandler: 100% Fresh",
+        "type": "movie"
+      },
+      {
+        "id": 879540,
+        "posterPath": "/lSK4iExkkVnrA8iPxZwbs8IfnUy.jpg",
+        "title": "Dave Chappelle: The Closer",
+        "type": "movie"
+      },
+      {
+        "id": 1195988,
+        "posterPath": "/hnSCLaB4phSI2B4I3ErUlQ1IGLN.jpg",
+        "title": "Matt Rife: Natural Selection",
+        "type": "movie"
+      },
+      {
+        "id": 355178,
+        "posterPath": "/bZji0NPuue5QkO9K5ypvb4CoRnj.jpg",
+        "title": "Amy Schumer: Live at the Apollo",
+        "type": "movie"
+      },
+      {
+        "id": 1417677,
+        "posterPath": "/vBdVi94tI9AH3oNgNtVuHc6vYu7.jpg",
+        "title": "Bill Burr: Drop Dead Years",
+        "type": "movie"
+      },
+      {
+        "id": 542694,
+        "posterPath": "/copmXyrJzSCyODgcchPgGAjssk7.jpg",
+        "title": "Bert Kreischer: Secret Time",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Mary Beth Barone"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -40,7 +135,9 @@
     }
   ],
   "id": 1723570,
-  "keywords": [],
+  "keywords": [
+    "stand-up comedy"
+  ],
   "languages": [
     {
       "code": "en",
@@ -49,9 +146,18 @@
   ],
   "originalTitle": "Mary Beth Barone: Galaxy Brain",
   "overview": "Is an ex-best friend the worst ex? Can dating apps save democracy? What's with NYPD merch? Mary Beth Barone has all the answers in this witty special.",
-  "popularity": 0.983,
+  "popularity": 1.0458,
   "posterPath": "/ouLtBhnTkpmgxzASXgMUTootCDx.jpg",
-  "rating": 5.2,
+  "primaryTrailer": {
+    "key": "LtK3kHAR63E",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-06-25",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 5.3,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -80,7 +186,7 @@
     }
   },
   "runtime": 56,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -90,12 +196,15 @@
   "videos": [
     {
       "key": "LtK3kHAR63E",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-06-25",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 8,
+  "voteCount": 9,
   "watchProviders": {
     "AE": {
       "ads": [],

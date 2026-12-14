@@ -54,7 +54,107 @@
     "imdbId": "tt32635378",
     "wikidataId": "Q132200574"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [
+      "/7XjMb92bOVg51fA3RFbuoZwwTOK.jpg",
+      "/3GE936qRri6CzLpDsI0CcTrahYR.jpg",
+      "/thCHgekGlsP2acWnm3NAbXyoGOH.jpg",
+      "/j6gfhny2sUt4JwvzcYey6FWwI8E.jpg",
+      "/8pAwLDiWQRJXCm6gJGNdaLTdBoC.jpg",
+      "/voVwHnjWvP6U7fU7bbhwM4E0tbt.jpg",
+      "/b83NLVf5KNxQa1FxiCtQKspMC4f.jpg",
+      "/eylp1R4jTWJK1sr8joIZuM3LBkU.jpg"
+    ],
+    "collection": "Checkered Ninja Collection",
+    "creators": [],
+    "directors": [
+      "Thorbjørn Christoffersen",
+      "Anders Matthesen"
+    ],
+    "networks": [],
+    "posters": [
+      "/iWDTRxbWWLKUA8Eb0dFcLYemELV.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 416153,
+        "posterPath": "/5YHjyjd2N0ZXcnGuB8G1nIa6h9t.jpg",
+        "title": "Arctic Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 24528,
+        "posterPath": "/qZTCweihd6H8IM2W1Bgk7M3HKrf.jpg",
+        "title": "Killer Bean Forever",
+        "type": "movie"
+      },
+      {
+        "id": 778819,
+        "posterPath": "/fjWiVF2vFwd3mhs1dNoS0SOHxqt.jpg",
+        "title": "Checkered Ninja 2",
+        "type": "movie"
+      },
+      {
+        "id": 560044,
+        "posterPath": "/9WrMmjdZvpxLQh1tCQ9tOd1asOb.jpg",
+        "title": "The Willoughbys",
+        "type": "movie"
+      },
+      {
+        "id": 79557,
+        "posterPath": "/oPfU9BS4Y257XeSaOq6YmEUxVlT.jpg",
+        "title": "Freddy Frogface",
+        "type": "movie"
+      },
+      {
+        "id": 778855,
+        "posterPath": "/2v6f1EqTo4FUxVT9MDXpF6158AX.jpg",
+        "title": "Chickenhare and the Hamster of Darkness",
+        "type": "movie"
+      },
+      {
+        "id": 400160,
+        "posterPath": "/jlJ8nDhMhCYJuzOw3f52CP1W8MW.jpg",
+        "title": "The SpongeBob Movie: Sponge on the Run",
+        "type": "movie"
+      },
+      {
+        "id": 1029119,
+        "posterPath": "/hjVIpMS8gOEaLB87kpgEOqdDCrk.jpg",
+        "title": "Minions & More Volume 1",
+        "type": "movie"
+      },
+      {
+        "id": 513736,
+        "posterPath": "/8BqoJXMhrV9KfKmodPtyi67VgBG.jpg",
+        "title": "LEGO DC Comics Super Heroes: Aquaman - Rage of Atlantis",
+        "type": "movie"
+      },
+      {
+        "id": 1150537,
+        "posterPath": "/o9qmCvnJLCqMuKsrZ0tWvSCEWTz.jpg",
+        "title": "Justice League x RWBY: Super Heroes & Huntsmen, Part Two",
+        "type": "movie"
+      },
+      {
+        "id": 430162,
+        "posterPath": "/cAbP9VEq0JlIngr9DzKIPBz0HY7.jpg",
+        "title": "Revolting Rhymes",
+        "type": "movie"
+      },
+      {
+        "id": 345942,
+        "posterPath": "/ddbcOYQaDbxH5R42DlrK7txVbIG.jpg",
+        "title": "Henchmen",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Anders Matthesen"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": null,
   "genres": [
     {
@@ -71,7 +171,9 @@
     }
   ],
   "id": 1215638,
-  "keywords": [],
+  "keywords": [
+    "3d animation"
+  ],
   "languages": [
     {
       "code": "nl",
@@ -82,9 +184,30 @@
       "name": "Danish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Anders Matthesen"
+    ],
+    "country": "Denmark",
+    "director": "Thorbjørn Christoffersen, Anders Matthesen",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Family"
+    ],
+    "imdbId": "tt32635378",
+    "language": "Danish",
+    "plot": "The final of the Checkered Ninja trilogy.",
+    "writers": [
+      "Anders Matthesen"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Ternet Ninja 3",
   "overview": "In this 3rd installment Alex’s interest for Ninja missions is starting to vanish. He’ll rather spend his time with his friends and Checkered Ninja feels he is overlooked and is eager to engage in a new mission. The result of this is that Alex, by accident, ends up having a conflict with Marco, the bad boy boyfriend of Jessica, entangling him in a conflict he hasn’t asked for and he is pressured by Checkered Ninja to defend himself.",
-  "popularity": 1.7112,
+  "popularity": 1.6005,
   "posterPath": "/sGUesG39H2LWZ6lUTwZXOqUHsxI.jpg",
   "primaryTrailer": {
     "key": "coRdidSZRTE",
@@ -120,7 +243,7 @@
   },
   "releaseDates": {},
   "runtime": 84,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "You can ignore your problems, but you can't escape them",
   "theatricalDate": null,

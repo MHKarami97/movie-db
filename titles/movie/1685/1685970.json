@@ -73,7 +73,101 @@
   "externalIds": {
     "imdbId": "tt38552353"
   },
-  "fetchedAt": 1795373734473,
+  "extra": {
+    "backdrops": [
+      "/vb8AB38Y6oViBPCVzoyyGb72N9i.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Julie R. Ølgaard",
+      "Esben Tønnesen"
+    ],
+    "networks": [],
+    "posters": [
+      "/cBwqhsGxkFP7KzY2fN7C57AqwDU.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1019404,
+        "posterPath": "/qgsjF2QmnCUi3GGsoAUyoOrvOgn.jpg",
+        "title": "The Wasp",
+        "type": "movie"
+      },
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 15962,
+        "posterPath": "/odeXz2KHl3rLUhPWE8tMEHosopS.jpg",
+        "title": "Murk",
+        "type": "movie"
+      },
+      {
+        "id": 423087,
+        "posterPath": "/wgHFllRwPp5CUVbWNmQGX6lRBWt.jpg",
+        "title": "6 Below: Miracle on the Mountain",
+        "type": "movie"
+      },
+      {
+        "id": 1145725,
+        "posterPath": "/pYrmTaOnMgvS59OKSxkCSrhISoL.jpg",
+        "title": "Tyler Perry's Duplicity",
+        "type": "movie"
+      },
+      {
+        "id": 43549,
+        "posterPath": "/zy6hJYii2PJfMRoUBlULhfuLsgL.jpg",
+        "title": "The Experiment",
+        "type": "movie"
+      },
+      {
+        "id": 309581,
+        "posterPath": "/zGY41KlplvdPcUT0OeTu04ZPHke.jpg",
+        "title": "Lila & Eve",
+        "type": "movie"
+      },
+      {
+        "id": 339849,
+        "posterPath": "/w5WJMJ6DWPFK0Gx0Ongh0FZBAlK.jpg",
+        "title": "Not Without Hope",
+        "type": "movie"
+      },
+      {
+        "id": 846956,
+        "posterPath": "/gMtIlf5hq9RwiUtq8dFdrX8aRGK.jpg",
+        "title": "Rogue Agent",
+        "type": "movie"
+      },
+      {
+        "id": 489243,
+        "posterPath": "/cx7CuTtcJvjZAP6ZFWoxylCXKFP.jpg",
+        "title": "The Hummingbird Project",
+        "type": "movie"
+      },
+      {
+        "id": 1027497,
+        "posterPath": "/ra2UvHNvZ1oaneSa96I48G4sQ9N.jpg",
+        "title": "Hello",
+        "type": "movie"
+      },
+      {
+        "id": 1084409,
+        "posterPath": "/oKsS2mUf87ClNjrruq8s0aXrDSb.jpg",
+        "title": "A Talent for Murder",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Julie R. Ølgaard",
+      "Esben Tønnesen",
+      "Christian Gamst Miller-Harris"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -97,10 +191,37 @@
       "name": "Swedish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Neel Rønholt",
+      "Youssef Wayne Hvidtfeldt",
+      "Julie R. Ølgaard"
+    ],
+    "country": "Denmark",
+    "director": "Julie R. Ølgaard, Esben Tønnesen",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "imdbId": "tt38552353",
+    "language": "Danish",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMGVlYmI3YjMtZjhiNC00OTNiLWI4NzYtYTU1YmYyNjViZjg5XkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "released": "13 Aug 2026",
+    "runtimeMinutes": 96,
+    "writers": [
+      "Christian Gamst Miller-Harris",
+      "Julie R. Ølgaard",
+      "Esben Tønnesen"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Dobbeltspil",
   "overview": "Clara leads a seemingly perfect life with a successful career and her charming boyfriend, Tobias. But when she runs into Katrine by chance, the facade begins to crumble. For despite their differences, the two women discover they have one thing in common: Tobias. For years, they’ve both been in a relationship with the same man. Clara’s world comes crashing down, and in her search for the truth, she becomes entangled in an inscrutable game where the lines between truth and lies, desire and deception blur—and where it becomes increasingly difficult to determine who is actually manipulating whom.",
-  "popularity": 1.324,
+  "popularity": 1.7551,
   "posterPath": "/cBwqhsGxkFP7KzY2fN7C57AqwDU.jpg",
+  "primaryTrailer": null,
   "rating": 7.2,
   "regionGaps": {
     "AE": {
@@ -126,7 +247,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Who do you trust?",
   "theatricalDate": null,

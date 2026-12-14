@@ -80,7 +80,100 @@
     "imdbId": "tt39195804",
     "wikidataId": "Q138573156"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/vtGIHr02BazvGmUUsdmcMrc7diK.jpg",
+      "/u4RqUv5CcxF76UngNZEUFeUdPrw.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Yadunaath Maruthi Rao"
+    ],
+    "networks": [],
+    "posters": [
+      "/9of3WcFOQKA1DMzDAfme15kdt79.jpg",
+      "/pu07YqvCT3PRq5vBfgX4Olcu7uG.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 209406,
+        "posterPath": "/qw3cFdCxLOP4cENuhHemrVzwfOh.jpg",
+        "title": "The Right Kind of Wrong",
+        "type": "movie"
+      },
+      {
+        "id": 800301,
+        "posterPath": "/uJJYCo87r6qtsaTRENatoYuE9pI.jpg",
+        "title": "What's Love Got to Do with It?",
+        "type": "movie"
+      },
+      {
+        "id": 627103,
+        "posterPath": "/5NyNfNop1gOLapYUdCA2VwCwbvk.jpg",
+        "title": "Love, Weddings & Other Disasters",
+        "type": "movie"
+      },
+      {
+        "id": 1618945,
+        "posterPath": "/9wBzRaeWfELNOPmcvOVTmB3kDEl.jpg",
+        "title": "Yoh! Bestie",
+        "type": "movie"
+      },
+      {
+        "id": 1167725,
+        "posterPath": "/1yDSZj3EE63u0XjqGmmx1urZc04.jpg",
+        "title": "Love Is in the Air",
+        "type": "movie"
+      },
+      {
+        "id": 818612,
+        "posterPath": "/mFeXAZ1oOECPqEu8c2i4L5LmNyY.jpg",
+        "title": "Wedding Season",
+        "type": "movie"
+      },
+      {
+        "id": 936960,
+        "posterPath": "/26RZloFHUyc0GTsybmnUPpSCPHb.jpg",
+        "title": "Christmas with You",
+        "type": "movie"
+      },
+      {
+        "id": 743283,
+        "posterPath": "/zxECW0qUol2pxI2ycRzIDPYO43t.jpg",
+        "title": "Then Came You",
+        "type": "movie"
+      },
+      {
+        "id": 1319504,
+        "posterPath": "/nQ5q2QhlekcUFrU2fWXCGJMVHRO.jpg",
+        "title": "Boot Camp",
+        "type": "movie"
+      },
+      {
+        "id": 1433842,
+        "posterPath": "/o7dVxvZIKnAB7k1eeeWp2k14Es7.jpg",
+        "title": "Relationship Goals",
+        "type": "movie"
+      },
+      {
+        "id": 24621,
+        "posterPath": "/mdn6NwGZChgaSuWHQzYKYO1KBL6.jpg",
+        "title": "Chasing Papi",
+        "type": "movie"
+      },
+      {
+        "id": 36515,
+        "posterPath": "/fEKnwl4m8DRn7MkAqWIt6RN2y67.jpg",
+        "title": "The Prince & Me 4: The Elephant Adventure",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Yadunaath Maruthi Rao"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -100,9 +193,28 @@
       "name": "Telugu"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Murli Sharma",
+      "Sree Vishnu",
+      "Nayan Sarika"
+    ],
+    "country": "India",
+    "director": "Yadunaath Maruthi Rao",
+    "fetchedAt": 1797453698632,
+    "genres": [],
+    "imdbId": "tt39195804",
+    "language": "Telugu",
+    "plot": "A quirky character navigates life while defying history, numerology and astrology, riding through the city on his customized motorcycle.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNmE5MGUwZjQtNTNiMS00ZDE3LTgxNzUtMTBkNjQ4MzA2MmJiXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "28 Feb 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Vishnu Vinyasam",
   "overview": "A superstitious man confronts his deepest convictions when he discovers that the woman he has fallen for has a dark secret.",
-  "popularity": 1.6006,
+  "popularity": 3.6126,
   "posterPath": "/6hK3eJcrnXxdS9efQBYOCDhUrfI.jpg",
   "primaryTrailer": null,
   "rating": 5.5,
@@ -134,7 +246,7 @@
     }
   },
   "runtime": 127,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-02-27",

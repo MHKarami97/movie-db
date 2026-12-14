@@ -28,14 +28,114 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-05-22",
   "externalIds": {
     "imdbId": "tt40865915"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/itfBdke18CbHvz7UkQHhi2hO9Q1.jpg",
+      "/tkMj6JwH9LVE0mdu0cXAfq0EMNA.jpg",
+      "/5f0rjSUaol8GBNM5NObIHYm8h4v.jpg",
+      "/pS8UNVDS1vlRWQO5J2LKNWJluyb.jpg",
+      "/iCjzkrOPTxirQ5198V3PmnY8tIb.jpg",
+      "/hCbpgubtolVCEfO8sYqkk1MrUkk.jpg",
+      "/jfRKES68DsqGRXZxaS4q4nm2Hd2.jpg",
+      "/3L7CBMXLwHj52dGJdSys539w2gh.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Jacob Menache"
+    ],
+    "homepage": "https://www.hbomax.com/movies/josh-johnson-symphony/47fa368e-d91d-4da7-856b-32ff6c870733",
+    "networks": [],
+    "posters": [
+      "/ycJcUb7vvUV4vtHOPAX0zgXxDeV.jpg",
+      "/re4KYnmxjjat9eSgbttm9SL7pTB.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 74510,
+        "posterPath": "/jk7C5sIDHSGiJjBQz6bmPNP1WOF.jpg",
+        "title": "Kevin Hart: Laugh at My Pain",
+        "type": "movie"
+      },
+      {
+        "id": 23319,
+        "posterPath": "/jffjpqXw6W9x6etUSYBkMPEQWRY.jpg",
+        "title": "Jerry Seinfeld: I'm Telling You for the Last Time",
+        "type": "movie"
+      },
+      {
+        "id": 699198,
+        "posterPath": "/xEgv1ZupccVoMQ2ZCEWuO4GdjI.jpg",
+        "title": "Jimmy O. Yang: Good Deal",
+        "type": "movie"
+      },
+      {
+        "id": 444705,
+        "posterPath": "/lFGP9COk4X3sBqrkUpbQ78GdnZm.jpg",
+        "title": "Dave Chappelle: The Age of Spin",
+        "type": "movie"
+      },
+      {
+        "id": 444706,
+        "posterPath": "/jaHuxnzJy616w4Muv2NxZgQ9fUu.jpg",
+        "title": "Dave Chappelle: Deep in the Heart of Texas",
+        "type": "movie"
+      },
+      {
+        "id": 494368,
+        "posterPath": "/3dLJ4kSwnMGlHlR6AxwWqTsKJFs.jpg",
+        "title": "Dave Chappelle: The Bird Revelation",
+        "type": "movie"
+      },
+      {
+        "id": 185744,
+        "posterPath": "/uG7J72qZo8fUht8wE6xzjhzVjVi.jpg",
+        "title": "Amy Schumer: Mostly Sex Stuff",
+        "type": "movie"
+      },
+      {
+        "id": 696000,
+        "posterPath": "/qvAymJkltRoaxvievYiJfXGusD3.jpg",
+        "title": "Jerry Seinfeld: 23 Hours to Kill",
+        "type": "movie"
+      },
+      {
+        "id": 45523,
+        "posterPath": "/8mJMrrT4tkfZLMFvKQ0Hq6jlXbp.jpg",
+        "title": "Louis C.K.: Hilarious",
+        "type": "movie"
+      },
+      {
+        "id": 289339,
+        "posterPath": "/ijpc2gcdK5xrBX8uMYefh2S5378.jpg",
+        "title": "Chelsea Peretti: One of the Greats",
+        "type": "movie"
+      },
+      {
+        "id": 505159,
+        "posterPath": "/AdL5Vu9GcBlyC9T9bowojEOFs8X.jpg",
+        "title": "Chris Rock: Tamborine",
+        "type": "movie"
+      },
+      {
+        "id": 230158,
+        "posterPath": "/rGkwXZEP1zLV6HBSbDBjxi8wXCH.jpg",
+        "title": "Aziz Ansari: Buried Alive",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Josh Johnson"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -44,7 +144,9 @@
     }
   ],
   "id": 1675032,
-  "keywords": [],
+  "keywords": [
+    "stand-up comedy"
+  ],
   "languages": [
     {
       "code": "en",
@@ -53,9 +155,18 @@
   ],
   "originalTitle": "Josh Johnson: Symphony",
   "overview": "In his first HBO comedy special, comedian Josh Johnson debuts original material about our shared experiences as humans – tackling topics like family, religion, and relationships through his unique point of view and signature creativity.",
-  "popularity": 0.3559,
+  "popularity": 0.409,
   "posterPath": "/ycJcUb7vvUV4vtHOPAX0zgXxDeV.jpg",
-  "rating": 7.4,
+  "primaryTrailer": {
+    "key": "HcsolBWsZRk",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-05-06",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 7.2,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -85,7 +196,7 @@
     }
   },
   "runtime": 60,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -95,12 +206,15 @@
   "videos": [
     {
       "key": "HcsolBWsZRk",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-05-06",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 12,
+  "voteCount": 14,
   "watchProviders": {
     "AE": {
       "ads": [],

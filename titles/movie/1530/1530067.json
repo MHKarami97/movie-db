@@ -5,7 +5,7 @@
       "character": "Olivia Hammond",
       "id": 1413434,
       "name": "Jenny Boyd",
-      "profilePath": "/pcU0SM9LPMFi5BkYOMwVosmNeut.jpg"
+      "profilePath": "/hXSKpAR6zEkFxhop6EwkOzvIwz1.jpg"
     },
     {
       "character": "Nicholas Arthur Frederick Edward Pembrook",
@@ -67,7 +67,99 @@
   "externalIds": {
     "imdbId": "tt37970570"
   },
-  "fetchedAt": 1795981756507,
+  "extra": {
+    "backdrops": [
+      "/iCgpdzf21wjnNO7QHP9CpvjG7xQ.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Sophia Kiapos"
+    ],
+    "networks": [],
+    "posters": [
+      "/kZj8mogbWSSX07Yad2sWrGjnR3c.jpg",
+      "/1iySa03yPAuYGDzJRLHWZx4aL8Q.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 483104,
+        "posterPath": "/x0IGQsMzVbsF7noj5cCfEk1GU7s.jpg",
+        "title": "A Christmas Prince",
+        "type": "movie"
+      },
+      {
+        "id": 510938,
+        "posterPath": "/tpdLAbE4C7AMY77xFNguMX1XIb8.jpg",
+        "title": "The Matchmaker's Playbook",
+        "type": "movie"
+      },
+      {
+        "id": 369057,
+        "posterPath": "/hyMRbk3aVjc8E5eXZLtvAhRLDQ0.jpg",
+        "title": "A Prince for Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 65869,
+        "posterPath": "/sTexeAs91LXC3qp8SbI73pYsqVr.jpg",
+        "title": "Attraction",
+        "type": "movie"
+      },
+      {
+        "id": 850356,
+        "posterPath": "/8i70DDfrNeVuXCIf8vcWD1HM34j.jpg",
+        "title": "Gabriel's Rapture: Part I",
+        "type": "movie"
+      },
+      {
+        "id": 652776,
+        "posterPath": "/b52etPu2QqvuG042paidvYdJjpG.jpg",
+        "title": "A Christmas Princess",
+        "type": "movie"
+      },
+      {
+        "id": 435107,
+        "posterPath": "/qhflgkO1GHPKneXxbTSGEXgqGig.jpg",
+        "title": "A Royal Winter",
+        "type": "movie"
+      },
+      {
+        "id": 497411,
+        "posterPath": "/aYo2NBTFKySIRjT96fmIGSVmeWU.jpg",
+        "title": "Secret Millionaire",
+        "type": "movie"
+      },
+      {
+        "id": 516846,
+        "posterPath": "/lfDUbBcNncvxj4SWYQvo8VjOJkT.jpg",
+        "title": "Once Upon a Prince",
+        "type": "movie"
+      },
+      {
+        "id": 501689,
+        "posterPath": "/j8i0iUMww0QmPSjiPG4yEf21CVY.jpg",
+        "title": "Royal Matchmaker",
+        "type": "movie"
+      },
+      {
+        "id": 543342,
+        "posterPath": "/1n8xrAuu8la18SXw852tzy46lNO.jpg",
+        "title": "All of My Heart: The Wedding",
+        "type": "movie"
+      },
+      {
+        "id": 299582,
+        "posterPath": "/r7wDZesIEdn9UJgqBLzulbFRhCr.jpg",
+        "title": "A Royal Christmas",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Tosca Musk"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -85,8 +177,17 @@
   ],
   "originalTitle": "Royally Screwed",
   "overview": "A rebellious prince and a witty waitress collide in Manhattan, sparking a royal romance that tests tradition, tabloids, and the crown.",
-  "popularity": 0.8638,
+  "popularity": 0.5109,
   "posterPath": "/kZj8mogbWSSX07Yad2sWrGjnR3c.jpg",
+  "primaryTrailer": {
+    "key": "lnJs8poJfO8",
+    "language": "en",
+    "name": "Royally Screwed | Official Teaser",
+    "official": true,
+    "publishedAt": "2026-01-09",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7,
   "regionGaps": {
     "AE": {
@@ -116,7 +217,7 @@
     }
   },
   "runtime": 116,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Dating a prince isn’t what waitress Olivia Hammond ever imagined it would be.",
   "theatricalDate": null,
@@ -126,8 +227,11 @@
   "videos": [
     {
       "key": "lnJs8poJfO8",
+      "language": "en",
       "name": "Royally Screwed | Official Teaser",
       "official": true,
+      "publishedAt": "2026-01-09",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

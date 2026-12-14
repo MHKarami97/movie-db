@@ -40,7 +40,102 @@
   "externalIds": {
     "imdbId": "tt41103545"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/zQj4RkPuCOjz4hFQgPa9V7bchhk.jpg",
+      "/qLkCYPSdG3fQhETJmp4l1Ipfyd7.jpg",
+      "/83abowDIRGfM0yqlgnNEs5QVv2R.jpg",
+      "/4vD3gBJVHlxl1KYRbPydIsJYz6O.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Luke Wales"
+    ],
+    "homepage": "https://www.channel4.com/programmes/chernobyl-48-hours-to-escape",
+    "networks": [],
+    "posters": [
+      "/xJbD8e19ejw3ymNVuzT06cGKY81.jpg",
+      "/uvlOBcx9bhzi4fTsUI5iny7LGb8.jpg",
+      "/aaikXywyl2pN18QSakaVqiiT3Wp.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 848981,
+        "posterPath": "/t9otj0gqMwum9AzWslKNWhnQ5Mn.jpg",
+        "title": "9/11: Inside the President's War Room",
+        "type": "movie"
+      },
+      {
+        "id": 1457124,
+        "posterPath": "/wkK7w1XufrVL7qd4UzKyv0X6Gur.jpg",
+        "title": "Titanic: The Digital Resurrection",
+        "type": "movie"
+      },
+      {
+        "id": 446663,
+        "posterPath": "/n4t2g7NbHGu0c51jlQ2qlOZEhvr.jpg",
+        "title": "Andre the Giant",
+        "type": "movie"
+      },
+      {
+        "id": 26851,
+        "posterPath": "/9kTkv6o25fuWVSRu1AgOsF0cwz.jpg",
+        "title": "The Atomic Cafe",
+        "type": "movie"
+      },
+      {
+        "id": 1251636,
+        "posterPath": "/5GnpAw5BaQBNqYd4wE1IptYEVKd.jpg",
+        "title": "The Bloody Hundredth",
+        "type": "movie"
+      },
+      {
+        "id": 1149947,
+        "posterPath": "/ymxZSkcHheCYZPlQQhoV6Sc9hsM.jpg",
+        "title": "To End All War: Oppenheimer & the Atomic Bomb",
+        "type": "movie"
+      },
+      {
+        "id": 520789,
+        "posterPath": "/4uriaKkq1DgIZcBVRjJcU1xqs7Z.jpg",
+        "title": "The Accountant of Auschwitz",
+        "type": "movie"
+      },
+      {
+        "id": 26408,
+        "posterPath": "/prfxsyG4SnlnqqulavCJ4RksFUA.jpg",
+        "title": "The War Room",
+        "type": "movie"
+      },
+      {
+        "id": 1249216,
+        "posterPath": "/aPptrxudR2JEJd6rr4Bv4zO5d0Z.jpg",
+        "title": "Apollo 13: Survival",
+        "type": "movie"
+      },
+      {
+        "id": 347497,
+        "posterPath": "/r8yenzDNnHmIfP0es7n2xzOJTSQ.jpg",
+        "title": "Chaos on the Bridge",
+        "type": "movie"
+      },
+      {
+        "id": 361931,
+        "posterPath": "/qdr6Jx39KErvSeQFVREjxeEK4lk.jpg",
+        "title": "Ronaldo",
+        "type": "movie"
+      },
+      {
+        "id": 561325,
+        "posterPath": "/bf0Iim4D6XXrAAJGwHXyrWFqUz8.jpg",
+        "title": "Pavarotti",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -57,7 +152,26 @@
     }
   ],
   "id": 1655751,
-  "keywords": [],
+  "keywords": [
+    "radiation",
+    "cold war",
+    "evacuation",
+    "tragedy",
+    "educational",
+    "nuclear",
+    "atmospheric",
+    "pripyat",
+    "real time",
+    "grim",
+    "first responders",
+    "emergency services",
+    "chernobyl disaster (1986)",
+    "investigative",
+    "ukraine",
+    "history",
+    "tense",
+    "emotional"
+  ],
   "languages": [
     {
       "code": "en",
@@ -76,10 +190,33 @@
       "name": "Ukrainian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Lynette Nusbacher"
+    ],
+    "country": "United Kingdom",
+    "director": "Luke Wales",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Documentary"
+    ],
+    "imdbId": "tt41103545",
+    "imdbRating": 6.6,
+    "imdbVotes": 94,
+    "language": "English, Ukrainian",
+    "plot": "Witnesses, survivors and front-line heroes recall the first days of the Chernobyl disaster of April 1986. With rare archive footage of the world's worst ever nuclear accident.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNmUwYjc0ZjMtMGIzNy00NjM3LTg1N2MtZjU2NjZlODQxMTMxXkEyXkFqcGc@._V1_QL75_UY562_CR21,0,380,562_.jpg",
+    "released": "24 Apr 2026",
+    "runtimeMinutes": 68,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Chernobyl: 48 Hours To Escape",
   "overview": "Witnesses, survivors and front-line heroes recall the first days of the Chernobyl disaster of April 1986. Featuring rare archive footage of the world's worst ever nuclear accident.",
-  "popularity": 2.0989,
+  "popularity": 1.6364,
   "posterPath": "/xJbD8e19ejw3ymNVuzT06cGKY81.jpg",
+  "primaryTrailer": null,
   "rating": 6.8,
   "regionGaps": {
     "AE": {
@@ -109,7 +246,7 @@
     }
   },
   "runtime": 68,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

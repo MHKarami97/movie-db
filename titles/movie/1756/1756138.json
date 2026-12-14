@@ -60,6 +60,36 @@
       "id": 10872,
       "name": "Patton Oswalt",
       "profilePath": "/ljQvjbPmcIAl205Lb2Mu4CW8WO7.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 63220,
+      "name": "Kerri Kenney",
+      "profilePath": "/xamVMZJDIcEuclUNO1E5dVala9e.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 10713,
+      "name": "Eric Idle",
+      "profilePath": "/1Vj7Lvrl8OHby7AeOK1Z07JyeMp.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 37221,
+      "name": "Penn Jillette",
+      "profilePath": "/lxMpWaVKyeqZCxENRo1wu13iSTS.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 116805,
+      "name": "Paul Feig",
+      "profilePath": "/mE3eFY3gq1UQ7Rj2He2YbZ7PFya.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 1220694,
+      "name": "Mitchell Hurwitz",
+      "profilePath": "/uJXAEC6DZXpzuSwwyC496hvt4zR.jpg"
     }
   ],
   "companies": [
@@ -79,7 +109,100 @@
   "externalIds": {
     "imdbId": "tt9859238"
   },
-  "fetchedAt": 1796868487305,
+  "extra": {
+    "backdrops": [
+      "/hWqHYFw8cFkKKHzlMAHk0htDvaE.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Neil Berkeley",
+      "Bob Saget"
+    ],
+    "homepage": "https://www.netflix.com/title/81922437",
+    "networks": [],
+    "posters": [
+      "/gQjXr8XxVpskubxVACnRLHx5xIS.jpg",
+      "/cnBgxARqTjgNfpBtFMoyi9NYxlZ.jpg",
+      "/xpIXOeUsHGl9HLc32p7Z09tkh0t.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 568693,
+        "posterPath": "/gduS1BqSJ2Jg6XiG9HvR1IAtu60.jpg",
+        "title": "The Amazing Johnathan Documentary",
+        "type": "movie"
+      },
+      {
+        "id": 23626,
+        "posterPath": "/fUlTnmldkZQCSOy3nCAfire0SWM.jpg",
+        "title": "Blue Collar Comedy Tour: The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 762511,
+        "posterPath": "/mGQBQTyVqbGWiAMLPNdRuyyjQKO.jpg",
+        "title": "Kevin Hart: Zero F**ks Given",
+        "type": "movie"
+      },
+      {
+        "id": 169721,
+        "posterPath": "/wW67oDOsCfJc1Lv2tQj5IiKTHbZ.jpg",
+        "title": "Trevor Noah: You Laugh But It's True",
+        "type": "movie"
+      },
+      {
+        "id": 273641,
+        "posterPath": "/4FBfykfsiFHp3EPlG1rH7S5XwF3.jpg",
+        "title": "Jackass Presents: Bad Grandpa .5",
+        "type": "movie"
+      },
+      {
+        "id": 392891,
+        "posterPath": "/7oCDs7Wfz7CkcuhCiSialjkFdWJ.jpg",
+        "title": "Patton Oswalt: Talking for Clapping",
+        "type": "movie"
+      },
+      {
+        "id": 22975,
+        "posterPath": "/zguG43yzPkiiNOyR9P1HglVNYOl.jpg",
+        "title": "Richard Pryor: Live in Concert",
+        "type": "movie"
+      },
+      {
+        "id": 367735,
+        "posterPath": "/pzM9t33T2YUA7vaCb2GxaDrlTW1.jpg",
+        "title": "John Mulaney: The Comeback Kid",
+        "type": "movie"
+      },
+      {
+        "id": 20211,
+        "posterPath": "/omCkeQubfAtjJetFV2edOC3yhRB.jpg",
+        "title": "Robin Williams: Live on Broadway",
+        "type": "movie"
+      },
+      {
+        "id": 339927,
+        "posterPath": "/lFg4tx0jAYkgrcm1bPBlM0FbQvH.jpg",
+        "title": "Kevin Hart: What Now?",
+        "type": "movie"
+      },
+      {
+        "id": 484413,
+        "posterPath": "/toIObnxSGDtY1AepgWnFLUCrLHu.jpg",
+        "title": "Judah Friedlander: America Is the Greatest Country in the United States",
+        "type": "movie"
+      },
+      {
+        "id": 21923,
+        "posterPath": "/rK9eAYCr68dwv1mw4weaJu6Lx3W.jpg",
+        "title": "Richard Pryor: Live on the Sunset Strip",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -99,10 +222,41 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "David Alan Grier",
+      "Steve Martin",
+      "Martin Mull"
+    ],
+    "country": "United States",
+    "director": "Neil Berkeley, Bob Saget",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Documentary",
+      "Biography"
+    ],
+    "imdbId": "tt9859238",
+    "language": "English",
+    "plot": "Traces Martin Mull's restless reinvention from smoky folk clubs to primetime sitcoms to gallery walls, told in his own words and by the friends who watched it happen, including Steve Martin, Tom Waits, David Alan Grier and others.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZGU2ZTBmNmYtOWI1ZS00YzYyLWE5NGUtNDA4ZTZlYTg4YTg2XkEyXkFqcGc@._V1_QL75_UX468_.jpg",
+    "released": "07 Oct 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Who Is Martin Mull?",
   "overview": "Discover Martin Mull's restless reinvention from smoky folk clubs to primetime sitcoms to gallery walls, told in his own words and by the friends who watched it happen, including Steve Martin, Tom Waits, David Alan Grier and others.",
-  "popularity": 1.2589,
+  "popularity": 1.5929,
   "posterPath": "/gQjXr8XxVpskubxVACnRLHx5xIS.jpg",
+  "primaryTrailer": {
+    "key": "rb36KAQXIqw",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-09-21",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 5.8,
   "regionGaps": {
     "AE": {
@@ -132,7 +286,7 @@
     }
   },
   "runtime": 94,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -142,8 +296,11 @@
   "videos": [
     {
       "key": "rb36KAQXIqw",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-09-21",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

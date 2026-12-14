@@ -30,7 +30,96 @@
   "externalIds": {
     "imdbId": "tt43558405"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/pfcDfkG1tfrTTPsJsNoZ6DyGxAP.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Claudia Müller"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 290802,
+        "posterPath": "/lEsfJbN5BBw1wlqCvzxuBLGwitt.jpg",
+        "title": "Night Will Fall",
+        "type": "movie"
+      },
+      {
+        "id": 84330,
+        "posterPath": "/wPXxJSz36VjAkxa4MZ0C28uOdwA.jpg",
+        "title": "Room 237",
+        "type": "movie"
+      },
+      {
+        "id": 881198,
+        "posterPath": "/namFh1FM7BkCkiljALtgMXOoANI.jpg",
+        "title": "Tony Hawk: Until the Wheels Fall Off",
+        "type": "movie"
+      },
+      {
+        "id": 29047,
+        "posterPath": "/wQd4tf308KGwbUZeoDLPxgYqhiv.jpg",
+        "title": "The Kid Stays in the Picture",
+        "type": "movie"
+      },
+      {
+        "id": 493106,
+        "posterPath": "/h0O3e35W0xnkEaL8iXYvqYkZrRB.jpg",
+        "title": "Matangi / Maya / M.I.A.",
+        "type": "movie"
+      },
+      {
+        "id": 576017,
+        "posterPath": "/mDna51F8QfrJFZOgPGQUz3VKqsB.jpg",
+        "title": "For Sama",
+        "type": "movie"
+      },
+      {
+        "id": 46697,
+        "posterPath": "/bPgH9xOvGqMkH9pzZIrr3PCxrtC.jpg",
+        "title": "Hated: GG Allin and The Murder Junkies",
+        "type": "movie"
+      },
+      {
+        "id": 56224,
+        "posterPath": "/mhEUVtXc08I8hZSbexWnilXga1p.jpg",
+        "title": "Z Channel: A Magnificent Obsession",
+        "type": "movie"
+      },
+      {
+        "id": 653610,
+        "posterPath": "/2MB2FPNxdSlykbH7ghBltoBYnTH.jpg",
+        "title": "Disclosure",
+        "type": "movie"
+      },
+      {
+        "id": 380808,
+        "posterPath": "/xwQVkRJGCH59jGNPR78Aw8wzyZg.jpg",
+        "title": "Zero Days",
+        "type": "movie"
+      },
+      {
+        "id": 625561,
+        "posterPath": "/oNOXntnRY7dFrgu1x6bQQmWBVdu.jpg",
+        "title": "Travis Scott: Look Mom I Can Fly",
+        "type": "movie"
+      },
+      {
+        "id": 653579,
+        "posterPath": "/wR1b8w3fFPQR5wpbkekviLmo4wW.jpg",
+        "title": "Welcome to Chechnya",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Claudia Müller"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -46,10 +135,30 @@
       "name": "German"
     }
   ],
+  "omdb": {
+    "actors": [],
+    "country": "Germany",
+    "director": "Claudia Müller",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt43558405",
+    "language": "German",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTJiMmQwYWEtMDEwZS00MTdlLTg1MWYtMGFjNTJhZjBiYjE4XkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "released": "25 Feb 2027",
+    "runtimeMinutes": 90,
+    "writers": [
+      "Claudia Müller"
+    ],
+    "year": "2027"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Rebecca Horn - Die Seele der Dinge",
   "overview": "This film explores the complex body of work by Rebecca Horn, whose kinetic objects, installations, and films expanded the concept of art in the 20th century. Her work paved the way for future generations of artists. Director Claudia Müller explores Horn’s work within the context of her time and examines its significance in the present day.",
-  "popularity": 0.6826,
+  "popularity": 1.0813,
   "posterPath": "/sFSOLlPE0L85XTFZtZvb3QTTMH6.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -75,7 +184,7 @@
   },
   "releaseDates": {},
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

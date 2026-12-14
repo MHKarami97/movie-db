@@ -60,6 +60,18 @@
       "id": 5956188,
       "name": "Travarious Liggins",
       "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 1736711,
+      "name": "David Moncrief",
+      "profilePath": "/huedkhbPXRRpmtEQA3ES2eGF1aV.jpg"
+    },
+    {
+      "character": "JayBoy",
+      "id": 5956190,
+      "name": "Brendan M Stevens",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -80,7 +92,105 @@
     "imdbId": "tt36206126",
     "wikidataId": "Q138263937"
   },
-  "fetchedAt": 1795811653654,
+  "extra": {
+    "backdrops": [
+      "/mbWCuTLo4SpD3zFyWiYlGnQY6W8.jpg",
+      "/9x3W6hA0OvEhTmQRg6qkxiuKfu2.jpg",
+      "/y307lvhz4ZSutH3uAGKSA76B2bu.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Art Camacho"
+    ],
+    "networks": [],
+    "posters": [
+      "/ruNGo42Z0mguTz5CqxHU7csvVQw.jpg",
+      "/1RSdqh4Vz1lhN4jFnyVZVagvOsU.jpg",
+      "/3oAIqjfkL9cfUKukUZB4GJiDAP3.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 621870,
+        "posterPath": "/qnO3aXSqkKCDw5cEVyNUDexI4NJ.jpg",
+        "title": "Secret Society of Second-Born Royals",
+        "type": "movie"
+      },
+      {
+        "id": 1058537,
+        "posterPath": "/dKdKUSGQ9E0G73WPr9xIHrofpkT.jpg",
+        "title": "Angels Fallen: Warriors of Peace",
+        "type": "movie"
+      },
+      {
+        "id": 321068,
+        "posterPath": "/n75lUF6T2uvy1ZhVyjmdfaTfDT5.jpg",
+        "title": "Mythica: A Quest for Heroes",
+        "type": "movie"
+      },
+      {
+        "id": 25745,
+        "posterPath": "/lQ1iSUsD9PntzSDlnaIJC4Q3qY7.jpg",
+        "title": "The Gamers",
+        "type": "movie"
+      },
+      {
+        "id": 854467,
+        "posterPath": "/8y1rfKHot8DF0cQhGvKXtYsMjNx.jpg",
+        "title": "Indemnity",
+        "type": "movie"
+      },
+      {
+        "id": 54392,
+        "posterPath": "/t8ekJGjiFaPNIvANSgN46oVmbmw.jpg",
+        "title": "The Blue Lamp",
+        "type": "movie"
+      },
+      {
+        "id": 401689,
+        "posterPath": "/a2RjGmJPfk3Wcb8wMoLe5dkxeMj.jpg",
+        "title": "Mythica: The Godslayer",
+        "type": "movie"
+      },
+      {
+        "id": 839033,
+        "posterPath": "/23WCoDo6wzBfzbX7BGTNwVUqZfi.jpg",
+        "title": "The Lord of the Rings: The War of the Rohirrim",
+        "type": "movie"
+      },
+      {
+        "id": 53850,
+        "posterPath": "/i5WRZ8HPDwRvvJySTbd6OoqEJri.jpg",
+        "title": "Basilisk: The Serpent King",
+        "type": "movie"
+      },
+      {
+        "id": 125249,
+        "posterPath": "/AvzD3mrtokIzZOiV6zAG7geIo6F.jpg",
+        "title": "Batman",
+        "type": "movie"
+      },
+      {
+        "id": 843352,
+        "posterPath": "/k0L5ZQP4PjdNziVGvcOeaihXyCc.jpg",
+        "title": "Legend of the White Dragon",
+        "type": "movie"
+      },
+      {
+        "id": 21379,
+        "posterPath": "/z7PwIVnWYjXIRlOaByXMW6CmteV.jpg",
+        "title": "Bionicle 2: Legends of Metru Nui",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Anubis Heru",
+      "Sean Riggs",
+      "Caroline Roschman"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": 0,
   "genres": [
     {
@@ -106,8 +216,17 @@
   ],
   "originalTitle": "Lazarus: The Awakening",
   "overview": "A vigilante resurrected from death hunts a drug empire in Jackson, clashing with a kingpin, a reporter, and a city consumed by fentanyl. Justice becomes war.",
-  "popularity": 0.9033,
+  "popularity": 0.9227,
   "posterPath": "/ruNGo42Z0mguTz5CqxHU7csvVQw.jpg",
+  "primaryTrailer": {
+    "key": "3Dyd0KrFcaw",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-01-12",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.4,
   "regionGaps": {
     "AE": {
@@ -138,7 +257,7 @@
     }
   },
   "runtime": 87,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "In the dark he shall be the light.",
   "theatricalDate": "2026-02-20",
@@ -148,8 +267,11 @@
   "videos": [
     {
       "key": "3Dyd0KrFcaw",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-01-12",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

@@ -49,7 +49,99 @@
   "externalIds": {
     "imdbId": "tt26439541"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/nk8aBmkVxE4ALlmM7uvh7GjNMAb.jpg",
+      "/9dhHV72WZUeYnYn59KNL0ocuXSA.jpg",
+      "/lZ5cWWxnrMCHyFvioMbynoUb4u1.jpg",
+      "/37rR0aKSh4Hh4dKmXFxlnUZ7dL4.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Ram Kumar"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 51532,
+        "posterPath": "/sma7B0TJNGfXMzi5Ob9HZOsmsP8.jpg",
+        "title": "Prince Charming",
+        "type": "movie"
+      },
+      {
+        "id": 776561,
+        "posterPath": "/xJtBlQIJaioDugwl5ZQbgrMRSi5.jpg",
+        "title": "Strawberry Mansion",
+        "type": "movie"
+      },
+      {
+        "id": 269795,
+        "posterPath": "/rj0h3RnKX5CB8X5UE1PfpMSV4MP.jpg",
+        "title": "2:22",
+        "type": "movie"
+      },
+      {
+        "id": 16174,
+        "posterPath": "/qufo7G0OTQs1hMtO7B5axnCdm4E.jpg",
+        "title": "Snow Queen",
+        "type": "movie"
+      },
+      {
+        "id": 458005,
+        "posterPath": "/hagf4LA3FRD2o1wI3LhNzl0t5vo.jpg",
+        "title": "Zoe",
+        "type": "movie"
+      },
+      {
+        "id": 465136,
+        "posterPath": "/4UnME3icxSspwL0UoGZNSyyp7Xs.jpg",
+        "title": "Every Day",
+        "type": "movie"
+      },
+      {
+        "id": 353491,
+        "posterPath": "/i9GUSgddIqrroubiLsvvMRYyRy0.jpg",
+        "title": "The Dark Tower",
+        "type": "movie"
+      },
+      {
+        "id": 2270,
+        "posterPath": "/le1gPiqeWrCj5FkjBtcF9clFmdX.jpg",
+        "title": "Stardust",
+        "type": "movie"
+      },
+      {
+        "id": 487047,
+        "posterPath": "/q7Bsubh0n3PqjgCCj5UgXKN0fuJ.jpg",
+        "title": "A Witches' Ball",
+        "type": "movie"
+      },
+      {
+        "id": 10003,
+        "posterPath": "/z83Pxy1dSf8pJ0XiYCdTqs7jZUY.jpg",
+        "title": "The Saint",
+        "type": "movie"
+      },
+      {
+        "id": 487083,
+        "posterPath": "/7V1N8vMPNDw6be3MDiA4DC0s4Bv.jpg",
+        "title": "Paradise Hills",
+        "type": "movie"
+      },
+      {
+        "id": 455476,
+        "posterPath": "/qW4crfED8mpNDadSmMdi7ZDzhXF.jpg",
+        "title": "Knights of the Zodiac",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Ram Kumar"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -66,16 +158,42 @@
     }
   ],
   "id": 1318314,
-  "keywords": [],
+  "keywords": [
+    "time travel",
+    "romance",
+    "time paradox"
+  ],
   "languages": [
     {
       "code": "ta",
       "name": "Tamil"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Mamitha Baiju",
+      "Vishnu Vishal"
+    ],
+    "country": "India",
+    "director": "Ram Kumar",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbId": "tt26439541",
+    "language": "Tamil",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzgzZWQ1NTAtZTkzNi00NGVlLWEyNzQtOTQzZDZjYWFkYTI1XkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "released": "23 Oct 2026",
+    "writers": [
+      "Ram Kumar"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "இரண்டு வானம்",
   "overview": "",
-  "popularity": 1.9276,
+  "popularity": 2.5635,
   "posterPath": "/19F2dNaN0eE41OGT5h8eUtM528l.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -103,7 +221,7 @@
   },
   "releaseDates": {},
   "runtime": 158,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": null,

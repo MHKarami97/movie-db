@@ -60,6 +60,30 @@
       "id": 1257152,
       "name": "Igor Oznobikhin",
       "profilePath": "/j7vR3yx0bTFZg3zSng2TJ4mnV6N.jpg"
+    },
+    {
+      "character": "",
+      "id": 1149290,
+      "name": "Dima Bilan",
+      "profilePath": "/fEFI9ynmZGPfvwNyHRd6OgQsn7g.jpg"
+    },
+    {
+      "character": "",
+      "id": 5226545,
+      "name": "Valeriya Vasilevskaya",
+      "profilePath": "/8sX8TeMGR3gPXBTvAG2kvVViy9r.jpg"
+    },
+    {
+      "character": "",
+      "id": 2507166,
+      "name": "Lyusya Chebotina",
+      "profilePath": "/69fP9De7OVpIQxyrilR9BNfFCSA.jpg"
+    },
+    {
+      "character": "",
+      "id": 235916,
+      "name": "Mikhail Galustyan",
+      "profilePath": "/Ap0PBQoUn1nEB56hSJHwlgGUsGb.jpg"
     }
   ],
   "companies": [
@@ -80,7 +104,99 @@
     "imdbId": "tt42115018",
     "wikidataId": "Q142168980"
   },
-  "fetchedAt": 1796770576791,
+  "extra": {
+    "backdrops": [
+      "/9Lduv4oMQHYbcbnWE4vCIz2XPEM.jpg",
+      "/vBCON8pM9mmRzLyoNfpQbhjBAgV.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Mikhail Semichev",
+      "Roman Kim"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 776561,
+        "posterPath": "/xJtBlQIJaioDugwl5ZQbgrMRSi5.jpg",
+        "title": "Strawberry Mansion",
+        "type": "movie"
+      },
+      {
+        "id": 370902,
+        "posterPath": "/yPcejuI7ouDpDwc9Na2szgxfgZ1.jpg",
+        "title": "The Land of OZ",
+        "type": "movie"
+      },
+      {
+        "id": 666243,
+        "posterPath": "/3sLz2yv6vBDWqBbd8rdnNeoJ2kJ.jpg",
+        "title": "The Witcher: Nightmare of the Wolf",
+        "type": "movie"
+      },
+      {
+        "id": 28339,
+        "posterPath": "/sQPdz28o3LmEaknwwnKB8zqqIYF.jpg",
+        "title": "Hard to Die",
+        "type": "movie"
+      },
+      {
+        "id": 1312150,
+        "posterPath": "/u54OhdSaaLBh02Y4Nf5cETkh8Ku.jpg",
+        "title": "Ricky Gervais: Mortality",
+        "type": "movie"
+      },
+      {
+        "id": 43139,
+        "posterPath": "/d51I6HuDzwEk5CWZE4E4Uegz3WF.jpg",
+        "title": "The Horse's Mouth",
+        "type": "movie"
+      },
+      {
+        "id": 88491,
+        "posterPath": "/lmF4j7qaWy4MGgrXnfDXp8jRYZK.jpg",
+        "title": "Chapiteau Show: Love and Friendship - Part 1",
+        "type": "movie"
+      },
+      {
+        "id": 1007401,
+        "posterPath": "/8wyOdQRVrpoUb2wMdGHykaD17GM.jpg",
+        "title": "Mortal Kombat Legends: Snow Blind",
+        "type": "movie"
+      },
+      {
+        "id": 14166,
+        "posterPath": "/oTbmRS9OBqACIlgRkTqHIc1n6lO.jpg",
+        "title": "Pretty Persuasion",
+        "type": "movie"
+      },
+      {
+        "id": 1417677,
+        "posterPath": "/vBdVi94tI9AH3oNgNtVuHc6vYu7.jpg",
+        "title": "Bill Burr: Drop Dead Years",
+        "type": "movie"
+      },
+      {
+        "id": 227300,
+        "posterPath": "/pLmIFQu2fFB6YkYuYzBotKMFGqZ.jpg",
+        "title": "Stretch",
+        "type": "movie"
+      },
+      {
+        "id": 185574,
+        "posterPath": "/4roFbQgNik1M8oTN7anqihfNF2i.jpg",
+        "title": "Louis C.K.: Oh My God",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Andrey Shelkov",
+      "Maksim Tkachenko"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -93,18 +209,47 @@
     }
   ],
   "id": 1678247,
-  "keywords": [],
+  "keywords": [
+    "joyful"
+  ],
   "languages": [
     {
       "code": "ru",
       "name": "Russian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Philipp Kirkorov",
+      "Andrey Gaydulyan",
+      "Timur Batrutdinov"
+    ],
+    "country": "Russia",
+    "director": "Roman Kim, Mikhail Semichev",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Comedy",
+      "Fantasy",
+      "Music"
+    ],
+    "imdbId": "tt42115018",
+    "language": "Russian",
+    "plot": "All the inhabitants of the Far Far Away Kingdom are obsessed with three glorious heroes. Their battles are like rock concerts: they draw crowds of fans, merchandise is sold on every corner, and every child dreams of being like the...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzJkNWVjMTYtYzdhNC00ODdhLTg0Y2UtNDIxMjdkMzUyNzQyXkEyXkFqcGc@._V1_QL75_UY562_CR310,0,380,562_.jpg",
+    "released": "03 Dec 2026",
+    "writers": [
+      "Andrey Shelkov",
+      "Maksim Tkachenko"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Очень сказочные дела",
   "overview": "All the inhabitants of the Far Far Away Kingdom are obsessed with three glorious heroes. Their battles are like rock concerts: they draw crowds of fans, merchandise is sold on every corner, and every child dreams of being like them. Among them is forty-year-old Elemelya, a simple-minded and awkward boy who also happens to be the president of the Three Heroes fan club, which includes three other children. At the royal feast, trying to get closer to his idols, Elemelya accidentally disrupts the knights secret operation to capture Koschey Bedrosovich. Koschey disappears along with the royal daughter. Now Elemelya is despised by everyone: the people, the tsar, his own fan club-but most importantly, he has disappointed his idols. To set things right, Elemelya, along with the chatty gusli player Alyoshka, sets off on a long journey to Koshchey's underbelly. Awaiting them are Baba Yaga, who is selling a hut on chicken legs.",
-  "popularity": 1.1847,
+  "popularity": 1.2092,
   "posterPath": "/lfhIsnzwoJUzQvdtSmA3pm6mXRP.jpg",
-  "rating": 1,
+  "primaryTrailer": null,
+  "rating": 4,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -129,7 +274,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -137,6 +282,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 1,
+  "voteCount": 3,
   "watchProviders": {}
 }

@@ -51,7 +51,7 @@
     },
     {
       "id": 262220,
-      "logoPath": null,
+      "logoPath": "/9vKMyiL8IK1cucZNkgLoOYJ5Us6.png",
       "name": "E-Media Canary Projects"
     },
     {
@@ -80,7 +80,96 @@
   "externalIds": {
     "imdbId": "tt40000626"
   },
-  "fetchedAt": 1794864638140,
+  "extra": {
+    "backdrops": [
+      "/z26J6V208jBrxTigVwqrXvAQ0yR.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Beda Docampo Feijóo"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 25988,
+        "posterPath": "/bszp3HdnaBE6ptfio37vB3JckuL.jpg",
+        "title": "The Sleeping Dictionary",
+        "type": "movie"
+      },
+      {
+        "id": 364733,
+        "posterPath": "/cXyObe5aB63ueOndEXxXabgAvIi.jpg",
+        "title": "Blind",
+        "type": "movie"
+      },
+      {
+        "id": 1144443,
+        "posterPath": "/kBd17L811S97JESH9ma1pPMO0o0.jpg",
+        "title": "Follow My Voice",
+        "type": "movie"
+      },
+      {
+        "id": 745376,
+        "posterPath": "/xyGsnp4Ld5PmJYYWnfuYYoENhHt.jpg",
+        "title": "Hello, Goodbye, and Everything in Between",
+        "type": "movie"
+      },
+      {
+        "id": 14834,
+        "posterPath": "/8gmdToawg8gaSe9yWZjQ10v7noL.jpg",
+        "title": "Not Easily Broken",
+        "type": "movie"
+      },
+      {
+        "id": 1327766,
+        "posterPath": "/gvKobzhmQ5bmkSw87YzkWYuAXFJ.jpg",
+        "title": "The Heart Knows",
+        "type": "movie"
+      },
+      {
+        "id": 426203,
+        "posterPath": "/fQeaB97z2g0vdu0tvu0T9me1aJF.jpg",
+        "title": "Love Everlasting",
+        "type": "movie"
+      },
+      {
+        "id": 665894,
+        "posterPath": "/hqqEHkLUdOyoDYcvXi0lUEeQ748.jpg",
+        "title": "Really Love",
+        "type": "movie"
+      },
+      {
+        "id": 226857,
+        "posterPath": "/7WDqvNmy4p6IJx8JjvzOtaV2IRr.jpg",
+        "title": "Endless Love",
+        "type": "movie"
+      },
+      {
+        "id": 381707,
+        "posterPath": "/9xaIsuEW4HZitbh1ZGTqCDqyQi3.jpg",
+        "title": "Our Lovers",
+        "type": "movie"
+      },
+      {
+        "id": 15720,
+        "posterPath": "/mCUzyYDMHNdihZVTVH1g3KvTo8p.jpg",
+        "title": "The Man from Elysian Fields",
+        "type": "movie"
+      },
+      {
+        "id": 588656,
+        "posterPath": "/oxbnkrC2GWEVbkUPzwFi1QX1qbP.jpg",
+        "title": "El verano que vivimos",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Beda Docampo Feijóo"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -102,9 +191,18 @@
   ],
   "originalTitle": "Antes del Amor",
   "overview": "Two married couples living next door to each other become entangled in forbidden love. A powerful attraction develops between a special woman and her daring neighbor, with no idea where it will lead.",
-  "popularity": 0.7069,
+  "popularity": 0.5207,
   "posterPath": "/738JbQKeOPTTWk4DPCry8wvHdJz.jpg",
-  "rating": 7.6,
+  "primaryTrailer": {
+    "key": "lMBNDVNQEoA",
+    "language": "en",
+    "name": "BEFORE LOVE - TRAILER",
+    "official": false,
+    "publishedAt": "2026-06-04",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 7.7,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -129,7 +227,7 @@
   },
   "releaseDates": {},
   "runtime": 91,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Love sometimes comes late.",
   "theatricalDate": null,
@@ -139,11 +237,14 @@
   "videos": [
     {
       "key": "lMBNDVNQEoA",
+      "language": "en",
       "name": "BEFORE LOVE - TRAILER",
       "official": false,
+      "publishedAt": "2026-06-04",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 5,
+  "voteCount": 7,
   "watchProviders": {}
 }

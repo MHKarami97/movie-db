@@ -26,9 +26,106 @@
   ],
   "digitalDate": null,
   "externalIds": {
-    "imdbId": "tt39368109"
+    "imdbId": "tt39368109",
+    "wikidataId": "Q141733653"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/bk6klqWHsQmiSb0BlnSjPdMtXel.jpg",
+      "/fxnHholvsmAW1A4oPqxhcYDZYyf.jpg",
+      "/lCpzsKky79pb9bNORi5wACS20D9.jpg",
+      "/u7jl8XkSCHCmxjJAabuWEoJ7GBH.jpg",
+      "/pVmSWtF8NI0smzYM1NsbY1doowx.jpg",
+      "/5taBbIL4nK2xMcsNi5z3WhCzNk8.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Yulia Lokshina"
+    ],
+    "networks": [],
+    "posters": [
+      "/lTvLqNEb5wXsIt5zeaX9MkutTk4.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 936643,
+        "posterPath": "/pQOLNPHe4rwXl3RpKNa0VWjYNLR.jpg",
+        "title": "Marvel Studios Assembled: The Making of Hawkeye",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 89708,
+        "posterPath": "/qodkea4k0pNUmNTl5TJO2PdTqgW.jpg",
+        "title": "Samsara",
+        "type": "movie"
+      },
+      {
+        "id": 688335,
+        "posterPath": "/R0rmE1wDbxMb2W0MyDE3HKPhOR.jpg",
+        "title": "Close Encounters of the Fifth Kind",
+        "type": "movie"
+      },
+      {
+        "id": 23044,
+        "posterPath": "/gcsx9hJdVmfkrcC6a0qcxF01jqQ.jpg",
+        "title": "The September Issue",
+        "type": "movie"
+      },
+      {
+        "id": 961722,
+        "posterPath": "/cVdkjqmIipF2DCvDwt16BRv7e9o.jpg",
+        "title": "Sidney",
+        "type": "movie"
+      },
+      {
+        "id": 1492608,
+        "posterPath": "/mNEJdx9WSXeyMmkuQfTeY4zouNx.jpg",
+        "title": "John Candy: I Like Me",
+        "type": "movie"
+      },
+      {
+        "id": 603106,
+        "posterPath": "/dfxi1TZ5OwYMoz4OWjuQlcxI3VQ.jpg",
+        "title": "Capital in the Twenty-First Century",
+        "type": "movie"
+      },
+      {
+        "id": 26408,
+        "posterPath": "/prfxsyG4SnlnqqulavCJ4RksFUA.jpg",
+        "title": "The War Room",
+        "type": "movie"
+      },
+      {
+        "id": 8908,
+        "posterPath": "/r0JzNHSQNL7ya96bnGSroSNRUwf.jpg",
+        "title": "Maradona by Kusturica",
+        "type": "movie"
+      },
+      {
+        "id": 369769,
+        "posterPath": "/1ijxeCOlQHRvG3KA9oPxGGRi39s.jpg",
+        "title": "Under the Sun",
+        "type": "movie"
+      },
+      {
+        "id": 1596335,
+        "posterPath": "/A610QT1gWjhJ1dJrXP9qMm4JMLr.jpg",
+        "title": "The AI Doc: Or How I Became an Apocaloptimist",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Yulia Lokshina"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -37,7 +134,19 @@
     }
   ],
   "id": 1616181,
-  "keywords": [],
+  "keywords": [
+    "settler",
+    "paraguay",
+    "conspiracy theory",
+    "jungle",
+    "drop-out",
+    "nature",
+    "colonialism",
+    "conspiracy theorist",
+    "covid denier",
+    "anti-vaxxers",
+    "caazapá"
+  ],
   "languages": [
     {
       "code": "en",
@@ -58,8 +167,9 @@
   ],
   "originalTitle": "Im Umkreis des Paradieses",
   "overview": "In Caazapá, the “city of magic and legends”, two Paraguayan students are searching for happiness, gold and a magic bird. Their European dropout neighbours are hoping for freedom, healing and salvation from Armageddon. Everything has its price.",
-  "popularity": 0.8279,
+  "popularity": 0.997,
   "posterPath": "/lTvLqNEb5wXsIt5zeaX9MkutTk4.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -85,7 +195,7 @@
   },
   "releaseDates": {},
   "runtime": 120,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

@@ -60,6 +60,72 @@
       "id": 1804409,
       "name": "Jordan A. Nash",
       "profilePath": "/t9iKbfK5V7pGYpqQUyPiuzLqSZ7.jpg"
+    },
+    {
+      "character": "",
+      "id": 2407442,
+      "name": "Charlotte Dauphin",
+      "profilePath": "/8Wm6TJE4SQ0pUIgQMT4fyGC966j.jpg"
+    },
+    {
+      "character": "Dr. Chaudry",
+      "id": 2951273,
+      "name": "Seyan Sarvan",
+      "profilePath": "/pV9IoK5WlddNQMCDGCpxDtyrMtu.jpg"
+    },
+    {
+      "character": "City Bloke",
+      "id": 5632990,
+      "name": "Christopher Bonwell",
+      "profilePath": "/amhX763unNXK0gRp9wbXAcR03OZ.jpg"
+    },
+    {
+      "character": "Trick or Treater",
+      "id": 2952051,
+      "name": "Olivia Brody",
+      "profilePath": "/cRq9YhRThyHwsUnJ68Lg76fBkGa.jpg"
+    },
+    {
+      "character": "Waiter",
+      "id": 5982541,
+      "name": "Alexander Marks",
+      "profilePath": "/7cYXeYKa3NekYkphIquIGQMcwc8.jpg"
+    },
+    {
+      "character": "AA Group Member 1",
+      "id": 177596,
+      "name": "Patrick Pearson",
+      "profilePath": null
+    },
+    {
+      "character": "Resuscitation Doctor",
+      "id": 6158877,
+      "name": "Abigail Lee",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6158878,
+      "name": "Jordan Nash",
+      "profilePath": null
+    },
+    {
+      "character": "Cambridge University graduate",
+      "id": 6158879,
+      "name": "Winston Hayles",
+      "profilePath": null
+    },
+    {
+      "character": "Nurse Carmelita",
+      "id": 4891738,
+      "name": "Anjelica Serra",
+      "profilePath": null
+    },
+    {
+      "character": "Dr. Abaras Daughter",
+      "id": 6158880,
+      "name": "Tiffany Ohomina",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -96,7 +162,7 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
@@ -104,7 +170,100 @@
     "imdbId": "tt37439381",
     "wikidataId": "Q136408433"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/5xzG2Oj6X2JDJbcYshPV5TSdM4E.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Trudie Styler"
+    ],
+    "networks": [],
+    "posters": [
+      "/pI8iAUXmMwfKlzNn4sT8VT5TEL0.jpg",
+      "/cKiCvoH17UL2KRslgAF52rTMyHn.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 38031,
+        "posterPath": "/oBhnI8UZQzTkAH1LMEtrBUmfpjS.jpg",
+        "title": "You Will Meet a Tall Dark Stranger",
+        "type": "movie"
+      },
+      {
+        "id": 39053,
+        "posterPath": "/qkJ0rB1qf62TJ6thxEVRT7Eccqn.jpg",
+        "title": "Cyrus",
+        "type": "movie"
+      },
+      {
+        "id": 31016,
+        "posterPath": "/oJuZGjMUKsYJXSkLXdOZ9CePJhg.jpg",
+        "title": "Sidewalks of New York",
+        "type": "movie"
+      },
+      {
+        "id": 17956,
+        "posterPath": "/5uYv11zTTa83WMWwI3B6EOZtI0Z.jpg",
+        "title": "He Said, She Said",
+        "type": "movie"
+      },
+      {
+        "id": 22419,
+        "posterPath": "/1rRHC7aOlDiijXJHyy4hkwLdJck.jpg",
+        "title": "Camille",
+        "type": "movie"
+      },
+      {
+        "id": 17106,
+        "posterPath": "/tH8olC1mCnxqqby8xdNOiy15B1q.jpg",
+        "title": "Numb",
+        "type": "movie"
+      },
+      {
+        "id": 116014,
+        "posterPath": "/g0zh75AWArVtadhaNKZjs231TwF.jpg",
+        "title": "Enemies, a Love Story",
+        "type": "movie"
+      },
+      {
+        "id": 13650,
+        "posterPath": "/gO1rApi3dfHYUjKnB5JXOMvXxUd.jpg",
+        "title": "Delirious",
+        "type": "movie"
+      },
+      {
+        "id": 1421990,
+        "posterPath": "/yZWcrfj3mFf9LGItIFwa7DSkedz.jpg",
+        "title": "The Baltimorons",
+        "type": "movie"
+      },
+      {
+        "id": 100046,
+        "posterPath": "/yfecPCTuP8vNAijpjewznbKuzIu.jpg",
+        "title": "The Giant Mechanical Man",
+        "type": "movie"
+      },
+      {
+        "id": 48130,
+        "posterPath": "/toHIsXqxaLuqyTBIfzsqoPKibZO.jpg",
+        "title": "Edges of the Lord",
+        "type": "movie"
+      },
+      {
+        "id": 533550,
+        "posterPath": "/ucZnGl4GJoTuIoJV2cX74k0WfK3.jpg",
+        "title": "Breaking & Exiting",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Camille Griffin",
+      "Chloe King"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -128,10 +287,39 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Jordan A. Nash",
+      "Antonio Banderas",
+      "Richard E. Grant"
+    ],
+    "country": "United Kingdom",
+    "director": "Trudie Styler",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "imdbId": "tt37439381",
+    "language": "English",
+    "plot": "When a divorced couple's daughter falls ill, doctors tell her parents the only cure is for them to have another child who could save their sister.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTQ3NGY1YTgtNTNhMS00MzEyLWIyZmMtYzFiZDg1Zjc2NmQ3XkEyXkFqcGc@._V1_QL75_UY562_CR337,0,380,562_.jpg",
+    "released": "12 Sep 2026",
+    "rtScore": 45,
+    "runtimeMinutes": 122,
+    "writers": [
+      "Camille Griffin",
+      "Chloe King"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Up Against It",
   "overview": "Álvaro and his ex-wife Saffron attempt to set aside the drama of their messy divorce for the sake of their daughter Rose.",
-  "popularity": 1.3899,
-  "posterPath": "/cKiCvoH17UL2KRslgAF52rTMyHn.jpg",
+  "popularity": 1.4795,
+  "posterPath": "/pI8iAUXmMwfKlzNn4sT8VT5TEL0.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -161,7 +349,7 @@
     }
   },
   "runtime": 122,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2027-04-14",

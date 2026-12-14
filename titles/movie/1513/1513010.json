@@ -1,5 +1,5 @@
 {
-  "backdropPath": "/7ArLTU1YTaOH7mbRAPloAcCobZO.jpg",
+  "backdropPath": "/c57Cx4AhfQTbGPUaig26dMblXhC.jpg",
   "cast": [
     {
       "character": "",
@@ -65,7 +65,103 @@
     "imdbId": "tt31948486",
     "wikidataId": "Q137211885"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/c57Cx4AhfQTbGPUaig26dMblXhC.jpg",
+      "/7ArLTU1YTaOH7mbRAPloAcCobZO.jpg",
+      "/9JmQpvolilyv9joWJr8vQQbhwet.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "José Ángel Alayón Dévora"
+    ],
+    "networks": [],
+    "posters": [
+      "/v6Kn4e4oRJeOua3KYqSxONdNPPQ.jpg",
+      "/vDNeGu0474ccqT9ZCsGj9QauXvl.jpg",
+      "/2VBFFFOyFIW5ZZM4Lx1MOHnB1rq.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 62395,
+        "posterPath": "/w4uW544NZnP9gAtYigkJCewDmi1.jpg",
+        "title": "The Miracle of Marcelino",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 958186,
+        "posterPath": "/gBIQrOpneWqOYA1ZBIvaClm8zuH.jpg",
+        "title": "Tótem",
+        "type": "movie"
+      },
+      {
+        "id": 544415,
+        "posterPath": "/416Pzzz2xzkSEOdiGMz1EOrKcBm.jpg",
+        "title": "Tigertail",
+        "type": "movie"
+      },
+      {
+        "id": 1300607,
+        "posterPath": "/fX3Q5hxUAUs1k8JQkNTwFpBd6BC.jpg",
+        "title": "Lucca's World",
+        "type": "movie"
+      },
+      {
+        "id": 259611,
+        "posterPath": "/rjdJN48tBaLB7HdmyzBnlypXvPj.jpg",
+        "title": "Frontera",
+        "type": "movie"
+      },
+      {
+        "id": 591629,
+        "posterPath": "/uGLbtsn1yzRMe8rTVN8jGo4naYf.jpg",
+        "title": "Lady Driver",
+        "type": "movie"
+      },
+      {
+        "id": 541339,
+        "posterPath": "/eCy2Kz2EKEP4axNzcBpgXKtEXCU.jpg",
+        "title": "The Good Girls",
+        "type": "movie"
+      },
+      {
+        "id": 113294,
+        "posterPath": "/wrsIUs4esWv3oncNpRI4ERon4bF.jpg",
+        "title": "Fast Girls",
+        "type": "movie"
+      },
+      {
+        "id": 24747,
+        "posterPath": "/wzbV4jsCWZqOEAmyjjGemLNZbK7.jpg",
+        "title": "Bobby Jones: Stroke of Genius",
+        "type": "movie"
+      },
+      {
+        "id": 9815,
+        "posterPath": "/ih87q15J13ntUPsLvNNO9nGsRtn.jpg",
+        "title": "Goal II: Living the Dream",
+        "type": "movie"
+      },
+      {
+        "id": 785522,
+        "posterPath": "/e8yxFPOvNmhlfUXBqiNvvpMI4t5.jpg",
+        "title": "Skater Girl",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Marina Alberti",
+      "Samuel M. Delgado"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -83,8 +179,17 @@
   ],
   "originalTitle": "La Lucha",
   "overview": "On the arid island of Fuerteventura, Miguel and his daughter Mariana struggle to move forward after his wife’s death, a loss that has set them adrift. Traditional wrestling is all they know, their way of making a place in the world. But Miguel’s body is failing him, and Mariana’s anger is pushing her to break the rules. As the championship final approaches, father and daughter find themselves on uncertain ground, searching for a way back to each other before it’s too late.",
-  "popularity": 0.7436,
-  "posterPath": "/vDNeGu0474ccqT9ZCsGj9QauXvl.jpg",
+  "popularity": 0.9843,
+  "posterPath": "/v6Kn4e4oRJeOua3KYqSxONdNPPQ.jpg",
+  "primaryTrailer": {
+    "key": "yuLvzwI3dHM",
+    "language": "en",
+    "name": "DANCE OF THE LIVING - International Trailer",
+    "official": false,
+    "publishedAt": "2025-09-17",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 8.3,
   "regionGaps": {
     "AE": {
@@ -114,7 +219,7 @@
     }
   },
   "runtime": 92,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -124,8 +229,11 @@
   "videos": [
     {
       "key": "yuLvzwI3dHM",
+      "language": "en",
       "name": "DANCE OF THE LIVING - International Trailer",
       "official": false,
+      "publishedAt": "2025-09-17",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

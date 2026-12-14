@@ -60,6 +60,54 @@
       "id": 3786218,
       "name": "Alvise Rigo",
       "profilePath": "/qwlBBDhDwbDl3lfn1mCGsMvpJJp.jpg"
+    },
+    {
+      "character": "",
+      "id": 6199462,
+      "name": "Lorenzo Franzin",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 1902043,
+      "name": "Marco Aceti",
+      "profilePath": "/xCScEKUnLpJp8bPkO8pdSBaBQtr.jpg"
+    },
+    {
+      "character": "",
+      "id": 6253751,
+      "name": "Bora Ayracman",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 4697127,
+      "name": "Martina Ballardini",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6253753,
+      "name": "Francesca Ripari",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 3323079,
+      "name": "Annagaia Marchioro",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 66872,
+      "name": "Amanda Lear",
+      "profilePath": "/6rgnu2KQVpjMmHpF2ShUUOagrCi.jpg"
+    },
+    {
+      "character": "",
+      "id": 6742729,
+      "name": "Franco Ciotoli",
+      "profilePath": "/5Z2rjr2Be5HxMIc3sKRYybBtehN.jpg"
     }
   ],
   "companies": [
@@ -79,14 +127,19 @@
       "name": "Faros Film"
     },
     {
-      "id": 19079,
-      "logoPath": "/3hskOJPppWrWq7gZaBJzP7aFB9.png",
-      "name": "Sky"
-    },
-    {
       "id": 297877,
       "logoPath": null,
       "name": "A1 Picture"
+    },
+    {
+      "id": 21649,
+      "logoPath": "/6Ji6E59Wt9O4VA6nqwAd6RW7ijs.png",
+      "name": "Sky Cinema"
+    },
+    {
+      "id": 14016,
+      "logoPath": "/snclwsIZQbgvqYCBJP8fqNlCA5y.png",
+      "name": "MiC"
     }
   ],
   "countries": [
@@ -99,7 +152,99 @@
   "externalIds": {
     "imdbId": "tt39787583"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/ugJZz21COQ53EPyI44PVuCA15OG.jpg",
+      "/fWQuEdwJRmWeh5z6WESvFsHEdlf.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Ferzan Özpetek"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1013869,
+        "posterPath": "/kdk0lLZdvtG3QbKYHp1chcIEGEV.jpg",
+        "title": "Finally Dawn",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 1212271,
+        "posterPath": "/9XTM42IJST6lwPxtK2iUwNaFvCT.jpg",
+        "title": "Eleanor the Great",
+        "type": "movie"
+      },
+      {
+        "id": 565341,
+        "posterPath": "/dXkv8lkX9gdJyUxxrulJ2PWzidI.jpg",
+        "title": "The Sound of Silence",
+        "type": "movie"
+      },
+      {
+        "id": 69557,
+        "posterPath": "/5llEDfwte6SnAd2grP065N95yeo.jpg",
+        "title": "The Pumpkin Eater",
+        "type": "movie"
+      },
+      {
+        "id": 113294,
+        "posterPath": "/wrsIUs4esWv3oncNpRI4ERon4bF.jpg",
+        "title": "Fast Girls",
+        "type": "movie"
+      },
+      {
+        "id": 38557,
+        "posterPath": "/bXIlE2QVIarVug9wpyPIz2xiWxf.jpg",
+        "title": "The River",
+        "type": "movie"
+      },
+      {
+        "id": 1013221,
+        "posterPath": "/yVYTR3TA8c3eoHPAg2lwt3UBWmK.jpg",
+        "title": "100 Sundays",
+        "type": "movie"
+      },
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 259611,
+        "posterPath": "/rjdJN48tBaLB7HdmyzBnlypXvPj.jpg",
+        "title": "Frontera",
+        "type": "movie"
+      },
+      {
+        "id": 45806,
+        "posterPath": "/4GavXEdItxmP51soWRPPMVRQweV.jpg",
+        "title": "Nothing Personal",
+        "type": "movie"
+      },
+      {
+        "id": 88875,
+        "posterPath": "/hFGpoV5hDewXyBvjd44ajO58Sxw.jpg",
+        "title": "The Effect of Gamma Rays on Man-in-the-Moon Marigolds",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Ferzan Özpetek",
+      "Carlotta Corradi",
+      "Elisa Casseri"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -115,12 +260,37 @@
       "name": "Italian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Miguel Ángel Silvestre",
+      "Sabrina Ferilli",
+      "Luca Argentero"
+    ],
+    "country": "Italy",
+    "director": "Ferzan Özpetek",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "imdbId": "tt39787583",
+    "language": "Italian",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTcwNjI3ODM3Nl5BMl5BanBnXkFtZTgwNzcyNzI4NTE@._V1_QL75_UX280_CR0,24,280,280_.jpg",
+    "released": "17 Dec 2026",
+    "writers": [
+      "Elisa Casseri",
+      "Carlotta Corradi",
+      "Ferzan Özpetek"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Nella gioia e nel dolore",
-  "overview": "A group of friends, and the power of memory.",
-  "popularity": 1.2201,
+  "overview": "For Better And For Worse follows the life of Adriana Parigi, a cinema diva beloved by the public and surrounded by deep, meaningful relationships. With a circle of trusted friends, a marriage that has evolved over the years, and a passionate, secret love that was never fully realized, her emotional life reaches its peak. Yet, at the very height of her career, Adriana begins to slowly unravel. Time and truth blur into a vortex that forces both her and those around her to confront themselves. It becomes a race against time—an attempt to halt its passage and render every moment eternal, while rediscovering the indestructible strength of true bonds.",
+  "popularity": 2.1353,
   "posterPath": "/3JMWodmlFZj0SFzQ1z03pHFlh3A.jpg",
   "primaryTrailer": null,
-  "rating": 0,
+  "rating": 8.5,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -144,15 +314,15 @@
     }
   },
   "releaseDates": {},
-  "runtime": null,
-  "schemaVersion": 3,
-  "status": "In Production",
+  "runtime": 136,
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "For Better And For Worse",
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 0,
+  "voteCount": 2,
   "watchProviders": {}
 }

@@ -23,7 +23,7 @@
       "character": "Piero, papà di Leo",
       "id": 1194407,
       "name": "Sergio Pierattini",
-      "profilePath": "/gaxyTukKsStXmBLMGWoimU6JN1m.jpg"
+      "profilePath": null
     },
     {
       "character": "Pasquale",
@@ -84,7 +84,100 @@
   "externalIds": {
     "imdbId": "tt40071798"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/ehzfjmfO5BD0ZOsTJ8p8qCLdul.jpg",
+      "/ixnTsOODYBZ6WTiy6JCDpwFlhbT.jpg",
+      "/r9F2naUmSfrEvvhW9iXDjaiQTZV.jpg",
+      "/pJ00U1EiGuaQDDAdzqRFZF6bjZG.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Niccolò Gentili"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 523773,
+        "posterPath": "/vdSSmzYKqViKH7mkQwgOVSALrOO.jpg",
+        "title": "Little Italy",
+        "type": "movie"
+      },
+      {
+        "id": 30528,
+        "posterPath": "/qMAvEXDLLhIKJzCSiMUgn1ypsO4.jpg",
+        "title": "Bye Bye Love",
+        "type": "movie"
+      },
+      {
+        "id": 800301,
+        "posterPath": "/uJJYCo87r6qtsaTRENatoYuE9pI.jpg",
+        "title": "What's Love Got to Do with It?",
+        "type": "movie"
+      },
+      {
+        "id": 432789,
+        "posterPath": "/r7tDHGsFzHY0YBCaaNctvAxZhpc.jpg",
+        "title": "The Incredible Jessica James",
+        "type": "movie"
+      },
+      {
+        "id": 803104,
+        "posterPath": "/mpwXOeSSQdBjUpyQqf6YHYbSTFO.jpg",
+        "title": "Sex Appeal",
+        "type": "movie"
+      },
+      {
+        "id": 1321439,
+        "posterPath": "/A0KRoR842OgNByCfw9iFHbWoeR9.jpg",
+        "title": "The Wrong Paris",
+        "type": "movie"
+      },
+      {
+        "id": 627103,
+        "posterPath": "/5NyNfNop1gOLapYUdCA2VwCwbvk.jpg",
+        "title": "Love, Weddings & Other Disasters",
+        "type": "movie"
+      },
+      {
+        "id": 706510,
+        "posterPath": "/p0aJ42yUp5pS4MdPKP69VRZ2Gkp.jpg",
+        "title": "Desperados",
+        "type": "movie"
+      },
+      {
+        "id": 6373,
+        "posterPath": "/5BdJ9K9NGpbCSmjIZpuZJgMf4ie.jpg",
+        "title": "The Very Thought of You",
+        "type": "movie"
+      },
+      {
+        "id": 1181678,
+        "posterPath": "/6PQJsmuvSMZQMmlJfTpjIkrizUh.jpg",
+        "title": "¿Quieres ser mi hijo?",
+        "type": "movie"
+      },
+      {
+        "id": 1618945,
+        "posterPath": "/9wBzRaeWfELNOPmcvOVTmB3kDEl.jpg",
+        "title": "Yoh! Bestie",
+        "type": "movie"
+      },
+      {
+        "id": 24014,
+        "posterPath": "/yzBniSVhbXrGTRmyAH0k276NFzJ.jpg",
+        "title": "Let's Make Love",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Lisa Nur Sultan",
+      "Niccolò Gentili"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -106,9 +199,10 @@
   ],
   "originalTitle": "Dov’è la fiesta?",
   "overview": "Leo and Irene have been dating for three months, ever since they fell in love at first sight on the beltway. But they haven’t yet faced that moment—the one when you ask yourself, “What are we to each other?” Just on the evening when they finally meet to talk about it, his new car is stolen right outside her house. The party’s over. The theft will plunge them into a frantic, crazy week filled with police stations, insurance companies, DMV offices, roommates, security guards, thieves, fathers, and nuns. The week they lost a car but—perhaps—found love.",
-  "popularity": 0.6827,
+  "popularity": 0.9982,
   "posterPath": "/gtTw3Pbf0jj69Xq1nnHDXRztpEb.jpg",
-  "rating": 5.1,
+  "primaryTrailer": null,
+  "rating": 6.4,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -133,7 +227,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -141,6 +235,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 7,
+  "voteCount": 11,
   "watchProviders": {}
 }

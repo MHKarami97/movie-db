@@ -32,7 +32,101 @@
     "imdbId": "tt39104671",
     "wikidataId": "Q142354391"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/Z7u8mP5IbwGE2nK0TNXD8JR86g.jpg",
+      "/4b7GLDvVw2EQCOGMLP0R54TrfY5.jpg",
+      "/ajhvyigIYdZJvRbxEy3JA0ascdI.jpg",
+      "/h9GDP54rX711nPKufHd6vh6dkH4.jpg",
+      "/8fQzXOt3T98B5RtTS9bAhLycLTP.jpg"
+    ],
+    "collection": "Checker Tobi Sammlung",
+    "creators": [],
+    "directors": [
+      "Antonia Simm"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 80714,
+        "posterPath": "/rkpZ33Ph5wFi85NZvHDA27aoKSq.jpg",
+        "title": "Famous Five",
+        "type": "movie"
+      },
+      {
+        "id": 527400,
+        "posterPath": "/vwa0DgR2tHMouIDTJWje2k7Pp30.jpg",
+        "title": "Come Away",
+        "type": "movie"
+      },
+      {
+        "id": 249053,
+        "posterPath": "/bFloolev7iM4i0nBR6qgvNnRvkW.jpg",
+        "title": "Famous Five 3",
+        "type": "movie"
+      },
+      {
+        "id": 36085,
+        "posterPath": "/aRwtmNgjumBwFzE8Gc7Cze2soc1.jpg",
+        "title": "The Crocodiles Strike Back",
+        "type": "movie"
+      },
+      {
+        "id": 1178532,
+        "posterPath": "/2jcQNxdAt6ory848JlVGIuKbuKe.jpg",
+        "title": "Moon the Panda",
+        "type": "movie"
+      },
+      {
+        "id": 43643,
+        "posterPath": "/30KfICHg6aPUiAYy4sy7zA9TFA.jpg",
+        "title": "White Fang 2: Myth of the White Wolf",
+        "type": "movie"
+      },
+      {
+        "id": 422742,
+        "posterPath": "/pkJEkOOr1qn5HLGGhkJ0bTTPVET.jpg",
+        "title": "Jim Button and Luke the Engine Driver",
+        "type": "movie"
+      },
+      {
+        "id": 476389,
+        "posterPath": "/1g9R5lpmJ77kRcx4agxc3oIzN1C.jpg",
+        "title": "Anastasia: Once Upon a Time",
+        "type": "movie"
+      },
+      {
+        "id": 657811,
+        "posterPath": "/ffhVZGWhQdy2RY2EukRr4aQilu5.jpg",
+        "title": "Lassie Come Home",
+        "type": "movie"
+      },
+      {
+        "id": 616180,
+        "posterPath": "/ySWayaStxjpTXuwyRdKrPkicBFI.jpg",
+        "title": "Jim Button and the Wild 13",
+        "type": "movie"
+      },
+      {
+        "id": 175806,
+        "posterPath": "/nvOHxVRIB6yGRMWvRkcr7sx8hLj.jpg",
+        "title": "Famous Five 2",
+        "type": "movie"
+      },
+      {
+        "id": 519473,
+        "posterPath": "/g805FevFI8BkmvorvyITZ1kGJcr.jpg",
+        "title": "Nancy Drew and the Hidden Staircase",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Antonia Simm"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -45,7 +139,9 @@
     }
   ],
   "id": 1427836,
-  "keywords": [],
+  "keywords": [
+    "woman director"
+  ],
   "languages": [
     {
       "code": "de",
@@ -54,7 +150,7 @@
   ],
   "originalTitle": "Checker Tobi 3 - Die heimliche Herrscherin der Erde",
   "overview": "Tobi revisits an old childhood riddle: Who leaves the deepest traces in the earth? His search takes him to places like Madagascar, Spitsbergen, and Mexico, where he uncovers what connects them and finds the answer he was missing as a child.",
-  "popularity": 0.7494,
+  "popularity": 0.6944,
   "posterPath": "/fBrCsda9YUhrx6f2YGcWCIXkAK6.jpg",
   "primaryTrailer": null,
   "rating": 7.8,
@@ -82,7 +178,7 @@
   },
   "releaseDates": {},
   "runtime": 94,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

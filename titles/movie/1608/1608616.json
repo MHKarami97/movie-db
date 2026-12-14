@@ -60,6 +60,24 @@
       "id": 2041998,
       "name": "Miguel Rivas",
       "profilePath": "/hoaEFH0lTkTzZbk9uWIayFXOobv.jpg"
+    },
+    {
+      "character": "Chris",
+      "id": 1706760,
+      "name": "Khalid Karim",
+      "profilePath": "/hbITlhVxW8Vu6b0ohkyk53MY6lo.jpg"
+    },
+    {
+      "character": "Marie",
+      "id": 2131692,
+      "name": "Chantelle Han",
+      "profilePath": "/6q2Xw0JiHludui7OKa5c1f5IcCX.jpg"
+    },
+    {
+      "character": "Grand Daughter (uncredited)",
+      "id": 6261586,
+      "name": "Mackenzie Karner",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -86,14 +104,113 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt39141493"
   },
-  "fetchedAt": 1793504874718,
+  "extra": {
+    "backdrops": [
+      "/rv5C0uUAZtEyb5x9N8Wchjgfqhr.jpg",
+      "/t3Obe79gg7Hi3YLFECWcRwuhfdJ.jpg",
+      "/4fNGAxlcjKuL798Jl3UQK8JCsPl.jpg",
+      "/ccqWKldl1zR3fpH9H2Gym47kEyQ.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Elizabeth Farrer"
+    ],
+    "homepage": "https://www.hallmarkchannel.com/because-of-cupid",
+    "networks": [],
+    "posters": [
+      "/qLcGqmRs8pMUxYshdqXy7ECg7BX.jpg",
+      "/jTl2cXx2UauFVayjgrhCfOYE9NK.jpg",
+      "/l2sd1U8vvZEgNCrnDfo2AgYZRSe.jpg",
+      "/5pMdtWSMwgEFpgnefIitdIyZpjl.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 377428,
+        "posterPath": "/2iU19KivcXMk27837pwsVv6wcTj.jpg",
+        "title": "All Things Valentine",
+        "type": "movie"
+      },
+      {
+        "id": 158150,
+        "posterPath": "/vpZavsKDpoAyNoeXFTpVW8Q6R8A.jpg",
+        "title": "How to Fall in Love",
+        "type": "movie"
+      },
+      {
+        "id": 574933,
+        "posterPath": "/gqOOpzYVnXprhlhikegqJxfw9fq.jpg",
+        "title": "Valentine in the Vineyard",
+        "type": "movie"
+      },
+      {
+        "id": 315134,
+        "posterPath": "/9ozs4hUFvbnh24XG86JMWKrQz7P.jpg",
+        "title": "Surprised by Love",
+        "type": "movie"
+      },
+      {
+        "id": 809340,
+        "posterPath": "/oz71mRn4UeiE7wr7KV5mUwsncA3.jpg",
+        "title": "Her Pen Pal",
+        "type": "movie"
+      },
+      {
+        "id": 1321439,
+        "posterPath": "/A0KRoR842OgNByCfw9iFHbWoeR9.jpg",
+        "title": "The Wrong Paris",
+        "type": "movie"
+      },
+      {
+        "id": 971503,
+        "posterPath": "/d6ncfmoJksPy7ApH587XOmHcN5x.jpg",
+        "title": "A Merry Christmas Wish",
+        "type": "movie"
+      },
+      {
+        "id": 647325,
+        "posterPath": "/sdn5NdFMcsub3QUwlovOA9fPJoW.jpg",
+        "title": "The Thing About Harry",
+        "type": "movie"
+      },
+      {
+        "id": 690211,
+        "posterPath": "/pBe7UPnqfEsMesPqx4j3pHmfYJr.jpg",
+        "title": "Love on Harbor Island",
+        "type": "movie"
+      },
+      {
+        "id": 1026941,
+        "posterPath": "/oxA95knlryWfwtR52kb7sKGNSsy.jpg",
+        "title": "Christmas at the Drive-In",
+        "type": "movie"
+      },
+      {
+        "id": 795980,
+        "posterPath": "/50dVUPdEI1qWhiTnIWN3NIZqftn.jpg",
+        "title": "As Luck Would Have It",
+        "type": "movie"
+      },
+      {
+        "id": 932430,
+        "posterPath": "/zVgRfuBvsFTU4mFvDt1Qlqo1CRo.jpg",
+        "title": "Prom Pact",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Amy Meyerson",
+      "Kevin Duda"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -110,13 +227,17 @@
     }
   ],
   "id": 1608616,
-  "keywords": [],
+  "keywords": [
+    "valentine's day",
+    "playful"
+  ],
   "languages": [],
   "originalTitle": "Because of Cupid",
   "overview": "Best friends Naomi and Marcus participate in a Valentine's Day mocktail competition but things go awry when Cupid interferes with a love potion that affects Marcus and several of their friends.",
-  "popularity": 0.8721,
+  "popularity": 0.5305,
   "posterPath": "/qLcGqmRs8pMUxYshdqXy7ECg7BX.jpg",
-  "rating": 7.5,
+  "primaryTrailer": null,
+  "rating": 7.4,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -145,7 +266,7 @@
     }
   },
   "runtime": 85,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -155,12 +276,15 @@
   "videos": [
     {
       "key": "p0hXoOPO81A",
+      "language": "en",
       "name": "Sneak Peek | Because of Cupid | Starring Amy Groening and Evan Roderick",
       "official": true,
+      "publishedAt": "2026-02-04",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 13,
+  "voteCount": 14,
   "watchProviders": {
     "US": {
       "ads": [],

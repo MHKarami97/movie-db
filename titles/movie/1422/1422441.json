@@ -60,6 +60,12 @@
       "id": 4268716,
       "name": "Mariola Cubells",
       "profilePath": null
+    },
+    {
+      "character": "Radio locutor",
+      "id": 1294750,
+      "name": "Carles Francino",
+      "profilePath": "/zi577r6QirTUG7lDXa9eLUf0sOr.jpg"
     }
   ],
   "companies": [
@@ -90,7 +96,98 @@
     "imdbId": "tt38632412",
     "wikidataId": "Q136484794"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/w29WS1Tjdu1PI2HoJ532hgbj5mr.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Javier Ruiz Caldera"
+    ],
+    "networks": [],
+    "posters": [
+      "/7dQh9G8PTx6vhRxioseqDUDHuwP.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1034168,
+        "posterPath": "/ozGEBpK6BtLoQhEM4WkGnqBmT0W.jpg",
+        "title": "The 12 Days of Christmas Eve",
+        "type": "movie"
+      },
+      {
+        "id": 521844,
+        "posterPath": "/pUeMpXt2iJIevr8qWq81tpacL2R.jpg",
+        "title": "The Wedding Year",
+        "type": "movie"
+      },
+      {
+        "id": 901908,
+        "posterPath": "/3gT6LThQL32bToudOdqZ0U8QgL8.jpg",
+        "title": "The Key Game",
+        "type": "movie"
+      },
+      {
+        "id": 1471345,
+        "posterPath": "/21WlZtv1GZgiD2qAVHOkg63LRmU.jpg",
+        "title": "Homo Argentum",
+        "type": "movie"
+      },
+      {
+        "id": 560044,
+        "posterPath": "/9WrMmjdZvpxLQh1tCQ9tOd1asOb.jpg",
+        "title": "The Willoughbys",
+        "type": "movie"
+      },
+      {
+        "id": 24032,
+        "posterPath": "/9QrIWpKS24thkL0g4HrRYAznFDV.jpg",
+        "title": "Oh, God!",
+        "type": "movie"
+      },
+      {
+        "id": 91739,
+        "posterPath": "/kDUEegV4P8odhUTjHE2e2kWMZo3.jpg",
+        "title": "Much Ado About Nothing",
+        "type": "movie"
+      },
+      {
+        "id": 1175842,
+        "posterPath": "/4RK77mDqTa5TOxVaVRNecfjhkAr.jpg",
+        "title": "Momo",
+        "type": "movie"
+      },
+      {
+        "id": 756187,
+        "posterPath": "/jJ07f8DTdeWnCKCwDzB4htLXKBN.jpg",
+        "title": "Sneakerella",
+        "type": "movie"
+      },
+      {
+        "id": 9965,
+        "posterPath": "/6M4YGhWZWRYQgwkPhfwgvrq52xk.jpg",
+        "title": "Wake Up, Ron Burgundy: The Lost Movie",
+        "type": "movie"
+      },
+      {
+        "id": 574088,
+        "posterPath": "/wcAHJpXWOOLukNW7nSe5snBt0xK.jpg",
+        "title": "The Weasel's Tale",
+        "type": "movie"
+      },
+      {
+        "id": 18973,
+        "posterPath": "/5vjqG69ktqkWjmrzdUKuRDDcJF4.jpg",
+        "title": "Cinderfella",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Berto Romero"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -103,7 +200,9 @@
     }
   ],
   "id": 1422441,
-  "keywords": [],
+  "keywords": [
+    "time loop"
+  ],
   "languages": [
     {
       "code": "es",
@@ -112,7 +211,7 @@
   ],
   "originalTitle": "Cinco minutos más",
   "overview": "An on-the-rocks couple retreat to a secluded countryside home for the weekend in an effort to repair their marriage. They're greeted by the singular head of the real estate agency who shows them around the place and hands over the keys. Just before he leaves, however, the entire world slips into a time loop, and the last five minutes begin to repeat endlessly.",
-  "popularity": 0.4718,
+  "popularity": 0.7463,
   "posterPath": "/7dQh9G8PTx6vhRxioseqDUDHuwP.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -144,7 +243,7 @@
     }
   },
   "runtime": 92,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

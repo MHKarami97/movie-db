@@ -60,26 +60,144 @@
       "id": 5947766,
       "name": "Emily Thorton",
       "profilePath": null
+    },
+    {
+      "character": "Torture Victim",
+      "id": 5855140,
+      "name": "Kristi Tavolacci",
+      "profilePath": null
+    },
+    {
+      "character": "Ghost 3",
+      "id": 5947770,
+      "name": "Jordan Patterson",
+      "profilePath": null
     }
   ],
   "companies": [
     {
       "id": 136784,
-      "logoPath": "/z5ZNKcPpchQeDClPJ6ZKakJjj7G.png",
+      "logoPath": "/bmeGQIy4WqMyhoDpVWLrYxtZekW.png",
       "name": "DBS Films"
     }
   ],
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-01-09",
   "externalIds": {
     "imdbId": "tt38353877"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/r9aYDDP7tHpwCvQbOxcfhZFBT63.jpg",
+      "/p3xHaC6dQ6TEVTA6pVF49Y2VYvg.jpg",
+      "/8Ge00DonW05HfeMm2E5DWiJd0eD.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Brendan Rudnicki"
+    ],
+    "networks": [],
+    "posters": [
+      "/750RNSHr25GQcCr2Ws8iSGrHJA9.jpg",
+      "/IHu8AW72xaRSLJeF4uFIfVscsd.jpg",
+      "/fZn3ZIZwhdGKuOw5DDn8dTgmSpx.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 359246,
+        "posterPath": "/xUSCQEbbAy3Lv6r00RfXtdxhRDX.jpg",
+        "title": "Prokletý dům",
+        "type": "movie"
+      },
+      {
+        "id": 23827,
+        "posterPath": "/tmclkEpjeo4Zu564gf3KrwIOuKw.jpg",
+        "title": "Paranormal Activity",
+        "type": "movie"
+      },
+      {
+        "id": 1035982,
+        "posterPath": "/bsd1ovBNOhYpQElhlZAqpMo51q6.jpg",
+        "title": "Hell House LLC Origins: The Carmichael Manor",
+        "type": "movie"
+      },
+      {
+        "id": 26015,
+        "posterPath": "/dCTGOKxmRxFZ8Su2Vh6iNJvI4gD.jpg",
+        "title": "Don't Be Afraid of the Dark",
+        "type": "movie"
+      },
+      {
+        "id": 42455,
+        "posterPath": "/t7qtRYAL9K1g0FAv3QHEvZ12ork.jpg",
+        "title": "And Now the Screaming Starts!",
+        "type": "movie"
+      },
+      {
+        "id": 1022128,
+        "posterPath": "/wSfQ0JEjoeVeVCQR3bmMLl6xBHK.jpg",
+        "title": "Don't Look at the Demon",
+        "type": "movie"
+      },
+      {
+        "id": 91586,
+        "posterPath": "/w5JjiB3O1CLDXbTJe1QpU5RHmlU.jpg",
+        "title": "Insidious: Chapter 2",
+        "type": "movie"
+      },
+      {
+        "id": 1480387,
+        "posterPath": "/2PFgFMnrdCPXWiZl1PUvky7Mo9D.jpg",
+        "title": "undertone",
+        "type": "movie"
+      },
+      {
+        "id": 609972,
+        "posterPath": "/wRy3SwJFE55iL2bfKqECzP2qyrd.jpg",
+        "title": "Paranormal Activity: Next of Kin",
+        "type": "movie"
+      },
+      {
+        "id": 49396,
+        "posterPath": "/daLoku3ViXkUKOJB9X39v72KlDq.jpg",
+        "title": "The Haunted",
+        "type": "movie"
+      },
+      {
+        "id": 46633,
+        "posterPath": "/amBBh5so2NUrUdWMFf6kWlQIAav.jpg",
+        "title": "Ghostwatch",
+        "type": "movie"
+      },
+      {
+        "id": 166271,
+        "posterPath": "/gBsO7Sp3g1oOaxQ44pomsJLm7m7.jpg",
+        "title": "Haunter",
+        "type": "movie"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Rachills + Thrills",
+        "content": "pretty decent low budget horror flick - the costumes and jumpscares make up for a potential lack of other resources. Always down to watch films like these cause that’s where creativity can really thrive!",
+        "url": "https://www.themoviedb.org/review/696d401bcdcb0cebbd36b136"
+      },
+      {
+        "author": "Sierbahnn",
+        "content": "This is poorly shot and poorly edited. It is low budget and it shows. They have a decent enough camera set up but everything else is of a lower quality. It isn't engaging and it isn't very interesting. I would steer clear.",
+        "url": "https://www.themoviedb.org/review/69f7204a400fefa05d7d133a"
+      }
+    ],
+    "writers": [
+      "Brendan Rudnicki"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -88,17 +206,59 @@
     }
   ],
   "id": 1610418,
-  "keywords": [],
+  "keywords": [
+    "halloween",
+    "haunted house",
+    "possession",
+    "paranormal",
+    "found footage",
+    "clowns"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Shaelyn Clark",
+      "Dylan DeVane",
+      "Brent Downs"
+    ],
+    "country": "United States",
+    "director": "Brendan Rudnicki",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Action",
+      "Horror",
+      "Thriller"
+    ],
+    "imdbId": "tt38353877",
+    "imdbRating": 5.9,
+    "imdbVotes": 44,
+    "language": "English",
+    "plot": "They walked into a haunted house with a history of possession and murder. The victims never came out, but the footage did.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZmM4MzY1OTQtMDhiNy00MzdhLTliNzQtY2QzZTJkMDhjZjlmXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "01 Jan 2026",
+    "runtimeMinutes": 69,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "The House on Haunted Grounds",
   "overview": "What begins as a routine investigation into a house slated for demolition turns into a nightmare when the team faces an evil force, leaving behind only the recovered footage.",
-  "popularity": 1.0722,
+  "popularity": 1.2903,
   "posterPath": "/750RNSHr25GQcCr2Ws8iSGrHJA9.jpg",
+  "primaryTrailer": {
+    "key": "uXHjb8_z9bE",
+    "language": "en",
+    "name": "Trailer",
+    "official": true,
+    "publishedAt": "2026-01-01",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.1,
   "regionGaps": {
     "AE": {
@@ -128,7 +288,7 @@
     }
   },
   "runtime": 69,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -138,12 +298,15 @@
   "videos": [
     {
       "key": "uXHjb8_z9bE",
+      "language": "en",
       "name": "Trailer",
       "official": true,
+      "publishedAt": "2026-01-01",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 28,
+  "voteCount": 29,
   "watchProviders": {
     "AE": {
       "ads": [
@@ -201,11 +364,6 @@
           "id": 538,
           "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
           "name": "Plex"
-        },
-        {
-          "id": 2077,
-          "logoPath": "/1gC0K43JMyMtVpqczxvwBp0pkxn.png",
-          "name": "Plex Channel"
         },
         {
           "id": 2478,

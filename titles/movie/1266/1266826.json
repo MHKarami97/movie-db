@@ -60,6 +60,30 @@
       "id": 3513972,
       "name": "Inès Boukhelifa",
       "profilePath": null
+    },
+    {
+      "character": "Yasmine",
+      "id": 3626373,
+      "name": "Horya Benabet",
+      "profilePath": "/z4GcoQfCZglfAklY3MjZnkIVw97.jpg"
+    },
+    {
+      "character": "Soraya",
+      "id": 3074966,
+      "name": "Kenza Lagnaoui",
+      "profilePath": "/e1m7yRqlLGRNGZFIyDxxXyDCVvn.jpg"
+    },
+    {
+      "character": "Amel",
+      "id": 3637814,
+      "name": "Nina Zem",
+      "profilePath": "/xdMXLOIjUe3eQhSNNedMVPwOiO.jpg"
+    },
+    {
+      "character": "Maître Pingeard",
+      "id": 3776610,
+      "name": "Heidi Becker-Babel",
+      "profilePath": "/hyBcf7SNzU8mBEIMJYdwyj0x4fF.jpg"
     }
   ],
   "companies": [
@@ -130,7 +154,103 @@
     "imdbId": "tt34487826",
     "wikidataId": "Q137204917"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [
+      "/t8VKHx1n1zismz8qllx7EMuL74N.jpg",
+      "/3ElvtPEUwKLFptPpEvxu6Ioojb0.jpg",
+      "/2HqMeQ6AWCLpoSab6inll9ZGcHP.jpg",
+      "/ricCVZpouuTp7YDyEO5BTmzd9sX.jpg",
+      "/3zXzmH7kAhkMrpPozXyNEbKwpfB.jpg",
+      "/qfB2c1I1mkhbSY7rv26YqUMKnhF.jpg",
+      "/dqP5OOXVHiLgXb82E9OkGgVcST9.jpg",
+      "/e9coYB7NAKP8zaaQ26BjSbjWNbd.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Amine Adjina"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 28059,
+        "posterPath": "/7PdRbG09K9JHYyOwwCSn3OdJb0N.jpg",
+        "title": "SubUrbia",
+        "type": "movie"
+      },
+      {
+        "id": 1242426,
+        "posterPath": "/80XxGJZJNryIfffPF1g2iv6Vcgt.jpg",
+        "title": "See The Sea",
+        "type": "movie"
+      },
+      {
+        "id": 989238,
+        "posterPath": "/uOq2Z3O7ubFTWxotBdtLLDtBjgL.jpg",
+        "title": "No Love Lost",
+        "type": "movie"
+      },
+      {
+        "id": 582897,
+        "posterPath": "/c8UoHYXLRClZcesFIdBGx22lH0X.jpg",
+        "title": "Arab Blues",
+        "type": "movie"
+      },
+      {
+        "id": 31459,
+        "posterPath": "/xmnZQwgNoTuzPr65QwLAEpFu9UP.jpg",
+        "title": "It Runs in the Family",
+        "type": "movie"
+      },
+      {
+        "id": 592480,
+        "posterPath": "/i6dlspGA6PS7eM2lOj4BMY65ndS.jpg",
+        "title": "Alice and the Mayor",
+        "type": "movie"
+      },
+      {
+        "id": 673159,
+        "posterPath": "/y5QXP7qdwtPRiZy6cQTjRoaTXuW.jpg",
+        "title": "Hooking Up",
+        "type": "movie"
+      },
+      {
+        "id": 43609,
+        "posterPath": "/aO4tSR7YdVUhM7QyXMRlNWNYGcg.jpg",
+        "title": "My Own Love Song",
+        "type": "movie"
+      },
+      {
+        "id": 1421963,
+        "posterPath": "/cG7vVbQjHmSubgLWbKdHlvQhr2V.jpg",
+        "title": "Whatever It Takes",
+        "type": "movie"
+      },
+      {
+        "id": 845140,
+        "posterPath": "/pymhSBJJWMmzONak9rGcwUcGOH3.jpg",
+        "title": "Kitchen Brigade",
+        "type": "movie"
+      },
+      {
+        "id": 41930,
+        "posterPath": "/7TQmoUsKYY7UP9rDfZiXyY4Fm6X.jpg",
+        "title": "Uranus",
+        "type": "movie"
+      },
+      {
+        "id": 712152,
+        "posterPath": "/nMhPX99PvJ1WaIo8CRgEyJYHJtR.jpg",
+        "title": "The Big Hit",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Amine Adjina"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": null,
   "genres": [
     {
@@ -154,9 +274,31 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Younès Boucif",
+      "Clara Bretheau",
+      "Hiam Abbass"
+    ],
+    "country": "France",
+    "director": "Amine Adjina",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt34487826",
+    "language": "French",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDc0ODIzYTMtY2JmYS00MzA5LTg0ODAtNzQ5OTU1MTBlZDUwXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "10 Dec 2025",
+    "writers": [
+      "Amine Adjina"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "La Petite Cuisine de Mehdi",
   "overview": "Mehdi's life lies on a fragile balance. He plays the role of the perfect Algerian son for his mother Fatima, while hiding his relationship with Léa and his passion for French cuisine and wine, which he pursues as a chef at the bistro where he works. But Léa can no longer tolerate his family secrets and demands to meet Fatima. Cornered, Mehdi comes up with the worst possible solution...",
-  "popularity": 0.9635,
+  "popularity": 1.3028,
   "posterPath": "/AeM5idmeLmPZwtkFoe58zV9FbmK.jpg",
   "primaryTrailer": {
     "key": "FmuU8I6aFG8",
@@ -196,7 +338,7 @@
     }
   },
   "runtime": 104,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

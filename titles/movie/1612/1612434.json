@@ -48,14 +48,113 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-01-23",
   "externalIds": {
     "imdbId": "tt39094274"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/kHWpCUd41muRgMtQyswd6sDsFCt.jpg",
+      "/5JbslEA4Vjff0vyGZLuHDPtQSgn.jpg",
+      "/l9wdFhJi4Tn4nZXUIHBCxovgvHD.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Chris Stokes"
+    ],
+    "homepage": "https://tubitv.com/movies/100049195/twin",
+    "networks": [],
+    "posters": [
+      "/wonJ8nw58Bi0mMAaGKyBdGpxSFY.jpg",
+      "/wJqgG9AvmmdK2HvuoIxmFoN9prs.jpg",
+      "/vvn9DSOS25P0j1iObsbVtTYOorR.jpg",
+      "/dr2hGhKHN9y4NnFGTLcEZy5d6iY.jpg",
+      "/pSvDGXL7aN1TgHNeFamUxdGn3h3.jpg",
+      "/qluxVZSITK566alH7gyZkBGoKH0.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1469354,
+        "posterPath": "/6TNFZnJ5CU0uFQxGaO9dbqriiI7.jpg",
+        "title": "Border Hunters",
+        "type": "movie"
+      },
+      {
+        "id": 1409853,
+        "posterPath": "/A0gqKFmJ7OArcFob49PErNvzN66.jpg",
+        "title": "Neglected",
+        "type": "movie"
+      },
+      {
+        "id": 768447,
+        "posterPath": "/wmh1likQEetSLIUs5MAvfWjEayY.jpg",
+        "title": "Motherly",
+        "type": "movie"
+      },
+      {
+        "id": 772973,
+        "posterPath": "/p1hH2FXEUHuY5kzm9bEBxEmdD8D.jpg",
+        "title": "The Inhabitant",
+        "type": "movie"
+      },
+      {
+        "id": 979806,
+        "posterPath": "/3E3TAy3fSksFDJ4TS6maL9xNEgU.jpg",
+        "title": "Shades of Desire",
+        "type": "movie"
+      },
+      {
+        "id": 44041,
+        "posterPath": "/iGo43zFcIugVmdQ1L6snrYHU3Dq.jpg",
+        "title": "The Dark Mirror",
+        "type": "movie"
+      },
+      {
+        "id": 531503,
+        "posterPath": "/weAvkxl0dnPevIKD8fwHjiOi6tc.jpg",
+        "title": "Point Blank",
+        "type": "movie"
+      },
+      {
+        "id": 1251717,
+        "posterPath": "/shKGDGrwqmc9x2aTJcQszoXinq0.jpg",
+        "title": "Vicious",
+        "type": "movie"
+      },
+      {
+        "id": 19345,
+        "posterPath": "/iAlUN6XFuvSz1it58aH2cuEITrt.jpg",
+        "title": "Black Widow",
+        "type": "movie"
+      },
+      {
+        "id": 42344,
+        "posterPath": "/gXD4mLMXR2nibJkELmB5afAI3vj.jpg",
+        "title": "Paranoiac",
+        "type": "movie"
+      },
+      {
+        "id": 1093995,
+        "posterPath": "/gKNxccXBO8lAyLIxE9R6kmVI3C2.jpg",
+        "title": "Chief of Station",
+        "type": "movie"
+      },
+      {
+        "id": 938150,
+        "posterPath": "/rBZA12Hf4yZZgud6iPuFU49L7zk.jpg",
+        "title": "Wardriver",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Chris Stokes"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -68,7 +167,10 @@
     }
   ],
   "id": 1612434,
-  "keywords": [],
+  "keywords": [
+    "absurd",
+    "ambiguous"
+  ],
   "languages": [
     {
       "code": "en",
@@ -77,8 +179,17 @@
   ],
   "originalTitle": "Twin",
   "overview": "Fresh out of prison for murder, a ruthless woman schemes to replace her twin sister and claim her flawless life by any means necessary.",
-  "popularity": 0.9927,
+  "popularity": 0.9049,
   "posterPath": "/wonJ8nw58Bi0mMAaGKyBdGpxSFY.jpg",
+  "primaryTrailer": {
+    "key": "lay51bqi2d8",
+    "language": "en",
+    "name": "Twin | Official Trailer | Tubi Original",
+    "official": true,
+    "publishedAt": "2026-01-21",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 4.4,
   "regionGaps": {
     "AE": {
@@ -108,7 +219,7 @@
     }
   },
   "runtime": 93,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "A child with a dark side",
   "theatricalDate": null,
@@ -118,8 +229,11 @@
   "videos": [
     {
       "key": "lay51bqi2d8",
+      "language": "en",
       "name": "Twin | Official Trailer | Tubi Original",
       "official": true,
+      "publishedAt": "2026-01-21",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

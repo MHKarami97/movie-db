@@ -60,6 +60,30 @@
       "id": 64674,
       "name": "Mike Dopud",
       "profilePath": "/yOYOX3TnIaBrLdkAMznSK6SLY38.jpg"
+    },
+    {
+      "character": "Tommy",
+      "id": 81096,
+      "name": "Joshua Close",
+      "profilePath": "/ebbKPByFOBA87duOjCDYLuHCWa4.jpg"
+    },
+    {
+      "character": "Emma",
+      "id": 955762,
+      "name": "Auden Thornton",
+      "profilePath": "/rM8RwihMmMRrYjFtztwMv2L4W3l.jpg"
+    },
+    {
+      "character": "Grady",
+      "id": 76638,
+      "name": "Hugh Thompson",
+      "profilePath": "/gqBxmvQH9ichNJlJguBjiJjiEVS.jpg"
+    },
+    {
+      "character": "Pat",
+      "id": 108896,
+      "name": "Dax Ravina",
+      "profilePath": "/qncQiqTzATniv2ADs6w5kr36Hb2.jpg"
     }
   ],
   "companies": [
@@ -85,7 +109,101 @@
     "imdbId": "tt30420705",
     "wikidataId": "Q135454891"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/utpd4H566GFpw6hjufRxEuoSIIg.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Andy Hines"
+    ],
+    "networks": [],
+    "posters": [
+      "/rUzBqWq7idfMTBLCWs55Hkt9lpq.jpg",
+      "/kSxBt90wrYm424dGS9mtGRiFbe4.jpg",
+      "/65vVWOjMPa2wI7fmbalFWWuef0C.jpg",
+      "/l9wRhO78vpWZR4BkuJvJKDxu1zL.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 38191,
+        "posterPath": "/9Y0snZwCLvG8eoJewP4G3RT8Z4v.jpg",
+        "title": "The Sunchaser",
+        "type": "movie"
+      },
+      {
+        "id": 20362,
+        "posterPath": "/33GZQ5NmhygSf0TH0LVIFCNeUka.jpg",
+        "title": "Cry of the City",
+        "type": "movie"
+      },
+      {
+        "id": 21594,
+        "posterPath": "/1RwM1jUx5XV4Q9DxcOVubmk5laH.jpg",
+        "title": "The Blue Gardenia",
+        "type": "movie"
+      },
+      {
+        "id": 793465,
+        "posterPath": "/ujQEazbtIX9WnbXE9ZyJClabFiL.jpg",
+        "title": "Aurora Teagarden Mysteries: Til Death Do Us Part",
+        "type": "movie"
+      },
+      {
+        "id": 37257,
+        "posterPath": "/bCj4EfuehAlgBwVd3diyWyhuuau.jpg",
+        "title": "Witness for the Prosecution",
+        "type": "movie"
+      },
+      {
+        "id": 32080,
+        "posterPath": "/xmpzuTWUEiVPsRz7kKXijNISUNq.jpg",
+        "title": "The Seven-Ups",
+        "type": "movie"
+      },
+      {
+        "id": 19618,
+        "posterPath": "/6eQiEo6fxb5SdJ3PolsTHv75gL2.jpg",
+        "title": "Crime Wave",
+        "type": "movie"
+      },
+      {
+        "id": 590121,
+        "posterPath": "/nYkEw4fXfZnusQpR83k8GS8wBLH.jpg",
+        "title": "Aurora Teagarden Mysteries: An Inheritance to Die For",
+        "type": "movie"
+      },
+      {
+        "id": 519674,
+        "posterPath": "/aojffTKjmQYFKIitUKHG5MD6yE5.jpg",
+        "title": "The Bygone",
+        "type": "movie"
+      },
+      {
+        "id": 348631,
+        "posterPath": "/6tNpD8NCMojed9X9bYyi4IrXpaI.jpg",
+        "title": "Gourmet Detective: A Healthy Place to Die",
+        "type": "movie"
+      },
+      {
+        "id": 36754,
+        "posterPath": "/cimYDFGjTTfPUNaJT1S0VUnL3Ao.jpg",
+        "title": "The Snorkel",
+        "type": "movie"
+      },
+      {
+        "id": 4193,
+        "posterPath": "/rQNMZoVVURf9YyYiBTsrOTEKALH.jpg",
+        "title": "Evil Under the Sun",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Andy Hines"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -98,7 +216,13 @@
     }
   ],
   "id": 1356963,
-  "keywords": [],
+  "keywords": [
+    "drug trafficking",
+    "true crime",
+    "funeral home",
+    "cocaine smuggling",
+    "coastal setting"
+  ],
   "languages": [
     {
       "code": "en",
@@ -107,7 +231,7 @@
   ],
   "originalTitle": "Little Lorraine",
   "overview": "Little Lorraine, a North Atlantic seaside town with a population of 60, becomes embroiled in an international cocaine smuggling operation under the noses of multiple governments, distributed in coffins through a network of funeral homes.",
-  "popularity": 1.3068,
+  "popularity": 1.0589,
   "posterPath": "/rUzBqWq7idfMTBLCWs55Hkt9lpq.jpg",
   "primaryTrailer": {
     "key": "Bksje0gVC80",
@@ -143,7 +267,7 @@
   },
   "releaseDates": {},
   "runtime": 115,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Every Catch Has Its Cost",
   "theatricalDate": null,

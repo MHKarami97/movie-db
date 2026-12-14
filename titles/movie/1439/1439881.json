@@ -78,7 +78,105 @@
     "imdbId": "tt37340919",
     "wikidataId": "Q139822839"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/ekUqspB5SSRXF4Sy2ZC8eSLhMxt.jpg",
+      "/90RmdU13mK8n0je1TN7VHwfhfBr.jpg",
+      "/xJd1SusZ3NY8QH4SlOcRxqEG2B8.jpg",
+      "/a6yXskC176AGv2jdVG7vS4olKmJ.jpg"
+    ],
+    "budget": 650000,
+    "creators": [],
+    "directors": [
+      "Caleb J. Phillips"
+    ],
+    "networks": [],
+    "posters": [
+      "/alMUBF4Nryh0qI3omnK5qPkciWD.jpg",
+      "/3ip1yQjTjkx1PHqw4p0ME0b6rQv.jpg",
+      "/kiphRKXWYHsCE2Yfqj0Sb9OhauW.jpg",
+      "/cf3jLaBUIB1YyZj1ROvmmrHSTeN.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1101383,
+        "posterPath": "/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg",
+        "title": "The End of Oak Street",
+        "type": "movie"
+      },
+      {
+        "id": 24655,
+        "posterPath": "/gFM9yMrO4fQMiG440Lx6bazB517.jpg",
+        "title": "The Car",
+        "type": "movie"
+      },
+      {
+        "id": 198663,
+        "posterPath": "/ode14q7WtDugFDp78fo9lCsmay9.jpg",
+        "title": "The Maze Runner",
+        "type": "movie"
+      },
+      {
+        "id": 1284041,
+        "posterPath": "/4EP1qTvFc4qoVNLKeXJn452XoqD.jpg",
+        "title": "The Last House",
+        "type": "movie"
+      },
+      {
+        "id": 422619,
+        "posterPath": "/nTd0PBJkA1HLM9yImDnRZDzGAwb.jpg",
+        "title": "Jonathan",
+        "type": "movie"
+      },
+      {
+        "id": 698948,
+        "posterPath": "/yi5KcJqFxy0D6yP8nCfcF8gJGg5.jpg",
+        "title": "Thirteen Lives",
+        "type": "movie"
+      },
+      {
+        "id": 1945,
+        "posterPath": "/aIDp3x2YfijtdherR28pIH6yenn.jpg",
+        "title": "Nell",
+        "type": "movie"
+      },
+      {
+        "id": 547090,
+        "posterPath": "/f33covTdn10G4IE7fJ0RbDU9l7K.jpg",
+        "title": "Cave Rescue",
+        "type": "movie"
+      },
+      {
+        "id": 64720,
+        "posterPath": "/gwNM4SGTSSxAdcz5rej8MMzKhDX.jpg",
+        "title": "Take Shelter",
+        "type": "movie"
+      },
+      {
+        "id": 840464,
+        "posterPath": "/z2tqCJLsw6uEJ8nJV8BsQXGa3dr.jpg",
+        "title": "Greenland 2: Migration",
+        "type": "movie"
+      },
+      {
+        "id": 74,
+        "posterPath": "/6Biy7R9LfumYshur3YKhpj56MpB.jpg",
+        "title": "War of the Worlds",
+        "type": "movie"
+      },
+      {
+        "id": 302528,
+        "posterPath": "/x496Ip0weJYfsEX23eNyzG4MjXV.jpg",
+        "title": "Remember",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Caleb J. Phillips"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": 4,
   "genres": [
     {
@@ -99,7 +197,13 @@
     }
   ],
   "id": 1439881,
-  "keywords": [],
+  "keywords": [
+    "cave",
+    "couple",
+    "missing son",
+    "mysterious disappearance",
+    "missing"
+  ],
   "languages": [
     {
       "code": "en",
@@ -129,7 +233,7 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Imposters",
   "overview": "After their baby mysteriously disappears, Marie and Paul’s lives become a living nightmare. But when Marie discovers a mysterious cave in the woods, she returns home with a baby that Paul suspects may not be their son.",
-  "popularity": 3.3017,
+  "popularity": 4.1593,
   "posterPath": "/alMUBF4Nryh0qI3omnK5qPkciWD.jpg",
   "primaryTrailer": {
     "key": "vX5AkAPxO8k",
@@ -177,7 +281,7 @@
     }
   },
   "runtime": 102,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2027-01-22",

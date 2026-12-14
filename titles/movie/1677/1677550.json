@@ -60,6 +60,60 @@
       "id": 238345,
       "name": "Joshua Fatu",
       "profilePath": "/dUERzr8TokJxETe2NpVxXkWjY4O.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 565433,
+      "name": "Stephanie McMahon Levesque",
+      "profilePath": "/7HQphAVbHwe4wkHshCRisKD2t1c.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 1544323,
+      "name": "Lina Fanene",
+      "profilePath": "/pSRMUgI2DJ5tNb56ErOQcZMBxmJ.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 61903,
+      "name": "Glenn Jacobs",
+      "profilePath": "/fFPmScGeJTZtQ7F5IEbBjuqkjJy.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 115788,
+      "name": "Paul Levesque",
+      "profilePath": "/gOeQvjY8B9E81f3hDjOTmxx9ig4.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 2902825,
+      "name": "Donovan Danhausen",
+      "profilePath": "/tYgOGivxB5FuIPxEoDKlcyA1r7f.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 6211001,
+      "name": "Uncle Lazer",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 6211004,
+      "name": "Tony Scar",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 6211022,
+      "name": "Chris Waldeck",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 1716502,
+      "name": "Tim Stiefler",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -72,14 +126,104 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-04-20",
   "externalIds": {
     "imdbId": "tt41973417"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/fO1pM3aCB0oAP7Hvlrrtwp54Xe4.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Anthony Giordano"
+    ],
+    "homepage": "https://www.netflix.com/title/82787989",
+    "networks": [],
+    "posters": [
+      "/kpIrnIzKE3DfSVEGGc71kWFiKx8.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1262852,
+        "posterPath": "/5ntu2EZsk1HDaV7OjhZJT7OumSt.jpg",
+        "title": "Jimmy Carr: Natural Born Killer",
+        "type": "movie"
+      },
+      {
+        "id": 1312150,
+        "posterPath": "/u54OhdSaaLBh02Y4Nf5cETkh8Ku.jpg",
+        "title": "Ricky Gervais: Mortality",
+        "type": "movie"
+      },
+      {
+        "id": 185574,
+        "posterPath": "/4roFbQgNik1M8oTN7anqihfNF2i.jpg",
+        "title": "Louis C.K.: Oh My God",
+        "type": "movie"
+      },
+      {
+        "id": 1417677,
+        "posterPath": "/vBdVi94tI9AH3oNgNtVuHc6vYu7.jpg",
+        "title": "Bill Burr: Drop Dead Years",
+        "type": "movie"
+      },
+      {
+        "id": 1208476,
+        "posterPath": "/i4fbnHXE7qW6AT41xv9XLekvJeZ.jpg",
+        "title": "Ricky Gervais: Armageddon",
+        "type": "movie"
+      },
+      {
+        "id": 198308,
+        "posterPath": "/usn3lWXpbUHCIboiS84QWilKYwq.jpg",
+        "title": "Ricky Gervais Live 3: Fame",
+        "type": "movie"
+      },
+      {
+        "id": 437752,
+        "posterPath": "/wQpJbMzfmzwb14MiUVC991LEyTV.jpg",
+        "title": "Bill Burr: Walk Your Way Out",
+        "type": "movie"
+      },
+      {
+        "id": 198307,
+        "posterPath": "/lbsiIdFER9HuAhcTsr6MvfwZyvc.jpg",
+        "title": "Ricky Gervais Live 2: Politics",
+        "type": "movie"
+      },
+      {
+        "id": 21586,
+        "posterPath": "/5adS4LUGL9xi6XudEZt2vOd4rqq.jpg",
+        "title": "Robin Williams: An Evening at the Met",
+        "type": "movie"
+      },
+      {
+        "id": 17856,
+        "posterPath": "/dts9V7MhbhOKzcZIm3V5SA71KPm.jpg",
+        "title": "Ali G, Aiii",
+        "type": "movie"
+      },
+      {
+        "id": 14542,
+        "posterPath": "/wh5KAy9lGcf7z9yv1Ax8hHVdUU2.jpg",
+        "title": "Jeff Dunham: Arguing with Myself",
+        "type": "movie"
+      },
+      {
+        "id": 28339,
+        "posterPath": "/sQPdz28o3LmEaknwwnKB8zqqIYF.jpg",
+        "title": "Hard to Die",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -88,7 +232,12 @@
     }
   ],
   "id": 1677550,
-  "keywords": [],
+  "keywords": [
+    "comedian",
+    "stand-up comedy",
+    "stand-up comedian",
+    "comedy special"
+  ],
   "languages": [
     {
       "code": "en",
@@ -97,8 +246,9 @@
   ],
   "originalTitle": "KillTonyMania",
   "overview": "Kill Tony tag teams with WrestleMania 42, as Tony Hinchcliffe, WWE icons and comedy heavyweights put upstart stand-ups to the test in Las Vegas.",
-  "popularity": 1.2776,
+  "popularity": 1.1181,
   "posterPath": "/kpIrnIzKE3DfSVEGGc71kWFiKx8.jpg",
+  "primaryTrailer": null,
   "rating": 7,
   "regionGaps": {
     "AE": {
@@ -128,7 +278,7 @@
     }
   },
   "runtime": 94,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

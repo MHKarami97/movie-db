@@ -112,6 +112,11 @@
       "id": 314766,
       "logoPath": null,
       "name": "Grupa Moderator Studio Filmowe"
+    },
+    {
+      "id": 55703,
+      "logoPath": null,
+      "name": "Wytwórnia Filmów Fabularnych we Wrocławiu"
     }
   ],
   "countries": [
@@ -129,7 +134,96 @@
     "imdbId": "tt36315406",
     "wikidataId": "Q140644920"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/ryoB4QAgd1fw7ZbOQPTXvvSId5Z.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Jan Holoubek"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 31962,
+        "posterPath": "/wAnvljbemUQluLjCcjgTZs0PXW1.jpg",
+        "title": "Shining Through",
+        "type": "movie"
+      },
+      {
+        "id": 4461,
+        "posterPath": "/wOrzwxmEvPIiD9VDSuN1utgMAxX.jpg",
+        "title": "Decision Before Dawn",
+        "type": "movie"
+      },
+      {
+        "id": 21366,
+        "posterPath": "/2VVW1rCSHYW5n1IV7dhDoWa4OCT.jpg",
+        "title": "Journey into Fear",
+        "type": "movie"
+      },
+      {
+        "id": 334522,
+        "posterPath": "/8BuRgEY3dMw8usxelybUS1K3NMd.jpg",
+        "title": "Alone in Berlin",
+        "type": "movie"
+      },
+      {
+        "id": 42700,
+        "posterPath": "/qcr0rCbqij3dSDpBsAUTItEBMaC.jpg",
+        "title": "The Night of the Generals",
+        "type": "movie"
+      },
+      {
+        "id": 339259,
+        "posterPath": "/ZVQfCY2DgCjrm8w2saXvT8Ao3B.jpg",
+        "title": "The Man with the Iron Heart",
+        "type": "movie"
+      },
+      {
+        "id": 42286,
+        "posterPath": "/eoJHaq8FLu7vJiJZTEs1OsdAjcy.jpg",
+        "title": "Berlin Express",
+        "type": "movie"
+      },
+      {
+        "id": 1880,
+        "posterPath": "/a2GkHcioc2QEFJbQk1NTB85u3vD.jpg",
+        "title": "Red Dawn",
+        "type": "movie"
+      },
+      {
+        "id": 36583,
+        "posterPath": "/Zxj0YdYf7t7gC63JBDencVKIoQ.jpg",
+        "title": "Operation Crossbow",
+        "type": "movie"
+      },
+      {
+        "id": 18575,
+        "posterPath": "/nxz6gkpf0Vgch9v3s2yFMjqcqnc.jpg",
+        "title": "The Pigs",
+        "type": "movie"
+      },
+      {
+        "id": 808023,
+        "posterPath": "/vXHzO26mJaOt4VO7ZFiM6No5ScT.jpg",
+        "title": "The Virtuoso",
+        "type": "movie"
+      },
+      {
+        "id": 11248,
+        "posterPath": "/8HbeLtS7FRaQ6Ys8Qf62HW1VBSn.jpg",
+        "title": "Fatherland",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Aleksandra Takuska"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -146,7 +240,13 @@
     }
   ],
   "id": 1514333,
-  "keywords": [],
+  "keywords": [
+    "world war ii",
+    "1940s",
+    "western noir",
+    "nazi occupation of poland",
+    "occupied territory"
+  ],
   "languages": [
     {
       "code": "pl",
@@ -163,8 +263,9 @@
   ],
   "originalTitle": "Dziki, dziki wschód",
   "overview": "In occupied Poland 1943, German official Martin Wolff is sent to a remote village to investigate the disappearance of a Jewish lawyer. His arrival unsettles the fragile order between scarred villagers, corrupt collaborators, and Nazi authorities, unearthing a web of betrayal and greed tied to whispers of the lawyer’s hidden fortune. Yet as the village’s darkest truths come to light, Wolff’s search may be hiding more than it reveals.",
-  "popularity": 0.6615,
+  "popularity": 0.6478,
   "posterPath": "/xaiJzTCdZpbFC4JB0sTNMFgAu1A.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -190,7 +291,7 @@
   },
   "releaseDates": {},
   "runtime": 105,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Survival is the only truth.",
   "theatricalDate": null,

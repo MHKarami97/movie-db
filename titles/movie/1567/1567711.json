@@ -62,7 +62,98 @@
     "imdbId": "tt37797014",
     "wikidataId": "Q136645276"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/sBUBeOikiWDqeJ5IS2fUOHPfHhQ.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Johan Nijenhuis"
+    ],
+    "networks": [],
+    "posters": [
+      "/cj7AcmJRhPW01LtcfEypygApfyv.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1618945,
+        "posterPath": "/9wBzRaeWfELNOPmcvOVTmB3kDEl.jpg",
+        "title": "Yoh! Bestie",
+        "type": "movie"
+      },
+      {
+        "id": 1319504,
+        "posterPath": "/nQ5q2QhlekcUFrU2fWXCGJMVHRO.jpg",
+        "title": "Boot Camp",
+        "type": "movie"
+      },
+      {
+        "id": 743283,
+        "posterPath": "/zxECW0qUol2pxI2ycRzIDPYO43t.jpg",
+        "title": "Then Came You",
+        "type": "movie"
+      },
+      {
+        "id": 399218,
+        "posterPath": "/A15APXObFPol0J1YqHp1nbAe1A7.jpg",
+        "title": "Whisky Galore",
+        "type": "movie"
+      },
+      {
+        "id": 1321439,
+        "posterPath": "/A0KRoR842OgNByCfw9iFHbWoeR9.jpg",
+        "title": "The Wrong Paris",
+        "type": "movie"
+      },
+      {
+        "id": 27397,
+        "posterPath": "/62GF6vgxIvEpSPrH0WXHtCHm3zB.jpg",
+        "title": "Crossing Delancey",
+        "type": "movie"
+      },
+      {
+        "id": 1034716,
+        "posterPath": "/peG6482ALJQ9Tbvv2P38BquVk0f.jpg",
+        "title": "People We Meet on Vacation",
+        "type": "movie"
+      },
+      {
+        "id": 1433842,
+        "posterPath": "/o7dVxvZIKnAB7k1eeeWp2k14Es7.jpg",
+        "title": "Relationship Goals",
+        "type": "movie"
+      },
+      {
+        "id": 15128,
+        "posterPath": "/bremBHwg2cAvFIGIRwlRtPMkgfL.jpg",
+        "title": "Speechless",
+        "type": "movie"
+      },
+      {
+        "id": 1433367,
+        "posterPath": "/f1v8IcYcQggeq1N0unoMJMrzTd9.jpg",
+        "title": "One Night Only",
+        "type": "movie"
+      },
+      {
+        "id": 16899,
+        "posterPath": "/1VO09so985ZSbEj0JnuebHMqTip.jpg",
+        "title": "Easy Virtue",
+        "type": "movie"
+      },
+      {
+        "id": 24621,
+        "posterPath": "/mdn6NwGZChgaSuWHQzYKYO1KBL6.jpg",
+        "title": "Chasing Papi",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Annelouise van Naerssen"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -79,13 +170,14 @@
   "languages": [
     {
       "code": "nl",
-      "name": "Dutch"
+      "name": "Dutch; Flemish"
     }
   ],
   "originalTitle": "Verliefd op Curaçao",
   "overview": "When Merel joins her son on a sunny trip to Curaçao ahead of his wedding, she soon discovers the holiday is actually a singles getaway. Amid a group of hopeful romantics, unexpected encounters, and island charm, love begins to surface in ways no one anticipated.",
-  "popularity": 0.6277,
+  "popularity": 0.7581,
   "posterPath": "/cj7AcmJRhPW01LtcfEypygApfyv.jpg",
+  "primaryTrailer": null,
   "rating": 5.3,
   "regionGaps": {
     "AE": {
@@ -111,18 +203,34 @@
   },
   "releaseDates": {},
   "runtime": 120,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
-  "title": "Love in Curaçao",
+  "title": "Love in Paradise",
   "translations": {},
   "type": "movie",
   "videos": [],
   "voteCount": 9,
   "watchProviders": {
     "GB": {
-      "ads": [],
+      "ads": [
+        {
+          "id": 73,
+          "logoPath": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png",
+          "name": "Tubi TV"
+        },
+        {
+          "id": 613,
+          "logoPath": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png",
+          "name": "Amazon Prime Video Free with Ads"
+        },
+        {
+          "id": 1898,
+          "logoPath": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png",
+          "name": "Amazon MX Player"
+        }
+      ],
       "buy": [],
       "flatrate": [
         {
@@ -141,7 +249,23 @@
       "rent": []
     },
     "US": {
-      "ads": [],
+      "ads": [
+        {
+          "id": 207,
+          "logoPath": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png",
+          "name": "The Roku Channel"
+        },
+        {
+          "id": 613,
+          "logoPath": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png",
+          "name": "Amazon Prime Video Free with Ads"
+        },
+        {
+          "id": 73,
+          "logoPath": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png",
+          "name": "Tubi TV"
+        }
+      ],
       "buy": [],
       "flatrate": [
         {

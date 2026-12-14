@@ -60,6 +60,12 @@
       "id": 5457466,
       "name": "Ilya Staroselsky",
       "profilePath": "/grs7miZMJmOaRyHTJs4L1LNQIKg.jpg"
+    },
+    {
+      "character": "",
+      "id": 1866590,
+      "name": "Nikita Vladimirov",
+      "profilePath": "/doe8m2UFkupy6zhFrEGF2My2xfn.jpg"
     }
   ],
   "companies": [
@@ -90,7 +96,72 @@
     "imdbId": "tt38608687",
     "wikidataId": "Q137546034"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/6mT0DQ7Vl51elH6B7xRcVxJ5pdR.jpg",
+      "/wjnJHPdWPR56lbRWJ6aMXj38UHD.jpg",
+      "/5yhXIZfWOwrZuO1b7avEVgKxMP0.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Radda Novikova"
+    ],
+    "networks": [],
+    "posters": [
+      "/3Xhq6ItjtMTsTsJN6uVdGW1G9KE.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 11827,
+        "posterPath": "/atUtWrDlLzT1yeVK2EoYtvbS963.jpg",
+        "title": "Heavy Metal",
+        "type": "movie"
+      },
+      {
+        "id": 632995,
+        "posterPath": "/mGfRWFJEybNVxxJUa9hYk8VQJFC.jpg",
+        "title": "The Primevals",
+        "type": "movie"
+      },
+      {
+        "id": 13950,
+        "posterPath": "/565GpHSYDYggjSeAmRHBDvUHcuh.jpg",
+        "title": "All About the Benjamins",
+        "type": "movie"
+      },
+      {
+        "id": 51942,
+        "posterPath": "/dyP1Zlj1lbhBHeO5veF5L7uqdsb.jpg",
+        "title": "I Married a Strange Person!",
+        "type": "movie"
+      },
+      {
+        "id": 455236,
+        "posterPath": "/bHFKej3Dbr8kGRSRHpkoFHq9TJQ.jpg",
+        "title": "Accident Man",
+        "type": "movie"
+      },
+      {
+        "id": 415381,
+        "posterPath": "/4XCA70oDgYSBLJDvOgYs1Ca4rBm.jpg",
+        "title": "Furious",
+        "type": "movie"
+      },
+      {
+        "id": 3989,
+        "posterPath": "/m1Q2VFe1DVVbjfu1LDZe7tlp9yb.jpg",
+        "title": "Team America: World Police",
+        "type": "movie"
+      }
+    ],
+    "revenue": 444877,
+    "reviews": [],
+    "writers": [
+      "Andrey Taratukhin",
+      "Elena Verner"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -114,10 +185,39 @@
       "name": "Russian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Timofey Alekseev",
+      "Nikolay Artemev",
+      "Gleb Belogortsev"
+    ],
+    "country": "Russia",
+    "director": "Radda Novikova",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "imdbId": "tt38608687",
+    "imdbVotes": 87,
+    "language": "Russian",
+    "plot": "St. Petersburg. Friends Lera, Valya, and Olya perform a mystical ritual for fun, and suddenly Catherine the Great herself materializes in the kitchen amidst the candles. The crowned empress quickly embraces the 21st century: she t...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTViMmM5M2YtNGE2Yy00MmFkLWI0NGYtZTlhMWYyZjFlZmU2XkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "04 Dec 2025",
+    "runtimeMinutes": 99,
+    "writers": [
+      "Andrey Taratukhin",
+      "Elena Verner"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Шальная императрица",
   "overview": "St. Petersburg. Friends Lera, Valya, and Olya perform a mystical ritual for fun, and suddenly Catherine the Great herself materializes in the kitchen amidst the candles. The crowned empress quickly embraces the 21st century: she tries cappuccino, searches for the \"Kareta\" fare on a taxi app, and that night, she discovers a dance floor with a bang. The friends are delighted, until they notice that reality around them is beginning to shift.",
-  "popularity": 1.2898,
+  "popularity": 2.7689,
   "posterPath": "/rU5MX5rO6DGdtrT8Wv6KNbplwWp.jpg",
+  "primaryTrailer": null,
   "rating": 6.1,
   "regionGaps": {
     "AE": {
@@ -143,7 +243,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

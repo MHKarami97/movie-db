@@ -62,7 +62,97 @@
     "imdbId": "tt32825328",
     "wikidataId": "Q136691797"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/aMhjwMalbZgGATmtQq5NvpEoT24.jpg",
+      "/uP5k1j28GjiX0OiXW6cpnsAuh8R.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Frankie Tam Gong-yuen"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 481847,
+        "posterPath": "/uXsHOFJ81VHgNdJ0NqAbGC6907f.jpg",
+        "title": "I Am Elizabeth Smart",
+        "type": "movie"
+      },
+      {
+        "id": 6105,
+        "posterPath": "/n9qvcggDgYq8paZzHfpfih03VKZ.jpg",
+        "title": "Dead Man's Folly",
+        "type": "movie"
+      },
+      {
+        "id": 862552,
+        "posterPath": "/1VtHaELqLMovl8EueBWHDtihhzF.jpg",
+        "title": "The Ritual Killer",
+        "type": "movie"
+      },
+      {
+        "id": 661579,
+        "posterPath": "/l0ZK8r9N41zjurmqJQuXDei5JwT.jpg",
+        "title": "Under the Light",
+        "type": "movie"
+      },
+      {
+        "id": 361263,
+        "posterPath": "/gw5ax5lElk0G1MRDFIQT4V8xUZU.jpg",
+        "title": "Jesse Stone: Lost in Paradise",
+        "type": "movie"
+      },
+      {
+        "id": 395458,
+        "posterPath": "/yqYwf0kPK2SaCWM80msl4nYK6U7.jpg",
+        "title": "Suburbicon",
+        "type": "movie"
+      },
+      {
+        "id": 1020662,
+        "posterPath": "/3u1idRG0En5tilIhsgiHl9D06OL.jpg",
+        "title": "Inside Man",
+        "type": "movie"
+      },
+      {
+        "id": 1846,
+        "posterPath": "/62ePtVuOXRo3WQjbNlK9xrV7hxA.jpg",
+        "title": "Marlowe",
+        "type": "movie"
+      },
+      {
+        "id": 13389,
+        "posterPath": "/wKL5pzUfGOqOFjf0VN47nXlZOAL.jpg",
+        "title": "Righteous Kill",
+        "type": "movie"
+      },
+      {
+        "id": 1075519,
+        "posterPath": "/kNQ9Z3TQ5vU5fvwuHqZvLooFcCI.jpg",
+        "title": "The Locksmith",
+        "type": "movie"
+      },
+      {
+        "id": 499292,
+        "posterPath": "/9injrauN55jBEmhNCLOw9Wxc6IV.jpg",
+        "title": "Miss Marple: 4.50 from Paddington",
+        "type": "movie"
+      },
+      {
+        "id": 417161,
+        "posterPath": "/jmxqf5dDkTEq0YtRsY5Ti55352h.jpg",
+        "title": "Miss Marple: The Mirror Crack'd from Side to Side",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Frankie Tam Gong-yuen"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -79,17 +169,39 @@
     }
   ],
   "id": 1316534,
-  "keywords": [],
+  "keywords": [
+    "based on true story"
+  ],
   "languages": [
     {
       "code": "cn",
       "name": "Cantonese"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Charm Man Peter Chan",
+      "Alfred Cheung",
+      "Sabrina Cheung"
+    ],
+    "country": "China, Hong Kong",
+    "director": "Frankie Tam",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "imdbId": "tt32825328",
+    "language": "Cantonese",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYWI0MmQ3NjgtNzdmNC00OTgyLThhYWYtNDlhOTc2YTIwN2UxXkEyXkFqcGc@._V1_SX300.jpg",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "紙盒藏迷",
   "overview": "Remake and update on Au Yeung Ping Keung’s murder mystery after his death",
-  "popularity": 2.0354,
-  "posterPath": "/5dYfiAFJruZNkD8VP1DD72Z3lOl.jpg",
+  "popularity": 1.6008,
+  "posterPath": "/y9oRVhdQnTUVUW7eU9tAmZhrX1v.jpg",
   "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
@@ -120,7 +232,7 @@
     }
   },
   "runtime": 128,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

@@ -60,6 +60,30 @@
       "id": 1363039,
       "name": "Nick Carter",
       "profilePath": null
+    },
+    {
+      "character": "Baby Rayhan",
+      "id": 5906127,
+      "name": "Muhammad Fanza",
+      "profilePath": null
+    },
+    {
+      "character": "Gynecologist",
+      "id": 2340565,
+      "name": "Poppy Widya",
+      "profilePath": null
+    },
+    {
+      "character": "Ustad",
+      "id": 5906130,
+      "name": "Asep Syaifullah",
+      "profilePath": null
+    },
+    {
+      "character": "Bule",
+      "id": 6404574,
+      "name": "Caroline Dollivia",
+      "profilePath": "/4ifmfhpTiKfxEg9MHc6y4NN9lls.jpg"
     }
   ],
   "companies": [
@@ -106,7 +130,105 @@
     "instagramId": "film.musuhdalamselimut",
     "wikidataId": "Q137739575"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/toSofkDywg5uxGqYURzHbuYmi3L.jpg",
+      "/ojriomhcXvI3tPCzzwTVVXEnuGX.jpg",
+      "/kbZStCyFBQiebRRAHsisLHBaUTW.jpg",
+      "/xVPmrtqldvSAT3K3u8PrNKZXoln.jpg",
+      "/ccB5zZALQarowhe27ylzblxVASx.jpg",
+      "/moCeKXTyfG3zxmHqkkT52cZMCgl.jpg",
+      "/ortEwZ3ktKox2Gblz9ldCfiub3.jpg",
+      "/axvpneE2DBb2D1TfPSCjk5ddEMb.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Hadrah Daeng Ratu"
+    ],
+    "networks": [],
+    "posters": [
+      "/bAKxCbfTM2wrftt99SKxeZEKHaD.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 376004,
+        "posterPath": "/7weaBxcimjsN9zi89Dfk4fZFCUE.jpg",
+        "title": "Adulterers",
+        "type": "movie"
+      },
+      {
+        "id": 399057,
+        "posterPath": "/e4DGlsc9g0h5AyoyvvAuIRnofN7.jpg",
+        "title": "The Killing of a Sacred Deer",
+        "type": "movie"
+      },
+      {
+        "id": 785752,
+        "posterPath": "/o6ozTBflWXlBje0uxJv4m6s4HTq.jpg",
+        "title": "Intrusion",
+        "type": "movie"
+      },
+      {
+        "id": 335791,
+        "posterPath": "/4QqhN9jZkY33yMvknGI4YpM3TYv.jpg",
+        "title": "When the Bough Breaks",
+        "type": "movie"
+      },
+      {
+        "id": 9357,
+        "posterPath": "/fuSIN3Nq6dmaA8LZSkASpQueFO1.jpg",
+        "title": "One Hour Photo",
+        "type": "movie"
+      },
+      {
+        "id": 38295,
+        "posterPath": "/oZISQ7Cnmezs5NgBaL6uHUkDMFZ.jpg",
+        "title": "She's So Lovely",
+        "type": "movie"
+      },
+      {
+        "id": 24461,
+        "posterPath": "/kpVKZeMaTf6twAQycbccbeFjBDE.jpg",
+        "title": "Asylum",
+        "type": "movie"
+      },
+      {
+        "id": 619979,
+        "posterPath": "/6yRMyWwjuhKg6IU66uiZIGhaSc8.jpg",
+        "title": "Deep Water",
+        "type": "movie"
+      },
+      {
+        "id": 547017,
+        "posterPath": "/iSwTnNS7TKAS79Sz9LvyqlBxxrU.jpg",
+        "title": "Shirley",
+        "type": "movie"
+      },
+      {
+        "id": 13250,
+        "posterPath": "/qcjjYcMaaSKD2C8xn0hy6o6yj2L.jpg",
+        "title": "Butterfly on a Wheel",
+        "type": "movie"
+      },
+      {
+        "id": 18190,
+        "posterPath": "/epl5pprGt04gAJI8lzbKy83XkbE.jpg",
+        "title": "Dream Lover",
+        "type": "movie"
+      },
+      {
+        "id": 12165,
+        "posterPath": "/lZlChM3LmOLUCQCfnbaf2dQKe9J.jpg",
+        "title": "The Burning Plain",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Cassandra Massardi"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -123,7 +245,22 @@
     }
   ],
   "id": 1443963,
-  "keywords": [],
+  "keywords": [
+    "friendship",
+    "husband wife relationship",
+    "cat",
+    "traitor",
+    "trauma",
+    "stalker",
+    "love",
+    "betrayal",
+    "couple",
+    "psychological",
+    "pregnant",
+    "secret",
+    "homewrecker",
+    "blanket"
+  ],
   "languages": [
     {
       "code": "id",
@@ -132,7 +269,7 @@
   ],
   "originalTitle": "Musuh Dalam Selimut",
   "overview": "The happy marriage of Gadis and Andhika unravels when an intrusive friend named Suzi enters their lives and systematically destroys their domestic harmony.",
-  "popularity": 0.8611,
+  "popularity": 1.0734,
   "posterPath": "/bAKxCbfTM2wrftt99SKxeZEKHaD.jpg",
   "primaryTrailer": {
     "key": "6tQiZn-UNTU",
@@ -168,7 +305,7 @@
   },
   "releaseDates": {},
   "runtime": 108,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

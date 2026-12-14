@@ -60,6 +60,42 @@
       "id": 2217619,
       "name": "Bertrie Wierenga",
       "profilePath": "/p7qQHvTdqyoGOK33svx61jrhiBx.jpg"
+    },
+    {
+      "character": "Moeder van Lynn en Kevin",
+      "id": 68031,
+      "name": "Ellen ten Damme",
+      "profilePath": "/6x2f33v8cAXayofxmKjmAStgBal.jpg"
+    },
+    {
+      "character": "Barman",
+      "id": 1765349,
+      "name": "Pim Muda",
+      "profilePath": "/paiezhFCcjh74zz0rPvqroA37e7.jpg"
+    },
+    {
+      "character": "Begrafenisondernemer",
+      "id": 3920591,
+      "name": "Bouke Scholten",
+      "profilePath": "/1Ir2dKcSOUIKeLFU5nJkn5Vfe6M.jpg"
+    },
+    {
+      "character": "Duitse visser",
+      "id": 2179108,
+      "name": "Andreas Lessig",
+      "profilePath": null
+    },
+    {
+      "character": "Duitse visser",
+      "id": 6213866,
+      "name": "Robin Komarowski",
+      "profilePath": null
+    },
+    {
+      "character": "Lynn (Kind)",
+      "id": 6597660,
+      "name": "Philline Wijbenga",
+      "profilePath": null
     }
   ],
   "companies": [],
@@ -74,7 +110,98 @@
     "imdbId": "tt38517457",
     "wikidataId": "Q139376992"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/vdGafAruKcmtR8jNjk5OpVDXUpX.jpg",
+      "/oMMeMEfDmDy1l3lq7fKmKMO54D0.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Klaas de Jong"
+    ],
+    "homepage": "https://ebdefilm.nl/",
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1093995,
+        "posterPath": "/gKNxccXBO8lAyLIxE9R6kmVI3C2.jpg",
+        "title": "Chief of Station",
+        "type": "movie"
+      },
+      {
+        "id": 1123278,
+        "posterPath": "/36o8ancoKDKW1sstzMi0YYkQkpU.jpg",
+        "title": "Lazareth",
+        "type": "movie"
+      },
+      {
+        "id": 283384,
+        "posterPath": "/kqJGIh2mZVwTD20GeDVTUNOwd5p.jpg",
+        "title": "The Calling",
+        "type": "movie"
+      },
+      {
+        "id": 763788,
+        "posterPath": "/8RqdjlPjyN59FnMkw5nnpaRXJde.jpg",
+        "title": "Dangerous",
+        "type": "movie"
+      },
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 2093,
+        "posterPath": "/uNPQUEd13n9fIDliOYfOyxfyY4Y.jpg",
+        "title": "Amsterdamned",
+        "type": "movie"
+      },
+      {
+        "id": 1305717,
+        "posterPath": "/cgZjpqRQt9sk6XMCwZ3B1NPAaoy.jpg",
+        "title": "Hunting Grounds",
+        "type": "movie"
+      },
+      {
+        "id": 1208561,
+        "posterPath": "/tZRypLd2SU3Eeqg5tD5cwkk5CdL.jpg",
+        "title": "Art of Eight Limbs",
+        "type": "movie"
+      },
+      {
+        "id": 1128377,
+        "posterPath": "/rnrrZfFiUIpL00wUh15OBKStnDD.jpg",
+        "title": "In Cold Light",
+        "type": "movie"
+      },
+      {
+        "id": 846956,
+        "posterPath": "/gMtIlf5hq9RwiUtq8dFdrX8aRGK.jpg",
+        "title": "Rogue Agent",
+        "type": "movie"
+      },
+      {
+        "id": 56669,
+        "posterPath": "/gHQCFroGpj3Tj4PIU5qFu3ZnVVu.jpg",
+        "title": "Hider in the House",
+        "type": "movie"
+      },
+      {
+        "id": 225285,
+        "posterPath": "/uqQT68BJ2Skiuk5S2elmvAijmfJ.jpg",
+        "title": "Blackwood",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Lars Boom"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -95,18 +222,47 @@
     },
     {
       "code": "nl",
-      "name": "Dutch"
+      "name": "Dutch; Flemish"
     },
     {
       "code": "pt",
       "name": "Portuguese"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Mingus Dagelet",
+      "Allard Geerlings",
+      "Bart Harder"
+    ],
+    "country": "Netherlands",
+    "director": "Klaas de Jong",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "imdbId": "tt38517457",
+    "imdbRating": 6.2,
+    "imdbVotes": 89,
+    "language": "Dutch",
+    "plot": "An ambitious ecologist returning to her childhood home on the Dutch island of Ameland discovers a dangerous drug smuggling route, forcing her to choose between exposing the truth and protecting those she loves.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTVlODU0MDgtYjQzNC00NWMyLTgyODAtZGU0MmI4YzUxOTAwXkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+    "released": "14 May 2026",
+    "runtimeMinutes": 108,
+    "writers": [
+      "Lars Boom"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "EB",
   "overview": "An ambitious ecologist returning to her childhood home on the Dutch island of Ameland discovers a dangerous drug smuggling route, forcing her to choose between exposing the truth and protecting those she loves.",
-  "popularity": 1.7297,
+  "popularity": 1.6476,
   "posterPath": "/aUUQXiiGA3LFHHemf3UgHVF4y5C.jpg",
-  "rating": 7.9,
+  "primaryTrailer": null,
+  "rating": 7.3,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -131,7 +287,7 @@
   },
   "releaseDates": {},
   "runtime": 111,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -139,7 +295,7 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 8,
+  "voteCount": 28,
   "watchProviders": {
     "GB": {
       "ads": [
@@ -186,6 +342,11 @@
     "US": {
       "ads": [
         {
+          "id": 207,
+          "logoPath": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png",
+          "name": "The Roku Channel"
+        },
+        {
           "id": 613,
           "logoPath": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png",
           "name": "Amazon Prime Video Free with Ads"
@@ -203,7 +364,18 @@
           "name": "Amazon Video"
         }
       ],
-      "flatrate": [],
+      "flatrate": [
+        {
+          "id": 9,
+          "logoPath": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "id": 2100,
+          "logoPath": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
       "free": [],
       "link": "https://www.themoviedb.org/movie/1662858-eb/watch?locale=US",
       "rent": [

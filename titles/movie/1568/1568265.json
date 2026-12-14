@@ -27,9 +27,107 @@
     "imdbId": "tt39753755",
     "instagramId": "@manualdeunapareja_pelicula"
   },
-  "fetchedAt": 1794158926475,
+  "extra": {
+    "backdrops": [],
+    "budget": 500000,
+    "creators": [],
+    "directors": [
+      "Claudio Roca"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1155605,
+        "posterPath": "/h5HdtvogDClJjNdtdIxGgOfaZjK.jpg",
+        "title": "Down the Rabbit Hole",
+        "type": "movie"
+      },
+      {
+        "id": 28059,
+        "posterPath": "/7PdRbG09K9JHYyOwwCSn3OdJb0N.jpg",
+        "title": "SubUrbia",
+        "type": "movie"
+      },
+      {
+        "id": 1487317,
+        "posterPath": "/2gJiHJYhPXQy4ovDD5ZvSjwYfMZ.jpg",
+        "title": "Therapy Done Right",
+        "type": "movie"
+      },
+      {
+        "id": 419459,
+        "posterPath": "/p7RVsyi67S95RyNJjX99E1MaOsA.jpg",
+        "title": "Landline",
+        "type": "movie"
+      },
+      {
+        "id": 829774,
+        "posterPath": "/zXr6AziPii0NFpbTANNpLrOPxRP.jpg",
+        "title": "Somewhere in Queens",
+        "type": "movie"
+      },
+      {
+        "id": 88057,
+        "posterPath": "/lRDn3rLSYPiLPurOOWYy3iCMFet.jpg",
+        "title": "A Beginner's Guide to Endings",
+        "type": "movie"
+      },
+      {
+        "id": 668640,
+        "posterPath": "/xvsiRSy1kIwlySogzOxkCFrJWYx.jpg",
+        "title": "Official Competition",
+        "type": "movie"
+      },
+      {
+        "id": 1214118,
+        "posterPath": "/jWHEfq6QRwPS9xRz4pzY3oBRSxD.jpg",
+        "title": "The Other Way Around",
+        "type": "movie"
+      },
+      {
+        "id": 259956,
+        "posterPath": "/h2V85AL6bt5jQi7rLHKy9CSLlFd.jpg",
+        "title": "About Alex",
+        "type": "movie"
+      },
+      {
+        "id": 172631,
+        "posterPath": "/RiUNV96HPP14OfB7ILEOe2Vj26.jpg",
+        "title": "Family Weekend",
+        "type": "movie"
+      },
+      {
+        "id": 673159,
+        "posterPath": "/y5QXP7qdwtPRiZy6cQTjRoaTXuW.jpg",
+        "title": "Hooking Up",
+        "type": "movie"
+      },
+      {
+        "id": 27834,
+        "posterPath": "/qembyZYP4BSGoh9djmh8ga2nVfG.jpg",
+        "title": "CQ",
+        "type": "movie"
+      }
+    ],
+    "revenue": 10000000,
+    "reviews": [],
+    "writers": [
+      "Claudio Roca"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comedy"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
   "id": 1568265,
   "keywords": [],
   "languages": [
@@ -40,8 +138,9 @@
   ],
   "originalTitle": "Manual de una Pareja",
   "overview": "",
-  "popularity": 0.3543,
+  "popularity": 0.3774,
   "posterPath": null,
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -67,8 +166,8 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
-  "status": "Released",
+  "schemaVersion": 5,
+  "status": "In Production",
   "tagline": "",
   "theatricalDate": null,
   "title": "Manual de una Pareja",

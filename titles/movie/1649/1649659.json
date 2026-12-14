@@ -1,11 +1,11 @@
 {
-  "backdropPath": null,
+  "backdropPath": "/6NjgAS4sFV6Tvc7tuYuQQZc1hac.jpg",
   "cast": [
     {
       "character": "",
       "id": 6062395,
       "name": "Anna Khalilulina",
-      "profilePath": null
+      "profilePath": "/n3O0mKzsD4fqCbKRwN9pwI0CMEr.jpg"
     },
     {
       "character": "",
@@ -70,7 +70,97 @@
   "externalIds": {
     "imdbId": "tt49654254"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/6NjgAS4sFV6Tvc7tuYuQQZc1hac.jpg",
+      "/w1L66GasXUBeuMh0Jrmf6NpeHQE.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Evgeniya Gromova"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 132759,
+        "posterPath": "/xBleDzZjflA134JXxlDAKsOk58l.jpg",
+        "title": "Soulless",
+        "type": "movie"
+      },
+      {
+        "id": 829774,
+        "posterPath": "/zXr6AziPii0NFpbTANNpLrOPxRP.jpg",
+        "title": "Somewhere in Queens",
+        "type": "movie"
+      },
+      {
+        "id": 172631,
+        "posterPath": "/RiUNV96HPP14OfB7ILEOe2Vj26.jpg",
+        "title": "Family Weekend",
+        "type": "movie"
+      },
+      {
+        "id": 609490,
+        "posterPath": "/21tEnMDu4eZ2kYPcdcwibxEqiYr.jpg",
+        "title": "Petrov's Flu",
+        "type": "movie"
+      },
+      {
+        "id": 160833,
+        "posterPath": "/b95pDpdu8SslD7mGBwM0xBnH14Z.jpg",
+        "title": "Short Stories",
+        "type": "movie"
+      },
+      {
+        "id": 34482,
+        "posterPath": "/f8h9WF7l5vLWI6OU5nmIRKx6QJ0.jpg",
+        "title": "The Clique",
+        "type": "movie"
+      },
+      {
+        "id": 64484,
+        "posterPath": "/nmeKDPvieULQZecpRBeToxQB4qk.jpg",
+        "title": "Playing the Victim",
+        "type": "movie"
+      },
+      {
+        "id": 74711,
+        "posterPath": "/qZfKokBI7regpiHwjczym2oa4P.jpg",
+        "title": "Zerograd",
+        "type": "movie"
+      },
+      {
+        "id": 62276,
+        "posterPath": "/ukaoIeNfqXbNM0zvUSaRpPaDJoi.jpg",
+        "title": "Bimmer",
+        "type": "movie"
+      },
+      {
+        "id": 466287,
+        "posterPath": "/j9SEegY3YsTVDykqVueVfY7zXS9.jpg",
+        "title": "How Viktor \"The Garlic\" Took Alexey \"The Stud\" to the Nursing Home",
+        "type": "movie"
+      },
+      {
+        "id": 271467,
+        "posterPath": "/nplQTnjWiE4mGP1eeaDmNqaF0oR.jpg",
+        "title": "School Dance",
+        "type": "movie"
+      },
+      {
+        "id": 52936,
+        "posterPath": "/kj7j6q8g3kptgqnpjpZlr5det2I.jpg",
+        "title": "In the Soup",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Evgeniya Gromova"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -94,10 +184,35 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Anna Khalilulina",
+      "Vasiliy Mikhaylov",
+      "Evgeniy Sannikov"
+    ],
+    "country": "Russia, France",
+    "director": "Evgeniya Gromova",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt49654254",
+    "language": "Russian, French",
+    "plot": "Young writer Sandra presents her debut novel in Paris. Among the guests she sees mysterious stranger who reminds her of secrets of her past. She flies to St. Petersburg and discovers a replica of herself, living under a different ...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzQ3YzM2OWQtMzQwYy00YjEzLWE4MDAtOTBkYjhiMGFiMzlmXkEyXkFqcGc@._V1_QL75_UX380_CR0,3,380,562_.jpg",
+    "released": "21 Jan 2027",
+    "runtimeMinutes": 85,
+    "writers": [
+      "Evgeniya Gromova"
+    ],
+    "year": "2027"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Падает снег",
   "overview": "Young writer Sandra presents her debut novel in Paris. Among the guests, she sees a mysterious stranger who reminds her of the secrets of her past. Seeking answers, she flies to St. Petersburg and discovers a replica of herself, living under a different name.",
-  "popularity": 0.9561,
-  "posterPath": "/pnx28cYzNxgZuo2RfHLMBmqoQKX.jpg",
+  "popularity": 3.6497,
+  "posterPath": "/xIEOjAzRiTfhFeJbznKLguZABQ7.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -123,7 +238,7 @@
   },
   "releaseDates": {},
   "runtime": 85,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

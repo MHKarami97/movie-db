@@ -30,6 +30,36 @@
       "id": 2395590,
       "name": "Enrico Di Giovanni",
       "profilePath": "/zLyGDBd4VFQccAg76ExKRg00dWh.jpg"
+    },
+    {
+      "character": "",
+      "id": 2381867,
+      "name": "Riccardo Antonaci",
+      "profilePath": "/dHdeu2ulEt2oGoaa4q502QCXV5j.jpg"
+    },
+    {
+      "character": "",
+      "id": 4321349,
+      "name": "Matteo Ferrara",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 1747669,
+      "name": "Eliott Lobrot",
+      "profilePath": "/2S8Px4qUzPJ0EeEw5sQ38Ga4Adp.jpg"
+    },
+    {
+      "character": "",
+      "id": 6743616,
+      "name": "Georgina Abril",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6743621,
+      "name": "Céline Abert Guerin",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -97,9 +127,108 @@
   ],
   "digitalDate": null,
   "externalIds": {
-    "imdbId": "tt45898803"
+    "imdbId": "tt45898803",
+    "wikidataId": "Q135933411"
   },
-  "fetchedAt": 1793504874718,
+  "extra": {
+    "backdrops": [
+      "/mHZEvxgPPAZzIA0KytHdmWGyczo.jpg",
+      "/g9ZLouHeDzfkzC3CLdbGsdkeN3k.jpg",
+      "/w7u21vaXWLJQx9Wn0uEcidgi1Ql.jpg",
+      "/dDjjb7ahHNiEpSmKHq1Y0BR4t1o.jpg",
+      "/136lubqkEE3Mh5g5mOtGbV61Mh1.jpg",
+      "/gCEr7PrRVn5IcDX22mFwOJel5gt.jpg",
+      "/wCBMPNazR9lguAid95u5o19BaV0.jpg",
+      "/5AmYKJqgVmzrmimK1yHJuzVISqH.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Emmanuel Finkiel"
+    ],
+    "networks": [],
+    "posters": [
+      "/qXuJHyhTCAG3pmoDs2Zv3r2PvO7.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 321507,
+        "posterPath": "/4SwSobe9S8aFYCDq0rQWPJt2EUO.jpg",
+        "title": "L'Emprise",
+        "type": "movie"
+      },
+      {
+        "id": 269981,
+        "posterPath": "/qEeQ1RlgpbAp3rEQ9x8CQTVUKW0.jpg",
+        "title": "Twelve Angry Men",
+        "type": "movie"
+      },
+      {
+        "id": 15869,
+        "posterPath": "/bk7685BYE1GZmChtcvg1jAZpa0G.jpg",
+        "title": "Cheaters",
+        "type": "movie"
+      },
+      {
+        "id": 622963,
+        "posterPath": "/lEIlxhIyFsia7yCqbfD4UH8iIkN.jpg",
+        "title": "American Son",
+        "type": "movie"
+      },
+      {
+        "id": 209091,
+        "posterPath": "/cnzLsrmaM8GxSKCaNaJ9gfC0Vaf.jpg",
+        "title": "Burton and Taylor",
+        "type": "movie"
+      },
+      {
+        "id": 371718,
+        "posterPath": "/nlwSzj95aWrwTTGQcynoS2K6YZO.jpg",
+        "title": "Dolly Parton's Coat of Many Colors",
+        "type": "movie"
+      },
+      {
+        "id": 29804,
+        "posterPath": "/x37YaL5yrmNMX8LvJAKNIjIpIxQ.jpg",
+        "title": "Rebound: The Legend of Earl 'The Goat' Manigault",
+        "type": "movie"
+      },
+      {
+        "id": 103648,
+        "posterPath": "/rgH4hyR25OE2AvuW55URkp8bmA.jpg",
+        "title": "Inherit the Wind",
+        "type": "movie"
+      },
+      {
+        "id": 532024,
+        "posterPath": "/9464thsDOScnDstf6TdFJhGGaET.jpg",
+        "title": "Heaven",
+        "type": "movie"
+      },
+      {
+        "id": 139200,
+        "posterPath": "/jVvcYUzZUQWcW2Z08EVOjxhCfhk.jpg",
+        "title": "Hello Sister, Goodbye Life",
+        "type": "movie"
+      },
+      {
+        "id": 159389,
+        "posterPath": "/3FF9YFuVvh5t393NxfME47wxqrZ.jpg",
+        "title": "TalhotBlond",
+        "type": "movie"
+      },
+      {
+        "id": 270756,
+        "posterPath": "/qwm4TZOFPn4fPX1S8D7V3cVaiZ7.jpg",
+        "title": "Return to Zero",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Emmanuel Finkiel"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -119,11 +248,36 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Fabrizio Bentivoglio",
+      "Swann Arlaud",
+      "Marilyne Canto"
+    ],
+    "country": "France",
+    "director": "Emmanuel Finkiel",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt45898803",
+    "language": "French",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjg1MWE3ZjItZjJhZC00ZWU1LTliYWEtMjQ2ZDliZmZmMDNjXkEyXkFqcGc@._V1_QL75_UY562_CR244,0,380,562_.jpg",
+    "released": "23 Oct 2026",
+    "runtimeMinutes": 100,
+    "writers": [
+      "Emmanuel Finkiel",
+      "Erri De Luca"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Impossible",
   "overview": "",
-  "popularity": 1.4761,
+  "popularity": 1.4026,
   "posterPath": "/qXuJHyhTCAG3pmoDs2Zv3r2PvO7.jpg",
-  "rating": 7,
+  "primaryTrailer": null,
+  "rating": 6.5,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -148,7 +302,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -156,6 +310,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 8,
+  "voteCount": 15,
   "watchProviders": {}
 }

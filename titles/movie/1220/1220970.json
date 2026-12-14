@@ -60,6 +60,66 @@
       "id": 3404148,
       "name": "Joana Felício",
       "profilePath": null
+    },
+    {
+      "character": "Altino",
+      "id": 5635737,
+      "name": "Adriano de Brito",
+      "profilePath": null
+    },
+    {
+      "character": "Rogério",
+      "id": 3934259,
+      "name": "Leandro Batz",
+      "profilePath": null
+    },
+    {
+      "character": "Dudu",
+      "id": 6008338,
+      "name": "Marvin Menezes",
+      "profilePath": null
+    },
+    {
+      "character": "Débora",
+      "id": 3889822,
+      "name": "Sarah Motta",
+      "profilePath": null
+    },
+    {
+      "character": "Gringo",
+      "id": 3280545,
+      "name": "Vicente Concilio",
+      "profilePath": null
+    },
+    {
+      "character": "Voz da Luciana",
+      "id": 3934261,
+      "name": "Milena Moraes",
+      "profilePath": null
+    },
+    {
+      "character": "Garçom",
+      "id": 4986846,
+      "name": "Krys Kw",
+      "profilePath": null
+    },
+    {
+      "character": "Camila",
+      "id": 6008343,
+      "name": "Evelyn Gonzaga",
+      "profilePath": null
+    },
+    {
+      "character": "Luana",
+      "id": 6008344,
+      "name": "Yesha Adeyemi",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 6008346,
+      "name": "Valdir Agostinho",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -84,7 +144,96 @@
   "externalIds": {
     "imdbId": "tt38942720"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [
+      "/1eG7y85IbCMP6emZTOxBpdH0ZmQ.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Marcia Paraiso"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 283698,
+        "posterPath": "/pSLlzA8bJWaLjrm7F7IAhJiHNVi.jpg",
+        "title": "Hungry Hearts",
+        "type": "movie"
+      },
+      {
+        "id": 653708,
+        "posterPath": "/qTCdyHTibEl90w6rDxTTHTX9k3O.jpg",
+        "title": "Herself",
+        "type": "movie"
+      },
+      {
+        "id": 80426,
+        "posterPath": "/pnoAxBt4iNkmVlqqxJYJKOJ0n3a.jpg",
+        "title": "Mango Yellow",
+        "type": "movie"
+      },
+      {
+        "id": 152795,
+        "posterPath": "/oeT9rwfCBayxgVoUn1yZGmkZlUq.jpg",
+        "title": "The Congress",
+        "type": "movie"
+      },
+      {
+        "id": 714195,
+        "posterPath": "/wuBA3LxAwlzo1a90PHredvnPfRg.jpg",
+        "title": "A Mouthful of Air",
+        "type": "movie"
+      },
+      {
+        "id": 41240,
+        "posterPath": "/jYFwFOkHwWxaStR21UIgdb96Gzh.jpg",
+        "title": "Bastard Out of Carolina",
+        "type": "movie"
+      },
+      {
+        "id": 893086,
+        "posterPath": "/mXJ2xI7B0Z9WxDjyv18anPsOxeE.jpg",
+        "title": "The Good Neighbor",
+        "type": "movie"
+      },
+      {
+        "id": 184341,
+        "posterPath": "/rpAYkkc7ltnxnMXOZLPuI9A6cuB.jpg",
+        "title": "Hands of Stone",
+        "type": "movie"
+      },
+      {
+        "id": 24186,
+        "posterPath": "/i7w5Q2HP3dI6UbN59l3ZL55weir.jpg",
+        "title": "The Safety of Objects",
+        "type": "movie"
+      },
+      {
+        "id": 57022,
+        "posterPath": "/8OsgdG53vzF5uC8pCE61SA1tiNF.jpg",
+        "title": "Sunshine State",
+        "type": "movie"
+      },
+      {
+        "id": 176124,
+        "posterPath": "/687pD1t23ptW7mxhA34ASLEaFrE.jpg",
+        "title": "Home Run",
+        "type": "movie"
+      },
+      {
+        "id": 846956,
+        "posterPath": "/gMtIlf5hq9RwiUtq8dFdrX8aRGK.jpg",
+        "title": "Rogue Agent",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Marcia Paraiso"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": null,
   "genres": [
     {
@@ -93,16 +242,42 @@
     }
   ],
   "id": 1220970,
-  "keywords": [],
+  "keywords": [
+    "moving to a city",
+    "book"
+  ],
   "languages": [
     {
       "code": "pt",
       "name": "Portuguese"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Denise Fraga",
+      "Augusto Madeira",
+      "Renato Turnes"
+    ],
+    "country": "Brazil",
+    "director": "Marcia Paraiso",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt38942720",
+    "imdbVotes": 68,
+    "language": "Portuguese",
+    "plot": "A literature teacher moving to Portugal decides to personally return her last five books to their original gifters, each containing special dedications.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYTEyNjRhNDQtMDk5YS00ZWE1LTg1ODAtY2ZjMWVjMzk0MzYwXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "11 Dec 2025",
+    "runtimeMinutes": 104,
+    "writers": [],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Livros Restantes",
   "overview": "A literature teacher moving to Portugal decides to personally return her last five books to their original gifters, each containing special dedications.",
-  "popularity": 0.524,
+  "popularity": 1.664,
   "posterPath": "/7RUlq6PxUb7whoJB8O3lZ2lvDol.jpg",
   "primaryTrailer": null,
   "rating": 7.9,
@@ -130,7 +305,7 @@
   },
   "releaseDates": {},
   "runtime": 104,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

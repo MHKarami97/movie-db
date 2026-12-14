@@ -60,6 +60,12 @@
       "id": 2729118,
       "name": "Anna Fraser",
       "profilePath": "/lRQkLk06SDhDlYGsaLJXtbLFrUH.jpg"
+    },
+    {
+      "character": "",
+      "id": 6175771,
+      "name": "Florence Russell",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -79,7 +85,102 @@
   "externalIds": {
     "imdbId": "tt29942819"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/tHb7XxWolYjgkvnRLXQWHauTGqK.jpg",
+      "/mEqOAzEoPcWuPgo9rziESzacqSr.jpg",
+      "/mNumoeE87eftl4zPM44JfaXHuMR.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Marianna Dean"
+    ],
+    "homepage": "https://voidancefilm.com/",
+    "networks": [],
+    "posters": [
+      "/Asyz5nXgLX3mg5C10RAd5Oo2PYc.jpg",
+      "/5kYpHITQyyz8vycuDpyTQURK2ri.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1093995,
+        "posterPath": "/gKNxccXBO8lAyLIxE9R6kmVI3C2.jpg",
+        "title": "Chief of Station",
+        "type": "movie"
+      },
+      {
+        "id": 347548,
+        "posterPath": "/lz6G41YdOK1CO2qOkoBe6cudofb.jpg",
+        "title": "Containment",
+        "type": "movie"
+      },
+      {
+        "id": 1001835,
+        "posterPath": "/tea2gDZPxw0wfKC2S2VRWHagtt4.jpg",
+        "title": "Wifelike",
+        "type": "movie"
+      },
+      {
+        "id": 324670,
+        "posterPath": "/5yprxs7ZyBr58RsTQJrKCVmqk8X.jpg",
+        "title": "Spectral",
+        "type": "movie"
+      },
+      {
+        "id": 733317,
+        "posterPath": "/sENLgxCVtZqCMQIeuLep8FmdInr.jpg",
+        "title": "Monsters of Man",
+        "type": "movie"
+      },
+      {
+        "id": 736485,
+        "posterPath": "/3UrOHqUlzdeXz4SLaQIETaRd2W.jpg",
+        "title": "Monster Hunters",
+        "type": "movie"
+      },
+      {
+        "id": 1189205,
+        "posterPath": "/dgKnID0LCGlAb5TXi8WKVTRnPaX.jpg",
+        "title": "Blood and Snow",
+        "type": "movie"
+      },
+      {
+        "id": 446827,
+        "posterPath": "/sMqyMjzqMi8Nd57iITmzi1fE5rP.jpg",
+        "title": "Prodigy",
+        "type": "movie"
+      },
+      {
+        "id": 13059,
+        "posterPath": "/qRs8osQJZLItwQER2bzuuK9A0sp.jpg",
+        "title": "The Signal",
+        "type": "movie"
+      },
+      {
+        "id": 30694,
+        "posterPath": "/nhQwgcIDD5XcKWLMLyrgqY4bFZd.jpg",
+        "title": "The Resurrected",
+        "type": "movie"
+      },
+      {
+        "id": 715123,
+        "posterPath": "/bXLVZGgLgd7OwbfP6fC5GCfrxuD.jpg",
+        "title": "Books of Blood",
+        "type": "movie"
+      },
+      {
+        "id": 1117321,
+        "posterPath": "/dfaN69DMjxGmhuoYkWFmsAYwBT0.jpg",
+        "title": "You'll Never Find Me",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Simon X. Frederick"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -101,8 +202,17 @@
   ],
   "originalTitle": "Voidance",
   "overview": "To join the elite ATIC Guard, Alana Toro must pass one final test: enter a simulation, prevent a terrorist attack, and prove her loyalty. Every mistake resets the clock. Every death disappears - except in her memory, where the weight keeps building. The more Alana learns, the more she begins to question the organisation she fought so hard to join.",
-  "popularity": 0.6423,
+  "popularity": 1.7368,
   "posterPath": "/Asyz5nXgLX3mg5C10RAd5Oo2PYc.jpg",
+  "primaryTrailer": {
+    "key": "JiMv9M64QhM",
+    "language": "en",
+    "name": "Trailer",
+    "official": true,
+    "publishedAt": "2026-04-21",
+    "size": 2160,
+    "type": "Trailer"
+  },
   "rating": 5.6,
   "regionGaps": {
     "AE": {
@@ -136,7 +246,7 @@
     }
   },
   "runtime": 87,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Mission failed. Reset.",
   "theatricalDate": null,
@@ -146,8 +256,11 @@
   "videos": [
     {
       "key": "JiMv9M64QhM",
+      "language": "en",
       "name": "Trailer",
       "official": true,
+      "publishedAt": "2026-04-21",
+      "size": 2160,
       "type": "Trailer"
     }
   ],

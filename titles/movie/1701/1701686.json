@@ -1,5 +1,5 @@
 {
-  "backdropPath": "/3c5xoObM8emnEXLcLE0kVwy6Lla.jpg",
+  "backdropPath": "/dTwidORTe0TSNOzevyPOrL2zU80.jpg",
   "cast": [
     {
       "character": "Doc",
@@ -73,7 +73,103 @@
   "externalIds": {
     "imdbId": "tt39496686"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/3c5xoObM8emnEXLcLE0kVwy6Lla.jpg",
+      "/dTwidORTe0TSNOzevyPOrL2zU80.jpg",
+      "/h8JYfucxF859FrRi6gvggeIzx3R.jpg",
+      "/bigNzVrxacRXC2TwJ7dXPmc2aUL.jpg",
+      "/by7h9whopyx4ZuosuqQyDuy12hA.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Jason Mills"
+    ],
+    "homepage": "https://visionfilms.net/film-detail?id=b8d030b7-0702-f111-82aa-0e4a64f8a357",
+    "networks": [],
+    "posters": [
+      "/k94AIYLUXkhT6j4nfxdK5s36bXh.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 31623,
+        "posterPath": "/qSrcs7zmF61aRtzmOVPxeBBowap.jpg",
+        "title": "Battleground",
+        "type": "movie"
+      },
+      {
+        "id": 256476,
+        "posterPath": "/csYgiUFoZ82OO9CfeqJd8g7e56K.jpg",
+        "title": "Walking with the Enemy",
+        "type": "movie"
+      },
+      {
+        "id": 788672,
+        "posterPath": "/burp795vripHCoq8VAT0Dm5SPE.jpg",
+        "title": "400 Bullets",
+        "type": "movie"
+      },
+      {
+        "id": 839033,
+        "posterPath": "/23WCoDo6wzBfzbX7BGTNwVUqZfi.jpg",
+        "title": "The Lord of the Rings: The War of the Rohirrim",
+        "type": "movie"
+      },
+      {
+        "id": 666750,
+        "posterPath": "/qs6gz6atyQcAvqC6qZaslOjliUG.jpg",
+        "title": "Dragonheart: Vengeance",
+        "type": "movie"
+      },
+      {
+        "id": 1058537,
+        "posterPath": "/dKdKUSGQ9E0G73WPr9xIHrofpkT.jpg",
+        "title": "Angels Fallen: Warriors of Peace",
+        "type": "movie"
+      },
+      {
+        "id": 321068,
+        "posterPath": "/n75lUF6T2uvy1ZhVyjmdfaTfDT5.jpg",
+        "title": "Mythica: A Quest for Heroes",
+        "type": "movie"
+      },
+      {
+        "id": 258489,
+        "posterPath": "/eJrfz178xBGlxjDGxnBXTzWWa4w.jpg",
+        "title": "The Legend of Tarzan",
+        "type": "movie"
+      },
+      {
+        "id": 1116488,
+        "posterPath": "/f2YbkFMN27uqAWqmWZmfj3CE1tF.jpg",
+        "title": "The Shepherd",
+        "type": "movie"
+      },
+      {
+        "id": 1257009,
+        "posterPath": "/noujgznyJIaurEinZhcSVzTmkLo.jpg",
+        "title": "Primitive War",
+        "type": "movie"
+      },
+      {
+        "id": 464052,
+        "posterPath": "/8UlWHLMpgZm9bx6QYh0NFoq67TZ.jpg",
+        "title": "Wonder Woman 1984",
+        "type": "movie"
+      },
+      {
+        "id": 401689,
+        "posterPath": "/a2RjGmJPfk3Wcb8wMoLe5dkxeMj.jpg",
+        "title": "Mythica: The Godslayer",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jason Mills"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -99,8 +195,17 @@
   ],
   "originalTitle": "World War Bigfoot",
   "overview": "When his platoon is ambushed during WWII, an American medic escapes into the nearby forest, relentlessly pursued by the enemy. While evading capture, he encounters an unbelievable creature, not knowing if it's friend or foe. It will take everything he has to survive as new alliances will be formed and loyalties will be tested.",
-  "popularity": 0.405,
+  "popularity": 0.4391,
   "posterPath": "/k94AIYLUXkhT6j4nfxdK5s36bXh.jpg",
+  "primaryTrailer": {
+    "key": "XJu6ARunuG4",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-02-25",
+    "size": 2160,
+    "type": "Trailer"
+  },
   "rating": 5.2,
   "regionGaps": {
     "AE": {
@@ -133,7 +238,7 @@
     }
   },
   "runtime": 74,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "He doesn't take prisoners.",
   "theatricalDate": null,
@@ -143,14 +248,20 @@
   "videos": [
     {
       "key": "XJu6ARunuG4",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-02-25",
+      "size": 2160,
       "type": "Trailer"
     },
     {
       "key": "Rs88wpRgP_k",
+      "language": "en",
       "name": "Teaser Trailer",
       "official": true,
+      "publishedAt": "2025-11-11",
+      "size": 2160,
       "type": "Teaser"
     }
   ],

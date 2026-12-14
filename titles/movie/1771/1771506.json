@@ -61,6 +61,16 @@
       "id": 307045,
       "logoPath": null,
       "name": "SF Studios"
+    },
+    {
+      "id": 6181,
+      "logoPath": "/gYyww91VI1jdH89xpZgFFc8zN3F.png",
+      "name": "SF Studios"
+    },
+    {
+      "id": 162092,
+      "logoPath": null,
+      "name": "SF Studios Production"
     }
   ],
   "countries": [
@@ -73,7 +83,96 @@
   "externalIds": {
     "imdbId": "tt40887398"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/rm3FOdjSP2diVSQ0HCcsI3nIcQc.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Charlotte Sieling"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 510938,
+        "posterPath": "/tpdLAbE4C7AMY77xFNguMX1XIb8.jpg",
+        "title": "The Matchmaker's Playbook",
+        "type": "movie"
+      },
+      {
+        "id": 112949,
+        "posterPath": "/2CbJ3HTb6SFbMeguYH52UQSHOwY.jpg",
+        "title": "Safe Haven",
+        "type": "movie"
+      },
+      {
+        "id": 784391,
+        "posterPath": "/y3EoplS3g78FuFz8qzOptGinM3Y.jpg",
+        "title": "It Was Always You",
+        "type": "movie"
+      },
+      {
+        "id": 737779,
+        "posterPath": "/6ZgaL0HewMSMlvV6FHXG7VwtTMe.jpg",
+        "title": "Chateau Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 850356,
+        "posterPath": "/8i70DDfrNeVuXCIf8vcWD1HM34j.jpg",
+        "title": "Gabriel's Rapture: Part I",
+        "type": "movie"
+      },
+      {
+        "id": 480614,
+        "posterPath": "/l0XPQ2aOAEKpfuVF1Q56vzktlFC.jpg",
+        "title": "A Gift to Remember",
+        "type": "movie"
+      },
+      {
+        "id": 630924,
+        "posterPath": "/o8XDtQQbplfbVLEa0RlQlbuXVBI.jpg",
+        "title": "Holiday Date",
+        "type": "movie"
+      },
+      {
+        "id": 551603,
+        "posterPath": "/dSsJ68MHxtmnMOIaqafPm9SvfDa.jpg",
+        "title": "My Christmas Inn",
+        "type": "movie"
+      },
+      {
+        "id": 953553,
+        "posterPath": "/2DtnVEwBJKL5aUlLAyZASmQpWn8.jpg",
+        "title": "Gabriel's Rapture: Part II",
+        "type": "movie"
+      },
+      {
+        "id": 630900,
+        "posterPath": "/qSAlA5PlKUGmn4S3sNszZ4iXFuM.jpg",
+        "title": "A Godwink Christmas: Meant For Love",
+        "type": "movie"
+      },
+      {
+        "id": 971961,
+        "posterPath": "/n6uoqY6y352j0EtSXK8w4qOEwvD.jpg",
+        "title": "Gabriel's Rapture: Part III",
+        "type": "movie"
+      },
+      {
+        "id": 630921,
+        "posterPath": "/ulLuMX7E9ddrTeLga0SiohrFGwT.jpg",
+        "title": "Christmas in Evergreen: Tidings of Joy",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Charlotte Sieling"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -82,7 +181,9 @@
     }
   ],
   "id": 1771506,
-  "keywords": [],
+  "keywords": [
+    "based on novel or book"
+  ],
   "languages": [
     {
       "code": "da",
@@ -91,8 +192,9 @@
   ],
   "originalTitle": "Den lukkede bog",
   "overview": "An old woman, who lives alone in a large apartment in Copenhagen, dies in 1933. In her apartment hangs a painting of a young, red-haired, smiling woman.",
-  "popularity": 0.5847,
+  "popularity": 0.5228,
   "posterPath": "/axHWrzak5RkEjqcHStIkTR01N7T.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -118,7 +220,7 @@
   },
   "releaseDates": {},
   "runtime": 120,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "A story of unrequited love, of goals and means, idealism and cowardice. But above all, it is a captivating story about mastering life.",
   "theatricalDate": null,

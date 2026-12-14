@@ -18,7 +18,97 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "budget": 3000,
+    "creators": [],
+    "directors": [
+      "Gerardo Preciado"
+    ],
+    "networks": [],
+    "posters": [
+      "/tL77Vjh0SpCEkcVOEfvyaYHlG8a.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 419831,
+        "posterPath": "/cvit6HDbXHE6W5kGPd47jd0wthQ.jpg",
+        "title": "I Kill Giants",
+        "type": "movie"
+      },
+      {
+        "id": 329237,
+        "posterPath": "/6YcIEhXzMSuNdrooBUsO3mZK8rT.jpg",
+        "title": "Gigantis, the Fire Monster",
+        "type": "movie"
+      },
+      {
+        "id": 14248,
+        "posterPath": "/mI4SPs0bZQm7bGVZKToC8KUsTd.jpg",
+        "title": "Igor",
+        "type": "movie"
+      },
+      {
+        "id": 666243,
+        "posterPath": "/3sLz2yv6vBDWqBbd8rdnNeoJ2kJ.jpg",
+        "title": "The Witcher: Nightmare of the Wolf",
+        "type": "movie"
+      },
+      {
+        "id": 496704,
+        "posterPath": "/aFOdiHaRjeTmHG67e5B7md2Q1cq.jpg",
+        "title": "Tremors: A Cold Day in Hell",
+        "type": "movie"
+      },
+      {
+        "id": 571384,
+        "posterPath": "/9jy9OzZi0Oy8Hdv603QWujbfCwx.jpg",
+        "title": "Come Play",
+        "type": "movie"
+      },
+      {
+        "id": 290727,
+        "posterPath": "/qO48cuDRwZvokPxvbAR4rzdFcYz.jpg",
+        "title": "Monster High: Freaky Fusion",
+        "type": "movie"
+      },
+      {
+        "id": 373571,
+        "posterPath": "/mzOHg7Q5q9yUmY0b9Esu8Qe6Nnm.jpg",
+        "title": "Godzilla: King of the Monsters",
+        "type": "movie"
+      },
+      {
+        "id": 1400940,
+        "posterPath": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+        "title": "Clayface",
+        "type": "movie"
+      },
+      {
+        "id": 53985,
+        "posterPath": "/w3R9G8rqrrbMSOufl0QBaNAZPDC.jpg",
+        "title": "Mutant Pumpkins from Outer Space",
+        "type": "movie"
+      },
+      {
+        "id": 18983,
+        "posterPath": "/19RDmhX6LtzMxv0KXXAU1IBIvvA.jpg",
+        "title": "Godzilla, King of the Monsters!",
+        "type": "movie"
+      },
+      {
+        "id": 1214130,
+        "posterPath": "/uG7ArnDXoFjeDs4ATt6AHQ4llIv.jpg",
+        "title": "Stitch Head",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Gerardo Preciado"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [],
   "id": 1734020,
@@ -31,8 +121,9 @@
   ],
   "originalTitle": "Quetzadilla!",
   "overview": "Giant monster madness featuring special effects by a real ten year old boy.",
-  "popularity": 0.2144,
+  "popularity": 0.4678,
   "posterPath": "/tL77Vjh0SpCEkcVOEfvyaYHlG8a.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -58,7 +149,7 @@
   },
   "releaseDates": {},
   "runtime": 60,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "Empires Rise and Fall, but GODS live Forever...",
   "theatricalDate": null,

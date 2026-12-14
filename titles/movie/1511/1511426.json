@@ -44,7 +44,100 @@
     "instagramId": "Bahubura",
     "twitterId": "Bahubura"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/rPiCPzCZ6lBhnlFoJkvtCd47imp.jpg"
+    ],
+    "budget": 2500,
+    "creators": [],
+    "directors": [
+      "Harsh Gogi"
+    ],
+    "homepage": "http://bahubura.soloknacks.in",
+    "networks": [],
+    "posters": [
+      "/ymZtTDCKGMYBQO8G5SSdkinM5RR.jpg",
+      "/bECj2w2nyi67xf1EYyScHPa8jJA.jpg",
+      "/zC6pTvf5NjCQdzPUFFqUfNqCoqJ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 37403,
+        "posterPath": "/d9OfOqRTrW5FX1dhDPwaMNqm6GB.jpg",
+        "title": "Agneepath",
+        "type": "movie"
+      },
+      {
+        "id": 480823,
+        "posterPath": "/vaZgso4P0wW9IsXTzpOtfU0UxbD.jpg",
+        "title": "Dirt",
+        "type": "movie"
+      },
+      {
+        "id": 592643,
+        "posterPath": "/Foi2Via2fIACRJMB4934D5MP3j.jpg",
+        "title": "Embattled",
+        "type": "movie"
+      },
+      {
+        "id": 553593,
+        "posterPath": "/tRbh3zYElDge6UTdobkozAD1gzN.jpg",
+        "title": "Walkaway Joe",
+        "type": "movie"
+      },
+      {
+        "id": 846956,
+        "posterPath": "/gMtIlf5hq9RwiUtq8dFdrX8aRGK.jpg",
+        "title": "Rogue Agent",
+        "type": "movie"
+      },
+      {
+        "id": 1292415,
+        "posterPath": "/7NrvUI3vnW8H3rD7ExKcTL7KRcQ.jpg",
+        "title": "Beast",
+        "type": "movie"
+      },
+      {
+        "id": 14842,
+        "posterPath": "/zcL30rZ71NfoCQtTwPlJiLI40qr.jpg",
+        "title": "44 Minutes: The North Hollywood Shoot-Out",
+        "type": "movie"
+      },
+      {
+        "id": 1636891,
+        "posterPath": "/kQbmqipH7YvmILnB0PF8faOEcUp.jpg",
+        "title": "Mexicali",
+        "type": "movie"
+      },
+      {
+        "id": 1242501,
+        "posterPath": "/5Byv6nznAb2Izd0gHpODOXnuSbo.jpg",
+        "title": "Icefall",
+        "type": "movie"
+      },
+      {
+        "id": 1601243,
+        "posterPath": "/tsE3nySukwrfUjouz8vzvKTcXNC.jpg",
+        "title": "Oscar Shaw",
+        "type": "movie"
+      },
+      {
+        "id": 15797,
+        "posterPath": "/pPWV5rBhCgzlzhwkpdRG7a7UZqt.jpg",
+        "title": "Only the Strong",
+        "type": "movie"
+      },
+      {
+        "id": 10431,
+        "posterPath": "/scFc8RD4sFxB2x0eIOaymphMnYh.jpg",
+        "title": "War",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -57,7 +150,11 @@
     }
   ],
   "id": 1511426,
-  "keywords": [],
+  "keywords": [
+    "civil action",
+    "harsh gogi",
+    "bahubura"
+  ],
   "languages": [
     {
       "code": "hi",
@@ -66,8 +163,9 @@
   ],
   "originalTitle": "BAHUBURA",
   "overview": "Mr. Teacher, a quiet and principled schoolteacher, is devastated after losing his only child in a tragic road accident. The very same day, at the accident site, he comes across another injured boy-abandoned, nameless, and unconscious. Everyone around looks the other way, but Mr. Teacher steps in to help. As he nurses the boy back to health, he discovers the child is a victim of a deeper evil-caught in the clutches of a trafficking network. What begins as an act of kindness becomes a mission of justice.",
-  "popularity": 0.2424,
+  "popularity": 0.2705,
   "posterPath": "/yQE1bWmNYxLtDfx5jPzR0CghTlv.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -93,7 +191,7 @@
   },
   "releaseDates": {},
   "runtime": 132,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Planned",
   "tagline": "Fatherhood beyond blood",
   "theatricalDate": null,

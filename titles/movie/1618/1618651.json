@@ -5,7 +5,7 @@
       "character": "Felix Kersten",
       "id": 150802,
       "name": "Claes Bang",
-      "profilePath": "/allXGdenaUpFq1bJSIeZPkJeHfe.jpg"
+      "profilePath": "/w6kux5RIVfaGwHTb3yiDbaNHBPh.jpg"
     },
     {
       "character": "Hedda Wohmann",
@@ -98,7 +98,102 @@
     "imdbId": "tt35871759",
     "wikidataId": "Q140472786"
   },
-  "fetchedAt": 1794864638140,
+  "extra": {
+    "backdrops": [
+      "/3DylmrBVD3pAGHcDaUAS7GFYSMZ.jpg",
+      "/vM61Bc4ZPzs2iuON8V6wAOwgi94.jpg",
+      "/tbl0jZvluYlZtPY61gpNcDd61sV.jpg",
+      "/ro670eW6WN13t9mdOcXTkYSvfEV.jpg"
+    ],
+    "budget": 4500000,
+    "creators": [],
+    "directors": [
+      "Felix Randau"
+    ],
+    "networks": [],
+    "posters": [
+      "/8bdSYd2ThPUXlveYNQ8ZiQbA7qb.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 14687,
+        "posterPath": "/zoxl3RaZiCBmZIk3fmmw61rOV69.jpg",
+        "title": "Eichmann",
+        "type": "movie"
+      },
+      {
+        "id": 1214931,
+        "posterPath": "/xthXNYltOOm80vW5Kxjzxx5gvQ6.jpg",
+        "title": "Nuremberg",
+        "type": "movie"
+      },
+      {
+        "id": 20318,
+        "posterPath": "/cJtOHLb96rcLjgLS4FM9fqEKcd6.jpg",
+        "title": "Mother Night",
+        "type": "movie"
+      },
+      {
+        "id": 760336,
+        "posterPath": "/1SOiUTDnwW9gU4GzSIsOCQUlHJF.jpg",
+        "title": "Munich - The Edge of War",
+        "type": "movie"
+      },
+      {
+        "id": 70925,
+        "posterPath": "/tMOAXwYuXCCmj7DvJW1e3Wafeib.jpg",
+        "title": "Oranges and Sunshine",
+        "type": "movie"
+      },
+      {
+        "id": 355065,
+        "posterPath": "/jufmPUcwJYCRJe2q3pgAP0IavhC.jpg",
+        "title": "The People vs. Fritz Bauer",
+        "type": "movie"
+      },
+      {
+        "id": 11710,
+        "posterPath": "/sQMgWXrhvzHylyXCPt7myVSG96I.jpg",
+        "title": "The Enigma of Kaspar Hauser",
+        "type": "movie"
+      },
+      {
+        "id": 615115,
+        "posterPath": "/nI9tlSTnSn3YWIQl8ir3I0CgNnz.jpg",
+        "title": "The Secrets We Keep",
+        "type": "movie"
+      },
+      {
+        "id": 287495,
+        "posterPath": "/lCnzlBatc1Rsciny0tRwxb9dnwL.jpg",
+        "title": "Labyrinth of Lies",
+        "type": "movie"
+      },
+      {
+        "id": 319337,
+        "posterPath": "/dSaDHmmDWLdoJnCnwJQToFkXJp5.jpg",
+        "title": "13 Minutes",
+        "type": "movie"
+      },
+      {
+        "id": 1291712,
+        "posterPath": "/j1BMHOfmEARIPeJr32GAyROaFlj.jpg",
+        "title": "The Tasters",
+        "type": "movie"
+      },
+      {
+        "id": 461115,
+        "posterPath": "/dAm0OgBJIuWq5HU9r3iQCenYuvA.jpg",
+        "title": "Radium Girls",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Felix Randau"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -111,7 +206,11 @@
     }
   ],
   "id": 1618651,
-  "keywords": [],
+  "keywords": [
+    "germany",
+    "war crimes",
+    "post world war ii"
+  ],
   "languages": [
     {
       "code": "de",
@@ -120,8 +219,17 @@
   ],
   "originalTitle": "Ich ist ein Anderer",
   "overview": "Autumn 1952: Committed journalist Hedda and her husband Winfried ambush Felix Kersten, former massage therapist to SS Reich Leader Himmler, on a train to Oslo. Kersten is said to have helped thousands of concentration camp prisoners to freedom during the Nazi era—at least according to his own account. But Hedda has her doubts. She considers Kersten a mythmaker who is using fabricated heroic deeds to put himself in the running for the Nobel Peace Prize. What begins as an interview develops into a tense, psychological cat-and-mouse game: Kersten, rhetorically brilliant and armed with alleged evidence, encounters a stubborn opponent who relentlessly confronts him with contradictions. As the conversation comes to a head, the announcement of the Nobel Peace Prize winner draws ever closer....",
-  "popularity": 0.7409,
-  "posterPath": null,
+  "popularity": 0.7804,
+  "posterPath": "/8bdSYd2ThPUXlveYNQ8ZiQbA7qb.jpg",
+  "primaryTrailer": {
+    "key": "FIUvabAzV20",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-08-04",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -147,8 +255,8 @@
   },
   "releaseDates": {},
   "runtime": 93,
-  "schemaVersion": 2,
-  "status": "Planned",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "I Is Another",
@@ -157,8 +265,11 @@
   "videos": [
     {
       "key": "FIUvabAzV20",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-08-04",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

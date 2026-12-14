@@ -1,5 +1,5 @@
 {
-  "backdropPath": "/eT0Hpfbt4ptgJMNTxfDWxB0Z87i.jpg",
+  "backdropPath": "/cI7Plu2QM6jnFvuvPr72RJJ2V1j.jpg",
   "cast": [
     {
       "character": "Alice",
@@ -62,7 +62,96 @@
     "imdbId": "tt42007282",
     "wikidataId": "Q139738193"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/cI7Plu2QM6jnFvuvPr72RJJ2V1j.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Laetitia Masson"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 49685,
+        "posterPath": "/sh0VEL1VyTsSMJpw8yFBbugQ9BF.jpg",
+        "title": "I’m Going Home",
+        "type": "movie"
+      },
+      {
+        "id": 803694,
+        "posterPath": "/5oDu0n0vc7D3t3RhxHDrT0Ezcoa.jpg",
+        "title": "Other People's Children",
+        "type": "movie"
+      },
+      {
+        "id": 592800,
+        "posterPath": "/8okx3lSA4Fe3F0zuKpVbYnfDysH.jpg",
+        "title": "A Brother’s Love",
+        "type": "movie"
+      },
+      {
+        "id": 1258181,
+        "posterPath": "/9xAYLvWZGASDKJZjt5XgvD7ugsn.jpg",
+        "title": "A Woman's Life",
+        "type": "movie"
+      },
+      {
+        "id": 336199,
+        "posterPath": "/dZAC0ziklqOoL9MC0dfuy4JxbMU.jpg",
+        "title": "Macadam Stories",
+        "type": "movie"
+      },
+      {
+        "id": 542714,
+        "posterPath": "/b7tHjke4TIaFWuzg26FwsACHUUC.jpg",
+        "title": "Sometimes Always Never",
+        "type": "movie"
+      },
+      {
+        "id": 14652,
+        "posterPath": "/2pP1STSvXOv6jITKQnaZfI1xXB6.jpg",
+        "title": "Bon Voyage",
+        "type": "movie"
+      },
+      {
+        "id": 651881,
+        "posterPath": "/iEzAKYpwdfFprRV39B7GxJoz9LV.jpg",
+        "title": "Bye Bye Morons",
+        "type": "movie"
+      },
+      {
+        "id": 97683,
+        "posterPath": "/jG4zHt58EdEfU3roStWjzO9lK7Z.jpg",
+        "title": "Fat Kid Rules The World",
+        "type": "movie"
+      },
+      {
+        "id": 660609,
+        "posterPath": "/neUgCuBhafxYQyXTKxwjQejqqa7.jpg",
+        "title": "Uncorked",
+        "type": "movie"
+      },
+      {
+        "id": 712345,
+        "posterPath": "/4l4cgDejw3gL0UzJzouXfWFBxId.jpg",
+        "title": "Skies of Lebanon",
+        "type": "movie"
+      },
+      {
+        "id": 433503,
+        "posterPath": "/5D9mvVo7nJ7YYZXoNKQiABYAR55.jpg",
+        "title": "The House of Tomorrow",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Laetitia Masson"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -82,9 +171,33 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Élodie Bouchez",
+      "Romane Bohringer",
+      "Stanislas Merhar"
+    ],
+    "awards": "1 nomination total",
+    "country": "France",
+    "director": "Laetitia Masson",
+    "fetchedAt": 1797565095603,
+    "genres": [],
+    "imdbId": "tt42007282",
+    "imdbRating": 3.7,
+    "imdbVotes": 7,
+    "plot": "Alice, a sociology researcher, learns she's pregnant. Her husband Luc is overjoyed. Their son Ulysse is diagnosed with a genetic condition at age one. Alice commits to helping him walk, speak, learn, and find his place.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNmE5NGQ5YmMtN2YxOC00NjhmLTlhMWUtNmUzODNiMjA1NDhjXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "released": "22 May 2026",
+    "runtimeMinutes": 97,
+    "writers": [
+      "Laetitia Masson"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Ulysse",
   "overview": "Alice, a sociology researcher, and Volodymyr, a pianist, are going to have a child! They will call him Ulysses. Except that Ulysses, at one year old, doesn't fit the growth charts. Too small, too thin, and he still isn't walking. The verdict comes down: Ulysses won't be like the others. But how will he be?",
-  "popularity": 1.1646,
+  "popularity": 1.3626,
   "posterPath": "/tS0Xwa7Uqd8nlT41Y1KrumHtLeU.jpg",
   "primaryTrailer": null,
   "rating": 6.5,
@@ -112,7 +225,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

@@ -32,6 +32,12 @@
       "profilePath": "/3ZtwB2dQt4AGitMfUm3sWkSBzrf.jpg"
     },
     {
+      "character": "Cyber Security Operator",
+      "id": 6031211,
+      "name": "Olga Spytsia",
+      "profilePath": "/vxU7AB8lzkin2zZFLZNSIsi8WkU.jpg"
+    },
+    {
       "character": "Counterintelligence Officer",
       "id": 5194965,
       "name": "Pavlo Tekuchev",
@@ -50,10 +56,10 @@
       "profilePath": "/cEgP4ORulIo6VFmS6QWLrHVpg53.jpg"
     },
     {
-      "character": "Cyber Security Operator",
-      "id": 6031211,
-      "name": "Olga Spytsia",
-      "profilePath": "/vxU7AB8lzkin2zZFLZNSIsi8WkU.jpg"
+      "character": "Заручниця",
+      "id": 5712634,
+      "name": "Iryna Kyryk",
+      "profilePath": "/nP5wyRFtkPykjTZQatuaHhBAXBY.jpg"
     }
   ],
   "companies": [],
@@ -69,7 +75,106 @@
     "instagramId": "killhouse.movie",
     "wikidataId": "Q131011104"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/bCXMZOGe1heiudPoCAbR9ruFodd.jpg",
+      "/hz4b7m9z8BjlQviR60MimssT7Yv.jpg",
+      "/lk8v9C5iqjyxVG0SdiA3Sinwbat.jpg",
+      "/wzlqQqzIGeWPebBMMbnu0J9xtjO.jpg"
+    ],
+    "budget": 1100000,
+    "creators": [],
+    "directors": [
+      "Liubomyr Levytskyi"
+    ],
+    "networks": [],
+    "posters": [
+      "/aoODDt9kwu8e0EivSpPYkjCYZrS.jpg",
+      "/4FMDkmMBIxk1YM8Qo4GThmjX7MJ.jpg",
+      "/15HVQtPzAtnCkOndulf0s787Oof.jpg",
+      "/501DxbK3cwKE7dhdixr277IE2v3.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 291851,
+        "posterPath": "/sT0UoBSZ48RbQVqctVAJddyPXdw.jpg",
+        "title": "Field of Lost Shoes",
+        "type": "movie"
+      },
+      {
+        "id": 542196,
+        "posterPath": "/3hCP2gaTcaPkajADVF0mOsKfAjh.jpg",
+        "title": "Wolf Hound",
+        "type": "movie"
+      },
+      {
+        "id": 256476,
+        "posterPath": "/csYgiUFoZ82OO9CfeqJd8g7e56K.jpg",
+        "title": "Walking with the Enemy",
+        "type": "movie"
+      },
+      {
+        "id": 61370,
+        "posterPath": "/jfhF7arZn3VAJhrbjpDLLI9MDOC.jpg",
+        "title": "Men in War",
+        "type": "movie"
+      },
+      {
+        "id": 489245,
+        "posterPath": "/wLRZbtrbV51oQuvqNeK6vhb6btV.jpg",
+        "title": "The Kill Team",
+        "type": "movie"
+      },
+      {
+        "id": 877013,
+        "posterPath": "/wltdRZfeKDux9yKThlGKwjWhUil.jpg",
+        "title": "Hell Hath No Fury",
+        "type": "movie"
+      },
+      {
+        "id": 15267,
+        "posterPath": "/fMymKHTtCikQEx1HVQeahc2wiNU.jpg",
+        "title": "The Beast of War",
+        "type": "movie"
+      },
+      {
+        "id": 966220,
+        "posterPath": "/lZOODJzwuQo0etJJyBBZJOSdZcW.jpg",
+        "title": "Sniper: The White Raven",
+        "type": "movie"
+      },
+      {
+        "id": 96399,
+        "posterPath": "/7jgh0ej04j98q2NFpSZLlpDazUo.jpg",
+        "title": "For Greater Glory: The True Story of Cristiada",
+        "type": "movie"
+      },
+      {
+        "id": 39787,
+        "posterPath": "/i3tnWvBTV6d0YOldO3guhpLS8WT.jpg",
+        "title": "Jacknife",
+        "type": "movie"
+      },
+      {
+        "id": 405965,
+        "posterPath": "/qc2mu3aYUDhdDCcrgvQWiQ4rMp1.jpg",
+        "title": "An Ordinary Man",
+        "type": "movie"
+      },
+      {
+        "id": 4461,
+        "posterPath": "/wOrzwxmEvPIiD9VDSuN1utgMAxX.jpg",
+        "title": "Decision Before Dawn",
+        "type": "movie"
+      }
+    ],
+    "revenue": 1040000,
+    "reviews": [],
+    "writers": [
+      "Liubomyr Levytskyi"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -94,7 +199,9 @@
     }
   ],
   "id": 1493123,
-  "keywords": [],
+  "keywords": [
+    "russo-ukrainian war"
+  ],
   "languages": [
     {
       "code": "uk",
@@ -132,11 +239,20 @@
     ]
   },
   "omdbCheckedAt": 1797217435345,
-  "originalTitle": "Кіллхаус",
-  "overview": "After a civilian couple ventures out to exhange their POW daughter for money, they're surrounded by Russian forces and the husband is mortally wounded. But, rescue comes when they're quickly noticed by a Ukrainian platoon, who plan on using drones to rescue the couple.",
-  "popularity": 3.585,
+  "originalTitle": "Killhouse",
+  "overview": "Inspired by a real-life rescue operation, the film follows a civilian couple trapped in the gray zone while trying to rescue their abducted 14-year-old daughter from Russian occupation. When their vehicle comes under fire, a Ukrainian platoon spots them via reconnaissance drones and launches a joint special operation with Ukrainian intelligence forces to save the family and an American journalist.",
+  "popularity": 3.2322,
   "posterPath": "/aoODDt9kwu8e0EivSpPYkjCYZrS.jpg",
-  "rating": 7.1,
+  "primaryTrailer": {
+    "key": "FGLnjGa32hw",
+    "language": "en",
+    "name": "Trailer [Subtitled]",
+    "official": false,
+    "publishedAt": "2025-11-24",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 7,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -161,7 +277,7 @@
   },
   "releaseDates": {},
   "runtime": 152,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -171,11 +287,14 @@
   "videos": [
     {
       "key": "FGLnjGa32hw",
+      "language": "en",
       "name": "Trailer [Subtitled]",
       "official": false,
+      "publishedAt": "2025-11-24",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 17,
+  "voteCount": 18,
   "watchProviders": {}
 }

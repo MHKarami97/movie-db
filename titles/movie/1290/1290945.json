@@ -60,6 +60,36 @@
       "id": 50041,
       "name": "Leopold Hornung",
       "profilePath": "/cleGeHDug8U49tF3eBrhvNheqYr.jpg"
+    },
+    {
+      "character": "Ben",
+      "id": 4475329,
+      "name": "Giovanni Francesco",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 7830,
+      "name": "Heiner Lauterbach",
+      "profilePath": "/AuDVCHI4myGKsjVzUCXrVKIqu8x.jpg"
+    },
+    {
+      "character": "",
+      "id": 95882,
+      "name": "Simon Pearce",
+      "profilePath": "/mRuTHLerxxVA3YFRX959fjz61Rf.jpg"
+    },
+    {
+      "character": "",
+      "id": 572646,
+      "name": "Sigi Zimmerschied",
+      "profilePath": "/AuFHMQjR3xcQibl6rMJUBcwh86L.jpg"
+    },
+    {
+      "character": "Lady",
+      "id": 2668452,
+      "name": "Yasmin Ott",
+      "profilePath": "/3KvdKaVxILcLzPEz1f3XgVGfN0l.jpg"
     }
   ],
   "companies": [
@@ -94,7 +124,98 @@
     "imdbId": "tt35325482",
     "wikidataId": "Q131903240"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/yw7d8clm5AJzRxGVA1WllXfEXjV.jpg",
+      "/cYPYzzr4W0yB82vbxGjSXg8i66E.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "David Dietl"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 571756,
+        "posterPath": "/gMCNiOVCSxg4C7per145CVVFd18.jpg",
+        "title": "Leberkäsjunkie",
+        "type": "movie"
+      },
+      {
+        "id": 9643,
+        "posterPath": "/xTWkqGS5i9bPTwHCgHsNiiurn25.jpg",
+        "title": "Rossini",
+        "type": "movie"
+      },
+      {
+        "id": 76489,
+        "posterPath": "/b0nNQCL90RGTwjxLEFsFFLQZKNe.jpg",
+        "title": "The Three Stooges",
+        "type": "movie"
+      },
+      {
+        "id": 851238,
+        "posterPath": "/r8vFoyiCNd1jUmok5o0dNLAx55X.jpg",
+        "title": "Guglhupfgeschwader",
+        "type": "movie"
+      },
+      {
+        "id": 427027,
+        "posterPath": "/8I9AqTEUrPiltwxgWg442YngqyI.jpg",
+        "title": "The Dumpling Affair",
+        "type": "movie"
+      },
+      {
+        "id": 4442,
+        "posterPath": "/iPrey2UYrA5Fqa8L3KnxqMqfmSq.jpg",
+        "title": "The Brothers Grimm",
+        "type": "movie"
+      },
+      {
+        "id": 289984,
+        "posterPath": "/aaHdUviVHsyEk5yGiN796JfKRXL.jpg",
+        "title": "Winterkartoffelknödel",
+        "type": "movie"
+      },
+      {
+        "id": 9899,
+        "posterPath": "/nG0Bix2SH2SQcbAIGhb6yqTG5UH.jpg",
+        "title": "The Producers",
+        "type": "movie"
+      },
+      {
+        "id": 308187,
+        "posterPath": "/p2a4Qzbj4bbqgro1MN3eITsDMm4.jpg",
+        "title": "The Manny",
+        "type": "movie"
+      },
+      {
+        "id": 32450,
+        "posterPath": "/r928uiKrN1mvPrqyHy2djLUBlAe.jpg",
+        "title": "Brain Donors",
+        "type": "movie"
+      },
+      {
+        "id": 426562,
+        "posterPath": "/zYMi6MOH0uDu7ZGNZDlVCWLoJYy.jpg",
+        "title": "Magical Mystery or: The Return of Karl Schmidt",
+        "type": "movie"
+      },
+      {
+        "id": 649028,
+        "posterPath": "/9cECTfS3wUYHHUhXXzSHqCSN0mw.jpg",
+        "title": "The Wedding",
+        "type": "movie"
+      }
+    ],
+    "revenue": 2466862,
+    "reviews": [],
+    "writers": [
+      "Marcus Pfeiffer"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -103,16 +224,44 @@
     }
   ],
   "id": 1290945,
-  "keywords": [],
+  "keywords": [
+    "based on novel or book",
+    "bavaria, germany",
+    "satire"
+  ],
   "languages": [
     {
       "code": "de",
       "name": "German"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Maximilian Brückner",
+      "Momo Beier",
+      "Giovanni Francesco"
+    ],
+    "country": "Germany",
+    "director": "David Dietl",
+    "fetchedAt": 1797453698632,
+    "genres": [],
+    "imdbId": "tt35325482",
+    "imdbRating": 5.8,
+    "imdbVotes": 66,
+    "language": "German",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjUwMDllMWUtOTg1MC00MmVkLWFhZGMtMjY1M2FiY2VjNjI3XkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "released": "14 May 2026",
+    "runtimeMinutes": 93,
+    "writers": [
+      "Marcus Pfeiffer",
+      "Christian Lex"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Ein Münchner im Himmel - Der Tod ist erst der Anfang",
   "overview": "When cab driver Ludwig “Wiggerl” Brunner, a true Munich bon vivant, is hit by a streetcar and ends up in heaven, there is only one way back to his beloved Bavaria: he has to improve his karma balance as quickly as possible.",
-  "popularity": 1.067,
+  "popularity": 1.7483,
   "posterPath": "/6Vsu2RQO2uRQpSuBwXnjgfhiui0.jpg",
   "primaryTrailer": null,
   "rating": 7.2,
@@ -140,7 +289,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

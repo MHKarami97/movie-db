@@ -60,6 +60,30 @@
       "id": 5084963,
       "name": "Alex MacIsaac",
       "profilePath": "/6myF4RjvY9wYfGcJUNXj2EZrqcR.jpg"
+    },
+    {
+      "character": "Jane",
+      "id": 3148681,
+      "name": "Devon Hauth",
+      "profilePath": "/aAtJjDksCCs2IsBouAzGhcqhdNV.jpg"
+    },
+    {
+      "character": "Council Member Alan",
+      "id": 3741868,
+      "name": "Scott Fee",
+      "profilePath": "/8vmDHGPcPhLQemvhswU4tmXeWWK.jpg"
+    },
+    {
+      "character": "Council Member Carol",
+      "id": 4442586,
+      "name": "Lynnette Kissoon",
+      "profilePath": "/jbl5ALf40CDSNI1ksc2DJ50xAJV.jpg"
+    },
+    {
+      "character": "Council Member Zeke",
+      "id": 1224797,
+      "name": "Ted Cole",
+      "profilePath": "/7nqONUxoJrhkr7czPTvqtE0D5oJ.jpg"
     }
   ],
   "companies": [
@@ -81,14 +105,112 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt39601847"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/sUkc2AqpvBHyFKumxLpxZwsJ5Da.jpg",
+      "/8nqTQLxPYI2LhDKoCt9XNZSt4Qk.jpg",
+      "/4eXujpKkJsA3mQgfmy09IWKxTdL.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Michael Robison"
+    ],
+    "homepage": "https://www.hallmarkchannel.com/two-for-tee",
+    "networks": [],
+    "posters": [
+      "/bEHc7cpqNAG6HhD24hHB1qltcy5.jpg",
+      "/aek1a6gZaKb7HVWjk2GhU9fjQsS.jpg",
+      "/7SAKHCubZCwnPdC2sSx5JGzFZDf.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 426203,
+        "posterPath": "/fQeaB97z2g0vdu0tvu0T9me1aJF.jpg",
+        "title": "Love Everlasting",
+        "type": "movie"
+      },
+      {
+        "id": 14834,
+        "posterPath": "/8gmdToawg8gaSe9yWZjQ10v7noL.jpg",
+        "title": "Not Easily Broken",
+        "type": "movie"
+      },
+      {
+        "id": 550231,
+        "posterPath": "/5mCqEeBA0MW7H6akFrFQXJu68rU.jpg",
+        "title": "The Secret: Dare to Dream",
+        "type": "movie"
+      },
+      {
+        "id": 85654,
+        "posterPath": "/1lCi4gHuQmnqn5laJFYZZfaEW9F.jpg",
+        "title": "Fire with Fire",
+        "type": "movie"
+      },
+      {
+        "id": 434203,
+        "posterPath": "/vySlYPqOrI5s8Nu6bzpGKQbotVy.jpg",
+        "title": "Newness",
+        "type": "movie"
+      },
+      {
+        "id": 584288,
+        "posterPath": "/48P3lTdsg19OfmrD5av0VJYcjLM.jpg",
+        "title": "Sylvie's Love",
+        "type": "movie"
+      },
+      {
+        "id": 610781,
+        "posterPath": "/nKOHCFfMsTSpLAIQKMwXotdEggs.jpg",
+        "title": "See You Soon",
+        "type": "movie"
+      },
+      {
+        "id": 653665,
+        "posterPath": "/evH5FR3TGbRDWfftpdpQf5jIq5T.jpg",
+        "title": "Farewell Amor",
+        "type": "movie"
+      },
+      {
+        "id": 1317672,
+        "posterPath": "/jfwHKRHRE2X4NTexdzblaioHH51.jpg",
+        "title": "Love Me Love Me",
+        "type": "movie"
+      },
+      {
+        "id": 763148,
+        "posterPath": "/dxWHyMY4HoXH8LiEhYlga2OtK5B.jpg",
+        "title": "Time Is Up",
+        "type": "movie"
+      },
+      {
+        "id": 745376,
+        "posterPath": "/xyGsnp4Ld5PmJYYWnfuYYoENhHt.jpg",
+        "title": "Hello, Goodbye, and Everything in Between",
+        "type": "movie"
+      },
+      {
+        "id": 77985,
+        "posterPath": "/tWDuhuZaH6lsCnkBYXuWxJPJnkI.jpg",
+        "title": "Maria's Lovers",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Justine Wentzell-Chang",
+      "Matt Johnson",
+      "Betsy Morris"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -101,7 +223,9 @@
     }
   ],
   "id": 1628522,
-  "keywords": [],
+  "keywords": [
+    "loving"
+  ],
   "languages": [
     {
       "code": "en",
@@ -109,13 +233,22 @@
     },
     {
       "code": "zh",
-      "name": "Mandarin"
+      "name": "Chinese"
     }
   ],
   "originalTitle": "Two for Tee",
   "overview": "Tee is a Chinese American pottery artist who meets new community center handyman Will. As she learns about her family's traditions through art, can she and Will save the center from closure?",
-  "popularity": 0.955,
+  "popularity": 1.1858,
   "posterPath": "/bEHc7cpqNAG6HhD24hHB1qltcy5.jpg",
+  "primaryTrailer": {
+    "key": "hgVfuB-9BI4",
+    "language": "en",
+    "name": "Trailer",
+    "official": true,
+    "publishedAt": "2026-03-13",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.8,
   "regionGaps": {
     "AE": {
@@ -145,7 +278,7 @@
     }
   },
   "runtime": 84,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -155,13 +288,30 @@
   "videos": [
     {
       "key": "hgVfuB-9BI4",
+      "language": "en",
       "name": "Trailer",
       "official": true,
+      "publishedAt": "2026-03-13",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
   "voteCount": 8,
   "watchProviders": {
+    "AE": {
+      "ads": [],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 629,
+          "logoPath": "/3Gfphgh5Uvcvb3IgbwUn79CT8Un.png",
+          "name": "OSN+"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1628522-two-for-tee/watch?locale=AE",
+      "rent": []
+    },
     "US": {
       "ads": [],
       "buy": [],

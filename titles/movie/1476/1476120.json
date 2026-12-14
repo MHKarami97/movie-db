@@ -104,7 +104,102 @@
     "imdbId": "tt43536662",
     "wikidataId": "Q134462973"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/qGvD7OYfStqnY14S6oXOrm3Zz3f.jpg",
+      "/ophGvMK1eRdMxddawUX0ywo0bC0.jpg",
+      "/rYV23pveLifL0symb183U91C7T2.jpg",
+      "/5RMAJm9mtwjBSI1KBjzmcaONLMV.jpg",
+      "/qxJ1gEbtn6PcPbwRaVmdFX10fiC.jpg",
+      "/12ye4ouzJEo7eVh72Q1CsaHcEf.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Aude Gogny-Goubert"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1028541,
+        "posterPath": "/yR3hrMFIiczybGN7Y8wXMjmnPfz.jpg",
+        "title": "Three Wise Men and a Baby",
+        "type": "movie"
+      },
+      {
+        "id": 457840,
+        "posterPath": "/82Z6LEnkewH40pv6fa2Ci1CkSnd.jpg",
+        "title": "Psych: The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 423891,
+        "posterPath": "/8NZrtqOfHb5f29WI5ycOk90Ivuk.jpg",
+        "title": "Sound of Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 159389,
+        "posterPath": "/3FF9YFuVvh5t393NxfME47wxqrZ.jpg",
+        "title": "TalhotBlond",
+        "type": "movie"
+      },
+      {
+        "id": 239347,
+        "posterPath": "/m3QeiZlAbixGwddpAaEBBhThzmx.jpg",
+        "title": "Kristin's Christmas Past",
+        "type": "movie"
+      },
+      {
+        "id": 463158,
+        "posterPath": "/sb7Pr5mS4l37gWOWcwVaFNclhZh.jpg",
+        "title": "My Dinner with Hervé",
+        "type": "movie"
+      },
+      {
+        "id": 72753,
+        "posterPath": "/kIJ6MwKUKA26O0Ww02ocZEBCCbm.jpg",
+        "title": "Alley Cats Strike",
+        "type": "movie"
+      },
+      {
+        "id": 590872,
+        "posterPath": "/cGGBMp1VD2LhfKsoQbFAoz4hFmv.jpg",
+        "title": "Nate Bargatze: The Tennessee Kid",
+        "type": "movie"
+      },
+      {
+        "id": 829400,
+        "posterPath": "/9tJRcfdQKmq8krlxeJcQB33lvKA.jpg",
+        "title": "Psych 3: This Is Gus",
+        "type": "movie"
+      },
+      {
+        "id": 68352,
+        "posterPath": "/2T9IFr9j8MhC8DpsF9TQ4Zg9NnL.jpg",
+        "title": "The Hound of the Baskervilles",
+        "type": "movie"
+      },
+      {
+        "id": 799573,
+        "posterPath": "/7X0FS5F5qyJK1nyxpIIlzYJtM1V.jpg",
+        "title": "Nate Bargatze: The Greatest Average American",
+        "type": "movie"
+      },
+      {
+        "id": 784410,
+        "posterPath": "/7AC6r7wgq8gToysiVSZYlRnB4Rs.jpg",
+        "title": "Crossword Mysteries: Riddle Me Dead",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Sylvie Rivière",
+      "David Paillot"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -121,7 +216,9 @@
     }
   ],
   "id": 1476120,
-  "keywords": [],
+  "keywords": [
+    "chef"
+  ],
   "languages": [
     {
       "code": "fr",
@@ -130,7 +227,7 @@
   ],
   "originalTitle": "C'est qui le chef ?",
   "overview": "",
-  "popularity": 0.8133,
+  "popularity": 0.8588,
   "posterPath": "/41Q3MCPaawEzbvKd7QXbfses0Uy.jpg",
   "primaryTrailer": null,
   "rating": 5.2,
@@ -158,7 +255,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

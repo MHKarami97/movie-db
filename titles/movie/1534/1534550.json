@@ -67,7 +67,94 @@
   "externalIds": {
     "imdbId": "tt42048004"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Alisa Kolosova"
+    ],
+    "networks": [],
+    "posters": [
+      "/xFOfsSIacmrHO2d9jCzlbQWW30P.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 467433,
+        "posterPath": "/4DwBNsU23aI3A83Mtpj2QDmmXAH.jpg",
+        "title": "A Question of Faith",
+        "type": "movie"
+      },
+      {
+        "id": 1045205,
+        "posterPath": "/2tcpYiiLFXsFqFWkEbINwzDAXKL.jpg",
+        "title": "Someday We'll Tell Each Other Everything",
+        "type": "movie"
+      },
+      {
+        "id": 481847,
+        "posterPath": "/uXsHOFJ81VHgNdJ0NqAbGC6907f.jpg",
+        "title": "I Am Elizabeth Smart",
+        "type": "movie"
+      },
+      {
+        "id": 34025,
+        "posterPath": "/rPzxkRMb4WXL3hchssrr7pRtyEs.jpg",
+        "title": "Kisses",
+        "type": "movie"
+      },
+      {
+        "id": 41240,
+        "posterPath": "/jYFwFOkHwWxaStR21UIgdb96Gzh.jpg",
+        "title": "Bastard Out of Carolina",
+        "type": "movie"
+      },
+      {
+        "id": 547590,
+        "posterPath": "/6LSJL2KHUAxSjDTWA5V5Cr7sNNd.jpg",
+        "title": "El Chicano",
+        "type": "movie"
+      },
+      {
+        "id": 364223,
+        "posterPath": "/vlw625tmRD1qFIy4JiOZzQKc98P.jpg",
+        "title": "Strange Weather",
+        "type": "movie"
+      },
+      {
+        "id": 35030,
+        "posterPath": "/vgqmNCe9PKibdGpdWuhA6Ozuso.jpg",
+        "title": "The Young One",
+        "type": "movie"
+      },
+      {
+        "id": 615466,
+        "posterPath": "/4QIpIHoYdlt9ekD6mSIxe0FylpR.jpg",
+        "title": "All Together Now",
+        "type": "movie"
+      },
+      {
+        "id": 184341,
+        "posterPath": "/rpAYkkc7ltnxnMXOZLPuI9A6cuB.jpg",
+        "title": "Hands of Stone",
+        "type": "movie"
+      },
+      {
+        "id": 259958,
+        "posterPath": "/6Ko4A0fC06dE40QQqw1wfKEao4r.jpg",
+        "title": "Alex of Venice",
+        "type": "movie"
+      },
+      {
+        "id": 1315657,
+        "posterPath": "/8Sxp3QIdamyoAfgLsUaGCQ1Z1ID.jpg",
+        "title": "Yellow Letters",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -83,10 +170,35 @@
       "name": "German"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Meret Becker",
+      "Svenja Jung",
+      "Luise Landau"
+    ],
+    "country": "Germany",
+    "director": "Alisa Kolosova",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt42048004",
+    "language": "German",
+    "plot": "Three friends reunite at their childhood ice-cream parlor, each at a turning point. After Solveigh's sudden death, Yalda and Lou must confront old tensions, conflicting memories, and the responsibility of raising her young daughter.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODY3M2RlYzAtNzY3YS00NmYyLWEzYTQtYzIzNzUyNmNiZDMzXkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "released": "07 Jun 2026",
+    "runtimeMinutes": 93,
+    "writers": [
+      "Judith Rose Gyabaah"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Ich sehe was, was ihr nicht seht",
   "overview": "Yalda, Solveigh and Lou have shared a close friendship since childhood. But when Solveigh suddenly takes her own life, Yalda and Lou are left with the lingering question: how could it come to this and which one of them is more suitable to take custody of Solveigh’s five-year-old daughter?",
-  "popularity": 1.0795,
+  "popularity": 1.4894,
   "posterPath": "/xFOfsSIacmrHO2d9jCzlbQWW30P.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -116,7 +228,7 @@
     }
   },
   "runtime": 95,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

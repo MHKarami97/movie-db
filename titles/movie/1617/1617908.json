@@ -29,14 +29,115 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-02-24",
   "externalIds": {
     "imdbId": "tt39367471"
   },
-  "fetchedAt": 1793504874718,
+  "extra": {
+    "backdrops": [
+      "/irXTl1EU8cvz0iDNkeD3pj0GqLz.jpg",
+      "/8imHEnB6kTNgK1TYPC3Rsnv7xke.jpg",
+      "/2rjSUQgb8UbrYBdsbaurM5XXNb3.jpg",
+      "/t4g5dxM5JCItfXLmfj6Th9qesJq.jpg",
+      "/uVMpZOcdvraAYJWE9CWRiz3ZzOm.jpg",
+      "/s0cDbMLHrsrtlsJmvng5qwVfJmf.jpg"
+    ],
+    "certification": "R",
+    "collection": "Taylor Tomlinson Stand-up Specials",
+    "creators": [],
+    "directors": [
+      "Taylor Tomlinson"
+    ],
+    "homepage": "https://www.netflix.com/title/81692597",
+    "networks": [],
+    "posters": [
+      "/5n85A8bspgGBhIZ2HnNfbbr6GRe.jpg",
+      "/vMHi01Sja4aOFURBQUA8152iqMA.jpg",
+      "/euovZt372PJBjXvYGKcTNcl7YbW.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 1417677,
+        "posterPath": "/vBdVi94tI9AH3oNgNtVuHc6vYu7.jpg",
+        "title": "Bill Burr: Drop Dead Years",
+        "type": "movie"
+      },
+      {
+        "id": 624932,
+        "posterPath": "/onTLKNYvTQ7f86LQZEj6EAUmpjt.jpg",
+        "title": "Dave Chappelle: Sticks & Stones",
+        "type": "movie"
+      },
+      {
+        "id": 879540,
+        "posterPath": "/lSK4iExkkVnrA8iPxZwbs8IfnUy.jpg",
+        "title": "Dave Chappelle: The Closer",
+        "type": "movie"
+      },
+      {
+        "id": 1312150,
+        "posterPath": "/u54OhdSaaLBh02Y4Nf5cETkh8Ku.jpg",
+        "title": "Ricky Gervais: Mortality",
+        "type": "movie"
+      },
+      {
+        "id": 1227770,
+        "posterPath": "/nHsbWXfhVk53azsXICJGzn2imMg.jpg",
+        "title": "Taylor Tomlinson: Have It All",
+        "type": "movie"
+      },
+      {
+        "id": 1023901,
+        "posterPath": "/8Ui3E8F1i91YZaQ4UVf9v7ASaEf.jpg",
+        "title": "Hasan Minhaj: The King's Jester",
+        "type": "movie"
+      },
+      {
+        "id": 538523,
+        "posterPath": "/h8PafIg6XlvgR9NO6njX8i3PkqT.jpg",
+        "title": "Demetri Martin: The Overthinker",
+        "type": "movie"
+      },
+      {
+        "id": 17159,
+        "posterPath": "/irVU3PHIdg36Rh8tSKnKCdmHLEO.jpg",
+        "title": "Eddie Murphy Raw",
+        "type": "movie"
+      },
+      {
+        "id": 937348,
+        "posterPath": "/de8ZRKr0TEFTuvdvlolIt6bLJUk.jpg",
+        "title": "Taylor Tomlinson: Look at You",
+        "type": "movie"
+      },
+      {
+        "id": 525814,
+        "posterPath": "/3STPYldeX274Uw20UikS55irMXM.jpg",
+        "title": "Steve Martin and Martin Short: An Evening You Will Forget for the Rest of Your Life",
+        "type": "movie"
+      },
+      {
+        "id": 16275,
+        "posterPath": "/xQAwaRVkaYtgEbFzsUrYzduJsOd.jpg",
+        "title": "Dave Chappelle: Killin' Them Softly",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Taylor Tomlinson"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -49,17 +150,46 @@
     }
   ],
   "id": 1617908,
-  "keywords": [],
+  "keywords": [
+    "stand-up comedy"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Taylor Tomlinson"
+    ],
+    "country": "United States",
+    "director": "Taylor Tomlinson",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt39367471",
+    "language": "English",
+    "plot": "This is Taylor Tomlinson's fourth Netflix special, following Quarter-Life Crisis (2020), Look At You (2022), and Have It All (2024).",
+    "released": "24 Feb 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Taylor Tomlinson: Prodigal Daughter",
   "overview": "Taylor Tomlinson takes her fans to church with hilarious confessions about dating in her 30s, her dream assistant and why she refuses to use AI.",
-  "popularity": 1.4067,
+  "popularity": 1.7618,
   "posterPath": "/5n85A8bspgGBhIZ2HnNfbbr6GRe.jpg",
+  "primaryTrailer": {
+    "key": "e4Vj7pAEaiM",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-02-12",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7,
   "regionGaps": {
     "AE": {
@@ -73,7 +203,7 @@
       "theatricalDate": null
     },
     "GB": {
-      "digitalDate": null,
+      "digitalDate": "2026-02-25",
       "gapDays": null,
       "theatricalDate": null
     },
@@ -84,12 +214,15 @@
     }
   },
   "releaseDates": {
+    "GB": {
+      "digital": "2026-02-25"
+    },
     "US": {
       "digital": "2026-02-24"
     }
   },
   "runtime": 69,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "She's taking you to church.",
   "theatricalDate": null,
@@ -99,12 +232,15 @@
   "videos": [
     {
       "key": "e4Vj7pAEaiM",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-02-12",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 35,
+  "voteCount": 37,
   "watchProviders": {
     "AE": {
       "ads": [],

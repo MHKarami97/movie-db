@@ -25,7 +25,102 @@
   "externalIds": {
     "imdbId": "tt39338773"
   },
-  "fetchedAt": 1793504874718,
+  "extra": {
+    "backdrops": [
+      "/k0dOXFzSwM7qqCWlCJeE7GoHbRn.jpg",
+      "/tV7d5jqNbNE6ihLnjCEF7OM4AFz.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Chris Howe"
+    ],
+    "homepage": "https://www.netflix.com/title/82040162",
+    "networks": [],
+    "posters": [
+      "/4Q1E0rQlYfxiWByxvespMMk8TJc.jpg",
+      "/jGzBVL9BDMGEU7P1QbQ2JknTPyM.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 17159,
+        "posterPath": "/irVU3PHIdg36Rh8tSKnKCdmHLEO.jpg",
+        "title": "Eddie Murphy Raw",
+        "type": "movie"
+      },
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 508933,
+        "posterPath": "/mTGuQL74RnxHvTUmBTIAR4h2xmL.jpg",
+        "title": "Ricky Gervais: Humanity",
+        "type": "movie"
+      },
+      {
+        "id": 1244705,
+        "posterPath": "/qiLCOoJoMrheVzbgrurjp57upf8.jpg",
+        "title": "Adam Sandler: Love You",
+        "type": "movie"
+      },
+      {
+        "id": 517596,
+        "posterPath": "/ykIpbOWvqx3Jz6oMFss5ldIVkfU.jpg",
+        "title": "Adam Sandler: 100% Fresh",
+        "type": "movie"
+      },
+      {
+        "id": 185574,
+        "posterPath": "/4roFbQgNik1M8oTN7anqihfNF2i.jpg",
+        "title": "Louis C.K.: Oh My God",
+        "type": "movie"
+      },
+      {
+        "id": 459295,
+        "posterPath": "/bvTyPBdS4tiJ4Nv2zPnT9kAjSoD.jpg",
+        "title": "Sarah Silverman: A Speck of Dust",
+        "type": "movie"
+      },
+      {
+        "id": 1417677,
+        "posterPath": "/vBdVi94tI9AH3oNgNtVuHc6vYu7.jpg",
+        "title": "Bill Burr: Drop Dead Years",
+        "type": "movie"
+      },
+      {
+        "id": 1312150,
+        "posterPath": "/u54OhdSaaLBh02Y4Nf5cETkh8Ku.jpg",
+        "title": "Ricky Gervais: Mortality",
+        "type": "movie"
+      },
+      {
+        "id": 1208476,
+        "posterPath": "/i4fbnHXE7qW6AT41xv9XLekvJeZ.jpg",
+        "title": "Ricky Gervais: Armageddon",
+        "type": "movie"
+      },
+      {
+        "id": 624932,
+        "posterPath": "/onTLKNYvTQ7f86LQZEj6EAUmpjt.jpg",
+        "title": "Dave Chappelle: Sticks & Stones",
+        "type": "movie"
+      },
+      {
+        "id": 355178,
+        "posterPath": "/bZji0NPuue5QkO9K5ypvb4CoRnj.jpg",
+        "title": "Amy Schumer: Live at the Apollo",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Mo Gilligan"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -34,7 +129,9 @@
     }
   ],
   "id": 1616700,
-  "keywords": [],
+  "keywords": [
+    "stand-up comedy"
+  ],
   "languages": [
     {
       "code": "en",
@@ -43,8 +140,9 @@
   ],
   "originalTitle": "Mo Gilligan: In the Moment",
   "overview": "Mo Gilligan takes on Hollywood — and lives to tell the tale. In this lively special, the Londoner dishes on fame, family and being British in America.",
-  "popularity": 0.6463,
+  "popularity": 0.6469,
   "posterPath": "/4Q1E0rQlYfxiWByxvespMMk8TJc.jpg",
+  "primaryTrailer": null,
   "rating": 7.2,
   "regionGaps": {
     "AE": {
@@ -77,7 +175,7 @@
     }
   },
   "runtime": 62,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -87,8 +185,11 @@
   "videos": [
     {
       "key": "HUCZJlsEGPk",
+      "language": "en",
       "name": "It only takes one 🎤 #MoGilligan",
       "official": true,
+      "publishedAt": "2026-02-04",
+      "size": 720,
       "type": "Clip"
     }
   ],

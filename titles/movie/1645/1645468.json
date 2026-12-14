@@ -53,7 +53,105 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1796449134621,
+  "extra": {
+    "backdrops": [
+      "/55rmm7oAxhzpKQqlnTeDoXVa7Tc.jpg",
+      "/zfw35fbntRzafjIWlpV1AQwgJEl.jpg",
+      "/3VYBO3DRgAdfWax2EBFlvvbIpzc.jpg",
+      "/lfvxy87AhzuMesAMmBGN22etCaw.jpg",
+      "/aSkPWqqwCH5emdDvw6m0jHNiK11.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Chad Heddleston"
+    ],
+    "homepage": "https://www.catchingpinecones.com/",
+    "networks": [],
+    "posters": [
+      "/rFdJCJ8trgV4vzObTIaKC0hubB7.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 682587,
+        "posterPath": "/tYbSGAVbyACEExptLu63CxCGm4O.jpg",
+        "title": "The Alpinist",
+        "type": "movie"
+      },
+      {
+        "id": 515042,
+        "posterPath": "/v4QfYZMACODlWul9doN9RxE99ag.jpg",
+        "title": "Free Solo",
+        "type": "movie"
+      },
+      {
+        "id": 489471,
+        "posterPath": "/bZQCNGb1II5eWASBhEgJBGxOPUM.jpg",
+        "title": "The Dawn Wall",
+        "type": "movie"
+      },
+      {
+        "id": 294959,
+        "posterPath": "/9wjZdG4K1zkKmlh5DS2xxiEEVPK.jpg",
+        "title": "Valley Uprising",
+        "type": "movie"
+      },
+      {
+        "id": 14463,
+        "posterPath": "/fOzc4vwTG9d9tlhX6EyPHu3cuiq.jpg",
+        "title": "Alone in the Wilderness",
+        "type": "movie"
+      },
+      {
+        "id": 927081,
+        "posterPath": "/u3csCMawDUyB6DZKI4q3j8m6vjG.jpg",
+        "title": "Explorer: The Last Tepui",
+        "type": "movie"
+      },
+      {
+        "id": 1599090,
+        "posterPath": "/rXFbddDZvUcg2y5LSP24C7KCzW4.jpg",
+        "title": "Skyscraper Live",
+        "type": "movie"
+      },
+      {
+        "id": 412924,
+        "posterPath": "/gMHLEKTB22J212To1gSnundcIhH.jpg",
+        "title": "Supersonic",
+        "type": "movie"
+      },
+      {
+        "id": 447829,
+        "posterPath": "/uheYyCgkmLpgbfqwlmlaqF4GcZh.jpg",
+        "title": "Atlantis Rising",
+        "type": "movie"
+      },
+      {
+        "id": 68450,
+        "posterPath": "/q5k4edlPT6TeBnYzicIQSbprQIC.jpg",
+        "title": "The Art of Flight",
+        "type": "movie"
+      },
+      {
+        "id": 543580,
+        "posterPath": "/yMGfJeTXUdIjOqjS0jJfjgYEuYC.jpg",
+        "title": "They Shall Not Grow Old",
+        "type": "movie"
+      },
+      {
+        "id": 44345,
+        "posterPath": "/eiMCb4qnOvbIdKjW91S1pdAuSl9.jpg",
+        "title": "The Cutting Edge: The Magic of Movie Editing",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Chad Heddleston",
+      "Christine Lockerby",
+      "Parker Michels-Boyce"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -70,7 +168,23 @@
     }
   ],
   "id": 1645468,
-  "keywords": [],
+  "keywords": [
+    "climbing",
+    "love",
+    "nature",
+    "pioneer",
+    "inspiring story",
+    "caving",
+    "south dakota",
+    "rock climbing",
+    "spelunking",
+    "life story",
+    "history",
+    "simple life",
+    "adventure",
+    "women in rock climbing",
+    "cave exploration"
+  ],
   "languages": [
     {
       "code": "en",
@@ -79,8 +193,17 @@
   ],
   "originalTitle": "Catching Pinecones",
   "overview": "Jan and Herb Conn were the original American dirtbag couple, pioneering rock climbers and cave explorers who rejected a conventional lifestyle in pursuit of adventure and fun. The Conns’ story reveals a legacy of renowned discoveries and their philosophies for a rewarding, well-lived life.",
-  "popularity": 0.5738,
+  "popularity": 1.9172,
   "posterPath": "/rFdJCJ8trgV4vzObTIaKC0hubB7.jpg",
+  "primaryTrailer": {
+    "key": "wHLcQCGn5t8",
+    "language": "en",
+    "name": "Catching Pinecones - Official Trailer",
+    "official": false,
+    "publishedAt": "2023-10-01",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -114,7 +237,7 @@
     }
   },
   "runtime": 72,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "The adventure life of Herb and Jan Conn",
   "theatricalDate": "2027-01-15",
@@ -124,14 +247,20 @@
   "videos": [
     {
       "key": "wHLcQCGn5t8",
+      "language": "en",
       "name": "Catching Pinecones - Official Trailer",
       "official": false,
+      "publishedAt": "2023-10-01",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "7f0j1ujniLg",
+      "language": "en",
       "name": "Jan Conn sings Little Foothold",
       "official": false,
+      "publishedAt": "2023-09-30",
+      "size": 1080,
       "type": "Featurette"
     }
   ],

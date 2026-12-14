@@ -60,6 +60,18 @@
       "id": 5640876,
       "name": "Montana Jones",
       "profilePath": null
+    },
+    {
+      "character": "Cafe Waitress",
+      "id": 5640878,
+      "name": "Julia Gardell",
+      "profilePath": null
+    },
+    {
+      "character": "Karaoke Singer",
+      "id": 5640880,
+      "name": "Laura Skinner",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -79,7 +91,98 @@
   "externalIds": {
     "imdbId": "tt29763944"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/yONW3gB16cQExUZi1bOUUOGUA87.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Peter Skinner"
+    ],
+    "networks": [],
+    "posters": [
+      "/bKBN9xqn3pWIMGaUftZMeqh96pv.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 160139,
+        "posterPath": "/eiRx3hjU2eTUQsTx8PNn6P0L2IY.jpg",
+        "title": "Night Train to Lisbon",
+        "type": "movie"
+      },
+      {
+        "id": 218425,
+        "posterPath": "/oAq4JsymeYtQHK5IqExvpBQEu4m.jpg",
+        "title": "Frequencies",
+        "type": "movie"
+      },
+      {
+        "id": 630924,
+        "posterPath": "/o8XDtQQbplfbVLEa0RlQlbuXVBI.jpg",
+        "title": "Holiday Date",
+        "type": "movie"
+      },
+      {
+        "id": 497411,
+        "posterPath": "/aYo2NBTFKySIRjT96fmIGSVmeWU.jpg",
+        "title": "Secret Millionaire",
+        "type": "movie"
+      },
+      {
+        "id": 65869,
+        "posterPath": "/sTexeAs91LXC3qp8SbI73pYsqVr.jpg",
+        "title": "Attraction",
+        "type": "movie"
+      },
+      {
+        "id": 594696,
+        "posterPath": "/3yhWjjtpmGOLwjn3XTiFDM8Kxq0.jpg",
+        "title": "Sailing Into Love",
+        "type": "movie"
+      },
+      {
+        "id": 37710,
+        "posterPath": "/vVmek9VTnsfpQTIFWtL9h4HhOIP.jpg",
+        "title": "The Tourist",
+        "type": "movie"
+      },
+      {
+        "id": 519473,
+        "posterPath": "/g805FevFI8BkmvorvyITZ1kGJcr.jpg",
+        "title": "Nancy Drew and the Hidden Staircase",
+        "type": "movie"
+      },
+      {
+        "id": 1216571,
+        "posterPath": "/xRa3VBDf9RRz26SYtCTgOu9lQK2.jpg",
+        "title": "June and John",
+        "type": "movie"
+      },
+      {
+        "id": 661332,
+        "posterPath": "/zvQGosiD0rF7bWaI5W39O8s3n5U.jpg",
+        "title": "Matching Hearts",
+        "type": "movie"
+      },
+      {
+        "id": 374739,
+        "posterPath": "/yybzcfZJkgGWEnuuZTcBNKh2gXU.jpg",
+        "title": "Flower Shop Mystery: Mum's the Word",
+        "type": "movie"
+      },
+      {
+        "id": 594633,
+        "posterPath": "/2cQx78AlZaD8ovnbJfjcWPWDS97.jpg",
+        "title": "Hailey Dean Mysteries: A Prescription for Murder",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Peter Skinner"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -101,7 +204,7 @@
   ],
   "originalTitle": "Two Ugly People",
   "overview": "Two strangers meet by chance in a highway-side motel but as their stay goes on, we begin to wonder if their meeting was by chance at all.",
-  "popularity": 0.4793,
+  "popularity": 0.4766,
   "posterPath": "/bKBN9xqn3pWIMGaUftZMeqh96pv.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -129,7 +232,7 @@
   },
   "releaseDates": {},
   "runtime": 104,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Planned",
   "tagline": "It could be love, it could be love",
   "theatricalDate": null,

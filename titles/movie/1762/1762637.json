@@ -32,13 +32,116 @@
       "profilePath": "/6WLQcG8r9JsR9itrniXKunBfY4i.jpg"
     }
   ],
-  "companies": [],
-  "countries": [],
+  "companies": [
+    {
+      "id": 155,
+      "logoPath": "/cDY49SOQwJixJSMun9Haerx8dAQ.png",
+      "name": "Nimbus Film"
+    }
+  ],
+  "countries": [
+    {
+      "code": "DK",
+      "name": "Denmark"
+    }
+  ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt43616172"
   },
-  "fetchedAt": 1796770576791,
+  "extra": {
+    "backdrops": [
+      "/qSQV4Bn5MBXxDvROLQaAMjywu01.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Jonas Risvig"
+    ],
+    "networks": [],
+    "posters": [
+      "/4luLouLd1L8JpugTXDvYZJNa2JR.jpg",
+      "/1n7kUFNXcP7dTYi2Ma6KgaAgX3.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 14534,
+        "posterPath": "/fAbfTCRpjHe2rprXBly55KL1dL9.jpg",
+        "title": "Rudy",
+        "type": "movie"
+      },
+      {
+        "id": 857655,
+        "posterPath": "/3Laz0p3Qg47vI2XIalpL2SlNUDI.jpg",
+        "title": "The Beautiful Game",
+        "type": "movie"
+      },
+      {
+        "id": 471616,
+        "posterPath": "/6PRmK9svHolvZ2CLNoBkmViYlrB.jpg",
+        "title": "Indian Horse",
+        "type": "movie"
+      },
+      {
+        "id": 319888,
+        "posterPath": "/lNgHj8usapFzXu3WrKQ5EDHxZcx.jpg",
+        "title": "Eddie the Eagle",
+        "type": "movie"
+      },
+      {
+        "id": 556501,
+        "posterPath": "/34jYoAAlkZnfyJiJWpjmrDc9zFR.jpg",
+        "title": "Jungleland",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 526702,
+        "posterPath": "/5ZjMNJJabwBEnGVQoR2yoMEL9um.jpg",
+        "title": "Black Beauty",
+        "type": "movie"
+      },
+      {
+        "id": 798612,
+        "posterPath": "/ooo4D4kyZyFee5aiNfwZ43oKOkc.jpg",
+        "title": "Shirley",
+        "type": "movie"
+      },
+      {
+        "id": 348668,
+        "posterPath": "/72T8HXXAHEkhM46t63PAtDUndof.jpg",
+        "title": "A Conspiracy of Faith",
+        "type": "movie"
+      },
+      {
+        "id": 467432,
+        "posterPath": "/j2OZrX4BvOLYeLUZYzoqmUQYVp1.jpg",
+        "title": "True to the Game",
+        "type": "movie"
+      },
+      {
+        "id": 18925,
+        "posterPath": "/33gkfCURxgBBpiAnrWua4Txmrvs.jpg",
+        "title": "Facing the Giants",
+        "type": "movie"
+      },
+      {
+        "id": 308409,
+        "posterPath": "/evGoMMVXiIOQ1KwSMVnbzHBfX6I.jpg",
+        "title": "The Commune",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jonas Risvig"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -47,7 +150,13 @@
     }
   ],
   "id": 1762637,
-  "keywords": [],
+  "keywords": [
+    "underdog",
+    "denmark",
+    "real story",
+    "hockey",
+    "sport"
+  ],
   "languages": [
     {
       "code": "da",
@@ -56,8 +165,17 @@
   ],
   "originalTitle": "Momentum",
   "overview": "Oliver Falk is one of the country's greatest ice hockey talents. He grew up on the ice, with the boys and the rituals of the sport. With his father's name on his back - former star player and current coach Lasse Falk - he carries both a legacy and an ambition: to make a living playing ice hockey and to make his father proud. But when injury strikes, cracks appear. Who are you when the ice is taken away, and everything you have sacrificed feels meaningless? Opioids become Oliver's shortcut to maintaining momentum and numbing the pain. On the ice and in everyday life. Oliver drifts away from himself, the team, and the people and things he loves. When the consequences finally catch up with him, he faces the most important battle of his life.",
-  "popularity": 0.2653,
+  "popularity": 0.4627,
   "posterPath": "/8ewfeBLWy5BpsoKCxf0uZ9ehsqF.jpg",
+  "primaryTrailer": {
+    "key": "HEXdx1RP3bY",
+    "language": "en",
+    "name": "MOMENTUM | Trailer",
+    "official": false,
+    "publishedAt": "2026-10-27",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -83,7 +201,7 @@
   },
   "releaseDates": {},
   "runtime": 120,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": null,
@@ -93,8 +211,11 @@
   "videos": [
     {
       "key": "HEXdx1RP3bY",
+      "language": "en",
       "name": "MOMENTUM | Trailer",
       "official": false,
+      "publishedAt": "2026-10-27",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

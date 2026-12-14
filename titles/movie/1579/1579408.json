@@ -66,7 +66,99 @@
     "instagramId": "crashoutmovie",
     "wikidataId": "Q136767244"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/z8toNXFe3ydIDPr4NRwM5lGAkNx.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Nick Annas"
+    ],
+    "networks": [],
+    "posters": [
+      "/tCAEvrAKIsfpUZjjLOhzXGN0xVV.jpg",
+      "/cOIEgwZ9JDL12lwTEHxPUybdUO1.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 18892,
+        "posterPath": "/7YrxXoG25hVCK4nYDHQv9YIk3Ye.jpg",
+        "title": "Jawbreaker",
+        "type": "movie"
+      },
+      {
+        "id": 2640,
+        "posterPath": "/dGbVfM4WlM7uvIbyRehfPZUIgp2.jpg",
+        "title": "Heathers",
+        "type": "movie"
+      },
+      {
+        "id": 14262,
+        "posterPath": "/kqEZ1CbxtrXtpAT1jeYfo52um3s.jpg",
+        "title": "Desperate Living",
+        "type": "movie"
+      },
+      {
+        "id": 505600,
+        "posterPath": "/2aSxRDmisJP90H3S0aocyuQIe4z.jpg",
+        "title": "Booksmart",
+        "type": "movie"
+      },
+      {
+        "id": 941605,
+        "posterPath": "/gpG8tPSKjZ6ozPQH9INcolhxCjZ.jpg",
+        "title": "Heathers: The Musical",
+        "type": "movie"
+      },
+      {
+        "id": 1058696,
+        "posterPath": "/n2UhXsV5W2IlVdCRSxtK7hNa83s.jpg",
+        "title": "Rotting in the Sun",
+        "type": "movie"
+      },
+      {
+        "id": 1398050,
+        "posterPath": "/hHbzSzjJnmcq02l2razSScBEVBf.jpg",
+        "title": "Driver's Ed",
+        "type": "movie"
+      },
+      {
+        "id": 10440,
+        "posterPath": "/zrzBIlMyAP7Ac9W5qAy5ssAUdK4.jpg",
+        "title": "Manhattan Murder Mystery",
+        "type": "movie"
+      },
+      {
+        "id": 13848,
+        "posterPath": "/dEJCk1vTOaldD8hzOYY96AdFdr6.jpg",
+        "title": "Stuck",
+        "type": "movie"
+      },
+      {
+        "id": 10029,
+        "posterPath": "/rYmyRxF5e9fBdgcQScKu0CUtMy5.jpg",
+        "title": "Very Bad Things",
+        "type": "movie"
+      },
+      {
+        "id": 535340,
+        "posterPath": "/3jBX5ev8yjKIQbIeclt7KcSL2rj.jpg",
+        "title": "Iliza Shlesinger: Elder Millennial",
+        "type": "movie"
+      },
+      {
+        "id": 1493859,
+        "posterPath": "/3rovbwvxJ5eQrWrQnF1VfJoPcMD.jpg",
+        "title": "Pizza Movie",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Nick Annas"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -79,7 +171,15 @@
     }
   ],
   "id": 1579408,
-  "keywords": [],
+  "keywords": [
+    "dark comedy",
+    "crash",
+    "death",
+    "lgbt",
+    "found footage",
+    "satirical",
+    "gen z"
+  ],
   "languages": [
     {
       "code": "en",
@@ -88,7 +188,7 @@
   ],
   "originalTitle": "Crashout",
   "overview": "Stranded after a fatal car crash, three high school graduates fake a found footage film to bury their crime.",
-  "popularity": 0.6442,
+  "popularity": 1.3429,
   "posterPath": "/tCAEvrAKIsfpUZjjLOhzXGN0xVV.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -120,7 +220,7 @@
     }
   },
   "runtime": 97,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": null,

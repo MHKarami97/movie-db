@@ -25,7 +25,95 @@
   "externalIds": {
     "imdbId": "tt39168108"
   },
-  "fetchedAt": 1795203017842,
+  "extra": {
+    "backdrops": [
+      "/cQzwiFOpu2VRlsDxFXzU4E7wUJ1.jpg",
+      "/u1zHRdUn5nxpuZAW5DlZOANnI8Z.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Stéphane Bohée"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1244705,
+        "posterPath": "/qiLCOoJoMrheVzbgrurjp57upf8.jpg",
+        "title": "Adam Sandler: Love You",
+        "type": "movie"
+      },
+      {
+        "id": 1262852,
+        "posterPath": "/5ntu2EZsk1HDaV7OjhZJT7OumSt.jpg",
+        "title": "Jimmy Carr: Natural Born Killer",
+        "type": "movie"
+      },
+      {
+        "id": 1215439,
+        "posterPath": "/AfRIwykHu9taHgq9DHktdwVLmWC.jpg",
+        "title": "Dave Chappelle: The Dreamer",
+        "type": "movie"
+      },
+      {
+        "id": 823754,
+        "posterPath": "/ku1UvTWYvhFQbSesOD6zteY7bXT.jpg",
+        "title": "Bo Burnham: Inside",
+        "type": "movie"
+      },
+      {
+        "id": 400608,
+        "posterPath": "/qVThhskXZZHDfj4m8jOx2CxIVIW.jpg",
+        "title": "Bo Burnham: Make Happy",
+        "type": "movie"
+      },
+      {
+        "id": 1417677,
+        "posterPath": "/vBdVi94tI9AH3oNgNtVuHc6vYu7.jpg",
+        "title": "Bill Burr: Drop Dead Years",
+        "type": "movie"
+      },
+      {
+        "id": 1061798,
+        "posterPath": "/hi7MNT0OtviWqXxJDTxLxpfdoKp.jpg",
+        "title": "Jim Queen",
+        "type": "movie"
+      },
+      {
+        "id": 230170,
+        "posterPath": "/y0lI9LAOCMh04u8Z5CMPZwGNKLe.jpg",
+        "title": "Sarah Silverman: We Are Miracles",
+        "type": "movie"
+      },
+      {
+        "id": 1312150,
+        "posterPath": "/u54OhdSaaLBh02Y4Nf5cETkh8Ku.jpg",
+        "title": "Ricky Gervais: Mortality",
+        "type": "movie"
+      },
+      {
+        "id": 1007826,
+        "posterPath": "/haFB89tlAcex3WHuy3trtp1yhwt.jpg",
+        "title": "The Underdoggs",
+        "type": "movie"
+      },
+      {
+        "id": 1022690,
+        "posterPath": "/oJQdLfrpl4CQsHAKIxd3DJqYTVq.jpg",
+        "title": "Ricky Stanicky",
+        "type": "movie"
+      },
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -34,7 +122,25 @@
     }
   ],
   "id": 1617350,
-  "keywords": [],
+  "keywords": [
+    "dance",
+    "faith",
+    "superhero",
+    "one-man show",
+    "love",
+    "stand-up comedy",
+    "twins",
+    "kindness",
+    "lgbt",
+    "queer",
+    "human",
+    "comedy",
+    "humor",
+    "living together",
+    "daddy",
+    "gay",
+    "show"
+  ],
   "languages": [
     {
       "code": "fr",
@@ -43,9 +149,10 @@
   ],
   "originalTitle": "Jarry : Bonhomme",
   "overview": "In these troubled times, when everyone is looking for positivity around them, Jarry's show is a dose of love and humor that restores faith in humanity and living together! It's fast-paced, we laugh together at everything in a spirit of kindness, and the audience shares a real moment of euphoria as they discover the superheroes of yesterday and tomorrow!",
-  "popularity": 0.67,
+  "popularity": 0.729,
   "posterPath": "/gu9ddw0WqG3XsALUNlBvANj3Exk.jpg",
-  "rating": 7,
+  "primaryTrailer": null,
+  "rating": 7.2,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -70,7 +177,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -78,6 +185,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 5,
+  "voteCount": 6,
   "watchProviders": {}
 }

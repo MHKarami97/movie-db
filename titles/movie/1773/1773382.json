@@ -60,6 +60,36 @@
       "id": 27112,
       "name": "Terence Kelly",
       "profilePath": "/2DGJYwQSZbbVvN4H65sTUe4zJ9b.jpg"
+    },
+    {
+      "character": "Auctioneer",
+      "id": 1386463,
+      "name": "Andy Thompson",
+      "profilePath": "/wVhHq48NsFwKk4eeXbGtu6A41f0.jpg"
+    },
+    {
+      "character": "Seller",
+      "id": 1846018,
+      "name": "David Z. Cohen",
+      "profilePath": null
+    },
+    {
+      "character": "Sleigh Driver",
+      "id": 6089802,
+      "name": "Andy Canete",
+      "profilePath": null
+    },
+    {
+      "character": "Projectionist",
+      "id": 134612,
+      "name": "Scott Patey",
+      "profilePath": "/rPO7zMUjCjanGsLyzT8fmbERbZZ.jpg"
+    },
+    {
+      "character": "Hostess",
+      "id": 4794774,
+      "name": "Jenna Hill",
+      "profilePath": "/uJyn9PYO847Lub20cjN4XgJDUAg.jpg"
     }
   ],
   "companies": [
@@ -78,13 +108,115 @@
     {
       "code": "CA",
       "name": "Canada"
+    },
+    {
+      "code": "US",
+      "name": "United States"
     }
   ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt46071998"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/4rDuzZOmlWbtz8P28YyrwdonfXM.jpg",
+      "/1zj5s0kHZ9fh8DloLr2Yhjby4h1.jpg",
+      "/ljzmGAPqHGGqbsbOZMqMlcl0xv9.jpg",
+      "/uY6NY77hfdzxbqO7vN97XReD8Yd.jpg",
+      "/lK2RdX6uJG2lamhMbo2hdWPOC0A.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Jessica Harmon"
+    ],
+    "homepage": "https://www.hallmarkchannel.com/forgotten-holiday",
+    "networks": [],
+    "posters": [
+      "/rXL5YNUvubq5Z4EjhEEYc6bA7hf.jpg",
+      "/6mpf100dyYK8OSLgdBjPxejtzKA.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1154268,
+        "posterPath": "/wDkGpq2lSd988vOdbcnfQU74lZS.jpg",
+        "title": "Haul Out the Holly: Lit Up",
+        "type": "movie"
+      },
+      {
+        "id": 427045,
+        "posterPath": "/bSMbRlQkMrHyB71B4gA5oEK5Uh.jpg",
+        "title": "A December Bride",
+        "type": "movie"
+      },
+      {
+        "id": 1594516,
+        "posterPath": "/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg",
+        "title": "Holiday Ever After: A Disney World Wish Come True",
+        "type": "movie"
+      },
+      {
+        "id": 366018,
+        "posterPath": "/uetNOoUIwmeavHYnimc8B9tnDOq.jpg",
+        "title": "A Christmas Melody",
+        "type": "movie"
+      },
+      {
+        "id": 299578,
+        "posterPath": "/2RxFyWQqExYSyWsKrHqrOojIEm6.jpg",
+        "title": "A Cookie Cutter Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 1192745,
+        "posterPath": "/4WfzdlUXUAd1QA6xmbbNH89Kgbo.jpg",
+        "title": "EXmas",
+        "type": "movie"
+      },
+      {
+        "id": 627478,
+        "posterPath": "/4SIcl29jOLaiAHxXkHpBsfVZvlz.jpg",
+        "title": "Grounded for Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 410315,
+        "posterPath": "/lyWtlPVrL5vuSfTNqwOXhHHSh8k.jpg",
+        "title": "The Mistletoe Promise",
+        "type": "movie"
+      },
+      {
+        "id": 1034168,
+        "posterPath": "/ozGEBpK6BtLoQhEM4WkGnqBmT0W.jpg",
+        "title": "The 12 Days of Christmas Eve",
+        "type": "movie"
+      },
+      {
+        "id": 865559,
+        "posterPath": "/A806wuTGJECDh9krhQAhnieQcLr.jpg",
+        "title": "Your Christmas or Mine?",
+        "type": "movie"
+      },
+      {
+        "id": 1588626,
+        "posterPath": "/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
+        "title": "In a Holidaze",
+        "type": "movie"
+      },
+      {
+        "id": 1175674,
+        "posterPath": "/p3uZr6keOKa3P5iRdIHeozactwi.jpg",
+        "title": "Coupled Up for Christmas",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Tracy Andreen",
+      "Lee Friedlander"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -101,7 +233,13 @@
     }
   ],
   "id": 1773382,
-  "keywords": [],
+  "keywords": [
+    "holiday",
+    "proposal",
+    "christmas",
+    "temporary amnesia",
+    "tv movie"
+  ],
   "languages": [
     {
       "code": "en",
@@ -125,10 +263,11 @@
   },
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Forgotten Holiday",
-  "overview": "Kathryn Liu is an antiques buyer for her father’s store and has been happily dating Rob Ashford for nearly a year. When he surprises her with a pre-Christmas proposal, her fear of a failed relationship sends her dashing away without giving him an answer. Heartbroken, as Rob drives to his sister’s house he has a car accident that leaves him without memories of the past year, including their relationship and his once-infectious love of Christmas. Following the unconventional orders from his doctor, Kathryn agrees to help trigger Rob’s memory by retracing their romance and reintroducing him to the holidays. But as his memories inch closer to returning, Kathryn must face the painful truth that bringing Rob back to himself may mean losing him forever, unless she can finally find the courage to fight for the love she was too afraid to claim.",
-  "popularity": 3.0158,
+  "overview": "When Rob surprises Kathryn with a pre-Christmas proposal, her fear of a failed relationship sends her dashing away without giving him an answer. When Rob is in a car accident that leaves him without memories of the past year, Kathryn agrees to help trigger Rob’s memory by retracing their romance and reintroducing him to the holidays.",
+  "popularity": 2.8441,
   "posterPath": "/rXL5YNUvubq5Z4EjhEEYc6bA7hf.jpg",
-  "rating": 8.5,
+  "primaryTrailer": null,
+  "rating": 8.3,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -157,7 +296,7 @@
     }
   },
   "runtime": 84,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -165,8 +304,22 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 1,
+  "voteCount": 6,
   "watchProviders": {
+    "GB": {
+      "ads": [],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 591,
+          "logoPath": "/hlfGtOZsbFw8jwVwDaFPUbaKgrq.png",
+          "name": "Now TV Cinema"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1773382-forgotten-holiday/watch?locale=GB",
+      "rent": []
+    },
     "US": {
       "ads": [],
       "buy": [],

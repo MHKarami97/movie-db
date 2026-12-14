@@ -19,7 +19,91 @@
   "externalIds": {
     "imdbId": "tt43225619"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "homepage": "http://www.youtube.com/@BlueflixProduction",
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 550,
+        "posterPath": "/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg",
+        "title": "Fight Club",
+        "type": "movie"
+      },
+      {
+        "id": 1083968,
+        "posterPath": "/hhkiqXpfpufwxVrdSftzeKIANl3.jpg",
+        "title": "Locked",
+        "type": "movie"
+      },
+      {
+        "id": 8066,
+        "posterPath": "/nrLZVP8jG0KBcabahRPp6UP7Oy2.jpg",
+        "title": "Stay",
+        "type": "movie"
+      },
+      {
+        "id": 157350,
+        "posterPath": "/aNh4Q3iuPKDMPi2SL7GgOpiLukX.jpg",
+        "title": "Divergent",
+        "type": "movie"
+      },
+      {
+        "id": 41439,
+        "posterPath": "/qHCZ6LjtmqWDfXXN28TlIC9OppK.jpg",
+        "title": "Saw 3D",
+        "type": "movie"
+      },
+      {
+        "id": 410199,
+        "posterPath": "/mU4VeXVK18JtCZsy7i0zczlA9p7.jpg",
+        "title": "ARQ",
+        "type": "movie"
+      },
+      {
+        "id": 604079,
+        "posterPath": "/wobVTa99eW0ht6c1rNNzLkazPtR.jpg",
+        "title": "The Long Walk",
+        "type": "movie"
+      },
+      {
+        "id": 526051,
+        "posterPath": "/auuXpI3gNqPclaFEMEky0X71Zb9.jpg",
+        "title": "Look Away",
+        "type": "movie"
+      },
+      {
+        "id": 930600,
+        "posterPath": "/og1FteMFRInoQnlZeWqEn8XpXHh.jpg",
+        "title": "The Deliverance",
+        "type": "movie"
+      },
+      {
+        "id": 1738,
+        "posterPath": "/wtBOCJBCP0MWNjmBwjMAzbwgtTK.jpg",
+        "title": "Next",
+        "type": "movie"
+      },
+      {
+        "id": 739901,
+        "posterPath": "/tDmWqD80zzxQZhgSzDEOW2llS0L.jpg",
+        "title": "The Possessed",
+        "type": "movie"
+      },
+      {
+        "id": 20764,
+        "posterPath": "/kFXQ4oMJkXAWjyo7Tr5GrLjmk61.jpg",
+        "title": "Sleep Dealer",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [],
   "id": 1731613,
@@ -32,8 +116,17 @@
   ],
   "originalTitle": "The Grasp Dark Within",
   "overview": "A 19-year-old man is trapped between a dark force in his mind and a small positive energy fighting to save him. As both sides battle for control, his reality distorts, forcing him into a psychological struggle for survival.",
-  "popularity": 0.0278,
+  "popularity": 0.0481,
   "posterPath": null,
+  "primaryTrailer": {
+    "key": "Y9s_t3tdMvI",
+    "language": "en",
+    "name": "TheGraspDarkWithin |Short film |Official Teaser|Mr.Ahmad |Blueflix",
+    "official": false,
+    "publishedAt": "2026-04-24",
+    "size": 1080,
+    "type": "Teaser"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -59,7 +152,7 @@
   },
   "releaseDates": {},
   "runtime": 45,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "\"Some darkness never lets go.\"",
   "theatricalDate": null,
@@ -69,8 +162,11 @@
   "videos": [
     {
       "key": "Y9s_t3tdMvI",
+      "language": "en",
       "name": "TheGraspDarkWithin |Short film |Official Teaser|Mr.Ahmad |Blueflix",
       "official": false,
+      "publishedAt": "2026-04-24",
+      "size": 1080,
       "type": "Teaser"
     }
   ],

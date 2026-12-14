@@ -60,6 +60,42 @@
       "id": 2387270,
       "name": "Saskia Baur",
       "profilePath": null
+    },
+    {
+      "character": "Bar Extra",
+      "id": 6717317,
+      "name": "Danny Bias",
+      "profilePath": null
+    },
+    {
+      "character": "Wife",
+      "id": 6717318,
+      "name": "Andrea Boyer",
+      "profilePath": null
+    },
+    {
+      "character": "Bartender",
+      "id": 4292804,
+      "name": "Spencer Frankeberger",
+      "profilePath": null
+    },
+    {
+      "character": "Door Knocker",
+      "id": 6717319,
+      "name": "Tracie Lopez",
+      "profilePath": null
+    },
+    {
+      "character": "Marked Robber",
+      "id": 6717321,
+      "name": "Jon Pedroche",
+      "profilePath": null
+    },
+    {
+      "character": "Masked Robber",
+      "id": 6717322,
+      "name": "Zack Silverstein",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -86,7 +122,105 @@
     "instagramId": "theinfinitehusk",
     "wikidataId": "Q137752666"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/72pMgMEHeh4tMhT0b8CQTU9rQUK.jpg",
+      "/6liWhsVWq3c2gk5UBF35XAfAIZT.jpg",
+      "/eYdTeH7XKGSZTeXmyzUJDLwX0uu.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Aaron Silverstein"
+    ],
+    "homepage": "https://www.theinfinitehuskmovie.com/",
+    "networks": [],
+    "posters": [
+      "/gBkV2VIotkZ4JR6ljVcDRAPajmP.jpg",
+      "/6dKjVN1kTkut6qWlyXln1FV4qVQ.jpg",
+      "/A0utcUuVtyeANpkIkM9CCTABM2H.jpg",
+      "/wVBu2wQB2OaYy0n4KNTdtREY30W.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 422619,
+        "posterPath": "/nTd0PBJkA1HLM9yImDnRZDzGAwb.jpg",
+        "title": "Jonathan",
+        "type": "movie"
+      },
+      {
+        "id": 315620,
+        "posterPath": "/6dQv1PfE654y3uaA7jW2tIyEEUV.jpg",
+        "title": "Doctor Who: A Christmas Carol",
+        "type": "movie"
+      },
+      {
+        "id": 591629,
+        "posterPath": "/uGLbtsn1yzRMe8rTVN8jGo4naYf.jpg",
+        "title": "Lady Driver",
+        "type": "movie"
+      },
+      {
+        "id": 784993,
+        "posterPath": "/1snwRCkOwMiAjYxiDVMPX0qDwZL.jpg",
+        "title": "Stargate SG-1: Children of the Gods",
+        "type": "movie"
+      },
+      {
+        "id": 426254,
+        "posterPath": "/rvTZFjcNvzPFYJnmdrvSrGvqx67.jpg",
+        "title": "Marjorie Prime",
+        "type": "movie"
+      },
+      {
+        "id": 369059,
+        "posterPath": "/elhXcxDrYUbVH7p5dTMv2k5JlDm.jpg",
+        "title": "How Sarah Got Her Wings",
+        "type": "movie"
+      },
+      {
+        "id": 27874,
+        "posterPath": "/mMES5XApmhBmc06RxsT1a0DmUHQ.jpg",
+        "title": "A Wrinkle in Time",
+        "type": "movie"
+      },
+      {
+        "id": 2267,
+        "posterPath": "/jnLXcQFx4hSKDNG1P6RMz4v5jje.jpg",
+        "title": "The Last Mimzy",
+        "type": "movie"
+      },
+      {
+        "id": 16068,
+        "posterPath": "/bIhOn8xKsOQGjiNCQ8sKoQyYmNa.jpg",
+        "title": "Babylon 5: The Legend of the Rangers - To Live and Die in Starlight",
+        "type": "movie"
+      },
+      {
+        "id": 46041,
+        "posterPath": "/hWC6UXgbQZ7HNWbsD95F8gIoll5.jpg",
+        "title": "The Quiller Memorandum",
+        "type": "movie"
+      },
+      {
+        "id": 92620,
+        "posterPath": "/3ELrXrBXvMiURWVkYKaZBnxgMTF.jpg",
+        "title": "The Color of Friendship",
+        "type": "movie"
+      },
+      {
+        "id": 10921,
+        "posterPath": "/bG8H9cnusrothe1HixryGGvSo9S.jpg",
+        "title": "Babylon 5: The River of Souls",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Aaron Silverstein"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -108,7 +242,7 @@
   ],
   "originalTitle": "The Infinite Husk",
   "overview": "Vel. Forced to occupy the human body of a young Black woman on Earth, she is sent on a treacherous mission to spy on one of her own kind to uncover the potential threat of a new and dangerous type of science.",
-  "popularity": 0.6355,
+  "popularity": 0.5773,
   "posterPath": "/gBkV2VIotkZ4JR6ljVcDRAPajmP.jpg",
   "primaryTrailer": {
     "key": "2C31uPjTj8A",
@@ -152,7 +286,7 @@
     }
   },
   "runtime": 104,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Complete the mission - in this body or the next.",
   "theatricalDate": "2026-02-06",

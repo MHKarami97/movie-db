@@ -60,6 +60,48 @@
       "id": 1922417,
       "name": "Giuseppe Gaiani",
       "profilePath": "/7hKubxOjm8UHHwB6DkWKvlvDEjb.jpg"
+    },
+    {
+      "character": "",
+      "id": 4278321,
+      "name": "Riccardo Lai",
+      "profilePath": "/qvWFAMLbspJM79EwNHWMyY8B9jv.jpg"
+    },
+    {
+      "character": "",
+      "id": 1091565,
+      "name": "Luciano Curreli",
+      "profilePath": "/jQnoCUz4a8n5TCSIl9qCPrlfBYu.jpg"
+    },
+    {
+      "character": "",
+      "id": 1263425,
+      "name": "Laura Mura",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6534694,
+      "name": "Nina Viola Dessì",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 4956396,
+      "name": "Giuseppe Ungari",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6534696,
+      "name": "Antonio Sotgiu",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6534698,
+      "name": "Veronica Trova",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -90,7 +132,99 @@
     "imdbId": "tt39922120",
     "wikidataId": "Q141742272"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/rgB6E1EwFu54DpjYwrMASjwk2JY.jpg",
+      "/mCKQd0uNdBqhD4xlVXtwKa8XN6F.jpg",
+      "/9h2hAZGUVhPPVhhdWcWdxo4irO9.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Francesco Piras"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 530956,
+        "posterPath": "/8xiV8j18GhWnnrfMGaDR0E5oOif.jpg",
+        "title": "All Day and a Night",
+        "type": "movie"
+      },
+      {
+        "id": 16056,
+        "posterPath": "/mkKSPO5CuYogooyUzRlNckoJTkd.jpg",
+        "title": "Winged Creatures",
+        "type": "movie"
+      },
+      {
+        "id": 20857,
+        "posterPath": "/9RMcwwnK8a9WCt8dVlwmtNsFCg3.jpg",
+        "title": "Hardball",
+        "type": "movie"
+      },
+      {
+        "id": 692989,
+        "posterPath": "/lv8OxXYRQRfA08YJt6eatbPnzcT.jpg",
+        "title": "Lorelei",
+        "type": "movie"
+      },
+      {
+        "id": 31165,
+        "posterPath": "/2umd8KCnjamgEk9RpSUDQ9TltbW.jpg",
+        "title": "Inside I'm Dancing",
+        "type": "movie"
+      },
+      {
+        "id": 565348,
+        "posterPath": "/y2nzyAsOufAhqEEhsr0ArTCQBPz.jpg",
+        "title": "Adopt a Highway",
+        "type": "movie"
+      },
+      {
+        "id": 418533,
+        "posterPath": "/4FuSQ9klymXIppnfNUTBg9rOEPf.jpg",
+        "title": "Three Christs",
+        "type": "movie"
+      },
+      {
+        "id": 43549,
+        "posterPath": "/zy6hJYii2PJfMRoUBlULhfuLsgL.jpg",
+        "title": "The Experiment",
+        "type": "movie"
+      },
+      {
+        "id": 1473635,
+        "posterPath": "/1o0FTRrtcPFboam4pZRbkwPnDTX.jpg",
+        "title": "Things We Don't Say",
+        "type": "movie"
+      },
+      {
+        "id": 1084409,
+        "posterPath": "/oKsS2mUf87ClNjrruq8s0aXrDSb.jpg",
+        "title": "A Talent for Murder",
+        "type": "movie"
+      },
+      {
+        "id": 541660,
+        "posterPath": "/yAogxeovs5HpzhD4UbrDsSybtp7.jpg",
+        "title": "Loro",
+        "type": "movie"
+      },
+      {
+        "id": 110447,
+        "posterPath": "/basum4NDZlibx0Vbd3AKqIOFXYm.jpg",
+        "title": "Dormant Beauty",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Niccolò Gentili",
+      "Lisa Nur Sultan"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -110,11 +244,38 @@
       "name": "Sardinian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Michele Riondino",
+      "Fabrizio Ferracane",
+      "Paola Giannini"
+    ],
+    "country": "Italy",
+    "director": "Francesco Piras",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt39922120",
+    "language": "Italian",
+    "plot": "After 33 years in prison, Beniamino Zuncheddu, a mild-mannered Sardinian shepherd convicted of triple murder, receives unexpected help from young lawyer Mario Trogu, who is convinced of his innocence.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjJiNWRlNDItNzEwOS00NTY2LWFjMjEtMDJkZmQ3ODQ1NTQyXkEyXkFqcGc@._V1_QL75_UY562_CR310,0,380,562_.jpg",
+    "released": "15 Oct 2026",
+    "runtimeMinutes": 111,
+    "writers": [
+      "Mauro Trogu",
+      "Beniamino Zuncheddu",
+      "Lisa Nur Sultan"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Zustìssia",
   "overview": "Set among the mountains of southern Sardinia, Zustissia reconstructs the 1991 triple homicide that led to Zuncheddu being sentenced to life imprisonment. He spent 33 years in prison before being definitively acquitted on 26 January 2024, following a retrial initiated by lawyer Mauro Trogu.",
-  "popularity": 1.0971,
+  "popularity": 1.3278,
   "posterPath": "/15IfVZjAiwUkTx7Bib58wJTjOSi.jpg",
-  "rating": 7.6,
+  "primaryTrailer": null,
+  "rating": 7.9,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -139,7 +300,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -147,6 +308,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 11,
+  "voteCount": 14,
   "watchProviders": {}
 }

@@ -85,7 +85,98 @@
     "imdbId": "tt40244533",
     "wikidataId": "Q141597122"
   },
-  "fetchedAt": 1793504874718,
+  "extra": {
+    "backdrops": [
+      "/yOkXnvEWxm7TVBeutGXJXWzwdfe.jpg",
+      "/oSOdc7GHsX9B8VscYaeH0dlqqga.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Giacomo Campiotti"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 520318,
+        "posterPath": "/lfA46pZbk4kxIaQvHyBPq0KH84Q.jpg",
+        "title": "Fatima",
+        "type": "movie"
+      },
+      {
+        "id": 413337,
+        "posterPath": "/uLH92vwvTlOjnSCG5JqJtH1fT9p.jpg",
+        "title": "Girl in the Box",
+        "type": "movie"
+      },
+      {
+        "id": 2587,
+        "posterPath": "/hbe9jnRQKyxtLr2krJR6RBRwzae.jpg",
+        "title": "Brother Sun, Sister Moon",
+        "type": "movie"
+      },
+      {
+        "id": 1243381,
+        "posterPath": "/wpApuf1xky92ug8n5mP5aP7DiDy.jpg",
+        "title": "Mary",
+        "type": "movie"
+      },
+      {
+        "id": 463158,
+        "posterPath": "/sb7Pr5mS4l37gWOWcwVaFNclhZh.jpg",
+        "title": "My Dinner with Hervé",
+        "type": "movie"
+      },
+      {
+        "id": 2701,
+        "posterPath": "/1MN3ly4bmzjUAlgW4alcIRpv77S.jpg",
+        "title": "Abraham",
+        "type": "movie"
+      },
+      {
+        "id": 481847,
+        "posterPath": "/uXsHOFJ81VHgNdJ0NqAbGC6907f.jpg",
+        "title": "I Am Elizabeth Smart",
+        "type": "movie"
+      },
+      {
+        "id": 80219,
+        "posterPath": "/oI6BivZQsKj5uZLsudJOke8rc1S.jpg",
+        "title": "Homeless to Harvard: The Liz Murray Story",
+        "type": "movie"
+      },
+      {
+        "id": 159389,
+        "posterPath": "/3FF9YFuVvh5t393NxfME47wxqrZ.jpg",
+        "title": "TalhotBlond",
+        "type": "movie"
+      },
+      {
+        "id": 26133,
+        "posterPath": "/agRmUjQBHVA1b0QmZDWyS5o2f4d.jpg",
+        "title": "Tuesdays with Morrie",
+        "type": "movie"
+      },
+      {
+        "id": 30768,
+        "posterPath": "/uDuFMPcx64Tbd46CvPLjsxWoJrw.jpg",
+        "title": "The Christmas Shoes",
+        "type": "movie"
+      },
+      {
+        "id": 67809,
+        "posterPath": "/jIVHUZYRGW7HHirQUTen4anfYZN.jpg",
+        "title": "Normal",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Giacomo Campiotti",
+      "Carlo Mazzotta"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -98,7 +189,10 @@
     }
   ],
   "id": 1643768,
-  "keywords": [],
+  "keywords": [
+    "catholic",
+    "saint"
+  ],
   "languages": [
     {
       "code": "it",
@@ -107,9 +201,18 @@
   ],
   "originalTitle": "Il mio nome è Carlo",
   "overview": "The movie traces three key moments: the six-year-old boy, already driven by an extraordinary spiritual sensitivity; the eleven-year-old boy, curious and brilliant; and the fifteen-year-old in his first year of high school, self-aware and determined, capable of approaching everyday life with an extraordinary outlook.",
-  "popularity": 0.8091,
+  "popularity": 0.8953,
   "posterPath": "/eUDCOHe5LFSo9Dn6QNXxFiVzpjY.jpg",
-  "rating": 6.3,
+  "primaryTrailer": {
+    "key": "aIEgBnf4EIs",
+    "language": "en",
+    "name": "Il mio nome è Carlo - Il trailer",
+    "official": false,
+    "publishedAt": "2026-09-25",
+    "size": 720,
+    "type": "Trailer"
+  },
+  "rating": 6,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -134,7 +237,7 @@
   },
   "releaseDates": {},
   "runtime": 108,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "The movie about Carlo Acutis's life.",
   "theatricalDate": null,
@@ -144,11 +247,14 @@
   "videos": [
     {
       "key": "aIEgBnf4EIs",
+      "language": "en",
       "name": "Il mio nome è Carlo - Il trailer",
       "official": false,
+      "publishedAt": "2026-09-25",
+      "size": 720,
       "type": "Trailer"
     }
   ],
-  "voteCount": 17,
+  "voteCount": 25,
   "watchProviders": {}
 }

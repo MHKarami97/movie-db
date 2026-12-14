@@ -60,6 +60,30 @@
       "id": 1440179,
       "name": "Trent Garrett",
       "profilePath": "/r0Z0INNm3Z9NWcwv6dbkhuGTptu.jpg"
+    },
+    {
+      "character": "Policeman",
+      "id": 3143534,
+      "name": "Márcio Venturi",
+      "profilePath": null
+    },
+    {
+      "character": "Medic #1",
+      "id": 6326173,
+      "name": "Gabriela Webster",
+      "profilePath": null
+    },
+    {
+      "character": "Medic #2",
+      "id": 5342236,
+      "name": "Michal Kucera",
+      "profilePath": null
+    },
+    {
+      "character": "TV Announcer",
+      "id": 1630007,
+      "name": "John James",
+      "profilePath": "/qEFbT4t8327WZPnraKHaxPr4161.jpg"
     }
   ],
   "companies": [],
@@ -78,7 +102,106 @@
     "imdbId": "tt30825636",
     "wikidataId": "Q140247712"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/nUMDDTiywGAj0BJQynbyNJpE2Dw.jpg",
+      "/AcrUaR4xCCqhqZaNgBtHfGWL6pC.jpg",
+      "/zt7rvx9VMUFaTRyR6VzrOs9rp9T.jpg",
+      "/w6rhCd2qRt6jRQpwoXYBNMO31Ae.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Trent Garrett",
+      "Jacob Young"
+    ],
+    "networks": [],
+    "posters": [
+      "/zbaHOXKKGoSkZeAEBDwLnttp6I8.jpg",
+      "/mTmAeViaXXDIwlgq7RwDHq2uPu.jpg",
+      "/VAtNCrgWsFbz98rIP9ySxiQVDT.jpg",
+      "/iZy4hxgiBEIdDDoknmlpXAEciAF.jpg",
+      "/8HTRoofEnSQQG5iMnc1KeZYpkIe.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 6105,
+        "posterPath": "/n9qvcggDgYq8paZzHfpfih03VKZ.jpg",
+        "title": "Dead Man's Folly",
+        "type": "movie"
+      },
+      {
+        "id": 594633,
+        "posterPath": "/2cQx78AlZaD8ovnbJfjcWPWDS97.jpg",
+        "title": "Hailey Dean Mysteries: A Prescription for Murder",
+        "type": "movie"
+      },
+      {
+        "id": 499292,
+        "posterPath": "/9injrauN55jBEmhNCLOw9Wxc6IV.jpg",
+        "title": "Miss Marple: 4.50 from Paddington",
+        "type": "movie"
+      },
+      {
+        "id": 361263,
+        "posterPath": "/gw5ax5lElk0G1MRDFIQT4V8xUZU.jpg",
+        "title": "Jesse Stone: Lost in Paradise",
+        "type": "movie"
+      },
+      {
+        "id": 28486,
+        "posterPath": "/fVC7KS1LSKJ18yGqk8a6CfGOCuY.jpg",
+        "title": "The Hound of the Baskervilles",
+        "type": "movie"
+      },
+      {
+        "id": 539960,
+        "posterPath": "/u3DLSmacKglq6qfhI2s8Yq3I00Y.jpg",
+        "title": "Garage Sale Mysteries: The Pandora's Box Murders",
+        "type": "movie"
+      },
+      {
+        "id": 110148,
+        "posterPath": "/rCv4dChKzqbnx86X2pOC15oHCwG.jpg",
+        "title": "Jesse Stone: Benefit of the Doubt",
+        "type": "movie"
+      },
+      {
+        "id": 419835,
+        "posterPath": "/AewyKG2cvgZQBG4XU6SVomfu1k5.jpg",
+        "title": "Crooked House",
+        "type": "movie"
+      },
+      {
+        "id": 578561,
+        "posterPath": "/jFN090M13cF2nnOq40F6fNz0HJN.jpg",
+        "title": "Miss Marple: A Caribbean Mystery",
+        "type": "movie"
+      },
+      {
+        "id": 540486,
+        "posterPath": "/7gR58YkpMHSayezpDrTvJu86QNT.jpg",
+        "title": "Garage Sale Mysteries: The Mask Murder",
+        "type": "movie"
+      },
+      {
+        "id": 532814,
+        "posterPath": "/1m10QitDjpbZgFP1syXgVOv2pH7.jpg",
+        "title": "The Bad Seed",
+        "type": "movie"
+      },
+      {
+        "id": 30347,
+        "posterPath": "/zbRvYD01GzgwBqe5vHBFeoscuQA.jpg",
+        "title": "Jesse Stone: Death in Paradise",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Mark Rozzano"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -104,7 +227,7 @@
   ],
   "originalTitle": "A Murder Between Friends",
   "overview": "A legendary TV star solves a murder mystery at her country estate.",
-  "popularity": 0.8815,
+  "popularity": 1.0313,
   "posterPath": "/zbaHOXKKGoSkZeAEBDwLnttp6I8.jpg",
   "primaryTrailer": {
     "key": "eUdW9Jt_rxw",
@@ -148,7 +271,7 @@
     }
   },
   "runtime": 85,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Lock your bedroom doors tonight, one of you could be a murderer.",
   "theatricalDate": null,

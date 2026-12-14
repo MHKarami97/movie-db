@@ -83,7 +83,106 @@
   "externalIds": {
     "imdbId": "tt32637236"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/lwMiVCUkNjtiz1kC4YtKBxio8UI.jpg",
+      "/o0Zr9L0dG0dS14iQJKeHMB2RYz5.jpg",
+      "/z7vdPYYNN7fEAzEn5hruENwKYVQ.jpg",
+      "/o1Ic3Y7GSHuXWVhvToXGJMqleXb.jpg",
+      "/5Q1wrQtHN3zW9lSpQNYhcYeQvJh.jpg",
+      "/ryeuUhUQ1dVkrnaIu887tusLTzF.jpg",
+      "/41NvbDWNpYHKkl07BBT9wuku8ri.jpg",
+      "/k08nOWRGhMU3qoNbyLH5fWbAfOz.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Michael Marantz"
+    ],
+    "networks": [],
+    "posters": [
+      "/pqSVjArHQgOcWp0fRlARMCsJJV8.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 31652,
+        "posterPath": "/dCPzsNt2Hznkr54J6wfGzpnE1Z4.jpg",
+        "title": "The Mean Season",
+        "type": "movie"
+      },
+      {
+        "id": 44026,
+        "posterPath": "/hoBfh3jmA3XDDx9tGgMwdGd37GE.jpg",
+        "title": "Mr. Arkadin",
+        "type": "movie"
+      },
+      {
+        "id": 294795,
+        "posterPath": "/jCM4BpOoCAjs6lKHDCm66kE2XR1.jpg",
+        "title": "The 9th Life of Louis Drax",
+        "type": "movie"
+      },
+      {
+        "id": 1530875,
+        "posterPath": "/4GJTUSjbCGynQo4PpTTNzzxYfBM.jpg",
+        "title": "All the Devils Are Here",
+        "type": "movie"
+      },
+      {
+        "id": 1000475,
+        "posterPath": "/bAKCbByXeZ9UyFKIR04ry4fCQX3.jpg",
+        "title": "River Wild",
+        "type": "movie"
+      },
+      {
+        "id": 1093995,
+        "posterPath": "/gKNxccXBO8lAyLIxE9R6kmVI3C2.jpg",
+        "title": "Chief of Station",
+        "type": "movie"
+      },
+      {
+        "id": 1283515,
+        "posterPath": "/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg",
+        "title": "Verity",
+        "type": "movie"
+      },
+      {
+        "id": 71373,
+        "posterPath": "/y7SL4Tl0I2iv6sCZuKYNluTEtJz.jpg",
+        "title": "Black Rainbow",
+        "type": "movie"
+      },
+      {
+        "id": 916605,
+        "posterPath": "/bSqpOGzaKBdGkBLmcm1JJIVryYy.jpg",
+        "title": "The Infernal Machine",
+        "type": "movie"
+      },
+      {
+        "id": 1156255,
+        "posterPath": "/ozkZ8TeIRwzNH2zF5LFS39M3v5U.jpg",
+        "title": "The Engineer",
+        "type": "movie"
+      },
+      {
+        "id": 27004,
+        "posterPath": "/e5B7nG6xREL6lNnS34ZoAvXbB9l.jpg",
+        "title": "Ca$h",
+        "type": "movie"
+      },
+      {
+        "id": 862552,
+        "posterPath": "/1VtHaELqLMovl8EueBWHDtihhzF.jpg",
+        "title": "The Ritual Killer",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Michael Marantz"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -103,9 +202,33 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Kevin Pollak",
+      "Tracy Spiridakos",
+      "Andy Richter"
+    ],
+    "country": "United States",
+    "director": "Michael Marantz",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "imdbId": "tt32637236",
+    "language": "English",
+    "plot": "When his sister disappears without a trace, Ethan Walker (Dónall Ó Héalai), a former true-crime podcaster who burned too many bridges chasing the truth returns to his cold New England hometown. What begins as a search for answers ...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDA1ODlmZDEtMzc1NC00Mjk3LTkzOGMtZmE1M2RhMWRlNmQ4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "rated": "R",
+    "released": "18 Dec 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "After the Silence",
   "overview": "When his sister vanishes without a trace, a former true-crime podcaster returns to rural New England and finds himself locked in a dangerous game with a powerful man and drawn to a grieving widow who may be his only ally.",
-  "popularity": 1.1294,
+  "popularity": 5.8961,
   "posterPath": "/pqSVjArHQgOcWp0fRlARMCsJJV8.jpg",
   "primaryTrailer": {
     "key": "EV2qSXsLT-E",
@@ -145,7 +268,7 @@
     }
   },
   "runtime": 99,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "The truth doesn't hide. It waits.",
   "theatricalDate": null,

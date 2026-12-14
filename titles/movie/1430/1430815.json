@@ -85,7 +85,108 @@
     "imdbId": "tt41802342",
     "wikidataId": "Q140680910"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/4NNWt9lFG3VY6SnsttrT9Cph9Fm.jpg",
+      "/qGPdEISEiaRDe9pnbFVYyfFE2Yk.jpg",
+      "/2H7B2lkpGnoothAb0Al3Fui0oCX.jpg",
+      "/g897fuRZEb67EiFn3yuVEaWbHEy.jpg",
+      "/lb24SOo16dfgrUoj2DH7mqYYWkb.jpg",
+      "/3ZphlMAnUwlIDocXRcvN4gZPAue.jpg",
+      "/4RA6N0faD5Lt7JgrIaAvBeel6wB.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Stéphane Brizé"
+    ],
+    "networks": [],
+    "posters": [
+      "/8f44DSQtdo5VBZWLrAuJt4Sp5us.jpg",
+      "/2Yisqk4i976FlMuUvWQrlvxC6RJ.jpg",
+      "/tnkyRo7k6cb7KIMIOCIasZczGd5.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 44164,
+        "posterPath": "/7iRACW1bYueLZJ7CpyWMJgB1Ta4.jpg",
+        "title": "Chaos",
+        "type": "movie"
+      },
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 1212271,
+        "posterPath": "/9XTM42IJST6lwPxtK2iUwNaFvCT.jpg",
+        "title": "Eleanor the Great",
+        "type": "movie"
+      },
+      {
+        "id": 151138,
+        "posterPath": "/t3BdC8nEa8TlSg1EqXflhon1BHB.jpg",
+        "title": "The Visit",
+        "type": "movie"
+      },
+      {
+        "id": 408299,
+        "posterPath": "/sFQTCXF9dEZyDSai6cA286daszr.jpg",
+        "title": "Heaven Will Wait",
+        "type": "movie"
+      },
+      {
+        "id": 333367,
+        "posterPath": "/eCMOtpzERbm065R03t8XbD5oogn.jpg",
+        "title": "Sky",
+        "type": "movie"
+      },
+      {
+        "id": 430446,
+        "posterPath": "/oucoXiLsc07YryywgjddmU3YoDV.jpg",
+        "title": "Come Sunday",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 756651,
+        "posterPath": "/dVEeFE3s5r6hGQfhuMFlZQZgpMx.jpg",
+        "title": "Hold Me Tight",
+        "type": "movie"
+      },
+      {
+        "id": 113294,
+        "posterPath": "/wrsIUs4esWv3oncNpRI4ERon4bF.jpg",
+        "title": "Fast Girls",
+        "type": "movie"
+      },
+      {
+        "id": 550958,
+        "posterPath": "/qcRIVBS5pGDV2ZeKJZtVDQsgCxm.jpg",
+        "title": "Holy Lands",
+        "type": "movie"
+      },
+      {
+        "id": 544415,
+        "posterPath": "/416Pzzz2xzkSEOdiGMz1EOrKcBm.jpg",
+        "title": "Tigertail",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Stéphane Brizé",
+      "Coralie Amédéo",
+      "Olivier Gorce"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -101,9 +202,33 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Alba Rohrwacher",
+      "Vincent Lindon",
+      "Sharif Andoura"
+    ],
+    "country": "France",
+    "director": "Stéphane Brizé",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt41802342",
+    "language": "French",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTBmYTIzNmYtNjdkNy00YTdkLWE2NjYtYTUwMmQ1MzVhMjQzXkEyXkFqcGc@._V1_QL75_UX280_CR0,24,280,280_.jpg",
+    "released": "25 Nov 2026",
+    "writers": [
+      "Coralie Amedeo",
+      "Stéphane Brizé",
+      "Olivier Gorce"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Un bon petit soldat",
   "overview": "Follows Carla, a 43-year-old high-performing executive newly recruited as HR manager of a major insurer, tasked with rebuilding its brand in a corporate environment where vulnerability is not an asset.",
-  "popularity": 1.9102,
+  "popularity": 1.9484,
   "posterPath": "/8f44DSQtdo5VBZWLrAuJt4Sp5us.jpg",
   "primaryTrailer": {
     "key": "hOFq7J4fmhY",
@@ -150,7 +275,7 @@
     }
   },
   "runtime": 102,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-11-25",

@@ -74,7 +74,114 @@
     "imdbId": "tt38907741",
     "wikidataId": "Q140877807"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/xQbHmeJdT95pSDMzP92CrvjceBh.jpg",
+      "/55AyFFzhWN4eE1gv6QoUCltWJaK.jpg",
+      "/yayR7CFdqMoKC4KfHMs0NbYT78j.jpg",
+      "/t0l0KDwsNc5YHBbKihXBOvNBhoF.jpg",
+      "/fWRLNpQDNWs7HeHLMkSXMqD9h95.jpg",
+      "/uqfk6dz8SLPtgDqTPu1wMo9F7tU.jpg",
+      "/ky9gbfqpuKUB4MAXT7CiwA8iYQK.jpg",
+      "/bXEVFiZn4sT7VRxEpGqlEe1hrdd.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Peter Howitt"
+    ],
+    "networks": [],
+    "posters": [
+      "/i92X6pBSqZgHAvIX28p0AZJU8xz.jpg",
+      "/jZ0WjaHs2sDZQ8K0avEN50PXiZx.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 225285,
+        "posterPath": "/uqQT68BJ2Skiuk5S2elmvAijmfJ.jpg",
+        "title": "Blackwood",
+        "type": "movie"
+      },
+      {
+        "id": 1142414,
+        "posterPath": "/46Um9OTHNA390mMxwpSSc2m35Zp.jpg",
+        "title": "Cheat",
+        "type": "movie"
+      },
+      {
+        "id": 899294,
+        "posterPath": "/5NpXoAi3nEQkEgLO09nmotPfyNa.jpg",
+        "title": "Frank and Penelope",
+        "type": "movie"
+      },
+      {
+        "id": 930600,
+        "posterPath": "/og1FteMFRInoQnlZeWqEn8XpXHh.jpg",
+        "title": "The Deliverance",
+        "type": "movie"
+      },
+      {
+        "id": 739901,
+        "posterPath": "/tDmWqD80zzxQZhgSzDEOW2llS0L.jpg",
+        "title": "The Possessed",
+        "type": "movie"
+      },
+      {
+        "id": 1162858,
+        "posterPath": "/kE6FV8Lc9Aqir6OlgaNgnbFcy9E.jpg",
+        "title": "The Other",
+        "type": "movie"
+      },
+      {
+        "id": 1130276,
+        "posterPath": "/7AfBMebJS8mEtSV5ymdxEPpgvXb.jpg",
+        "title": "Succubus",
+        "type": "movie"
+      },
+      {
+        "id": 1117321,
+        "posterPath": "/dfaN69DMjxGmhuoYkWFmsAYwBT0.jpg",
+        "title": "You'll Never Find Me",
+        "type": "movie"
+      },
+      {
+        "id": 1027385,
+        "posterPath": "/xkRhMw0tBpDtg28bytxN2hrhyri.jpg",
+        "title": "Dangerous Game: The Legacy Murders",
+        "type": "movie"
+      },
+      {
+        "id": 1020696,
+        "posterPath": "/zeiwFQzyMNp6JBwCfSspG5ZcoLp.jpg",
+        "title": "Play Dead",
+        "type": "movie"
+      },
+      {
+        "id": 1305717,
+        "posterPath": "/cgZjpqRQt9sk6XMCwZ3B1NPAaoy.jpg",
+        "title": "Hunting Grounds",
+        "type": "movie"
+      },
+      {
+        "id": 42344,
+        "posterPath": "/gXD4mLMXR2nibJkELmB5afAI3vj.jpg",
+        "title": "Paranoiac",
+        "type": "movie"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Sierbahnn",
+        "content": "This is a far more insidious version of the movie Bedrest from 2023, which wasn't bad at all, actually. This one has more of a Ready or Not-vibe to it with the supernatural element not being visible but being talked about. The actors are fantastic and the action works really quite well. The ending feels earned and there is some real heartbreak here. At the very very end of the movie there is a music sting that bothered me because I recognized it from another horror movie. It took me a while to figure out that it is from the End of Days, which is an interesting potential tie-in given the plot of the movie. I recommend this as it was a lot of fun.",
+        "url": "https://www.themoviedb.org/review/6a9aa7b846d74090ef62d8fe"
+      }
+    ],
+    "writers": [
+      "Will Honley",
+      "April Maguire"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -121,9 +228,18 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Confinement",
   "overview": "Pregnant and recently widowed, Stella is taken in by her late husband’s estranged family. But beneath their generosity lies something deeply unsettling, leaving Stella fighting for her life as their obsession with her unborn child turns deadly.",
-  "popularity": 3.0718,
+  "popularity": 2.7057,
   "posterPath": "/i92X6pBSqZgHAvIX28p0AZJU8xz.jpg",
-  "rating": 5.9,
+  "primaryTrailer": {
+    "key": "pKD5M0JAH3w",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-08-03",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 5.7,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -155,7 +271,7 @@
     }
   },
   "runtime": 92,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -165,12 +281,15 @@
   "videos": [
     {
       "key": "pKD5M0JAH3w",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-08-03",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 14,
+  "voteCount": 18,
   "watchProviders": {
     "GB": {
       "ads": [],
@@ -279,6 +398,11 @@
           "id": 7,
           "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
           "name": "Fandango At Home"
+        },
+        {
+          "id": 331,
+          "logoPath": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png",
+          "name": "FlixFling"
         },
         {
           "id": 538,

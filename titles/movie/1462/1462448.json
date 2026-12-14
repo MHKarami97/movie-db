@@ -72,7 +72,98 @@
   "externalIds": {
     "imdbId": "tt32592631"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Parvinder Shergill",
+      "Leif Johnson"
+    ],
+    "networks": [],
+    "posters": [
+      "/mjmrbvckfGBiPYLNmecjqxpcXpO.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 52936,
+        "posterPath": "/kj7j6q8g3kptgqnpjpZlr5det2I.jpg",
+        "title": "In the Soup",
+        "type": "movie"
+      },
+      {
+        "id": 300686,
+        "posterPath": "/fmjyKrH64UPndnUEkTWOOHcT5xU.jpg",
+        "title": "Chloe and Theo",
+        "type": "movie"
+      },
+      {
+        "id": 419459,
+        "posterPath": "/p7RVsyi67S95RyNJjX99E1MaOsA.jpg",
+        "title": "Landline",
+        "type": "movie"
+      },
+      {
+        "id": 30963,
+        "posterPath": "/bjXz1WkcaOMVZr70GIVqbQ2clWG.jpg",
+        "title": "Class Act",
+        "type": "movie"
+      },
+      {
+        "id": 88057,
+        "posterPath": "/lRDn3rLSYPiLPurOOWYy3iCMFet.jpg",
+        "title": "A Beginner's Guide to Endings",
+        "type": "movie"
+      },
+      {
+        "id": 673159,
+        "posterPath": "/y5QXP7qdwtPRiZy6cQTjRoaTXuW.jpg",
+        "title": "Hooking Up",
+        "type": "movie"
+      },
+      {
+        "id": 37495,
+        "posterPath": "/x4JzaRPXBs9wiHCe3e3ymXWuwfd.jpg",
+        "title": "Four Lions",
+        "type": "movie"
+      },
+      {
+        "id": 27834,
+        "posterPath": "/qembyZYP4BSGoh9djmh8ga2nVfG.jpg",
+        "title": "CQ",
+        "type": "movie"
+      },
+      {
+        "id": 20684,
+        "posterPath": "/44jLHbqSLDRsgdLrCaeCUQIEyEv.jpg",
+        "title": "Preaching to the Perverted",
+        "type": "movie"
+      },
+      {
+        "id": 138222,
+        "posterPath": "/iJOjvFV0a5znaeMVD8v7Xp51g4c.jpg",
+        "title": "Best Man Down",
+        "type": "movie"
+      },
+      {
+        "id": 1082938,
+        "posterPath": "/6lMOpD8XVLKaB5uCsJXt1Fo7XNh.jpg",
+        "title": "On Becoming a Guinea Fowl",
+        "type": "movie"
+      },
+      {
+        "id": 172631,
+        "posterPath": "/RiUNV96HPP14OfB7ILEOe2Vj26.jpg",
+        "title": "Family Weekend",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Parvinder Shergill",
+      "Juggy Sohal"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -85,7 +176,11 @@
     }
   ],
   "id": 1462448,
-  "keywords": [],
+  "keywords": [
+    "fencing",
+    "british asian",
+    "sikh"
+  ],
   "languages": [
     {
       "code": "en",
@@ -94,7 +189,7 @@
   ],
   "originalTitle": "Touché",
   "overview": "A young British South Asian Sikh woman decides to turn her life around by entering the world of fencing.",
-  "popularity": 0.3967,
+  "popularity": 0.407,
   "posterPath": "/mjmrbvckfGBiPYLNmecjqxpcXpO.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -127,7 +222,7 @@
     }
   },
   "runtime": 118,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2027-01-15",

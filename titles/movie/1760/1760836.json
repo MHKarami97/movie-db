@@ -50,7 +50,102 @@
   "externalIds": {
     "instagramId": "bosque_films"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/hvPwPCa8yJH7iGMt9nn6LinHUyq.jpg",
+      "/9rITRZvDxKdGjEVjkmXWYOZBZvi.jpg",
+      "/brd3NMYodygX51LuaUkUsIcqLEG.jpg",
+      "/5GySp6QYpW6UE5TSpYsHvpvGfa2.jpg",
+      "/jylQGxpLSxd1AWEq5IugD02R8rS.jpg",
+      "/fUU2kBgexe4d8CRI1LcY6BveZb.jpg"
+    ],
+    "budget": 1700,
+    "creators": [],
+    "directors": [
+      "Oriana Paz Calvo"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 418402,
+        "posterPath": "/mIC8ENJk2DdKk7KgcRK3ODbJRtU.jpg",
+        "title": "Inseparables",
+        "type": "movie"
+      },
+      {
+        "id": 156453,
+        "posterPath": "/bzYqYZHiZYDuPk4akpLhbWBxZHl.jpg",
+        "title": "Voyage to Nowhere",
+        "type": "movie"
+      },
+      {
+        "id": 541339,
+        "posterPath": "/eCy2Kz2EKEP4axNzcBpgXKtEXCU.jpg",
+        "title": "The Good Girls",
+        "type": "movie"
+      },
+      {
+        "id": 350846,
+        "posterPath": "/yP5P4UACIqrV1qCVvqFl8c5v2aw.jpg",
+        "title": "The King of Havana",
+        "type": "movie"
+      },
+      {
+        "id": 356298,
+        "posterPath": "/f8PuoewhI3qeROdfXSw2Utjf1On.jpg",
+        "title": "Don't Think Twice",
+        "type": "movie"
+      },
+      {
+        "id": 31459,
+        "posterPath": "/xmnZQwgNoTuzPr65QwLAEpFu9UP.jpg",
+        "title": "It Runs in the Family",
+        "type": "movie"
+      },
+      {
+        "id": 50011,
+        "posterPath": "/TCukFyvrXbIVp9KSt5Yr2HFy77.jpg",
+        "title": "Look Back in Anger",
+        "type": "movie"
+      },
+      {
+        "id": 542714,
+        "posterPath": "/b7tHjke4TIaFWuzg26FwsACHUUC.jpg",
+        "title": "Sometimes Always Never",
+        "type": "movie"
+      },
+      {
+        "id": 940139,
+        "posterPath": "/79euHUJJtfgeGU63ef38KtNjXEn.jpg",
+        "title": "Here",
+        "type": "movie"
+      },
+      {
+        "id": 26514,
+        "posterPath": "/eipRC5W6XyPKThZ9Z1kQGov3Np0.jpg",
+        "title": "Where the Red Fern Grows",
+        "type": "movie"
+      },
+      {
+        "id": 44098,
+        "posterPath": "/7IyNoYoHcV5a52FhWj6QPxR8cBV.jpg",
+        "title": "Undercurrent",
+        "type": "movie"
+      },
+      {
+        "id": 91739,
+        "posterPath": "/kDUEegV4P8odhUTjHE2e2kWMZo3.jpg",
+        "title": "Much Ado About Nothing",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Oriana Paz Calvo"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -63,7 +158,11 @@
     }
   ],
   "id": 1760836,
-  "keywords": [],
+  "keywords": [
+    "identity crisis",
+    "love",
+    "economic crisis"
+  ],
   "languages": [
     {
       "code": "es",
@@ -72,8 +171,17 @@
   ],
   "originalTitle": "Diarios de un Viajero",
   "overview": "Set in 1978, the film follows Manuel, an employee who becomes entangled in corruption to keep his business and family afloat. As the excesses of this life take their toll, a devastating earthquake forces him to confront his choices before it is too late.",
-  "popularity": 0.1704,
+  "popularity": 0.1684,
   "posterPath": "/v599u01Gqm0tBIY3pfF3xOZHiCo.jpg",
+  "primaryTrailer": {
+    "key": "erRt3j0sBfg",
+    "language": "en",
+    "name": "DIARIOS DE UN VIAJERO - Teaser Trailer",
+    "official": false,
+    "publishedAt": "2026-09-01",
+    "size": 1080,
+    "type": "Teaser"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -99,7 +207,7 @@
   },
   "releaseDates": {},
   "runtime": 58,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "How far can you go before losing compass?",
   "theatricalDate": null,
@@ -109,8 +217,11 @@
   "videos": [
     {
       "key": "erRt3j0sBfg",
+      "language": "en",
       "name": "DIARIOS DE UN VIAJERO - Teaser Trailer",
       "official": false,
+      "publishedAt": "2026-09-01",
+      "size": 1080,
       "type": "Teaser"
     }
   ],

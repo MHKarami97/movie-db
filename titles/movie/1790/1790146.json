@@ -60,6 +60,30 @@
       "id": 3295317,
       "name": "Olga Petsa",
       "profilePath": "/GMQU9mcXz9N9P2lShhOcjU4ynO.jpg"
+    },
+    {
+      "character": "Officer Collins",
+      "id": 2776539,
+      "name": "Bernie Yao",
+      "profilePath": "/sfORGOHL3ZjtwYgLQDyyCfYe0c7.jpg"
+    },
+    {
+      "character": "David Schlender",
+      "id": 229078,
+      "name": "Rick McCrank",
+      "profilePath": "/3MgcRGtKgmHjBHwmRXtX6MFek1P.jpg"
+    },
+    {
+      "character": "Scott Lee",
+      "id": 1049441,
+      "name": "Burkely Duffield",
+      "profilePath": "/oOU3Y7lROuVXpqKcQ4Swxt73W1O.jpg"
+    },
+    {
+      "character": "Brian West",
+      "id": 2674910,
+      "name": "Jon Bryant",
+      "profilePath": "/5UTLjW2TL6ybXgEVq5L4Zm0q0jL.jpg"
     }
   ],
   "companies": [
@@ -84,7 +108,98 @@
   "externalIds": {
     "imdbId": "tt46970284"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/3c7UzUJjFGw55FOuu6CYTMfeh9D.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Caitlyn Sponheimer"
+    ],
+    "networks": [],
+    "posters": [
+      "/coCHKzLH088vh7NcwoWQp2JkFhD.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 375846,
+        "posterPath": "/hlJSkTnCZsotjOJjAA5jrdckH0o.jpg",
+        "title": "Bad Sister",
+        "type": "movie"
+      },
+      {
+        "id": 451156,
+        "posterPath": "/gKyvJ8u2US61pHR56C2DoVbwnu.jpg",
+        "title": "Infidelity in Suburbia",
+        "type": "movie"
+      },
+      {
+        "id": 374515,
+        "posterPath": "/fJn7Mo1RjC0mTqiiVY0T2VlSmwz.jpg",
+        "title": "Stalked by My Doctor",
+        "type": "movie"
+      },
+      {
+        "id": 455236,
+        "posterPath": "/bHFKej3Dbr8kGRSRHpkoFHq9TJQ.jpg",
+        "title": "Accident Man",
+        "type": "movie"
+      },
+      {
+        "id": 578561,
+        "posterPath": "/jFN090M13cF2nnOq40F6fNz0HJN.jpg",
+        "title": "Miss Marple: A Caribbean Mystery",
+        "type": "movie"
+      },
+      {
+        "id": 348536,
+        "posterPath": "/55gcNVeDdgFrV9RYk8Z2Ex58rfe.jpg",
+        "title": "Locke & Key",
+        "type": "movie"
+      },
+      {
+        "id": 910765,
+        "posterPath": "/76U8bHFPFXgfsdqLNOuNOzTk5tA.jpg",
+        "title": "Aurora Teagarden Mysteries: Haunted By Murder",
+        "type": "movie"
+      },
+      {
+        "id": 1027497,
+        "posterPath": "/ra2UvHNvZ1oaneSa96I48G4sQ9N.jpg",
+        "title": "Hello",
+        "type": "movie"
+      },
+      {
+        "id": 19345,
+        "posterPath": "/iAlUN6XFuvSz1it58aH2cuEITrt.jpg",
+        "title": "Black Widow",
+        "type": "movie"
+      },
+      {
+        "id": 295237,
+        "posterPath": "/2FiIO8LD1Nla75SBcO7psMdskOs.jpg",
+        "title": "The Assault",
+        "type": "movie"
+      },
+      {
+        "id": 951368,
+        "posterPath": "/2OOYNZLKjdX8Z5KNyz7zZnHmodJ.jpg",
+        "title": "Your Boyfriend Is Mine",
+        "type": "movie"
+      },
+      {
+        "id": 417161,
+        "posterPath": "/jmxqf5dDkTEq0YtRsY5Ti55352h.jpg",
+        "title": "Miss Marple: The Mirror Crack'd from Side to Side",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jason Bourque"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -97,7 +212,9 @@
     }
   ],
   "id": 1790146,
-  "keywords": [],
+  "keywords": [
+    "based on novel or book"
+  ],
   "languages": [
     {
       "code": "en",
@@ -106,9 +223,10 @@
   ],
   "originalTitle": "The Monster She Married",
   "overview": "Groomed since she was a teen, a woman confronts the dark truth about her husband, the man she once trusted as her pediatrician. When another one of his patients is murdered just days before testifying against him, she must break her silence.",
-  "popularity": 1.1532,
+  "popularity": 0.9836,
   "posterPath": "/coCHKzLH088vh7NcwoWQp2JkFhD.jpg",
-  "rating": 7.5,
+  "primaryTrailer": null,
+  "rating": 6.8,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -137,7 +255,7 @@
     }
   },
   "runtime": 84,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -145,16 +263,10 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 4,
+  "voteCount": 6,
   "watchProviders": {
     "US": {
-      "ads": [
-        {
-          "id": 2383,
-          "logoPath": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
-          "name": "Philo"
-        }
-      ],
+      "ads": [],
       "buy": [
         {
           "id": 10,
@@ -167,7 +279,13 @@
           "name": "Fandango At Home"
         }
       ],
-      "flatrate": [],
+      "flatrate": [
+        {
+          "id": 2383,
+          "logoPath": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name": "Philo"
+        }
+      ],
       "free": [
         {
           "id": 212,

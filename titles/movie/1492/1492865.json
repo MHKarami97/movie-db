@@ -47,7 +47,7 @@
       "character": "Self (archive footage)",
       "id": 207706,
       "name": "Tucker Carlson",
-      "profilePath": "/5BOOMF9pooctceQ9UGAn2d4n3lj.jpg"
+      "profilePath": "/1EJcIYQAwCI152iRfnvXJhXoQnw.jpg"
     },
     {
       "character": "Self (archive footage)",
@@ -60,6 +60,24 @@
       "id": 46432,
       "name": "George H. W. Bush",
       "profilePath": "/skB35M0jMrXfnY8mshwSh8ShCf0.jpg"
+    },
+    {
+      "character": "Self (archive footage)",
+      "id": 116341,
+      "name": "Bill Clinton",
+      "profilePath": "/mIgqL0UAEKSl1Ry58wgQYq2sAt6.jpg"
+    },
+    {
+      "character": "Self (archive footage)",
+      "id": 1066777,
+      "name": "Mumia Abu-Jamal",
+      "profilePath": "/azHcuoHP2xxmW1n1khW72SKX41l.jpg"
+    },
+    {
+      "character": "Self (archive footage)",
+      "id": 3045563,
+      "name": "Alex Padilla",
+      "profilePath": "/dUCj4GO6hbIms7fSxmUkxwyJDa4.jpg"
     }
   ],
   "companies": [
@@ -72,7 +90,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-10-20",
@@ -83,7 +101,105 @@
     "twitterId": "stealthisstory",
     "wikidataId": "Q136785187"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/3BJhWB2HAiMRbgYUEMA86Pf0By7.jpg",
+      "/3P75EjocXndP5IjSsP2DF7TYdiH.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Carl Deal",
+      "Tia Lessin"
+    ],
+    "homepage": "https://stealthisstory.org/",
+    "networks": [],
+    "posters": [
+      "/d7SqbT4URKiw1zmmZBSy0aTzD50.jpg",
+      "/czjGs2ZCKSelIWZZFNyGWT8iWqV.jpg",
+      "/2iNPHncKdZqUtcgke4ioxxNafWU.jpg",
+      "/5pk2zI94YZpLimMztPM0wyJDKHo.jpg",
+      "/rLwZKfj0gIRzy514aMwv1lgUO2W.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 680438,
+        "posterPath": "/e0O1IMV3DtLiXtw9m8wLsazfyA9.jpg",
+        "title": "After Truth: Disinformation and the Cost of Fake News",
+        "type": "movie"
+      },
+      {
+        "id": 1461714,
+        "posterPath": "/6KpfMouMavYr1UwTz6612YhYjbs.jpg",
+        "title": "My Mom Jayne",
+        "type": "movie"
+      },
+      {
+        "id": 21925,
+        "posterPath": "/ljUamOgAyFoUcOAmVQdoYYwmqGh.jpg",
+        "title": "Naqoyqatsi",
+        "type": "movie"
+      },
+      {
+        "id": 26763,
+        "posterPath": "/cAld4WLIUOP2rxt79UlDqhS9HlM.jpg",
+        "title": "Burma VJ: Reporting from a Closed Country",
+        "type": "movie"
+      },
+      {
+        "id": 751490,
+        "posterPath": "/mA76drf6b9UdtbIJDBU5hci8QPu.jpg",
+        "title": "The Mole: Undercover in North Korea",
+        "type": "movie"
+      },
+      {
+        "id": 603106,
+        "posterPath": "/dfxi1TZ5OwYMoz4OWjuQlcxI3VQ.jpg",
+        "title": "Capital in the Twenty-First Century",
+        "type": "movie"
+      },
+      {
+        "id": 557646,
+        "posterPath": "/2Nib1PpekYy58AqfCKbiN9JRZsE.jpg",
+        "title": "Above Majestic",
+        "type": "movie"
+      },
+      {
+        "id": 14201,
+        "posterPath": "/rdzIiZmJ4lCSO48cNt3rViWk3CH.jpg",
+        "title": "The U.S. vs. John Lennon",
+        "type": "movie"
+      },
+      {
+        "id": 70703,
+        "posterPath": "/ex8S1Xypc8NHb2jvI3hZskPyVhh.jpg",
+        "title": "The Captains",
+        "type": "movie"
+      },
+      {
+        "id": 352197,
+        "posterPath": "/qAeaTynkC8WPgna0UTTnb0WGswq.jpg",
+        "title": "Heart of a Dog",
+        "type": "movie"
+      },
+      {
+        "id": 699280,
+        "posterPath": "/f0vo1yoEVlbpJ0Fkn0FgU7dTrO8.jpg",
+        "title": "Becoming",
+        "type": "movie"
+      },
+      {
+        "id": 627133,
+        "posterPath": "/drY7NV8NzgRdnFkCb8ettgrlc1d.jpg",
+        "title": "The Crystal Calls - Making The Dark Crystal: Age of Resistance",
+        "type": "movie"
+      }
+    ],
+    "revenue": 750077,
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": 193,
   "genres": [
     {
@@ -99,11 +215,50 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Amy Goodman",
+      "Mumia Abu-Jamal",
+      "Moreese Bickham"
+    ],
+    "awards": "9 wins total",
+    "boxOffice": "$742,587",
+    "country": "United States, Nigeria",
+    "director": "Carl Deal, Tia Lessin",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Documentary",
+      "Biography",
+      "History"
+    ],
+    "imdbId": "tt36748956",
+    "imdbRating": 8.3,
+    "imdbVotes": 220,
+    "language": "English",
+    "metascore": 71,
+    "plot": "Amy Goodman has reported some of the most consequential stories of our time. Steal This Story, Please. is a gripping portrait of a journalist whose unwavering commitment to truth-telling spans three decades of turbulent history.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjUzNjM2ZWMtOTViNC00MTQ0LTgzNDgtNmMxYjFlMTljOWViXkEyXkFqcGc@._V1_QL75_UX380_CR0,8,380,562_.jpg",
+    "released": "31 Aug 2025",
+    "rtScore": 97,
+    "runtimeMinutes": 98,
+    "writers": [],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Steal This Story, Please!",
   "overview": "New York-based independent investigative journalist Amy Goodman has been reporting from hotspots around the world for decades: from East Timor to Morocco, Nigeria, and Gaza, and closer to home during 9/11 and the Iraq War. Goodman and a small group of colleagues present the daily online, TV, and radio news program Democracy Now!, which has been on the air since 1996 with no government funding, thanks to contributions from donors, foundations, and news consumers.",
-  "popularity": 1.0077,
+  "popularity": 1.3418,
   "posterPath": "/d7SqbT4URKiw1zmmZBSy0aTzD50.jpg",
-  "rating": 7.2,
+  "primaryTrailer": {
+    "key": "GumfuqgijpY",
+    "language": "en",
+    "name": "Steal This Story, Please! (Official Trailer, 2026)",
+    "official": false,
+    "publishedAt": "2026-03-12",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 6.5,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -134,7 +289,7 @@
     }
   },
   "runtime": 98,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-04-10",
@@ -144,12 +299,15 @@
   "videos": [
     {
       "key": "GumfuqgijpY",
+      "language": "en",
       "name": "Steal This Story, Please! (Official Trailer, 2026)",
       "official": false,
+      "publishedAt": "2026-03-12",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 8,
+  "voteCount": 10,
   "watchProviders": {
     "US": {
       "ads": [],

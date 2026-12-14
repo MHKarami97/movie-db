@@ -68,7 +68,113 @@
     "imdbId": "tt8776976",
     "wikidataId": "Q140291332"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/g1P3SiJPWrhsxWqPmIKeQG2qRL2.jpg",
+      "/3pu9HevmLnTWjH6ZillvEOSWxFv.jpg",
+      "/30zrhhmfkVh2yUgsLlp7CfIVHz7.jpg",
+      "/ygKVi8CFfgorqvF53jU9KDCMvpD.jpg",
+      "/ojpUFhuNMp6OAtF6CHMEJryNFSO.jpg",
+      "/7xiYNdtVKp7XCfr7LxCj0pkLVnp.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Raymond St-Jean"
+    ],
+    "networks": [],
+    "posters": [
+      "/lKaC3SO2Ztc8nUH52x9MCiTVrJn.jpg",
+      "/uNRJVE7SuukazZl3ZZnU87OW7Gr.jpg",
+      "/lqotXv9tTFdoJXWmDcTg4vQ6d6v.jpg",
+      "/gYd2iKwyOP50MPMbHSBSsZYvygu.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 740903,
+        "posterPath": "/jEuKhYfeS4dz0uQj1yTZ2Gl8yNH.jpg",
+        "title": "The Unhealer",
+        "type": "movie"
+      },
+      {
+        "id": 858096,
+        "posterPath": "/yEWO77ClYNqNGMg98v2XNzV8Vx1.jpg",
+        "title": "Saloum",
+        "type": "movie"
+      },
+      {
+        "id": 24655,
+        "posterPath": "/gFM9yMrO4fQMiG440Lx6bazB517.jpg",
+        "title": "The Car",
+        "type": "movie"
+      },
+      {
+        "id": 40387,
+        "posterPath": "/uuWf1nMHYkKegwJB0iOzbPuiKkO.jpg",
+        "title": "Night Watch",
+        "type": "movie"
+      },
+      {
+        "id": 32051,
+        "posterPath": "/4ezD93ytLd8707j3Qvg53Mpz5ff.jpg",
+        "title": "Race with the Devil",
+        "type": "movie"
+      },
+      {
+        "id": 370097,
+        "posterPath": "/loZHFn4RoTeh4t1I4hS01DRYF7q.jpg",
+        "title": "Stormageddon",
+        "type": "movie"
+      },
+      {
+        "id": 999142,
+        "posterPath": "/h05EsRVWWrmLDlEsXhRIUWUSogH.jpg",
+        "title": "Rabia",
+        "type": "movie"
+      },
+      {
+        "id": 617986,
+        "posterPath": "/qZaKOi5hhPDSFrbvp7Tmu4dSzMq.jpg",
+        "title": "Three Days and a Life",
+        "type": "movie"
+      },
+      {
+        "id": 848685,
+        "posterPath": "/ytWMRYLlusyzMFFjyuFRY1liteR.jpg",
+        "title": "The Beasts",
+        "type": "movie"
+      },
+      {
+        "id": 49730,
+        "posterPath": "/ixQYkLeLlTTnAoT32dukndyObB6.jpg",
+        "title": "Red Riding Hood",
+        "type": "movie"
+      },
+      {
+        "id": 25208,
+        "posterPath": "/xWjoiGvFZPXuBi93reGblvDHIax.jpg",
+        "title": "The Caveman's Valentine",
+        "type": "movie"
+      },
+      {
+        "id": 504631,
+        "posterPath": "/oB281saxibom0KC3Ndz81aJJtaa.jpg",
+        "title": "Mermaid Down",
+        "type": "movie"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "tender_buttkiss",
+        "content": "For me, the jump back in time really ruined the pacing of the story. They could've explained the crazy Dr's plans without it. But yeah, neat premise with some annoying little dips in pacing that ruined the building of tension for me.",
+        "url": "https://www.themoviedb.org/review/6ae2b9133cb30f4dced08163"
+      }
+    ],
+    "writers": [
+      "Martin Girard",
+      "Raymond St-Jean"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -96,9 +202,18 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [],
+    "fetchedAt": 1797453698632,
+    "genres": [],
+    "imdbId": "tt8776976",
+    "writers": [],
+    "year": "2020"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Nervures",
   "overview": "In Saint-Étienne, an old forested village, a young woman unravels the mystery surrounding her father's sudden death. As strange incidents multiply around her, what she discovers is even more sinister and horrifying than anything she could have imagined.",
-  "popularity": 1.1607,
+  "popularity": 1.7783,
   "posterPath": "/lKaC3SO2Ztc8nUH52x9MCiTVrJn.jpg",
   "primaryTrailer": {
     "key": "q98hSULjW8s",
@@ -134,7 +249,7 @@
   },
   "releaseDates": {},
   "runtime": 94,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Return to your roots.",
   "theatricalDate": null,

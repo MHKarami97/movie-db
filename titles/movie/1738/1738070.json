@@ -14,7 +14,102 @@
   "externalIds": {
     "imdbId": "tt43698006"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/hJg5pJ0uayECfRq3A59AL6T1BV0.jpg",
+      "/2XqaOIGMdH6UKvISzivVrfMZfYP.jpg",
+      "/nZqa3713lByopsDEdxqKLqp6i9K.jpg",
+      "/fxYjMVXlqbTiy6l7g7chRySFz54.jpg",
+      "/xCVj4NypuBlwkHq5uM6fb9FxFub.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Eric Abrams"
+    ],
+    "homepage": "https://www.netflix.com/title/82772041",
+    "networks": [],
+    "posters": [
+      "/rbvVm5OPzWGypYJzFMylMJ0wMWG.jpg",
+      "/vfqluBg5frlz9ZqF7bpcxoNVQXe.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 17159,
+        "posterPath": "/irVU3PHIdg36Rh8tSKnKCdmHLEO.jpg",
+        "title": "Eddie Murphy Raw",
+        "type": "movie"
+      },
+      {
+        "id": 355178,
+        "posterPath": "/bZji0NPuue5QkO9K5ypvb4CoRnj.jpg",
+        "title": "Amy Schumer: Live at the Apollo",
+        "type": "movie"
+      },
+      {
+        "id": 459295,
+        "posterPath": "/bvTyPBdS4tiJ4Nv2zPnT9kAjSoD.jpg",
+        "title": "Sarah Silverman: A Speck of Dust",
+        "type": "movie"
+      },
+      {
+        "id": 1244705,
+        "posterPath": "/qiLCOoJoMrheVzbgrurjp57upf8.jpg",
+        "title": "Adam Sandler: Love You",
+        "type": "movie"
+      },
+      {
+        "id": 517596,
+        "posterPath": "/ykIpbOWvqx3Jz6oMFss5ldIVkfU.jpg",
+        "title": "Adam Sandler: 100% Fresh",
+        "type": "movie"
+      },
+      {
+        "id": 1417677,
+        "posterPath": "/vBdVi94tI9AH3oNgNtVuHc6vYu7.jpg",
+        "title": "Bill Burr: Drop Dead Years",
+        "type": "movie"
+      },
+      {
+        "id": 973164,
+        "posterPath": "/ry2HDP5KyEV3R7htXlFAeQbbXgf.jpg",
+        "title": "Ricky Gervais: SuperNature",
+        "type": "movie"
+      },
+      {
+        "id": 508933,
+        "posterPath": "/mTGuQL74RnxHvTUmBTIAR4h2xmL.jpg",
+        "title": "Ricky Gervais: Humanity",
+        "type": "movie"
+      },
+      {
+        "id": 1208476,
+        "posterPath": "/i4fbnHXE7qW6AT41xv9XLekvJeZ.jpg",
+        "title": "Ricky Gervais: Armageddon",
+        "type": "movie"
+      },
+      {
+        "id": 1262852,
+        "posterPath": "/5ntu2EZsk1HDaV7OjhZJT7OumSt.jpg",
+        "title": "Jimmy Carr: Natural Born Killer",
+        "type": "movie"
+      },
+      {
+        "id": 879540,
+        "posterPath": "/lSK4iExkkVnrA8iPxZwbs8IfnUy.jpg",
+        "title": "Dave Chappelle: The Closer",
+        "type": "movie"
+      },
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -23,7 +118,9 @@
     }
   ],
   "id": 1738070,
-  "keywords": [],
+  "keywords": [
+    "stand-up comedy"
+  ],
   "languages": [
     {
       "code": "en",
@@ -32,8 +129,17 @@
   ],
   "originalTitle": "Kelsey Cook: Happy Hour",
   "overview": "In this candid and clever stand-up special, Kelsey Cook explores \"hangxiety,\" relives a plane bathroom nightmare and breaks down dating a literal Chad.",
-  "popularity": 0.6627,
+  "popularity": 0.6376,
   "posterPath": "/rbvVm5OPzWGypYJzFMylMJ0wMWG.jpg",
+  "primaryTrailer": {
+    "key": "cgLH7wDREh0",
+    "language": "en",
+    "name": "Happy Hour Official Trailer | Kelsey Cook",
+    "official": false,
+    "publishedAt": "2026-08-11",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 5.7,
   "regionGaps": {
     "AE": {
@@ -63,7 +169,7 @@
     }
   },
   "runtime": 53,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -73,8 +179,11 @@
   "videos": [
     {
       "key": "cgLH7wDREh0",
+      "language": "en",
       "name": "Happy Hour Official Trailer | Kelsey Cook",
       "official": false,
+      "publishedAt": "2026-08-11",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

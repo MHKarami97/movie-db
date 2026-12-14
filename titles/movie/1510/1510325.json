@@ -78,7 +78,105 @@
     "imdbId": "tt36454256",
     "wikidataId": "Q135427476"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/ccQ9abrYHA0aDmaZGqZ1zDaaUem.jpg",
+      "/rG9xoiYSG6ugpJzqfOkpHSN6Vqg.jpg",
+      "/2iv6kb0V8JCDKgkXNiQ61AD4KLR.jpg",
+      "/8tIdbOZx2nB0K1h0I5zIrLfgQFw.jpg",
+      "/kq0waiSGVFf10b3g9ucdW9esyX3.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Margherita Spampinato"
+    ],
+    "networks": [],
+    "posters": [
+      "/7N4QlTDnw0NfF9B6kKfG1O9zU35.jpg",
+      "/clHxY66R6Bo5Qc0P00CiLhg5WIH.jpg",
+      "/4WJv0WDSIY7uzp0SpwQnUchrzsv.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 381341,
+        "posterPath": "/3wknM629Vryofb1HNo2YnLQnQyn.jpg",
+        "title": "Perfect Strangers",
+        "type": "movie"
+      },
+      {
+        "id": 330348,
+        "posterPath": "/fxWlMDP1vmr85VWiLPTTLL43fTx.jpg",
+        "title": "The Wait",
+        "type": "movie"
+      },
+      {
+        "id": 1243800,
+        "posterPath": "/zCqNZrnNLEqL09rNweUvIpvlcAa.jpg",
+        "title": "Paternal Leave",
+        "type": "movie"
+      },
+      {
+        "id": 891636,
+        "posterPath": "/1NDE5VMGoru2eVtG7s0fuEhWEmJ.jpg",
+        "title": "Fireworks",
+        "type": "movie"
+      },
+      {
+        "id": 1143973,
+        "posterPath": "/eEfnSEjwoPahuhQkJA25Sh7ZBIX.jpg",
+        "title": "My Tennis Maestro",
+        "type": "movie"
+      },
+      {
+        "id": 265226,
+        "posterPath": "/u5Z23Rt9OKhQc61wPPwrDs4psdi.jpg",
+        "title": "The Wonders",
+        "type": "movie"
+      },
+      {
+        "id": 1013221,
+        "posterPath": "/yVYTR3TA8c3eoHPAg2lwt3UBWmK.jpg",
+        "title": "100 Sundays",
+        "type": "movie"
+      },
+      {
+        "id": 1180634,
+        "posterPath": "/kfQvaLi9P5JdyWjz0b5IhIjLCu1.jpg",
+        "title": "The Children's Train",
+        "type": "movie"
+      },
+      {
+        "id": 25300,
+        "posterPath": "/vTf4qR0OSuV4qBT8As4QoWxSJSq.jpg",
+        "title": "I'm Not Scared",
+        "type": "movie"
+      },
+      {
+        "id": 1280115,
+        "posterPath": "/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
+        "title": "Way of the Warrior Kid",
+        "type": "movie"
+      },
+      {
+        "id": 1309584,
+        "posterPath": "/iRf1629G8Y5RiX10YuT29k8bpRA.jpg",
+        "title": "A Daughter",
+        "type": "movie"
+      },
+      {
+        "id": 12544,
+        "posterPath": "/3DUXqmOpHZBQSQOHQcAdK6GVlKg.jpg",
+        "title": "Respiro",
+        "type": "movie"
+      }
+    ],
+    "revenue": 697645,
+    "reviews": [],
+    "writers": [
+      "Margherita Spampinato"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -87,7 +185,12 @@
     }
   ],
   "id": 1510325,
-  "keywords": [],
+  "keywords": [
+    "coming of age",
+    "aunt nephew relationship",
+    "sicily",
+    "italian coming of age"
+  ],
   "languages": [
     {
       "code": "it",
@@ -96,9 +199,10 @@
   ],
   "originalTitle": "Gioia mia",
   "overview": "A reluctant summer together transforms into an enchanting adventure when a young boy discovers his aunt's mysterious Sicilian house holds secrets and, perhaps, ancient spirits lurking within its walls.",
-  "popularity": 1.3817,
+  "popularity": 1.0609,
   "posterPath": "/7N4QlTDnw0NfF9B6kKfG1O9zU35.jpg",
-  "rating": 6.6,
+  "primaryTrailer": null,
+  "rating": 6.5,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -123,7 +227,7 @@
   },
   "releaseDates": {},
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -131,6 +235,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 87,
+  "voteCount": 93,
   "watchProviders": {}
 }

@@ -60,6 +60,30 @@
       "id": 6463234,
       "name": "Yousef El-Athamna",
       "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 1479156,
+      "name": "Ferdinand Falsen Hiis",
+      "profilePath": "/wGsdWeQjAcIFsBYLCHa5zp5hPZG.jpg"
+    },
+    {
+      "character": "",
+      "id": 625117,
+      "name": "Marika Enstad",
+      "profilePath": "/gESU6sQwVSdWuvqFXgsiyT4IGUG.jpg"
+    },
+    {
+      "character": "Football fan",
+      "id": 4878228,
+      "name": "Naya PKouzi",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 1933698,
+      "name": "Yousef Hadaoui",
+      "profilePath": "/pznis9W5r5RhPlofy6fyynT5vvC.jpg"
     }
   ],
   "companies": [
@@ -79,7 +103,98 @@
   "externalIds": {
     "imdbId": "tt36726913"
   },
-  "fetchedAt": 1794596645770,
+  "extra": {
+    "backdrops": [
+      "/54ThsXZcJoeqoX04VcEwyvvNH1w.jpg",
+      "/yBE1H9W47C7P8FZE7ajJF4qwalW.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Ingvild Søderlind"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 185567,
+        "posterPath": "/h5OZD7pVkIKR5jf4lGFzQQrLmLc.jpg",
+        "title": "Zulu",
+        "type": "movie"
+      },
+      {
+        "id": 10412,
+        "posterPath": "/urE3Jzl3zuz2XUmAq2rXubYn3SD.jpg",
+        "title": "Romper Stomper",
+        "type": "movie"
+      },
+      {
+        "id": 1632,
+        "posterPath": "/hTv8Bkq3W1vwKi1IWCLWQW9PNU4.jpg",
+        "title": "Mississippi Burning",
+        "type": "movie"
+      },
+      {
+        "id": 400090,
+        "posterPath": "/wEzqFiatOJSbGBu6pb8z5sQuZt1.jpg",
+        "title": "The Nightingale",
+        "type": "movie"
+      },
+      {
+        "id": 23196,
+        "posterPath": "/huOFp6gtLYVGZw585fWLabQrzrL.jpg",
+        "title": "South Central",
+        "type": "movie"
+      },
+      {
+        "id": 311,
+        "posterPath": "/i0enkzsL5dPeneWnjl1fCWm6L7k.jpg",
+        "title": "Once Upon a Time in America",
+        "type": "movie"
+      },
+      {
+        "id": 519056,
+        "posterPath": "/bItFQ4QahfILGj9mA5uyJvAimeD.jpg",
+        "title": "The Glorias",
+        "type": "movie"
+      },
+      {
+        "id": 73,
+        "posterPath": "/x2drgoXYZ8484lqyDj7L1CEVR4T.jpg",
+        "title": "American History X",
+        "type": "movie"
+      },
+      {
+        "id": 483906,
+        "posterPath": "/qOBEpKVLl8Q9CZScbOcRRVISezV.jpg",
+        "title": "Polar",
+        "type": "movie"
+      },
+      {
+        "id": 799546,
+        "posterPath": "/e0vrbTmTf2ZcW5CIS9qJ8FDbsU9.jpg",
+        "title": "Luckiest Girl Alive",
+        "type": "movie"
+      },
+      {
+        "id": 660353,
+        "posterPath": "/wv9VeqVU4FXnG02mHXT2Vz43bQ7.jpg",
+        "title": "Ted K",
+        "type": "movie"
+      },
+      {
+        "id": 16374,
+        "posterPath": "/jDr1iXVPKSdzPMb1QeGwacEL9Vq.jpg",
+        "title": "Sometimes in April",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Ingvild Søderlind",
+      "Helena Johanne Nielsen"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -88,7 +203,14 @@
     }
   ],
   "id": 1653383,
-  "keywords": [],
+  "keywords": [
+    "based on true story",
+    "murder",
+    "racism",
+    "nazism",
+    "neo-nazi",
+    "benjamin hermansen"
+  ],
   "languages": [
     {
       "code": "no",
@@ -97,9 +219,10 @@
   ],
   "originalTitle": "Drapet på Benjamin Hermansen",
   "overview": "On a cold night in Holmlia, 15-year-old Benjamin is murdered by 19-year-old Joe Erling Jahr in a racially motivated assault. A year later, Benjamin's mother, Marit, faces her son’s killer in court.",
-  "popularity": 0.9796,
+  "popularity": 1.2547,
   "posterPath": "/qPM7sFW4sEO1gTRxDGnWiyhxD5a.jpg",
-  "rating": 6.5,
+  "primaryTrailer": null,
+  "rating": 6.4,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -124,7 +247,7 @@
   },
   "releaseDates": {},
   "runtime": 96,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -132,6 +255,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 6,
+  "voteCount": 7,
   "watchProviders": {}
 }

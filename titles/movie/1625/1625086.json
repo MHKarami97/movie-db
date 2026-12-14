@@ -60,6 +60,18 @@
       "id": 6554572,
       "name": "Andrea Leinfelder",
       "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 6554576,
+      "name": "Pam Melroy",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 3186465,
+      "name": "Jared Isaacman",
+      "profilePath": "/nxA6X7J18UlYUUmNIEEYY6fNynQ.jpg"
     }
   ],
   "companies": [
@@ -94,7 +106,102 @@
   "externalIds": {
     "imdbId": "tt41777632"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/mfHHPJsjbX5y9AGqNJxHbD0Sc1R.jpg",
+      "/k5q9YHt9ZbohPw28dn1o5HvHORF.jpg",
+      "/sq3bv0rrYR1yLNwNOVIZEpA7bt0.jpg",
+      "/bhEyOtLTdbsZpXFRaTGvSCOsveJ.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Tim Lambert"
+    ],
+    "homepage": "https://www.bbc.co.uk/programmes/m002vf34",
+    "networks": [],
+    "posters": [
+      "/pwk8L6mAirSAhjYz4ATC1FjKSTB.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 613341,
+        "posterPath": "/pKEmDdeFVX3oKWDM9T1s78W7HYZ.jpg",
+        "title": "Apollo: Missions to the Moon",
+        "type": "movie"
+      },
+      {
+        "id": 14284,
+        "posterPath": "/xvthKnu7EjK0QvEBPY9ZnO3SiHe.jpg",
+        "title": "In the Shadow of the Moon",
+        "type": "movie"
+      },
+      {
+        "id": 549559,
+        "posterPath": "/woLMRroHyoTGoXyxdEeBJEYBFtu.jpg",
+        "title": "Apollo 11",
+        "type": "movie"
+      },
+      {
+        "id": 20423,
+        "posterPath": "/7k8ylisWiEGxdRSlAf6v4PWiAjH.jpg",
+        "title": "For All Mankind",
+        "type": "movie"
+      },
+      {
+        "id": 301959,
+        "posterPath": "/i4PpBcuLvdcJwIf3hkcV9QDR1iH.jpg",
+        "title": "Interstellar: Nolan's Odyssey",
+        "type": "movie"
+      },
+      {
+        "id": 433878,
+        "posterPath": "/czL0pSnPEEJJsjrJzg8q86ALvnE.jpg",
+        "title": "The Mars Generation",
+        "type": "movie"
+      },
+      {
+        "id": 562685,
+        "posterPath": "/iq4OdVVq2ZDeHkXEtFfg9TjSPnJ.jpg",
+        "title": "MARS: Inside SpaceX",
+        "type": "movie"
+      },
+      {
+        "id": 972545,
+        "posterPath": "/7DTWN79hsN5AZEhW8w4SOquSI4D.jpg",
+        "title": "Good Night Oppy",
+        "type": "movie"
+      },
+      {
+        "id": 1128719,
+        "posterPath": "/1ZxroOwIaD6JGCYraNEJKddOUWp.jpg",
+        "title": "Unknown: Cosmic Time Machine",
+        "type": "movie"
+      },
+      {
+        "id": 18221,
+        "posterPath": "/3WTMYkXYd1p9ObrrZmxBc179mUr.jpg",
+        "title": "Space Station 3D",
+        "type": "movie"
+      },
+      {
+        "id": 574082,
+        "posterPath": "/x9VHW8gHJGLXuEtOLrocH89dzeo.jpg",
+        "title": "Fireball: Visitors from Darker Worlds",
+        "type": "movie"
+      },
+      {
+        "id": 950445,
+        "posterPath": "/yUN0g7gJwr2JhqNZBYJS2obkxU2.jpg",
+        "title": "Return to Space",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Victoria Weaver"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -107,18 +214,83 @@
     }
   ],
   "id": 1625086,
-  "keywords": [],
+  "keywords": [
+    "spacecraft",
+    "moon",
+    "nasa",
+    "simulation",
+    "space mission",
+    "training",
+    "high technology",
+    "exploration",
+    "rocket",
+    "moon landing",
+    "space",
+    "moon base",
+    "educational",
+    "moon colony",
+    "high tech",
+    "scientific expedition",
+    "moon walk",
+    "deep space",
+    "calm",
+    "space flights",
+    "reflective",
+    "lunar mission",
+    "space program",
+    "scientific research",
+    "to the moon",
+    "rocket science",
+    "spaceflight",
+    "live on the moon",
+    "inspirational",
+    "astronaut training",
+    "space vessel",
+    "optimistic",
+    "man in the moon",
+    "dark side of the moon",
+    "astronauts",
+    "the dark side of the moon",
+    "historic",
+    "mars mission",
+    "moonwalk"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Victor Glover",
+      "Jeremy Hansen",
+      "Reid Wiseman"
+    ],
+    "country": "United Kingdom",
+    "director": "Tim Lambert, Tom Ranson",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Documentary"
+    ],
+    "imdbId": "tt41777632",
+    "imdbRating": 7.7,
+    "imdbVotes": 28,
+    "language": "English",
+    "plot": "A giant leap for mankind... In April 2026, the second phase of NASA's Artemis mission sent four astronauts on a journey around the Moon. From the preparations for the flight to the crew's return to Earth, this is an exclusive behi...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDQ1OTdjMmEtYzdiZi00NjdhLWIwMTktYTdjY2MzYWQzNGY2XkEyXkFqcGc@._V1_QL75_UY562_CR310,0,380,562_.jpg",
+    "released": "15 Apr 2026",
+    "runtimeMinutes": 59,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Artemis: To the Moon and Back",
   "overview": "The inside story of the Artemis II mission - filmed over three and a half years at NASA. How did four astronauts travel to the moon, going deeper into space than ever before?",
-  "popularity": 1.1596,
+  "popularity": 1.4867,
   "posterPath": "/pwk8L6mAirSAhjYz4ATC1FjKSTB.jpg",
-  "rating": 7.5,
+  "primaryTrailer": null,
+  "rating": 7.4,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -150,7 +322,7 @@
     }
   },
   "runtime": 59,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -158,7 +330,7 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 6,
+  "voteCount": 7,
   "watchProviders": {
     "GB": {
       "ads": [],

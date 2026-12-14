@@ -60,6 +60,48 @@
       "id": 6311188,
       "name": "Jeff Stockenberger",
       "profilePath": null
+    },
+    {
+      "character": "Flashback Bidder",
+      "id": 6311189,
+      "name": "Gray Sweigart",
+      "profilePath": null
+    },
+    {
+      "character": "Flashback Bidder's Father",
+      "id": 6311190,
+      "name": "Keith Palmer",
+      "profilePath": null
+    },
+    {
+      "character": "Flashback Bidder's Mother",
+      "id": 6311192,
+      "name": "Meredith Simpson",
+      "profilePath": null
+    },
+    {
+      "character": "Poker Player #1",
+      "id": 6311193,
+      "name": "Andrew Urban",
+      "profilePath": null
+    },
+    {
+      "character": "Poker Player #2",
+      "id": 3840851,
+      "name": "Malakai Tyne Bisel",
+      "profilePath": null
+    },
+    {
+      "character": "Poker Player #3",
+      "id": 6311194,
+      "name": "Bladen Albright",
+      "profilePath": null
+    },
+    {
+      "character": "Poker Dealer",
+      "id": 6311196,
+      "name": "Kyle Sarjent",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -72,14 +114,106 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
   "externalIds": {
     "instagramId": "@boilingcactus"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "budget": 15000,
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Theonysios 'Niso\" Kapsalis"
+    ],
+    "homepage": "http://boilingcactusproductions.com",
+    "networks": [],
+    "posters": [
+      "/4JerQRROzwy1fN3tavswchNiNqC.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 4959,
+        "posterPath": "/fneofXacvudxNUKyM61UtoilHRI.jpg",
+        "title": "The International",
+        "type": "movie"
+      },
+      {
+        "id": 27004,
+        "posterPath": "/e5B7nG6xREL6lNnS34ZoAvXbB9l.jpg",
+        "title": "Ca$h",
+        "type": "movie"
+      },
+      {
+        "id": 122930,
+        "posterPath": "/eOo4VUHU1qwrAS7xf8PqaMSHj0x.jpg",
+        "title": "Breathless",
+        "type": "movie"
+      },
+      {
+        "id": 1130818,
+        "posterPath": "/itUAkQmihFmRxMYTa3AkvIzMCV4.jpg",
+        "title": "Sheroes",
+        "type": "movie"
+      },
+      {
+        "id": 14576,
+        "posterPath": "/2uK217wp1SSFgbIcwDaPrzlLd7X.jpg",
+        "title": "Shade",
+        "type": "movie"
+      },
+      {
+        "id": 1227816,
+        "posterPath": "/vfEG79SQIg3p6B8rBLVeIo2BBhb.jpg",
+        "title": "Red Right Hand",
+        "type": "movie"
+      },
+      {
+        "id": 1146344,
+        "posterPath": "/u9ebASTgYomEuSeAIL1siPpJxiy.jpg",
+        "title": "Misdirection",
+        "type": "movie"
+      },
+      {
+        "id": 628847,
+        "posterPath": "/6tpAPeuuqbVnYWWPoOLEDLSBU7a.jpg",
+        "title": "Trap House",
+        "type": "movie"
+      },
+      {
+        "id": 1530875,
+        "posterPath": "/4GJTUSjbCGynQo4PpTTNzzxYfBM.jpg",
+        "title": "All the Devils Are Here",
+        "type": "movie"
+      },
+      {
+        "id": 808023,
+        "posterPath": "/vXHzO26mJaOt4VO7ZFiM6No5ScT.jpg",
+        "title": "The Virtuoso",
+        "type": "movie"
+      },
+      {
+        "id": 227300,
+        "posterPath": "/pLmIFQu2fFB6YkYuYzBotKMFGqZ.jpg",
+        "title": "Stretch",
+        "type": "movie"
+      },
+      {
+        "id": 1024627,
+        "posterPath": "/uj6BjK7OXSCDhg0AjC2duL34vwQ.jpg",
+        "title": "The System",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Theonysios 'Niso\" Kapsalis"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -105,8 +239,9 @@
   ],
   "originalTitle": "Trade-Off",
   "overview": "Two friends have an investment opportunity in which they go to great measures to reach their initial investment money.",
-  "popularity": 0.2034,
+  "popularity": 0.2844,
   "posterPath": "/4JerQRROzwy1fN3tavswchNiNqC.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -136,7 +271,7 @@
     }
   },
   "runtime": 76,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "A Comedy of Errors",
   "theatricalDate": "2027-06-13",

@@ -60,6 +60,18 @@
       "id": 1448874,
       "name": "Josh Ruben",
       "profilePath": "/uaGdQizPuWvG2rNZxfm8Z6A9BoS.jpg"
+    },
+    {
+      "character": "",
+      "id": 58692,
+      "name": "Melinda McGraw",
+      "profilePath": "/negqs0C6FVhBTTjuZDteecw2WYg.jpg"
+    },
+    {
+      "character": "Jedy",
+      "id": 6364609,
+      "name": "Robert Rebetsky",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -95,7 +107,98 @@
     "instagramId": "uglycrymovie",
     "wikidataId": "Q138029708"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/iKGn9xB7S6sSp3bmsEe824g8iPE.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Emily Robinson"
+    ],
+    "networks": [],
+    "posters": [
+      "/byW94YVuob0xT96XIXRT1zfddZZ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 899294,
+        "posterPath": "/5NpXoAi3nEQkEgLO09nmotPfyNa.jpg",
+        "title": "Frank and Penelope",
+        "type": "movie"
+      },
+      {
+        "id": 739901,
+        "posterPath": "/tDmWqD80zzxQZhgSzDEOW2llS0L.jpg",
+        "title": "The Possessed",
+        "type": "movie"
+      },
+      {
+        "id": 575776,
+        "posterPath": "/ArNYeeDFLVye7JpqLElYdbE6fOa.jpg",
+        "title": "Saint Maud",
+        "type": "movie"
+      },
+      {
+        "id": 576004,
+        "posterPath": "/cnmR5lXN8xLDvvtqMviuRaKavnU.jpg",
+        "title": "Porno",
+        "type": "movie"
+      },
+      {
+        "id": 56092,
+        "posterPath": "/7U2pwwzvCb0XPIjDcM5Gn9dfrCu.jpg",
+        "title": "Twisted Nerve",
+        "type": "movie"
+      },
+      {
+        "id": 1339713,
+        "posterPath": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+        "title": "Obsession",
+        "type": "movie"
+      },
+      {
+        "id": 929230,
+        "posterPath": "/eS9qM562NoUoqYlcUrOUzzDfQOx.jpg",
+        "title": "Onyx the Fortuitous and the Talisman of Souls",
+        "type": "movie"
+      },
+      {
+        "id": 28339,
+        "posterPath": "/sQPdz28o3LmEaknwwnKB8zqqIYF.jpg",
+        "title": "Hard to Die",
+        "type": "movie"
+      },
+      {
+        "id": 514847,
+        "posterPath": "/wxPhn4ef1EAo5njxwBkAEVrlJJG.jpg",
+        "title": "The Hunt",
+        "type": "movie"
+      },
+      {
+        "id": 913290,
+        "posterPath": "/idT5mnqPcJgSkvpDX7pJffBzdVH.jpg",
+        "title": "Barbarian",
+        "type": "movie"
+      },
+      {
+        "id": 1330421,
+        "posterPath": "/sGo5ti82LlydAZrvcsaj31iPuEI.jpg",
+        "title": "Bone Lake",
+        "type": "movie"
+      },
+      {
+        "id": 574284,
+        "posterPath": "/36zt0v54vRmgn1Zgvlfw0azQK9h.jpg",
+        "title": "Harpoon",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Emily Robinson"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -112,16 +215,43 @@
     }
   ],
   "id": 1500774,
-  "keywords": [],
+  "keywords": [
+    "obsession",
+    "audition",
+    "cry",
+    "perfectionism",
+    "performance"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Emily Robinson",
+      "Ryan Simpkins",
+      "Aaron Dominguez"
+    ],
+    "country": "United States",
+    "director": "Emily Robinson",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Horror"
+    ],
+    "imdbId": "tt37370006",
+    "language": "English",
+    "plot": "An actor's \"ugly cry\" costs them their dream role, sending them spiraling down a dark, dangerous path toward perfection.",
+    "released": "12 Mar 2026",
+    "runtimeMinutes": 94,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Ugly Cry",
   "overview": "When Delaney's boyfriend leaves town to shoot a splashy zombie movie, she becomes obsessed with a character she’s auditioning for after she learns the producers think she has an \"ugly cry.\" But when she tries to make her cry prettier, her performance suffers. Can she contort herself, and her face, to have the perfect cry? Her attempts to change herself cause Young Delaney to haunt her, catapulting present day Delaney deeper down the rabbit hole. She isolates herself and grows increasingly delusional, and interested in physical fixes to her acting problem. How can she make the world see her as she sees herself? How can she become and become and become? She will become famous. Or die trying.",
-  "popularity": 0.8457,
+  "popularity": 1.2067,
   "posterPath": "/byW94YVuob0xT96XIXRT1zfddZZ.jpg",
   "primaryTrailer": {
     "key": "8Vvjkorv8SY",
@@ -162,7 +292,7 @@
     }
   },
   "runtime": 94,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2027-01-08",

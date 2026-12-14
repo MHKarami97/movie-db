@@ -60,6 +60,30 @@
       "id": 560305,
       "name": "Suzanne Dewey",
       "profilePath": "/9VufMW1sdt0rGt61sd3Um3HiOSE.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 560308,
+      "name": "Paul Kligerman",
+      "profilePath": "/obXxTzXAVWCsUpHtiqtHtRgALDY.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 2190889,
+      "name": "Peter Davies",
+      "profilePath": "/8UGPQhS6xPtghjkbgtoQwO5JQrW.jpg"
+    },
+    {
+      "character": "Self (voice)",
+      "id": 68540,
+      "name": "Charles Furneaux",
+      "profilePath": "/iCjuoPMFsOUmA5v5FhaQLFfxI5Q.jpg"
+    },
+    {
+      "character": "Narrator / Interviewer (voice) (archive footage)",
+      "id": 10781,
+      "name": "Michael Apted",
+      "profilePath": "/8ZLhPKz9CDZdbvFCIBAJMfd9IxE.jpg"
     }
   ],
   "companies": [
@@ -84,7 +108,102 @@
   "externalIds": {
     "imdbId": "tt41858262"
   },
-  "fetchedAt": 1795811653654,
+  "extra": {
+    "backdrops": [
+      "/mndUwa51l1Nt95D7sLqXURyyiAr.jpg",
+      "/sB42fARnhGvgkz7SLXNx7tFQodS.jpg",
+      "/trJpXxsybBg4f6vfhHBffhEBJRf.jpg",
+      "/An0Ny0PV0jtw7DKVqKaIk7daaTJ.jpg",
+      "/6S5t2i9Js9r2vAqJ8VIBU2Lh1lF.jpg"
+    ],
+    "collection": "The Up Collection",
+    "creators": [],
+    "directors": [
+      "Asif Kapadia"
+    ],
+    "networks": [],
+    "posters": [
+      "/fssXQF0BvwvAa8VXKVqRwPTmdVw.jpg",
+      "/adDM9le6VSPQ2XN3OQVVZjK4dQg.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 116167,
+        "posterPath": "/gG9tFcx7SRN9KuKIFM0PVPycRum.jpg",
+        "title": "56 Up",
+        "type": "movie"
+      },
+      {
+        "id": 21925,
+        "posterPath": "/ljUamOgAyFoUcOAmVQdoYYwmqGh.jpg",
+        "title": "Naqoyqatsi",
+        "type": "movie"
+      },
+      {
+        "id": 173210,
+        "posterPath": "/xxc7xbBOFqZEE57q375UZu0JsqZ.jpg",
+        "title": "Downloaded",
+        "type": "movie"
+      },
+      {
+        "id": 627133,
+        "posterPath": "/drY7NV8NzgRdnFkCb8ettgrlc1d.jpg",
+        "title": "The Crystal Calls - Making The Dark Crystal: Age of Resistance",
+        "type": "movie"
+      },
+      {
+        "id": 603106,
+        "posterPath": "/dfxi1TZ5OwYMoz4OWjuQlcxI3VQ.jpg",
+        "title": "Capital in the Twenty-First Century",
+        "type": "movie"
+      },
+      {
+        "id": 1447853,
+        "posterPath": "/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
+        "title": "Oasis: Don't Look Back in Anger",
+        "type": "movie"
+      },
+      {
+        "id": 450945,
+        "posterPath": "/96ScsrVx2tAlWuiZYgqwcuGYdYK.jpg",
+        "title": "I Am Heath Ledger",
+        "type": "movie"
+      },
+      {
+        "id": 513648,
+        "posterPath": "/97Sa893QJNfT5WGkewPzBv3usfK.jpg",
+        "title": "Nothing Like a Dame",
+        "type": "movie"
+      },
+      {
+        "id": 14201,
+        "posterPath": "/rdzIiZmJ4lCSO48cNt3rViWk3CH.jpg",
+        "title": "The U.S. vs. John Lennon",
+        "type": "movie"
+      },
+      {
+        "id": 28900,
+        "posterPath": "/vmayq2Waak7cqmDLNYnB1lzxEiu.jpg",
+        "title": "Halloween: 25 Years of Terror",
+        "type": "movie"
+      },
+      {
+        "id": 178850,
+        "posterPath": "/ycCe2U86MvPikPi1grnOrTxefFL.jpg",
+        "title": "Beyoncé: Life Is But a Dream",
+        "type": "movie"
+      },
+      {
+        "id": 229296,
+        "posterPath": "/WxwzHNSumoYLP15QppvomGJJYr.jpg",
+        "title": "Justin Bieber's Believe",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -102,9 +221,10 @@
   ],
   "originalTitle": "70 Up",
   "overview": "Across seven decades, British viewers watched 14 children grow into adults in films broadcast every seven years. In the series' final installment – with all surviving participants now in their seventies – what do their lives tell us about Britain?",
-  "popularity": 1.015,
+  "popularity": 1.1322,
   "posterPath": "/fssXQF0BvwvAa8VXKVqRwPTmdVw.jpg",
-  "rating": 8,
+  "primaryTrailer": null,
+  "rating": 0,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -130,10 +250,13 @@
   "releaseDates": {
     "GB": {
       "tv": "2026-09-15"
+    },
+    "US": {
+      "premiere": "2027-01-24"
     }
   },
   "runtime": 148,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "\"Give me a child until he is seven and I will give you the man.\"",
   "theatricalDate": null,
@@ -141,6 +264,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 5,
+  "voteCount": 0,
   "watchProviders": {}
 }

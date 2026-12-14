@@ -60,7 +60,102 @@
   "externalIds": {
     "imdbId": "tt30332656"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/hmoNULa9OEIM5pCzXr1XnuTVgUT.jpg",
+      "/pqIkBWl7K6CI2XMq9dkHPb74NdW.jpg",
+      "/uKcNHUS5QgcrFJMCADEDTXYFcdS.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Emiliano Castro Vizcarra"
+    ],
+    "networks": [],
+    "posters": [
+      "/6pwqbrrI1vHnID3wqfLIBLTM2Dd.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 692989,
+        "posterPath": "/lv8OxXYRQRfA08YJt6eatbPnzcT.jpg",
+        "title": "Lorelei",
+        "type": "movie"
+      },
+      {
+        "id": 389218,
+        "posterPath": "/zc1PFbsxGSknbb0AqKTA8ArXG5e.jpg",
+        "title": "Our Time",
+        "type": "movie"
+      },
+      {
+        "id": 846956,
+        "posterPath": "/gMtIlf5hq9RwiUtq8dFdrX8aRGK.jpg",
+        "title": "Rogue Agent",
+        "type": "movie"
+      },
+      {
+        "id": 1034387,
+        "posterPath": "/xXDegCxZZLP66xghr8N5VMnhCga.jpg",
+        "title": "Chinas",
+        "type": "movie"
+      },
+      {
+        "id": 698432,
+        "posterPath": "/c7CTxNNPeg6MH9VA9BBvMKdPmSh.jpg",
+        "title": "Nobody Knows I'm Here",
+        "type": "movie"
+      },
+      {
+        "id": 1145725,
+        "posterPath": "/pYrmTaOnMgvS59OKSxkCSrhISoL.jpg",
+        "title": "Tyler Perry's Duplicity",
+        "type": "movie"
+      },
+      {
+        "id": 499152,
+        "posterPath": "/tS94bbXmDKIDIoLgBrGJn3Jbwgv.jpg",
+        "title": "The Heiresses",
+        "type": "movie"
+      },
+      {
+        "id": 184341,
+        "posterPath": "/rpAYkkc7ltnxnMXOZLPuI9A6cuB.jpg",
+        "title": "Hands of Stone",
+        "type": "movie"
+      },
+      {
+        "id": 769466,
+        "posterPath": "/n0uxUkswkmNCWn1w0x5920U1DWb.jpg",
+        "title": "One Year, One Night",
+        "type": "movie"
+      },
+      {
+        "id": 547590,
+        "posterPath": "/6LSJL2KHUAxSjDTWA5V5Cr7sNNd.jpg",
+        "title": "El Chicano",
+        "type": "movie"
+      },
+      {
+        "id": 103689,
+        "posterPath": "/isyc1Hk0L3neLoeWhP7Zktj7ftD.jpg",
+        "title": "Post Tenebras Lux",
+        "type": "movie"
+      },
+      {
+        "id": 1019404,
+        "posterPath": "/qgsjF2QmnCUi3GGsoAUyoOrvOgn.jpg",
+        "title": "The Wasp",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Emiliano Castro Vizcarra",
+      "Melina Figueroa",
+      "Mario Orozco"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -76,9 +171,34 @@
       "name": "Spanish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Aislinn Derbez",
+      "Mauricio Ochmann",
+      "Melina Figueroa"
+    ],
+    "country": "Spain",
+    "director": "Emiliano Castro Vizcarra",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt30332656",
+    "language": "Spanish",
+    "plot": "Manuel's life is upended when Esmeralda, his lost love from 15 years ago, calls unexpectedly. Despite being set to marry another, he rediscovers Esmeralda, and they realize their love transcends time.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODk2YzhhNjAtZWQzNC00MzVmLTk2NzQtMDZiMzBlZDhkNTE1XkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+    "released": "23 Jul 2026",
+    "writers": [
+      "Emiliano Castro Vizcarra",
+      "Melina Figueroa",
+      "Mario Orozco"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Hasta el Fin del Mundo",
   "overview": "Manuel's life is upended when Esmeralda, his lost love from 15 years ago, calls unexpectedly. Despite being set to marry another, he rediscovers Esmeralda, and they realize their love transcends time.",
-  "popularity": 1.4221,
+  "popularity": 1.2214,
   "posterPath": "/6pwqbrrI1vHnID3wqfLIBLTM2Dd.jpg",
   "primaryTrailer": {
     "key": "jP2g8G16mJA",
@@ -114,7 +234,7 @@
   },
   "releaseDates": {},
   "runtime": 98,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

@@ -71,7 +71,104 @@
   "externalIds": {
     "imdbId": "tt39368135"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/htIOADAqkK5kvbCkGmOj645cSGy.jpg",
+      "/77tKrPcrKUVxqbuv8mLoe3sN58U.jpg",
+      "/BJHO2PSujLEOTEboFyp9NwETfK.jpg",
+      "/3Oa0xqF63hk5phzPqfarZm1NAT8.jpg",
+      "/tBhtQJJflZAe28Uj9ciymyAMlZd.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Heather Hawthorn-Doyle"
+    ],
+    "homepage": "https://www.mylifetime.com/movies/i-am-mary-jo-buttafuoco",
+    "networks": [],
+    "posters": [
+      "/zpglQPQSHfruhKyxuFd2p8ZxF7O.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 46041,
+        "posterPath": "/hWC6UXgbQZ7HNWbsD95F8gIoll5.jpg",
+        "title": "The Quiller Memorandum",
+        "type": "movie"
+      },
+      {
+        "id": 37635,
+        "posterPath": "/3aPVHx9eiQFcj3qNW1fvy4CuwRh.jpg",
+        "title": "Witness to Murder",
+        "type": "movie"
+      },
+      {
+        "id": 20482,
+        "posterPath": "/rex4oaiSCD8UQg9204R6hQcFrX9.jpg",
+        "title": "The Naked City",
+        "type": "movie"
+      },
+      {
+        "id": 1001783,
+        "posterPath": "/fEYfXyWhFJScE0I5rHsS2JxIiPP.jpg",
+        "title": "LaRoy, Texas",
+        "type": "movie"
+      },
+      {
+        "id": 910765,
+        "posterPath": "/76U8bHFPFXgfsdqLNOuNOzTk5tA.jpg",
+        "title": "Aurora Teagarden Mysteries: Haunted By Murder",
+        "type": "movie"
+      },
+      {
+        "id": 295237,
+        "posterPath": "/2FiIO8LD1Nla75SBcO7psMdskOs.jpg",
+        "title": "The Assault",
+        "type": "movie"
+      },
+      {
+        "id": 17131,
+        "posterPath": "/wMUEEEdqKWIN9BxcSFx3dlFb7i1.jpg",
+        "title": "The Glass Key",
+        "type": "movie"
+      },
+      {
+        "id": 457470,
+        "posterPath": "/zkPwgc3w4Bf65TNKN0GvtGZjQNL.jpg",
+        "title": "Site Unseen: An Emma Fielding Mystery",
+        "type": "movie"
+      },
+      {
+        "id": 37342,
+        "posterPath": "/ttiI7okdfXITHGLS2E9aijKGhOy.jpg",
+        "title": "Maniac",
+        "type": "movie"
+      },
+      {
+        "id": 36342,
+        "posterPath": "/xA3lvN5YLQ6VHT7OGzMXgcumDQJ.jpg",
+        "title": "Each Dawn I Die",
+        "type": "movie"
+      },
+      {
+        "id": 60938,
+        "posterPath": "/3P6XLCD3tGtWTtktfdlGL3fnJ4t.jpg",
+        "title": "Time Without Pity",
+        "type": "movie"
+      },
+      {
+        "id": 436398,
+        "posterPath": "/p6TUrrWS9R2pNGRw7NMw2cyLqkv.jpg",
+        "title": "Dead Over Heels: An Aurora Teagarden Mystery",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Greg McBride"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -97,9 +194,18 @@
   ],
   "originalTitle": "I Am Mary Jo Buttafuoco",
   "overview": "For the first time ever, Mary Jo Buttafuoco tells her story in her own words. In May 1992, outside her Long Island home, Mary Jo was shot in the head by 17-year-old Amy Fisher — the mistress of her husband, Joey Buttafuoco.",
-  "popularity": 0.6915,
+  "popularity": 0.5975,
   "posterPath": "/zpglQPQSHfruhKyxuFd2p8ZxF7O.jpg",
-  "rating": 6,
+  "primaryTrailer": {
+    "key": "zx5LbuSIS4k",
+    "language": "en",
+    "name": "Trailer",
+    "official": false,
+    "publishedAt": "2026-02-10",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 6.9,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -128,7 +234,7 @@
     }
   },
   "runtime": 88,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -138,8 +244,11 @@
   "videos": [
     {
       "key": "zx5LbuSIS4k",
+      "language": "en",
       "name": "Trailer",
       "official": false,
+      "publishedAt": "2026-02-10",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

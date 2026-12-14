@@ -50,7 +50,100 @@
   "externalIds": {
     "imdbId": "tt27377257"
   },
-  "fetchedAt": 1796586345136,
+  "extra": {
+    "backdrops": [
+      "/ugZpkfr9w1akB53f0gW9plIkiGO.jpg",
+      "/lAlEvKOXVDGyRVNX9ZFwCeswGYg.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Michael Peter Bolus"
+    ],
+    "networks": [],
+    "posters": [
+      "/8Bi5McvxG6tuaoYwMbrc5MBkoA3.jpg",
+      "/iArOzRv0qNIH6LpFy4pJBkQNMMk.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 347548,
+        "posterPath": "/lz6G41YdOK1CO2qOkoBe6cudofb.jpg",
+        "title": "Containment",
+        "type": "movie"
+      },
+      {
+        "id": 13059,
+        "posterPath": "/qRs8osQJZLItwQER2bzuuK9A0sp.jpg",
+        "title": "The Signal",
+        "type": "movie"
+      },
+      {
+        "id": 324670,
+        "posterPath": "/5yprxs7ZyBr58RsTQJrKCVmqk8X.jpg",
+        "title": "Spectral",
+        "type": "movie"
+      },
+      {
+        "id": 1530875,
+        "posterPath": "/4GJTUSjbCGynQo4PpTTNzzxYfBM.jpg",
+        "title": "All the Devils Are Here",
+        "type": "movie"
+      },
+      {
+        "id": 1023915,
+        "posterPath": "/l67ir3kU53FYd6Vjwhqrkih1H1P.jpg",
+        "title": "2073",
+        "type": "movie"
+      },
+      {
+        "id": 1141182,
+        "posterPath": "/dQdIj2OYELhLzECWONY932wGRxA.jpg",
+        "title": "Die Alone",
+        "type": "movie"
+      },
+      {
+        "id": 491037,
+        "posterPath": "/1B38NHh9C4jHFaKMVAAHssEmvpc.jpg",
+        "title": "The Mandela Effect",
+        "type": "movie"
+      },
+      {
+        "id": 916605,
+        "posterPath": "/bSqpOGzaKBdGkBLmcm1JJIVryYy.jpg",
+        "title": "The Infernal Machine",
+        "type": "movie"
+      },
+      {
+        "id": 614205,
+        "posterPath": "/quplqArDwiRV9sn3kl8gH8u29nA.jpg",
+        "title": "Dark Light",
+        "type": "movie"
+      },
+      {
+        "id": 30694,
+        "posterPath": "/nhQwgcIDD5XcKWLMLyrgqY4bFZd.jpg",
+        "title": "The Resurrected",
+        "type": "movie"
+      },
+      {
+        "id": 446827,
+        "posterPath": "/sMqyMjzqMi8Nd57iITmzi1fE5rP.jpg",
+        "title": "Prodigy",
+        "type": "movie"
+      },
+      {
+        "id": 589594,
+        "posterPath": "/3zeEoWFqz5piolP0TQSIIsm6x8U.jpg",
+        "title": "Abduction",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Greg McCown"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -76,8 +169,17 @@
   ],
   "originalTitle": "A Sense of Dread",
   "overview": "At a remote scientific outpost, four men uncover dark secrets about its past as a mysterious threat emerges, endangering them and possibly the world.",
-  "popularity": 0.8132,
+  "popularity": 0.5315,
   "posterPath": "/8Bi5McvxG6tuaoYwMbrc5MBkoA3.jpg",
+  "primaryTrailer": {
+    "key": "sf3mcfsoOFY",
+    "language": "en",
+    "name": "\"A Sense of Dread\" Official Trailer (2026)",
+    "official": false,
+    "publishedAt": "2026-04-13",
+    "size": 2160,
+    "type": "Trailer"
+  },
   "rating": 5.2,
   "regionGaps": {
     "AE": {
@@ -107,7 +209,7 @@
     }
   },
   "runtime": 103,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "FOUR MEN..ONE MISSION..NO EXIT",
   "theatricalDate": "2026-06-11",
@@ -117,8 +219,11 @@
   "videos": [
     {
       "key": "sf3mcfsoOFY",
+      "language": "en",
       "name": "\"A Sense of Dread\" Official Trailer (2026)",
       "official": false,
+      "publishedAt": "2026-04-13",
+      "size": 2160,
       "type": "Trailer"
     }
   ],

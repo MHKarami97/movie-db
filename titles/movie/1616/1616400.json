@@ -23,7 +23,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-04-14",
@@ -31,7 +31,103 @@
     "imdbId": "tt39368489",
     "wikidataId": "Q139665876"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/hiGUNHtDw9pu0sPZiJ5BCxlh0Io.jpg",
+      "/nBO0TV1N3BbY25BWLRUqLrefxe8.jpg",
+      "/izFaDnp3txYo1hLdxr3IqEKQSq7.jpg",
+      "/24DYB3hCc5gC3BNmcVgT1aPrdqW.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Patricia E. Gillespie"
+    ],
+    "networks": [],
+    "posters": [
+      "/4uXL16pegV9mccBeUqB9VGos5hv.jpg",
+      "/jWJQAg5K9ShdBnEm3sQ0K5xPJB8.jpg",
+      "/hk3psQN73oHwyHwWItvICQGs0Pl.jpg",
+      "/6qhf1puwQATd6gcjn6oxCk6lOGy.jpg",
+      "/dnPZkV22JXZ6n9y7oGRqXmBAGNG.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 430830,
+        "posterPath": "/beWrI8ykYq95C0VSWrBoz4dec23.jpg",
+        "title": "Nobody Speak: Trials of the Free Press",
+        "type": "movie"
+      },
+      {
+        "id": 1723460,
+        "posterPath": "/9CmyFXKqQRVbGGxyJE6kp7fhrHa.jpg",
+        "title": "A Toxic Love Story",
+        "type": "movie"
+      },
+      {
+        "id": 1400780,
+        "posterPath": "/5AFbcDGT78cLZTyHTSDBohczjuO.jpg",
+        "title": "Come See Me in the Good Light",
+        "type": "movie"
+      },
+      {
+        "id": 1739206,
+        "posterPath": "/bUWHsZqPiYl8GwxhXA1nCdKRZbn.jpg",
+        "title": "Untold Mr. T: I Pity the Fool",
+        "type": "movie"
+      },
+      {
+        "id": 565255,
+        "posterPath": "/2kQTN26M1IfK1M3rh3PKgSQmUF3.jpg",
+        "title": "Struggle: The Life and Lost Art of Szukalski",
+        "type": "movie"
+      },
+      {
+        "id": 1015356,
+        "posterPath": "/qxzaYYRAH6gZoyJlnajCvYeL6Ms.jpg",
+        "title": "To Kill a Tiger",
+        "type": "movie"
+      },
+      {
+        "id": 250700,
+        "posterPath": "/h7hdQt7zpCRlDU3EqeJR6IVqNZW.jpg",
+        "title": "The Battered Bastards of Baseball",
+        "type": "movie"
+      },
+      {
+        "id": 1758536,
+        "posterPath": "/8MmN3JmgscGiAP3bUlrc2rLsGDq.jpg",
+        "title": "The Widower: 'Til Death Do Us Part",
+        "type": "movie"
+      },
+      {
+        "id": 473415,
+        "posterPath": "/agHt57rWI2MvteLhuCXAJtWcKYL.jpg",
+        "title": "Voyeur",
+        "type": "movie"
+      },
+      {
+        "id": 38868,
+        "posterPath": "/uzt9AkMIxm84IStnjU1hB4o3bWG.jpg",
+        "title": "A Decade Under the Influence",
+        "type": "movie"
+      },
+      {
+        "id": 508003,
+        "posterPath": "/bc5kAqhNfLitH7zMlLvLRbxV0xD.jpg",
+        "title": "McQueen",
+        "type": "movie"
+      },
+      {
+        "id": 1141228,
+        "posterPath": "/737TAAAXQZA4C4s3LJP6DJ6IieK.jpg",
+        "title": "Untold: Jake Paul the Problem Child",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -49,8 +145,17 @@
   ],
   "originalTitle": "#SKYKING",
   "overview": "Tells the story of 28-year-old Horizon Air ground service agent Richard “Beebo” Russell, who, to the shock of all who knew him, clocked into work wearing a shirt that said “sky’s no limit,” stole a 33-million-dollar plane, and took off into the skies of the Pacific Northwest embarking on a white-knuckle flight that would come to embody the hopes, dreams, and despair of the American working class, and offer a timely look into the U.S. mental health crisis.",
-  "popularity": 1.1762,
+  "popularity": 0.9992,
   "posterPath": "/4uXL16pegV9mccBeUqB9VGos5hv.jpg",
+  "primaryTrailer": {
+    "key": "UyA-NslVlMo",
+    "language": "en",
+    "name": "Trailer",
+    "official": true,
+    "publishedAt": "2026-04-01",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7.2,
   "regionGaps": {
     "AE": {
@@ -81,7 +186,7 @@
     }
   },
   "runtime": 91,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -91,12 +196,15 @@
   "videos": [
     {
       "key": "UyA-NslVlMo",
+      "language": "en",
       "name": "Trailer",
       "official": true,
+      "publishedAt": "2026-04-01",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 26,
+  "voteCount": 27,
   "watchProviders": {
     "GB": {
       "ads": [],

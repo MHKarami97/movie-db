@@ -89,7 +89,99 @@
   "externalIds": {
     "imdbId": "tt34812467"
   },
-  "fetchedAt": 1796586345136,
+  "extra": {
+    "backdrops": [
+      "/7k8f4MogdkfS9cr6fFxhPGY8mvS.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Jang Jun-yeop"
+    ],
+    "networks": [],
+    "posters": [
+      "/5KOOKKdyheNxkK1FALVrXsB93Uy.jpg",
+      "/7znHCHz9o1j2WDBzzWFrplAgflS.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 29448,
+        "posterPath": "/Au2FDOXYYYGRFQei67Ei5B4a9s0.jpg",
+        "title": "The Uninvited",
+        "type": "movie"
+      },
+      {
+        "id": 551994,
+        "posterPath": "/aV9n5MyLZQsoXNfbZG5OOf16IkP.jpg",
+        "title": "The Shed",
+        "type": "movie"
+      },
+      {
+        "id": 284063,
+        "posterPath": "/etX8PQrO0lak1WXhlBmiJh15CdY.jpg",
+        "title": "Mourning Grave",
+        "type": "movie"
+      },
+      {
+        "id": 1461254,
+        "posterPath": "/bOl0rJ86WWxVYlQlGttHhHuYiPQ.jpg",
+        "title": "Salmokji: Whispering Water",
+        "type": "movie"
+      },
+      {
+        "id": 64792,
+        "posterPath": "/ai6ep1b506uXKRkkOtF9y0BOSQU.jpg",
+        "title": "The Red Shoes",
+        "type": "movie"
+      },
+      {
+        "id": 32051,
+        "posterPath": "/4ezD93ytLd8707j3Qvg53Mpz5ff.jpg",
+        "title": "Race with the Devil",
+        "type": "movie"
+      },
+      {
+        "id": 842033,
+        "posterPath": "/gLd1aJmAaNvLM8SwkD3cGVYIrTO.jpg",
+        "title": "Ghost Mansion",
+        "type": "movie"
+      },
+      {
+        "id": 345888,
+        "posterPath": "/nkX9UdSXNpfDU5Hn7dACaYs7LYe.jpg",
+        "title": "The Piper",
+        "type": "movie"
+      },
+      {
+        "id": 40387,
+        "posterPath": "/uuWf1nMHYkKegwJB0iOzbPuiKkO.jpg",
+        "title": "Night Watch",
+        "type": "movie"
+      },
+      {
+        "id": 1093995,
+        "posterPath": "/gKNxccXBO8lAyLIxE9R6kmVI3C2.jpg",
+        "title": "Chief of Station",
+        "type": "movie"
+      },
+      {
+        "id": 522016,
+        "posterPath": "/xef9Ht77B2igqZv754HNdW8qZCk.jpg",
+        "title": "The 355",
+        "type": "movie"
+      },
+      {
+        "id": 1419229,
+        "posterPath": "/7YZ0JRRD7mt8Ov9eIEGWMbDybx2.jpg",
+        "title": "Silent Zone",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jang Jun-yeop"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -102,17 +194,41 @@
     }
   ],
   "id": 1376681,
-  "keywords": [],
+  "keywords": [
+    "streamer"
+  ],
   "languages": [
     {
       "code": "ko",
       "name": "Korean"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Nam Yoon-Su",
+      "Ryu Hye-young",
+      "Lee Gyu-Hyun"
+    ],
+    "country": "South Korea",
+    "director": "Jun-Yeop Jang",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "imdbId": "tt34812467",
+    "plot": "\"Killing Time\" is a thriller about a popular internet broadcast famous for its sensational content. After a team member accidentally dies during a broadcast, the \"Killing Time\" team makes a dangerous decision for the sake of a suc...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMzRhZjFmM2ItNWNmOS00ZDM5LWI1YzUtMjk4ZjdkMWJmMmZkXkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "킬링타임",
   "overview": "In an era of economic despair and record-high unemployment, where becoming a YouTuber is the ultimate dream job, the popular YouTube crew 'Killing Time' collapses overnight after an unforeseen accident claims a team member's life during a live broadcast. Desperate for a successful comeback, the members plot to return with far more extreme and sensational content. However, just as success seems within reach, mysterious figures appear and propose the 'real' Killing Time.",
+  "popularity": 1.9382,
   "posterPath": "/7znHCHz9o1j2WDBzzWFrplAgflS.jpg",
-  "rating": 5,
+  "primaryTrailer": null,
+  "rating": 5.6,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -137,7 +253,7 @@
   },
   "releaseDates": {},
   "runtime": 83,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

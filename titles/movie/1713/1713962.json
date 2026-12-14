@@ -86,7 +86,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-06-16",
@@ -94,7 +94,103 @@
     "imdbId": "tt27986547",
     "instagramId": "@coreytaylor"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Andrei Lapionak"
+    ],
+    "networks": [],
+    "posters": [
+      "/sa7Ko9iXItGwtBmsBSehSyz6mk3.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1426297,
+        "posterPath": "/ixWeYfvXT9AbfM0QPb9kwbVLbLV.jpg",
+        "title": "Play Dead",
+        "type": "movie"
+      },
+      {
+        "id": 628707,
+        "posterPath": "/vxo4qqrhz61SnAUtlHIbYPzZoBU.jpg",
+        "title": "Trick",
+        "type": "movie"
+      },
+      {
+        "id": 467615,
+        "posterPath": "/jS47NI9UqtO17TvW6KTjiAT5Fd.jpg",
+        "title": "The Curse of Buckout Road",
+        "type": "movie"
+      },
+      {
+        "id": 715123,
+        "posterPath": "/bXLVZGgLgd7OwbfP6fC5GCfrxuD.jpg",
+        "title": "Books of Blood",
+        "type": "movie"
+      },
+      {
+        "id": 675531,
+        "posterPath": "/sFBDjWdw8gHSI2dMivP7H52iwvp.jpg",
+        "title": "Dark Harvest",
+        "type": "movie"
+      },
+      {
+        "id": 514847,
+        "posterPath": "/wxPhn4ef1EAo5njxwBkAEVrlJJG.jpg",
+        "title": "The Hunt",
+        "type": "movie"
+      },
+      {
+        "id": 532408,
+        "posterPath": "/pYwZdnXVnVxAr7dx4MEK7tTK9gI.jpg",
+        "title": "The Boogeyman",
+        "type": "movie"
+      },
+      {
+        "id": 138544,
+        "posterPath": "/sZzJwqbrfKvGXTIhXGDwlJUEtM5.jpg",
+        "title": "American Horror House",
+        "type": "movie"
+      },
+      {
+        "id": 1058710,
+        "posterPath": "/wHmzCQwBzT6m8wtZdXHOIITn82B.jpg",
+        "title": "Bloodline Killer",
+        "type": "movie"
+      },
+      {
+        "id": 814889,
+        "posterPath": "/3EpZ2ksjijmdr8BhISP03PYzNFW.jpg",
+        "title": "Never Let Go",
+        "type": "movie"
+      },
+      {
+        "id": 16182,
+        "posterPath": "/qVNCJJlU2Z99ulRRJyhMp7T3q4Q.jpg",
+        "title": "The Woman in Black",
+        "type": "movie"
+      },
+      {
+        "id": 10665,
+        "posterPath": "/gwsg4qFmLOvlhwXj4OZuxfFUdP0.jpg",
+        "title": "The Strangers",
+        "type": "movie"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "mikeramoore",
+        "content": "this movie bored me to tears uninteresting villain rules that make no sense subplot from hell, but hey...at least it has titties. a little more sex and it would be decent soft core porn. outside of that skip it",
+        "url": "https://www.themoviedb.org/review/6a748996ede8c49b0203b5e2"
+      }
+    ],
+    "writers": [
+      "Jim Burleson",
+      "Nils Allen Stewart"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -103,7 +199,9 @@
     }
   ],
   "id": 1713962,
-  "keywords": [],
+  "keywords": [
+    "horror"
+  ],
   "languages": [
     {
       "code": "en",
@@ -112,8 +210,17 @@
   ],
   "originalTitle": "Night of Blood",
   "overview": "Six strangers enter a cash-prize endurance challenge at the Val Verde Hotel, a location infamous for a fatal explosion and rumors of being haunted. Instead of being stalked by a physical, masked serial killer, the contestants face immersive, supernatural scares when the hauntings at the hotel turn out to be all too real.",
-  "popularity": 0.8212,
+  "popularity": 0.9612,
   "posterPath": "/sa7Ko9iXItGwtBmsBSehSyz6mk3.jpg",
+  "primaryTrailer": {
+    "key": "tXOiwlerDxU",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-06-09",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.1,
   "regionGaps": {
     "AE": {
@@ -143,7 +250,7 @@
     }
   },
   "runtime": 91,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -153,8 +260,11 @@
   "videos": [
     {
       "key": "tXOiwlerDxU",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-06-09",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

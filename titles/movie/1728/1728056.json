@@ -60,6 +60,18 @@
       "id": 6395827,
       "name": "Michael Payan",
       "profilePath": null
+    },
+    {
+      "character": "Self - Investigator",
+      "id": 5535002,
+      "name": "Matthew Glover",
+      "profilePath": null
+    },
+    {
+      "character": "Self - IShowSpeed (archive footage)",
+      "id": 4536441,
+      "name": "Darren Watkins Jr.",
+      "profilePath": "/roX5cMVeMyuRPPcsHKdGDjGstVd.jpg"
     }
   ],
   "companies": [
@@ -79,7 +91,98 @@
   "externalIds": {
     "imdbId": "tt43657327"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/d4p2sqbxC2AYkuyxT7tRBSsP4IM.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Liana Stewart"
+    ],
+    "homepage": "https://www.netflix.com/title/81920949",
+    "networks": [],
+    "posters": [
+      "/vNvkzG9HpVbnAPqAgkDJBzYi8be.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 468996,
+        "posterPath": "/bq1RcG7UPEzyq63Gi8S59h50Z3X.jpg",
+        "title": "Super Size Me 2: Holy Chicken!",
+        "type": "movie"
+      },
+      {
+        "id": 89708,
+        "posterPath": "/qodkea4k0pNUmNTl5TJO2PdTqgW.jpg",
+        "title": "Samsara",
+        "type": "movie"
+      },
+      {
+        "id": 1115191,
+        "posterPath": "/2s6Pe9l2NJMFDiscCIx7DwjDJMT.jpg",
+        "title": "Poisoned: The Dirty Truth About Your Food",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 250657,
+        "posterPath": "/tiS6NjxcMzui3AMgOanQFrQnYUA.jpg",
+        "title": "Fed Up",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 936643,
+        "posterPath": "/pQOLNPHe4rwXl3RpKNa0VWjYNLR.jpg",
+        "title": "Marvel Studios Assembled: The Making of Hawkeye",
+        "type": "movie"
+      },
+      {
+        "id": 603106,
+        "posterPath": "/dfxi1TZ5OwYMoz4OWjuQlcxI3VQ.jpg",
+        "title": "Capital in the Twenty-First Century",
+        "type": "movie"
+      },
+      {
+        "id": 23044,
+        "posterPath": "/gcsx9hJdVmfkrcC6a0qcxF01jqQ.jpg",
+        "title": "The September Issue",
+        "type": "movie"
+      },
+      {
+        "id": 11420,
+        "posterPath": "/aN7LHIKHkq6x16a4pXlaiB7PHiP.jpg",
+        "title": "The Corporation",
+        "type": "movie"
+      },
+      {
+        "id": 502157,
+        "posterPath": "/8hq5wonzDE2QMzbstevEkRJK0X6.jpg",
+        "title": "The Bill Murray Stories: Life Lessons Learned from a Mythical Man",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -88,18 +191,58 @@
     }
   ],
   "id": 1728056,
-  "keywords": [],
+  "keywords": [
+    "fast food",
+    "observational documentary",
+    "cliché"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Mo Gilligan",
+      "Kate Hardcastle",
+      "Enam Abood"
+    ],
+    "country": "United Kingdom",
+    "director": "Liana Stewart",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Documentary"
+    ],
+    "imdbId": "tt43657327",
+    "imdbRating": 5.8,
+    "imdbVotes": 1180,
+    "language": "English",
+    "plot": "Comedian Mo Gilligan embarks on a daring 28-day journey across the UK and US, eating only fried chicken to explore the craving and the industry fueling it.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNmFmZjkzNmItOTk4Zi00OTE4LTg2MzgtMWEzZWQ4ODQ5MDJlXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "rated": "TV-MA",
+    "released": "05 Aug 2026",
+    "runtimeMinutes": 96,
+    "writers": [
+      "Mo Gilligan"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Big Chicken: A Fast Food Conspiracy",
   "overview": "In a bold 28-day experiment, comedian Mo Gilligan tours the UK and US on a fried chicken diet to uncover the impact of the craving — and industry behind it.",
-  "popularity": 1.4033,
+  "popularity": 1.236,
   "posterPath": "/vNvkzG9HpVbnAPqAgkDJBzYi8be.jpg",
-  "rating": 5.6,
+  "primaryTrailer": {
+    "key": "7sGkQM6TyQU",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-07-22",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 5.8,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -131,7 +274,7 @@
     }
   },
   "runtime": 99,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -141,12 +284,15 @@
   "videos": [
     {
       "key": "7sGkQM6TyQU",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-07-22",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 18,
+  "voteCount": 21,
   "watchProviders": {
     "AE": {
       "ads": [],

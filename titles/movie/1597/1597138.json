@@ -36,7 +36,104 @@
   "countries": [],
   "digitalDate": "2027-07-11",
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/xlBCbWaQtfW7TtPCPGxZRuPD6Me.jpg",
+      "/tYz0ilp6aVoIJYkYBPR5Qer2AEX.jpg",
+      "/1aygHpK4txkLkuOptyKRZgNf50D.jpg",
+      "/eOZoktksBPLMrBSJKMWtE4b7OWQ.jpg"
+    ],
+    "budget": 3000,
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Brennan Abbott"
+    ],
+    "networks": [],
+    "posters": [
+      "/24j5pP9jz05CPyCuzD8ptvZ6IEf.jpg",
+      "/px7dFbFdExYITcgiD6SW2szlzWf.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 772973,
+        "posterPath": "/p1hH2FXEUHuY5kzm9bEBxEmdD8D.jpg",
+        "title": "The Inhabitant",
+        "type": "movie"
+      },
+      {
+        "id": 1081208,
+        "posterPath": "/kz6oqKyKCjmR8V1JdnF9brp9DSn.jpg",
+        "title": "The Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 711705,
+        "posterPath": "/wX1t2sPKN2JGzp0rcg4sVx8fyid.jpg",
+        "title": "They Reach",
+        "type": "movie"
+      },
+      {
+        "id": 1353117,
+        "posterPath": "/9rCBCm9cyI4JfLEhx3EncyncMR3.jpg",
+        "title": "Home Sweet Home: Rebirth",
+        "type": "movie"
+      },
+      {
+        "id": 290555,
+        "posterPath": "/2Q5sTH90MSvguFlb9UfcpeA2P5a.jpg",
+        "title": "Wolves",
+        "type": "movie"
+      },
+      {
+        "id": 522526,
+        "posterPath": "/zTYdMdMeMxkPxzLtbkP44HThIAW.jpg",
+        "title": "Mona Lisa and the Blood Moon",
+        "type": "movie"
+      },
+      {
+        "id": 513268,
+        "posterPath": "/xoaqGblOmZ3wliJJHjTG5dR9jKV.jpg",
+        "title": "Body Cam",
+        "type": "movie"
+      },
+      {
+        "id": 1251717,
+        "posterPath": "/shKGDGrwqmc9x2aTJcQszoXinq0.jpg",
+        "title": "Vicious",
+        "type": "movie"
+      },
+      {
+        "id": 916605,
+        "posterPath": "/bSqpOGzaKBdGkBLmcm1JJIVryYy.jpg",
+        "title": "The Infernal Machine",
+        "type": "movie"
+      },
+      {
+        "id": 999205,
+        "posterPath": "/8ZfKo5349nEssW0n2wqNf4vPtbZ.jpg",
+        "title": "Stowaway",
+        "type": "movie"
+      },
+      {
+        "id": 808396,
+        "posterPath": "/5kiLS9nsSJxDdlYUyYGiSUt8Fi8.jpg",
+        "title": "God Is a Bullet",
+        "type": "movie"
+      },
+      {
+        "id": 1172009,
+        "posterPath": "/kn28W24slBLyGr8ZIZnxNE5YZrY.jpg",
+        "title": "The Black Book",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Brennan Abbott"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -58,8 +155,17 @@
   ],
   "originalTitle": "The Fields of Abbottsville",
   "overview": "In Ohio, late 2004, after a young religious fanatic Joshua Tinsman (Brennan Abbott) celebrates his 18th birthday. He is then forced into committing crimes by his preacher Ron Tinsman Jr. (Aaron Hickman) that he doesn't want to follow through on. Years of indoctrination and influence from his friends discourages him from leaving. After all, it's the ideology that he and his childhood friend Stephen grew up with since birth. How can you leave something you spent your whole life working towards? Loosely based on a true story.",
-  "popularity": 0.1531,
+  "popularity": 0.1178,
   "posterPath": "/24j5pP9jz05CPyCuzD8ptvZ6IEf.jpg",
+  "primaryTrailer": {
+    "key": "telENRAax40",
+    "language": "en",
+    "name": "The Fields Of Abbottsville (Proof Of Concept)",
+    "official": false,
+    "publishedAt": "2026-04-21",
+    "size": 2160,
+    "type": "Teaser"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -89,7 +195,7 @@
     }
   },
   "runtime": 71,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,
@@ -99,8 +205,11 @@
   "videos": [
     {
       "key": "telENRAax40",
+      "language": "en",
       "name": "The Fields Of Abbottsville (Proof Of Concept)",
       "official": false,
+      "publishedAt": "2026-04-21",
+      "size": 2160,
       "type": "Teaser"
     }
   ],

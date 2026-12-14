@@ -1,6 +1,31 @@
 {
   "backdropPath": null,
-  "cast": [],
+  "cast": [
+    {
+      "character": "Amber Elise",
+      "id": 6012643,
+      "name": "Sacha Falcone",
+      "profilePath": null
+    },
+    {
+      "character": "Danica Tarasenko",
+      "id": 6594154,
+      "name": "Kaitlyn Manseau",
+      "profilePath": null
+    },
+    {
+      "character": "New Shoes Owner",
+      "id": 6594157,
+      "name": "Diego Vargas",
+      "profilePath": null
+    },
+    {
+      "character": "Candy Store Cashier",
+      "id": 6594158,
+      "name": "Brittney Gallant",
+      "profilePath": null
+    }
+  ],
   "companies": [
     {
       "id": 276629,
@@ -11,7 +36,100 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "budget": 1000,
+    "creators": [],
+    "directors": [
+      "Maxwell Kimball",
+      "Maddie \"Blake\" Brabo"
+    ],
+    "networks": [],
+    "posters": [
+      "/9DBtVtoseiKES1xqIg9z8R7UYet.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 670429,
+        "posterPath": "/vHKlIci8f38GaAd361EW0VSx91k.jpg",
+        "title": "Witch Hunt",
+        "type": "movie"
+      },
+      {
+        "id": 241855,
+        "posterPath": "/ghg3kgKDCFcX5ps1BXlgENNd3po.jpg",
+        "title": "Spring",
+        "type": "movie"
+      },
+      {
+        "id": 1312833,
+        "posterPath": "/janjdSMrTRGtPrI1p9uOX66jv7x.jpg",
+        "title": "A Knight's War",
+        "type": "movie"
+      },
+      {
+        "id": 739990,
+        "posterPath": "/ysJte1iqN8pFQ470tumnViB1wHP.jpg",
+        "title": "Nightbooks",
+        "type": "movie"
+      },
+      {
+        "id": 10361,
+        "posterPath": "/no1Qw1jMGrH77fIuWxwYZ7BIhHa.jpg",
+        "title": "Ginger Snaps 2: Unleashed",
+        "type": "movie"
+      },
+      {
+        "id": 740903,
+        "posterPath": "/jEuKhYfeS4dz0uQj1yTZ2Gl8yNH.jpg",
+        "title": "The Unhealer",
+        "type": "movie"
+      },
+      {
+        "id": 426063,
+        "posterPath": "/d0B8xDdqBZlzlPEzES8lu5LlNQn.jpg",
+        "title": "Nosferatu",
+        "type": "movie"
+      },
+      {
+        "id": 542224,
+        "posterPath": "/mBBBXseq4k4dI63k06XIrsc02j8.jpg",
+        "title": "Gretel & Hansel",
+        "type": "movie"
+      },
+      {
+        "id": 201085,
+        "posterPath": "/g6lDR5EQuOwNwl9Ni5ROEVNXYbw.jpg",
+        "title": "Crimson Peak",
+        "type": "movie"
+      },
+      {
+        "id": 1564614,
+        "posterPath": "/gnAsZvBygplNpp8PtjoTEYv3VPB.jpg",
+        "title": "Leviticus",
+        "type": "movie"
+      },
+      {
+        "id": 20481,
+        "posterPath": "/1ChluYH0BEvJo3gtYoFHnMZI660.jpg",
+        "title": "Nightbreed",
+        "type": "movie"
+      },
+      {
+        "id": 9871,
+        "posterPath": "/s2qaOamcCvpH4BPTOFfhIZEGMs8.jpg",
+        "title": "Ginger Snaps",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Maxwell Kimball",
+      "Ildiko Cabrera",
+      "Maddie \"Blake\" Brabo"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -37,8 +155,9 @@
   ],
   "originalTitle": "Soft Things Rot",
   "overview": "A supernatural folk horror story about a witch who is helplessly in love with her roommate.",
-  "popularity": 0.0603,
+  "popularity": 0.0533,
   "posterPath": "/9DBtVtoseiKES1xqIg9z8R7UYet.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -68,7 +187,7 @@
     }
   },
   "runtime": 70,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Planned",
   "tagline": "Desire is not enough.",
   "theatricalDate": null,

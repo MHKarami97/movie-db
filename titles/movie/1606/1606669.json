@@ -32,7 +32,102 @@
   "externalIds": {
     "imdbId": "tt38980561"
   },
-  "fetchedAt": 1793906464749,
+  "extra": {
+    "backdrops": [
+      "/xWjvtWYAEhWfv6dEc4b3Jrm5U8N.jpg",
+      "/2xCfGHroWBbUxJHIKdMNNBcANlD.jpg",
+      "/gHcMytEOtRgJrVOWdbnpKSR1hG3.jpg",
+      "/mP44Ipy6XLA8CyN5pyJ6gtA0esG.jpg",
+      "/mkKplisdyY990uolOf8IlOm3f4h.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Brandon Walker"
+    ],
+    "networks": [],
+    "posters": [
+      "/asPDDlXEPzsATwBmD3ipUgLpX4j.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 753453,
+        "posterPath": "/9fSogEkqDfJQTuGHsTFloQz3Tw8.jpg",
+        "title": "V/H/S/94",
+        "type": "movie"
+      },
+      {
+        "id": 2667,
+        "posterPath": "/9050VGrYjYrEjpOvDZVAngLbg1f.jpg",
+        "title": "The Blair Witch Project",
+        "type": "movie"
+      },
+      {
+        "id": 159117,
+        "posterPath": "/o4hcWsHaHaNQ9BBReOxLvYJNRhA.jpg",
+        "title": "V/H/S/2",
+        "type": "movie"
+      },
+      {
+        "id": 84348,
+        "posterPath": "/iB87cxOXa10ll3eXsLlZjRhM16j.jpg",
+        "title": "V/H/S",
+        "type": "movie"
+      },
+      {
+        "id": 1005776,
+        "posterPath": "/1bOMmFtnykBmvhFcx8zdXO6bCAa.jpg",
+        "title": "V/H/S/99",
+        "type": "movie"
+      },
+      {
+        "id": 443319,
+        "posterPath": "/q0BbjmTPSqF1QnZxHNc1GQ4JIHc.jpg",
+        "title": "Phoenix Forgotten",
+        "type": "movie"
+      },
+      {
+        "id": 1373445,
+        "posterPath": "/bvMKSZtN8KAdtlKoYbEi1Zhyaou.jpg",
+        "title": "V/H/S/Halloween",
+        "type": "movie"
+      },
+      {
+        "id": 13186,
+        "posterPath": "/iQ37ygxcpJNZp1XdHMantumylmw.jpg",
+        "title": "Wrong Turn 2: Dead End",
+        "type": "movie"
+      },
+      {
+        "id": 609972,
+        "posterPath": "/wRy3SwJFE55iL2bfKqECzP2qyrd.jpg",
+        "title": "Paranormal Activity: Next of Kin",
+        "type": "movie"
+      },
+      {
+        "id": 354251,
+        "posterPath": "/ehXtB1jlMx8FBlsX9JLhSQkvlZp.jpg",
+        "title": "Southbound",
+        "type": "movie"
+      },
+      {
+        "id": 128748,
+        "posterPath": "/e7AvQaI3k60HGGEso1t3KNjTuDW.jpg",
+        "title": "Curse of the Blair Witch",
+        "type": "movie"
+      },
+      {
+        "id": 50698,
+        "posterPath": "/nctQM0luxJV4MaZyupzmP4epFIF.jpg",
+        "title": "Grave Encounters",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Brandon Walker"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -41,12 +136,29 @@
     }
   ],
   "id": 1606669,
-  "keywords": [],
+  "keywords": [
+    "supernatural",
+    "wilderness",
+    "found footage",
+    "analog",
+    "abandoned mine",
+    "horror anthology",
+    "pseudo-documentary"
+  ],
   "languages": [],
   "originalTitle": "Wilderness Tapes: Volume One",
   "overview": "Nearly a million smartphones and cameras are lost in the wilderness each year. For the first time in history, recovered footage from such devices is presented in a chilling anthology series. Wilderness Tapes: Volume One chronicles a journey into an abandoned gold mine that goes wrong, plunging \"Prospector Pete\" into the depths of supernatural madness.",
-  "popularity": 0.7023,
+  "popularity": 0.4455,
   "posterPath": "/asPDDlXEPzsATwBmD3ipUgLpX4j.jpg",
+  "primaryTrailer": {
+    "key": "qckx_MHVElU",
+    "language": "en",
+    "name": "WEBCAST - Official Trailer #1 (2018) - Horror Movie HD",
+    "official": false,
+    "publishedAt": "2016-08-16",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 4.8,
   "regionGaps": {
     "AE": {
@@ -76,7 +188,7 @@
     }
   },
   "runtime": 52,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Finding Buried Terror",
   "theatricalDate": "2026-01-01",
@@ -86,8 +198,11 @@
   "videos": [
     {
       "key": "qckx_MHVElU",
+      "language": "en",
       "name": "WEBCAST - Official Trailer #1 (2018) - Horror Movie HD",
       "official": false,
+      "publishedAt": "2016-08-16",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

@@ -41,7 +41,7 @@
       "character": "Caleb",
       "id": 6458056,
       "name": "Atticus Affleck",
-      "profilePath": null
+      "profilePath": "/nV2l981aGpCv7LXtR7YNCplFIaU.jpg"
     },
     {
       "character": "",
@@ -90,7 +90,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     },
     {
       "code": "AE",
@@ -106,7 +106,99 @@
     "imdbId": "tt0772163",
     "wikidataId": "Q140673897"
   },
-  "fetchedAt": 1795031469102,
+  "extra": {
+    "backdrops": [
+      "/fSe1NT7FnASgT5et0HUDJXsudmO.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Casey Affleck"
+    ],
+    "networks": [],
+    "posters": [
+      "/kWRbJ7OuAlaJsJOF5B10gCmqk8k.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 302528,
+        "posterPath": "/x496Ip0weJYfsEX23eNyzG4MjXV.jpg",
+        "title": "Remember",
+        "type": "movie"
+      },
+      {
+        "id": 25208,
+        "posterPath": "/xWjoiGvFZPXuBi93reGblvDHIax.jpg",
+        "title": "The Caveman's Valentine",
+        "type": "movie"
+      },
+      {
+        "id": 190955,
+        "posterPath": "/7tMuywiZUoaAihEIkCu3BAL1xPC.jpg",
+        "title": "Blood Ties",
+        "type": "movie"
+      },
+      {
+        "id": 862552,
+        "posterPath": "/1VtHaELqLMovl8EueBWHDtihhzF.jpg",
+        "title": "The Ritual Killer",
+        "type": "movie"
+      },
+      {
+        "id": 33195,
+        "posterPath": "/qH3QzgkqJYcTVs5QoH9SOE80B8q.jpg",
+        "title": "Triage",
+        "type": "movie"
+      },
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 14755,
+        "posterPath": "/Av6mrgiizvdSC1Tl9cEvazjS9S.jpg",
+        "title": "The Deadly Affair",
+        "type": "movie"
+      },
+      {
+        "id": 1659087,
+        "posterPath": "/9ISjrhA38HpSSGtfiCk8lpziC3K.jpg",
+        "title": "180",
+        "type": "movie"
+      },
+      {
+        "id": 404733,
+        "posterPath": "/a0hTRjis1cxwmjOuBaS7WdDG3dj.jpg",
+        "title": "Overdrive",
+        "type": "movie"
+      },
+      {
+        "id": 1084409,
+        "posterPath": "/oKsS2mUf87ClNjrruq8s0aXrDSb.jpg",
+        "title": "A Talent for Murder",
+        "type": "movie"
+      },
+      {
+        "id": 26039,
+        "posterPath": "/xvZc8EvB7tNPHM9VdmNA19EiwqU.jpg",
+        "title": "Point Blank",
+        "type": "movie"
+      },
+      {
+        "id": 876911,
+        "posterPath": "/4RQ2xOgRjw00ge7f2srg3bBAwZp.jpg",
+        "title": "Parallel",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Casey Affleck",
+      "Ron Hansen"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -123,17 +215,53 @@
     }
   ],
   "id": 1733908,
-  "keywords": [],
+  "keywords": [
+    "winter",
+    "1970s",
+    "anthology",
+    "gothic",
+    "psychological"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Scoot McNairy",
+      "Ben Mendelsohn",
+      "Casey Affleck"
+    ],
+    "awards": "2 nominations total",
+    "country": "United States, Italy, United Arab Emirates, Romania, Canada",
+    "director": "Casey Affleck",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Mystery"
+    ],
+    "imdbId": "tt0772163",
+    "language": "English",
+    "plot": "Follows a love triangle between a husband and wife and the mysterious grifter. The narrative will also focus on a sixteen-year-old named Caleb, who is described as peculiar and sullen.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDQ0ZjgzZDMtOTk2Ni00YTg2LThmMDQtNWIxZjU4ZDRkZjM4XkEyXkFqcGc@._V1_QL75_UX280_CR0,24,280,280_.jpg",
+    "released": "08 Sep 2026",
+    "rtScore": 47,
+    "runtimeMinutes": 92,
+    "writers": [
+      "Casey Affleck",
+      "Ron Hansen"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Company",
   "overview": "A mysterious traveler tells a story that spans generations, drawing together the lives of three wounded souls struggling to choose between vengeance and forgiveness.",
-  "popularity": 1.2374,
+  "popularity": 1.2902,
   "posterPath": "/kWRbJ7OuAlaJsJOF5B10gCmqk8k.jpg",
+  "primaryTrailer": null,
   "rating": 5.5,
   "regionGaps": {
     "AE": {
@@ -159,7 +287,7 @@
   },
   "releaseDates": {},
   "runtime": 92,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

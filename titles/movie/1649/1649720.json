@@ -5,14 +5,99 @@
   "countries": [
     {
       "code": "HK",
-      "name": "Hong Kong"
+      "name": "Hong Kong SAR China"
     }
   ],
   "digitalDate": null,
   "externalIds": {
     "instagramId": "almosthomemovie"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Jiang Wenjie"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 121831,
+        "posterPath": "/pWwZEW6kOpQ6CEw2n2y6kvVXYAK.jpg",
+        "title": "Love, Marilyn",
+        "type": "movie"
+      },
+      {
+        "id": 21925,
+        "posterPath": "/ljUamOgAyFoUcOAmVQdoYYwmqGh.jpg",
+        "title": "Naqoyqatsi",
+        "type": "movie"
+      },
+      {
+        "id": 376534,
+        "posterPath": "/p1Od99QxnzCB9vKu9uxkZQlPZQ5.jpg",
+        "title": "Cameraperson",
+        "type": "movie"
+      },
+      {
+        "id": 352197,
+        "posterPath": "/qAeaTynkC8WPgna0UTTnb0WGswq.jpg",
+        "title": "Heart of a Dog",
+        "type": "movie"
+      },
+      {
+        "id": 178850,
+        "posterPath": "/ycCe2U86MvPikPi1grnOrTxefFL.jpg",
+        "title": "Beyoncé: Life Is But a Dream",
+        "type": "movie"
+      },
+      {
+        "id": 513648,
+        "posterPath": "/97Sa893QJNfT5WGkewPzBv3usfK.jpg",
+        "title": "Nothing Like a Dame",
+        "type": "movie"
+      },
+      {
+        "id": 293262,
+        "posterPath": "/tWUhh4v5NEMQwsXMtxlCUFtMfre.jpg",
+        "title": "I Am Ali",
+        "type": "movie"
+      },
+      {
+        "id": 869250,
+        "posterPath": "/kKG9gieki5wgEcVXLfnX1lbOcrO.jpg",
+        "title": "Being James Bond",
+        "type": "movie"
+      },
+      {
+        "id": 250777,
+        "posterPath": "/kN2ppWKG1b1bRMizK3JuZ0Yc28R.jpg",
+        "title": "To Be Takei",
+        "type": "movie"
+      },
+      {
+        "id": 291868,
+        "posterPath": "/tH83eBJ10SrhJhOPnl4mv0ofp23.jpg",
+        "title": "My Life Directed by Nicolas Winding Refn",
+        "type": "movie"
+      },
+      {
+        "id": 450945,
+        "posterPath": "/96ScsrVx2tAlWuiZYgqwcuGYdYK.jpg",
+        "title": "I Am Heath Ledger",
+        "type": "movie"
+      },
+      {
+        "id": 173210,
+        "posterPath": "/xxc7xbBOFqZEE57q375UZu0JsqZ.jpg",
+        "title": "Downloaded",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -30,8 +115,17 @@
   ],
   "originalTitle": "快要到達家了",
   "overview": "The feature directorial debut of Jiang Wenjie, cinematographer and editor of Keep Rolling, explores the inner lives of three female Hong Kong writers: Hon Lai-chu, Lee Wai-yi, and Human Ip. Though their styles and thematic concerns differ considerably, the film shows that their literary works are all informed by their immediate surroundings, whether that be a childhood home, the streets of Sham Shui Po, or the cattle and woods near Lai Chi Wo village. Time may inevitably erode everything in this city, but these writers continue to tell their hometown's stories in their own unique ways.",
-  "popularity": 1.0677,
+  "popularity": 1.0606,
   "posterPath": "/7V30HOar2RCxep386FYV6r8KGHr.jpg",
+  "primaryTrailer": {
+    "key": "aYr1aB0K76c",
+    "language": "en",
+    "name": "《快要到達家了》ALMOST HOME｜香港版正式預告｜12月18日獻映",
+    "official": true,
+    "publishedAt": "2026-10-24",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -57,14 +151,24 @@
   },
   "releaseDates": {},
   "runtime": 96,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "Almost Home",
   "translations": {},
   "type": "movie",
-  "videos": [],
+  "videos": [
+    {
+      "key": "aYr1aB0K76c",
+      "language": "en",
+      "name": "《快要到達家了》ALMOST HOME｜香港版正式預告｜12月18日獻映",
+      "official": true,
+      "publishedAt": "2026-10-24",
+      "size": 1080,
+      "type": "Trailer"
+    }
+  ],
   "voteCount": 0,
   "watchProviders": {
     "US": {
@@ -88,11 +192,6 @@
           "id": 538,
           "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
           "name": "Plex"
-        },
-        {
-          "id": 2077,
-          "logoPath": "/1gC0K43JMyMtVpqczxvwBp0pkxn.png",
-          "name": "Plex Channel"
         },
         {
           "id": 613,
@@ -150,7 +249,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/movie/1649720/watch?locale=US",
+      "link": "https://www.themoviedb.org/movie/1649720-kuai-yao-dao-da-jia-le/watch?locale=US",
       "rent": [
         {
           "id": 10,

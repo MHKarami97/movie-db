@@ -60,6 +60,24 @@
       "id": 6436259,
       "name": "Agung Bagus",
       "profilePath": "/iVD3sXOTrpvH8EbajI3gPTtEAJt.jpg"
+    },
+    {
+      "character": "Sarah",
+      "id": 6440726,
+      "name": "Alicia Colak",
+      "profilePath": null
+    },
+    {
+      "character": "Newsfalsh",
+      "id": 6440727,
+      "name": "Nick Daman",
+      "profilePath": null
+    },
+    {
+      "character": "M",
+      "id": 4498752,
+      "name": "Sasha Latoya",
+      "profilePath": "/36afsb5UPaLmyg7QuSHERAne8Ti.jpg"
     }
   ],
   "companies": [],
@@ -73,7 +91,105 @@
   "externalIds": {
     "imdbId": "tt28247126"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/lq2wy4hY2iqcCRIn7Teh07QjfxR.jpg",
+      "/kOfLbSQEdznLWIBa2nVtW7qYS0N.jpg",
+      "/40dYMTbC5tm9XUlg68alGSVdI1g.jpg",
+      "/qdDg3R3SO032sehSM4eSBzugIHX.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Zak Fenning"
+    ],
+    "homepage": "https://murrayfisher.co.uk/feature-a-gangsters-life/",
+    "networks": [],
+    "posters": [
+      "/lchd153kuw8NB6s2mOC1kE8hTzn.jpg",
+      "/wxGu6UZ6ErR5gyBJLcha4zi7OvM.jpg",
+      "/v7K6zal9otOPE6NISOnQ5XDR5va.jpg",
+      "/ogQUR0q3JgY5AkzjudUU0ib3N47.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1130818,
+        "posterPath": "/itUAkQmihFmRxMYTa3AkvIzMCV4.jpg",
+        "title": "Sheroes",
+        "type": "movie"
+      },
+      {
+        "id": 27004,
+        "posterPath": "/e5B7nG6xREL6lNnS34ZoAvXbB9l.jpg",
+        "title": "Ca$h",
+        "type": "movie"
+      },
+      {
+        "id": 53172,
+        "posterPath": "/1i1sDWOZecbUZ4Yp9DG5UiTBBRl.jpg",
+        "title": "Henry's Crime",
+        "type": "movie"
+      },
+      {
+        "id": 1449400,
+        "posterPath": "/76jjEatL53KYooIrDQK9wsk4rm1.jpg",
+        "title": "Reckless",
+        "type": "movie"
+      },
+      {
+        "id": 59917,
+        "posterPath": "/tW30OfbGhe2uFBw4cr6tKsZwCcl.jpg",
+        "title": "Cotton Comes to Harlem",
+        "type": "movie"
+      },
+      {
+        "id": 628847,
+        "posterPath": "/6tpAPeuuqbVnYWWPoOLEDLSBU7a.jpg",
+        "title": "Trap House",
+        "type": "movie"
+      },
+      {
+        "id": 1146344,
+        "posterPath": "/u9ebASTgYomEuSeAIL1siPpJxiy.jpg",
+        "title": "Misdirection",
+        "type": "movie"
+      },
+      {
+        "id": 136400,
+        "posterPath": "/ptURGAFktibhk7DEAbMazlmNqWa.jpg",
+        "title": "2 Guns",
+        "type": "movie"
+      },
+      {
+        "id": 2321,
+        "posterPath": "/gkOsxv1RvV5smRnm6wrmn2wDXyZ.jpg",
+        "title": "Married to the Mob",
+        "type": "movie"
+      },
+      {
+        "id": 512239,
+        "posterPath": "/elf6HOIOAwMlxc4ZBsprEc5VQHc.jpg",
+        "title": "The Corrupted",
+        "type": "movie"
+      },
+      {
+        "id": 27593,
+        "posterPath": "/phyNpVgqHmxn9tTXbljeyodTeVH.jpg",
+        "title": "Scotland, PA",
+        "type": "movie"
+      },
+      {
+        "id": 14576,
+        "posterPath": "/2uK217wp1SSFgbIcwDaPrzlLd7X.jpg",
+        "title": "Shade",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Roy Rivett"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -93,11 +209,42 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Edward Clark",
+      "Tony Cook",
+      "Danielle Harold"
+    ],
+    "country": "United Kingdom",
+    "director": "Zak Fenning",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Crime"
+    ],
+    "imdbId": "tt28247126",
+    "language": "English",
+    "plot": "Two low level 'entrepreneurs' become embroiled in a world they don't understand and have high hopes of escaping.",
+    "released": "07 Jun 2024",
+    "writers": [
+      "Roy Rivett"
+    ],
+    "year": "2024"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "A Gangster's Life",
   "overview": "When two low-level criminals scam a vicious London mob and are in over their heads, they flee to rural Greece to avoid the bloody repercussions. But escape isn't that simple.",
-  "popularity": 1.0507,
+  "popularity": 1.2279,
   "posterPath": "/lchd153kuw8NB6s2mOC1kE8hTzn.jpg",
-  "rating": 5.3,
+  "primaryTrailer": {
+    "key": "t6JA6MmAY1U",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2025-11-25",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 5.9,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -127,7 +274,7 @@
     }
   },
   "runtime": 93,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Loyalty is everything.",
   "theatricalDate": null,
@@ -137,12 +284,15 @@
   "videos": [
     {
       "key": "t6JA6MmAY1U",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2025-11-25",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 6,
+  "voteCount": 7,
   "watchProviders": {
     "GB": {
       "ads": [
@@ -227,6 +377,11 @@
           "id": 332,
           "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
           "name": "Fandango at Home Free"
+        },
+        {
+          "id": 538,
+          "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "name": "Plex"
         },
         {
           "id": 613,

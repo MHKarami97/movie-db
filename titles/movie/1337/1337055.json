@@ -60,6 +60,42 @@
       "id": 3596074,
       "name": "Tyler Lawrence Gray",
       "profilePath": "/dAaVEe1WcBrxrIBQ8d9L5KsqZ3f.jpg"
+    },
+    {
+      "character": "Gabriel",
+      "id": 4080715,
+      "name": "Aidan Browne",
+      "profilePath": null
+    },
+    {
+      "character": "Lucy",
+      "id": 4448494,
+      "name": "Lola Manzini",
+      "profilePath": null
+    },
+    {
+      "character": "Riccardo",
+      "id": 1306351,
+      "name": "Eduard Osipov",
+      "profilePath": "/jbGZTXuFPcOgAQK0piGhzzVbxJ3.jpg"
+    },
+    {
+      "character": "Aurora",
+      "id": 4897900,
+      "name": "Rachel Loebl",
+      "profilePath": null
+    },
+    {
+      "character": "Tourist",
+      "id": 1116982,
+      "name": "Jarred Coates",
+      "profilePath": null
+    },
+    {
+      "character": "Passerby",
+      "id": 3205342,
+      "name": "Joseph Nathan Weisman",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -121,7 +157,99 @@
     "imdbId": "tt33035778",
     "instagramId": "perfectlyimperfectthemovie"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/eNdXEzKkAxVFFLsW2GQgNPjyW3w.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Joseph Nathan Weisman"
+    ],
+    "networks": [],
+    "posters": [
+      "/qo3KUNbQGhXr1JVyFFNkINy5mGt.jpg",
+      "/AjmozAnMk9PMlPkXPro0Tts4Z5i.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 803104,
+        "posterPath": "/mpwXOeSSQdBjUpyQqf6YHYbSTFO.jpg",
+        "title": "Sex Appeal",
+        "type": "movie"
+      },
+      {
+        "id": 30528,
+        "posterPath": "/qMAvEXDLLhIKJzCSiMUgn1ypsO4.jpg",
+        "title": "Bye Bye Love",
+        "type": "movie"
+      },
+      {
+        "id": 706510,
+        "posterPath": "/p0aJ42yUp5pS4MdPKP69VRZ2Gkp.jpg",
+        "title": "Desperados",
+        "type": "movie"
+      },
+      {
+        "id": 627103,
+        "posterPath": "/5NyNfNop1gOLapYUdCA2VwCwbvk.jpg",
+        "title": "Love, Weddings & Other Disasters",
+        "type": "movie"
+      },
+      {
+        "id": 818612,
+        "posterPath": "/mFeXAZ1oOECPqEu8c2i4L5LmNyY.jpg",
+        "title": "Wedding Season",
+        "type": "movie"
+      },
+      {
+        "id": 800301,
+        "posterPath": "/uJJYCo87r6qtsaTRENatoYuE9pI.jpg",
+        "title": "What's Love Got to Do with It?",
+        "type": "movie"
+      },
+      {
+        "id": 1151344,
+        "posterPath": "/i0MdxxoNAzuANVnZkZcD15W1d5d.jpg",
+        "title": "The List",
+        "type": "movie"
+      },
+      {
+        "id": 35122,
+        "posterPath": "/bOWEOuOi6AHKYHmlUi5vqK4t0J5.jpg",
+        "title": "Splendor",
+        "type": "movie"
+      },
+      {
+        "id": 843617,
+        "posterPath": "/eA94hAGntLm7Lfol5FQJNxd53Hw.jpg",
+        "title": "Players",
+        "type": "movie"
+      },
+      {
+        "id": 1143319,
+        "posterPath": "/zjpsW3sflsoxahFyFujvTnWUuqV.jpg",
+        "title": "Puppy Love",
+        "type": "movie"
+      },
+      {
+        "id": 27307,
+        "posterPath": "/hm2sHodii3Av5OLRKFr1m3hdPzw.jpg",
+        "title": "How I Got Into College",
+        "type": "movie"
+      },
+      {
+        "id": 267800,
+        "posterPath": "/kuqB9ejNH7w4n2067ZSMuwhNnwm.jpg",
+        "title": "Sundown",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Wendi Coates"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -143,7 +271,7 @@
   ],
   "originalTitle": "Perfectly Imperfect",
   "overview": "Jake, a by the numbers single dad, sets off on a cruise with his quirky family and his childhood friend Reuben. Onboard, he unexpectedly crosses paths with Meg, a woman he once had an awkward date with on the mainland. As they get a second chance to connect, Jake and Meg discover that while neither of them is perfect, they might actually be perfectly imperfect for each other.",
-  "popularity": 1.3194,
+  "popularity": 0.9116,
   "posterPath": "/qo3KUNbQGhXr1JVyFFNkINy5mGt.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -175,7 +303,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "A match made in mayhem.",
   "theatricalDate": null,

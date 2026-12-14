@@ -60,6 +60,18 @@
       "id": 1488513,
       "name": "John Trejo",
       "profilePath": "/p3FKfeoN0zpu7m2R02GIwXrcqRO.jpg"
+    },
+    {
+      "character": "Larry",
+      "id": 117367,
+      "name": "Jarret LeMaster",
+      "profilePath": "/wkbHrlYe30C47WpMSKQ7KcqrS6f.jpg"
+    },
+    {
+      "character": "Matthew",
+      "id": 5352380,
+      "name": "Tega Alexander",
+      "profilePath": "/5aB7FEIYRYIdTuIjknqSyxiLwwb.jpg"
     }
   ],
   "companies": [
@@ -85,7 +97,100 @@
     "imdbId": "tt16233314",
     "wikidataId": "Q136301654"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/hcsg0khriY7xG59qTOYGKRzXwMa.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Scott Rogers"
+    ],
+    "homepage": "https://thempi.org/film/one-second-after/",
+    "networks": [],
+    "posters": [
+      "/yWsGL2HOVkZ6d23QbBYd8ozBgzM.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 347548,
+        "posterPath": "/lz6G41YdOK1CO2qOkoBe6cudofb.jpg",
+        "title": "Containment",
+        "type": "movie"
+      },
+      {
+        "id": 446827,
+        "posterPath": "/sMqyMjzqMi8Nd57iITmzi1fE5rP.jpg",
+        "title": "Prodigy",
+        "type": "movie"
+      },
+      {
+        "id": 1023915,
+        "posterPath": "/l67ir3kU53FYd6Vjwhqrkih1H1P.jpg",
+        "title": "2073",
+        "type": "movie"
+      },
+      {
+        "id": 13059,
+        "posterPath": "/qRs8osQJZLItwQER2bzuuK9A0sp.jpg",
+        "title": "The Signal",
+        "type": "movie"
+      },
+      {
+        "id": 1141182,
+        "posterPath": "/dQdIj2OYELhLzECWONY932wGRxA.jpg",
+        "title": "Die Alone",
+        "type": "movie"
+      },
+      {
+        "id": 1371151,
+        "posterPath": "/mMUVnkcx2VawTBJYnnnRN8fxJpb.jpg",
+        "title": "Off the Grid",
+        "type": "movie"
+      },
+      {
+        "id": 15664,
+        "posterPath": "/sBkCtdpkWRiisQ3vzyNOZ72biCB.jpg",
+        "title": "Right at Your Door",
+        "type": "movie"
+      },
+      {
+        "id": 1093995,
+        "posterPath": "/gKNxccXBO8lAyLIxE9R6kmVI3C2.jpg",
+        "title": "Chief of Station",
+        "type": "movie"
+      },
+      {
+        "id": 225285,
+        "posterPath": "/uqQT68BJ2Skiuk5S2elmvAijmfJ.jpg",
+        "title": "Blackwood",
+        "type": "movie"
+      },
+      {
+        "id": 1018247,
+        "posterPath": "/x3G3CCvLYy4EoLuhuUB9YlReFIN.jpg",
+        "title": "MK Ultra",
+        "type": "movie"
+      },
+      {
+        "id": 938150,
+        "posterPath": "/rBZA12Hf4yZZgud6iPuFU49L7zk.jpg",
+        "title": "Wardriver",
+        "type": "movie"
+      },
+      {
+        "id": 715123,
+        "posterPath": "/bXLVZGgLgd7OwbfP6fC5GCfrxuD.jpg",
+        "title": "Books of Blood",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "J. Michael Straczynski"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -105,9 +210,34 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Famke Janssen",
+      "Mary McDonnell",
+      "Steven Ogg"
+    ],
+    "country": "United States",
+    "director": "Scott Rogers",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "imdbId": "tt16233314",
+    "plot": "In a small North Carolina town, a former military officer must protect his family and community after an electromagnetic pulse disables all technology, plunging the world into chaos exposing the fragility of civilization.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTgwMWYwYzAtYzA0OS00MjYwLWI3ZGUtNDBlMjJmOTU0YTQzXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "released": "30 Apr 2027",
+    "writers": [
+      "William R. Forstchen",
+      "J. Michael Straczynski",
+      "Nicole Swinford"
+    ],
+    "year": "2027"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "One Second After",
   "overview": "Former Army Colonel turned college professor John Matherson must rally his neighbors to protect their families and community as dwindling resources, mounting desperation and violent outsiders threaten their survival after a devastating electromagnetic pulse attack instantly disables the nation's electrical grid, communications and transportation systems.",
-  "popularity": 1.9327,
+  "popularity": 1.544,
   "posterPath": "/yWsGL2HOVkZ6d23QbBYd8ozBgzM.jpg",
   "primaryTrailer": {
     "key": "vtUiqhljg9o",
@@ -147,7 +277,7 @@
     }
   },
   "runtime": 100,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "Darkness was just the beginning.",
   "theatricalDate": "2027-04-30",

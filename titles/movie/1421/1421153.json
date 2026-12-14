@@ -100,7 +100,110 @@
     "imdbId": "tt31079597",
     "wikidataId": "Q131892886"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/lFBWf5TgvWpoQivn8M6YuEl1xe1.jpg",
+      "/54Gjr1oPOBRNDhskAWN7DdWTscp.jpg",
+      "/uUiCQhiod7i7nVpYfz2VFnAodP4.jpg",
+      "/nLEsQzrGmFPbmETENaSZeC0jECq.jpg",
+      "/mBZ2sjAwwOuHetGXhWyPZ5KDqpE.jpg",
+      "/7VoieEmRVcEJyjSQAFSEJWeFZcJ.jpg",
+      "/giE0vCOFerEL4bNvlTryLSU16xf.jpg",
+      "/tAlKqtPjSnem1qXRNJ8WRV8Kfg7.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Huo Meng"
+    ],
+    "networks": [],
+    "posters": [
+      "/8xQCxU882j6PuKLfMu9pSLZwokE.jpg",
+      "/u2U7fOk4886MVx1CYh8VHN3xOxC.jpg",
+      "/4O5NYbAJa0qPJGZ3i49I5wynlZ2.jpg",
+      "/dGqcIyfLyR4VZUonBE2Hhb8JaVm.jpg",
+      "/bGLt93FQkwJT5OuQovfWmROSoK9.jpg",
+      "/yDXHCyz1Eot02WrqZb0R37KL2sk.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 493899,
+        "posterPath": "/jGTDkdY7wFP2lIC0aqC1fjNIhhV.jpg",
+        "title": "So Long, My Son",
+        "type": "movie"
+      },
+      {
+        "id": 1274925,
+        "posterPath": "/mxgOFXxwi2AkCEZbr795aQJYNKX.jpg",
+        "title": "Upstream",
+        "type": "movie"
+      },
+      {
+        "id": 73563,
+        "posterPath": "/oBoBWCMOFwXva9fZk0QKlBKKN0Q.jpg",
+        "title": "The Greening of Whitney Brown",
+        "type": "movie"
+      },
+      {
+        "id": 85350,
+        "posterPath": "/2BvtvDUyxiMJ4dmKfiQf4qdOHQN.jpg",
+        "title": "Boyhood",
+        "type": "movie"
+      },
+      {
+        "id": 45999,
+        "posterPath": "/7yFSUy939rX5CncqieINpajnM3q.jpg",
+        "title": "The Time to Live and the Time to Die",
+        "type": "movie"
+      },
+      {
+        "id": 37662,
+        "posterPath": "/kusEIHfdngzcypY36yjWJVWMShj.jpg",
+        "title": "The Railway Children",
+        "type": "movie"
+      },
+      {
+        "id": 18050,
+        "posterPath": "/lB9rJxFLmSjjjQ3igfIr56eeH1o.jpg",
+        "title": "The Keys of the Kingdom",
+        "type": "movie"
+      },
+      {
+        "id": 26531,
+        "posterPath": "/cnMSURyv7R6gjmUm5SYdTxXLzIO.jpg",
+        "title": "The Little Princess",
+        "type": "movie"
+      },
+      {
+        "id": 550958,
+        "posterPath": "/qcRIVBS5pGDV2ZeKJZtVDQsgCxm.jpg",
+        "title": "Holy Lands",
+        "type": "movie"
+      },
+      {
+        "id": 90283,
+        "posterPath": "/q6Xfa8pTTJpJY8DSk7IfwwhiaiK.jpg",
+        "title": "Mr. Tree",
+        "type": "movie"
+      },
+      {
+        "id": 30071,
+        "posterPath": "/zUDxfnWLq73rQaa8YSHBDGx96ZS.jpg",
+        "title": "Where the Red Fern Grows",
+        "type": "movie"
+      },
+      {
+        "id": 26514,
+        "posterPath": "/eipRC5W6XyPKThZ9Z1kQGov3Np0.jpg",
+        "title": "Where the Red Fern Grows",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Huo Meng"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -109,16 +212,55 @@
     }
   ],
   "id": 1421153,
-  "keywords": [],
+  "keywords": [
+    "china",
+    "coming of age",
+    "family",
+    "intellectual disability",
+    "1990s",
+    "rural",
+    "modernization"
+  ],
   "languages": [
     {
       "code": "zh",
       "name": "Chinese"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Shang Wang",
+      "Zhang Yanrong",
+      "Chuwen Zhang"
+    ],
+    "awards": "4 wins & 4 nominations total",
+    "boxOffice": "$26,599",
+    "country": "China",
+    "director": "Meng Huo",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama",
+      "History"
+    ],
+    "imdbId": "tt31079597",
+    "imdbRating": 7,
+    "imdbVotes": 419,
+    "language": "Chinese, Mandarin",
+    "metascore": 75,
+    "plot": "In 1991 rural China, as villagers migrate to cities for better opportunities, 10-year-old Chuang remains in his hometown. The third child of his family navigates life during a time of sweeping national changes.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNmJiNDhjYWItMjVlZC00MTkzLTk1MWQtZDVlNmQ2MmUyNWY4XkEyXkFqcGc@._V1_QL75_UY562_CR17,0,380,562_.jpg",
+    "released": "24 Dec 2025",
+    "rtScore": 100,
+    "runtimeMinutes": 132,
+    "writers": [
+      "Meng Huo"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "生息之地",
   "overview": "With both parents working far away, ten-year-old Chuang is being raised by extended family in his home village, where thousands of years of rural tradition collide with the socio-economic changes of China in the early 1990s.",
-  "popularity": 1.5632,
+  "popularity": 1.4222,
   "posterPath": "/8xQCxU882j6PuKLfMu9pSLZwokE.jpg",
   "primaryTrailer": {
     "key": "FTmsX3_n_Rs",
@@ -159,7 +301,7 @@
     }
   },
   "runtime": 132,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-04-03",

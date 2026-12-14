@@ -11,7 +11,7 @@
       "character": "Huang Shining",
       "id": 1457880,
       "name": "Chunyu Shanshan",
-      "profilePath": "/soMA9uxdUFUZyXK94vSaeiEcJjJ.jpg"
+      "profilePath": "/cYJf3EWoy26Axz4B2n0LQlFz2uM.jpg"
     },
     {
       "character": "Li Zhen",
@@ -60,6 +60,18 @@
       "id": 5928621,
       "name": "Liang Dongyu",
       "profilePath": "/lKEy27Eb9cWxqb3stAnzmf2XJXG.jpg"
+    },
+    {
+      "character": "Xu'er",
+      "id": 4219226,
+      "name": "Liu Chao",
+      "profilePath": "/1RzIYCCcgMIVNGbHnHVcCUBB3gk.jpg"
+    },
+    {
+      "character": "Xu Da",
+      "id": 4321392,
+      "name": "Qian Geng",
+      "profilePath": "/yxyg95WZ4fsnZZH7MrwPmDuFtOF.jpg"
     }
   ],
   "companies": [
@@ -94,7 +106,100 @@
   "externalIds": {
     "imdbId": "tt39314786"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/zYrldkWrMQO529xKQP7qRZUFKCD.jpg",
+      "/jQWeoYBs4CbQXRwB1qlSlGVonxn.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Liu Wenpu"
+    ],
+    "networks": [],
+    "posters": [
+      "/8S3Tt4gQudJUsK9jKu5Gy1mDfvb.jpg",
+      "/og9NYoyrFji63IwsTdQP5bow0qE.jpg",
+      "/a7sQYuUe7BuoFzrypZsbdyz2HoD.jpg",
+      "/eKQTxvxO9aE6U3yC4LbXIAcNj5D.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 983311,
+        "posterPath": "/s6IeDuUx5AuF66RSk7njc9RJYxk.jpg",
+        "title": "Eye for an Eye",
+        "type": "movie"
+      },
+      {
+        "id": 1185528,
+        "posterPath": "/fUCFEGFlMIFet9ja72JDAeG1he8.jpg",
+        "title": "Legends of the Condor Heroes: The Gallants",
+        "type": "movie"
+      },
+      {
+        "id": 574894,
+        "posterPath": "/dGHJUVtn9ij8M3RbC3YdhSQ1Wgs.jpg",
+        "title": "The Big Shot",
+        "type": "movie"
+      },
+      {
+        "id": 50571,
+        "posterPath": "/glQQHkfTAsqSCf1cZLMQZTrjk0q.jpg",
+        "title": "Disciples of the 36th Chamber",
+        "type": "movie"
+      },
+      {
+        "id": 64992,
+        "posterPath": "/v5a25FBIPqzVvLqhrBhUvMoB7mk.jpg",
+        "title": "Human Lanterns",
+        "type": "movie"
+      },
+      {
+        "id": 731738,
+        "posterPath": "/x54tAgLfS51fO5EcipNJJ9tfSRK.jpg",
+        "title": "The Paper Tigers",
+        "type": "movie"
+      },
+      {
+        "id": 120143,
+        "posterPath": "/7FN7JBHUN0aIGls5nxlwDAiQpIi.jpg",
+        "title": "The Four",
+        "type": "movie"
+      },
+      {
+        "id": 1499984,
+        "posterPath": "/qLN16AeIjS5P5Kk5B6pBi1Mh1mi.jpg",
+        "title": "Gladiator Underground",
+        "type": "movie"
+      },
+      {
+        "id": 457837,
+        "posterPath": "/ooC6al3vhhECG998ZivkAZUdgst.jpg",
+        "title": "Brotherhood of Blades II: The Infernal Battlefield",
+        "type": "movie"
+      },
+      {
+        "id": 13534,
+        "posterPath": "/31pWUvnGn8ldxj4O95UuH1SOtLm.jpg",
+        "title": "How to Rob a Bank",
+        "type": "movie"
+      },
+      {
+        "id": 46124,
+        "posterPath": "/4bTvTDjcbxdf8NvGTRacr9wM2jh.jpg",
+        "title": "Dragon Fist",
+        "type": "movie"
+      },
+      {
+        "id": 291692,
+        "posterPath": "/d2mXV6VXqpxxv5Zet9xc2rKVpJz.jpg",
+        "title": "Brotherhood of Blades",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -103,11 +208,14 @@
     }
   ],
   "id": 1609125,
-  "keywords": [],
+  "keywords": [
+    "historical fiction",
+    "costume drama"
+  ],
   "languages": [
     {
       "code": "zh",
-      "name": "Mandarin"
+      "name": "Chinese"
     }
   ],
   "omdb": {
@@ -132,8 +240,9 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "手遮天",
   "overview": "Local constable Xue Buyi keeps his distance from corrupt colleagues until he is framed for the theft of thousands of dollars in relief funds. Now he must choose: fight to clear his name or uphold the law he's sworn to obey.",
-  "popularity": 2.3619,
+  "popularity": 2.2453,
   "posterPath": "/8S3Tt4gQudJUsK9jKu5Gy1mDfvb.jpg",
+  "primaryTrailer": null,
   "rating": 6.6,
   "regionGaps": {
     "AE": {
@@ -166,7 +275,7 @@
     }
   },
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -174,7 +283,7 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 17,
+  "voteCount": 18,
   "watchProviders": {
     "US": {
       "ads": [
@@ -187,11 +296,6 @@
           "id": 538,
           "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
           "name": "Plex"
-        },
-        {
-          "id": 2077,
-          "logoPath": "/1gC0K43JMyMtVpqczxvwBp0pkxn.png",
-          "name": "Plex Channel"
         }
       ],
       "buy": [
@@ -245,7 +349,7 @@
           "name": "Fawesome"
         }
       ],
-      "link": "https://www.themoviedb.org/movie/1609125/watch?locale=US",
+      "link": "https://www.themoviedb.org/movie/1609125-shou-zhe-tian/watch?locale=US",
       "rent": [
         {
           "id": 10,

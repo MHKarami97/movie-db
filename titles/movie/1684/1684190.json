@@ -60,6 +60,36 @@
       "id": 6175402,
       "name": "David Todman",
       "profilePath": null
+    },
+    {
+      "character": "Dawn Fanake",
+      "id": 2381490,
+      "name": "Anna Newell",
+      "profilePath": null
+    },
+    {
+      "character": "Troy Beaver",
+      "id": 2252671,
+      "name": "Matthew Thomas Brown",
+      "profilePath": null
+    },
+    {
+      "character": "Mysterious Woman",
+      "id": 6175405,
+      "name": "Ianthe Mellors",
+      "profilePath": null
+    },
+    {
+      "character": "Shelly",
+      "id": 6175406,
+      "name": "Shaina Rae",
+      "profilePath": null
+    },
+    {
+      "character": "Barman",
+      "id": 6175410,
+      "name": "Conor Copley",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -79,7 +109,96 @@
   "externalIds": {
     "imdbId": "tt41606857"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Robert Lang"
+    ],
+    "networks": [],
+    "posters": [
+      "/74pkiEwQRlJwNaheP7kBWQmCSSZ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 70199,
+        "posterPath": "/t98G6rq7UpGGiFdURecUDCiBqaT.jpg",
+        "title": "Dead of Winter",
+        "type": "movie"
+      },
+      {
+        "id": 551994,
+        "posterPath": "/aV9n5MyLZQsoXNfbZG5OOf16IkP.jpg",
+        "title": "The Shed",
+        "type": "movie"
+      },
+      {
+        "id": 1117321,
+        "posterPath": "/dfaN69DMjxGmhuoYkWFmsAYwBT0.jpg",
+        "title": "You'll Never Find Me",
+        "type": "movie"
+      },
+      {
+        "id": 979806,
+        "posterPath": "/3E3TAy3fSksFDJ4TS6maL9xNEgU.jpg",
+        "title": "Shades of Desire",
+        "type": "movie"
+      },
+      {
+        "id": 739901,
+        "posterPath": "/tDmWqD80zzxQZhgSzDEOW2llS0L.jpg",
+        "title": "The Possessed",
+        "type": "movie"
+      },
+      {
+        "id": 14397,
+        "posterPath": "/mxs3ox33B3IWs6jMAS3EZ0TckXm.jpg",
+        "title": "Whisper",
+        "type": "movie"
+      },
+      {
+        "id": 744742,
+        "posterPath": "/1YAperQbfpJETfpPn6ezlWOm1sx.jpg",
+        "title": "The Last Rite",
+        "type": "movie"
+      },
+      {
+        "id": 1130276,
+        "posterPath": "/7AfBMebJS8mEtSV5ymdxEPpgvXb.jpg",
+        "title": "Succubus",
+        "type": "movie"
+      },
+      {
+        "id": 1241674,
+        "posterPath": "/aC892vhMsNwcIUX5UfrsTSy9IL9.jpg",
+        "title": "The Last Breath",
+        "type": "movie"
+      },
+      {
+        "id": 1020696,
+        "posterPath": "/zeiwFQzyMNp6JBwCfSspG5ZcoLp.jpg",
+        "title": "Play Dead",
+        "type": "movie"
+      },
+      {
+        "id": 623520,
+        "posterPath": "/r7U6HTvhFV6z9bvIyPydJeVI3Ao.jpg",
+        "title": "Z",
+        "type": "movie"
+      },
+      {
+        "id": 930600,
+        "posterPath": "/og1FteMFRInoQnlZeWqEn8XpXHh.jpg",
+        "title": "The Deliverance",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Robert Lang"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -101,8 +220,9 @@
   ],
   "originalTitle": "Sweetie",
   "overview": "In the shadow of Hollywood, a young woman chasing stardom slips into a dreamlike spiral where reality fractures and fame reveals itself as a haunting, living force.",
-  "popularity": 0.4093,
+  "popularity": 0.5661,
   "posterPath": "/74pkiEwQRlJwNaheP7kBWQmCSSZ.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -132,7 +252,7 @@
     }
   },
   "runtime": 94,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Planned",
   "tagline": "The Hills remember what we bury. They Hills reward those who give.",
   "theatricalDate": null,

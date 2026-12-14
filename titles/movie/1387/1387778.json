@@ -60,6 +60,18 @@
       "id": 4822186,
       "name": "Laura Guest",
       "profilePath": "/bzMZHfmZXYr43bt1isanIRFoMkb.jpg"
+    },
+    {
+      "character": "Femi",
+      "id": 2058439,
+      "name": "Femi Koleoso",
+      "profilePath": "/1P3Du46FE2TLruStw6uW7UDEco.jpg"
+    },
+    {
+      "character": "Doctor",
+      "id": 3111812,
+      "name": "Parvinder Shergill",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -95,7 +107,63 @@
     "imdbId": "tt35305106",
     "wikidataId": "Q132672655"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/yselGnJ0Z1RQ2eujFcasDjZ0gxr.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Drake Doremus"
+    ],
+    "networks": [],
+    "posters": [
+      "/xmklnFnSynAyY5sabmQLKCbaxSd.jpg",
+      "/5U5eCCWqklThjQZLuAWuNY4kFCc.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 792307,
+        "posterPath": "/kCGlIMHnOm8JPXq3rXM6c5wMxcT.jpg",
+        "title": "Poor Things",
+        "type": "movie"
+      },
+      {
+        "id": 16233,
+        "posterPath": "/wqLSSp1PEzOeCQsLxzlySQUPZrK.jpg",
+        "title": "Tromeo & Juliet",
+        "type": "movie"
+      },
+      {
+        "id": 55106,
+        "posterPath": "/qCBy94qp7D6tGspX3M0ZbkGPQ1g.jpg",
+        "title": "Butterflies Are Free",
+        "type": "movie"
+      },
+      {
+        "id": 1429605,
+        "posterPath": "/8zPExowfpfZOTpS1W4J7G27lH4H.jpg",
+        "title": "F Valentine's Day",
+        "type": "movie"
+      },
+      {
+        "id": 9051,
+        "posterPath": "/uUCr4WTogPnb7LOILL8opxSyxGw.jpg",
+        "title": "10",
+        "type": "movie"
+      },
+      {
+        "id": 46641,
+        "posterPath": "/lil1zu2THmFE0p6vHiqvod1kgIn.jpg",
+        "title": "Today's Special",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Drake Doremus"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -112,7 +180,9 @@
     }
   ],
   "id": 1387778,
-  "keywords": [],
+  "keywords": [
+    "romantic"
+  ],
   "languages": [
     {
       "code": "en",
@@ -121,7 +191,7 @@
   ],
   "originalTitle": "Next Life",
   "overview": "Ivy finds herself confronted with parallel universes in which her life unspools in very different ways set against the modern London jazz scene.",
-  "popularity": 0.7218,
+  "popularity": 0.8044,
   "posterPath": "/5U5eCCWqklThjQZLuAWuNY4kFCc.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -153,7 +223,7 @@
     }
   },
   "runtime": 112,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

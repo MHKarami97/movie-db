@@ -14,7 +14,7 @@
     "imdbRating": 8.5,
     "originalLanguage": "en",
     "originalTitle": "Blue Skies",
-    "popularity": 8.8523,
+    "popularity": 5.1504,
     "posterPath": "/pui0mhQ3ZutkpeSDGA0UN771ioy.jpg",
     "providers": [],
     "rating": 7.2,
@@ -38,7 +38,7 @@
     "id": 324649,
     "originalLanguage": "en",
     "originalTitle": "Liam and Michael",
-    "popularity": 2.1969,
+    "popularity": 2.25,
     "posterPath": null,
     "providers": [],
     "rating": 7,
@@ -61,7 +61,7 @@
     "id": 341167,
     "originalLanguage": "hi",
     "originalTitle": "Kingdom Of Temptation",
-    "popularity": 0.1645,
+    "popularity": 0.3977,
     "posterPath": "/anTcfYBqbTgkTllqDE4itZp1gAh.jpg",
     "providers": [],
     "rating": 0,
@@ -80,7 +80,7 @@
     "id": 341660,
     "originalLanguage": "ja",
     "originalTitle": "ぼくの好きな人が好きな人",
-    "popularity": 1.3793,
+    "popularity": 3.5303,
     "posterPath": "/ymUgVkHzeZU9LRm475F00FlM5Vx.jpg",
     "providers": [],
     "rating": 0,
@@ -101,7 +101,7 @@
     "id": 1859904,
     "originalLanguage": "en",
     "originalTitle": "Fossilist",
-    "popularity": 0.6931,
+    "popularity": 0.7306,
     "posterPath": "/aZ79ccuihV3thJ3q61SORPbeLvz.jpg",
     "providers": [],
     "rating": 0,
@@ -124,7 +124,7 @@
     "id": 344575,
     "originalLanguage": "en",
     "originalTitle": "The Pretentious",
-    "popularity": 0.0791,
+    "popularity": 0.229,
     "posterPath": "/3wjk7288npIemwpZPlllJCq7yBr.jpg",
     "providers": [],
     "rating": 0,
@@ -148,14 +148,66 @@
     "id": 1479429,
     "originalLanguage": "en",
     "originalTitle": "The Surgeon",
-    "popularity": 1.2224,
+    "popularity": 1.3407,
     "posterPath": "/6ZKVnXLGVDErofPGDVHlo96oZUF.jpg",
     "providers": [],
     "rating": 0,
     "releaseTypes": [
       "theatrical"
     ],
+    "rtScore": 100,
     "title": "The Surgeon",
+    "type": "movie",
+    "voteCount": 0
+  },
+  {
+    "countries": [
+      "GB",
+      "US"
+    ],
+    "date": "2027-04-02",
+    "genreIds": [
+      35,
+      53
+    ],
+    "hasTrailer": false,
+    "id": 1559269,
+    "originalLanguage": "en",
+    "originalTitle": "Everybody Wants to F*** Me",
+    "popularity": 2.0541,
+    "posterPath": "/drBcCBZv8oYaqlKoFMoAKg17KVq.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "theatrical"
+    ],
+    "rtScore": 63,
+    "title": "Everybody Wants to F*** Me",
+    "type": "movie",
+    "voteCount": 0
+  },
+  {
+    "countries": [
+      "US"
+    ],
+    "date": "2027-04-02",
+    "genreIds": [
+      27
+    ],
+    "hasTrailer": true,
+    "id": 1573054,
+    "originalLanguage": "en",
+    "originalTitle": "Play House",
+    "popularity": 6.509,
+    "posterPath": "/xklRbyVyO7itKSfC1jONLvGb4lM.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "theatrical",
+      "premiere"
+    ],
+    "rtScore": 100,
+    "title": "Play House",
     "type": "movie",
     "voteCount": 0
   },
@@ -192,7 +244,7 @@
     "id": 320905,
     "originalLanguage": "ja",
     "originalTitle": "カグラバチ",
-    "popularity": 2.4634,
+    "popularity": 2.5659,
     "posterPath": "/lCK1VFDcbY5FJ7OXBsjtcrQEyLA.jpg",
     "providers": [],
     "rating": 0,
@@ -211,7 +263,7 @@
     "id": 336239,
     "originalLanguage": "en",
     "originalTitle": "Компашка",
-    "popularity": 0,
+    "popularity": 0.0371,
     "posterPath": "/u4Lkijd8bHeCa7LpPYxI6gICEH9.jpg",
     "providers": [],
     "rating": 0,
@@ -228,6 +280,58 @@
     ],
     "date": "2027-04-09",
     "genreIds": [
+      878,
+      28,
+      16,
+      12
+    ],
+    "hasTrailer": true,
+    "id": 536097,
+    "originalLanguage": "en",
+    "originalTitle": "Rogue Trooper",
+    "popularity": 2.117,
+    "posterPath": "/tal62MpEZxXdZjtYJFkEVUuIenp.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "theatrical"
+    ],
+    "title": "Rogue Trooper",
+    "type": "movie",
+    "voteCount": 0
+  },
+  {
+    "countries": [
+      "JP"
+    ],
+    "date": "2027-04-09",
+    "genreIds": [
+      16,
+      10751,
+      12,
+      14
+    ],
+    "hasTrailer": true,
+    "id": 1586876,
+    "originalLanguage": "ja",
+    "originalTitle": "映画ちいかわ 人魚の島のひみつ",
+    "popularity": 6.5319,
+    "posterPath": "/2sapvk8OG1rmaS2PquLnfyoMvOS.jpg",
+    "providers": [],
+    "rating": 7.9,
+    "releaseTypes": [
+      "theatrical"
+    ],
+    "title": "Chiikawa the Movie: The Secret of the Mermaid Island",
+    "type": "movie",
+    "voteCount": 15
+  },
+  {
+    "countries": [
+      "GB"
+    ],
+    "date": "2027-04-09",
+    "genreIds": [
       12,
       35
     ],
@@ -235,7 +339,7 @@
     "id": 1799716,
     "originalLanguage": "en",
     "originalTitle": "The Trip to the Northern Lights",
-    "popularity": 1.648,
+    "popularity": 1.6083,
     "posterPath": "/hcobrDOglgCucNKZyicaPL1gS9y.jpg",
     "providers": [],
     "rating": 0,
@@ -247,6 +351,30 @@
     "voteCount": 0
   },
   {
+    "countries": [
+      "JP"
+    ],
+    "date": "2027-04-10",
+    "genreIds": [
+      16,
+      10759
+    ],
+    "hasTrailer": true,
+    "id": 308720,
+    "originalLanguage": "ja",
+    "originalTitle": "幼稚園WARS",
+    "popularity": 5.3162,
+    "posterPath": "/yJqbFO5OHFqh1D7Bw3wCljvAzbM.jpg",
+    "providers": [],
+    "rating": 0,
+    "releaseTypes": [
+      "tv"
+    ],
+    "title": "Kindergarten Wars",
+    "type": "tv",
+    "voteCount": 0
+  },
+  {
     "countries": [],
     "date": "2027-04-11",
     "genreIds": [],
@@ -254,7 +382,7 @@
     "id": 337812,
     "originalLanguage": "en",
     "originalTitle": "开学那天，我被当成传说",
-    "popularity": 0.7012,
+    "popularity": 0.7284,
     "posterPath": "/soxoyIVg3TRnKjc0SgzudcdQoty.jpg",
     "providers": [],
     "rating": 0,
@@ -278,7 +406,7 @@
     "id": 1338346,
     "originalLanguage": "en",
     "originalTitle": "Zanni",
-    "popularity": 0.6545,
+    "popularity": 0.4134,
     "posterPath": "/cO7nq2lUcBour0Vuk7Luiuwvd8c.jpg",
     "providers": [],
     "rating": 0,
@@ -304,13 +432,14 @@
     "id": 1536163,
     "originalLanguage": "en",
     "originalTitle": "Up Against It",
-    "popularity": 1.3899,
-    "posterPath": "/cKiCvoH17UL2KRslgAF52rTMyHn.jpg",
+    "popularity": 1.4795,
+    "posterPath": "/pI8iAUXmMwfKlzNn4sT8VT5TEL0.jpg",
     "providers": [],
     "rating": 0,
     "releaseTypes": [
       "theatrical"
     ],
+    "rtScore": 45,
     "title": "Up Against It",
     "type": "movie",
     "voteCount": 0
@@ -327,7 +456,7 @@
     "id": 291368,
     "originalLanguage": "en",
     "originalTitle": "Wild Things",
-    "popularity": 3.0523,
+    "popularity": 2.3931,
     "posterPath": "/pQ2ZCQOhhssfmKb3MbZg0xJlJEW.jpg",
     "providers": [],
     "rating": 0,
@@ -354,7 +483,7 @@
     "id": 1120556,
     "originalLanguage": "en",
     "originalTitle": "Cliffhanger",
-    "popularity": 1.8289,
+    "popularity": 2.4122,
     "posterPath": "/mcpIKVmDDq7gQ6ndROLxrcAW2f6.jpg",
     "providers": [],
     "rating": 0,
@@ -380,7 +509,7 @@
     "id": 1381087,
     "originalLanguage": "en",
     "originalTitle": "Monitor",
-    "popularity": 1.4387,
+    "popularity": 1.6687,
     "posterPath": "/4mNVblPF1tTRok3PINiQnZW7RMl.jpg",
     "providers": [],
     "rating": 0,
@@ -406,7 +535,7 @@
     "id": 1527075,
     "originalLanguage": "bn",
     "originalTitle": "আন্ধার",
-    "popularity": 0.6996,
+    "popularity": 0.5839,
     "posterPath": "/eopxkt7rLfToAHbqQ0wzOMeKvlM.jpg",
     "providers": [],
     "rating": 0,
@@ -430,19 +559,22 @@
     ],
     "hasTrailer": false,
     "id": 1571654,
+    "imdbRating": 6.1,
+    "metascore": 59,
     "originalLanguage": "en",
     "originalTitle": "Chasing Summer",
-    "popularity": 0.949,
+    "popularity": 1.3152,
     "posterPath": "/d9gHbD9mmak3fBm8iHUxQVDjzi8.jpg",
     "providers": [],
-    "rating": 7.5,
+    "rating": 0,
     "releaseTypes": [
       "theatrical",
       "premiere"
     ],
+    "rtScore": 67,
     "title": "Chasing Summer",
     "type": "movie",
-    "voteCount": 2
+    "voteCount": 0
   },
   {
     "countries": [],
@@ -452,7 +584,7 @@
     "id": 1655014,
     "originalLanguage": "en",
     "originalTitle": "The 08' Club",
-    "popularity": 0.1206,
+    "popularity": 0.2139,
     "posterPath": "/mH0zj2zFGDyBVimYJ0QpM9Av0qR.jpg",
     "providers": [],
     "rating": 0,
@@ -478,7 +610,7 @@
     "id": 256322,
     "originalLanguage": "en",
     "originalTitle": "Motel Transylvania",
-    "popularity": 1.3541,
+    "popularity": 1.0238,
     "posterPath": "/tsTRKaAVSuPuNs8HPniSOIh62Sc.jpg",
     "providers": [],
     "rating": 0,
@@ -510,6 +642,7 @@
       "theatrical",
       "premiere"
     ],
+    "rtScore": 93,
     "title": "Family Movie",
     "type": "movie",
     "voteCount": 0
@@ -527,7 +660,7 @@
     "id": 1437882,
     "originalLanguage": "en",
     "originalTitle": "A Place in Hell",
-    "popularity": 1.5799,
+    "popularity": 1.6993,
     "posterPath": "/bvHeEGtiPK2xDEwTsFQ9c9I1JW.jpg",
     "providers": [],
     "rating": 0,
@@ -551,7 +684,7 @@
     "id": 1464544,
     "originalLanguage": "en",
     "originalTitle": "Sender",
-    "popularity": 1.1855,
+    "popularity": 1.0648,
     "posterPath": "/aGZh3RUGAa0o9THmX4IEEmaIz8N.jpg",
     "providers": [],
     "rating": 0,
@@ -559,6 +692,7 @@
       "theatrical",
       "premiere"
     ],
+    "rtScore": 80,
     "title": "Sender",
     "type": "movie",
     "voteCount": 0
@@ -571,7 +705,7 @@
     "id": 316142,
     "originalLanguage": "en",
     "originalTitle": "A Grand Experiment in Participation",
-    "popularity": 0.4505,
+    "popularity": 0.7821,
     "posterPath": null,
     "providers": [],
     "rating": 0,
@@ -592,7 +726,7 @@
     "id": 317529,
     "originalLanguage": "en",
     "originalTitle": "חבורת טמטום",
-    "popularity": 0.1615,
+    "popularity": 0.3777,
     "posterPath": null,
     "providers": [],
     "rating": 0,
@@ -618,7 +752,7 @@
     "id": 1381087,
     "originalLanguage": "en",
     "originalTitle": "Monitor",
-    "popularity": 1.4387,
+    "popularity": 1.6687,
     "posterPath": "/4mNVblPF1tTRok3PINiQnZW7RMl.jpg",
     "providers": [],
     "rating": 0,
@@ -642,7 +776,7 @@
     "id": 1472841,
     "originalLanguage": "en",
     "originalTitle": "One Second After",
-    "popularity": 1.9327,
+    "popularity": 1.544,
     "posterPath": "/yWsGL2HOVkZ6d23QbBYd8ozBgzM.jpg",
     "providers": [],
     "rating": 0,
@@ -664,7 +798,7 @@
     "id": 1789488,
     "originalLanguage": "en",
     "originalTitle": "CANVASES",
-    "popularity": 0.6473,
+    "popularity": 0.349,
     "posterPath": "/gBWqzIJTat91skNdwmuJA6Ke85d.jpg",
     "providers": [],
     "rating": 0,

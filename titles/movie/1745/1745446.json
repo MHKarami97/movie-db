@@ -50,7 +50,99 @@
   "externalIds": {
     "imdbId": "tt39445906"
   },
-  "fetchedAt": 1796499933973,
+  "extra": {
+    "backdrops": [
+      "/vDLHm9JDvLzqzMWyz4PBytS9dTC.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Luke Spears"
+    ],
+    "networks": [],
+    "posters": [
+      "/wJQjU8AvN5Z2USzGseTL98oZSlB.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 446827,
+        "posterPath": "/sMqyMjzqMi8Nd57iITmzi1fE5rP.jpg",
+        "title": "Prodigy",
+        "type": "movie"
+      },
+      {
+        "id": 347548,
+        "posterPath": "/lz6G41YdOK1CO2qOkoBe6cudofb.jpg",
+        "title": "Containment",
+        "type": "movie"
+      },
+      {
+        "id": 1093995,
+        "posterPath": "/gKNxccXBO8lAyLIxE9R6kmVI3C2.jpg",
+        "title": "Chief of Station",
+        "type": "movie"
+      },
+      {
+        "id": 1023915,
+        "posterPath": "/l67ir3kU53FYd6Vjwhqrkih1H1P.jpg",
+        "title": "2073",
+        "type": "movie"
+      },
+      {
+        "id": 899294,
+        "posterPath": "/5NpXoAi3nEQkEgLO09nmotPfyNa.jpg",
+        "title": "Frank and Penelope",
+        "type": "movie"
+      },
+      {
+        "id": 43549,
+        "posterPath": "/zy6hJYii2PJfMRoUBlULhfuLsgL.jpg",
+        "title": "The Experiment",
+        "type": "movie"
+      },
+      {
+        "id": 763788,
+        "posterPath": "/8RqdjlPjyN59FnMkw5nnpaRXJde.jpg",
+        "title": "Dangerous",
+        "type": "movie"
+      },
+      {
+        "id": 13059,
+        "posterPath": "/qRs8osQJZLItwQER2bzuuK9A0sp.jpg",
+        "title": "The Signal",
+        "type": "movie"
+      },
+      {
+        "id": 932420,
+        "posterPath": "/h89INyaoH16CdlT7q7BtKikIFRy.jpg",
+        "title": "Code 8 Part II",
+        "type": "movie"
+      },
+      {
+        "id": 1083968,
+        "posterPath": "/hhkiqXpfpufwxVrdSftzeKIANl3.jpg",
+        "title": "Locked",
+        "type": "movie"
+      },
+      {
+        "id": 453405,
+        "posterPath": "/49hNtMyJ9Fbapgi2nATtuBYvtBz.jpg",
+        "title": "Gemini Man",
+        "type": "movie"
+      },
+      {
+        "id": 370097,
+        "posterPath": "/loZHFn4RoTeh4t1I4hS01DRYF7q.jpg",
+        "title": "Stormageddon",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Graham Powell",
+      "Matt Bayer"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -70,10 +162,48 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Alexander Aguirre",
+      "Jason Arcaro",
+      "David Dean Bottrell"
+    ],
+    "country": "United States",
+    "director": "Luke Spears",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Action",
+      "Crime",
+      "Sci-Fi"
+    ],
+    "imdbId": "tt39445906",
+    "imdbRating": 5.8,
+    "imdbVotes": 90,
+    "language": "English",
+    "plot": "In a dystopian future where the parole system has been replaced with R.A.P.P. - the Recidivism Accountability Partnership Program - a white collar ex-con must take drastic measures to ensure his survival when he's paired with a so...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYTVmMWU4NDMtNmI4MS00M2VmLWIzM2UtMTg1ODUzMmE4ZDU1XkEyXkFqcGc@._V1_QL75_UY562_CR2,0,380,562_.jpg",
+    "released": "10 Aug 2026",
+    "runtimeMinutes": 84,
+    "writers": [
+      "Matt Bayer",
+      "Graham Powell"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Shackled",
   "overview": "In a dystopian future where the parole system has been replaced with R.A.P.P. - the Recidivism Accountability Partnership Program - a white collar ex-con must take drastic measures to ensure his survival when he's paired with a sociopathic gangster with terminal cancer. One wrong move by either of them could mean the summary execution of them both, via the explosive charges surgically implanted in their hearts as a condition of their release.",
-  "popularity": 0.9507,
+  "popularity": 1.1589,
   "posterPath": "/wJQjU8AvN5Z2USzGseTL98oZSlB.jpg",
+  "primaryTrailer": {
+    "key": "fU2ADhj0xqY",
+    "language": "en",
+    "name": "Shackled | Official Trailer 2026",
+    "official": false,
+    "publishedAt": "2026-07-30",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.7,
   "regionGaps": {
     "AE": {
@@ -103,7 +233,7 @@
     }
   },
   "runtime": 84,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Two Criminals. One Chance. No Way Out.",
   "theatricalDate": null,
@@ -113,8 +243,11 @@
   "videos": [
     {
       "key": "fU2ADhj0xqY",
+      "language": "en",
       "name": "Shackled | Official Trailer 2026",
       "official": false,
+      "publishedAt": "2026-07-30",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

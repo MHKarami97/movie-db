@@ -23,7 +23,7 @@
       "character": "Mrs. Wheadon",
       "id": 62716,
       "name": "BJ Harrison",
-      "profilePath": "/kw3KgdTMCgonWfVQcYiQe7hXYnM.jpg"
+      "profilePath": "/gIJmpKIo5yC94SYnyqM82LWE8oG.jpg"
     },
     {
       "character": "Maria Martinez",
@@ -60,6 +60,48 @@
       "id": 1830111,
       "name": "Zenia Marshall",
       "profilePath": "/xQkfSVp2YiWn0SfGws3aZPl63jV.jpg"
+    },
+    {
+      "character": "Lily Martin",
+      "id": 2909353,
+      "name": "Laura Yenga",
+      "profilePath": "/qr6P2QoVSE7rsiRjZVuRSDUNOyJ.jpg"
+    },
+    {
+      "character": "Kevin Irby",
+      "id": 1928734,
+      "name": "Gavin Langelo",
+      "profilePath": "/tBFFnPzif4Fhzkio9Cd2rvBskKq.jpg"
+    },
+    {
+      "character": "Dalton Barnes",
+      "id": 185330,
+      "name": "Greg Rogers",
+      "profilePath": "/kH2SBMPLE5zQnxSWy8Vi9WEFZnT.jpg"
+    },
+    {
+      "character": "Dooley",
+      "id": 169467,
+      "name": "Danny Wattley",
+      "profilePath": "/aHh87mAQpdacOLnxvwfDJWvayAu.jpg"
+    },
+    {
+      "character": "Maureen Irby",
+      "id": 1235372,
+      "name": "Kate Twa",
+      "profilePath": "/nvlaUCNvak2pV3XylF3zxzbajny.jpg"
+    },
+    {
+      "character": "Jane Reval",
+      "id": 2455204,
+      "name": "Lauren Bradley",
+      "profilePath": "/AvaO8CrJ7q8wxUpnyKQNrV7n1y1.jpg"
+    },
+    {
+      "character": "Deputy",
+      "id": 3964821,
+      "name": "Samantha Glassner",
+      "profilePath": "/AkzFQrAePQt0z7arAZqowj6hJAb.jpg"
     }
   ],
   "companies": [
@@ -67,11 +109,6 @@
       "id": 182197,
       "logoPath": "/oG5cuyTyU4QPpcrD5Zr1JfkwUwA.png",
       "name": "Candy Rock Entertainment"
-    },
-    {
-      "id": 2090,
-      "logoPath": "/jYlUttNqcN5u1pzMQrh5AEhZ27t.png",
-      "name": "Motion Picture Corporation of America"
     },
     {
       "id": 180934,
@@ -87,12 +124,17 @@
       "id": 6345,
       "logoPath": "/pctomojbRLZNdYB0muFoZiaYdPI.png",
       "name": "Lighthouse Pictures"
+    },
+    {
+      "id": 313480,
+      "logoPath": "/fbPLNGItFZ6edFWfRduLsG8fsyN.png",
+      "name": "Happy Accidents"
     }
   ],
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     },
     {
       "code": "CA",
@@ -103,7 +145,100 @@
   "externalIds": {
     "imdbId": "tt39244042"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/vU4IrDePbCIOiDK3lXVwjFODA7o.jpg"
+    ],
+    "certification": "PG",
+    "collection": "The Ainsley McGregor Mysteries Collection",
+    "creators": [],
+    "directors": [
+      "Martin Wood"
+    ],
+    "networks": [],
+    "posters": [
+      "/54a1WSYGAiWBwx7odKktfxI7JKz.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 639254,
+        "posterPath": "/7F68QPWGpQalpMeGVTGZjoWYvKi.jpg",
+        "title": "Crossword Mysteries: Proposing Murder",
+        "type": "movie"
+      },
+      {
+        "id": 639289,
+        "posterPath": "/rkFB81pZF0iJLxM0Hd4LzOXcIaO.jpg",
+        "title": "Crossword Mysteries: Abracadaver",
+        "type": "movie"
+      },
+      {
+        "id": 793465,
+        "posterPath": "/ujQEazbtIX9WnbXE9ZyJClabFiL.jpg",
+        "title": "Aurora Teagarden Mysteries: Til Death Do Us Part",
+        "type": "movie"
+      },
+      {
+        "id": 661329,
+        "posterPath": "/p6XxEalyrxAaXEWrBP7ZUxq9sbS.jpg",
+        "title": "Riddled with Deceit: A Martha's Vineyard Mystery",
+        "type": "movie"
+      },
+      {
+        "id": 784410,
+        "posterPath": "/7AC6r7wgq8gToysiVSZYlRnB4Rs.jpg",
+        "title": "Crossword Mysteries: Riddle Me Dead",
+        "type": "movie"
+      },
+      {
+        "id": 681638,
+        "posterPath": "/s0Jh029ZNtTmjEG8X4DUblFN8nl.jpg",
+        "title": "Aurora Teagarden Mysteries: Heist and Seek",
+        "type": "movie"
+      },
+      {
+        "id": 783508,
+        "posterPath": "/6H2nRC9GaFQNpMSzY54tGnGorNr.jpg",
+        "title": "Crossword Mysteries: Terminal Descent",
+        "type": "movie"
+      },
+      {
+        "id": 936897,
+        "posterPath": "/7quPRcCVUmMBxKO58QwPuIADtYG.jpg",
+        "title": "Curious Caterer: Dying for Chocolate",
+        "type": "movie"
+      },
+      {
+        "id": 793425,
+        "posterPath": "/5iMpl5atiDdG8GHZTAHPOhPDhGt.jpg",
+        "title": "Aurora Teagarden Mysteries: How to Con A Con",
+        "type": "movie"
+      },
+      {
+        "id": 606462,
+        "posterPath": "/zzrV6Zf06GmQuNxtHOzmJImtYjx.jpg",
+        "title": "Mystery 101: Playing Dead",
+        "type": "movie"
+      },
+      {
+        "id": 416417,
+        "posterPath": "/dVsTv0I24Z3QHTCW6aXv9QzIyT0.jpg",
+        "title": "Miss Marple: They Do It with Mirrors",
+        "type": "movie"
+      },
+      {
+        "id": 741755,
+        "posterPath": "/mc5SHXpgl8D5R6AqMF4SvS46bSA.jpg",
+        "title": "Aurora Teagarden Mysteries: Reunited and It Feels So Deadly",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Robin Dunne"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -123,11 +258,44 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Candace Cameron Bure",
+      "Aaron Ashmore",
+      "Robin Dunne"
+    ],
+    "awards": "1 nomination total",
+    "director": "Martin Wood",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Mystery",
+      "Crime"
+    ],
+    "imdbId": "tt39244042",
+    "imdbRating": 7.1,
+    "imdbVotes": 441,
+    "plot": "Ainsley McGregor is enjoying small-town routines until murder disrupts again. When a respected local watchmaker is found dead, the close-knit community is shaken, and suspicion quickly spreads among friends, customers, and competi...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTUzZjMxNTUtNTZhMy00NmE3LWIxZWQtYzc0NmQ1N2IyY2E1XkEyXkFqcGc@._V1_QL75_UY562_CR36,0,380,562_.jpg",
+    "rated": "TV-PG",
+    "released": "10 Jan 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Ainsley McGregor Mysteries: A Case For the Watchmaker",
   "overview": "Ainsley McGregor thought craft markets and book clubs, not corpses, would define her new life back home in Sweet River. That is until a beloved member of the book club raises a cold case involving her late husband who was found murdered over his rare antique watch. Ainsley springs into action to untangle a web of small town secrets before the killer winds the clock down on the next victim.",
-  "popularity": 1.414,
+  "popularity": 1.504,
   "posterPath": "/54a1WSYGAiWBwx7odKktfxI7JKz.jpg",
-  "rating": 7.9,
+  "primaryTrailer": {
+    "key": "p7nT9F1LFS4",
+    "language": "en",
+    "name": "Trailer",
+    "official": true,
+    "publishedAt": "2026-01-08",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 8.1,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -157,7 +325,7 @@
     }
   },
   "runtime": 84,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Every watch tells a story… this one hides a murder.",
   "theatricalDate": null,
@@ -167,12 +335,15 @@
   "videos": [
     {
       "key": "p7nT9F1LFS4",
+      "language": "en",
       "name": "Trailer",
       "official": true,
+      "publishedAt": "2026-01-08",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 7,
+  "voteCount": 8,
   "watchProviders": {
     "US": {
       "ads": [],

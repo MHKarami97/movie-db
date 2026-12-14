@@ -60,6 +60,24 @@
       "id": 1279686,
       "name": "Azri Iskandar",
       "profilePath": "/1R6PcXjESdvZ9mNaAVumyjOmdgn.jpg"
+    },
+    {
+      "character": "",
+      "id": 4349716,
+      "name": "Levix Lam",
+      "profilePath": "/wGKXTkkquzJG3ZXeoeprsiojH1W.jpg"
+    },
+    {
+      "character": "",
+      "id": 5968587,
+      "name": "Ee Chiou Huey",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 2096511,
+      "name": "Ribbon Ooi",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -88,7 +106,94 @@
     "imdbId": "tt33184184",
     "wikidataId": "Q136691773"
   },
-  "fetchedAt": 1793554197690,
+  "extra": {
+    "backdrops": [
+      "/jpedk88JIPOzXjA06fnMYS8eI9N.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Peiji Wu"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 28148,
+        "posterPath": "/6uUMJelRS3CGFehLyspQOS1R4z6.jpg",
+        "title": "Ninja III: The Domination",
+        "type": "movie"
+      },
+      {
+        "id": 1036561,
+        "posterPath": "/67ZsRKbItt6B1yHlsJKgfPWOyuJ.jpg",
+        "title": "Shadow Master",
+        "type": "movie"
+      },
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 14172,
+        "posterPath": "/xC4QHeyTM5KeFwNwEY1zcTiCUB3.jpg",
+        "title": "Wake of Death",
+        "type": "movie"
+      },
+      {
+        "id": 27342,
+        "posterPath": "/uA32G48OnKutmWdifMSi9hp2jed.jpg",
+        "title": "Malone",
+        "type": "movie"
+      },
+      {
+        "id": 1142414,
+        "posterPath": "/46Um9OTHNA390mMxwpSSc2m35Zp.jpg",
+        "title": "Cheat",
+        "type": "movie"
+      },
+      {
+        "id": 23305,
+        "posterPath": "/wXYKA6s6iFSYerh0nwb2zySFKvB.jpg",
+        "title": "The Warrior",
+        "type": "movie"
+      },
+      {
+        "id": 1029235,
+        "posterPath": "/qpdFKDvJS7oLKTcBLXOaMwUESbs.jpg",
+        "title": "Azrael",
+        "type": "movie"
+      },
+      {
+        "id": 916605,
+        "posterPath": "/bSqpOGzaKBdGkBLmcm1JJIVryYy.jpg",
+        "title": "The Infernal Machine",
+        "type": "movie"
+      },
+      {
+        "id": 187,
+        "posterPath": "/cByFo9vMktkRsZ6ji6FvOZggBWv.jpg",
+        "title": "Sin City",
+        "type": "movie"
+      },
+      {
+        "id": 30694,
+        "posterPath": "/nhQwgcIDD5XcKWLMLyrgqY4bFZd.jpg",
+        "title": "The Resurrected",
+        "type": "movie"
+      },
+      {
+        "id": 180894,
+        "posterPath": "/f4i1wzuyFXv6NHREAy4fPPGSH7E.jpg",
+        "title": "Ninja: Shadow of a Tear",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -117,14 +222,39 @@
     },
     {
       "code": "zh",
-      "name": "Mandarin"
+      "name": "Chinese"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Supassra Thanachat",
+      "Philip Keung",
+      "Glenn Yong"
+    ],
+    "awards": "1 win total",
+    "country": "Malaysia, Thailand, Singapore",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Thriller"
+    ],
+    "imdbId": "tt33184184",
+    "language": "Thai, English, Malay, Mandarin",
+    "plot": "The story begins with local property developer Song Longchen, who secretly employs black magic-known as Hexing-to seize control of valuable land parcels. His schemes leave behind a trail of unexplained deaths, which authorities di...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNWYyYjQ0YTUtMmRhOS00MmNiLWI5MTktZGZjMGJiOTRkZDZlXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "19 Mar 2026",
+    "runtimeMinutes": 97,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "蛊降",
   "overview": "Local property developer Song Longchen secretly employs black magic—known as Hexing—to seize control of valuable land parcels. His schemes leave behind a trail of unexplained deaths, which authorities dismiss as mere accidents due to widespread skepticism toward the supernatural.",
-  "popularity": 1.8418,
+  "popularity": 1.3537,
   "posterPath": "/wo8gufc4mGfu8Fejbn9nTRmuXYp.jpg",
-  "rating": 5.8,
+  "primaryTrailer": null,
+  "rating": 5.2,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -149,7 +279,7 @@
   },
   "releaseDates": {},
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -157,6 +287,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 5,
+  "voteCount": 6,
   "watchProviders": {}
 }

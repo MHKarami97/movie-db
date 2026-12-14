@@ -1,5 +1,5 @@
 {
-  "backdropPath": "/eOzoF6eutcVQ9t4D7sZFU3ZVcxP.jpg",
+  "backdropPath": "/uMj8mIWwLexZ5YqJMg1S2VVZtn6.jpg",
   "cast": [
     {
       "character": "Sedera Menike",
@@ -58,7 +58,98 @@
     "instagramId": "ekageisokarifilm",
     "wikidataId": "Q85758771"
   },
-  "fetchedAt": 1795031469102,
+  "extra": {
+    "backdrops": [
+      "/uMj8mIWwLexZ5YqJMg1S2VVZtn6.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Jackson Anthony"
+    ],
+    "networks": [],
+    "posters": [
+      "/2FFhWyl4TxeJ3XwCfAPnQmdokJw.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 461115,
+        "posterPath": "/dAm0OgBJIuWq5HU9r3iQCenYuvA.jpg",
+        "title": "Radium Girls",
+        "type": "movie"
+      },
+      {
+        "id": 70925,
+        "posterPath": "/tMOAXwYuXCCmj7DvJW1e3Wafeib.jpg",
+        "title": "Oranges and Sunshine",
+        "type": "movie"
+      },
+      {
+        "id": 684281,
+        "posterPath": "/j2QwbzBQNEw0Wx8ijiCqDZv3TVP.jpg",
+        "title": "Adventures of a Mathematician",
+        "type": "movie"
+      },
+      {
+        "id": 41478,
+        "posterPath": "/gxGOkt6WBhSIdZiQqyVEccRURVv.jpg",
+        "title": "Panther",
+        "type": "movie"
+      },
+      {
+        "id": 58882,
+        "posterPath": "/lhhlq19I9BjcfmGLZc7SzHQULo0.jpg",
+        "title": "Snow Flower and the Secret Fan",
+        "type": "movie"
+      },
+      {
+        "id": 943822,
+        "posterPath": "/x3PIk93PTbxT88ohfeb26L1VpZw.jpg",
+        "title": "Prizefighter: The Life of Jem Belcher",
+        "type": "movie"
+      },
+      {
+        "id": 763144,
+        "posterPath": "/co1GhkWdgt2J0LRTEJjHntkMrj3.jpg",
+        "title": "The Last Rifleman",
+        "type": "movie"
+      },
+      {
+        "id": 245168,
+        "posterPath": "/y706qec117bN2S7XgCs2Yz8jEfv.jpg",
+        "title": "Suffragette",
+        "type": "movie"
+      },
+      {
+        "id": 1286656,
+        "posterPath": "/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+        "title": "I Play Rocky",
+        "type": "movie"
+      },
+      {
+        "id": 40113,
+        "posterPath": "/q2npPf6898vk78b20DPpcglyNcA.jpg",
+        "title": "The Pentagon Papers",
+        "type": "movie"
+      },
+      {
+        "id": 777270,
+        "posterPath": "/3mInLZyPOVLsZRsBwNHi3UJXXnm.jpg",
+        "title": "Belfast",
+        "type": "movie"
+      },
+      {
+        "id": 413337,
+        "posterPath": "/uLH92vwvTlOjnSCG5JqJtH1fT9p.jpg",
+        "title": "Girl in the Box",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jackson Anthony"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -71,17 +162,31 @@
     }
   ],
   "id": 1519552,
-  "keywords": [],
+  "keywords": [
+    "sinhala",
+    "sinhala cinema",
+    "queer",
+    "jackson anthony"
+  ],
   "languages": [
     {
       "code": "si",
-      "name": "Sinhalese"
+      "name": "Sinhala"
     }
   ],
   "originalTitle": "එක ගෙයි සොකරි",
   "overview": "The story dated back to 1930s prior to Soulbury constitutional reforms. In a rural hilly village called Akiriyankumbura in Wellassa, a beautiful girl, Sedera Menike is protected by her two brothers Dingira and Dungura.",
-  "popularity": 2.074,
-  "posterPath": "/3XUETEm3fA8OX4HeKdbwulUUuOY.jpg",
+  "popularity": 1.4562,
+  "posterPath": "/jwjrcs4SF8Rhig80h5kpocnbL88.jpg",
+  "primaryTrailer": {
+    "key": "fX3FsMZ7Vdg",
+    "language": "en",
+    "name": "Eka Gei Sokari (එක ගෙයි සොකරි) - Official Trailer (HD)",
+    "official": false,
+    "publishedAt": "2020-01-08",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -107,9 +212,9 @@
   },
   "releaseDates": {},
   "runtime": 115,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
-  "tagline": "",
+  "tagline": "Fraternal polyandry meets Sokari folk tradition in 1930s Wellassa",
   "theatricalDate": null,
   "title": "Eka Gei Sokari",
   "translations": {},
@@ -117,8 +222,11 @@
   "videos": [
     {
       "key": "fX3FsMZ7Vdg",
+      "language": "en",
       "name": "Eka Gei Sokari (එක ගෙයි සොකරි) - Official Trailer (HD)",
       "official": false,
+      "publishedAt": "2020-01-08",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

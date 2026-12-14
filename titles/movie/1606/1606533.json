@@ -64,7 +64,102 @@
     "imdbId": "tt39112946",
     "wikidataId": "Q137925455"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/eACBn3ICoAVwwD5MjnZoRkoNtU3.jpg",
+      "/thZu6nOzJqpU6sCmVvCRxRaO4xg.jpg",
+      "/hRbAZX0d9J24k4P1ELYxJ2wbNu6.jpg",
+      "/xxxxULOS5EEBsHqDHHXCu6wXmY2.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Simone Manetti"
+    ],
+    "networks": [],
+    "posters": [
+      "/yFGlXBuFPjL00LGoZx2EtssmxTK.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 13364,
+        "posterPath": "/4FSBT712p6OwawSqLCkloNSqMaM.jpg",
+        "title": "Deliver Us from Evil",
+        "type": "movie"
+      },
+      {
+        "id": 1723460,
+        "posterPath": "/9CmyFXKqQRVbGGxyJE6kp7fhrHa.jpg",
+        "title": "A Toxic Love Story",
+        "type": "movie"
+      },
+      {
+        "id": 47426,
+        "posterPath": "/8JwbicUe7NsPk6azviHzUGpXT41.jpg",
+        "title": "South of the Border",
+        "type": "movie"
+      },
+      {
+        "id": 42314,
+        "posterPath": "/2iEgEoMP1S2YWKkYkwm8cgg2bBN.jpg",
+        "title": "Looking for Richard",
+        "type": "movie"
+      },
+      {
+        "id": 751490,
+        "posterPath": "/mA76drf6b9UdtbIJDBU5hci8QPu.jpg",
+        "title": "The Mole: Undercover in North Korea",
+        "type": "movie"
+      },
+      {
+        "id": 21710,
+        "posterPath": "/26KoTqt7297hMcyU98hzlENhZJc.jpg",
+        "title": "Fuck",
+        "type": "movie"
+      },
+      {
+        "id": 124074,
+        "posterPath": "/6hg10wOuq3rtam7tmJChyuIXFeS.jpg",
+        "title": "Mea Maxima Culpa: Silence in the House of God",
+        "type": "movie"
+      },
+      {
+        "id": 1461714,
+        "posterPath": "/6KpfMouMavYr1UwTz6612YhYjbs.jpg",
+        "title": "My Mom Jayne",
+        "type": "movie"
+      },
+      {
+        "id": 1758536,
+        "posterPath": "/8MmN3JmgscGiAP3bUlrc2rLsGDq.jpg",
+        "title": "The Widower: 'Til Death Do Us Part",
+        "type": "movie"
+      },
+      {
+        "id": 493099,
+        "posterPath": "/vIenhDe9DuvxODJOIpMjBheYlcS.jpg",
+        "title": "RBG",
+        "type": "movie"
+      },
+      {
+        "id": 239459,
+        "posterPath": "/uI6dU5hbhskkgA7TQL0qq74ALjR.jpg",
+        "title": "No Half Measures: Creating the Final Season of Breaking Bad",
+        "type": "movie"
+      },
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Matteo Billi",
+      "Emanuele Cava"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -73,7 +168,11 @@
     }
   ],
   "id": 1606533,
-  "keywords": [],
+  "keywords": [
+    "dictatorship",
+    "courtroom",
+    "injustice"
+  ],
   "languages": [
     {
       "code": "it",
@@ -82,8 +181,9 @@
   ],
   "originalTitle": "Giulio Regeni - Tutto il male del mondo",
   "overview": "The events related to the death of Giulio Regeni, kidnapped, tortured and killed in Egypt, with the reconstruction of his family and lawyer Alessandra Ballerini, showing the stages of the kidnapping, the torture and killing.",
-  "popularity": 0.6803,
+  "popularity": 1.1045,
   "posterPath": "/yFGlXBuFPjL00LGoZx2EtssmxTK.jpg",
+  "primaryTrailer": null,
   "rating": 7.6,
   "regionGaps": {
     "AE": {
@@ -109,7 +209,7 @@
   },
   "releaseDates": {},
   "runtime": 96,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

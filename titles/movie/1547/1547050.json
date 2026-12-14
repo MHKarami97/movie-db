@@ -19,7 +19,99 @@
   "externalIds": {
     "imdbId": "tt38644597"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/v4cXkoBCUTk1IVdbUVqx9ZgWtju.jpg",
+      "/32osZGF8DJrdnNJmOMeHWWLr00d.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Lautaro Esposito"
+    ],
+    "homepage": "https://lalioficial.com/",
+    "networks": [],
+    "posters": [
+      "/cz6U9ot1XKRjw8OMMAb3XKSGhnA.jpg",
+      "/5P5QxjBj7vDu3L8h7yiQET5W9Re.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 668800,
+        "posterPath": "/sHVeVCNhlY2asvoGsSMP5HOLbCI.jpg",
+        "title": "David Byrne's American Utopia",
+        "type": "movie"
+      },
+      {
+        "id": 1171861,
+        "posterPath": "/9BWy7bgE4nTXf7hhooFNqVBJXgU.jpg",
+        "title": "The Last Repair Shop",
+        "type": "movie"
+      },
+      {
+        "id": 1400784,
+        "posterPath": "/9dNDTnc2KsX7g73V5l1D0YCAQqa.jpg",
+        "title": "Selena y Los Dinos: A Family's Legacy",
+        "type": "movie"
+      },
+      {
+        "id": 653567,
+        "posterPath": "/z1HiEB1UEfdA5fPkngekjQ2vlCC.jpg",
+        "title": "Miss Americana",
+        "type": "movie"
+      },
+      {
+        "id": 769234,
+        "posterPath": "/vNc07FNh70eFEWOz4wGhkneYbNg.jpg",
+        "title": "Dua Lipa: Studio 2054",
+        "type": "movie"
+      },
+      {
+        "id": 79201,
+        "posterPath": "/vIIrzyd2RI5uXwVtvJm28gU34kK.jpg",
+        "title": "God Bless Ozzy Osbourne",
+        "type": "movie"
+      },
+      {
+        "id": 923403,
+        "posterPath": "/4MPsj31FTnfXg1NO93lzr3PqNuE.jpg",
+        "title": "The Beatles: Get Back - The Rooftop Concert",
+        "type": "movie"
+      },
+      {
+        "id": 412924,
+        "posterPath": "/gMHLEKTB22J212To1gSnundcIhH.jpg",
+        "title": "Supersonic",
+        "type": "movie"
+      },
+      {
+        "id": 30939,
+        "posterPath": "/rkKZ6og6pS7TEbhCG0J6JFHXyFy.jpg",
+        "title": "Metallica: Pride, Passion and Glory - Three Nights in Mexico City",
+        "type": "movie"
+      },
+      {
+        "id": 290382,
+        "posterPath": "/oFPVC3ival04a9Yijm716QXOsCA.jpg",
+        "title": "Roger Waters The Wall",
+        "type": "movie"
+      },
+      {
+        "id": 1123287,
+        "posterPath": "/fVC6z68GbLHqf4LCgJUGfArlzXb.jpg",
+        "title": "Milli Vanilli",
+        "type": "movie"
+      },
+      {
+        "id": 1031774,
+        "posterPath": "/5LOKk1Ca1YaCb3EjTEMDJdPbQxN.jpg",
+        "title": "Thriller 40",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -32,7 +124,14 @@
     }
   ],
   "id": 1547050,
-  "keywords": [],
+  "keywords": [
+    "recital",
+    "lgbt",
+    "documentary",
+    "music",
+    "intimate",
+    "inspirador"
+  ],
   "languages": [
     {
       "code": "es",
@@ -41,8 +140,9 @@
   ],
   "originalTitle": "Lali: La que le gana al tiempo",
   "overview": "This documentary follows Lali in her return after four years away from the stage, showcasing the personal journey that led her to become the artist we know today.",
-  "popularity": 0.5397,
+  "popularity": 0.5166,
   "posterPath": "/cz6U9ot1XKRjw8OMMAb3XKSGhnA.jpg",
+  "primaryTrailer": null,
   "rating": 5.8,
   "regionGaps": {
     "AE": {
@@ -72,7 +172,7 @@
     }
   },
   "runtime": 74,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

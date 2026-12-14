@@ -60,6 +60,18 @@
       "id": 5426462,
       "name": "Danielle Titus",
       "profilePath": "/oDs3OlALCKuwlI5B2imBaPDzt7H.jpg"
+    },
+    {
+      "character": "Peter Neal",
+      "id": 5865561,
+      "name": "Andrew Tong",
+      "profilePath": null
+    },
+    {
+      "character": "Coyotl",
+      "id": 5865562,
+      "name": "Michael James Vargas",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -87,7 +99,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2025-12-19",
@@ -95,7 +107,112 @@
     "imdbId": "tt38043316",
     "wikidataId": "Q138018696"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/ryA5uYC7mVZv9dEnAGvL9Iv8kVZ.jpg",
+      "/aDpxvzA1vFGpiKrbFOcrRZ6M8Kl.jpg",
+      "/be4qrnnj6BDuPe96F4C2sEgd7e0.jpg",
+      "/aAG5Lm1davX8A4vu7epDI64gqs0.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Marcel Walz"
+    ],
+    "homepage": "https://theasylum.cc/",
+    "networks": [],
+    "posters": [
+      "/yphysF14qWFvrIbFVg3vEnbudwT.jpg",
+      "/7rp8NJ0IpDe4xB3wF3A08N7WCvt.jpg",
+      "/9vWrlPACfoSdzcm6sfwgT2G6ygO.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 522016,
+        "posterPath": "/xef9Ht77B2igqZv754HNdW8qZCk.jpg",
+        "title": "The 355",
+        "type": "movie"
+      },
+      {
+        "id": 487186,
+        "posterPath": "/liLQ8EFzHN06eFZ9KQMDK6cmGaK.jpg",
+        "title": "Halo: Nightfall",
+        "type": "movie"
+      },
+      {
+        "id": 1058537,
+        "posterPath": "/dKdKUSGQ9E0G73WPr9xIHrofpkT.jpg",
+        "title": "Angels Fallen: Warriors of Peace",
+        "type": "movie"
+      },
+      {
+        "id": 1016414,
+        "posterPath": "/tdp4Ahg8BgpLqPFIi7LLMwqiDt.jpg",
+        "title": "Street Fighter: Assassin's Fist The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 39373,
+        "posterPath": "/wSrOPgDqdLuqL5cmQ0AgJ1FtUpg.jpg",
+        "title": "Jack Hunter and the Star of Heaven",
+        "type": "movie"
+      },
+      {
+        "id": 53850,
+        "posterPath": "/i5WRZ8HPDwRvvJySTbd6OoqEJri.jpg",
+        "title": "Basilisk: The Serpent King",
+        "type": "movie"
+      },
+      {
+        "id": 181812,
+        "posterPath": "/db32LaOibwEliAmSL2jjDF6oDdj.jpg",
+        "title": "Star Wars: The Rise of Skywalker",
+        "type": "movie"
+      },
+      {
+        "id": 32051,
+        "posterPath": "/4ezD93ytLd8707j3Qvg53Mpz5ff.jpg",
+        "title": "Race with the Devil",
+        "type": "movie"
+      },
+      {
+        "id": 615656,
+        "posterPath": "/4m1Au3YkjqsxF8iwQy0fPYSxE0h.jpg",
+        "title": "Meg 2: The Trench",
+        "type": "movie"
+      },
+      {
+        "id": 297761,
+        "posterPath": "/sk3FZgh3sRrmr8vyhaitNobMcfh.jpg",
+        "title": "Suicide Squad",
+        "type": "movie"
+      },
+      {
+        "id": 258489,
+        "posterPath": "/eJrfz178xBGlxjDGxnBXTzWWa4w.jpg",
+        "title": "The Legend of Tarzan",
+        "type": "movie"
+      },
+      {
+        "id": 592689,
+        "posterPath": "/lelNkBnjIi4N1uQBV2TnODgS9UT.jpg",
+        "title": "Marvel Rising: Playing with Fire",
+        "type": "movie"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "FrankP979",
+        "content": "This is a B style horror, action, thriller film.  I enjoyed this simple Horror movie.  If youu accept this movie as a child, it will keep you on the edge of your seat.",
+        "url": "https://www.themoviedb.org/review/6a39dc2f0cb49f8e97bf5fd9"
+      }
+    ],
+    "writers": [
+      "Ryan Ebert",
+      "Marc Gottlieb"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -112,7 +229,9 @@
     }
   ],
   "id": 1595325,
-  "keywords": [],
+  "keywords": [
+    "snake"
+  ],
   "languages": [
     {
       "code": "en",
@@ -145,9 +264,18 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "The Anacondas",
   "overview": "Explorers in Mexico uncover the ruins of an ancient snake-worshiping civilization. Celebration turns to horror when they awaken an ever-growing anaconda, starved of human sacrifices for centuries. Now, the team must band together to survive.",
-  "popularity": 2.2512,
+  "popularity": 2.8822,
   "posterPath": "/yphysF14qWFvrIbFVg3vEnbudwT.jpg",
-  "rating": 3.6,
+  "primaryTrailer": {
+    "key": "isictB6aypQ",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2025-12-19",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 3.7,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -180,7 +308,7 @@
     }
   },
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "You're hisstory!",
   "theatricalDate": null,
@@ -190,12 +318,15 @@
   "videos": [
     {
       "key": "isictB6aypQ",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2025-12-19",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 17,
+  "voteCount": 26,
   "watchProviders": {
     "GB": {
       "ads": [
@@ -272,19 +403,9 @@
           "name": "Plex"
         },
         {
-          "id": 2077,
-          "logoPath": "/1gC0K43JMyMtVpqczxvwBp0pkxn.png",
-          "name": "Plex Channel"
-        },
-        {
           "id": 613,
           "logoPath": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png",
           "name": "Amazon Prime Video Free with Ads"
-        },
-        {
-          "id": 1963,
-          "logoPath": "/n6E9OeoQicCDd43PnLsMpVIVYFK.png",
-          "name": "Xumo Play"
         },
         {
           "id": 73,

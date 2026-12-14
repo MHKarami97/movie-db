@@ -50,7 +50,101 @@
   "externalIds": {
     "imdbId": "tt27834186"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/kUtr1b9CgAmR6bty0XBG1tqjfRv.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Justin Kuhn"
+    ],
+    "networks": [],
+    "posters": [
+      "/f23tQmbHtSTjOXuENgOjNbtk7Fi.jpg",
+      "/tmpEsNHc5AVhcgG1tcZUamaxih9.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1499984,
+        "posterPath": "/qLN16AeIjS5P5Kk5B6pBi1Mh1mi.jpg",
+        "title": "Gladiator Underground",
+        "type": "movie"
+      },
+      {
+        "id": 763025,
+        "posterPath": "/2tkwrelJopWtF75LYyXNzk494nL.jpg",
+        "title": "Never Back Down: Revolt",
+        "type": "movie"
+      },
+      {
+        "id": 931642,
+        "posterPath": "/gCOSDDyN0qA8rGoVwsZc72v3RuZ.jpg",
+        "title": "Lights Out",
+        "type": "movie"
+      },
+      {
+        "id": 36884,
+        "posterPath": "/3r3ENoHaOt4dUrqRKiKa3sqfMa0.jpg",
+        "title": "No Retreat, No Surrender 3: Blood Brothers",
+        "type": "movie"
+      },
+      {
+        "id": 1340102,
+        "posterPath": "/ezFIXWTbIXlBuZ4kKgto4N3i3of.jpg",
+        "title": "Lion Fist",
+        "type": "movie"
+      },
+      {
+        "id": 62328,
+        "posterPath": "/1WcxVQBsXG6EQlNJd8vcF4oFTg4.jpg",
+        "title": "Shootfighter: Fight to the Death",
+        "type": "movie"
+      },
+      {
+        "id": 440777,
+        "posterPath": "/iI9c8XNdPuwB4RYbHMd62QNhoRK.jpg",
+        "title": "Female Fight Squad",
+        "type": "movie"
+      },
+      {
+        "id": 1292415,
+        "posterPath": "/7NrvUI3vnW8H3rD7ExKcTL7KRcQ.jpg",
+        "title": "Beast",
+        "type": "movie"
+      },
+      {
+        "id": 697064,
+        "posterPath": "/z0r3YjyJSLqf6Hz0rbBAnEhNXQ7.jpg",
+        "title": "Beckman",
+        "type": "movie"
+      },
+      {
+        "id": 696007,
+        "posterPath": "/pVmhj0GviejGyPucs2JkyJ3NdZu.jpg",
+        "title": "Legacy",
+        "type": "movie"
+      },
+      {
+        "id": 592643,
+        "posterPath": "/Foi2Via2fIACRJMB4934D5MP3j.jpg",
+        "title": "Embattled",
+        "type": "movie"
+      },
+      {
+        "id": 445993,
+        "posterPath": "/9dbZqft6gS34f4qVncU6APBAKWU.jpg",
+        "title": "The Marine 5: Battleground",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jim Burleson",
+      "Brett Dismuke",
+      "Justin Kuhn"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -68,8 +162,17 @@
   ],
   "originalTitle": "Hands",
   "overview": "In a world of elite underground fighters, a couple tries to prove they are the best against a greedy rival and a merciless hired gun. They soon have to choose between winning and vengeance.",
-  "popularity": 0.9306,
+  "popularity": 0.975,
   "posterPath": "/f23tQmbHtSTjOXuENgOjNbtk7Fi.jpg",
+  "primaryTrailer": {
+    "key": "F7gmeUEuvJQ",
+    "language": "en",
+    "name": "Hands | Official Trailer | ALLBLK Original Film",
+    "official": true,
+    "publishedAt": "2025-12-17",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.6,
   "regionGaps": {
     "AE": {
@@ -99,7 +202,7 @@
     }
   },
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -109,8 +212,11 @@
   "videos": [
     {
       "key": "F7gmeUEuvJQ",
+      "language": "en",
       "name": "Hands | Official Trailer | ALLBLK Original Film",
       "official": true,
+      "publishedAt": "2025-12-17",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

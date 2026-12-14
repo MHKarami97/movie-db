@@ -47,7 +47,96 @@
   "externalIds": {
     "imdbId": "tt41256131"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/vet2X6O42OmeE2Ie9TPxegBPoZE.jpg",
+      "/yIik3KSe57z2kMoVHWv2KWFbDGY.jpg",
+      "/uxRCmkjRGLu80AvpLEx9uQhhzt9.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Norbert Busè"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 467062,
+        "posterPath": "/2AAvIR2PHoxNITgLDOkXXlWLlua.jpg",
+        "title": "Spielberg",
+        "type": "movie"
+      },
+      {
+        "id": 81167,
+        "posterPath": "/WyMPd6dcMUw58QIwb3XPci4Vkq.jpg",
+        "title": "Woody Allen: A Documentary",
+        "type": "movie"
+      },
+      {
+        "id": 191720,
+        "posterPath": "/maxjevZcGbfrp55XRk4gcZGeJVd.jpg",
+        "title": "Jodorowsky's Dune",
+        "type": "movie"
+      },
+      {
+        "id": 1112547,
+        "posterPath": "/erEJByCPNjwpOk34XAZXQvKEJnJ.jpg",
+        "title": "Anselm",
+        "type": "movie"
+      },
+      {
+        "id": 513650,
+        "posterPath": "/sEDFCnb226Yw7B4pdNEpfIGICPZ.jpg",
+        "title": "The Eyes of Orson Welles",
+        "type": "movie"
+      },
+      {
+        "id": 631143,
+        "posterPath": "/rGPwMYUeygsUAmo0NS8IPlhQEfH.jpg",
+        "title": "QT8: The First Eight",
+        "type": "movie"
+      },
+      {
+        "id": 101267,
+        "posterPath": "/yPW5Lmptt7z8rCYtVYjkpyjI3SY.jpg",
+        "title": "Katy Perry: Part of Me",
+        "type": "movie"
+      },
+      {
+        "id": 72694,
+        "posterPath": "/SUuNG1l918uBNMZZRDrUQMvwzt.jpg",
+        "title": "The Making of Star Wars",
+        "type": "movie"
+      },
+      {
+        "id": 450945,
+        "posterPath": "/96ScsrVx2tAlWuiZYgqwcuGYdYK.jpg",
+        "title": "I Am Heath Ledger",
+        "type": "movie"
+      },
+      {
+        "id": 940075,
+        "posterPath": "/ociUlULY2vZkenQqwTnwK4aq2Y1.jpg",
+        "title": "Embrace the Panda: Making Turning Red",
+        "type": "movie"
+      },
+      {
+        "id": 651724,
+        "posterPath": "/fF704pR8xsNjI7dVi4M4rPUqxvU.jpg",
+        "title": "The Irishman: In Conversation",
+        "type": "movie"
+      },
+      {
+        "id": 1015606,
+        "posterPath": "/vQGgvXjoMZf8x1m3BHsMxVXPyck.jpg",
+        "title": "Obi-Wan Kenobi: A Jedi's Return",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -56,7 +145,13 @@
     }
   ],
   "id": 1660717,
-  "keywords": [],
+  "keywords": [
+    "documentary filmmaking",
+    "film director",
+    "portrait of a filmmaker",
+    "documentary director",
+    "creative director"
+  ],
   "languages": [
     {
       "code": "de",
@@ -69,8 +164,9 @@
   ],
   "originalTitle": "Terrence Malick - Suche nach dem Unsichtbaren",
   "overview": "Traces Malick's artistic journey – from his philosophical studies at Harvard through his early masterpieces \"Badlands\" and \"Days of Heaven\" to his later films \"The Thin Red Line\" and \"A Hidden Life.\" Hollywood stars like Brad Pitt and actresses like Valerie Pachner and Maria Simon talk about working with a director who gave them the greatest possible freedom.",
-  "popularity": 0.5809,
+  "popularity": 0.7714,
   "posterPath": "/Aw9oU2WBDIhAVUDl0bkXqQGpBZx.jpg",
+  "primaryTrailer": null,
   "rating": 6.7,
   "regionGaps": {
     "AE": {
@@ -96,7 +192,7 @@
   },
   "releaseDates": {},
   "runtime": 57,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

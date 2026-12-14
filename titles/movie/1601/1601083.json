@@ -79,7 +79,99 @@
     "imdbId": "tt37205398",
     "wikidataId": "Q137196415"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/duqqXguVFjNK8oZBWsGMXD47LJI.jpg",
+      "/ltMKIpPA9ZZ6Jr2GsXzp7ZmpuQd.jpg",
+      "/wdOpFJBH2QhjI1sBQqBp1WzQiRg.jpg",
+      "/iKGlY1IJR5oHWiGTASQtcuFv3Iw.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Reinier Smit"
+    ],
+    "networks": [],
+    "posters": [
+      "/yBIps8NDSzRafc9QaruUd0gXT4B.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 28059,
+        "posterPath": "/7PdRbG09K9JHYyOwwCSn3OdJb0N.jpg",
+        "title": "SubUrbia",
+        "type": "movie"
+      },
+      {
+        "id": 43609,
+        "posterPath": "/aO4tSR7YdVUhM7QyXMRlNWNYGcg.jpg",
+        "title": "My Own Love Song",
+        "type": "movie"
+      },
+      {
+        "id": 673159,
+        "posterPath": "/y5QXP7qdwtPRiZy6cQTjRoaTXuW.jpg",
+        "title": "Hooking Up",
+        "type": "movie"
+      },
+      {
+        "id": 41496,
+        "posterPath": "/gHV1B2wNGahuMCH7ST3osXGs2Cf.jpg",
+        "title": "A Dog Year",
+        "type": "movie"
+      },
+      {
+        "id": 300686,
+        "posterPath": "/fmjyKrH64UPndnUEkTWOOHcT5xU.jpg",
+        "title": "Chloe and Theo",
+        "type": "movie"
+      },
+      {
+        "id": 471617,
+        "posterPath": "/lXScwvpQ21RLr9ztG8N1X2Oot6F.jpg",
+        "title": "Tulipani: Love, Honour and a Bicycle",
+        "type": "movie"
+      },
+      {
+        "id": 88057,
+        "posterPath": "/lRDn3rLSYPiLPurOOWYy3iCMFet.jpg",
+        "title": "A Beginner's Guide to Endings",
+        "type": "movie"
+      },
+      {
+        "id": 1570488,
+        "posterPath": "/zvsNAohDHRWcGvbPSD7r3WojpKb.jpg",
+        "title": "A Dog's Perfect Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 829503,
+        "posterPath": "/xP1GXV1gms9b5BpHZP7S8qs8FO.jpg",
+        "title": "Gigi & Nate",
+        "type": "movie"
+      },
+      {
+        "id": 646376,
+        "posterPath": "/lp0wpfAih1g4yUB78x0fVvzAJzu.jpg",
+        "title": "The Middle Man",
+        "type": "movie"
+      },
+      {
+        "id": 356298,
+        "posterPath": "/f8PuoewhI3qeROdfXSw2Utjf1On.jpg",
+        "title": "Don't Think Twice",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -96,14 +188,15 @@
   "languages": [
     {
       "code": "nl",
-      "name": "Dutch"
+      "name": "Dutch; Flemish"
     }
   ],
   "originalTitle": "Hond & ik",
   "overview": "When reclusive Paul unexpectedly inherits a dog from a deceased relative, his carefully ordered life is thrown into chaos. The energetic dog forces him out of his comfort zone and leads him to Laura, prompting Paul to slowly rediscover love, connection, and life itself.",
-  "popularity": 0.8693,
+  "popularity": 0.637,
   "posterPath": "/yBIps8NDSzRafc9QaruUd0gXT4B.jpg",
-  "rating": 7.9,
+  "primaryTrailer": null,
+  "rating": 7.7,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -128,7 +221,7 @@
   },
   "releaseDates": {},
   "runtime": 89,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -136,6 +229,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 23,
+  "voteCount": 25,
   "watchProviders": {}
 }

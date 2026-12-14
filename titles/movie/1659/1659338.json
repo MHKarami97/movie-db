@@ -78,7 +78,98 @@
     "imdbId": "tt41189965",
     "twitterId": "shibouyugi_"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/wEArA15wjHybHLKrj9ySVTY2Rck.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Souta Ueno"
+    ],
+    "networks": [],
+    "posters": [
+      "/sH4rHjcP5FtBDGXmSmJ3Jt75TlR.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 514847,
+        "posterPath": "/wxPhn4ef1EAo5njxwBkAEVrlJJG.jpg",
+        "title": "The Hunt",
+        "type": "movie"
+      },
+      {
+        "id": 396263,
+        "posterPath": "/9yTuw6ddf28lItHwgeqFSNtXsaG.jpg",
+        "title": "GANTZ:O",
+        "type": "movie"
+      },
+      {
+        "id": 276624,
+        "posterPath": "/4RnmHtCLtbBHD9jagVlcSzJTWX6.jpg",
+        "title": "I Am a Hero",
+        "type": "movie"
+      },
+      {
+        "id": 1432547,
+        "posterPath": "/ufsT1tYiV08pftie3shAsKFGdvK.jpg",
+        "title": "ALL YOU NEED IS KILL",
+        "type": "movie"
+      },
+      {
+        "id": 362585,
+        "posterPath": "/3QEJlbDt6VTh24Hq9J0JZKQPaZY.jpg",
+        "title": "Kizumonogatari Part 3: Reiketsu",
+        "type": "movie"
+      },
+      {
+        "id": 455980,
+        "posterPath": "/eXXpuW2xaq5Aen9N5prFlARVIvr.jpg",
+        "title": "Tag",
+        "type": "movie"
+      },
+      {
+        "id": 3176,
+        "posterPath": "/aLGKAQKgzWpJ6egyWzzC11jXBRJ.jpg",
+        "title": "Battle Royale",
+        "type": "movie"
+      },
+      {
+        "id": 1178734,
+        "posterPath": "/3mQ8tK7xpx95nq0RslW91RPbB5Y.jpg",
+        "title": "Knuckle Girl",
+        "type": "movie"
+      },
+      {
+        "id": 1034062,
+        "posterPath": "/1eKWqTHp4OgKdx1QX1O9LxKHr1M.jpg",
+        "title": "Mortal Kombat Legends: Cage Match",
+        "type": "movie"
+      },
+      {
+        "id": 73245,
+        "posterPath": "/pd7V5iCB19VBPJkihxFXFwSRW2M.jpg",
+        "title": "Bleach the Movie: Hell Verse",
+        "type": "movie"
+      },
+      {
+        "id": 841755,
+        "posterPath": "/ablrE8IbWcIrAxMmm4gnPn75AMS.jpg",
+        "title": "Mortal Kombat Legends: Battle of the Realms",
+        "type": "movie"
+      },
+      {
+        "id": 1014505,
+        "posterPath": "/jEvytxNa5mfW7VAUmDWsZtIdATc.jpg",
+        "title": "OVERLORD: The Sacred Kingdom",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Yūshi Ukai"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -91,19 +182,47 @@
     }
   ],
   "id": 1659338,
-  "keywords": [],
+  "keywords": [
+    "survival",
+    "anime",
+    "suspense",
+    "death game",
+    "based on light novel",
+    "dignified"
+  ],
   "languages": [
     {
       "code": "ja",
       "name": "Japanese"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Riko Akechi",
+      "Konomi Inagaki",
+      "Chiyuki Miura"
+    ],
+    "country": "Japan",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Animation",
+      "Action",
+      "Drama"
+    ],
+    "imdbId": "tt41189965",
+    "language": "Japanese",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODMyYzljNmUtZmNlYy00YTAyLTlhNGQtMDBhYzgzYzA1OGMwXkEyXkFqcGc@._V1_QL75_UX280_CR0,3,280,414_.jpg",
+    "released": "10 Jul 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "死亡遊戯で飯を食う。 44:CLOUDY BEACH",
   "overview": "Overcoming the jinx known as the \"Thirty Game Wall,\" which drastically reduces the survival rate of players, Yuuki continues her journey. A game where death is always close at hand. Next, she takes on a remote island in the middle of the ocean. Eight players have gathered there. Among them are seasoned veterans whom Yuuki knows. The game is \"Cloudy Beach.\" Beyond the wall, only those who have crossed the wall remain. Today, once again, she makes a living playing deadly games.",
-  "popularity": 1.5041,
+  "popularity": 1.8645,
   "posterPath": "/iZzmLbVaNTKsCgDwXEtpGRGoytz.jpg",
   "primaryTrailer": null,
-  "rating": 8.6,
+  "rating": 7.8,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -128,7 +247,7 @@
   },
   "releaseDates": {},
   "runtime": 90,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "This is a story about a deranged world.",
   "theatricalDate": null,
@@ -136,6 +255,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 5,
+  "voteCount": 6,
   "watchProviders": {}
 }

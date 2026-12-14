@@ -59,7 +59,95 @@
     "instagramId": "nashafaita_movie",
     "wikidataId": "Q138960178"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Kostyantyn Fedorov"
+    ],
+    "networks": [],
+    "posters": [
+      "/snYbg72YYj5LWctmFO82giWc6lH.jpg",
+      "/bhGDo6bd0Yci0YBcKwhYlYwUUhE.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 682254,
+        "posterPath": "/sCoG0ibohbPrnyomtzegSuBL40L.jpg",
+        "title": "Scooby-Doo! The Sword and the Scoob",
+        "type": "movie"
+      },
+      {
+        "id": 354857,
+        "posterPath": "/p44RoW4naoE1nlSGOqqT0J2pc09.jpg",
+        "title": "Regular Show: The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 1128604,
+        "posterPath": "/lFDPyo6mdooNcHvgy17gz1GEjg4.jpg",
+        "title": "Snoopy Presents: One-of-a-Kind Marcie",
+        "type": "movie"
+      },
+      {
+        "id": 33539,
+        "posterPath": "/aGmed955Bv1ok2YBjjhAA71b7OF.jpg",
+        "title": "Once Upon a Forest",
+        "type": "movie"
+      },
+      {
+        "id": 778855,
+        "posterPath": "/2v6f1EqTo4FUxVT9MDXpF6158AX.jpg",
+        "title": "Chickenhare and the Hamster of Darkness",
+        "type": "movie"
+      },
+      {
+        "id": 405314,
+        "posterPath": "/fo9LoPjqK7wLv7g7zZM1LcnqsVg.jpg",
+        "title": "My Little Pony: Equestria Girls - Legend of Everfree",
+        "type": "movie"
+      },
+      {
+        "id": 65215,
+        "posterPath": "/pgbMydwYuHlGcaASQMA963qpSH3.jpg",
+        "title": "Stewie Griffin: The Untold Story",
+        "type": "movie"
+      },
+      {
+        "id": 1128606,
+        "posterPath": "/iPyuXrj4lmmQ40TBg5eDhvd7ShV.jpg",
+        "title": "Snoopy Presents: Welcome Home, Franklin",
+        "type": "movie"
+      },
+      {
+        "id": 560044,
+        "posterPath": "/9WrMmjdZvpxLQh1tCQ9tOd1asOb.jpg",
+        "title": "The Willoughbys",
+        "type": "movie"
+      },
+      {
+        "id": 484862,
+        "posterPath": "/uImdPC9V5L4uSWA6HV6Q6nxc8Ib.jpg",
+        "title": "Scooby-Doo! & Batman: The Brave and the Bold",
+        "type": "movie"
+      },
+      {
+        "id": 739542,
+        "posterPath": "/j0HnLa6FtGcslbqClKOIyvCXfpe.jpg",
+        "title": "America: The Motion Picture",
+        "type": "movie"
+      },
+      {
+        "id": 594328,
+        "posterPath": "/m5ZGqyTN8BMRO3OApuSWHBfyySg.jpg",
+        "title": "Phineas and Ferb the Movie: Candace Against the Universe",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -72,7 +160,11 @@
     }
   ],
   "id": 1354930,
-  "keywords": [],
+  "keywords": [
+    "friendship",
+    "love",
+    "war"
+  ],
   "languages": [
     {
       "code": "uk",
@@ -81,7 +173,7 @@
   ],
   "originalTitle": "Наша файта",
   "overview": "A case of mistaken identity lands solitary gas attendant Serhii in heaven. To earn his way back, he's tasked with locating an individual whose life he can positively impact, spurring his pursuit to reconnect with the father he never met.",
-  "popularity": 0.5207,
+  "popularity": 0.4625,
   "posterPath": "/bhGDo6bd0Yci0YBcKwhYlYwUUhE.jpg",
   "primaryTrailer": {
     "key": "kMaDR-byQ_c",
@@ -117,7 +209,7 @@
   },
   "releaseDates": {},
   "runtime": 90,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,

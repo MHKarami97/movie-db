@@ -40,7 +40,103 @@
   "externalIds": {
     "wikidataId": "Q141685537"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/nPKNuYeUoEs6XJO1fP68GKtEdGd.jpg",
+      "/h0lT8DQRAEiQs0qvzWhYQYtTHXf.jpg",
+      "/wwRAqhZbToGrU2tWMhh6rfUDfl9.jpg",
+      "/geVx7gzwvHcVQEqLYEhzWUiTPkV.jpg",
+      "/oevlbBdoNdVb0HFDSeMejkB0EQY.jpg",
+      "/58a5Se8OEswwB8JMgnICYCUIPUW.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Dario Zonta",
+      "Carlo Zoratti"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 26723,
+        "posterPath": "/whND9JruVi676VN1hZzV28XEvNE.jpg",
+        "title": "Imagine: John Lennon",
+        "type": "movie"
+      },
+      {
+        "id": 1260643,
+        "posterPath": "/6wHOJ6pAkj0RWCZx8U4dqsrlQpa.jpg",
+        "title": "Man on the Run",
+        "type": "movie"
+      },
+      {
+        "id": 957457,
+        "posterPath": "/tJCZI1tO0sYIV0mGo0Awcr996vm.jpg",
+        "title": "Moonage Daydream",
+        "type": "movie"
+      },
+      {
+        "id": 1022256,
+        "posterPath": "/oMpsswJv8x4vnOnIKqs4xJs2Kn3.jpg",
+        "title": "Selena Gomez: My Mind & Me",
+        "type": "movie"
+      },
+      {
+        "id": 1482168,
+        "posterPath": "/lKYNvV3I3V77cdxNwJRU8sWZoX7.jpg",
+        "title": "The Rise of the Red Hot Chili Peppers: Our Brother, Hillel",
+        "type": "movie"
+      },
+      {
+        "id": 1447853,
+        "posterPath": "/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
+        "title": "Oasis: Don't Look Back in Anger",
+        "type": "movie"
+      },
+      {
+        "id": 653567,
+        "posterPath": "/z1HiEB1UEfdA5fPkngekjQ2vlCC.jpg",
+        "title": "Miss Americana",
+        "type": "movie"
+      },
+      {
+        "id": 19082,
+        "posterPath": "/lqOo4nyRS56Goi8InZqLFKGEJR5.jpg",
+        "title": "No Direction Home: Bob Dylan",
+        "type": "movie"
+      },
+      {
+        "id": 1400784,
+        "posterPath": "/9dNDTnc2KsX7g73V5l1D0YCAQqa.jpg",
+        "title": "Selena y Los Dinos: A Family's Legacy",
+        "type": "movie"
+      },
+      {
+        "id": 1076708,
+        "posterPath": "/dIZ3SzuT3YuAWX1fjdxDevbwQBX.jpg",
+        "title": "Music by John Williams",
+        "type": "movie"
+      },
+      {
+        "id": 61488,
+        "posterPath": "/9t11iPy8Mo5O4yHorqcKXXDLwtt.jpg",
+        "title": "Foo Fighters: Back and Forth",
+        "type": "movie"
+      },
+      {
+        "id": 1445363,
+        "posterPath": "/2K2NH5dforjT9kLcUC0eeBpdZkC.jpg",
+        "title": "EPiC: Elvis Presley in Concert",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Carlo Zoratti",
+      "Dario Zonta"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -53,7 +149,13 @@
     }
   ],
   "id": 1726926,
-  "keywords": [],
+  "keywords": [
+    "musician",
+    "biography",
+    "singer",
+    "archive footage",
+    "music documentary"
+  ],
   "languages": [
     {
       "code": "it",
@@ -62,10 +164,10 @@
   ],
   "originalTitle": "Lorenzo - L’incredibile avventura di Jovanotti",
   "overview": "",
-  "popularity": 0.435,
+  "popularity": 0.4866,
   "posterPath": "/bDaSr4TwA8jvKRuWBgEDCK6lJL.jpg",
   "primaryTrailer": null,
-  "rating": 6.7,
+  "rating": 6.9,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -90,7 +192,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -98,6 +200,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 5,
+  "voteCount": 6,
   "watchProviders": {}
 }

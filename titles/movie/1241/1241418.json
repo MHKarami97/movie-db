@@ -82,7 +82,100 @@
     "imdbId": "tt31179083",
     "wikidataId": "Q124947350"
   },
-  "fetchedAt": 1796891820258,
+  "extra": {
+    "backdrops": [
+      "/plA3ROFFwzRLRR4iBST1wKG0OWA.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "David N. Weiss"
+    ],
+    "networks": [],
+    "posters": [
+      "/tvW0XeJu6q0WWedRCcJUQA5yZY4.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 596302,
+        "posterPath": "/bD5cPx3uC8V0uD0d0xh6OQy3wVt.jpg",
+        "title": "Crayon Shinchan the Movie: Dangerous Honeymoon -The Lost Daddy-",
+        "type": "movie"
+      },
+      {
+        "id": 1884,
+        "posterPath": "/4GrECLKaJhYA6ooSTOG0XEuPnSl.jpg",
+        "title": "The Ewok Adventure",
+        "type": "movie"
+      },
+      {
+        "id": 610445,
+        "posterPath": "/tozlkmWRBT7orZIVnX6nSs7QQbI.jpg",
+        "title": "Mosley",
+        "type": "movie"
+      },
+      {
+        "id": 170687,
+        "posterPath": "/npBf0yc5Gt7aAyyVOcYtFyT2IPa.jpg",
+        "title": "The Boxtrolls",
+        "type": "movie"
+      },
+      {
+        "id": 21379,
+        "posterPath": "/z7PwIVnWYjXIRlOaByXMW6CmteV.jpg",
+        "title": "Bionicle 2: Legends of Metru Nui",
+        "type": "movie"
+      },
+      {
+        "id": 43643,
+        "posterPath": "/30KfICHg6aPUiAYy4sy7zA9TFA.jpg",
+        "title": "White Fang 2: Myth of the White Wolf",
+        "type": "movie"
+      },
+      {
+        "id": 10991,
+        "posterPath": "/hrBWiMWnD7mheMx846ycUWA3ohs.jpg",
+        "title": "Pokémon 3: The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 844636,
+        "posterPath": "/n6jf8Un9VX3Sw8ZhQUFuFSG0nij.jpg",
+        "title": "Jungle Run",
+        "type": "movie"
+      },
+      {
+        "id": 638134,
+        "posterPath": "/gtwqIYSOCRwEndZTg9s6iWjEZc1.jpg",
+        "title": "Pets United",
+        "type": "movie"
+      },
+      {
+        "id": 22611,
+        "posterPath": "/uVyqRtRaIGrHJvfxImrHHFaQNxM.jpg",
+        "title": "Little Nemo: Adventures in Slumberland",
+        "type": "movie"
+      },
+      {
+        "id": 375107,
+        "posterPath": "/7XURM64DYa9DpS70I2rM4suvq1s.jpg",
+        "title": "Duck Duck Goose",
+        "type": "movie"
+      },
+      {
+        "id": 360606,
+        "posterPath": "/t12bYhmv7LIcHT4TGGpW6WaMV2W.jpg",
+        "title": "Adventures in Babysitting",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "David N. Weiss",
+      "Joseph Chou",
+      "Naoto Ohshima"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": null,
   "genres": [
     {
@@ -103,7 +196,15 @@
     }
   ],
   "id": 1241418,
-  "keywords": [],
+  "keywords": [
+    "based on novel or book",
+    "protector",
+    "missing parent",
+    "reunite",
+    "brother sister relationship",
+    "not too distant future",
+    "directorial debut"
+  ],
   "languages": [
     {
       "code": "en",
@@ -112,7 +213,7 @@
   ],
   "originalTitle": "Monkey Quest",
   "overview": "In a near-future world where wonder and danger collide, a fearless teenage girl and her brother, desperate to find their missing parents, awaken Okon, Earth's long-forgotten protector with extraordinary power. As this unlikely trio embarks on a high-stakes, surprise-filled journey, they must learn to trust one another and discover what it truly means to be a family.",
-  "popularity": 1.3948,
+  "popularity": 0.8864,
   "posterPath": "/tvW0XeJu6q0WWedRCcJUQA5yZY4.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -144,7 +245,7 @@
     }
   },
   "runtime": 99,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": "2027-08-20",

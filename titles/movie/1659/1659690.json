@@ -60,13 +60,31 @@
       "id": 2825627,
       "name": "Tre Ryan",
       "profilePath": null
+    },
+    {
+      "character": "Jack Frazier",
+      "id": 64856,
+      "name": "Michael Jai White",
+      "profilePath": "/YPoHYuzR37wFpPpwEXZYQlhLln.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 86411,
+      "name": "Stokley Williams",
+      "profilePath": null
+    },
+    {
+      "character": "Dominique Frazier",
+      "id": 4040459,
+      "name": "Dominique Wilson",
+      "profilePath": null
     }
   ],
   "companies": [],
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
@@ -74,7 +92,102 @@
     "imdbId": "tt35263831",
     "wikidataId": "Q138874237"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/ihqvflazSwH9qTIUPBNPlMvwIvH.jpg",
+      "/ddekkaLTSUUoxZDVn80zTxW0Q2Y.jpg",
+      "/pG0BHKEFK5Zzo4RwL1Mpdw4FYXl.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Tamera Hill"
+    ],
+    "homepage": "https://www.tamerahillproductions.com/",
+    "networks": [],
+    "posters": [
+      "/1LZxTidAQGneQBL3i8UxAUQHMDp.jpg",
+      "/9R8k8Znr9GOb7AbekbdJ0OIVnOU.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 785522,
+        "posterPath": "/e8yxFPOvNmhlfUXBqiNvvpMI4t5.jpg",
+        "title": "Skater Girl",
+        "type": "movie"
+      },
+      {
+        "id": 41281,
+        "posterPath": "/jd1TXn1IMz257h0rMSvnbmfTCmi.jpg",
+        "title": "Moondance Alexander",
+        "type": "movie"
+      },
+      {
+        "id": 30071,
+        "posterPath": "/zUDxfnWLq73rQaa8YSHBDGx96ZS.jpg",
+        "title": "Where the Red Fern Grows",
+        "type": "movie"
+      },
+      {
+        "id": 26514,
+        "posterPath": "/eipRC5W6XyPKThZ9Z1kQGov3Np0.jpg",
+        "title": "Where the Red Fern Grows",
+        "type": "movie"
+      },
+      {
+        "id": 302528,
+        "posterPath": "/x496Ip0weJYfsEX23eNyzG4MjXV.jpg",
+        "title": "Remember",
+        "type": "movie"
+      },
+      {
+        "id": 51245,
+        "posterPath": "/pEh8Dz0bNnwULHXbZPhD84vtaM2.jpg",
+        "title": "Inseparable",
+        "type": "movie"
+      },
+      {
+        "id": 499338,
+        "posterPath": "/7DVRR21ol8EojJxAlaNcLTzLBvI.jpg",
+        "title": "I Believe",
+        "type": "movie"
+      },
+      {
+        "id": 71886,
+        "posterPath": "/o56atIC1y4KGitMAicrK1YnLTf2.jpg",
+        "title": "Tru Confessions",
+        "type": "movie"
+      },
+      {
+        "id": 65650,
+        "posterPath": "/fJSdqHzpMeCkXMrILYt1SdGN2sL.jpg",
+        "title": "The Good Doctor",
+        "type": "movie"
+      },
+      {
+        "id": 893086,
+        "posterPath": "/mXJ2xI7B0Z9WxDjyv18anPsOxeE.jpg",
+        "title": "The Good Neighbor",
+        "type": "movie"
+      },
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 1315986,
+        "posterPath": "/yLkxfnWMeI2cT2iePD0G8E3l1Ov.jpg",
+        "title": "Man with No Past",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Tamera Hill"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -89,10 +202,46 @@
   "id": 1659690,
   "keywords": [],
   "languages": [],
+  "omdb": {
+    "actors": [
+      "Karen Abercrombie",
+      "Lisa Arrindell",
+      "Reggie Currelley"
+    ],
+    "country": "United States",
+    "director": "Tamera Hill",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Drama",
+      "Family",
+      "Romance"
+    ],
+    "imdbId": "tt35263831",
+    "imdbRating": 7.3,
+    "imdbVotes": 93,
+    "plot": "A man admired for his integrity watches his perfect life unravel when an unexpected visitor shows up at his front door and forces him to confront the painful consequences of his past betrayal.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDQzNmY4MzQtYjc3MS00Zjg3LTkyYWItMDM1ZWE2ODNlYTUxXkEyXkFqcGc@._V1_QL75_UX380_CR0,3,380,562_.jpg",
+    "released": "03 Apr 2026",
+    "runtimeMinutes": 114,
+    "writers": [
+      "Tamera Hill"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "The Secret Between Us",
   "overview": "A man admired for his integrity watches his perfect life unravel when an unexpected visitor shows up at his front door and forces him to confront the painful consequences of his past betrayal.",
-  "popularity": 1.7634,
+  "popularity": 1.632,
   "posterPath": "/1LZxTidAQGneQBL3i8UxAUQHMDp.jpg",
+  "primaryTrailer": {
+    "key": "rvXIEBmLxBo",
+    "language": "en",
+    "name": "The Secret Between Us Trailer",
+    "official": false,
+    "publishedAt": "2026-03-17",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7.6,
   "regionGaps": {
     "AE": {
@@ -122,7 +271,7 @@
     }
   },
   "runtime": 114,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-04-03",
@@ -132,8 +281,11 @@
   "videos": [
     {
       "key": "rvXIEBmLxBo",
+      "language": "en",
       "name": "The Secret Between Us Trailer",
       "official": false,
+      "publishedAt": "2026-03-17",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

@@ -42,14 +42,107 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-01-24",
   "externalIds": {
     "imdbId": "tt39391389"
   },
-  "fetchedAt": 1795373734473,
+  "extra": {
+    "backdrops": [],
+    "certification": "NC-17",
+    "creators": [],
+    "directors": [
+      "Ashley Hays Wright"
+    ],
+    "homepage": "https://www.primevideo.com/detail/Ice-Beast/0KGQDECKR36KN0FX56GXO7KRYI",
+    "networks": [],
+    "posters": [
+      "/n4OMe6sYLdhq1DgFovhpKivHptD.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 399894,
+        "posterPath": "/nHVRzCZe3uHyh3DXhhMT9VcNyoX.jpg",
+        "title": "Daylight's End",
+        "type": "movie"
+      },
+      {
+        "id": 899294,
+        "posterPath": "/5NpXoAi3nEQkEgLO09nmotPfyNa.jpg",
+        "title": "Frank and Penelope",
+        "type": "movie"
+      },
+      {
+        "id": 1007427,
+        "posterPath": "/gZFSc3BqUyAvuakHSs7qaWJZnGN.jpg",
+        "title": "Night Train",
+        "type": "movie"
+      },
+      {
+        "id": 256474,
+        "posterPath": "/zLqmFJWiXnkhKFmx1dbsARwNWgu.jpg",
+        "title": "In the Blood",
+        "type": "movie"
+      },
+      {
+        "id": 1029235,
+        "posterPath": "/qpdFKDvJS7oLKTcBLXOaMwUESbs.jpg",
+        "title": "Azrael",
+        "type": "movie"
+      },
+      {
+        "id": 9383,
+        "posterPath": "/sd3qUIv5uoP2oTbqv66CzXSPjKG.jpg",
+        "title": "Hollow Man",
+        "type": "movie"
+      },
+      {
+        "id": 28148,
+        "posterPath": "/6uUMJelRS3CGFehLyspQOS1R4z6.jpg",
+        "title": "Ninja III: The Domination",
+        "type": "movie"
+      },
+      {
+        "id": 808396,
+        "posterPath": "/5kiLS9nsSJxDdlYUyYGiSUt8Fi8.jpg",
+        "title": "God Is a Bullet",
+        "type": "movie"
+      },
+      {
+        "id": 1142414,
+        "posterPath": "/46Um9OTHNA390mMxwpSSc2m35Zp.jpg",
+        "title": "Cheat",
+        "type": "movie"
+      },
+      {
+        "id": 14172,
+        "posterPath": "/xC4QHeyTM5KeFwNwEY1zcTiCUB3.jpg",
+        "title": "Wake of Death",
+        "type": "movie"
+      },
+      {
+        "id": 156717,
+        "posterPath": "/aRV4oC61nmBqypSaXtMXOk99dOM.jpg",
+        "title": "Death Race: Inferno",
+        "type": "movie"
+      },
+      {
+        "id": 1992,
+        "posterPath": "/30ANoUgvqQZ9tgCnM6OyJZUveaf.jpg",
+        "title": "Planet Terror",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Ashley Hays Wright",
+      "David Owen Wright",
+      "Jaina Wright"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -79,8 +172,9 @@
   ],
   "originalTitle": "Ice Beast",
   "overview": "When a young girl goes out to search for her missing grandfather, the cold is not the only thing she has to survive. As night falls and the snow closes in, she begins to realize she is not alone and whatever is out there has been waiting.",
-  "popularity": 0.1363,
+  "popularity": 0.3738,
   "posterPath": "/n4OMe6sYLdhq1DgFovhpKivHptD.jpg",
+  "primaryTrailer": null,
   "rating": 4,
   "regionGaps": {
     "AE": {
@@ -110,7 +204,7 @@
     }
   },
   "runtime": 50,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "When a young girl goes out to search for her missing grandfather, the cold is not the only thing she has to survive",
   "theatricalDate": null,

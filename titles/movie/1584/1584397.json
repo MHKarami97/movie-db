@@ -60,6 +60,36 @@
       "id": 4168649,
       "name": "Kohei Shiotsuka",
       "profilePath": "/joAb0RmPCOp1IJpcl5SoHI4K0xL.jpg"
+    },
+    {
+      "character": "",
+      "id": 4802649,
+      "name": "Nobuyoshi Hisamatsu",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 2627881,
+      "name": "Yoko Kondo",
+      "profilePath": "/oEtRUIcVnP9VvkwCKwbwfgMaaOM.jpg"
+    },
+    {
+      "character": "",
+      "id": 3697471,
+      "name": "Tetta Shimada",
+      "profilePath": "/za5pQjL0vcNYoxhEa5pAsH4smqV.jpg"
+    },
+    {
+      "character": "",
+      "id": 6222831,
+      "name": "Mira Koshiba",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6222833,
+      "name": "Kazuhiko",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -101,7 +131,96 @@
     "twitterId": "774_movie",
     "wikidataId": "Q138464932"
   },
-  "fetchedAt": 1795640243421,
+  "extra": {
+    "backdrops": [
+      "/c2TfDyD57G7gcsIVCivomS2bZ3C.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Hideo Jojo"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 392681,
+        "posterPath": "/eU4EJcA4w0Mo7GwA2W9GC236157.jpg",
+        "title": "Museum",
+        "type": "movie"
+      },
+      {
+        "id": 382272,
+        "posterPath": "/cDBV5mIMc8h0dsRHF43rUUk3I0O.jpg",
+        "title": "Death Note: Light Up the NEW World",
+        "type": "movie"
+      },
+      {
+        "id": 28764,
+        "posterPath": "/1rqrypnOq4cuwzobGW9gQgarkSr.jpg",
+        "title": "Detective Conan: The Raven Chaser",
+        "type": "movie"
+      },
+      {
+        "id": 479034,
+        "posterPath": "/xpFc6yyIUQnpqONMkAIaNT1a6yz.jpg",
+        "title": "The Crimes That Bind",
+        "type": "movie"
+      },
+      {
+        "id": 20677,
+        "posterPath": "/o0ta1yBaKQRjEWLhOU8jmE9TdGa.jpg",
+        "title": "Detective Conan: Captured in Her Eyes",
+        "type": "movie"
+      },
+      {
+        "id": 46164,
+        "posterPath": "/sAFaKQv2tgGffy4y4cpxPzPmcYH.jpg",
+        "title": "Retribution",
+        "type": "movie"
+      },
+      {
+        "id": 1464533,
+        "posterPath": "/b9FKunFkcYTVF9eEVS8muztAy9p.jpg",
+        "title": "Suzuki=Bakudan",
+        "type": "movie"
+      },
+      {
+        "id": 380620,
+        "posterPath": "/5HyHEU2zstaH2LLQfDVAafqLrba.jpg",
+        "title": "Creepy",
+        "type": "movie"
+      },
+      {
+        "id": 21422,
+        "posterPath": "/h6xyd2XwrriAhkYpXpbfffWq09N.jpg",
+        "title": "Detective Conan: The Time Bombed Skyscraper",
+        "type": "movie"
+      },
+      {
+        "id": 45706,
+        "posterPath": "/dkscSldTB6FGUMMLnInUfKYLfPR.jpg",
+        "title": "Tokyo Drifter",
+        "type": "movie"
+      },
+      {
+        "id": 698201,
+        "posterPath": "/q8Q2VBt3rP0cSG3hNerIQuogLAH.jpg",
+        "title": "Tokyo Revengers",
+        "type": "movie"
+      },
+      {
+        "id": 220447,
+        "posterPath": "/vidfsb8UxcWIl0amKk7adYdKWVh.jpg",
+        "title": "Black Butler",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jiro Sato"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -114,18 +233,61 @@
     }
   ],
   "id": 1584397,
-  "keywords": [],
+  "keywords": [
+    "despair",
+    "moral ambiguity",
+    "serial killer",
+    "based on manga",
+    "police investigation",
+    "social outcast",
+    "psychological",
+    "supernatural ability",
+    "violence",
+    "mystery",
+    "thriller",
+    "psycho violence"
+  ],
   "languages": [
     {
       "code": "ja",
       "name": "Japanese"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Katsushi Kubo",
+      "Ryûhei Maruyama",
+      "Megumi"
+    ],
+    "country": "Japan",
+    "director": "Hideo Jojo",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Thriller"
+    ],
+    "imdbId": "tt42972499",
+    "imdbRating": 6.4,
+    "imdbVotes": 8,
+    "poster": "https://m.media-amazon.com/images/M/MV5BOGVlMzc4ODctZmJhMC00YjFjLTg3NmUtNGZhMDM0NGFlNWQ2XkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "released": "22 May 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "名無し",
   "overview": "The story begins with an indiscriminate slaughter at a cafe frequented by young people. Security camera footage shows an unarmed man with shaven head, able to seemingly kill people with a simple touch. Police investigation leads to the suspected identity of the murderer: middle-aged man named Tarō Yamada. When the police conduct a search of his apartment, they find the rotting corpse of a woman.  Adapted from Sato Jiro's own debut manga.",
-  "popularity": 1.6825,
-  "posterPath": "/cPHEd8ZcaPVfaiL0oZEk7G1JAOg.jpg",
-  "rating": 9.3,
+  "popularity": 1.5265,
+  "posterPath": "/bCIh0tNFol8HGpDZVVPTJKa0wIZ.jpg",
+  "primaryTrailer": {
+    "key": "Kmcp_q1JPY4",
+    "language": "en",
+    "name": "『名無し』本予告｜5.22(金)全国公開",
+    "official": true,
+    "publishedAt": "2026-04-09",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 8.7,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -150,7 +312,7 @@
   },
   "releaseDates": {},
   "runtime": 82,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -160,11 +322,14 @@
   "videos": [
     {
       "key": "Kmcp_q1JPY4",
+      "language": "en",
       "name": "『名無し』本予告｜5.22(金)全国公開",
       "official": true,
+      "publishedAt": "2026-04-09",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 6,
+  "voteCount": 7,
   "watchProviders": {}
 }

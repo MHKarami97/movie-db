@@ -79,7 +79,107 @@
   "externalIds": {
     "imdbId": "tt42006709"
   },
-  "fetchedAt": 1794424086332,
+  "extra": {
+    "backdrops": [
+      "/zRHYYq5BQG4XdRjzSOonbZlmWkl.jpg",
+      "/fUNjxIINeMFvdYdEVtY9jPsoBH.jpg",
+      "/uXuS3Jyu5XFa95QtCfpJa7j6t69.jpg",
+      "/uVx1fnD7SlbLcEElrJ0l8x3Q7P1.jpg",
+      "/e7a4XkwX2oLN8EtxPZ2twuQyzRB.jpg",
+      "/3WxjoFpNOTA7MRaBKCdi9gnJr64.jpg",
+      "/71bJ2c6MT5iThxQVbWJUOgjDE5t.jpg",
+      "/fQXJMph3csXHyq11rXfeUGXFhi1.jpg"
+    ],
+    "collection": "Sijjin Collection",
+    "creators": [],
+    "directors": [
+      "Alper Mestçi"
+    ],
+    "networks": [],
+    "posters": [
+      "/iAOUJil5tMiMgBGkwIhq8z2WkQR.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 814889,
+        "posterPath": "/3EpZ2ksjijmdr8BhISP03PYzNFW.jpg",
+        "title": "Never Let Go",
+        "type": "movie"
+      },
+      {
+        "id": 687340,
+        "posterPath": "/ve3xYpDIUTLSvwcUErd82T4JSJq.jpg",
+        "title": "Abigail Haunting",
+        "type": "movie"
+      },
+      {
+        "id": 1356236,
+        "posterPath": "/hBJdzKPeDaC96AzlrtMWBomYSZV.jpg",
+        "title": "Saint Catherine",
+        "type": "movie"
+      },
+      {
+        "id": 715123,
+        "posterPath": "/bXLVZGgLgd7OwbfP6fC5GCfrxuD.jpg",
+        "title": "Books of Blood",
+        "type": "movie"
+      },
+      {
+        "id": 1242937,
+        "posterPath": "/nhhJkYau8nQMFgauvOudDjwj9vA.jpg",
+        "title": "The Dreadful",
+        "type": "movie"
+      },
+      {
+        "id": 24740,
+        "posterPath": "/aUm4Jn9q55OhdHVzYWAUBXNY4G7.jpg",
+        "title": "The Entity",
+        "type": "movie"
+      },
+      {
+        "id": 785759,
+        "posterPath": "/a6JHz23BOfbzWxL5JsrBWQHqMuh.jpg",
+        "title": "Two Witches",
+        "type": "movie"
+      },
+      {
+        "id": 31596,
+        "posterPath": "/cdV3CGZ88oglZWRdCRYoNY69izZ.jpg",
+        "title": "Lemora: A Child's Tale of the Supernatural",
+        "type": "movie"
+      },
+      {
+        "id": 1426297,
+        "posterPath": "/ixWeYfvXT9AbfM0QPb9kwbVLbLV.jpg",
+        "title": "Play Dead",
+        "type": "movie"
+      },
+      {
+        "id": 554636,
+        "posterPath": "/ibPT9S9zA2Q3ung84PRrBoUdPa3.jpg",
+        "title": "Reborn",
+        "type": "movie"
+      },
+      {
+        "id": 1083858,
+        "posterPath": "/4c3rU9R5oYexKFWaAHAc195B0RN.jpg",
+        "title": "The Angry Black Girl and Her Monster",
+        "type": "movie"
+      },
+      {
+        "id": 854188,
+        "posterPath": "/jDXAaMLk7NNXdXZkeTMtr4xo6f5.jpg",
+        "title": "The Kindred",
+        "type": "movie"
+      }
+    ],
+    "revenue": 1500000,
+    "reviews": [],
+    "writers": [
+      "Alper Mestçi"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -95,11 +195,38 @@
       "name": "Turkish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Burcu Almeman",
+      "Fahrettin Avci",
+      "Buse Kayali"
+    ],
+    "country": "Turkey",
+    "director": "Alper Mestçi",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Horror"
+    ],
+    "imdbId": "tt42006709",
+    "imdbRating": 4.2,
+    "imdbVotes": 334,
+    "language": "Turkish",
+    "plot": "An ancient curse awakened by a mother's scream has waited in silence for decades. When her grandson crosses the threshold of his father's home, the cycle of darkness begins anew.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYmIxYWE2ZWYtMjk2NS00YzUyLWIyMjYtN2I0NjdiMjMxYjAwXkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "released": "15 May 2026",
+    "runtimeMinutes": 91,
+    "writers": [
+      "Alper Mestçi"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Siccîn 9",
   "overview": "A mother's desperate cry to protect her child awakens an ancient, forbidden spell. As a horrific murder is concealed, the buried secret festers beneath the earth, transforming into a darker force. Years later, a mysterious death resurfaces the long-hidden sin: \"The Seal of Bloodline.\"",
-  "popularity": 1.4335,
+  "popularity": 3.469,
   "posterPath": "/A1dxZt7rY11CAWIa3iELNq6CdqU.jpg",
-  "rating": 2.8,
+  "primaryTrailer": null,
+  "rating": 3.2,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -131,7 +258,7 @@
     }
   },
   "runtime": 91,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Horror never ends.",
   "theatricalDate": "2026-05-15",
@@ -139,7 +266,7 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 5,
+  "voteCount": 6,
   "watchProviders": {
     "AE": {
       "ads": [],

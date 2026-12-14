@@ -60,6 +60,12 @@
       "id": 59865,
       "name": "Laurence Bouvard",
       "profilePath": "/asN2RPrbr3mJNQxSGunSWonps9l.jpg"
+    },
+    {
+      "character": "Andre",
+      "id": 3422617,
+      "name": "Saverio Buono",
+      "profilePath": "/kk1zaGEoinKaSCCMSa7Ku4CmsKz.jpg"
     }
   ],
   "companies": [
@@ -81,7 +87,7 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     },
     {
       "code": "IT",
@@ -96,7 +102,107 @@
   "externalIds": {
     "imdbId": "tt39096136"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/oP4z2GBCc6T5GodPBx9py7BQjV.jpg",
+      "/xDs9Dt8jS574vFgN78utMohSInA.jpg",
+      "/dkkrs2N6jWeZ9QRtiJmr5kzAVci.jpg",
+      "/lBAtlQ6UtZn7xka53yjRncCwOIH.jpg",
+      "/mVWAP4bSkPn2rUYe5u0kRL7rJfG.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Maclain Nelson"
+    ],
+    "homepage": "https://www.hallmarkchannel.com/missing-the-boat",
+    "networks": [],
+    "posters": [
+      "/8ZZgSTNMAnXB7TzZeO9mmf0xI5V.jpg",
+      "/jYtPxcCAni0omv3ze6VqFls7f1L.jpg",
+      "/dP6AWQxnChWvnuKXG0AOwEf0tcJ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 661331,
+        "posterPath": "/oFt5aETu3TnANmS7N6zmZgJL8hh.jpg",
+        "title": "A Valentine's Match",
+        "type": "movie"
+      },
+      {
+        "id": 136718,
+        "posterPath": "/y7BUMpBMxvO2i6k0E9jVV7REt3X.jpg",
+        "title": "Steel Magnolias",
+        "type": "movie"
+      },
+      {
+        "id": 635887,
+        "posterPath": "/cYOZQOG9umRyiyKxiDLaq4Puf0e.jpg",
+        "title": "Prescription for Love",
+        "type": "movie"
+      },
+      {
+        "id": 565274,
+        "posterPath": "/yXuWofRh7DUONsEmQciMvAjS686.jpg",
+        "title": "Christmas on Holly Lane",
+        "type": "movie"
+      },
+      {
+        "id": 453217,
+        "posterPath": "/tD2VlbNVrwzm4aH4bUPUEUQRj8F.jpg",
+        "title": "Home for Christmas Day",
+        "type": "movie"
+      },
+      {
+        "id": 70417,
+        "posterPath": "/4zVDQ8F0QVS3BP5fTmguR3RQJxK.jpg",
+        "title": "Borrowed Hearts",
+        "type": "movie"
+      },
+      {
+        "id": 47525,
+        "posterPath": "/4UAR1KJNyvBdhTXmmlxqROUCxi2.jpg",
+        "title": "The Magic of Ordinary Days",
+        "type": "movie"
+      },
+      {
+        "id": 240906,
+        "posterPath": "/jSMMHOfSEaTma2xMEnyNzlrMJG5.jpg",
+        "title": "Let It Snow",
+        "type": "movie"
+      },
+      {
+        "id": 148636,
+        "posterPath": "/xch2lgon3mGYT9jT0SMFpBPdSPv.jpg",
+        "title": "The Hunchback",
+        "type": "movie"
+      },
+      {
+        "id": 383256,
+        "posterPath": "/ezne6rc2Zm4EQn86kjoZ2VIJZTN.jpg",
+        "title": "Love Finds You in Valentine",
+        "type": "movie"
+      },
+      {
+        "id": 483554,
+        "posterPath": "/tmxjY8lRviPwsTC09AUjINphumi.jpg",
+        "title": "Magical Christmas Ornaments",
+        "type": "movie"
+      },
+      {
+        "id": 513296,
+        "posterPath": "/pATWKgjU53JHpB3fJ0mGBAtkA92.jpg",
+        "title": "Home by Spring",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Judith Berg",
+      "Sandra Berg",
+      "Maclain Nelson"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -122,8 +228,17 @@
   ],
   "originalTitle": "Missing the Boat",
   "overview": "Strangers Kelly and Parker both end up on the same Italian cruise, but after missing the boat during a stop, they're forced to team up and race across southern Italy to catch up.",
-  "popularity": 0.653,
+  "popularity": 0.8883,
   "posterPath": "/8ZZgSTNMAnXB7TzZeO9mmf0xI5V.jpg",
+  "primaryTrailer": {
+    "key": "EiOW6eKUf1M",
+    "language": "en",
+    "name": "Preview | Missing the Boat | Starring Emilie Ullerup and Kristoffer Polaha",
+    "official": true,
+    "publishedAt": "2026-01-16",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 5.8,
   "regionGaps": {
     "AE": {
@@ -153,7 +268,7 @@
     }
   },
   "runtime": 84,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -163,8 +278,11 @@
   "videos": [
     {
       "key": "EiOW6eKUf1M",
+      "language": "en",
       "name": "Preview | Missing the Boat | Starring Emilie Ullerup and Kristoffer Polaha",
       "official": true,
+      "publishedAt": "2026-01-16",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

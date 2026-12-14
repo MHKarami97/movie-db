@@ -60,6 +60,54 @@
       "id": 2441169,
       "name": "Iveta Pagáčová",
       "profilePath": "/aNMRVMr1Yk11ou8P7SnQd6jIQQo.jpg"
+    },
+    {
+      "character": "Edita",
+      "id": 1261322,
+      "name": "Petra Polnišová",
+      "profilePath": "/eCcveJ9DV7cKYN3YR913BcQDiNh.jpg"
+    },
+    {
+      "character": "",
+      "id": 1438540,
+      "name": "Stanislav Pitoňák",
+      "profilePath": "/qz2BTXlWwZmMoeN6ovPyxhThlCj.jpg"
+    },
+    {
+      "character": "Radca",
+      "id": 1601810,
+      "name": "Juraj Šoko Tabaček",
+      "profilePath": "/m7ueLlR8KXVSqnFJdi9g5uGycCt.jpg"
+    },
+    {
+      "character": "Radca",
+      "id": 231163,
+      "name": "Lukáš Latinák",
+      "profilePath": "/QpSWfClmn2ZpUDz0VTXeohoRf2.jpg"
+    },
+    {
+      "character": "",
+      "id": 3409011,
+      "name": "Tomáš Stopa",
+      "profilePath": "/3WcU0hPguaYESwFNxbdMEMDQ1dV.jpg"
+    },
+    {
+      "character": "",
+      "id": 5910592,
+      "name": "Tobias Coulton-Shaw",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 4441434,
+      "name": "Martin Bednár",
+      "profilePath": "/5ym52hCrWcIeREWzAmItD6V2ftp.jpg"
+    },
+    {
+      "character": "",
+      "id": 5695976,
+      "name": "Jozef Greguš",
+      "profilePath": "/fyxH3I4RE4yQPPp32ujJhE3YhsX.jpg"
     }
   ],
   "companies": [
@@ -94,7 +142,95 @@
     "imdbId": "tt39277965",
     "wikidataId": "Q137595781"
   },
-  "fetchedAt": 1795981756507,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Tomáš Jančo"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 427143,
+        "posterPath": "/6dknXo3Ny4J97eBRs9XKVwQc8fH.jpg",
+        "title": "Elena and the Secret of Avalor",
+        "type": "movie"
+      },
+      {
+        "id": 41362,
+        "posterPath": "/txLRWBOjPISJ8NNypcNqeejMs2b.jpg",
+        "title": "Princess",
+        "type": "movie"
+      },
+      {
+        "id": 671583,
+        "posterPath": "/r2MfnMmFzGvRvjGVLIuyx3R16a6.jpg",
+        "title": "Upside-Down Magic",
+        "type": "movie"
+      },
+      {
+        "id": 144616,
+        "posterPath": "/5MGUoGtlOK646iHo8sJLyDSrpDC.jpg",
+        "title": "Sofia the First: Once Upon a Princess",
+        "type": "movie"
+      },
+      {
+        "id": 638187,
+        "posterPath": "/7GzNpgKAHfQOi4xrB7NFUfnsVZe.jpg",
+        "title": "The Good Witch's Wonder",
+        "type": "movie"
+      },
+      {
+        "id": 77982,
+        "posterPath": "/bdc2L2xnH55chbam8bOvxuSDYst.jpg",
+        "title": "Wizards of Waverly Place: Wizard School",
+        "type": "movie"
+      },
+      {
+        "id": 1318621,
+        "posterPath": "/xdhLAADGSse8KCrsDLBuM5b68Cg.jpg",
+        "title": "Descendants: Wicked Wonderland",
+        "type": "movie"
+      },
+      {
+        "id": 178682,
+        "posterPath": "/iWL88DymJrzO6hYI1ykUeUohqef.jpg",
+        "title": "The Wizards Return: Alex vs. Alex",
+        "type": "movie"
+      },
+      {
+        "id": 708352,
+        "posterPath": "/pDM55o8QVZLCKQ9WGejXrdeOJzJ.jpg",
+        "title": "The Academy of Magic",
+        "type": "movie"
+      },
+      {
+        "id": 102651,
+        "posterPath": "/ik8PugpL41s137RAWEGTAWu0dPo.jpg",
+        "title": "Maleficent",
+        "type": "movie"
+      },
+      {
+        "id": 16174,
+        "posterPath": "/qufo7G0OTQs1hMtO7B5axnCdm4E.jpg",
+        "title": "Snow Queen",
+        "type": "movie"
+      },
+      {
+        "id": 81033,
+        "posterPath": "/ywsP21sGXXzui0gk1sVMAZ751Sh.jpg",
+        "title": "The Good Witch's Family",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Hana Lasicová",
+      "Anton Škreko"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -118,10 +254,33 @@
       "name": "Slovak"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Chiara Mederová",
+      "Martin Klincúch",
+      "Alexander Bárta"
+    ],
+    "country": "Slovakia, Czech Republic",
+    "director": "Tomás Janco",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Family",
+      "Fantasy"
+    ],
+    "imdbId": "tt39277965",
+    "imdbVotes": 31,
+    "language": "Slovak, Czech",
+    "released": "24 Dec 2025",
+    "runtimeMinutes": 100,
+    "writers": [],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Čáry-máry",
   "overview": "Sometimes magic will help on the path to power, sometimes to beauty, but the greatest magic is true love, which will overcome all obstacles, above intrigue and evil... Ondro is well on his way to becoming an acclaimed baker. Princess Anna also has a clear idea of ​​her life, and it is miles away from the wedding with the suitor chosen for her by her uncle Árpád. The greedy wizard Láb does not shy away from anything; a bag of gold would be suitable enough for him, so under pressure from Árpád, he casts a spell on the king himself. What will the kingdom do without a good and just ruler? Will Láb manage to fix what he has ruined with his spells?",
-  "popularity": 1.3403,
+  "popularity": 1.5595,
   "posterPath": "/kCqBFeTYxT9W4Dllz8kc63P9FYL.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -147,7 +306,7 @@
   },
   "releaseDates": {},
   "runtime": 101,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

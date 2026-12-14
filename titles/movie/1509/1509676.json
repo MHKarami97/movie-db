@@ -23,7 +23,7 @@
       "character": "",
       "id": 1703685,
       "name": "Hila Sorjon-Fisher",
-      "profilePath": "/geUFY9ib2te4erkoJmQKls0sYCq.jpg"
+      "profilePath": null
     },
     {
       "character": "",
@@ -46,7 +46,7 @@
     },
     {
       "code": "PS",
-      "name": "Palestinian Territory"
+      "name": "Palestinian Territories"
     }
   ],
   "digitalDate": null,
@@ -54,7 +54,101 @@
     "imdbId": "tt37496640",
     "wikidataId": "Q136308854"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/gELNpht3Xdo6oKM5lsV1INvvupt.jpg",
+      "/z0xqMfOhwjSsDeTOte43HyHBYsl.jpg",
+      "/gz92Sw14IOSpe86gXc61rx8W2zv.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Shai Carmeli-Pollak"
+    ],
+    "networks": [],
+    "posters": [
+      "/yuTnJPKjJ65LGQHsKEmOvTM5BZz.jpg",
+      "/9Z5yKNsnwxd7eRA7vzlqLMocTJX.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 121791,
+        "posterPath": "/gNJzPOnQ2RBr51PdULm89b4BlLx.jpg",
+        "title": "The Attack",
+        "type": "movie"
+      },
+      {
+        "id": 35030,
+        "posterPath": "/vgqmNCe9PKibdGpdWuhA6Ozuso.jpg",
+        "title": "The Young One",
+        "type": "movie"
+      },
+      {
+        "id": 34025,
+        "posterPath": "/rPzxkRMb4WXL3hchssrr7pRtyEs.jpg",
+        "title": "Kisses",
+        "type": "movie"
+      },
+      {
+        "id": 653744,
+        "posterPath": "/tABtj9BwYVDCM69h7AK38MDgw64.jpg",
+        "title": "Sergio",
+        "type": "movie"
+      },
+      {
+        "id": 92620,
+        "posterPath": "/3ELrXrBXvMiURWVkYKaZBnxgMTF.jpg",
+        "title": "The Color of Friendship",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 422566,
+        "posterPath": "/mwzDHusFqeYnJQFyDvokJknpyQb.jpg",
+        "title": "I Still Hide to Smoke",
+        "type": "movie"
+      },
+      {
+        "id": 14882,
+        "posterPath": "/gHu64aEbNpkKM8Hh2NFDu45y3B6.jpg",
+        "title": "Hounddog",
+        "type": "movie"
+      },
+      {
+        "id": 20857,
+        "posterPath": "/9RMcwwnK8a9WCt8dVlwmtNsFCg3.jpg",
+        "title": "Hardball",
+        "type": "movie"
+      },
+      {
+        "id": 1193128,
+        "posterPath": "/RBIrEveMOIy5Kxg2WzgMnCIhaN.jpg",
+        "title": "I Was a Stranger",
+        "type": "movie"
+      },
+      {
+        "id": 669363,
+        "posterPath": "/oQyivgBwqfIp9Bu7LAssj3HQpOz.jpg",
+        "title": "The Man Who Sold His Skin",
+        "type": "movie"
+      },
+      {
+        "id": 430446,
+        "posterPath": "/oucoXiLsc07YryywgjddmU3YoDV.jpg",
+        "title": "Come Sunday",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Shai Carmeli-Pollak"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -76,8 +170,9 @@
   ],
   "originalTitle": "הים البحر",
   "overview": "Khaled (12), a Palestinian boy is on his way to visit the sea for the first time in his life, at the checkpoint, the Israeli authorities deny his entry. Determined, Khaled sneaks into Israel and embarks on a dangerous journey to the sea. Meanwhile, Ribhi, his father, is trying to trace his whereabouts, putting himself at risk of being arrested and losing his job.",
-  "popularity": 0.7444,
+  "popularity": 0.6332,
   "posterPath": "/yuTnJPKjJ65LGQHsKEmOvTM5BZz.jpg",
+  "primaryTrailer": null,
   "rating": 8.2,
   "regionGaps": {
     "AE": {
@@ -107,7 +202,7 @@
     }
   },
   "runtime": 93,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

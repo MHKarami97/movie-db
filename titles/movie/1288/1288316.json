@@ -60,6 +60,42 @@
       "id": 3008291,
       "name": "Guido Botto Fiora",
       "profilePath": "/sVoNrbDgVdvoHbp4CjInU4JdYHc.jpg"
+    },
+    {
+      "character": "Martinez",
+      "id": 5907591,
+      "name": "Heriberto Ruiz",
+      "profilePath": null
+    },
+    {
+      "character": "Lenzi",
+      "id": 3198616,
+      "name": "Ignacio Solari",
+      "profilePath": "/8IQlmfndyQeIoc2S5CpYchq1K64.jpg"
+    },
+    {
+      "character": "Regulez",
+      "id": 4393419,
+      "name": "Salvador Oliva",
+      "profilePath": null
+    },
+    {
+      "character": "Soldado 1",
+      "id": 5574506,
+      "name": "Fede Marrero",
+      "profilePath": null
+    },
+    {
+      "character": "Soldado 2",
+      "id": 5907594,
+      "name": "Jesus Sosa",
+      "profilePath": null
+    },
+    {
+      "character": "Luis",
+      "id": 2899674,
+      "name": "Pedro Risi",
+      "profilePath": "/1vwu21IWnIQNEM0bsAgz2Zcn8gl.jpg"
     }
   ],
   "companies": [
@@ -89,7 +125,102 @@
   "externalIds": {
     "imdbId": "tt32335283"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [
+      "/xq5fO8onBuOpQVs7or52TKIhRcG.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Daniel de la Vega"
+    ],
+    "networks": [],
+    "posters": [
+      "/71yy2NzKwtglZiFOkwg5Ixo4PJY.jpg",
+      "/e4mJpvCylr6vcoGrHox9KzW9qj7.jpg",
+      "/vgdvL9YdOSAxzy7WIpotDtAQll9.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 25266,
+        "posterPath": "/exEVWVE4WP6WktGGJFq2waVoKip.jpg",
+        "title": "Fear Is the Key",
+        "type": "movie"
+      },
+      {
+        "id": 1016414,
+        "posterPath": "/tdp4Ahg8BgpLqPFIi7LLMwqiDt.jpg",
+        "title": "Street Fighter: Assassin's Fist The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 522016,
+        "posterPath": "/xef9Ht77B2igqZv754HNdW8qZCk.jpg",
+        "title": "The 355",
+        "type": "movie"
+      },
+      {
+        "id": 453405,
+        "posterPath": "/49hNtMyJ9Fbapgi2nATtuBYvtBz.jpg",
+        "title": "Gemini Man",
+        "type": "movie"
+      },
+      {
+        "id": 1086910,
+        "posterPath": "/31S2ISsDtbnxb0kuXZl1SxSMD0K.jpg",
+        "title": "The Lost Princess",
+        "type": "movie"
+      },
+      {
+        "id": 487186,
+        "posterPath": "/liLQ8EFzHN06eFZ9KQMDK6cmGaK.jpg",
+        "title": "Halo: Nightfall",
+        "type": "movie"
+      },
+      {
+        "id": 16068,
+        "posterPath": "/bIhOn8xKsOQGjiNCQ8sKoQyYmNa.jpg",
+        "title": "Babylon 5: The Legend of the Rangers - To Live and Die in Starlight",
+        "type": "movie"
+      },
+      {
+        "id": 40387,
+        "posterPath": "/uuWf1nMHYkKegwJB0iOzbPuiKkO.jpg",
+        "title": "Night Watch",
+        "type": "movie"
+      },
+      {
+        "id": 404733,
+        "posterPath": "/a0hTRjis1cxwmjOuBaS7WdDG3dj.jpg",
+        "title": "Overdrive",
+        "type": "movie"
+      },
+      {
+        "id": 181812,
+        "posterPath": "/db32LaOibwEliAmSL2jjDF6oDdj.jpg",
+        "title": "Star Wars: The Rise of Skywalker",
+        "type": "movie"
+      },
+      {
+        "id": 464052,
+        "posterPath": "/8UlWHLMpgZm9bx6QYh0NFoq67TZ.jpg",
+        "title": "Wonder Woman 1984",
+        "type": "movie"
+      },
+      {
+        "id": 45611,
+        "posterPath": "/q2NdUrQrkIfjYPShFuHxsvpe9mY.jpg",
+        "title": "Jack Hunter and the Lost Treasure of Ugarit",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Luciano Saracino",
+      "Gonzalo Ventura",
+      "Daniel de la Vega"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -111,7 +242,7 @@
   ],
   "originalTitle": "Los ojos del abismo",
   "overview": "A soldier awakens on a warship littered with corpses, her memories fragmented. She embarks on a dangerous journey, battling adversaries and struggling to survive.",
-  "popularity": 0.4676,
+  "popularity": 0.5197,
   "posterPath": "/vgdvL9YdOSAxzy7WIpotDtAQll9.jpg",
   "primaryTrailer": null,
   "rating": 6,
@@ -139,7 +270,7 @@
   },
   "releaseDates": {},
   "runtime": 103,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "The Past Haunts, She Haunts",
   "theatricalDate": null,

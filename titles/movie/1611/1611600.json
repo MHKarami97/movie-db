@@ -60,6 +60,18 @@
       "id": 5924296,
       "name": "Barbara Ashworth",
       "profilePath": null
+    },
+    {
+      "character": "Cannibal Queen",
+      "id": 5924299,
+      "name": "Anna Taylor",
+      "profilePath": null
+    },
+    {
+      "character": "Elara",
+      "id": 6491942,
+      "name": "Summer-Jules Saunders",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -79,7 +91,102 @@
   "externalIds": {
     "imdbId": "tt33508846"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/yPj8XwBJog2dRocX3FWwEx8itFv.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Szilard Pusztai"
+    ],
+    "homepage": "https://www.emberproduction.com/our-work",
+    "networks": [],
+    "posters": [
+      "/nWZZ02Tv09SoTcGG3hSrI4wYTO9.jpg",
+      "/tzi0GVi0cf0uAwrguZBCZ0HJ52b.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1319951,
+        "posterPath": "/uSi5qNogYZDjvqOk4TeVeUghCWD.jpg",
+        "title": "40 Acres",
+        "type": "movie"
+      },
+      {
+        "id": 846433,
+        "posterPath": "/pXC8JJbfnRWtbD8i2yKFqqWEO4X.jpg",
+        "title": "The Enforcer",
+        "type": "movie"
+      },
+      {
+        "id": 761563,
+        "posterPath": "/fs8RXnnJkYKo53R8A6eakzcTTHj.jpg",
+        "title": "Medusa",
+        "type": "movie"
+      },
+      {
+        "id": 595743,
+        "posterPath": "/6Y9fl8tD1xtyUrOHV2MkCYTpzgi.jpg",
+        "title": "SAS: Red Notice",
+        "type": "movie"
+      },
+      {
+        "id": 53850,
+        "posterPath": "/i5WRZ8HPDwRvvJySTbd6OoqEJri.jpg",
+        "title": "Basilisk: The Serpent King",
+        "type": "movie"
+      },
+      {
+        "id": 951470,
+        "posterPath": "/5HruMN0vvl84AqD7sCDXFNO4RhP.jpg",
+        "title": "Silverton Siege",
+        "type": "movie"
+      },
+      {
+        "id": 1636891,
+        "posterPath": "/kQbmqipH7YvmILnB0PF8faOEcUp.jpg",
+        "title": "Mexicali",
+        "type": "movie"
+      },
+      {
+        "id": 14041,
+        "posterPath": "/mmRTv1Ipg91Nxlvo7aj5dKt7UCA.jpg",
+        "title": "Civic Duty",
+        "type": "movie"
+      },
+      {
+        "id": 496274,
+        "posterPath": "/uQtYfyldOV3mPzclKr0K90FTS0n.jpg",
+        "title": "The Thinning: New World Order",
+        "type": "movie"
+      },
+      {
+        "id": 741067,
+        "posterPath": "/elZ6JCzSEvFOq4gNjNeZsnRFsvj.jpg",
+        "title": "Welcome to Sudden Death",
+        "type": "movie"
+      },
+      {
+        "id": 1058537,
+        "posterPath": "/dKdKUSGQ9E0G73WPr9xIHrofpkT.jpg",
+        "title": "Angels Fallen: Warriors of Peace",
+        "type": "movie"
+      },
+      {
+        "id": 740903,
+        "posterPath": "/jEuKhYfeS4dz0uQj1yTZ2Gl8yNH.jpg",
+        "title": "The Unhealer",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Szilard Pusztai",
+      "Charles J. Wilkinson",
+      "Attila Nemeth Shadaka"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -109,8 +216,17 @@
   ],
   "originalTitle": "The Eight Saga:N.E.S.T.Project",
   "overview": "After a solar flare causes society's collapse, a new world emerges under the control of the N.E.S.T organisation, where the illusion of freedom masks a sinister reality.",
-  "popularity": 0.2535,
+  "popularity": 0.2911,
   "posterPath": "/nWZZ02Tv09SoTcGG3hSrI4wYTO9.jpg",
+  "primaryTrailer": {
+    "key": "DQaNx_Yifco",
+    "language": "en",
+    "name": "N.E.S.T. PROJECT | SHELTER",
+    "official": false,
+    "publishedAt": "2025-03-10",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -140,9 +256,9 @@
       "theatricalLimited": "2027-05-27"
     }
   },
-  "runtime": 120,
-  "schemaVersion": 2,
-  "status": "In Production",
+  "runtime": 150,
+  "schemaVersion": 5,
+  "status": "Post Production",
   "tagline": "",
   "theatricalDate": "2027-05-27",
   "title": "The Eight Saga:N.E.S.T.Project",
@@ -150,9 +266,21 @@
   "type": "movie",
   "videos": [
     {
+      "key": "IYbffTSzDig",
+      "language": "en",
+      "name": "The Eight Saga: N.E.S.T. Project Official Teaser Trailer",
+      "official": false,
+      "publishedAt": "2026-11-23",
+      "size": 1080,
+      "type": "Trailer"
+    },
+    {
       "key": "DQaNx_Yifco",
+      "language": "en",
       "name": "N.E.S.T. PROJECT | SHELTER",
       "official": false,
+      "publishedAt": "2025-03-10",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

@@ -19,7 +19,95 @@
   "externalIds": {
     "instagramId": "disney.ideologie"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Moritz Terwesten"
+    ],
+    "homepage": "https://barnsteiner-film.de/disney-ideologie/",
+    "networks": [],
+    "posters": [
+      "/wdd9dlo1wd3l2Uey86HJsKw6nHZ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 39179,
+        "posterPath": "/4JDIDRCUzfSw3EzeGLOZmyp6L2G.jpg",
+        "title": "Surplus: Terrorized Into Being Consumers",
+        "type": "movie"
+      },
+      {
+        "id": 22074,
+        "posterPath": "/zJBkIPakBXdu3cEgGqKCPHUNXVE.jpg",
+        "title": "Capitalism: A Love Story",
+        "type": "movie"
+      },
+      {
+        "id": 54293,
+        "posterPath": "/i4zMQlaVc4NCTj5RQTR4AhppPoC.jpg",
+        "title": "Zeitgeist: Moving Forward",
+        "type": "movie"
+      },
+      {
+        "id": 41116,
+        "posterPath": "/54CE1sVtX7vRYGGnDIBE9fHCkZO.jpg",
+        "title": "The Shock Doctrine",
+        "type": "movie"
+      },
+      {
+        "id": 603106,
+        "posterPath": "/dfxi1TZ5OwYMoz4OWjuQlcxI3VQ.jpg",
+        "title": "Capital in the Twenty-First Century",
+        "type": "movie"
+      },
+      {
+        "id": 565255,
+        "posterPath": "/2kQTN26M1IfK1M3rh3PKgSQmUF3.jpg",
+        "title": "Struggle: The Life and Lost Art of Szukalski",
+        "type": "movie"
+      },
+      {
+        "id": 53367,
+        "posterPath": "/71HnWfOoUwHAlBzPHG5HYxPSmsE.jpg",
+        "title": "Charlie: The Life and Art of Charles Chaplin",
+        "type": "movie"
+      },
+      {
+        "id": 42314,
+        "posterPath": "/2iEgEoMP1S2YWKkYkwm8cgg2bBN.jpg",
+        "title": "Looking for Richard",
+        "type": "movie"
+      },
+      {
+        "id": 124074,
+        "posterPath": "/6hg10wOuq3rtam7tmJChyuIXFeS.jpg",
+        "title": "Mea Maxima Culpa: Silence in the House of God",
+        "type": "movie"
+      },
+      {
+        "id": 130824,
+        "posterPath": "/tDaxB5juEGwXD7oZwh8IXsnisar.jpg",
+        "title": "As I Was Moving Ahead Occasionally I Saw Brief Glimpses of Beauty",
+        "type": "movie"
+      },
+      {
+        "id": 173210,
+        "posterPath": "/xxc7xbBOFqZEE57q375UZu0JsqZ.jpg",
+        "title": "Downloaded",
+        "type": "movie"
+      },
+      {
+        "id": 627133,
+        "posterPath": "/drY7NV8NzgRdnFkCb8ettgrlc1d.jpg",
+        "title": "The Crystal Calls - Making The Dark Crystal: Age of Resistance",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -28,7 +116,10 @@
     }
   ],
   "id": 1568014,
-  "keywords": [],
+  "keywords": [
+    "capitalism",
+    "ideology"
+  ],
   "languages": [
     {
       "code": "de",
@@ -36,9 +127,10 @@
     }
   ],
   "originalTitle": "Disney-Ideologie",
-  "overview": "Fairy tales are never just fairy tales. They shape how we think about power, inequality, and society. This film reveals what lies behind the colorful facade.",
-  "popularity": 0.3026,
-  "posterPath": null,
+  "overview": "What do Cinderella, The Lion King, and an FBI informant have in common? They all tell the same story: that the world is already arranged exactly as it should be. In five acts, film critic Wolfgang M. Schmitt takes apart the world's biggest fairy-tale empire, exposing how Disney turns social hierarchies into laws of nature, romanticizes upward mobility as a fairy tale, and portrays every revolt as a threat. An essay film that will make you see the most familiar images of your childhood in an entirely different light.",
+  "popularity": 0.5044,
+  "posterPath": "/wdd9dlo1wd3l2Uey86HJsKw6nHZ.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -63,12 +155,12 @@
     }
   },
   "releaseDates": {},
-  "runtime": 90,
-  "schemaVersion": 2,
+  "runtime": 63,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,
-  "title": "Disney-Ideologie",
+  "title": "The Disney Ideology",
   "translations": {},
   "type": "movie",
   "videos": [],

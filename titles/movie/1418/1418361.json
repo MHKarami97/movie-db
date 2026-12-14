@@ -60,6 +60,78 @@
       "id": 6426756,
       "name": "Fernando Trocca",
       "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 1506645,
+      "name": "Eugenio Fernández Abril",
+      "profilePath": null
+    },
+    {
+      "character": "Sastre",
+      "id": 6426758,
+      "name": "Rudolf Niedersuss",
+      "profilePath": null
+    },
+    {
+      "character": "Asistente",
+      "id": 6426759,
+      "name": "Eva Luise Niedersuss",
+      "profilePath": null
+    },
+    {
+      "character": "Klaus",
+      "id": 49687,
+      "name": "Klaus Lemke",
+      "profilePath": "/qgCGAQfZAzF6CQo93MwoI3fKWeO.jpg"
+    },
+    {
+      "character": "",
+      "id": 5659790,
+      "name": "Lilly Senn",
+      "profilePath": "/mltGrZ2LTvfKZJdjw8wAx9oNw22.jpg"
+    },
+    {
+      "character": "Camarero",
+      "id": 6426760,
+      "name": "Goran Spajmic",
+      "profilePath": null
+    },
+    {
+      "character": "Camarero",
+      "id": 6426761,
+      "name": "Rene Humenberger Szekeres",
+      "profilePath": null
+    },
+    {
+      "character": "Camarero",
+      "id": 6426763,
+      "name": "Thomas Happ",
+      "profilePath": null
+    },
+    {
+      "character": "Funcionaria",
+      "id": 6426765,
+      "name": "Heidi Meissnitzer",
+      "profilePath": null
+    },
+    {
+      "character": "Funcionario",
+      "id": 6426766,
+      "name": "Anton Kehrer",
+      "profilePath": null
+    },
+    {
+      "character": "Cocinera",
+      "id": 6426769,
+      "name": "Chaonan Hu",
+      "profilePath": null
+    },
+    {
+      "character": "Orfeo",
+      "id": 6426744,
+      "name": "Wolfgang Perner",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -114,7 +186,103 @@
     "imdbId": "tt33305621",
     "wikidataId": "Q135440047"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/azXMzHsLPgFUaZmwRZoIcGgUqdT.jpg",
+      "/gQdA4nU6UPKNv7lWgUPCO4S0PIV.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Gastón Solnicki"
+    ],
+    "homepage": "https://www.littlemagnetfilms.com/films/the-souffleur-by-gaston-solnicki/",
+    "networks": [],
+    "posters": [
+      "/71AUsPBhp0sirQI8sC8pmVcdno0.jpg",
+      "/bxT6Kp4838ZufO4huZufDWhQ3nH.jpg",
+      "/wYaGExYiD47ZkC1g1wqkqQc4NTF.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 151138,
+        "posterPath": "/t3BdC8nEa8TlSg1EqXflhon1BHB.jpg",
+        "title": "The Visit",
+        "type": "movie"
+      },
+      {
+        "id": 3309,
+        "posterPath": "/3bqF5bJPjeITNeC8ydbUOQZfuqP.jpg",
+        "title": "Mildred Pierce",
+        "type": "movie"
+      },
+      {
+        "id": 518452,
+        "posterPath": "/xPN8iFewcLAdonUec76qrAEnHm6.jpg",
+        "title": "Like Father",
+        "type": "movie"
+      },
+      {
+        "id": 870518,
+        "posterPath": "/yGQAZupyZgT2ESbBSMZ9R0OBToo.jpg",
+        "title": "Sanctuary",
+        "type": "movie"
+      },
+      {
+        "id": 627463,
+        "posterPath": "/zJpJkVgezsR7dp6KQwyxtGIAOZv.jpg",
+        "title": "The Assistant",
+        "type": "movie"
+      },
+      {
+        "id": 8999,
+        "posterPath": "/bcCoOkwEBHUS5Y7Rm1u1oTLUHdb.jpg",
+        "title": "Derailed",
+        "type": "movie"
+      },
+      {
+        "id": 928270,
+        "posterPath": "/rtbZAMcriHlHmB24GhBRlLa29dA.jpg",
+        "title": "Heatwave",
+        "type": "movie"
+      },
+      {
+        "id": 8984,
+        "posterPath": "/9e8cp3ho2aZrHMFgitysCoJxXwP.jpg",
+        "title": "Disclosure",
+        "type": "movie"
+      },
+      {
+        "id": 4999,
+        "posterPath": "/tzBJBCwqXKNuIzDUuP03kA0an26.jpg",
+        "title": "Woman of Straw",
+        "type": "movie"
+      },
+      {
+        "id": 421633,
+        "posterPath": "/AjRXtoQYiP3sURyuHsR7Gthl8BK.jpg",
+        "title": "Hearts of Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 259695,
+        "posterPath": "/bkd46T4RplawnDjpHoI8mhzTLks.jpg",
+        "title": "Live by Night",
+        "type": "movie"
+      },
+      {
+        "id": 24469,
+        "posterPath": "/rI3MKBDsWzQHi9PWDAMKkgmYcff.jpg",
+        "title": "Fish Tank",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Gastón Solnicki",
+      "Julia Niemann"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -123,16 +291,52 @@
     }
   ],
   "id": 1418361,
-  "keywords": [],
+  "keywords": [
+    "daughter",
+    "manager",
+    "revenge",
+    "employer employee relationship",
+    "hotel business"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Willem Dafoe",
+      "Lilly Lindner",
+      "Stéphanie Argerich"
+    ],
+    "awards": "1 nomination total",
+    "country": "Austria, Argentina",
+    "director": "Gastón Solnicki",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "imdbId": "tt33305621",
+    "imdbRating": 4.6,
+    "imdbVotes": 405,
+    "language": "English, German, Spanish, Italian",
+    "plot": "Lucius Glantz, a veteran hotel manager in Vienna, fights to save his beloved establishment from a scheming realtor's plan to demolish it, leading to a clash of wills that even affects the hotel's renowned soufflé recipe.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODA1ODc0ZWQtMGZhYS00NDk0LTg4ODctMzIzNWI1NWVmODdiXkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+    "released": "31 Jan 2026",
+    "runtimeMinutes": 78,
+    "writers": [
+      "Guido Segal",
+      "Sebastián Martínez Daniell",
+      "Eugenio Fernández Abril"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "The Souffleur",
   "overview": "Lucius Glantz, a veteran hotel manager in Vienna, fights to save his beloved establishment from a scheming realtor's plan to demolish it, leading to a clash of wills that even affects the hotel's renowned soufflé recipe.",
-  "popularity": 1.1255,
+  "popularity": 1.5182,
   "posterPath": "/71AUsPBhp0sirQI8sC8pmVcdno0.jpg",
   "primaryTrailer": {
     "key": "jA4h5M1sS7g",
@@ -168,7 +372,7 @@
   },
   "releaseDates": {},
   "runtime": 78,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

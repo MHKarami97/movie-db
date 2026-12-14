@@ -60,6 +60,24 @@
       "id": 1607057,
       "name": "Felipe Martínez Amador",
       "profilePath": "/7QZV37QpDQhL23uSwtnmJlHXklu.jpg"
+    },
+    {
+      "character": "Recepcionista",
+      "id": 6180800,
+      "name": "Laury Díaz",
+      "profilePath": null
+    },
+    {
+      "character": "Cuidador perros",
+      "id": 6180801,
+      "name": "Wilson Villalobos",
+      "profilePath": null
+    },
+    {
+      "character": "Guía",
+      "id": 6180802,
+      "name": "Jimmy Rosero",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -84,7 +102,98 @@
   "externalIds": {
     "imdbId": "tt39282917"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/6jhkcWVKWofBJwkqlOsl9VVbW5p.jpg",
+      "/kXeUzmOMqdySaeknuuYUTHzMC8H.jpg"
+    ],
+    "collection": "The Trip - Collection",
+    "creators": [],
+    "directors": [
+      "Felipe Martínez Amador"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 554596,
+        "posterPath": "/rG7rDoTe1ZEa936eonDCkV76nkx.jpg",
+        "title": "No manches, Frida 2: paraíso destruido",
+        "type": "movie"
+      },
+      {
+        "id": 498919,
+        "posterPath": "/sD6o09KA4KyxWvvB8rKn8bQuuD5.jpg",
+        "title": "Valentina's Wedding",
+        "type": "movie"
+      },
+      {
+        "id": 367613,
+        "posterPath": "/5khUZ1QWNUNd9Ryq56kRbDU1959.jpg",
+        "title": "The Night My Mother Killed My Father",
+        "type": "movie"
+      },
+      {
+        "id": 521844,
+        "posterPath": "/pUeMpXt2iJIevr8qWq81tpacL2R.jpg",
+        "title": "The Wedding Year",
+        "type": "movie"
+      },
+      {
+        "id": 1498036,
+        "posterPath": "/bG87VicPzkGtlrl9v2oXS56oeIL.jpg",
+        "title": "Three Too Many",
+        "type": "movie"
+      },
+      {
+        "id": 7288,
+        "posterPath": "/mCQ4oO9djqcthBRD3ftTnR8qSP7.jpg",
+        "title": "Duplex",
+        "type": "movie"
+      },
+      {
+        "id": 439961,
+        "posterPath": "/fQPR4Xvpk7YktiXr9MwWQdFIv2T.jpg",
+        "title": "Lo más sencillo es complicarlo todo",
+        "type": "movie"
+      },
+      {
+        "id": 901908,
+        "posterPath": "/3gT6LThQL32bToudOdqZ0U8QgL8.jpg",
+        "title": "The Key Game",
+        "type": "movie"
+      },
+      {
+        "id": 513077,
+        "posterPath": "/gQI5fwIKndb8VOMUz3jC0szVBEP.jpg",
+        "title": "Hasta que la boda nos separe",
+        "type": "movie"
+      },
+      {
+        "id": 24109,
+        "posterPath": "/obBXkCU29eRzbVX5erjrAxugOpN.jpg",
+        "title": "Fun with Dick and Jane",
+        "type": "movie"
+      },
+      {
+        "id": 661677,
+        "posterPath": "/uSwCLbElGgz7HzWEHwnSfQtP2OC.jpg",
+        "title": "So Much Love to Give",
+        "type": "movie"
+      },
+      {
+        "id": 75473,
+        "posterPath": "/aHn4Ed0Q6w7uK1h6z5OJAFq8w49.jpg",
+        "title": "A King in Havana",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Dago García"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -102,8 +211,17 @@
   ],
   "originalTitle": "El paseo 8",
   "overview": "After meeting in Paris, Rosa and her French boyfriend Pierre travel to Colombia to get married and enjoy their honeymoon. However, everything changes when their in-laws reveal a shocking secret and try to stop the wedding, turning the trip into a chaotic and bitter experience.",
-  "popularity": 0.6709,
+  "popularity": 0.935,
   "posterPath": "/aKK9zPMmnTOyezy9M1cnSfsLCAk.jpg",
+  "primaryTrailer": {
+    "key": "FCSbazbtpto",
+    "language": "en",
+    "name": "THE WALK 8 -Official Trailer-",
+    "official": false,
+    "publishedAt": "2025-11-21",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.3,
   "regionGaps": {
     "AE": {
@@ -129,7 +247,7 @@
   },
   "releaseDates": {},
   "runtime": 91,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "The bitter moon",
   "theatricalDate": null,
@@ -139,8 +257,11 @@
   "videos": [
     {
       "key": "FCSbazbtpto",
+      "language": "en",
       "name": "THE WALK 8 -Official Trailer-",
       "official": false,
+      "publishedAt": "2025-11-21",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

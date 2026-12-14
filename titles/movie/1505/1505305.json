@@ -68,7 +68,101 @@
     "imdbId": "tt36931126",
     "wikidataId": "Q141174653"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/4akmXHqanJ2r7efr9tyJT08oFMm.jpg",
+      "/ovcYgW6yHLDvIfsUAYIh25EPf9c.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Mariyappan Chinna"
+    ],
+    "networks": [],
+    "posters": [
+      "/jk52am7tqUMbtf5Gb1RZN1fG1n9.jpg",
+      "/lZN4K4G9PGY5aCQUlRLcfIoi5Zx.jpg",
+      "/54rgidfb1yeNxmRI0iwCeYFzdRZ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 782936,
+        "posterPath": "/3FPnDTlX0LsaU4VD5mc82BMbchA.jpg",
+        "title": "Nocebo",
+        "type": "movie"
+      },
+      {
+        "id": 899294,
+        "posterPath": "/5NpXoAi3nEQkEgLO09nmotPfyNa.jpg",
+        "title": "Frank and Penelope",
+        "type": "movie"
+      },
+      {
+        "id": 740903,
+        "posterPath": "/jEuKhYfeS4dz0uQj1yTZ2Gl8yNH.jpg",
+        "title": "The Unhealer",
+        "type": "movie"
+      },
+      {
+        "id": 347548,
+        "posterPath": "/lz6G41YdOK1CO2qOkoBe6cudofb.jpg",
+        "title": "Containment",
+        "type": "movie"
+      },
+      {
+        "id": 1142414,
+        "posterPath": "/46Um9OTHNA390mMxwpSSc2m35Zp.jpg",
+        "title": "Cheat",
+        "type": "movie"
+      },
+      {
+        "id": 623034,
+        "posterPath": "/be9olBBlehKUxLdkmYdz1U624Jc.jpg",
+        "title": "The Haunted",
+        "type": "movie"
+      },
+      {
+        "id": 241855,
+        "posterPath": "/ghg3kgKDCFcX5ps1BXlgENNd3po.jpg",
+        "title": "Spring",
+        "type": "movie"
+      },
+      {
+        "id": 354251,
+        "posterPath": "/ehXtB1jlMx8FBlsX9JLhSQkvlZp.jpg",
+        "title": "Southbound",
+        "type": "movie"
+      },
+      {
+        "id": 808396,
+        "posterPath": "/5kiLS9nsSJxDdlYUyYGiSUt8Fi8.jpg",
+        "title": "God Is a Bullet",
+        "type": "movie"
+      },
+      {
+        "id": 993867,
+        "posterPath": "/6XZYA9VtCcidCU8Hus0J0V9wFhY.jpg",
+        "title": "Eradication",
+        "type": "movie"
+      },
+      {
+        "id": 65869,
+        "posterPath": "/sTexeAs91LXC3qp8SbI73pYsqVr.jpg",
+        "title": "Attraction",
+        "type": "movie"
+      },
+      {
+        "id": 675531,
+        "posterPath": "/sFBDjWdw8gHSI2dMivP7H52iwvp.jpg",
+        "title": "Dark Harvest",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Mariyappan Chinna"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -96,9 +190,34 @@
       "name": "Tamil"
     }
   ],
+  "omdb": {
+    "actors": [
+      "G.V. Prakash Kumar",
+      "Kayadu Lohar",
+      "Lollu Sabha Maaran"
+    ],
+    "country": "India",
+    "director": "Mariappan Chinna",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Fantasy",
+      "Horror",
+      "Thriller"
+    ],
+    "imdbId": "tt36931126",
+    "language": "Tamil, Hindi, Telugu, Kannada, Malayalam",
+    "plot": "Follows a man who becomes haunted by a monster after imagining himself getting closer to his neighbor, a woman of his dreams.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNmMyZTZhNmQtMjczMC00ZDA5LThiMmMtMWU1MTFiYzBiODEwXkEyXkFqcGc@._V1_QL75_UY562_CR428,0,380,562_.jpg",
+    "released": "04 Sep 2026",
+    "writers": [
+      "Mariappan Chinna"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "இமார்டல்",
   "overview": "An unsuspecting man finds himself at the center of a series of mysterious deaths, forcing him to confront a truth that could cost him everything.",
-  "popularity": 1.836,
+  "popularity": 1.9326,
   "posterPath": "/9wGj5f5AAOVZ8nHvEy5SaHlmogH.jpg",
   "primaryTrailer": {
     "key": "iOMvWcMo8cA",
@@ -134,7 +253,7 @@
   },
   "releaseDates": {},
   "runtime": 131,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

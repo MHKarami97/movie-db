@@ -37,7 +37,95 @@
   "externalIds": {
     "imdbId": "tt30177009"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [],
+    "budget": 3000,
+    "creators": [],
+    "directors": [
+      "Anthony Leroy"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1043197,
+        "posterPath": "/qa5aZpO8tQqhlDaE0flalS1TuIS.jpg",
+        "title": "Dust Bunny",
+        "type": "movie"
+      },
+      {
+        "id": 70448,
+        "posterPath": "/wagAu4QicH7BqYUg1olO3k0p8O3.jpg",
+        "title": "All About Evil",
+        "type": "movie"
+      },
+      {
+        "id": 467615,
+        "posterPath": "/jS47NI9UqtO17TvW6KTjiAT5Fd.jpg",
+        "title": "The Curse of Buckout Road",
+        "type": "movie"
+      },
+      {
+        "id": 10070,
+        "posterPath": "/g9i3dfQRAyU8TPe1LrbvAdVoLfB.jpg",
+        "title": "Feast",
+        "type": "movie"
+      },
+      {
+        "id": 1033052,
+        "posterPath": "/56yQqjnGo9Ky65bSSGxz5vDaNUo.jpg",
+        "title": "The Mean One",
+        "type": "movie"
+      },
+      {
+        "id": 532408,
+        "posterPath": "/pYwZdnXVnVxAr7dx4MEK7tTK9gI.jpg",
+        "title": "The Boogeyman",
+        "type": "movie"
+      },
+      {
+        "id": 33914,
+        "posterPath": "/eRCLvSGA8XA0qh4NrqCxyjYnn5E.jpg",
+        "title": "Frankenweenie",
+        "type": "movie"
+      },
+      {
+        "id": 159117,
+        "posterPath": "/o4hcWsHaHaNQ9BBReOxLvYJNRhA.jpg",
+        "title": "V/H/S/2",
+        "type": "movie"
+      },
+      {
+        "id": 362105,
+        "posterPath": "/z3qgKFySWDs7vCjMn5gSxGV2fpI.jpg",
+        "title": "R.L. Stine's Monsterville: The Cabinet of Souls",
+        "type": "movie"
+      },
+      {
+        "id": 49365,
+        "posterPath": "/AevfLQ5c0ZGtO3clHawg9L2XAQ2.jpg",
+        "title": "Lady in White",
+        "type": "movie"
+      },
+      {
+        "id": 290999,
+        "posterPath": "/8UYcvCYMFRYFzmW1LVm3S9RGCfN.jpg",
+        "title": "Wyrmwood: Road of the Dead",
+        "type": "movie"
+      },
+      {
+        "id": 218784,
+        "posterPath": "/uOfXM61tr3sDoyyAaNTDyfxxyaE.jpg",
+        "title": "Freaks of Nature",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Anthony Leroy"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": null,
   "genres": [
     {
@@ -50,7 +138,12 @@
     }
   ],
   "id": 1209628,
-  "keywords": [],
+  "keywords": [
+    "monster",
+    "humanoid",
+    "internet legend",
+    "analog horror"
+  ],
   "languages": [
     {
       "code": "en",
@@ -59,7 +152,7 @@
   ],
   "originalTitle": "Wafflehead",
   "overview": "Two documentarians settle into a small town and persuade a few hillbilly locals to help them find the sole survivor of a massacre.",
-  "popularity": 0.3517,
+  "popularity": 0.4531,
   "posterPath": null,
   "primaryTrailer": null,
   "rating": 0,
@@ -87,7 +180,7 @@
   },
   "releaseDates": {},
   "runtime": 40,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,

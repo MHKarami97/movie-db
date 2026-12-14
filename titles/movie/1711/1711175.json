@@ -60,6 +60,24 @@
       "id": 1191958,
       "name": "Kristin Lorenz",
       "profilePath": "/9eWwcOelxiEiFSIIhBEtngYiEf.jpg"
+    },
+    {
+      "character": "Bartlett",
+      "id": 4215837,
+      "name": "Sky Crystal",
+      "profilePath": "/6WXeJ0Vg9T1wNfQI7zvLlPBvfin.jpg"
+    },
+    {
+      "character": "Megan",
+      "id": 6049613,
+      "name": "Logan Roe",
+      "profilePath": "/diTTPYLHlBveYY60fVDQgUKFiJe.jpg"
+    },
+    {
+      "character": "Jeff",
+      "id": 6292976,
+      "name": "William Hines",
+      "profilePath": "/mpnhNnXL8lQ6A91u64EyPic4yYV.jpg"
     }
   ],
   "companies": [
@@ -72,14 +90,107 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-06-26",
   "externalIds": {
     "imdbId": "tt41516436"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/25N840Us9DC7JY6WSxKCsHSjDsu.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Ryan Ebert"
+    ],
+    "homepage": "https://www.theasylum.cc/index.php/titles/detail?id=653",
+    "networks": [],
+    "posters": [
+      "/oCsyamu5ixofd3yyK9gD7pGfCiF.jpg",
+      "/iLkTJe0ze5h9Z0Rs9IJMfXnuZU8.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 112454,
+        "posterPath": "/gp5QyaU49utfWVVL698BzlN2vMh.jpg",
+        "title": "Clown",
+        "type": "movie"
+      },
+      {
+        "id": 713364,
+        "posterPath": "/6ep6gw90TJ8bYvJC6hEDo8SxjoJ.jpg",
+        "title": "Clown in a Cornfield",
+        "type": "movie"
+      },
+      {
+        "id": 1118595,
+        "posterPath": "/zZzW0wUcyLXBLMSGasdvtLefwsL.jpg",
+        "title": "The Jester",
+        "type": "movie"
+      },
+      {
+        "id": 1519168,
+        "posterPath": "/47dsw1jSOV0Be5zmy7CtLhYpqU.jpg",
+        "title": "The Jester 2",
+        "type": "movie"
+      },
+      {
+        "id": 287084,
+        "posterPath": "/dHXH9Gzk14am6KFFG7B3W60P5R4.jpg",
+        "title": "The Town That Dreaded Sundown",
+        "type": "movie"
+      },
+      {
+        "id": 1207898,
+        "posterPath": "/oDVjlCTSyF6Fh8Fpm683MyGGnSG.jpg",
+        "title": "The Jack in the Box Rises",
+        "type": "movie"
+      },
+      {
+        "id": 801071,
+        "posterPath": "/3Ib8vlWTrAKRrTWUrTrZPOMW4jp.jpg",
+        "title": "The Jack in the Box: Awakening",
+        "type": "movie"
+      },
+      {
+        "id": 420634,
+        "posterPath": "/fjXqhGmaeQpB73WerhrYU6HlyV5.jpg",
+        "title": "Terrifier",
+        "type": "movie"
+      },
+      {
+        "id": 663712,
+        "posterPath": "/qEAlwXbYk6IHA4ztoS2XFFaa7Xo.jpg",
+        "title": "Terrifier 2",
+        "type": "movie"
+      },
+      {
+        "id": 543917,
+        "posterPath": "/u9UfbDVilnhT3fa82aTFs3O0TsA.jpg",
+        "title": "Bloodline",
+        "type": "movie"
+      },
+      {
+        "id": 628707,
+        "posterPath": "/vxo4qqrhz61SnAUtlHIbYPzZoBU.jpg",
+        "title": "Trick",
+        "type": "movie"
+      },
+      {
+        "id": 623520,
+        "posterPath": "/r7U6HTvhFV6z9bvIyPydJeVI3Ao.jpg",
+        "title": "Z",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Ryan Ebert"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -92,18 +203,51 @@
     }
   ],
   "id": 1711175,
-  "keywords": [],
+  "keywords": [
+    "killer clown",
+    "slasher killer",
+    "indie slasher"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Clint Morrison",
+      "Sophia Sabol",
+      "Cole Chapleski"
+    ],
+    "country": "United States",
+    "director": "Ryan Ebert",
+    "fetchedAt": 1797565095603,
+    "genres": [],
+    "imdbId": "tt41516436",
+    "plot": "On Summerween, a former circus clown escapes a mental institution to return to his abandoned mansion and hunt the teens partying there.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMGQ2MmVlMjctNzUwMC00NGM0LTgxZWUtZDQ2NTEwNGU1N2I0XkEyXkFqcGc@._V1_QL75_UY562_CR8,0,380,562_.jpg",
+    "released": "26 Jun 2026",
+    "writers": [
+      "Ryan Ebert"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Summerween",
   "overview": "A former circus clown escapes a mental institution on the tenth anniversary of his first kills. Now, as unsuspecting high schoolers throw a Summerween party at the clown’s abandoned mansion, a police officer and father to one of the party goers must rescue his daughter before the clown kills again.",
-  "popularity": 0.9664,
+  "popularity": 1.0665,
   "posterPath": "/oCsyamu5ixofd3yyK9gD7pGfCiF.jpg",
-  "rating": 6.5,
+  "primaryTrailer": {
+    "key": "PNBLN4Pl3q4",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-06-18",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 5.7,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -132,7 +276,7 @@
     }
   },
   "runtime": 87,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "He’ll make you smile… by any means…",
   "theatricalDate": null,
@@ -141,19 +285,16 @@
   "type": "movie",
   "videos": [
     {
-      "key": "KYi2iCjUXJs",
-      "name": "Summerween | Official Trailer | Horror Brains",
-      "official": false,
-      "type": "Trailer"
-    },
-    {
       "key": "PNBLN4Pl3q4",
-      "name": "Summerween | Official Trailer | The Asylum Movie Channel",
+      "language": "en",
+      "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-06-18",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 6,
+  "voteCount": 7,
   "watchProviders": {
     "GB": {
       "ads": [],
@@ -174,7 +315,18 @@
           "name": "Amazon Video"
         }
       ],
-      "flatrate": [],
+      "flatrate": [
+        {
+          "id": 9,
+          "logoPath": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "id": 2100,
+          "logoPath": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
       "free": [],
       "link": "https://www.themoviedb.org/movie/1711175-summerween/watch?locale=GB",
       "rent": [
@@ -196,7 +348,13 @@
       ]
     },
     "US": {
-      "ads": [],
+      "ads": [
+        {
+          "id": 538,
+          "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "name": "Plex"
+        }
+      ],
       "buy": [
         {
           "id": 10,
@@ -263,11 +421,6 @@
           "id": 7,
           "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
           "name": "Fandango At Home"
-        },
-        {
-          "id": 538,
-          "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-          "name": "Plex"
         }
       ]
     }

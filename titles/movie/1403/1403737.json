@@ -64,12 +64,12 @@
     },
     {
       "id": 172461,
-      "logoPath": null,
+      "logoPath": "/7OEPsDig02XkcDxAC7R48nt9ON1.png",
       "name": "Srikara Studios"
     },
     {
       "id": 166697,
-      "logoPath": null,
+      "logoPath": "/eXd7PtB0gZxq44DqqeyIj4e3yca.png",
       "name": "Fortune Four Cinemas"
     }
   ],
@@ -84,7 +84,100 @@
     "imdbId": "tt33083471",
     "wikidataId": "Q138241325"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/3bRh8x8uDcNozIyDtzyKAfIkSdW.jpg",
+      "/AqHTLzbyAEGg6NAopJIFd2nv0ir.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Anudeep"
+    ],
+    "networks": [],
+    "posters": [
+      "/ehPRFk9OFSOEZZlSiuTGMVP7CLk.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1238379,
+        "posterPath": "/2JYSb2qiOSkAdCuIRmXRWBecAAr.jpg",
+        "title": "The Best You Can",
+        "type": "movie"
+      },
+      {
+        "id": 61675,
+        "posterPath": "/2olQqpq5qUVZzEkCm8BORl0G4S2.jpg",
+        "title": "L.A. Without a Map",
+        "type": "movie"
+      },
+      {
+        "id": 975043,
+        "posterPath": "/gspoAZ5p7G7D83OU9UFOmKICejw.jpg",
+        "title": "Which Brings Me to You",
+        "type": "movie"
+      },
+      {
+        "id": 17956,
+        "posterPath": "/5uYv11zTTa83WMWwI3B6EOZtI0Z.jpg",
+        "title": "He Said, She Said",
+        "type": "movie"
+      },
+      {
+        "id": 882096,
+        "posterPath": "/rI1ikNMmbeMDZiDDVATYaOeFEHL.jpg",
+        "title": "A California Christmas: City Lights",
+        "type": "movie"
+      },
+      {
+        "id": 100046,
+        "posterPath": "/yfecPCTuP8vNAijpjewznbKuzIu.jpg",
+        "title": "The Giant Mechanical Man",
+        "type": "movie"
+      },
+      {
+        "id": 533550,
+        "posterPath": "/ucZnGl4GJoTuIoJV2cX74k0WfK3.jpg",
+        "title": "Breaking & Exiting",
+        "type": "movie"
+      },
+      {
+        "id": 25128,
+        "posterPath": "/x4pnZxarc6VbkSv19Rfoio4yNmW.jpg",
+        "title": "Love & Sex",
+        "type": "movie"
+      },
+      {
+        "id": 768520,
+        "posterPath": "/caCbdsdGHDJNMjSiA5X4mgIfe61.jpg",
+        "title": "A California Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 90214,
+        "posterPath": "/g4b3tEgmPSq7mZ7db1r9i5jHEHV.jpg",
+        "title": "Cosi",
+        "type": "movie"
+      },
+      {
+        "id": 826769,
+        "posterPath": "/jQHrbzVy6ptopxqUohV6PcmmVcY.jpg",
+        "title": "Rosaline",
+        "type": "movie"
+      },
+      {
+        "id": 38031,
+        "posterPath": "/oBhnI8UZQzTkAH1LMEtrBUmfpjS.jpg",
+        "title": "You Will Meet a Tall Dark Stranger",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Anudeep",
+      "Mohan Sato"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -101,16 +194,47 @@
     }
   ],
   "id": 1403737,
-  "keywords": [],
+  "keywords": [
+    "romcom"
+  ],
   "languages": [
     {
       "code": "te",
       "name": "Telugu"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Vishwak Sen",
+      "Kayadu Lohar",
+      "V.K. Naresh"
+    ],
+    "country": "India",
+    "director": "Anudeep K.V.",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "imdbId": "tt33083471",
+    "imdbRating": 4,
+    "imdbVotes": 1130,
+    "language": "Telugu, Hindi, Tamil, Kannada, Malayalam",
+    "plot": "Maya lives to dance, but later reality dims her dreams. A quirky local crew reignites her passion through rehearsals, jam sessions, and street battles. With her new friends, she learns to embrace the chaos and be unapologetically ...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BY2NhMDM5MTktYjYwMS00OTMzLWFmZjgtYjNlMjdhMGQ2N2VmXkEyXkFqcGc@._V1_QL75_UY562_CR11,0,380,562_.jpg",
+    "released": "13 Feb 2026",
+    "runtimeMinutes": 128,
+    "writers": [
+      "Anudeep K.V.",
+      "Maari",
+      "Nagaraju Maduri"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "ఫంకీ",
   "overview": "A debut director who falls in love with his producer's daughter",
-  "popularity": 1.6246,
+  "popularity": 1.5417,
   "posterPath": "/iICU2CBNat7q9tm88SzrUFwR1hA.jpg",
   "primaryTrailer": null,
   "rating": 5.8,
@@ -138,7 +262,7 @@
   },
   "releaseDates": {},
   "runtime": 125,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

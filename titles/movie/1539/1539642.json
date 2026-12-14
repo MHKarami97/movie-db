@@ -60,7 +60,100 @@
   "externalIds": {
     "imdbId": "tt43548237"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/bhDWZx4yyTmVhM3mXD3D1TbmEJi.jpg",
+      "/ztkiluC4rXyENpcxR63PAZLze0V.jpg",
+      "/mefi0aWlgKHpw6PpXsi1Yib94oG.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Peter Meister"
+    ],
+    "networks": [],
+    "posters": [
+      "/gVQZcIr9LYlBNOf5yiL1UKEhHSF.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1662958,
+        "posterPath": "/7HDsSxJ4Vve54cNmpk7Qtmai77n.jpg",
+        "title": "Louis C.K.: Ridiculous",
+        "type": "movie"
+      },
+      {
+        "id": 308187,
+        "posterPath": "/p2a4Qzbj4bbqgro1MN3eITsDMm4.jpg",
+        "title": "The Manny",
+        "type": "movie"
+      },
+      {
+        "id": 7288,
+        "posterPath": "/mCQ4oO9djqcthBRD3ftTnR8qSP7.jpg",
+        "title": "Duplex",
+        "type": "movie"
+      },
+      {
+        "id": 399896,
+        "posterPath": "/24X7BJzbgjYWKZBIsajJuR5ec5G.jpg",
+        "title": "Class Rank",
+        "type": "movie"
+      },
+      {
+        "id": 245464,
+        "posterPath": null,
+        "title": "Hello",
+        "type": "movie"
+      },
+      {
+        "id": 170759,
+        "posterPath": "/hwaouRPtEF5Vc5nLA9QvFkwbjhA.jpg",
+        "title": "Kokowääh 2",
+        "type": "movie"
+      },
+      {
+        "id": 521844,
+        "posterPath": "/pUeMpXt2iJIevr8qWq81tpacL2R.jpg",
+        "title": "The Wedding Year",
+        "type": "movie"
+      },
+      {
+        "id": 514124,
+        "posterPath": "/uJ8MvRQdlCIvqKiRBwW9Zxxa9N7.jpg",
+        "title": "How About Adolf?",
+        "type": "movie"
+      },
+      {
+        "id": 486225,
+        "posterPath": "/vtDQaXTLEP6AkAUrliCi9iTrgjK.jpg",
+        "title": "The Awakening of Motti Wolkenbruch",
+        "type": "movie"
+      },
+      {
+        "id": 566565,
+        "posterPath": "/rCAZcvvbHtI9M3EQ2qGXTjdBrLQ.jpg",
+        "title": "Click & Collect",
+        "type": "movie"
+      },
+      {
+        "id": 999582,
+        "posterPath": "/1Cg4G1iQpisGXmWqns5uo4I6fPk.jpg",
+        "title": "Babes",
+        "type": "movie"
+      },
+      {
+        "id": 582570,
+        "posterPath": "/ztGSEcowBoHyRwcK0s5kIKVVXwy.jpg",
+        "title": "Sextuplets",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Peter Meister"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -76,10 +169,34 @@
       "name": "German"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Maximilian Brauer",
+      "Wolfram Koch",
+      "Hannes Linder"
+    ],
+    "country": "Germany",
+    "director": "Peter Meister",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt43548237",
+    "language": "German",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzVkYWYxZjQtMmNjNC00NDY3LTkxNjktMGU2YWMxOTQyOWYxXkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "released": "14 Jan 2027",
+    "runtimeMinutes": 94,
+    "writers": [
+      "Peter Meister"
+    ],
+    "year": "2027"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Bärenjagen",
   "overview": "While Germany in 1834 is simmering in every corner, the resistance led by Georg Büchner is working on the revolution. Heinrich Furrer secretly prints Büchner‘s revolutionary leaflet “Der Hessische Landbote“ in his brother Gustav‘s printing House, thus supporting the revolutionaries. Heinrich loves Minna. She wants to go to America!… and he‘s supposed to come with her. Everything could be so simple if Heinrich weren‘t living with Agnes, a former prostitute, if he had the necessary money and Minna wasn‘t married to his brother Gustav.",
-  "popularity": 0.6652,
+  "popularity": 1.7791,
   "posterPath": "/gVQZcIr9LYlBNOf5yiL1UKEhHSF.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -109,7 +226,7 @@
     }
   },
   "runtime": 94,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

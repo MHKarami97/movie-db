@@ -11,14 +11,111 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2025-12-09",
   "externalIds": {
     "imdbId": "tt37440137"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/zgKNlcPC3pfTikPOMQC1saywQ85.jpg"
+    ],
+    "certification": "PG",
+    "creators": [],
+    "directors": [
+      "David Vieira Lopez",
+      "Moses Bwayo"
+    ],
+    "homepage": "https://www.netflix.com/title/81766084",
+    "networks": [],
+    "posters": [
+      "/n4wndI9q3GTWprBaQXlYCqaDI9k.jpg",
+      "/vA4eCQQv40VjvPvVfjvsluuHujt.jpg",
+      "/vmnbAyJ3jpk12CX6RMPB8hb0kMe.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 10548,
+        "posterPath": "/yBkZK1JZOOJ3q5Jj1H9UP9T8YuV.jpg",
+        "title": "When We Were Kings",
+        "type": "movie"
+      },
+      {
+        "id": 31225,
+        "posterPath": "/90rCWH41mj9hjHUEy2SOHfuAOl3.jpg",
+        "title": "Paris Is Burning",
+        "type": "movie"
+      },
+      {
+        "id": 297603,
+        "posterPath": "/v05MOph9k9ztFhW424paaY61QAC.jpg",
+        "title": "Mr. Dynamite: The Rise of James Brown",
+        "type": "movie"
+      },
+      {
+        "id": 668800,
+        "posterPath": "/sHVeVCNhlY2asvoGsSMP5HOLbCI.jpg",
+        "title": "David Byrne's American Utopia",
+        "type": "movie"
+      },
+      {
+        "id": 266080,
+        "posterPath": "/7j8tD2Gt72aSPxekNcd8tS6Q2M5.jpg",
+        "title": "National Gallery",
+        "type": "movie"
+      },
+      {
+        "id": 318044,
+        "posterPath": "/8XpM91NVq6IyCnDkiWf4xjHpewK.jpg",
+        "title": "What Happened, Miss Simone?",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 603106,
+        "posterPath": "/dfxi1TZ5OwYMoz4OWjuQlcxI3VQ.jpg",
+        "title": "Capital in the Twenty-First Century",
+        "type": "movie"
+      },
+      {
+        "id": 1451867,
+        "posterPath": "/h2zN5Oo89DjwY9Q4F8zto5MlnNb.jpg",
+        "title": "Ghost Elephants",
+        "type": "movie"
+      },
+      {
+        "id": 1171861,
+        "posterPath": "/9BWy7bgE4nTXf7hhooFNqVBJXgU.jpg",
+        "title": "The Last Repair Shop",
+        "type": "movie"
+      },
+      {
+        "id": 352197,
+        "posterPath": "/qAeaTynkC8WPgna0UTTnb0WGswq.jpg",
+        "title": "Heart of a Dog",
+        "type": "movie"
+      },
+      {
+        "id": 63513,
+        "posterPath": "/o4R7ZyMAatFpCJiT2ELSwfaaCoX.jpg",
+        "title": "Lady Gaga Presents: The Monster Ball Tour at Madison Square Garden",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Moses Bwayo",
+      "David Vieira Lopez"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -27,7 +124,19 @@
     }
   ],
   "id": 1505013,
-  "keywords": [],
+  "keywords": [
+    "dancing",
+    "dance",
+    "aids",
+    "africa",
+    "orphanage",
+    "uganda",
+    "hiv",
+    "healing",
+    "belonging",
+    "hiv/aids epidemic",
+    "orphans"
+  ],
   "languages": [
     {
       "code": "en",
@@ -40,8 +149,17 @@
   ],
   "originalTitle": "Masaka Kids, A Rhythm Within",
   "overview": "The story behind the Uganda-based YouTube dance sensations who have endured devastating personal loss from famine and war, and use the power of dance and song to overcome hardship.",
-  "popularity": 0.6002,
+  "popularity": 0.7488,
   "posterPath": "/n4wndI9q3GTWprBaQXlYCqaDI9k.jpg",
+  "primaryTrailer": {
+    "key": "s52Ybdsqudo",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2025-11-12",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7.1,
   "regionGaps": {
     "AE": {
@@ -71,7 +189,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -81,24 +199,33 @@
   "videos": [
     {
       "key": "s52Ybdsqudo",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2025-11-12",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "v0cJHJDSFUQ",
+      "language": "en",
       "name": "Lisa Remington in Conversation with the Directors",
       "official": true,
+      "publishedAt": "2025-10-20",
+      "size": 1080,
       "type": "Featurette"
     },
     {
       "key": "xomXygZ5aHc",
+      "language": "en",
       "name": "Ross Kauffman in Conversation with the Directors",
       "official": true,
+      "publishedAt": "2025-10-14",
+      "size": 1080,
       "type": "Featurette"
     }
   ],
-  "voteCount": 9,
+  "voteCount": 10,
   "watchProviders": {
     "AE": {
       "ads": [],

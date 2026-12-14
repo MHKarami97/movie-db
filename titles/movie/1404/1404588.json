@@ -76,7 +76,106 @@
     "imdbId": "tt38693221",
     "wikidataId": "Q141697787"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/ggOHMFmuORKmIWyEj3eQL09Eu5R.jpg",
+      "/fUc0Gv0tJGvTnNjGh1Op9dECyMi.jpg",
+      "/9Xz8ES37AITv5RQVYBlcH6jrK9Y.jpg",
+      "/veDYA1G2UvMFiwdHYJ6U4ouO7cw.jpg",
+      "/7VwdgqvIEUhbyaxyuW2vh15kBiq.jpg",
+      "/9QrPSXmBBk37MZcdg3F2QfL5UFo.jpg",
+      "/9ONG8sFVVAiUlv2VAgl7pVhrVmu.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Ann Sirot",
+      "Raphaël Balboni"
+    ],
+    "networks": [],
+    "posters": [
+      "/5dqsV4Slyhz1JgYMVwmAtM9kgbD.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1421963,
+        "posterPath": "/cG7vVbQjHmSubgLWbKdHlvQhr2V.jpg",
+        "title": "Whatever It Takes",
+        "type": "movie"
+      },
+      {
+        "id": 547539,
+        "posterPath": "/exRz2DwZSXoJh18dmo836aWwpXy.jpg",
+        "title": "Sweetheart",
+        "type": "movie"
+      },
+      {
+        "id": 498249,
+        "posterPath": "/sJJWdXTi7ybxLd3mSILD7XxwYzh.jpg",
+        "title": "Bad Seeds",
+        "type": "movie"
+      },
+      {
+        "id": 259956,
+        "posterPath": "/h2V85AL6bt5jQi7rLHKy9CSLlFd.jpg",
+        "title": "About Alex",
+        "type": "movie"
+      },
+      {
+        "id": 31459,
+        "posterPath": "/xmnZQwgNoTuzPr65QwLAEpFu9UP.jpg",
+        "title": "It Runs in the Family",
+        "type": "movie"
+      },
+      {
+        "id": 995408,
+        "posterPath": "/pR0PaKMr1Lrp6hAdBXxDdNFrDwf.jpg",
+        "title": "Take a Chance on Me",
+        "type": "movie"
+      },
+      {
+        "id": 1114926,
+        "posterPath": "/iLkefl9aLo29ALVBbViRVyLo3WF.jpg",
+        "title": "The Good Half",
+        "type": "movie"
+      },
+      {
+        "id": 829774,
+        "posterPath": "/zXr6AziPii0NFpbTANNpLrOPxRP.jpg",
+        "title": "Somewhere in Queens",
+        "type": "movie"
+      },
+      {
+        "id": 673159,
+        "posterPath": "/y5QXP7qdwtPRiZy6cQTjRoaTXuW.jpg",
+        "title": "Hooking Up",
+        "type": "movie"
+      },
+      {
+        "id": 651881,
+        "posterPath": "/iEzAKYpwdfFprRV39B7GxJoz9LV.jpg",
+        "title": "Bye Bye Morons",
+        "type": "movie"
+      },
+      {
+        "id": 80587,
+        "posterPath": "/cKHyy1skNuNF1vRkG1g3i8l5u6N.jpg",
+        "title": "All Fired Up",
+        "type": "movie"
+      },
+      {
+        "id": 989238,
+        "posterPath": "/uOq2Z3O7ubFTWxotBdtLLDtBjgL.jpg",
+        "title": "No Love Lost",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Ann Sirot",
+      "Raphaël Balboni"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -96,9 +195,34 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Naidra Ayadi",
+      "Sandrine Blancke",
+      "Ninon Borsei"
+    ],
+    "awards": "1 nomination total",
+    "country": "Belgium, France",
+    "director": "Raphaël Balboni, Ann Sirot",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt38693221",
+    "imdbRating": 6.3,
+    "imdbVotes": 7,
+    "language": "French",
+    "plot": "Diane both hates and desires men. Her mother was raped three years before Diane's birth. Upon learning this, Diane seeks revenge while her mother wants to move forward as her true self. Conflict erupts between remembering and forg...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BM2VmMzI2OGItNGU1NS00OWJhLWEyMzItYjM1YmJlMTAwOWFhXkEyXkFqcGc@._V1_QL75_UX280_CR0,24,280,280_.jpg",
+    "released": "05 Sep 2026",
+    "runtimeMinutes": 91,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Un détour par Diane",
   "overview": "Diane desires men as much as she despises them. When she learns that her mother was raped in her youth, the shock is muffled. It’s a surprise—and yet, it explains everything. Diane has only one thing on her mind: avenging her mother. But her mother has only one thing on her mind: finally becoming the woman she should have been. Between the one who wants to remember and the one who wants to forget, everything tightens.",
-  "popularity": 1.24,
+  "popularity": 1.5491,
   "posterPath": "/5dqsV4Slyhz1JgYMVwmAtM9kgbD.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -126,7 +250,7 @@
   },
   "releaseDates": {},
   "runtime": 92,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

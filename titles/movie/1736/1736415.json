@@ -25,7 +25,103 @@
   "externalIds": {
     "imdbId": "tt43701966"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/1TdUyh4LSxpLg9El0MZlqDaHgj4.jpg",
+      "/a5RtRhgcvhn6E6zUf8qyTseE8VF.jpg",
+      "/95Z5lLd0DuaKDmATNLbBMI7hYN0.jpg",
+      "/dyaicpcL0lHFK4iIC12tvPkUGLH.jpg",
+      "/xEOnVrla72I2YwAoyueI2TelSxB.jpg",
+      "/8a39wInqHF8DJpf6zbUZyaztNwl.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Scott Moran"
+    ],
+    "networks": [],
+    "posters": [
+      "/mThhPxeJWzeDvcU8w9TqjZvvhQm.jpg",
+      "/hVGP6H5B97Cq5RNAwfcN8LIP8cn.jpg",
+      "/iTiECR1UXAFCQ4IRPPwfbg2Zcjy.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 624932,
+        "posterPath": "/onTLKNYvTQ7f86LQZEj6EAUmpjt.jpg",
+        "title": "Dave Chappelle: Sticks & Stones",
+        "type": "movie"
+      },
+      {
+        "id": 1312150,
+        "posterPath": "/u54OhdSaaLBh02Y4Nf5cETkh8Ku.jpg",
+        "title": "Ricky Gervais: Mortality",
+        "type": "movie"
+      },
+      {
+        "id": 1417677,
+        "posterPath": "/vBdVi94tI9AH3oNgNtVuHc6vYu7.jpg",
+        "title": "Bill Burr: Drop Dead Years",
+        "type": "movie"
+      },
+      {
+        "id": 879540,
+        "posterPath": "/lSK4iExkkVnrA8iPxZwbs8IfnUy.jpg",
+        "title": "Dave Chappelle: The Closer",
+        "type": "movie"
+      },
+      {
+        "id": 1244705,
+        "posterPath": "/qiLCOoJoMrheVzbgrurjp57upf8.jpg",
+        "title": "Adam Sandler: Love You",
+        "type": "movie"
+      },
+      {
+        "id": 21586,
+        "posterPath": "/5adS4LUGL9xi6XudEZt2vOd4rqq.jpg",
+        "title": "Robin Williams: An Evening at the Met",
+        "type": "movie"
+      },
+      {
+        "id": 1023901,
+        "posterPath": "/8Ui3E8F1i91YZaQ4UVf9v7ASaEf.jpg",
+        "title": "Hasan Minhaj: The King's Jester",
+        "type": "movie"
+      },
+      {
+        "id": 1215439,
+        "posterPath": "/AfRIwykHu9taHgq9DHktdwVLmWC.jpg",
+        "title": "Dave Chappelle: The Dreamer",
+        "type": "movie"
+      },
+      {
+        "id": 474155,
+        "posterPath": "/pm1Zkg1cAKSGtTb0mxTylNUazxM.jpg",
+        "title": "Marc Maron: Too Real",
+        "type": "movie"
+      },
+      {
+        "id": 538523,
+        "posterPath": "/h8PafIg6XlvgR9NO6njX8i3PkqT.jpg",
+        "title": "Demetri Martin: The Overthinker",
+        "type": "movie"
+      },
+      {
+        "id": 20147,
+        "posterPath": "/udpZ1HTMNPS9fi4s6PNY2QLIJqf.jpg",
+        "title": "Dave Chappelle: For What It's Worth",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -38,18 +134,47 @@
     }
   ],
   "id": 1736415,
-  "keywords": [],
+  "keywords": [
+    "stand-up comedy"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Rory Scovel"
+    ],
+    "country": "United States",
+    "director": "Scott Moran",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Documentary",
+      "Comedy"
+    ],
+    "imdbId": "tt43701966",
+    "imdbRating": 7.1,
+    "imdbVotes": 349,
+    "language": "English",
+    "plot": "With a hypothetical home invasion, a biblical reenactment and his late dad's final wish, Rory delivers unrelenting laughs in his raucous special.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODlkMjFkOGMtZGZiMC00YzljLWJkNjMtZTM4Nzk2YWYwOGRmXkEyXkFqcGc@._V1_QL75_UY562_CR10,0,380,562_.jpg",
+    "rated": "TV-MA",
+    "released": "11 Aug 2026",
+    "runtimeMinutes": 68,
+    "writers": [
+      "Rory Scovel"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Rory Scovel: Show Must Go On",
   "overview": "With a hypothetical home invasion, a biblical reenactment, and his late dad's final wish, Rory Scovel delivers unrelenting laughs in this raucous stand-up special filmed at The Neptune in Seattle, Washington.",
-  "popularity": 0.7313,
+  "popularity": 1.1909,
   "posterPath": "/mThhPxeJWzeDvcU8w9TqjZvvhQm.jpg",
-  "rating": 6.6,
+  "primaryTrailer": null,
+  "rating": 6.7,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -78,7 +203,7 @@
     }
   },
   "runtime": 68,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -86,7 +211,7 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 5,
+  "voteCount": 6,
   "watchProviders": {
     "AE": {
       "ads": [],

@@ -60,6 +60,54 @@
       "id": 5872260,
       "name": "Andy Han",
       "profilePath": null
+    },
+    {
+      "character": "Newscaster",
+      "id": 1954047,
+      "name": "Jason Her",
+      "profilePath": "/rNp3zuP8gVQLa848FN1CaB1DZ2u.jpg"
+    },
+    {
+      "character": "Staff Member",
+      "id": 3641129,
+      "name": "Jess Matney",
+      "profilePath": "/wBNtFJOn9T1PcYO29EU269gLJAM.jpg"
+    },
+    {
+      "character": "Professor Lee",
+      "id": 3758615,
+      "name": "Desiree Mee Jung",
+      "profilePath": "/gx7PYgp7zDB5zpBmKVdBYIRL02J.jpg"
+    },
+    {
+      "character": "Kwan / Norman Lee",
+      "id": 5872279,
+      "name": "Caleb Y Moon",
+      "profilePath": null
+    },
+    {
+      "character": "Man in the Wide-Brimmed Hat",
+      "id": 1851892,
+      "name": "John J. Shim",
+      "profilePath": null
+    },
+    {
+      "character": "Doctor",
+      "id": 1099902,
+      "name": "David Christian Welborn",
+      "profilePath": "/6BBjNljnguTs3UPHqLfIXwpcvOz.jpg"
+    },
+    {
+      "character": "College Student",
+      "id": 5073074,
+      "name": "Gracie Jackline",
+      "profilePath": null
+    },
+    {
+      "character": "Korean Ancester (uncredited)",
+      "id": 4446525,
+      "name": "Keiko Bell",
+      "profilePath": "/rRPFDKaKEkXEOOBVOoqjaFfXTv0.jpg"
     }
   ],
   "companies": [
@@ -79,7 +127,101 @@
   "externalIds": {
     "imdbId": "tt32213976"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/fEl0kNcRnhSpJTptb2yuVBYkPja.jpg",
+      "/yBGYtRJEyVgH9FNukSPd5JsDzrL.jpg"
+    ],
+    "budget": 1000000,
+    "creators": [],
+    "directors": [
+      "Réi"
+    ],
+    "networks": [],
+    "posters": [
+      "/uhyhWRzgCSiVfY0Ighgz9ujP85T.jpg",
+      "/2w0mMqdT5gE1UdZDulhTiz45kAt.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1233413,
+        "posterPath": "/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg",
+        "title": "Sinners",
+        "type": "movie"
+      },
+      {
+        "id": 71628,
+        "posterPath": "/6ZQUotw157KJDRLRKuxa42UYSqz.jpg",
+        "title": "Roadkill",
+        "type": "movie"
+      },
+      {
+        "id": 1970,
+        "posterPath": "/7vPAVPKYexQVmvC578wPLn2CGCL.jpg",
+        "title": "The Grudge",
+        "type": "movie"
+      },
+      {
+        "id": 1089123,
+        "posterPath": "/nEWbEBs8BalwasA4Un8rll3kauT.jpg",
+        "title": "Daddy's Head",
+        "type": "movie"
+      },
+      {
+        "id": 319326,
+        "posterPath": "/iPPJqFjtJBOHXLDgPBLirQW5o7l.jpg",
+        "title": "Dreams in the Witch House",
+        "type": "movie"
+      },
+      {
+        "id": 2662,
+        "posterPath": "/29c2qgXmSREosLBevOILEuMWzQC.jpg",
+        "title": "House of 1000 Corpses",
+        "type": "movie"
+      },
+      {
+        "id": 785759,
+        "posterPath": "/a6JHz23BOfbzWxL5JsrBWQHqMuh.jpg",
+        "title": "Two Witches",
+        "type": "movie"
+      },
+      {
+        "id": 9871,
+        "posterPath": "/4NmAtQdttqG4d1jyIK3vJvuyMov.jpg",
+        "title": "Ginger Snaps",
+        "type": "movie"
+      },
+      {
+        "id": 493922,
+        "posterPath": "/4GFPuL14eXi66V96xBWY73Y9PfR.jpg",
+        "title": "Hereditary",
+        "type": "movie"
+      },
+      {
+        "id": 138544,
+        "posterPath": "/sZzJwqbrfKvGXTIhXGDwlJUEtM5.jpg",
+        "title": "American Horror House",
+        "type": "movie"
+      },
+      {
+        "id": 1151031,
+        "posterPath": "/1Q3GlCXGYWELifxANYZ5OVMRVZl.jpg",
+        "title": "Bring Her Back",
+        "type": "movie"
+      },
+      {
+        "id": 85195,
+        "posterPath": "/8ceULO1x7gBnA1WKszFNoREByhL.jpg",
+        "title": "Don't Go to Sleep",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Regina Kim"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -92,7 +234,18 @@
     }
   ],
   "id": 1471317,
-  "keywords": [],
+  "keywords": [
+    "superstition",
+    "name change",
+    "generational",
+    "family curse",
+    "college student",
+    "korean american",
+    "grandmother granddaughter relationship",
+    "name",
+    "cultural heritage",
+    "asian cast"
+  ],
   "languages": [
     {
       "code": "en",
@@ -103,9 +256,36 @@
       "name": "Korean"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Amy Keum",
+      "Kevin Woo",
+      "Vana Kim"
+    ],
+    "country": "United States",
+    "director": "Réi",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Horror"
+    ],
+    "imdbId": "tt32213976",
+    "imdbRating": 4.5,
+    "imdbVotes": 351,
+    "language": "English",
+    "plot": "A young Korean American woman yearns to learn more about her heritage, not knowing the further she digs, the more she reawakens a deadly family curse.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjYxMzhlZmUtNWZjNC00YmYxLTkzMzctMDg2YWVhMzk3NTFkXkEyXkFqcGc@._V1_QL75_UY562_CR6,0,380,562_.jpg",
+    "rated": "TV-MA",
+    "released": "09 Jan 2026",
+    "runtimeMinutes": 81,
+    "writers": [
+      "Regina Kim"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Death Name",
   "overview": "A young Korean American woman yearns to learn more about her heritage, not knowing the further she digs, the more she reawakens a deadly family curse.",
-  "popularity": 1.1566,
+  "popularity": 1.1605,
   "posterPath": "/uhyhWRzgCSiVfY0Ighgz9ujP85T.jpg",
   "primaryTrailer": {
     "key": "88AGf3FwvPs",
@@ -145,7 +325,7 @@
     }
   },
   "runtime": 82,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

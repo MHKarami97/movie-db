@@ -60,6 +60,48 @@
       "id": 186373,
       "name": "Shaw Madson",
       "profilePath": "/HOVnNu3VNRp0ltlMSSJ1tagTpt.jpg"
+    },
+    {
+      "character": "Unfortunate Driver",
+      "id": 83445,
+      "name": "Jason William Day",
+      "profilePath": "/1KHyn8as1ZnAUR7uFnwy4YVvURZ.jpg"
+    },
+    {
+      "character": "Zaze",
+      "id": 2685489,
+      "name": "Rhinnan Payne",
+      "profilePath": "/hUZ0d22ft0wYjvzKJjCDFoY2j4N.jpg"
+    },
+    {
+      "character": "Ell's Daughter",
+      "id": 6421840,
+      "name": "Friday Filiatrault",
+      "profilePath": null
+    },
+    {
+      "character": "Party Band",
+      "id": 6517028,
+      "name": "David Lavoie",
+      "profilePath": null
+    },
+    {
+      "character": "Party Band",
+      "id": 6517031,
+      "name": "Aidan O'Reilly",
+      "profilePath": null
+    },
+    {
+      "character": "Party Band",
+      "id": 6517035,
+      "name": "Chris Dadge",
+      "profilePath": null
+    },
+    {
+      "character": "Party Band",
+      "id": 6517036,
+      "name": "Jeffrey Gammon",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -124,7 +166,103 @@
     "imdbId": "tt18316986",
     "wikidataId": "Q139961663"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/qmAcOMXT6oyzHntXvPM5jVUYX2n.jpg",
+      "/gKyw9EyAwsAoKUXTm1v6tCUz0v3.jpg",
+      "/mimPRWki5EOJDRw7ZH24fYnHwaX.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Jason James"
+    ],
+    "networks": [],
+    "posters": [
+      "/jFN9LcCG4a02wRWm2qfJ6nLY8BO.jpg",
+      "/lSXRvFnzJb5akrwS8Tuxu4zF8od.jpg",
+      "/h9BflrDHZSQVFxyZJE0mTOdhqpH.jpg",
+      "/g2r9yGIro9PPvM08ROKPIiiGfAq.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 367462,
+        "posterPath": "/80ifMmWcNMQ8uD4DTyMFEuJbEJG.jpg",
+        "title": "68 Kill",
+        "type": "movie"
+      },
+      {
+        "id": 20794,
+        "posterPath": "/6ZVFepWKzYho4DLhyFVuRk7klZ1.jpg",
+        "title": "Novocaine",
+        "type": "movie"
+      },
+      {
+        "id": 256474,
+        "posterPath": "/zLqmFJWiXnkhKFmx1dbsARwNWgu.jpg",
+        "title": "In the Blood",
+        "type": "movie"
+      },
+      {
+        "id": 227300,
+        "posterPath": "/pLmIFQu2fFB6YkYuYzBotKMFGqZ.jpg",
+        "title": "Stretch",
+        "type": "movie"
+      },
+      {
+        "id": 33152,
+        "posterPath": "/udHRTgyZa1Fh2ryrUbInDviJl6T.jpg",
+        "title": "Who Is Cletis Tout?",
+        "type": "movie"
+      },
+      {
+        "id": 33055,
+        "posterPath": "/tTXl2YPptbfad0UQ3zWHSmo7IrV.jpg",
+        "title": "Murphy's Law",
+        "type": "movie"
+      },
+      {
+        "id": 1007427,
+        "posterPath": "/gZFSc3BqUyAvuakHSs7qaWJZnGN.jpg",
+        "title": "Night Train",
+        "type": "movie"
+      },
+      {
+        "id": 253849,
+        "posterPath": "/6bsz5CNrgw84xsx0FTnrDt8Yuub.jpg",
+        "title": "John Doe: Vigilante",
+        "type": "movie"
+      },
+      {
+        "id": 1390300,
+        "posterPath": "/kZCauMzAt9eMAhLMopCqnFw1Q5k.jpg",
+        "title": "Over Your Dead Body",
+        "type": "movie"
+      },
+      {
+        "id": 31583,
+        "posterPath": "/vuYSteL8OqGLXhXfnnBVtxjxyuN.jpg",
+        "title": "Kill Me Again",
+        "type": "movie"
+      },
+      {
+        "id": 28339,
+        "posterPath": "/sQPdz28o3LmEaknwwnKB8zqqIYF.jpg",
+        "title": "Hard to Die",
+        "type": "movie"
+      },
+      {
+        "id": 59917,
+        "posterPath": "/tW30OfbGhe2uFBw4cr6tKsZwCcl.jpg",
+        "title": "Cotton Comes to Harlem",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jason Filiatrault"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": 0,
   "genres": [
     {
@@ -141,7 +279,11 @@
     }
   ],
   "id": 1361969,
-  "keywords": [],
+  "keywords": [
+    "widow",
+    "blind date",
+    "inferiority complex"
+  ],
   "languages": [
     {
       "code": "en",
@@ -150,7 +292,7 @@
   ],
   "originalTitle": "All Night Wrong",
   "overview": "Gary and Ell (a married man with an inferiority complex, and a grieving young widow) meet on a blind date only to wind up stealing a killer's car along with a dead body and $40,000.",
-  "popularity": 1.2778,
+  "popularity": 1.0815,
   "posterPath": "/jFN9LcCG4a02wRWm2qfJ6nLY8BO.jpg",
   "primaryTrailer": {
     "key": "3HmV37lxfbc",
@@ -194,7 +336,7 @@
     }
   },
   "runtime": 91,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Worst first date ever.",
   "theatricalDate": "2026-08-14",

@@ -14,7 +14,97 @@
   "externalIds": {
     "imdbId": "tt40542910"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/AsI8whg3gX52x3g0qWUa1ACKo95.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Rob Farquhar"
+    ],
+    "networks": [],
+    "posters": [
+      "/vkFdfkPGLPlMARZufpA35SMrv8t.jpg",
+      "/mJ5xvom8SXDrPazO7VzUVuQkrD1.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1400780,
+        "posterPath": "/5AFbcDGT78cLZTyHTSDBohczjuO.jpg",
+        "title": "Come See Me in the Good Light",
+        "type": "movie"
+      },
+      {
+        "id": 430830,
+        "posterPath": "/beWrI8ykYq95C0VSWrBoz4dec23.jpg",
+        "title": "Nobody Speak: Trials of the Free Press",
+        "type": "movie"
+      },
+      {
+        "id": 1723460,
+        "posterPath": "/bKrqQGLlIM8qjCjWhHTg6AhrlsY.jpg",
+        "title": "A Toxic Love Story",
+        "type": "movie"
+      },
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 1462146,
+        "posterPath": "/sQB50PgwLfftaRdNB36eJxtH3AZ.jpg",
+        "title": "S4: The Bob Lazar Story",
+        "type": "movie"
+      },
+      {
+        "id": 1114590,
+        "posterPath": "/mybL2Hd3PvsY7Qyjf7W6BKsoECu.jpg",
+        "title": "Anna Nicole Smith: You Don't Know Me",
+        "type": "movie"
+      },
+      {
+        "id": 21925,
+        "posterPath": "/ljUamOgAyFoUcOAmVQdoYYwmqGh.jpg",
+        "title": "Naqoyqatsi",
+        "type": "movie"
+      },
+      {
+        "id": 173210,
+        "posterPath": "/xxc7xbBOFqZEE57q375UZu0JsqZ.jpg",
+        "title": "Downloaded",
+        "type": "movie"
+      },
+      {
+        "id": 473793,
+        "posterPath": "/m0k3vRqh4eVZONufDahNufHi8Em.jpg",
+        "title": "The Making of 'Terminator 2: Judgment Day'",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 1015356,
+        "posterPath": "/qxzaYYRAH6gZoyJlnajCvYeL6Ms.jpg",
+        "title": "To Kill a Tiger",
+        "type": "movie"
+      },
+      {
+        "id": 23951,
+        "posterPath": "/zwzizbx09vLedeD2gcAaFbo9fes.jpg",
+        "title": "Objectified",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -32,8 +122,9 @@
   ],
   "originalTitle": "Inside the Rage Machine",
   "overview": "New whistleblowers and insiders from social media companies speak out to reveal how algorithms designed to connect people have been helping to tear them apart. With new testimony and documents, they expose a machine thriving on outrage and division as part of a business model, with radicalisation, real-world violence and fractured societies some of the consequences of a system built to shape how users think, feel and see the world.",
-  "popularity": 0.3194,
+  "popularity": 0.39,
   "posterPath": "/vkFdfkPGLPlMARZufpA35SMrv8t.jpg",
+  "primaryTrailer": null,
   "rating": 3.3,
   "regionGaps": {
     "AE": {
@@ -63,7 +154,7 @@
     }
   },
   "runtime": 60,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -72,5 +163,40 @@
   "type": "movie",
   "videos": [],
   "voteCount": 8,
-  "watchProviders": {}
+  "watchProviders": {
+    "GB": {
+      "ads": [],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 38,
+          "logoPath": "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png",
+          "name": "BBC iPlayer"
+        }
+      ],
+      "free": [
+        {
+          "id": 38,
+          "logoPath": "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png",
+          "name": "BBC iPlayer"
+        }
+      ],
+      "link": "https://www.themoviedb.org/movie/1653045-inside-the-rage-machine/watch?locale=GB",
+      "rent": []
+    },
+    "US": {
+      "ads": [],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 1852,
+          "logoPath": "/r5LXOt96llVEmgwAQeheJuxUaMR.png",
+          "name": "Britbox Apple TV channel"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1653045-inside-the-rage-machine/watch?locale=US",
+      "rent": []
+    }
+  }
 }

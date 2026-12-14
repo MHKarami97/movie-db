@@ -60,6 +60,60 @@
       "id": 5333868,
       "name": "Tara Terry",
       "profilePath": null
+    },
+    {
+      "character": "Ernesto",
+      "id": 1563268,
+      "name": "Davis Aguila",
+      "profilePath": "/hQjeVR7EygYXvqk2H7QI5Awu0RC.jpg"
+    },
+    {
+      "character": "Ghost Maid",
+      "id": 6370366,
+      "name": "Devon Hembree",
+      "profilePath": null
+    },
+    {
+      "character": "Clauneck",
+      "id": 2127627,
+      "name": "Ryan Tiderington",
+      "profilePath": null
+    },
+    {
+      "character": "Handyman",
+      "id": 5502214,
+      "name": "Tijuan McLittle",
+      "profilePath": "/hUE1KvsSQrzv1G5IRjRl9NtHHvc.jpg"
+    },
+    {
+      "character": "CEO",
+      "id": 3545826,
+      "name": "Dale Dobson",
+      "profilePath": "/g1CnnGBVF88NN0ZTjV2hdsq1zoZ.jpg"
+    },
+    {
+      "character": "Security Guard",
+      "id": 2336422,
+      "name": "Joe Blount",
+      "profilePath": null
+    },
+    {
+      "character": "Desk Clerk",
+      "id": 3191033,
+      "name": "Martini Harris",
+      "profilePath": null
+    },
+    {
+      "character": "House Keeper",
+      "id": 5377392,
+      "name": "Mia-Carina Mollicone",
+      "profilePath": null
+    },
+    {
+      "character": "Ghost Hand",
+      "id": 3181110,
+      "name": "Patrick Longstreth",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -80,7 +134,103 @@
     "imdbId": "tt34890565",
     "wikidataId": "Q137823159"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/ttJf17wtEXpt3OCKEY3JkUpwHnO.jpg",
+      "/qENUVqurvCR1OW4vmp6N7QDBO9p.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Lil Rel Howery"
+    ],
+    "networks": [],
+    "posters": [
+      "/fpSuBrNV6wRO2qtPwu27JpHkhzl.jpg",
+      "/5nAsr12rYAeYFHZy1XmUWumUrDP.jpg",
+      "/vPzVN9A3hHlQ7bfIqpy39o12Iw2.jpg",
+      "/mXmjJDliVJnoSzrCdbj3VNY038M.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 893338,
+        "posterPath": "/k5WreZUBFqeR1Er4AAecffp6ay0.jpg",
+        "title": "Gatlopp: Hell of a Game",
+        "type": "movie"
+      },
+      {
+        "id": 70448,
+        "posterPath": "/wagAu4QicH7BqYUg1olO3k0p8O3.jpg",
+        "title": "All About Evil",
+        "type": "movie"
+      },
+      {
+        "id": 24925,
+        "posterPath": "/c0JZ23O4hKJana9mzC0AxKbS7Ko.jpg",
+        "title": "Night of the Demons 2",
+        "type": "movie"
+      },
+      {
+        "id": 929230,
+        "posterPath": "/eS9qM562NoUoqYlcUrOUzzDfQOx.jpg",
+        "title": "Onyx the Fortuitous and the Talisman of Souls",
+        "type": "movie"
+      },
+      {
+        "id": 44698,
+        "posterPath": "/LmdVqM8DrCZmcghCyPZDHLI1Xm.jpg",
+        "title": "The Evil",
+        "type": "movie"
+      },
+      {
+        "id": 574284,
+        "posterPath": "/36zt0v54vRmgn1Zgvlfw0azQK9h.jpg",
+        "title": "Harpoon",
+        "type": "movie"
+      },
+      {
+        "id": 1481603,
+        "posterPath": "/fnq6itOtvCXRBjwuq96hkYu0pCX.jpg",
+        "title": "Hold the Fort",
+        "type": "movie"
+      },
+      {
+        "id": 11797,
+        "posterPath": "/euIh75MwNDrYkTEVSkw7VXWGXoE.jpg",
+        "title": "Fright Night",
+        "type": "movie"
+      },
+      {
+        "id": 24924,
+        "posterPath": "/gPLs4LRu85CBir22j57lXoWAawm.jpg",
+        "title": "Night of the Demons",
+        "type": "movie"
+      },
+      {
+        "id": 541099,
+        "posterPath": "/o3Fo0GFHYzNVK5b1KjhyGYE05vy.jpg",
+        "title": "DeadTectives",
+        "type": "movie"
+      },
+      {
+        "id": 21362,
+        "posterPath": "/lEXbYuczLzhZB12jPjd2afWFJz9.jpg",
+        "title": "High Spirits",
+        "type": "movie"
+      },
+      {
+        "id": 1312833,
+        "posterPath": "/janjdSMrTRGtPrI1p9uOX66jv7x.jpg",
+        "title": "A Knight's War",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Carl Reid"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": 11,
   "genres": [
     {
@@ -100,9 +250,38 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Stephen Blackwell",
+      "Brett Gelman",
+      "Tiffany Haddish"
+    ],
+    "country": "United States",
+    "director": "Lil Rel Howery",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Comedy",
+      "Horror",
+      "Mystery"
+    ],
+    "imdbId": "tt34890565",
+    "imdbRating": 6.5,
+    "imdbVotes": 34,
+    "language": "English",
+    "plot": "Four estranged friends reunite at a house, where one plans to find a valuable antique by robbing it. However, the haunted house's ghosts force them to overcome differences to survive.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjgyNzFjODEtYTE0MC00ZWQ0LTg4NWMtZTU3Nzc2MWY5YWFhXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "rated": "R",
+    "released": "24 Jul 2026",
+    "runtimeMinutes": 87,
+    "writers": [
+      "Carl Reid"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Haunted Heist",
   "overview": "Four estranged friends reunite at what appears to be a typical house, But one friend has ulterior motives; he plans to rob the place and needs their help to find an antique worth a fortune. But the house is straight up haunted, and the group must squash their differences to survive the night and an insane pack of ghosts.",
-  "popularity": 1.6692,
+  "popularity": 1.1968,
   "posterPath": "/fpSuBrNV6wRO2qtPwu27JpHkhzl.jpg",
   "primaryTrailer": {
     "key": "HxQ1lws1AFA",
@@ -145,7 +324,7 @@
     }
   },
   "runtime": 87,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-07-24",

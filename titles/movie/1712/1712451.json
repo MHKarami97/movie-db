@@ -35,7 +35,7 @@
       "character": "Zack",
       "id": 3329957,
       "name": "Sai Piña",
-      "profilePath": "/8ZShtSAxpHuJvThPlyG082k9VAI.jpg"
+      "profilePath": "/lhWOqd1AOkdYD6lAJi7wnApNudx.jpg"
     },
     {
       "character": "Gino",
@@ -66,14 +66,110 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-09-04",
   "externalIds": {
-    "imdbId": "tt43640339"
+    "imdbId": "tt43640339",
+    "wikidataId": "Q142091279"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/yKx5gYrYgakKZuUWAsuFDStBroy.jpg",
+      "/jWaSezmTaSToNYR7sKO6onLqHVV.jpg",
+      "/473QygJr1AdPJbl1IXYi2bxVcfL.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Ryan Ebert"
+    ],
+    "homepage": "https://www.theasylum.cc/index.php/titles/detail?id=675",
+    "networks": [],
+    "posters": [
+      "/qKhMVWwFikSUzOpkhOl35GBLkGH.jpg",
+      "/yX8ziNTZ5aOszJ3l4R3BlT2gBIa.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 19185,
+        "posterPath": "/7WkSCClUvcAq8JNEp4pM4A9hiDU.jpg",
+        "title": "Night of the Living Dead",
+        "type": "movie"
+      },
+      {
+        "id": 1419229,
+        "posterPath": "/7YZ0JRRD7mt8Ov9eIEGWMbDybx2.jpg",
+        "title": "Silent Zone",
+        "type": "movie"
+      },
+      {
+        "id": 1577,
+        "posterPath": "/qZkjglcHFEy58KZeFRMXtTLGeWd.jpg",
+        "title": "Resident Evil: Apocalypse",
+        "type": "movie"
+      },
+      {
+        "id": 1141182,
+        "posterPath": "/dQdIj2OYELhLzECWONY932wGRxA.jpg",
+        "title": "Die Alone",
+        "type": "movie"
+      },
+      {
+        "id": 338676,
+        "posterPath": "/zwIDreu9pYCqKpv4jomqVM9yX1e.jpg",
+        "title": "Extinction",
+        "type": "movie"
+      },
+      {
+        "id": 648043,
+        "posterPath": "/cCO26pPZDnZ4SRuqV2cwyuDKBfs.jpg",
+        "title": "The Driver",
+        "type": "movie"
+      },
+      {
+        "id": 11683,
+        "posterPath": "/xxp0qcZ3n2YA53SIzWilDSfIaA4.jpg",
+        "title": "Land of the Dead",
+        "type": "movie"
+      },
+      {
+        "id": 1423191,
+        "posterPath": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+        "title": "Resident Evil",
+        "type": "movie"
+      },
+      {
+        "id": 285923,
+        "posterPath": "/tvMBwJlmQTIQf5EBjHzzyE9tjcN.jpg",
+        "title": "Grindhouse",
+        "type": "movie"
+      },
+      {
+        "id": 858064,
+        "posterPath": "/mluarGbxZjgvhe5bteR7P24HHAw.jpg",
+        "title": "Night of the Animated Dead",
+        "type": "movie"
+      },
+      {
+        "id": 1576,
+        "posterPath": "/lYz5UzMJX6pNtu8yAOBxQ32L9Nm.jpg",
+        "title": "Resident Evil",
+        "type": "movie"
+      },
+      {
+        "id": 106845,
+        "posterPath": "/iPunx6eRmwxCDuDGB0N0o1jqADP.jpg",
+        "title": "Re-Kill",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Ryan Ebert"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -82,7 +178,11 @@
     }
   ],
   "id": 1712451,
-  "keywords": [],
+  "keywords": [
+    "zombie",
+    "mockbuster",
+    "enchant"
+  ],
   "languages": [],
   "omdb": {
     "actors": [
@@ -111,8 +211,17 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Resident Dead",
   "overview": "A man keeping his recently zombified daughter secure in hopes of a cure is tasked with delivering an unknown package through hordes of undead. If he succeeds, he will be given a cure for his daughter. If he fails, or opens the package, they will both be killed.",
-  "popularity": 2.3585,
+  "popularity": 2.543,
   "posterPath": "/qKhMVWwFikSUzOpkhOl35GBLkGH.jpg",
+  "primaryTrailer": {
+    "key": "M1vupS1Tzfg",
+    "language": "en",
+    "name": "RESIDENT DEAD || Official Trailer || The Asylum Movie Channel",
+    "official": true,
+    "publishedAt": "2026-09-03",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 5.4,
   "regionGaps": {
     "AE": {
@@ -142,7 +251,7 @@
     }
   },
   "runtime": 89,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "You're next",
   "theatricalDate": null,
@@ -152,13 +261,36 @@
   "videos": [
     {
       "key": "M1vupS1Tzfg",
+      "language": "en",
       "name": "RESIDENT DEAD || Official Trailer || The Asylum Movie Channel",
       "official": true,
+      "publishedAt": "2026-09-03",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 71,
+  "voteCount": 90,
   "watchProviders": {
+    "GB": {
+      "ads": [],
+      "buy": [
+        {
+          "id": 130,
+          "logoPath": "/nNkZ1JKe6vNhzti14KiKEUWHE6H.png",
+          "name": "Sky Store"
+        }
+      ],
+      "flatrate": [],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1712451-resident-dead/watch?locale=GB",
+      "rent": [
+        {
+          "id": 130,
+          "logoPath": "/nNkZ1JKe6vNhzti14KiKEUWHE6H.png",
+          "name": "Sky Store"
+        }
+      ]
+    },
     "US": {
       "ads": [],
       "buy": [

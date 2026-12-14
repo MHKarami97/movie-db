@@ -62,7 +62,102 @@
   "externalIds": {
     "imdbId": "tt33987666"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/fCoFprRnua2tOWOVTvGOnsU0XT2.jpg",
+      "/nUMclZJRRwREfeP8liJ7LOddjnY.jpg",
+      "/5wkQY9CblEwgiElEhcTa2S3Wk3M.jpg"
+    ],
+    "collection": "The Ace Collection",
+    "creators": [],
+    "directors": [
+      "Jason Park"
+    ],
+    "networks": [],
+    "posters": [
+      "/dKYp9uUlDufvL0gWHve8nuzePdk.jpg",
+      "/iqCJoIl0ACe1v2hgKMrnQNUUkUP.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 17143,
+        "posterPath": "/aTnstXEsEMvBUisyYlyAaOsMVV2.jpg",
+        "title": "Fast Track: No Limits",
+        "type": "movie"
+      },
+      {
+        "id": 404733,
+        "posterPath": "/a0hTRjis1cxwmjOuBaS7WdDG3dj.jpg",
+        "title": "Overdrive",
+        "type": "movie"
+      },
+      {
+        "id": 522016,
+        "posterPath": "/xef9Ht77B2igqZv754HNdW8qZCk.jpg",
+        "title": "The 355",
+        "type": "movie"
+      },
+      {
+        "id": 1499984,
+        "posterPath": "/qLN16AeIjS5P5Kk5B6pBi1Mh1mi.jpg",
+        "title": "Gladiator Underground",
+        "type": "movie"
+      },
+      {
+        "id": 1016414,
+        "posterPath": "/tdp4Ahg8BgpLqPFIi7LLMwqiDt.jpg",
+        "title": "Street Fighter: Assassin's Fist The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 27590,
+        "posterPath": "/8qHvL1w0NYemVeppB1UKlAd1pS0.jpg",
+        "title": "Gotcha!",
+        "type": "movie"
+      },
+      {
+        "id": 213927,
+        "posterPath": "/sYYQ9kS6Twvt0UcjxGLmBcq5k11.jpg",
+        "title": "Born to Race: Fast Track",
+        "type": "movie"
+      },
+      {
+        "id": 697064,
+        "posterPath": "/z0r3YjyJSLqf6Hz0rbBAnEhNXQ7.jpg",
+        "title": "Beckman",
+        "type": "movie"
+      },
+      {
+        "id": 46041,
+        "posterPath": "/hWC6UXgbQZ7HNWbsD95F8gIoll5.jpg",
+        "title": "The Quiller Memorandum",
+        "type": "movie"
+      },
+      {
+        "id": 480823,
+        "posterPath": "/vaZgso4P0wW9IsXTzpOtfU0UxbD.jpg",
+        "title": "Dirt",
+        "type": "movie"
+      },
+      {
+        "id": 423087,
+        "posterPath": "/wgHFllRwPp5CUVbWNmQGX6lRBWt.jpg",
+        "title": "6 Below: Miracle on the Mountain",
+        "type": "movie"
+      },
+      {
+        "id": 453405,
+        "posterPath": "/49hNtMyJ9Fbapgi2nATtuBYvtBz.jpg",
+        "title": "Gemini Man",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jason Park"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -82,10 +177,47 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Haley Johnson",
+      "Donald Morgan",
+      "Nadia Adelay"
+    ],
+    "awards": "1 nomination total",
+    "country": "United States",
+    "director": "Jason Park",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Action"
+    ],
+    "imdbId": "tt33987666",
+    "imdbRating": 4.1,
+    "imdbVotes": 1344,
+    "language": "English",
+    "plot": "Ace and his elite street racers are forced into a dangerous mission by a shadowy group. After Four Amigos they work for the Church of Assassins on an impossible job, only to learn failure was always the plan. Betrayal and survival...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTJkMWZmOWItM2FlNS00N2U2LThmYTUtNjFjMzUyODUzZGZiXkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "rated": "TV-MA",
+    "released": "23 Jan 2026",
+    "runtimeMinutes": 87,
+    "writers": [
+      "Jason Park"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Speed Faster",
   "overview": "آس و گروه مسابقات خیابانی نخبه‌اش توسط یک گروه سایه مجبور به ماموریتی خطرناک می‌شوند. آن‌ها برای کلیسای قاتلان یک کار غیرممکن انجام می‌دهند، اما متوجه می‌شوند که شکست از ابتدا مقدر بوده است. خیانت و بقا در انتظار است...",
-  "popularity": 1.152,
+  "popularity": 1.9336,
   "posterPath": "/dKYp9uUlDufvL0gWHve8nuzePdk.jpg",
+  "primaryTrailer": {
+    "key": "3_iTX9mWMHQ",
+    "language": "en",
+    "name": "Speed Faster (2026) || Official Trailer",
+    "official": false,
+    "publishedAt": "2026-01-23",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7,
   "regionGaps": {
     "AE": {
@@ -115,7 +247,7 @@
     }
   },
   "runtime": 87,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "THE CHAOS WAS NOT OVER",
   "theatricalDate": null,
@@ -128,8 +260,11 @@
   "videos": [
     {
       "key": "3_iTX9mWMHQ",
+      "language": "en",
       "name": "Speed Faster (2026) || Official Trailer",
       "official": false,
+      "publishedAt": "2026-01-23",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
@@ -141,11 +276,6 @@
           "id": 538,
           "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
           "name": "Plex"
-        },
-        {
-          "id": 2077,
-          "logoPath": "/1gC0K43JMyMtVpqczxvwBp0pkxn.png",
-          "name": "Plex Channel"
         },
         {
           "id": 613,

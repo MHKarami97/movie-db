@@ -60,6 +60,54 @@
       "id": 2700499,
       "name": "Olivier Pierre Richard",
       "profilePath": "/nlQFoHx8OQcFLOO5aTKTKY0WQ5b.jpg"
+    },
+    {
+      "character": "le voisin de chimio",
+      "id": 1628861,
+      "name": "Florent Bigot de Nesles",
+      "profilePath": "/iKRfbqldoe8BFHbOAmxfldTLtTz.jpg"
+    },
+    {
+      "character": "l'infirmière de chimio",
+      "id": 5619839,
+      "name": "Louise Charnallet",
+      "profilePath": null
+    },
+    {
+      "character": "le propriétaire",
+      "id": 999791,
+      "name": "Bruno Paviot",
+      "profilePath": "/pGVf8YttW85MdqPfFjVKliOaS7e.jpg"
+    },
+    {
+      "character": "la maîtresse du propriétaire",
+      "id": 2859708,
+      "name": "Quitterie Picamoles",
+      "profilePath": "/mnETwDAgy9AWTW4I3Kf4Y7Os5VV.jpg"
+    },
+    {
+      "character": "policier 1",
+      "id": 5660462,
+      "name": "Kevin Marvinio",
+      "profilePath": null
+    },
+    {
+      "character": "le pote d'Axel",
+      "id": 4309599,
+      "name": "Robert Moundi",
+      "profilePath": null
+    },
+    {
+      "character": "skateur 1",
+      "id": 6391867,
+      "name": "Phileas Bourdon",
+      "profilePath": null
+    },
+    {
+      "character": "skateur 2",
+      "id": 6391870,
+      "name": "Lucas El Bali",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -90,7 +138,105 @@
     "imdbId": "tt35404853",
     "wikidataId": "Q138685400"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/3Kk1Ume0j4uiNkFnl5rqseoVH5O.jpg",
+      "/yCo1Gs7vpROBC1uggQ3r7TrHiU.jpg",
+      "/nH1mFfKl9tb5Tj4vMMrygugZ7k.jpg",
+      "/sumoml6ovWW1eQW4L8zDB0sO8xK.jpg",
+      "/tuOZGl6Fx1LsrZW32SD3bJIoSCx.jpg",
+      "/ndVYX1tFzKPJV1soU5bLWUbfJLt.jpg",
+      "/kXK9JUrTKDt0eILq90YuU27MoXw.jpg",
+      "/vDsyIpC2z32vIukGsCpZ6rUamYs.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Jean-Baptiste Léonetti"
+    ],
+    "networks": [],
+    "posters": [
+      "/cG7vVbQjHmSubgLWbKdHlvQhr2V.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 28059,
+        "posterPath": "/7PdRbG09K9JHYyOwwCSn3OdJb0N.jpg",
+        "title": "SubUrbia",
+        "type": "movie"
+      },
+      {
+        "id": 960042,
+        "posterPath": "/iillo9GZNKb8YwvLoDo7o4NLe98.jpg",
+        "title": "And the Party Goes On",
+        "type": "movie"
+      },
+      {
+        "id": 1321412,
+        "posterPath": "/84j57nt48tBB2521lEBfQq9HARQ.jpg",
+        "title": "Ride Away",
+        "type": "movie"
+      },
+      {
+        "id": 547388,
+        "posterPath": "/a2WTpc0HpC2fSIFJu6fLe7oyx2t.jpg",
+        "title": "New Biz in the Hood",
+        "type": "movie"
+      },
+      {
+        "id": 989238,
+        "posterPath": "/uOq2Z3O7ubFTWxotBdtLLDtBjgL.jpg",
+        "title": "No Love Lost",
+        "type": "movie"
+      },
+      {
+        "id": 41930,
+        "posterPath": "/7TQmoUsKYY7UP9rDfZiXyY4Fm6X.jpg",
+        "title": "Uranus",
+        "type": "movie"
+      },
+      {
+        "id": 651881,
+        "posterPath": "/iEzAKYpwdfFprRV39B7GxJoz9LV.jpg",
+        "title": "Bye Bye Morons",
+        "type": "movie"
+      },
+      {
+        "id": 592480,
+        "posterPath": "/i6dlspGA6PS7eM2lOj4BMY65ndS.jpg",
+        "title": "Alice and the Mayor",
+        "type": "movie"
+      },
+      {
+        "id": 43609,
+        "posterPath": "/aO4tSR7YdVUhM7QyXMRlNWNYGcg.jpg",
+        "title": "My Own Love Song",
+        "type": "movie"
+      },
+      {
+        "id": 41496,
+        "posterPath": "/gHV1B2wNGahuMCH7ST3osXGs2Cf.jpg",
+        "title": "A Dog Year",
+        "type": "movie"
+      },
+      {
+        "id": 86391,
+        "posterPath": "/4iNqPEKm45CW77E5JRUK3U846gQ.jpg",
+        "title": "All Together",
+        "type": "movie"
+      },
+      {
+        "id": 995408,
+        "posterPath": "/pR0PaKMr1Lrp6hAdBXxDdNFrDwf.jpg",
+        "title": "Take a Chance on Me",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jean-Baptiste Léonetti"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -110,9 +256,29 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Pierre Lottin",
+      "Sandrine Kiberlain",
+      "Kevin Marvinio"
+    ],
+    "director": "Jean-Baptiste Léonetti",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "imdbId": "tt35404853",
+    "plot": "A reclusive and headstrong man in his thirties, closed off from the world, crosses paths with Rose, a lively mother of three whose infectious joy brings them together in an unexpected bond.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzBiOGIxNDQtOTlhZC00ZTE0LTliODAtNTI3ZmNiMTAxMWVkXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "25 Mar 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Ceux qui comptent",
   "overview": "A reclusive and headstrong man in his thirties, closed off from the world, crosses paths with Rose, a lively mother of three whose infectious joy sparks an unlikely connection.",
-  "popularity": 1.4024,
+  "popularity": 1.0027,
   "posterPath": "/cG7vVbQjHmSubgLWbKdHlvQhr2V.jpg",
   "primaryTrailer": null,
   "rating": 6.1,
@@ -140,7 +306,7 @@
   },
   "releaseDates": {},
   "runtime": 100,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

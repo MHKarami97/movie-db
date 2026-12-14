@@ -60,6 +60,30 @@
       "id": 550598,
       "name": "Teagan Vincze",
       "profilePath": "/kCLph5RlsRM7ZEXDFE6stdgoMkM.jpg"
+    },
+    {
+      "character": "Brandi Wyne",
+      "id": 2509652,
+      "name": "Marlie Collins",
+      "profilePath": "/rEMLA1mGza69RtmGBjkLPL3FnKG.jpg"
+    },
+    {
+      "character": "Doorman",
+      "id": 5354,
+      "name": "Kwesi Ameyaw",
+      "profilePath": "/34xshC6FVZMfbKIocnBLjqQSLPw.jpg"
+    },
+    {
+      "character": "Guest #1",
+      "id": 5009,
+      "name": "Peter Benson",
+      "profilePath": "/btcuZXvGZcO1AyCQXcAeWWLf0jI.jpg"
+    },
+    {
+      "character": "Kirby (MC)",
+      "id": 3018012,
+      "name": "Sam Darkoh",
+      "profilePath": "/cQu93wq4B6wy6ti8AXdYBT60XxX.jpg"
     }
   ],
   "companies": [
@@ -86,14 +110,113 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt39568479"
   },
-  "fetchedAt": 1793906464749,
+  "extra": {
+    "backdrops": [
+      "/pdyNYVKcv0HEXwPEvxPpc1zp2td.jpg",
+      "/nkJ2iQiqFD7J6CqMRvfXoeZYMCZ.jpg",
+      "/hbQMEqc1qKSkmK3aGNEGJt1UnNH.jpg",
+      "/l82oSfOs177gEtq9JlvK04VOqkR.jpg"
+    ],
+    "collection": "Hannah Swensen Mysteries Collection",
+    "creators": [],
+    "directors": [
+      "Peter Benson"
+    ],
+    "homepage": "https://www.hallmarkmystery.com/sugar-vice-a-hannah-swensen-mystery",
+    "networks": [],
+    "posters": [
+      "/gN2AASKIg3vIWeMsNwhHpeD0TDX.jpg",
+      "/z8v9VOywqgAiBS4zda2E1OkdXAU.jpg",
+      "/z2ZQJVnXgyee42WKTU52lwGVySf.jpg",
+      "/iydJEQEBzmIAuQlKx4xo8jvC5hV.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 392629,
+        "posterPath": "/7DC9LYpEKu3nj7tRkahOKwB8Lp5.jpg",
+        "title": "Murder, She Baked: A Deadly Recipe",
+        "type": "movie"
+      },
+      {
+        "id": 371181,
+        "posterPath": "/j01HSBHf7EhYXdlI4vbdRrqX7Tf.jpg",
+        "title": "Murder, She Baked: A Peach Cobbler Mystery",
+        "type": "movie"
+      },
+      {
+        "id": 436401,
+        "posterPath": "/s9B67nXWHR7fwv9tZwEeriSn2II.jpg",
+        "title": "Murder, She Baked: Just Desserts",
+        "type": "movie"
+      },
+      {
+        "id": 361751,
+        "posterPath": "/jcT1xa0rKzsBj6IBLgd8KJNKVsX.jpg",
+        "title": "Murder, She Baked: A Plum Pudding Mystery",
+        "type": "movie"
+      },
+      {
+        "id": 328848,
+        "posterPath": "/mxUNSe2hQMaOAX4cUTxqkYSgaQu.jpg",
+        "title": "Murder, She Baked: A Chocolate Chip Cookie Mystery",
+        "type": "movie"
+      },
+      {
+        "id": 910765,
+        "posterPath": "/76U8bHFPFXgfsdqLNOuNOzTk5tA.jpg",
+        "title": "Aurora Teagarden Mysteries: Haunted By Murder",
+        "type": "movie"
+      },
+      {
+        "id": 6107,
+        "posterPath": "/2qEaWC5N5q2VcAsphXkljZlfvFH.jpg",
+        "title": "Murder in Three Acts",
+        "type": "movie"
+      },
+      {
+        "id": 293879,
+        "posterPath": "/wkJZURN8E8w7wBj4IzeGUUtsaC7.jpg",
+        "title": "Miss Marple: The Murder at the Vicarage",
+        "type": "movie"
+      },
+      {
+        "id": 6105,
+        "posterPath": "/n9qvcggDgYq8paZzHfpfih03VKZ.jpg",
+        "title": "Dead Man's Folly",
+        "type": "movie"
+      },
+      {
+        "id": 6103,
+        "posterPath": "/id2wDf7mKgI5oHIRefIz31hhrXC.jpg",
+        "title": "Thirteen at Dinner",
+        "type": "movie"
+      },
+      {
+        "id": 793425,
+        "posterPath": "/5iMpl5atiDdG8GHZTAHPOhPDhGt.jpg",
+        "title": "Aurora Teagarden Mysteries: How to Con A Con",
+        "type": "movie"
+      },
+      {
+        "id": 419835,
+        "posterPath": "/AewyKG2cvgZQBG4XU6SVomfu1k5.jpg",
+        "title": "Crooked House",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Alison Sweeney"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -106,18 +229,54 @@
     }
   ],
   "id": 1627985,
-  "keywords": [],
+  "keywords": [
+    "based on novel or book",
+    "bakery",
+    "sequel",
+    "murder",
+    "whodunit",
+    "murder mystery"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Barbara Niven",
+      "Alison Sweeney",
+      "Victor Webster"
+    ],
+    "country": "Canada",
+    "director": "Peter Benson",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Mystery"
+    ],
+    "imdbId": "tt39568479",
+    "language": "English",
+    "plot": "Hannah finds a body at the grand re-opening of the Lake Eden Inn. When a storm traps everyone inside, Hannah must find the culprit before the road clears and the killer escapes.",
+    "released": "07 Mar 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Sugar & Vice: A Hannah Swensen Mystery",
   "overview": "Hannah finds a body at the grand re-opening of the Lake Eden Inn. When a storm traps everyone inside, Hannah must find the culprit before the road clears and the killer escapes.",
-  "popularity": 1.4361,
+  "popularity": 2.1727,
   "posterPath": "/gN2AASKIg3vIWeMsNwhHpeD0TDX.jpg",
-  "rating": 5.4,
+  "primaryTrailer": {
+    "key": "10_k5K3iglM",
+    "language": "en",
+    "name": "Trailer",
+    "official": true,
+    "publishedAt": "2026-03-09",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 4.9,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -146,7 +305,7 @@
     }
   },
   "runtime": 84,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -156,12 +315,15 @@
   "videos": [
     {
       "key": "10_k5K3iglM",
+      "language": "en",
       "name": "Trailer",
       "official": true,
+      "publishedAt": "2026-03-09",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 5,
+  "voteCount": 7,
   "watchProviders": {
     "US": {
       "ads": [],

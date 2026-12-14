@@ -12,14 +12,107 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2025-12-14",
   "externalIds": {
     "imdbId": "tt38994128"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/kjZeLtadg8Z6Co0SUIyREd3hUor.jpg",
+      "/sAdehHPC90PE7e6tMZyp0TKQQdK.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "John Mulaney"
+    ],
+    "networks": [],
+    "posters": [
+      "/yaWnKg51BFx5TOVzn7hPWShTVAT.jpg",
+      "/2OBG7CdvSmyCxaIj6Q3uH8aU2Il.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1208476,
+        "posterPath": "/i4fbnHXE7qW6AT41xv9XLekvJeZ.jpg",
+        "title": "Ricky Gervais: Armageddon",
+        "type": "movie"
+      },
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 1262852,
+        "posterPath": "/5ntu2EZsk1HDaV7OjhZJT7OumSt.jpg",
+        "title": "Jimmy Carr: Natural Born Killer",
+        "type": "movie"
+      },
+      {
+        "id": 1312150,
+        "posterPath": "/u54OhdSaaLBh02Y4Nf5cETkh8Ku.jpg",
+        "title": "Ricky Gervais: Mortality",
+        "type": "movie"
+      },
+      {
+        "id": 198306,
+        "posterPath": "/zaMDxdza6goInr1dnKdRRhIn6Aq.jpg",
+        "title": "Ricky Gervais Live: Animals",
+        "type": "movie"
+      },
+      {
+        "id": 1417677,
+        "posterPath": "/vBdVi94tI9AH3oNgNtVuHc6vYu7.jpg",
+        "title": "Bill Burr: Drop Dead Years",
+        "type": "movie"
+      },
+      {
+        "id": 185574,
+        "posterPath": "/4roFbQgNik1M8oTN7anqihfNF2i.jpg",
+        "title": "Louis C.K.: Oh My God",
+        "type": "movie"
+      },
+      {
+        "id": 198308,
+        "posterPath": "/usn3lWXpbUHCIboiS84QWilKYwq.jpg",
+        "title": "Ricky Gervais Live 3: Fame",
+        "type": "movie"
+      },
+      {
+        "id": 28339,
+        "posterPath": "/sQPdz28o3LmEaknwwnKB8zqqIYF.jpg",
+        "title": "Hard to Die",
+        "type": "movie"
+      },
+      {
+        "id": 17856,
+        "posterPath": "/dts9V7MhbhOKzcZIm3V5SA71KPm.jpg",
+        "title": "Ali G, Aiii",
+        "type": "movie"
+      },
+      {
+        "id": 19499,
+        "posterPath": "/dq9qd7pmxwEJ1EWsoQThRXvA5LI.jpg",
+        "title": "Jimmy Carr: Stand Up",
+        "type": "movie"
+      },
+      {
+        "id": 49381,
+        "posterPath": "/bPsHHpT1oN6awwzbI71Bzzwm9mB.jpg",
+        "title": "Jimmy Carr: Making People Laugh",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Robby Hoffman"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -28,7 +121,9 @@
     }
   ],
   "id": 1589905,
-  "keywords": [],
+  "keywords": [
+    "stand-up comedy"
+  ],
   "languages": [
     {
       "code": "en",
@@ -37,8 +132,9 @@
   ],
   "originalTitle": "Robby Hoffman: Wake Up",
   "overview": "Breakout star Robby Hoffman hilariously pushes the limits of comedy with red-hot, controversial takes in her debut special.",
-  "popularity": 0.6824,
+  "popularity": 0.5572,
   "posterPath": "/yaWnKg51BFx5TOVzn7hPWShTVAT.jpg",
+  "primaryTrailer": null,
   "rating": 5,
   "regionGaps": {
     "AE": {
@@ -68,7 +164,7 @@
     }
   },
   "runtime": 66,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -112,7 +208,13 @@
       "rent": []
     },
     "US": {
-      "ads": [],
+      "ads": [
+        {
+          "id": 538,
+          "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "name": "Plex"
+        }
+      ],
       "buy": [],
       "flatrate": [
         {

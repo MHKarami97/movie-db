@@ -60,6 +60,42 @@
       "id": 1302693,
       "name": "Amedeo Grieco",
       "profilePath": "/8bRdX1gfOV8UKBQoPlHCv7Hf0Hh.jpg"
+    },
+    {
+      "character": "Sé stesso",
+      "id": 124619,
+      "name": "Lunetta Savino",
+      "profilePath": "/3ZKTuTGF2QoFLrUvQLZ6mRSjtTE.jpg"
+    },
+    {
+      "character": "Sé stesso",
+      "id": 228761,
+      "name": "Giulio Scarpati",
+      "profilePath": "/gkmQ6MfyIdoDhcDAi2JPECQMCcX.jpg"
+    },
+    {
+      "character": "Sé stesso",
+      "id": 1048220,
+      "name": "Walter Veltroni",
+      "profilePath": "/18X5kOgtRf0ji6mJb1PwIPOJLtQ.jpg"
+    },
+    {
+      "character": "Sé stessa",
+      "id": 225550,
+      "name": "Mara Venier",
+      "profilePath": "/offh2VeyKKGPBRhRVkehVT2e5Hv.jpg"
+    },
+    {
+      "character": "Sé stessa",
+      "id": 44104,
+      "name": "Milena Vukotić",
+      "profilePath": "/k4dsiarmq3s5kryz7MxSIQcrPRR.jpg"
+    },
+    {
+      "character": "Sé stesso",
+      "id": 127636,
+      "name": "Renzo Arbore",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -79,7 +115,97 @@
   "externalIds": {
     "imdbId": "tt37616872"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/lN6P1orLLFg6D2Wq2uft4TJqJXV.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Marco Spagnoli"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 94623,
+        "posterPath": "/kv3tPDvWyGTQ2Nb66LTXwK18iXR.jpg",
+        "title": "Directed by John Ford",
+        "type": "movie"
+      },
+      {
+        "id": 1723460,
+        "posterPath": "/bKrqQGLlIM8qjCjWhHTg6AhrlsY.jpg",
+        "title": "A Toxic Love Story",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 1400780,
+        "posterPath": "/5AFbcDGT78cLZTyHTSDBohczjuO.jpg",
+        "title": "Come See Me in the Good Light",
+        "type": "movie"
+      },
+      {
+        "id": 508003,
+        "posterPath": "/bc5kAqhNfLitH7zMlLvLRbxV0xD.jpg",
+        "title": "McQueen",
+        "type": "movie"
+      },
+      {
+        "id": 603106,
+        "posterPath": "/dfxi1TZ5OwYMoz4OWjuQlcxI3VQ.jpg",
+        "title": "Capital in the Twenty-First Century",
+        "type": "movie"
+      },
+      {
+        "id": 1114590,
+        "posterPath": "/mybL2Hd3PvsY7Qyjf7W6BKsoECu.jpg",
+        "title": "Anna Nicole Smith: You Don't Know Me",
+        "type": "movie"
+      },
+      {
+        "id": 21925,
+        "posterPath": "/ljUamOgAyFoUcOAmVQdoYYwmqGh.jpg",
+        "title": "Naqoyqatsi",
+        "type": "movie"
+      },
+      {
+        "id": 14201,
+        "posterPath": "/rdzIiZmJ4lCSO48cNt3rViWk3CH.jpg",
+        "title": "The U.S. vs. John Lennon",
+        "type": "movie"
+      },
+      {
+        "id": 69480,
+        "posterPath": "/eTjP19ezcIb2fMLOgjWheBVcGV.jpg",
+        "title": "Tabloid",
+        "type": "movie"
+      },
+      {
+        "id": 1005428,
+        "posterPath": "/aCKJgQ4pA68AadCzvGsngWQLHeV.jpg",
+        "title": "Sergio Leone: The Italian Who Invented America",
+        "type": "movie"
+      },
+      {
+        "id": 28900,
+        "posterPath": "/vmayq2Waak7cqmDLNYnB1lzxEiu.jpg",
+        "title": "Halloween: 25 Years of Terror",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Lino Banfi",
+      "Marco Spagnoli"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -95,10 +221,37 @@
       "name": "Italian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Renzo Arbore",
+      "Lino Banfi",
+      "Michele Bravi"
+    ],
+    "country": "Italy",
+    "director": "Marco Spagnoli",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Documentary",
+      "Biography",
+      "Comedy"
+    ],
+    "imdbId": "tt37616872",
+    "plot": "Italian actor Lino Banfi attends a gala held in his honor in Bari. But the evening takes an unexpected turn, as an unwelcome guest lurks, waiting for him to arrive at his recital.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTIzODU1NjItMTZjYy00NzE4LWExMDUtZWJlOGFjY2M5MmQ4XkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+    "released": "28 Mar 2026",
+    "runtimeMinutes": 90,
+    "writers": [
+      "Lino Banfi",
+      "Marco Spagnoli"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Lino D’Italia - Storia di un itALIENO",
   "overview": "",
-  "popularity": 1.0069,
+  "popularity": 0.9993,
   "posterPath": "/8oPGitXSF3KxJkqGoZjfglmG593.jpg",
+  "primaryTrailer": null,
   "rating": 7.1,
   "regionGaps": {
     "AE": {
@@ -124,7 +277,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

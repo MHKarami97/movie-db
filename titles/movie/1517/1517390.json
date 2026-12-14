@@ -11,7 +11,96 @@
   "countries": [],
   "digitalDate": "2028-04-20",
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "budget": 5000,
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Michael Snead"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 24571,
+        "posterPath": "/6Nuin5NRIPYgnJkfd23XGZmraGj.jpg",
+        "title": "Carry On Matron",
+        "type": "movie"
+      },
+      {
+        "id": 2565,
+        "posterPath": "/fwjMUuDZUxedfsUpVQKQN8cYfzB.jpg",
+        "title": "Joe Versus the Volcano",
+        "type": "movie"
+      },
+      {
+        "id": 76072,
+        "posterPath": "/w7ANsKsrbphsx21hGVRGZl1tydj.jpg",
+        "title": "Poor Cow",
+        "type": "movie"
+      },
+      {
+        "id": 12639,
+        "posterPath": "/xO3cPFFzXa7zZ704dOwgws5duFK.jpg",
+        "title": "Return of the Seven",
+        "type": "movie"
+      },
+      {
+        "id": 533592,
+        "posterPath": "/AtHngeqD4K1Oj01ulWc1aDJhU8H.jpg",
+        "title": "Scooby-Doo! and the Gourmet Ghost",
+        "type": "movie"
+      },
+      {
+        "id": 2657,
+        "posterPath": "/sjnRihb0OdmtD5GBe5lfdfBjSxo.jpg",
+        "title": "Pleasantville",
+        "type": "movie"
+      },
+      {
+        "id": 22794,
+        "posterPath": "/qhOhIKf7QEyQ5dMrRUqs5eTX1Oq.jpg",
+        "title": "Cloudy with a Chance of Meatballs",
+        "type": "movie"
+      },
+      {
+        "id": 236751,
+        "posterPath": "/tsFovEJuZHVgpvFTHXb37l7ma4F.jpg",
+        "title": "Heaven Is for Real",
+        "type": "movie"
+      },
+      {
+        "id": 286565,
+        "posterPath": "/lVW67w7eWwmBhbBCc4f983pO8m6.jpg",
+        "title": "Paper Towns",
+        "type": "movie"
+      },
+      {
+        "id": 322456,
+        "posterPath": "/g3EP0qrVY9k08OABBsLQMHzA0nG.jpg",
+        "title": "LEGO DC Comics Super Heroes: Justice League vs. Bizarro League",
+        "type": "movie"
+      },
+      {
+        "id": 18269,
+        "posterPath": "/nS3nhUZUSY8dWEsRmKILfiOC3F0.jpg",
+        "title": "Lady and the Tramp II: Scamp's Adventure",
+        "type": "movie"
+      },
+      {
+        "id": 476549,
+        "posterPath": "/fXlVRhyFlxk1rKlZBQEPUKbHYHs.jpg",
+        "title": "Escape from Mr. Lemoncello's Library",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Michael Snead"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": 182,
   "genres": [],
   "id": 1517390,
@@ -19,8 +108,9 @@
   "languages": [],
   "originalTitle": "Saki Sanobashi: Go For A Punch",
   "overview": "After being kidnapped, six people suddenly find themselves awake in what appears to be a bathroom? Just like the food and water, the little hope of escape they once had is slowly being eaten away by the realization that no one is coming to save them and that they will all decay here.",
-  "popularity": 0.0705,
+  "popularity": 0.0625,
   "posterPath": null,
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -52,7 +142,7 @@
     }
   },
   "runtime": 125,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Planned",
   "tagline": "Where are we?",
   "theatricalDate": "2027-10-21",

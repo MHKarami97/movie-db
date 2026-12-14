@@ -23,7 +23,91 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "homepage": "http://www.youtube.com/@BlueflixProduction",
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 739901,
+        "posterPath": "/tDmWqD80zzxQZhgSzDEOW2llS0L.jpg",
+        "title": "The Possessed",
+        "type": "movie"
+      },
+      {
+        "id": 1371151,
+        "posterPath": "/mMUVnkcx2VawTBJYnnnRN8fxJpb.jpg",
+        "title": "Off the Grid",
+        "type": "movie"
+      },
+      {
+        "id": 423087,
+        "posterPath": "/wgHFllRwPp5CUVbWNmQGX6lRBWt.jpg",
+        "title": "6 Below: Miracle on the Mountain",
+        "type": "movie"
+      },
+      {
+        "id": 14782,
+        "posterPath": "/5tPbEeT5oQTOatgwBxYYfGf2DwV.jpg",
+        "title": "The Unsaid",
+        "type": "movie"
+      },
+      {
+        "id": 225285,
+        "posterPath": "/uqQT68BJ2Skiuk5S2elmvAijmfJ.jpg",
+        "title": "Blackwood",
+        "type": "movie"
+      },
+      {
+        "id": 763788,
+        "posterPath": "/8RqdjlPjyN59FnMkw5nnpaRXJde.jpg",
+        "title": "Dangerous",
+        "type": "movie"
+      },
+      {
+        "id": 916605,
+        "posterPath": "/bSqpOGzaKBdGkBLmcm1JJIVryYy.jpg",
+        "title": "The Infernal Machine",
+        "type": "movie"
+      },
+      {
+        "id": 899294,
+        "posterPath": "/5NpXoAi3nEQkEgLO09nmotPfyNa.jpg",
+        "title": "Frank and Penelope",
+        "type": "movie"
+      },
+      {
+        "id": 43549,
+        "posterPath": "/zy6hJYii2PJfMRoUBlULhfuLsgL.jpg",
+        "title": "The Experiment",
+        "type": "movie"
+      },
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 740903,
+        "posterPath": "/jEuKhYfeS4dz0uQj1yTZ2Gl8yNH.jpg",
+        "title": "The Unhealer",
+        "type": "movie"
+      },
+      {
+        "id": 1117321,
+        "posterPath": "/dfaN69DMjxGmhuoYkWFmsAYwBT0.jpg",
+        "title": "You'll Never Find Me",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -36,8 +120,17 @@
   "languages": [],
   "originalTitle": "The Grasp Dark Within",
   "overview": "A 19-year-old man is trapped between a dark force in his mind and a small positive energy fighting to save him. As both sides battle for control, his reality distorts, forcing him into a psychological struggle for survival.",
-  "popularity": 0.0794,
+  "popularity": 0.0464,
   "posterPath": "/rDnJJ1Pum4eO5oxzLGZUEsVVybu.jpg",
+  "primaryTrailer": {
+    "key": "GcJEcFBIqa0",
+    "language": "en",
+    "name": "The Grasp Dark Within | Official Teaser |ft.Mr Ahmad |@BlueflixProduction",
+    "official": false,
+    "publishedAt": "2026-07-17",
+    "size": 1080,
+    "type": "Teaser"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -63,7 +156,7 @@
   },
   "releaseDates": {},
   "runtime": 45,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "\"Some darkness never lets go.\"",
   "theatricalDate": null,
@@ -73,8 +166,11 @@
   "videos": [
     {
       "key": "GcJEcFBIqa0",
+      "language": "en",
       "name": "The Grasp Dark Within | Official Teaser |ft.Mr Ahmad |@BlueflixProduction",
       "official": false,
+      "publishedAt": "2026-07-17",
+      "size": 1080,
       "type": "Teaser"
     }
   ],

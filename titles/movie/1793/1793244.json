@@ -48,7 +48,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     },
     {
       "code": "BE",
@@ -57,7 +57,91 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "budget": 300000,
+    "creators": [],
+    "directors": [],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1452168,
+        "posterPath": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+        "title": "Behemoth!",
+        "type": "movie"
+      },
+      {
+        "id": 531306,
+        "posterPath": "/yhzTeZU5OULn3ePGF58Rc5oIocZ.jpg",
+        "title": "Rim of the World",
+        "type": "movie"
+      },
+      {
+        "id": 440918,
+        "posterPath": "/8FF6jFKFbwrWWDEVVkGIZGL5mBU.jpg",
+        "title": "Teen Spirit",
+        "type": "movie"
+      },
+      {
+        "id": 528761,
+        "posterPath": "/v8w80VLACr7wz97dlGK8GvNIGbP.jpg",
+        "title": "Coda",
+        "type": "movie"
+      },
+      {
+        "id": 39210,
+        "posterPath": "/zOf1sdfF4eH3CVRCpmRO5ugVGdo.jpg",
+        "title": "Somewhere",
+        "type": "movie"
+      },
+      {
+        "id": 1236419,
+        "posterPath": "/fmOPcP8WRvm8cok4Hz3REwD7rlJ.jpg",
+        "title": "Piece by Piece",
+        "type": "movie"
+      },
+      {
+        "id": 33710,
+        "posterPath": "/v2jFyRySFxErP31yvg1bQ1oJUqj.jpg",
+        "title": "Paris Blues",
+        "type": "movie"
+      },
+      {
+        "id": 9349,
+        "posterPath": "/fp0mWrHl1SW9PhP8QcsgYPoVYFc.jpg",
+        "title": "Universal Soldier",
+        "type": "movie"
+      },
+      {
+        "id": 1461714,
+        "posterPath": "/6KpfMouMavYr1UwTz6612YhYjbs.jpg",
+        "title": "My Mom Jayne",
+        "type": "movie"
+      },
+      {
+        "id": 130824,
+        "posterPath": "/tDaxB5juEGwXD7oZwh8IXsnisar.jpg",
+        "title": "As I Was Moving Ahead Occasionally I Saw Brief Glimpses of Beauty",
+        "type": "movie"
+      },
+      {
+        "id": 41823,
+        "posterPath": "/sEa6m5RjfrqfTzY1eHkC85shiUF.jpg",
+        "title": "Mo' Better Blues",
+        "type": "movie"
+      },
+      {
+        "id": 398818,
+        "posterPath": "/gXiE0WveDnT0n5J4sW9TMxXF4oT.jpg",
+        "title": "Call Me by Your Name",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [],
   "id": 1793244,
@@ -65,8 +149,9 @@
   "languages": [],
   "originalTitle": "The Silverwood Academy",
   "overview": "When sixteen-year-old Evan Mercer returns to his quiet Belgian hometown for one final summer, he reconnects with Milo Verhaeghe, a mysterious boy who spends his days recording the world through an old camcorder.",
-  "popularity": 1.1598,
+  "popularity": 1.3252,
   "posterPath": null,
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -92,7 +177,7 @@
   },
   "releaseDates": {},
   "runtime": 108,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Planned",
   "tagline": "",
   "theatricalDate": null,

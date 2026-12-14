@@ -60,6 +60,24 @@
       "id": 3697117,
       "name": "Sidarta Ribeiro",
       "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 3599680,
+      "name": "Pedro Manoel Nabuco",
+      "profilePath": "/yfNbfmUjf8PMHd6lLIC4yosi5RD.jpg"
+    },
+    {
+      "character": "",
+      "id": 1137595,
+      "name": "Carmo Dalla Vecchia",
+      "profilePath": "/lAPzr5qsRb04PYPi0GA2K18datI.jpg"
+    },
+    {
+      "character": "",
+      "id": 2014729,
+      "name": "Alex Nader",
+      "profilePath": "/yF23drmg5wFlLFsw0JSyiymSgJD.jpg"
     }
   ],
   "companies": [
@@ -89,7 +107,105 @@
   "externalIds": {
     "imdbId": "tt33513652"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [
+      "/aO8aoLwov7WcZJfxaByeBZD0SHi.jpg",
+      "/srUA2Dl4DgNhtZ84UM9fIDjjXhM.jpg",
+      "/hpXE4TlPluNm9luEEkW5jVLGhIW.jpg",
+      "/uh4sReaFZjVtpLbKNdE3Y5b1Tqz.jpg",
+      "/tVLytbl6jcFxXmpn6HYXhLn5MZu.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Guilherme Coelho"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 37258,
+        "posterPath": "/tGjbZqTaq73jcOrcYD3j0trMRKG.jpg",
+        "title": "Equus",
+        "type": "movie"
+      },
+      {
+        "id": 862552,
+        "posterPath": "/1VtHaELqLMovl8EueBWHDtihhzF.jpg",
+        "title": "The Ritual Killer",
+        "type": "movie"
+      },
+      {
+        "id": 1659087,
+        "posterPath": "/9ISjrhA38HpSSGtfiCk8lpziC3K.jpg",
+        "title": "180",
+        "type": "movie"
+      },
+      {
+        "id": 592643,
+        "posterPath": "/Foi2Via2fIACRJMB4934D5MP3j.jpg",
+        "title": "Embattled",
+        "type": "movie"
+      },
+      {
+        "id": 472500,
+        "posterPath": "/46rCwwajqDkruT2cJyW1DWhyJrv.jpg",
+        "title": "End of Sentence",
+        "type": "movie"
+      },
+      {
+        "id": 480420,
+        "posterPath": "/zuWq18b966YUhGf47jS9YjlZqOS.jpg",
+        "title": "492: A Man Called Death",
+        "type": "movie"
+      },
+      {
+        "id": 653744,
+        "posterPath": "/tABtj9BwYVDCM69h7AK38MDgw64.jpg",
+        "title": "Sergio",
+        "type": "movie"
+      },
+      {
+        "id": 1280450,
+        "posterPath": "/njU663VbT88zZjsJYizfWcam6sS.jpg",
+        "title": "Stolen Girl",
+        "type": "movie"
+      },
+      {
+        "id": 33195,
+        "posterPath": "/qH3QzgkqJYcTVs5QoH9SOE80B8q.jpg",
+        "title": "Triage",
+        "type": "movie"
+      },
+      {
+        "id": 30669,
+        "posterPath": "/oyc5fDw1tBaE0d258sBNc9674WM.jpg",
+        "title": "Devil's Pond",
+        "type": "movie"
+      },
+      {
+        "id": 1319951,
+        "posterPath": "/uSi5qNogYZDjvqOk4TeVeUghCWD.jpg",
+        "title": "40 Acres",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Guilherme Coelho",
+      "Michel Laub",
+      "Josefina Trotta",
+      "Marcelo Gomes",
+      "Mariana Jaspe",
+      "Vinícius Spanghero"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": null,
   "genres": [
     {
@@ -102,7 +218,14 @@
     }
   ],
   "id": 1216052,
-  "keywords": [],
+  "keywords": [
+    "rio de janeiro",
+    "alcoholism",
+    "scientist",
+    "medicina",
+    "psicodélico",
+    "pesquisa cientifica"
+  ],
   "languages": [
     {
       "code": "pt",
@@ -111,7 +234,7 @@
   ],
   "originalTitle": "Oceânico",
   "overview": "Adyr, a brilliant scientist working at a public university in Rio de Janeiro, conducts cutting-edge research into psychedelics as a treatment for alcoholism—the disease that claimed her husband’s life. When she becomes the target of a group seeking to appropriate her work, Adyr must fight to complete her research while protecting her own life and that of her son, Tom.",
-  "popularity": 1.1499,
+  "popularity": 1.042,
   "posterPath": "/ApJjwvubKHDxWNh2PcCv2EO5yxQ.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -139,7 +262,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

@@ -60,6 +60,42 @@
       "id": 3263976,
       "name": "Tatiana Usatova",
       "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 1948613,
+      "name": "Alexander Usov",
+      "profilePath": "/hTSPd4ciTpJNGLZlfF6fLKa1Ice.jpg"
+    },
+    {
+      "character": "",
+      "id": 5322943,
+      "name": "Daria Neshchadimova",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 5303467,
+      "name": "Irina Zhiryakova",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 1795509,
+      "name": "Vasilina Makovtseva",
+      "profilePath": "/o5Rt2KLfRfnd2RIhAxk6xkkp7nk.jpg"
+    },
+    {
+      "character": "",
+      "id": 5322945,
+      "name": "Natalia Ushakova",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 3574866,
+      "name": "Anna Bogomolova",
+      "profilePath": "/wxGthbjMSyTNXef21mS1XZMAZcN.jpg"
     }
   ],
   "companies": [
@@ -89,7 +125,97 @@
   "externalIds": {
     "imdbId": "tt34765254"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/5ZtiS7ipafHdtpzdsyXdcaHL6ju.jpg",
+      "/lxXfSVu2ICaiTXRxt0dyVqBFzp2.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Klavdiya Korshunova"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1233655,
+        "posterPath": "/s1SNVyTWWmvpWK439bOrRF9xywS.jpg",
+        "title": "Omaha",
+        "type": "movie"
+      },
+      {
+        "id": 41714,
+        "posterPath": "/cyPJuYz3c8kL7FcjfJDoB2o5yVt.jpg",
+        "title": "The Beautiful Country",
+        "type": "movie"
+      },
+      {
+        "id": 497722,
+        "posterPath": "/qYL9BXeV1WdjxvZvkesIqmhAYta.jpg",
+        "title": "The Coach",
+        "type": "movie"
+      },
+      {
+        "id": 32636,
+        "posterPath": "/sYkkHsqXyUcFoLbXt4WNwnRRpT1.jpg",
+        "title": "Vanya on 42nd Street",
+        "type": "movie"
+      },
+      {
+        "id": 24747,
+        "posterPath": "/wzbV4jsCWZqOEAmyjjGemLNZbK7.jpg",
+        "title": "Bobby Jones: Stroke of Genius",
+        "type": "movie"
+      },
+      {
+        "id": 642546,
+        "posterPath": "/xAGnAzOXrtqbj2PBAsxetVcVJvc.jpg",
+        "title": "The Last Bus",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 58251,
+        "posterPath": "/lnHRAJ5ucoIXDRCVxfdABpK60OS.jpg",
+        "title": "Daddy Longlegs",
+        "type": "movie"
+      },
+      {
+        "id": 88875,
+        "posterPath": "/hFGpoV5hDewXyBvjd44ajO58Sxw.jpg",
+        "title": "The Effect of Gamma Rays on Man-in-the-Moon Marigolds",
+        "type": "movie"
+      },
+      {
+        "id": 556501,
+        "posterPath": "/34jYoAAlkZnfyJiJWpjmrDc9zFR.jpg",
+        "title": "Jungleland",
+        "type": "movie"
+      },
+      {
+        "id": 31587,
+        "posterPath": "/3sN7koMAYbqQgnd7OJY87v3fqCz.jpg",
+        "title": "Scarecrow",
+        "type": "movie"
+      },
+      {
+        "id": 151138,
+        "posterPath": "/t3BdC8nEa8TlSg1EqXflhon1BHB.jpg",
+        "title": "The Visit",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Klavdiya Korshunova"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -98,16 +224,42 @@
     }
   ],
   "id": 1448224,
-  "keywords": [],
+  "keywords": [
+    "search for father"
+  ],
   "languages": [
     {
       "code": "ru",
       "name": "Russian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Yura Borisov",
+      "Anna Shevchuk",
+      "Darya Melnikova"
+    ],
+    "country": "Russia",
+    "director": "Klavdiya Korshunova",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt34765254",
+    "language": "Russian",
+    "plot": "Vanya doesn't know his father. His mother says he works in Moscow. With friend Fedya, Vanya meets Viktor, his mother's former classmate who lived in Germany, wondering if he's Vanya's dad as they prepare to search for him in Moscow.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOGUzZTQzZGEtMjMzMi00Y2E2LWI2NGMtYjJmOGM0ZmNiNTVjXkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "released": "07 Oct 2026",
+    "runtimeMinutes": 107,
+    "writers": [
+      "Klavdiya Korshunova"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Ваня",
   "overview": "Vanya doesn't know his father. His mother says he works in Moscow. With friend Fedya, Vanya meets Viktor, his mother's former classmate who lived in Germany, wondering if he's Vanya's dad as they prepare to search for him in Moscow.",
-  "popularity": 1.3167,
+  "popularity": 1.3621,
   "posterPath": "/hIBrNjf1a26uzoGqrPKN5xaZYpL.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -135,7 +287,7 @@
   },
   "releaseDates": {},
   "runtime": 107,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

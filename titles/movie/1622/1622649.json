@@ -60,6 +60,12 @@
       "id": 3742276,
       "name": "Andrea Reindl",
       "profilePath": "/sKwBBZYLmIpOODfvE92qCf5lkBO.jpg"
+    },
+    {
+      "character": "Leah",
+      "id": 58393,
+      "name": "Yan-Kay Crystal Lowe",
+      "profilePath": "/bwkCmSXnXfh8ZYlfSeMQxilTGl5.jpg"
     }
   ],
   "companies": [
@@ -79,7 +85,104 @@
   "externalIds": {
     "imdbId": "tt35979236"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/dqUEdAT7Vfn6zvH6SmYPctFUCjk.jpg",
+      "/xW0VuE1xBXmstXt9f0cyZWSUhXu.jpg",
+      "/iyEMnSDilFBvqqVj1ICY4kGlGG3.jpg"
+    ],
+    "collection": "Nelly Knows Mysteries Collection",
+    "creators": [],
+    "directors": [
+      "David I. Strasser"
+    ],
+    "homepage": "https://www.hallmarkchannel.com/nelly-knows-mysteries-all-manners-of-murder",
+    "networks": [],
+    "posters": [
+      "/fyFB9ivzImj3eZfIE5mfCwMjny1.jpg",
+      "/jpNRjWZtUM2vwO5f7TdiNqpl4tA.jpg",
+      "/muWUppbPbTgWDVKoNcQyJVDQpV6.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 793425,
+        "posterPath": "/5iMpl5atiDdG8GHZTAHPOhPDhGt.jpg",
+        "title": "Aurora Teagarden Mysteries: How to Con A Con",
+        "type": "movie"
+      },
+      {
+        "id": 910765,
+        "posterPath": "/76U8bHFPFXgfsdqLNOuNOzTk5tA.jpg",
+        "title": "Aurora Teagarden Mysteries: Haunted By Murder",
+        "type": "movie"
+      },
+      {
+        "id": 571798,
+        "posterPath": "/d72vNuC2KdS1cDwwKf8AGA5b27U.jpg",
+        "title": "Ruby Herring Mysteries: Silent Witness",
+        "type": "movie"
+      },
+      {
+        "id": 661329,
+        "posterPath": "/p6XxEalyrxAaXEWrBP7ZUxq9sbS.jpg",
+        "title": "Riddled with Deceit: A Martha's Vineyard Mystery",
+        "type": "movie"
+      },
+      {
+        "id": 606462,
+        "posterPath": "/zzrV6Zf06GmQuNxtHOzmJImtYjx.jpg",
+        "title": "Mystery 101: Playing Dead",
+        "type": "movie"
+      },
+      {
+        "id": 494466,
+        "posterPath": "/bkNm43jTxBuv46SKUOtIS5enFpA.jpg",
+        "title": "Last Scene Alive: An Aurora Teagarden Mystery",
+        "type": "movie"
+      },
+      {
+        "id": 681638,
+        "posterPath": "/s0Jh029ZNtTmjEG8X4DUblFN8nl.jpg",
+        "title": "Aurora Teagarden Mysteries: Heist and Seek",
+        "type": "movie"
+      },
+      {
+        "id": 293879,
+        "posterPath": "/wkJZURN8E8w7wBj4IzeGUUtsaC7.jpg",
+        "title": "Miss Marple: The Murder at the Vicarage",
+        "type": "movie"
+      },
+      {
+        "id": 396390,
+        "posterPath": "/9SEBCZIriFD9sbCMEN7iNDMUN9B.jpg",
+        "title": "Garage Sale Mystery: The Novel Murders",
+        "type": "movie"
+      },
+      {
+        "id": 793465,
+        "posterPath": "/ujQEazbtIX9WnbXE9ZyJClabFiL.jpg",
+        "title": "Aurora Teagarden Mysteries: Til Death Do Us Part",
+        "type": "movie"
+      },
+      {
+        "id": 741755,
+        "posterPath": "/mc5SHXpgl8D5R6AqMF4SvS46bSA.jpg",
+        "title": "Aurora Teagarden Mysteries: Reunited and It Feels So Deadly",
+        "type": "movie"
+      },
+      {
+        "id": 639254,
+        "posterPath": "/7F68QPWGpQalpMeGVTGZjoWYvKi.jpg",
+        "title": "Crossword Mysteries: Proposing Murder",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Katherine Wagner"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -99,11 +202,41 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Pascale Hutton",
+      "Kavan Smith",
+      "Veronica Long"
+    ],
+    "country": "Canada",
+    "director": "David I. Strasser",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Mystery"
+    ],
+    "imdbId": "tt35979236",
+    "language": "English",
+    "plot": "Nelly and Detective Michael set out to solve the murder of a guest while at a lavish dinner.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjg3MDdiOGUtNDk2NS00YTVlLWI3MWYtZTJhM2ExZWU4Yjc0XkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "14 Mar 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Nelly Knows Mysteries: All Manners of Murder",
   "overview": "Nelly and Detective Michael set out to solve the  murder of a guest while at a lavish dinner.",
-  "popularity": 1.1338,
+  "popularity": 1.1082,
   "posterPath": "/fyFB9ivzImj3eZfIE5mfCwMjny1.jpg",
-  "rating": 5.6,
+  "primaryTrailer": {
+    "key": "-zzunoJAw_0",
+    "language": "en",
+    "name": "Trailer",
+    "official": true,
+    "publishedAt": "2026-03-15",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 5.1,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -132,7 +265,7 @@
     }
   },
   "runtime": 84,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -142,12 +275,15 @@
   "videos": [
     {
       "key": "-zzunoJAw_0",
+      "language": "en",
       "name": "Trailer",
       "official": true,
+      "publishedAt": "2026-03-15",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 7,
+  "voteCount": 9,
   "watchProviders": {
     "US": {
       "ads": [],

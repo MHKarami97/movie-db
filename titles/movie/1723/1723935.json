@@ -20,7 +20,95 @@
   "externalIds": {
     "instagramId": "bigmanfaizan"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "budget": 250,
+    "creators": [],
+    "directors": [
+      "Faizan Ahmed"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 52770,
+        "posterPath": "/xKjGI2AAg5UHaBvVVR7oI865Zth.jpg",
+        "title": "Things Change",
+        "type": "movie"
+      },
+      {
+        "id": 492613,
+        "posterPath": "/9kX7Yew8IHsTtBsOcktA9BEjoNo.jpg",
+        "title": "The Parts You Lose",
+        "type": "movie"
+      },
+      {
+        "id": 14590,
+        "posterPath": "/sYiasULoMJj84A5zheNyChGuhHY.jpg",
+        "title": "Shadow of the Thin Man",
+        "type": "movie"
+      },
+      {
+        "id": 61537,
+        "posterPath": "/wgQuP4qrsjw4kNgR3sYQeaCNllm.jpg",
+        "title": "Burn Notice: The Fall of Sam Axe",
+        "type": "movie"
+      },
+      {
+        "id": 13291,
+        "posterPath": "/va4Uo7L2b4d96JTdRMclO9L2hY0.jpg",
+        "title": "Traitor",
+        "type": "movie"
+      },
+      {
+        "id": 14550,
+        "posterPath": "/lBVjTP8Cb66GBabUBQaBUtV6OqD.jpg",
+        "title": "The Dream Team",
+        "type": "movie"
+      },
+      {
+        "id": 19017,
+        "posterPath": "/8hLvJUBEFFQHgiJIPXywRD9KZft.jpg",
+        "title": "Dirty Mary Crazy Larry",
+        "type": "movie"
+      },
+      {
+        "id": 13534,
+        "posterPath": "/31pWUvnGn8ldxj4O95UuH1SOtLm.jpg",
+        "title": "How to Rob a Bank",
+        "type": "movie"
+      },
+      {
+        "id": 27590,
+        "posterPath": "/8qHvL1w0NYemVeppB1UKlAd1pS0.jpg",
+        "title": "Gotcha!",
+        "type": "movie"
+      },
+      {
+        "id": 1482547,
+        "posterPath": "/cO7J0XSVKPlAjUCMWC7DVBn1Py2.jpg",
+        "title": "Zip Wire",
+        "type": "movie"
+      },
+      {
+        "id": 31776,
+        "posterPath": "/s6FODEWgJ9XDwKunGLWEmexguUs.jpg",
+        "title": "Where the Money Is",
+        "type": "movie"
+      },
+      {
+        "id": 13697,
+        "posterPath": "/gpqLukoUXAXkyMZ0jPSuAbWf5Nx.jpg",
+        "title": "Grand Canyon",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Faizan Ahmed"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -49,7 +137,17 @@
     }
   ],
   "id": 1723935,
-  "keywords": [],
+  "keywords": [
+    "friendship",
+    "muslim",
+    "faith",
+    "islam",
+    "morality",
+    "religon",
+    "growth",
+    "moral",
+    "crime"
+  ],
   "languages": [
     {
       "code": "en",
@@ -58,8 +156,9 @@
   ],
   "originalTitle": "DUO",
   "overview": "When Mo's alcoholic stepfather sends him on a simple errand across the city, he's forced to drag along his estranged and insufferably religious old friend, Abdullah. And what should have taken a day quickly turns into the longest, most theologically exhausting, yet enlightening set of days of both their lives.",
-  "popularity": 0.2761,
+  "popularity": 0.2582,
   "posterPath": null,
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -85,7 +184,7 @@
   },
   "releaseDates": {},
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Rumored",
   "tagline": "One faith, many worlds.",
   "theatricalDate": null,

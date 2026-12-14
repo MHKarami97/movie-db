@@ -60,6 +60,24 @@
       "id": 5013811,
       "name": "Kaiya Thayn",
       "profilePath": null
+    },
+    {
+      "character": "Myrtle's Classmate",
+      "id": 5663958,
+      "name": "Kian'dre Price",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 5837275,
+      "name": "Adam Fraser",
+      "profilePath": null
+    },
+    {
+      "character": "Headmaster (Sundance screening only)",
+      "id": 80536,
+      "name": "David Walliams",
+      "profilePath": "/abdmkEncVFg0pBrt8Li3mM3L4Sh.jpg"
     }
   ],
   "companies": [
@@ -109,7 +127,104 @@
     "imdbId": "tt31888498",
     "wikidataId": "Q133440732"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/k1cwtvXOfzqcARtFSNKIS5L7EUh.jpg",
+      "/yX62y5EFumTgPEh4rsHAju2x9yK.jpg",
+      "/sGikYxa00a6gUxeP6nEc2jTjR3b.jpg",
+      "/bV6HzuK8zoKojrBbRoOedGILplR.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Jeffrey Walker"
+    ],
+    "networks": [],
+    "posters": [
+      "/elU9AqbqBnMFv3wbvBbJkQnUGWC.jpg",
+      "/wWvAD6JdkkM75tZxEBKgk1Voihc.jpg",
+      "/vOzgOoK6VoA57nD5kQ5AyltFqkO.jpg",
+      "/4YB91INfnD8Nu7OPDD7f9T0hd7u.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 896536,
+        "posterPath": "/qYyEelO4JfOwE0Ui5KsrCE0O8UA.jpg",
+        "title": "The Legend of Ochi",
+        "type": "movie"
+      },
+      {
+        "id": 33539,
+        "posterPath": "/aGmed955Bv1ok2YBjjhAA71b7OF.jpg",
+        "title": "Once Upon a Forest",
+        "type": "movie"
+      },
+      {
+        "id": 928480,
+        "posterPath": "/zD2UZkh0DwbDEMuOKIR7jgwgulZ.jpg",
+        "title": "Monster Summer",
+        "type": "movie"
+      },
+      {
+        "id": 1884,
+        "posterPath": "/4GrECLKaJhYA6ooSTOG0XEuPnSl.jpg",
+        "title": "The Ewok Adventure",
+        "type": "movie"
+      },
+      {
+        "id": 47533,
+        "posterPath": "/4fvCOntbgzZ9crbduTHRhgN8bgq.jpg",
+        "title": "Scooby-Doo! Curse of the Lake Monster",
+        "type": "movie"
+      },
+      {
+        "id": 15138,
+        "posterPath": "/ynQT9NA4SBfoswIRkyrwqHe4aBz.jpg",
+        "title": "Little Monsters",
+        "type": "movie"
+      },
+      {
+        "id": 14499,
+        "posterPath": "/3C5JsV8Id21pVfOAmWBZjrMZ6GZ.jpg",
+        "title": "Mio in the Land of Faraway",
+        "type": "movie"
+      },
+      {
+        "id": 721656,
+        "posterPath": "/ojSrGq5qIBObrodYilJQPXSYv6r.jpg",
+        "title": "Happy Halloween, Scooby-Doo!",
+        "type": "movie"
+      },
+      {
+        "id": 10948,
+        "posterPath": "/bbPEYD1z1DN13UJMr9sjhMh8DJx.jpg",
+        "title": "The Fox and the Hound",
+        "type": "movie"
+      },
+      {
+        "id": 405314,
+        "posterPath": "/fo9LoPjqK7wLv7g7zZM1LcnqsVg.jpg",
+        "title": "My Little Pony: Equestria Girls - Legend of Everfree",
+        "type": "movie"
+      },
+      {
+        "id": 7450,
+        "posterPath": "/el2iHk3LTJWfEnwrvcRkvWY501G.jpg",
+        "title": "Titan A.E.",
+        "type": "movie"
+      },
+      {
+        "id": 14821,
+        "posterPath": "/cXicoCiCfO6FDfv6ozwcfQCnhVW.jpg",
+        "title": "Escape to Witch Mountain",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Kevin Cecil"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -134,7 +249,13 @@
     }
   ],
   "id": 1450980,
-  "keywords": [],
+  "keywords": [
+    "friendship",
+    "monster",
+    "rescue mission",
+    "creature",
+    "magical creature"
+  ],
   "languages": [
     {
       "code": "en",
@@ -166,7 +287,7 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "FING!",
   "overview": "Myrtle Meek loves a challenge, and nothing captures her imagination like the mysterious Fing. Determined to prove the creature exists, she convinces her parents to help track one down. Their search leads to a rare jungle discovery that soon becomes the most unexpected member of the family. But when the Fing attracts the attention of a scheming wildlife park owner, Myrtle’s curiosity turns into a rescue mission, and she discovers what she is really willing to fight for.",
-  "popularity": 2.3051,
+  "popularity": 2.019,
   "posterPath": "/elU9AqbqBnMFv3wbvBbJkQnUGWC.jpg",
   "primaryTrailer": {
     "key": "_WJ7rBaAC_Y",
@@ -207,7 +328,7 @@
     }
   },
   "runtime": 97,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2027-01-15",

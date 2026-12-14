@@ -1,5 +1,5 @@
 {
-  "backdropPath": null,
+  "backdropPath": "/mX6cdV5VOddthRJGmpengU9Wsjo.jpg",
   "cast": [
     {
       "character": "Amelia",
@@ -17,13 +17,13 @@
       "character": "Gretel",
       "id": 6384178,
       "name": "Alexia Berry",
-      "profilePath": null
+      "profilePath": "/6oPpGjiBMYoMYvlzLX5jbdnZ8Qf.jpg"
     },
     {
       "character": "Madison",
       "id": 6080432,
       "name": "Aubree Payne",
-      "profilePath": null
+      "profilePath": "/eWjuwj5JpHIs1PjMSXbwPPKOu5E.jpg"
     },
     {
       "character": "Jacob",
@@ -65,7 +65,7 @@
   "companies": [
     {
       "id": 122637,
-      "logoPath": null,
+      "logoPath": "/4LCkOlQrZfMIQ2IXmItdHnbsSVc.png",
       "name": "Devilworks"
     }
   ],
@@ -74,7 +74,99 @@
   "externalIds": {
     "imdbId": "tt41927454"
   },
-  "fetchedAt": 1794337910228,
+  "extra": {
+    "backdrops": [
+      "/mX6cdV5VOddthRJGmpengU9Wsjo.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Marcus Mallard",
+      "Logan Walcher"
+    ],
+    "networks": [],
+    "posters": [
+      "/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 670429,
+        "posterPath": "/vHKlIci8f38GaAd361EW0VSx91k.jpg",
+        "title": "Witch Hunt",
+        "type": "movie"
+      },
+      {
+        "id": 1130053,
+        "posterPath": "/8M4G8mRPCFE3kkNhDyUd5KpKiAs.jpg",
+        "title": "Cinderella's Curse",
+        "type": "movie"
+      },
+      {
+        "id": 739990,
+        "posterPath": "/ysJte1iqN8pFQ470tumnViB1wHP.jpg",
+        "title": "Nightbooks",
+        "type": "movie"
+      },
+      {
+        "id": 1312833,
+        "posterPath": "/janjdSMrTRGtPrI1p9uOX66jv7x.jpg",
+        "title": "A Knight's War",
+        "type": "movie"
+      },
+      {
+        "id": 10280,
+        "posterPath": "/qGj0B5yx9FPTjTKODOUzccjhG5F.jpg",
+        "title": "Thinner",
+        "type": "movie"
+      },
+      {
+        "id": 21935,
+        "posterPath": "/jqQfKmqR2qXjEjJ2F0cH5DbwIGv.jpg",
+        "title": "The Haunting Hour: Don't Think About It",
+        "type": "movie"
+      },
+      {
+        "id": 20481,
+        "posterPath": "/1ChluYH0BEvJo3gtYoFHnMZI660.jpg",
+        "title": "Nightbreed",
+        "type": "movie"
+      },
+      {
+        "id": 542224,
+        "posterPath": "/mBBBXseq4k4dI63k06XIrsc02j8.jpg",
+        "title": "Gretel & Hansel",
+        "type": "movie"
+      },
+      {
+        "id": 10361,
+        "posterPath": "/no1Qw1jMGrH77fIuWxwYZ7BIhHa.jpg",
+        "title": "Ginger Snaps 2: Unleashed",
+        "type": "movie"
+      },
+      {
+        "id": 72984,
+        "posterPath": "/t7JGa8XRHtBgDcIOnQp9ZMJu5yr.jpg",
+        "title": "Hansel and Gretel",
+        "type": "movie"
+      },
+      {
+        "id": 711705,
+        "posterPath": "/wX1t2sPKN2JGzp0rcg4sVx8fyid.jpg",
+        "title": "They Reach",
+        "type": "movie"
+      },
+      {
+        "id": 675531,
+        "posterPath": "/sFBDjWdw8gHSI2dMivP7H52iwvp.jpg",
+        "title": "Dark Harvest",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Chris Hoyt"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -118,9 +210,18 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "Hansel & Gretel's Halloween",
   "overview": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
-  "popularity": 56.7713,
+  "popularity": 32.4772,
   "posterPath": "/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg",
-  "rating": 4.8,
+  "primaryTrailer": {
+    "key": "ix27wcPrFw4",
+    "language": "en",
+    "name": "Hansel & Gretel's Halloween Exclusive Trailer (2026)",
+    "official": false,
+    "publishedAt": "2026-08-01",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 7,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -149,7 +250,7 @@
     }
   },
   "runtime": 94,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -159,12 +260,15 @@
   "videos": [
     {
       "key": "ix27wcPrFw4",
+      "language": "en",
       "name": "Hansel & Gretel's Halloween Exclusive Trailer (2026)",
       "official": false,
+      "publishedAt": "2026-08-01",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 5,
+  "voteCount": 13,
   "watchProviders": {
     "US": {
       "ads": [

@@ -1,5 +1,5 @@
 {
-  "backdropPath": "/i7Hk4DobZedGNpSjla8Lo0U7lDi.jpg",
+  "backdropPath": "/xGGLRAl3nue0G0uzaIG4CI8DNOR.jpg",
   "cast": [
     {
       "character": "Fanny",
@@ -60,6 +60,18 @@
       "id": 2856753,
       "name": "Ted Etienne",
       "profilePath": "/2Cbk41iNSQjCUmdYE33yf6arLik.jpg"
+    },
+    {
+      "character": "Issa",
+      "id": 2619601,
+      "name": "Adama Bathily",
+      "profilePath": "/wf60SIpk3MPh855i0cF8MKOPxQM.jpg"
+    },
+    {
+      "character": "Maître Doguet",
+      "id": 11192,
+      "name": "Henri Guybet",
+      "profilePath": "/cG7AebtvUjv4u1x1A4w8wwmnM01.jpg"
     }
   ],
   "companies": [
@@ -90,7 +102,102 @@
     "imdbId": "tt37741089",
     "wikidataId": "Q139388783"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/xGGLRAl3nue0G0uzaIG4CI8DNOR.jpg",
+      "/5akoTDhzi0ZXXvvdztJXicgeFJg.jpg",
+      "/i7Hk4DobZedGNpSjla8Lo0U7lDi.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Wilfried Méance"
+    ],
+    "networks": [],
+    "posters": [
+      "/6Vx5AgCubuXJIE0nbBM6EIAiZJO.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 765822,
+        "posterPath": "/8ksyjPxZ3aEgZYQX1Bw1LBkE7ns.jpg",
+        "title": "The Nannies",
+        "type": "movie"
+      },
+      {
+        "id": 57243,
+        "posterPath": "/88875SqNHpwslXXa5WtDA3VnOvn.jpg",
+        "title": "The Women on the 6th Floor",
+        "type": "movie"
+      },
+      {
+        "id": 1192195,
+        "posterPath": "/4oe6zYFrbVuKT5VFkuKD4WdMQ6G.jpg",
+        "title": "Riviera Revenge",
+        "type": "movie"
+      },
+      {
+        "id": 413778,
+        "posterPath": "/8XVNkOslnv5Atxy47RfPUtTDBkH.jpg",
+        "title": "Lost in Paris",
+        "type": "movie"
+      },
+      {
+        "id": 1440304,
+        "posterPath": "/wRPxSccJw6wckkBUOzM5CHd871w.jpg",
+        "title": "Tough Luck",
+        "type": "movie"
+      },
+      {
+        "id": 1496491,
+        "posterPath": "/1RYOtCOlAV2Xeztv7nUnbFSYGpr.jpg",
+        "title": "Comédie-Française",
+        "type": "movie"
+      },
+      {
+        "id": 67753,
+        "posterPath": "/drwPdYx26gFKiXPa4p0d2Txa9tP.jpg",
+        "title": "Heartbeat",
+        "type": "movie"
+      },
+      {
+        "id": 18391,
+        "posterPath": "/nREZhCfkUgl6XqMZAvd6DCbVj2c.jpg",
+        "title": "Easy Money",
+        "type": "movie"
+      },
+      {
+        "id": 1266791,
+        "posterPath": "/sYOPEWwPz31cXNVPy4Q4SvdU8Kc.jpg",
+        "title": "Alter Ego",
+        "type": "movie"
+      },
+      {
+        "id": 931461,
+        "posterPath": "/9bUsa318eCnztKZlcG86s8xk9Rk.jpg",
+        "title": "American Dreamer",
+        "type": "movie"
+      },
+      {
+        "id": 14646,
+        "posterPath": "/eKGcispYwnZdC4FPctDAtFXLkyu.jpg",
+        "title": "Family Resemblances",
+        "type": "movie"
+      },
+      {
+        "id": 67420,
+        "posterPath": "/b1upysXG6WkdH9b6EzGPJWq9b6S.jpg",
+        "title": "The Troubles of Alfred",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Stéphane Landowski",
+      "Michaël Souhaité",
+      "Jean-Pascal Zadi"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -128,9 +235,10 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "L’Arnaqueuse",
   "overview": "Fanny, 30 years old and pregnant, is exhausted from living with her father alongside Virgil, her partner who’s a master of procrastination. When she stumbles upon a rent-to-own listing for a charming Parisian apartment with vintage appeal, she begins to believe she’s found her chance to finally turn her life around. But the saleswoman, Masséna, is far from fitting the image of a fragile, dying property owner. Determined to seize what she sees as her chance at independence, Fanny launches into a ruthless war against the woman she perceives as a calculating con artist.",
-  "popularity": 2.348,
+  "popularity": 2.6794,
   "posterPath": "/4DERbIpkG3xFeyEmdQcqOhdhhl5.jpg",
-  "rating": 5.2,
+  "primaryTrailer": null,
+  "rating": 5.4,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -155,7 +263,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -163,6 +271,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 14,
+  "voteCount": 16,
   "watchProviders": {}
 }

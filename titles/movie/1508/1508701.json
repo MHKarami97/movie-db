@@ -76,7 +76,101 @@
     "imdbId": "tt38681843",
     "wikidataId": "Q139015746"
   },
-  "fetchedAt": 1793504874718,
+  "extra": {
+    "backdrops": [
+      "/8q3KfFYAlAk0ldhA7JJTAR0eupo.jpg",
+      "/a9z5iENgQu0lrwvTMOHoYnYQy3J.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Pif"
+    ],
+    "networks": [],
+    "posters": [
+      "/bf84GrisSofVprLh2BEeQJO62Vb.jpg",
+      "/6bcRJRNmb8EOInrB6R21VGnWT17.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 19413,
+        "posterPath": "/rl2wUqZAZSEXymyvH3U7onEQfMN.jpg",
+        "title": "Ugly, Dirty and Bad",
+        "type": "movie"
+      },
+      {
+        "id": 82820,
+        "posterPath": "/Fq4foRnHjIfqzrsYAdhBHpG75R.jpg",
+        "title": "State buoni se potete",
+        "type": "movie"
+      },
+      {
+        "id": 589524,
+        "posterPath": "/jUaxotl1o4caOM9aG540ZymAdhs.jpg",
+        "title": "The Champion",
+        "type": "movie"
+      },
+      {
+        "id": 28059,
+        "posterPath": "/7PdRbG09K9JHYyOwwCSn3OdJb0N.jpg",
+        "title": "SubUrbia",
+        "type": "movie"
+      },
+      {
+        "id": 31459,
+        "posterPath": "/xmnZQwgNoTuzPr65QwLAEpFu9UP.jpg",
+        "title": "It Runs in the Family",
+        "type": "movie"
+      },
+      {
+        "id": 673159,
+        "posterPath": "/y5QXP7qdwtPRiZy6cQTjRoaTXuW.jpg",
+        "title": "Hooking Up",
+        "type": "movie"
+      },
+      {
+        "id": 30963,
+        "posterPath": "/bjXz1WkcaOMVZr70GIVqbQ2clWG.jpg",
+        "title": "Class Act",
+        "type": "movie"
+      },
+      {
+        "id": 1114926,
+        "posterPath": "/iLkefl9aLo29ALVBbViRVyLo3WF.jpg",
+        "title": "The Good Half",
+        "type": "movie"
+      },
+      {
+        "id": 182415,
+        "posterPath": "/eZQFj0tgsErtr6CcIkyLFXGNBGa.jpg",
+        "title": "White as Milk, Red as Blood",
+        "type": "movie"
+      },
+      {
+        "id": 23619,
+        "posterPath": "/vRgjbl788t9w2DnhFCX8NSy73gM.jpg",
+        "title": "We Can Do That",
+        "type": "movie"
+      },
+      {
+        "id": 93855,
+        "posterPath": "/1eT6r7347At5PqtnLt60prlQPS8.jpg",
+        "title": "A Flat for Three",
+        "type": "movie"
+      },
+      {
+        "id": 1421309,
+        "posterPath": "/toPaHeoiPLRG0LJ4DZYXuIwT8W9.jpg",
+        "title": "Siblings",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Pif",
+      "Michele Astori"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -96,11 +190,40 @@
       "name": "Italian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Pif",
+      "Giusy Buscemi",
+      "Carlos Hipólito"
+    ],
+    "awards": "1 nomination total",
+    "director": "Pif",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "imdbId": "tt38681843",
+    "imdbRating": 6.6,
+    "imdbVotes": 321,
+    "language": "Italian",
+    "plot": "Arturo, a successful real estate agent with a non-existent love life, has an absorbing passion for Sicilian dolci. Will his encounter with the enchanting Flora change his outlook on life?",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjQ4YjY5MWUtMTk0Ny00NmNkLWI1NmMtZGE1ZTMzOGMzMmMzXkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+    "released": "02 Apr 2026",
+    "runtimeMinutes": 113,
+    "writers": [
+      "Pif"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "...che Dio perdona a tutti",
   "overview": "Arturo is a lonely, gluttonous, and disillusioned Sicilian real estate agent. His mundane life finally finds its spark through his one true passion: Sicilian pastries. It’s over a tray of cannoli that he meets his soulmate, Flora. She is everything he ever dreamed of—beautiful, witty, and brilliant. To top it off, she’s a pastry chef.  However, a divine obstacle stands between them: God.  While Flora is a devout, fervent Catholic, Arturo abandoned his faith as a child. Desperate not to lose the woman of his dreams, he decides to \"fake it 'til he makes it,\" pretending to be a man of deep conviction. Guiding Arturo on this chaotic journey toward truth, faith, and Flora’s heart is an unlikely mentor and friend: Pope Francis himself.",
-  "popularity": 1.3172,
+  "popularity": 1.6734,
   "posterPath": "/tj7kgHJsIQIu9Ly4tsLLBER76BX.jpg",
-  "rating": 6.2,
+  "primaryTrailer": null,
+  "rating": 6.3,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -125,7 +248,7 @@
   },
   "releaseDates": {},
   "runtime": 113,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -133,6 +256,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 58,
+  "voteCount": 64,
   "watchProviders": {}
 }

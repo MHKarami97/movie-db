@@ -49,7 +49,97 @@
   "externalIds": {
     "imdbId": "tt45615017"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/lhzyvTCS7hqVpyUKz5aAcc6qctc.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Cheng Teng"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 36736,
+        "posterPath": "/vNrQpBgnwytWZwDhBQEMJLy13N1.jpg",
+        "title": "The Drawn Together Movie: The Movie!",
+        "type": "movie"
+      },
+      {
+        "id": 347688,
+        "posterPath": "/nTkQZPXZl9yx3tfPS9TSDZBdhHC.jpg",
+        "title": "Scooby-Doo! and KISS: Rock and Roll Mystery",
+        "type": "movie"
+      },
+      {
+        "id": 1029119,
+        "posterPath": "/hjVIpMS8gOEaLB87kpgEOqdDCrk.jpg",
+        "title": "Minions & More Volume 1",
+        "type": "movie"
+      },
+      {
+        "id": 14590,
+        "posterPath": "/sYiasULoMJj84A5zheNyChGuhHY.jpg",
+        "title": "Shadow of the Thin Man",
+        "type": "movie"
+      },
+      {
+        "id": 457840,
+        "posterPath": "/82Z6LEnkewH40pv6fa2Ci1CkSnd.jpg",
+        "title": "Psych: The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 992,
+        "posterPath": "/1G9r3rqtbFAQuyWKOZm4Y5J5s7Q.jpg",
+        "title": "Sherlock Jr.",
+        "type": "movie"
+      },
+      {
+        "id": 537056,
+        "posterPath": "/eiVQORVyVuNNZHPAELuWtlXoQsD.jpg",
+        "title": "Batman: Hush",
+        "type": "movie"
+      },
+      {
+        "id": 24528,
+        "posterPath": "/qZTCweihd6H8IM2W1Bgk7M3HKrf.jpg",
+        "title": "Killer Bean Forever",
+        "type": "movie"
+      },
+      {
+        "id": 51888,
+        "posterPath": "/5IpvNnjsJVCm6HZiYrk9bJxfGYD.jpg",
+        "title": "Robot Chicken: Star Wars Episode III",
+        "type": "movie"
+      },
+      {
+        "id": 829400,
+        "posterPath": "/9tJRcfdQKmq8krlxeJcQB33lvKA.jpg",
+        "title": "Psych 3: This Is Gus",
+        "type": "movie"
+      },
+      {
+        "id": 874300,
+        "posterPath": "/xD88mrJ8hsqYVqQ6kinNNGQLdg1.jpg",
+        "title": "South Park: Post COVID: The Return of COVID",
+        "type": "movie"
+      },
+      {
+        "id": 15659,
+        "posterPath": "/mk3enoeLNRXRnYGxKcvPXYY1xci.jpg",
+        "title": "Foul Play",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Zhang Chun",
+      "Sam Xu"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -70,13 +160,33 @@
   "languages": [
     {
       "code": "zh",
-      "name": "Mandarin"
+      "name": "Chinese"
     }
   ],
+  "omdb": {
+    "actors": [],
+    "country": "China",
+    "director": "Teng Cheng",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Animation"
+    ],
+    "imdbId": "tt45615017",
+    "imdbRating": 6.9,
+    "imdbVotes": 23,
+    "plot": "In the gear-filled city of Chang'an, humans and demons coexist. Di Shao, a brilliant youth, dreams of becoming \"Chang'an's Number One Detective.\"",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzkxODNkNmQtYTAxMy00YjAxLWIzYWQtZDFiOTRjMDYyMDJmXkEyXkFqcGc@._V1_QL75_UY562_CR11,0,380,562_.jpg",
+    "released": "08 Aug 2026",
+    "runtimeMinutes": 117,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "大唐妖探",
   "overview": "The fantastical and magnificent city of Chang'an, a city woven with gears and mechanisms, is home to both humans and demons living side by side beneath its upturned eaves. Di Shao, a genius young man aspiring to become \"Chang'an's Number One Detective,\" possesses exceptional crime-solving skills and a sharp tongue; while Asa, a rookie wolf demon constable, is formidable in martial arts yet kind-hearted. A bizarre murder case forces these two adversaries to team up, embarking on a hilarious and bickering detective journey. As clues point to the heart of the city, can this unreliable duo protect the joyful daily life of this fantastical city? And what earth-shattering secret lies hidden behind the bustling and prosperous Chang'an?",
-  "popularity": 2.1872,
+  "popularity": 2.1525,
   "posterPath": "/fQRYOFC94VUvmjKkh3OF0bqtD81.jpg",
+  "primaryTrailer": null,
   "rating": 6,
   "regionGaps": {
     "AE": {
@@ -108,7 +218,7 @@
     }
   },
   "runtime": 117,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-08-22",

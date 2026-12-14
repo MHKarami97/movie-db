@@ -14,9 +14,21 @@
       "profilePath": "/lMZR7HRDOCm2phsGR1uLvxX4mas.jpg"
     },
     {
+      "character": "Margaret McLachlan",
+      "id": 2286670,
+      "name": "Kim Denman",
+      "profilePath": "/yCsYMnXXI6BodZPMgzttH04fSa4.jpg"
+    },
+    {
       "character": "Addison Donovan",
       "id": 3193685,
       "name": "Arielle Cartwright",
+      "profilePath": null
+    },
+    {
+      "character": "Jolene Prescott",
+      "id": 1542088,
+      "name": "Vanessa Moltzen",
       "profilePath": null
     },
     {
@@ -38,27 +50,21 @@
       "profilePath": null
     },
     {
-      "character": "Jolene Prescott",
-      "id": 1542088,
-      "name": "Vanessa Moltzen",
-      "profilePath": null
-    },
-    {
       "character": "Ben Donovan",
       "id": 5011331,
       "name": "Patrick Atchison",
       "profilePath": "/mCJm94klfyi5ZV27r2Pm5qOXCXA.jpg"
     },
     {
-      "character": "Margaret McLachlan",
-      "id": 2286670,
-      "name": "Kim Denman",
-      "profilePath": "/yCsYMnXXI6BodZPMgzttH04fSa4.jpg"
-    },
-    {
       "character": "Chloe McLachlan",
       "id": 3833546,
       "name": "Victoria Little",
+      "profilePath": null
+    },
+    {
+      "character": "Emma",
+      "id": 5051062,
+      "name": "Kaz Bowen",
       "profilePath": null
     }
   ],
@@ -84,7 +90,103 @@
   "externalIds": {
     "imdbId": "tt36585628"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/yCg9mQpR3nVmX9ku3ObCAIISb5g.jpg"
+    ],
+    "collection": "Beauty From Collection",
+    "creators": [],
+    "directors": [
+      "Christine Luby"
+    ],
+    "homepage": "https://watch.passionflix.com/",
+    "networks": [],
+    "posters": [
+      "/mJtBKvHQaFzgp0N6JFskSvjbTar.jpg",
+      "/wbQW4G9fc369nT75Mni9gVcEdab.jpg",
+      "/rKdN27g3gZM5V9eENJWuWs2Rq4N.jpg",
+      "/jtQEEzbE9z3OWFlr10ARirTV9GH.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 434203,
+        "posterPath": "/vySlYPqOrI5s8Nu6bzpGKQbotVy.jpg",
+        "title": "Newness",
+        "type": "movie"
+      },
+      {
+        "id": 763148,
+        "posterPath": "/dxWHyMY4HoXH8LiEhYlga2OtK5B.jpg",
+        "title": "Time Is Up",
+        "type": "movie"
+      },
+      {
+        "id": 42634,
+        "posterPath": "/i0r0HPm4PEPNZL93lwE1fCGvL0b.jpg",
+        "title": "Petulia",
+        "type": "movie"
+      },
+      {
+        "id": 1381078,
+        "posterPath": "/dL3Tcv4FU2K85bgnGRBgLjFSrLr.jpg",
+        "title": "Love of Your Life",
+        "type": "movie"
+      },
+      {
+        "id": 72881,
+        "posterPath": "/slwnnOlNcCpgUEQHZXx6FYDYkRJ.jpg",
+        "title": "I Walk the Line",
+        "type": "movie"
+      },
+      {
+        "id": 2057,
+        "posterPath": "/xvTtsdvvVr1NYlVJxWZibzhaEt5.jpg",
+        "title": "Original Sin",
+        "type": "movie"
+      },
+      {
+        "id": 1636891,
+        "posterPath": "/kQbmqipH7YvmILnB0PF8faOEcUp.jpg",
+        "title": "Mexicali",
+        "type": "movie"
+      },
+      {
+        "id": 57575,
+        "posterPath": "/yARMwDXPi5fjcDkWuBApfXQhb2s.jpg",
+        "title": "The Last Time I Saw Paris",
+        "type": "movie"
+      },
+      {
+        "id": 15720,
+        "posterPath": "/mCUzyYDMHNdihZVTVH1g3KvTo8p.jpg",
+        "title": "The Man from Elysian Fields",
+        "type": "movie"
+      },
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 337167,
+        "posterPath": "/jjPJ4s3DWZZvI4vw8Xfi4Vqa1Q8.jpg",
+        "title": "Fifty Shades Freed",
+        "type": "movie"
+      },
+      {
+        "id": 2251,
+        "posterPath": "/k8qn3o8AomSJd91HPpxQrw1KYN3.jpg",
+        "title": "Unfaithful",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Brian Frederich"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -97,18 +199,59 @@
     }
   ],
   "id": 1495694,
-  "keywords": [],
+  "keywords": [
+    "based on novel or book",
+    "heartbreak",
+    "romantic drama",
+    "winemaking"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Jackson Gallagher",
+      "Samantha Allsop",
+      "Arielle Cartwright"
+    ],
+    "country": "Australia",
+    "director": "Christine Luby",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Romance"
+    ],
+    "imdbId": "tt36585628",
+    "imdbRating": 5.8,
+    "imdbVotes": 69,
+    "language": "English",
+    "plot": "After a devastating heartbreak, an aspiring musician escapes to Australia and agrees to a no-strings romance with a billionaire winemaker, but when she falls in love with him, she must choose between walking away or risking her he...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjJmYmU1Y2UtYWI3Ni00OWEzLTgzNjEtNGQ1N2I5ZDM1NDE1XkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "18 Dec 2025",
+    "runtimeMinutes": 116,
+    "writers": [
+      "Georgia Cates",
+      "Brian Frederich"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Beauty from Pain",
   "overview": "After a devastating heartbreak, an aspiring musician escapes to Australia. She agrees to a no-strings romance with a billionaire winemaker, but when she falls in love she must choose to walk away or risk her heart on a man afraid to love.",
-  "popularity": 1.7254,
+  "popularity": 1.6337,
   "posterPath": "/mJtBKvHQaFzgp0N6JFskSvjbTar.jpg",
-  "rating": 7,
+  "primaryTrailer": {
+    "key": "sAtOfvmUAe0",
+    "language": "en",
+    "name": "Trailer",
+    "official": true,
+    "publishedAt": "2025-11-25",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 6.8,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -137,7 +280,7 @@
     }
   },
   "runtime": 116,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -147,12 +290,15 @@
   "videos": [
     {
       "key": "sAtOfvmUAe0",
+      "language": "en",
       "name": "Trailer",
       "official": true,
+      "publishedAt": "2025-11-25",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 20,
+  "voteCount": 22,
   "watchProviders": {
     "GB": {
       "ads": [],
@@ -181,6 +327,11 @@
           "id": 10,
           "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
           "name": "Amazon Video"
+        },
+        {
+          "id": 7,
+          "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name": "Fandango At Home"
         }
       ],
       "flatrate": [
@@ -197,6 +348,11 @@
           "id": 10,
           "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
           "name": "Amazon Video"
+        },
+        {
+          "id": 7,
+          "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name": "Fandango At Home"
         }
       ]
     }

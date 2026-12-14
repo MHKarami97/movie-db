@@ -60,6 +60,30 @@
       "id": 111680,
       "name": "Pamela Shaw",
       "profilePath": null
+    },
+    {
+      "character": "Trainee Librarian",
+      "id": 2824743,
+      "name": "Poppy Allen-Quarmby",
+      "profilePath": "/o56i7bDmQU6RcbKlBqrkL1W8ofC.jpg"
+    },
+    {
+      "character": "Guy Sowerby",
+      "id": 4872108,
+      "name": "Kerry Frater",
+      "profilePath": null
+    },
+    {
+      "character": "Lucy",
+      "id": 2407442,
+      "name": "Charlotte Dauphin",
+      "profilePath": "/8Wm6TJE4SQ0pUIgQMT4fyGC966j.jpg"
+    },
+    {
+      "character": "American Journalist",
+      "id": 3684321,
+      "name": "Guadalupe Barcala",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -146,7 +170,109 @@
     "imdbId": "tt5265480",
     "wikidataId": "Q134571223"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/u05oHCf0dcGVwi9LT7iwvjEfdN8.jpg",
+      "/4DnVaK8TvN3zAwSBi6KAZM519MH.jpg",
+      "/jITF0pT2vvZQkIU8c6J5rCD5nUW.jpg",
+      "/jQzvmptO1mWYWhjASaGX1O5eMI0.jpg",
+      "/hFDGtdNXxxXDSLaAjbDJH2wXD4k.jpg",
+      "/l7h9OwAY3Cwe36YT1ZdRN1tumyy.jpg",
+      "/j44jDCRkMRq3hiP2vE31uCgfVSj.jpg",
+      "/Ai5jD4jUG8G608mio4hOArBGQS6.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Pablo Trapero"
+    ],
+    "networks": [],
+    "posters": [
+      "/jbyHmVWUCPJF0fG0POArH1HecLh.jpg",
+      "/slE4Q17nZe3Bd7PFCrgXXLm6reL.jpg",
+      "/a0nGI5FZCAkaVvxxtz21a1waSlW.jpg",
+      "/jMZ4icOHtj0y0kG1fJQjPq05nvz.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 113294,
+        "posterPath": "/wrsIUs4esWv3oncNpRI4ERon4bF.jpg",
+        "title": "Fast Girls",
+        "type": "movie"
+      },
+      {
+        "id": 19819,
+        "posterPath": "/tO71i4Ob64tchCRBB5MoqonPKAF.jpg",
+        "title": "Blue Chips",
+        "type": "movie"
+      },
+      {
+        "id": 430446,
+        "posterPath": "/oucoXiLsc07YryywgjddmU3YoDV.jpg",
+        "title": "Come Sunday",
+        "type": "movie"
+      },
+      {
+        "id": 24747,
+        "posterPath": "/wzbV4jsCWZqOEAmyjjGemLNZbK7.jpg",
+        "title": "Bobby Jones: Stroke of Genius",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 467433,
+        "posterPath": "/4DwBNsU23aI3A83Mtpj2QDmmXAH.jpg",
+        "title": "A Question of Faith",
+        "type": "movie"
+      },
+      {
+        "id": 160768,
+        "posterPath": "/fjOBKLWWV8vqk68NLksUSa20LEo.jpg",
+        "title": "Jimmy P.",
+        "type": "movie"
+      },
+      {
+        "id": 1233655,
+        "posterPath": "/s1SNVyTWWmvpWK439bOrRF9xywS.jpg",
+        "title": "Omaha",
+        "type": "movie"
+      },
+      {
+        "id": 245700,
+        "posterPath": "/rnVhl1PFSOoW5c6UhZJZt5TV98p.jpg",
+        "title": "Mr. Turner",
+        "type": "movie"
+      },
+      {
+        "id": 69557,
+        "posterPath": "/5llEDfwte6SnAd2grP065N95yeo.jpg",
+        "title": "The Pumpkin Eater",
+        "type": "movie"
+      },
+      {
+        "id": 14914,
+        "posterPath": "/14gyR9JMVfngQlolzD2N365ZeRz.jpg",
+        "title": "Flash of Genius",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Sarah Polley",
+      "Pablo Trapero"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -155,16 +281,42 @@
     }
   ],
   "id": 1291829,
-  "keywords": [],
+  "keywords": [
+    "writer"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Bill Nighy",
+      "Dominic West",
+      "Johnny Flynn"
+    ],
+    "country": "United States, Canada, United Kingdom, Argentina",
+    "director": "Pablo Trapero",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt5265480",
+    "language": "English",
+    "plot": "A writer tries to reconnect with his sons. Based on the novel by David Gilbert.",
+    "released": "07 Sep 2025",
+    "runtimeMinutes": 119,
+    "writers": [
+      "Sarah Polley",
+      "Pablo Trapero"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "& Sons",
   "overview": "A world-renowned but reclusive novelist, believing he is about to die, summons his estranged sons to his home. But instead of seeking forgiveness for their shattered family, he tells them a wild and unbelievable secret that could rewrite their past.",
-  "popularity": 1.2965,
+  "popularity": 1.6287,
   "posterPath": "/slE4Q17nZe3Bd7PFCrgXXLm6reL.jpg",
   "primaryTrailer": {
     "key": "oRXtqE_yrPQ",
@@ -205,7 +357,7 @@
     }
   },
   "runtime": 119,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-08-21",

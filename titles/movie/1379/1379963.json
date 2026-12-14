@@ -60,6 +60,12 @@
       "id": 1121031,
       "name": "Andrés Velencoso",
       "profilePath": "/gzQlzEWYWDNDfAEH2pk8VR30xDe.jpg"
+    },
+    {
+      "character": "Chloe",
+      "id": 6472779,
+      "name": "Sabela Martins",
+      "profilePath": "/k7lNLmNqMKLfA2u67A000aYQciM.jpg"
     }
   ],
   "companies": [
@@ -85,7 +91,108 @@
     "imdbId": "tt34434461",
     "wikidataId": "Q137374882"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/rtv6da2U8poERiAZSAbCOePXzql.jpg",
+      "/w0kz3oP6QJ1aqnX1QMgmv647MzN.jpg",
+      "/mEYW3i5AMSCJuXdFMq0Yu6YBxLm.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Denis Rovira van Boekholt"
+    ],
+    "homepage": "https://www.amazon.com/dp/B0FY3V1MWB",
+    "networks": [],
+    "posters": [
+      "/6Z37lW0JfLdeFcgH9yaTyg6B9A6.jpg",
+      "/iJ5xtuhWQ2L7MZC9d09iimkyWPc.jpg",
+      "/bnTf1AbkRnIvAr9aWIvPUDbjZ0c.jpg",
+      "/rqvtr7bEAQ6KL7c6873cBv8x45Q.jpg",
+      "/y6e70oJov7I61IMchcwlNmCA4Tb.jpg",
+      "/ijwr4FbLIXWD8jVjMkmGFEcaDzw.jpg",
+      "/zH7j2ZJSIWNTfiPaXQdnD1CLlzk.jpg",
+      "/iLbRI4fhxF5Oma4SDy4MmTWdRLb.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 724089,
+        "posterPath": "/x5o8cLZfEXMoZczTYWLrUo1P7UJ.jpg",
+        "title": "Gabriel's Inferno: Part II",
+        "type": "movie"
+      },
+      {
+        "id": 62191,
+        "posterPath": "/6WF4p8Z1QL0UYBB9bBotHysYXTo.jpg",
+        "title": "Sound of the Sea",
+        "type": "movie"
+      },
+      {
+        "id": 1317672,
+        "posterPath": "/jfwHKRHRE2X4NTexdzblaioHH51.jpg",
+        "title": "Love Me Love Me",
+        "type": "movie"
+      },
+      {
+        "id": 1078600,
+        "posterPath": "/gZQU8BtCH2IbMZq6QETiU4HXQSR.jpg",
+        "title": "Marked Men: Rule + Shaw",
+        "type": "movie"
+      },
+      {
+        "id": 1595852,
+        "posterPath": "/hAKOp4AHaDiVdDMlobMNCNgJVD7.jpg",
+        "title": "Boulevard",
+        "type": "movie"
+      },
+      {
+        "id": 364733,
+        "posterPath": "/cXyObe5aB63ueOndEXxXabgAvIi.jpg",
+        "title": "Blind",
+        "type": "movie"
+      },
+      {
+        "id": 1477317,
+        "posterPath": "/nLxu237EJAisFCYKK48hN9Plobx.jpg",
+        "title": "Your Fault: London",
+        "type": "movie"
+      },
+      {
+        "id": 1079091,
+        "posterPath": "/AjV6jFJ2YFIluYo4GQf13AA1tqu.jpg",
+        "title": "It Ends with Us",
+        "type": "movie"
+      },
+      {
+        "id": 744114,
+        "posterPath": "/wdbiMjXd4CxPfCx4r4Jfy8cGec0.jpg",
+        "title": "My Policeman",
+        "type": "movie"
+      },
+      {
+        "id": 51822,
+        "posterPath": "/kbtgdKUEnX76MOJ7w30js5vSNLT.jpg",
+        "title": "Love Hurts",
+        "type": "movie"
+      },
+      {
+        "id": 610781,
+        "posterPath": "/nKOHCFfMsTSpLAIQKMwXotdEggs.jpg",
+        "title": "See You Soon",
+        "type": "movie"
+      },
+      {
+        "id": 434203,
+        "posterPath": "/vySlYPqOrI5s8Nu6bzpGKQbotVy.jpg",
+        "title": "Newness",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jaime Vaca"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -98,7 +205,12 @@
     }
   ],
   "id": 1379963,
-  "keywords": [],
+  "keywords": [
+    "based on novel or book",
+    "love triangle",
+    "romantic drama",
+    "amused"
+  ],
   "languages": [
     {
       "code": "es",
@@ -131,7 +243,7 @@
   "omdbCheckedAt": 1797133486846,
   "originalTitle": "Dímelo bajito",
   "overview": "Kamila has everything under control: studies, social life, her image... Everything except the unexpected return of her neighbors, the Di Bianco brothers, after seven years of absence. Thiago stole her first kiss, and Taylor was her best friend, but now their return will turn Kami's world upside down. Can the three overcome the past that binds them? Or will everything explode into pieces once again?",
-  "popularity": 6.8254,
+  "popularity": 7.2425,
   "posterPath": "/6Z37lW0JfLdeFcgH9yaTyg6B9A6.jpg",
   "primaryTrailer": {
     "key": "maaZ6St22b8",
@@ -171,7 +283,7 @@
     }
   },
   "runtime": 119,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

@@ -60,6 +60,18 @@
       "id": 1191238,
       "name": "Palina Rojinski",
       "profilePath": "/fXEHn1obcGSYSsmdYrWu6kpms0t.jpg"
+    },
+    {
+      "character": "Marita",
+      "id": 4905422,
+      "name": "Fia-Marie Lin",
+      "profilePath": "/pb1xk68jyisCnONQ1MdzVRdvvds.jpg"
+    },
+    {
+      "character": "Mayor",
+      "id": 221804,
+      "name": "Robert Palfrader",
+      "profilePath": "/2SPmrktm7KmvpBLgBIvkVoANd2V.jpg"
     }
   ],
   "companies": [
@@ -99,7 +111,104 @@
     "imdbId": "tt33047853",
     "wikidataId": "Q135404611"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [
+      "/lUp3pJU97V3mRthxAyFsfVsD6I6.jpg",
+      "/mxKKqzXVHJgriZpkDnMEUkLDrg8.jpg",
+      "/uLRTaoR5NYlFue8A0iKCTAjuu9Q.jpg",
+      "/lKrbmCtBDmT0GVkpOSE211TCjDm.jpg",
+      "/AptNa1iu86ei0NjIhgflofkoeo.jpg",
+      "/r6Z51N07SeVkQ8sUIDbqKAvZM9S.jpg",
+      "/3Z4y4TUZCFTnzbQRUoIERm7HBdb.jpg",
+      "/8on0m8qz3GWUNmhTMxOo8wqdi5o.jpg"
+    ],
+    "collection": "Bibi Blocksberg (Nala) Collection",
+    "creators": [],
+    "directors": [
+      "Gregor Schnitzler"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 301825,
+        "posterPath": "/lqjDGwx2khUFfvY1aDXaUGIgq1t.jpg",
+        "title": "Bibi & Tina: Bewildered and Bewitched",
+        "type": "movie"
+      },
+      {
+        "id": 248601,
+        "posterPath": "/gPslMuE7uKH4yRDhhuw1rz6n9Bl.jpg",
+        "title": "Bibi & Tina",
+        "type": "movie"
+      },
+      {
+        "id": 72984,
+        "posterPath": "/t7JGa8XRHtBgDcIOnQp9ZMJu5yr.jpg",
+        "title": "Hansel and Gretel",
+        "type": "movie"
+      },
+      {
+        "id": 793937,
+        "posterPath": "/lJl7go7W9MG4yVOQ3qCLTWo6oe9.jpg",
+        "title": "The School of the Magical Animals",
+        "type": "movie"
+      },
+      {
+        "id": 10166,
+        "posterPath": "/mPYBjVkeHakkPGY7WaKyyNU4RWm.jpg",
+        "title": "The Witches",
+        "type": "movie"
+      },
+      {
+        "id": 406052,
+        "posterPath": "/4FuJBCigOtMDd5NsvcjYkaDKEWa.jpg",
+        "title": "Mostly Ghostly 3: One Night in Doom House",
+        "type": "movie"
+      },
+      {
+        "id": 896536,
+        "posterPath": "/qYyEelO4JfOwE0Ui5KsrCE0O8UA.jpg",
+        "title": "The Legend of Ochi",
+        "type": "movie"
+      },
+      {
+        "id": 19051,
+        "posterPath": "/a9o3WEzGjr36YjqTnzuikxHvyET.jpg",
+        "title": "The New Adventures of Pippi Longstocking",
+        "type": "movie"
+      },
+      {
+        "id": 476389,
+        "posterPath": "/1g9R5lpmJ77kRcx4agxc3oIzN1C.jpg",
+        "title": "Anastasia: Once Upon a Time",
+        "type": "movie"
+      },
+      {
+        "id": 1175842,
+        "posterPath": "/4RK77mDqTa5TOxVaVRNecfjhkAr.jpg",
+        "title": "Momo",
+        "type": "movie"
+      },
+      {
+        "id": 11243,
+        "posterPath": "/hInHHG8oiKLLXPtO87aUZ9txX4q.jpg",
+        "title": "The Care Bears Movie",
+        "type": "movie"
+      },
+      {
+        "id": 830027,
+        "posterPath": "/uXq56XNfgRgBdCW65K6goiMUr3o.jpg",
+        "title": "A Fairy Tale After All",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Bettina Börgerding"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": null,
   "genres": [
     {
@@ -116,7 +225,10 @@
     }
   ],
   "id": 1258479,
-  "keywords": [],
+  "keywords": [
+    "based on children's book",
+    "witchcraft"
+  ],
   "languages": [
     {
       "code": "de",
@@ -125,7 +237,7 @@
   ],
   "originalTitle": "Bibi Blocksberg - Das große Hexentreffen",
   "overview": "Bibi, the young witch from Neustadt, is excited: the big international witches' convention is taking place on the Blocksberg and she and her friends Schubia and Flauipaui are allowed to be there as volunteers. But just as the future of the young witches is at stake, events take a turn for the worst and complete chaos ensues! The old witches of Neustadt suddenly start behaving like unpredictable teenagers and the young witches have their hands full not only trying to bring order to the chaos they have caused...",
-  "popularity": 0.6446,
+  "popularity": 0.4886,
   "posterPath": "/pKRMtoLcpb7am2ctvFfhK1EYhHy.jpg",
   "primaryTrailer": null,
   "rating": 5.4,
@@ -153,7 +265,7 @@
   },
   "releaseDates": {},
   "runtime": 89,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

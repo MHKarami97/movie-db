@@ -61,7 +61,107 @@
   "externalIds": {
     "imdbId": "tt37961714"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/cpNMIRCrDl0sxDL1tHBzfWi0UZC.jpg",
+      "/izXBnjQ7H3cdM9BEuMs3UwETTJV.jpg",
+      "/8YM9IOC8YpUM2GdvzOQH0Q7Bl1X.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Jorge Michel Grau"
+    ],
+    "homepage": "https://www.netflix.com/title/81913551",
+    "networks": [],
+    "posters": [
+      "/glBL6dPAlkgj6qt2HZi3fK2jx2w.jpg",
+      "/chZa8Jd9kSDj11bekGjwwotFPEw.jpg",
+      "/eYOEu3pbmWK7brvIcPtGlvxWhpJ.jpg",
+      "/68sR39KzNFbbbj3mHWCkLH8T09P.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 41240,
+        "posterPath": "/jYFwFOkHwWxaStR21UIgdb96Gzh.jpg",
+        "title": "Bastard Out of Carolina",
+        "type": "movie"
+      },
+      {
+        "id": 821881,
+        "posterPath": "/u9MiJ6zLpDw4s3qZz93WDVwTUIo.jpg",
+        "title": "The Swimmers",
+        "type": "movie"
+      },
+      {
+        "id": 1236470,
+        "posterPath": "/4IPxzGlE17fJAwUTMul4opMeutA.jpg",
+        "title": "The Lost Bus",
+        "type": "movie"
+      },
+      {
+        "id": 14882,
+        "posterPath": "/gHu64aEbNpkKM8Hh2NFDu45y3B6.jpg",
+        "title": "Hounddog",
+        "type": "movie"
+      },
+      {
+        "id": 24186,
+        "posterPath": "/i7w5Q2HP3dI6UbN59l3ZL55weir.jpg",
+        "title": "The Safety of Objects",
+        "type": "movie"
+      },
+      {
+        "id": 8338,
+        "posterPath": "/deBsx5IxyqCC217j3VY24TkkE0Z.jpg",
+        "title": "Blindness",
+        "type": "movie"
+      },
+      {
+        "id": 763073,
+        "posterPath": "/2McwkzqZ5uOZsBOGEjCDRni8Qf7.jpg",
+        "title": "Trees of Peace",
+        "type": "movie"
+      },
+      {
+        "id": 674865,
+        "posterPath": "/nI5XuD0Il8LgsSyPvXESdafAtaD.jpg",
+        "title": "Notes for My Son",
+        "type": "movie"
+      },
+      {
+        "id": 646473,
+        "posterPath": "/rqAhYRbOjgPSVzxKYXV9t6gm5fi.jpg",
+        "title": "Dear Zoe",
+        "type": "movie"
+      },
+      {
+        "id": 1151534,
+        "posterPath": "/lncg31XDBdfYxrOnhrzVAUw8geT.jpg",
+        "title": "Nowhere",
+        "type": "movie"
+      },
+      {
+        "id": 641,
+        "posterPath": "/a1BrBoErndBAYEZZEJaotIJ6CE1.jpg",
+        "title": "Requiem for a Dream",
+        "type": "movie"
+      },
+      {
+        "id": 193756,
+        "posterPath": "/zaBIrloyhGK7iNTZMb3f9SARsl8.jpg",
+        "title": "Lone Survivor",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Venancio Villalobos",
+      "Jorge Michel Grau",
+      "Jose Leonor Alejandro"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -70,7 +170,15 @@
     }
   ],
   "id": 1780005,
-  "keywords": [],
+  "keywords": [
+    "based on true story",
+    "survival",
+    "inspiring",
+    "social issues",
+    "survivor",
+    "emotional",
+    "overcoming the odds"
+  ],
   "languages": [
     {
       "code": "es",
@@ -101,8 +209,17 @@
   "omdbCheckedAt": 1797133486846,
   "originalTitle": "Contra el huracán",
   "overview": "Two estranged brothers struggle to survive Hurricane Otis in Acapulco, where their bond and courage turn adversity into hope.",
-  "popularity": 3.6652,
+  "popularity": 3.8227,
   "posterPath": "/chZa8Jd9kSDj11bekGjwwotFPEw.jpg",
+  "primaryTrailer": {
+    "key": "qC0HZLUXRXw",
+    "language": "en",
+    "name": "Surviving Hurricane Otis – Official Trailer | Netflix",
+    "official": false,
+    "publishedAt": "2026-10-20",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7.3,
   "regionGaps": {
     "AE": {
@@ -135,7 +252,7 @@
     }
   },
   "runtime": 97,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -145,12 +262,15 @@
   "videos": [
     {
       "key": "qC0HZLUXRXw",
+      "language": "en",
       "name": "Surviving Hurricane Otis – Official Trailer | Netflix",
       "official": false,
+      "publishedAt": "2026-10-20",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 84,
+  "voteCount": 156,
   "watchProviders": {
     "AE": {
       "ads": [],

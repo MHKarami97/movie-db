@@ -60,7 +60,100 @@
   "countries": [],
   "digitalDate": "2027-02-02",
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/opdgsuY3L8vp2iW8X9Ja0PXxK7W.jpg",
+      "/uZoAPCC6U5n47ziZYLRBwwp32yA.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Antonio Frangos"
+    ],
+    "homepage": "https://www.tiktok.com/@an7_films?_r=1&_t=ZN-98ttzfRYekI",
+    "networks": [],
+    "posters": [
+      "/ty4xYb5wgR8uSP6wh6Czlwt8UEG.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 13252,
+        "posterPath": "/8KhDbFg9STRlvrOLvaQ7PjOo7XT.jpg",
+        "title": "Cleaner",
+        "type": "movie"
+      },
+      {
+        "id": 13389,
+        "posterPath": "/wKL5pzUfGOqOFjf0VN47nXlZOAL.jpg",
+        "title": "Righteous Kill",
+        "type": "movie"
+      },
+      {
+        "id": 4959,
+        "posterPath": "/fneofXacvudxNUKyM61UtoilHRI.jpg",
+        "title": "The International",
+        "type": "movie"
+      },
+      {
+        "id": 31579,
+        "posterPath": "/nbUjhJGCuSiDiMaNJs2kCtTL7ag.jpg",
+        "title": "God Told Me To",
+        "type": "movie"
+      },
+      {
+        "id": 93828,
+        "posterPath": "/6mCyfp7nk1sTZNtvLSVGrO0sPeH.jpg",
+        "title": "Welcome to the Punch",
+        "type": "movie"
+      },
+      {
+        "id": 419835,
+        "posterPath": "/AewyKG2cvgZQBG4XU6SVomfu1k5.jpg",
+        "title": "Crooked House",
+        "type": "movie"
+      },
+      {
+        "id": 1075519,
+        "posterPath": "/kNQ9Z3TQ5vU5fvwuHqZvLooFcCI.jpg",
+        "title": "The Locksmith",
+        "type": "movie"
+      },
+      {
+        "id": 1059345,
+        "posterPath": "/jSR06FpV1H36OmW0jfEmvG73l2r.jpg",
+        "title": "Cult Killer",
+        "type": "movie"
+      },
+      {
+        "id": 11074,
+        "posterPath": "/1bLazrQWJQhO6u58vJZXJZ3ZFDh.jpg",
+        "title": "Striking Distance",
+        "type": "movie"
+      },
+      {
+        "id": 457962,
+        "posterPath": "/bQHhpTHiys0CZRrdDRKvXBmM5KL.jpg",
+        "title": "Shimmer Lake",
+        "type": "movie"
+      },
+      {
+        "id": 1530875,
+        "posterPath": "/4GJTUSjbCGynQo4PpTTNzzxYfBM.jpg",
+        "title": "All the Devils Are Here",
+        "type": "movie"
+      },
+      {
+        "id": 1020662,
+        "posterPath": "/3u1idRG0En5tilIhsgiHl9D06OL.jpg",
+        "title": "Inside Man",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Antonio Frangos"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -81,12 +174,26 @@
     }
   ],
   "id": 1749966,
-  "keywords": [],
+  "keywords": [
+    "detective",
+    "investigate",
+    "mystery",
+    "crime"
+  ],
   "languages": [],
   "originalTitle": "You Shouldn't Know This",
   "overview": "A detective’s search for a missing man leads him into a conspiracy hidden deep within his own department. As the investigation begins to unravel, the line between justice and obsession starts to disappear.",
-  "popularity": 0.1641,
+  "popularity": 0.1957,
   "posterPath": "/ty4xYb5wgR8uSP6wh6Czlwt8UEG.jpg",
+  "primaryTrailer": {
+    "key": "pmNCLSbeasQ",
+    "language": "en",
+    "name": "You shouldn’t know this | Official Trailer",
+    "official": false,
+    "publishedAt": "2026-10-28",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -116,7 +223,7 @@
     }
   },
   "runtime": 40,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "The deeper you dig, the harder it is to escape.",
   "theatricalDate": null,
@@ -126,8 +233,11 @@
   "videos": [
     {
       "key": "pmNCLSbeasQ",
+      "language": "en",
       "name": "You shouldn’t know this | Official Trailer",
       "official": false,
+      "publishedAt": "2026-10-28",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

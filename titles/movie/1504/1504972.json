@@ -94,7 +94,107 @@
     "imdbId": "tt43645716",
     "wikidataId": "Q141497809"
   },
-  "fetchedAt": 1793504874718,
+  "extra": {
+    "backdrops": [
+      "/oFsQkBqmxKa9fMHWf24jymZnXf8.jpg",
+      "/tVemLRyHj32fdwHMIRUX6nXykkn.jpg",
+      "/5YiLNH6InhK1njcQtyZBp7m7W2I.jpg",
+      "/7dv0t9kQQYzCE9zCfEWv8YcbEJV.jpg",
+      "/c3wRc3plx6pzLKKXwQnfrcZLObT.jpg",
+      "/cAheUyReJ104Lqoth7jmRaOVfid.jpg",
+      "/pDyLRzRFlBh4VfFJZmpylOtk2q4.jpg",
+      "/laGSmOchTRrkTQIheRAPikwPuo6.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Robert Guédiguian"
+    ],
+    "networks": [],
+    "posters": [
+      "/tklYYjdHjNj1XlGkacSS95tTnJ8.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 419459,
+        "posterPath": "/p7RVsyi67S95RyNJjX99E1MaOsA.jpg",
+        "title": "Landline",
+        "type": "movie"
+      },
+      {
+        "id": 27834,
+        "posterPath": "/qembyZYP4BSGoh9djmh8ga2nVfG.jpg",
+        "title": "CQ",
+        "type": "movie"
+      },
+      {
+        "id": 172631,
+        "posterPath": "/RiUNV96HPP14OfB7ILEOe2Vj26.jpg",
+        "title": "Family Weekend",
+        "type": "movie"
+      },
+      {
+        "id": 1421963,
+        "posterPath": "/cG7vVbQjHmSubgLWbKdHlvQhr2V.jpg",
+        "title": "Whatever It Takes",
+        "type": "movie"
+      },
+      {
+        "id": 28059,
+        "posterPath": "/7PdRbG09K9JHYyOwwCSn3OdJb0N.jpg",
+        "title": "SubUrbia",
+        "type": "movie"
+      },
+      {
+        "id": 43609,
+        "posterPath": "/aO4tSR7YdVUhM7QyXMRlNWNYGcg.jpg",
+        "title": "My Own Love Song",
+        "type": "movie"
+      },
+      {
+        "id": 259956,
+        "posterPath": "/h2V85AL6bt5jQi7rLHKy9CSLlFd.jpg",
+        "title": "About Alex",
+        "type": "movie"
+      },
+      {
+        "id": 1242426,
+        "posterPath": "/80XxGJZJNryIfffPF1g2iv6Vcgt.jpg",
+        "title": "See The Sea",
+        "type": "movie"
+      },
+      {
+        "id": 829774,
+        "posterPath": "/zXr6AziPii0NFpbTANNpLrOPxRP.jpg",
+        "title": "Somewhere in Queens",
+        "type": "movie"
+      },
+      {
+        "id": 436459,
+        "posterPath": "/uJMknKxZagbhAYiiMjEaFnsZzRR.jpg",
+        "title": "Almost Friends",
+        "type": "movie"
+      },
+      {
+        "id": 547388,
+        "posterPath": "/a2WTpc0HpC2fSIFJu6fLe7oyx2t.jpg",
+        "title": "New Biz in the Hood",
+        "type": "movie"
+      },
+      {
+        "id": 300686,
+        "posterPath": "/fmjyKrH64UPndnUEkTWOOHcT5xU.jpg",
+        "title": "Chloe and Theo",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Robert Guédiguian",
+      "Serge Valletti",
+      "Laurette Polmanss"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -116,9 +216,10 @@
   ],
   "originalTitle": "Une femme aujourd’hui",
   "overview": "The life of a young woman is turned upside down after a violent assault, making her realize the fragility of her freedom.",
-  "popularity": 0.6447,
+  "popularity": 0.6378,
   "posterPath": "/vBNsvbJsb9fnSre8TakYNJbU1ey.jpg",
-  "rating": 7.1,
+  "primaryTrailer": null,
+  "rating": 7.4,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -143,7 +244,7 @@
   },
   "releaseDates": {},
   "runtime": 123,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -151,6 +252,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 7,
+  "voteCount": 16,
   "watchProviders": {}
 }

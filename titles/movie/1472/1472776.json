@@ -49,7 +49,95 @@
   "externalIds": {
     "imdbId": "tt30834480"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [],
+    "budget": 750000,
+    "creators": [],
+    "directors": [
+      "David Herrera"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 138544,
+        "posterPath": "/sZzJwqbrfKvGXTIhXGDwlJUEtM5.jpg",
+        "title": "American Horror House",
+        "type": "movie"
+      },
+      {
+        "id": 772973,
+        "posterPath": "/p1hH2FXEUHuY5kzm9bEBxEmdD8D.jpg",
+        "title": "The Inhabitant",
+        "type": "movie"
+      },
+      {
+        "id": 16182,
+        "posterPath": "/qVNCJJlU2Z99ulRRJyhMp7T3q4Q.jpg",
+        "title": "The Woman in Black",
+        "type": "movie"
+      },
+      {
+        "id": 519473,
+        "posterPath": "/g805FevFI8BkmvorvyITZ1kGJcr.jpg",
+        "title": "Nancy Drew and the Hidden Staircase",
+        "type": "movie"
+      },
+      {
+        "id": 38783,
+        "posterPath": "/nE4ih0nzpqz0x154Vig0QJUc6Sr.jpg",
+        "title": "Trilogy of Terror",
+        "type": "movie"
+      },
+      {
+        "id": 715123,
+        "posterPath": "/bXLVZGgLgd7OwbfP6fC5GCfrxuD.jpg",
+        "title": "Books of Blood",
+        "type": "movie"
+      },
+      {
+        "id": 1299372,
+        "posterPath": "/wB5fVj1Se9TFt9q1CHAtoPiuMyZ.jpg",
+        "title": "The Wailing",
+        "type": "movie"
+      },
+      {
+        "id": 532408,
+        "posterPath": "/pYwZdnXVnVxAr7dx4MEK7tTK9gI.jpg",
+        "title": "The Boogeyman",
+        "type": "movie"
+      },
+      {
+        "id": 32051,
+        "posterPath": "/4ezD93ytLd8707j3Qvg53Mpz5ff.jpg",
+        "title": "Race with the Devil",
+        "type": "movie"
+      },
+      {
+        "id": 15360,
+        "posterPath": "/dij60cVBL39B5t1SdGQr33APksC.jpg",
+        "title": "The Night Stalker",
+        "type": "movie"
+      },
+      {
+        "id": 711705,
+        "posterPath": "/wX1t2sPKN2JGzp0rcg4sVx8fyid.jpg",
+        "title": "They Reach",
+        "type": "movie"
+      },
+      {
+        "id": 782936,
+        "posterPath": "/3FPnDTlX0LsaU4VD5mc82BMbchA.jpg",
+        "title": "Nocebo",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "David Herrera"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -62,7 +150,10 @@
     }
   ],
   "id": 1472776,
-  "keywords": [],
+  "keywords": [
+    "femme fatale",
+    "gothic horror"
+  ],
   "languages": [
     {
       "code": "es",
@@ -71,7 +162,7 @@
   ],
   "originalTitle": "Afroditas",
   "overview": "A group of sisters is accused of inciting lust during a typhus epidemic. Nurse Aurora investigates, facing prevailing superstition.",
-  "popularity": 0.4187,
+  "popularity": 0.812,
   "posterPath": "/157xKklmMiukhXwl6ITTmZGxJto.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -99,7 +190,7 @@
   },
   "releaseDates": {},
   "runtime": 119,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "Gothic Horror, Superstition, Epidemic, Witch Hunt, Mystery Investigation, Afroditas, Aphrodites",
   "theatricalDate": null,

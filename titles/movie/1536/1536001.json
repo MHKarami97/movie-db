@@ -60,6 +60,48 @@
       "id": 5838154,
       "name": "Nurlan Skokov",
       "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 2130161,
+      "name": "Michał Kaleta",
+      "profilePath": "/maV4BXZGwGjcBRR8gACIRiJAjyF.jpg"
+    },
+    {
+      "character": "",
+      "id": 85905,
+      "name": "Mirosław Zbrojewicz",
+      "profilePath": "/8utIg4qBGc6CLsfHtLpWxcPrp4X.jpg"
+    },
+    {
+      "character": "",
+      "id": 95105,
+      "name": "Borys Szyc",
+      "profilePath": "/6QhzSLWevLMRckCtXDNMcpHfPeH.jpg"
+    },
+    {
+      "character": "",
+      "id": 3250328,
+      "name": "Konrad Kąkol",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 136642,
+      "name": "Sebastian Stankiewicz",
+      "profilePath": "/hLN0Ca09KwQOFLZLPIEzgTIbqqg.jpg"
+    },
+    {
+      "character": "",
+      "id": 549372,
+      "name": "Janusz Chabior",
+      "profilePath": "/2FqjGdNKEiAFpfn8GbZQVV9Vg9R.jpg"
+    },
+    {
+      "character": "",
+      "id": 2207848,
+      "name": "Agata Wątróbska",
+      "profilePath": "/rHAcrwWzDaC3jVuyCBdyuDpileZ.jpg"
     }
   ],
   "companies": [
@@ -114,7 +156,99 @@
   "externalIds": {
     "imdbId": "tt39310795"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/vSDHRY4wLGXSYy34vbLhHuOMG8.jpg",
+      "/jSrwgu8Zg3NGWFHtM0PiSx0F2gJ.jpg",
+      "/weRbBNu79nKMu2Kgp5HfuwHMKN7.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Maciej Kawulski"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1404304,
+        "posterPath": "/gmmCh2BvTKp0YGT2FYG0eOQJELi.jpg",
+        "title": "The Isolate Thief",
+        "type": "movie"
+      },
+      {
+        "id": 372981,
+        "posterPath": "/d0rxzDimOAX5QL9jSBz1CsSZpWL.jpg",
+        "title": "Marco Polo: One Hundred Eyes",
+        "type": "movie"
+      },
+      {
+        "id": 1319951,
+        "posterPath": "/uSi5qNogYZDjvqOk4TeVeUghCWD.jpg",
+        "title": "40 Acres",
+        "type": "movie"
+      },
+      {
+        "id": 26939,
+        "posterPath": "/9VAY6pSG6Tx1NCmFvg8VhGvlV33.jpg",
+        "title": "The Quick and the Dead",
+        "type": "movie"
+      },
+      {
+        "id": 615115,
+        "posterPath": "/nI9tlSTnSn3YWIQl8ir3I0CgNnz.jpg",
+        "title": "The Secrets We Keep",
+        "type": "movie"
+      },
+      {
+        "id": 1292415,
+        "posterPath": "/7NrvUI3vnW8H3rD7ExKcTL7KRcQ.jpg",
+        "title": "Beast",
+        "type": "movie"
+      },
+      {
+        "id": 1387382,
+        "posterPath": "/cbryTyaWdqrKpQCw6K7zm2jrB5v.jpg",
+        "title": "Hunting Season",
+        "type": "movie"
+      },
+      {
+        "id": 256476,
+        "posterPath": "/csYgiUFoZ82OO9CfeqJd8g7e56K.jpg",
+        "title": "Walking with the Enemy",
+        "type": "movie"
+      },
+      {
+        "id": 96399,
+        "posterPath": "/7jgh0ej04j98q2NFpSZLlpDazUo.jpg",
+        "title": "For Greater Glory: The True Story of Cristiada",
+        "type": "movie"
+      },
+      {
+        "id": 174751,
+        "posterPath": "/hmfZZ7QeD2RTqkCQX09OC2ehawz.jpg",
+        "title": "Jane Got a Gun",
+        "type": "movie"
+      },
+      {
+        "id": 760329,
+        "posterPath": "/cwwvrdYeIrARXdiv09GIO6XWK5l.jpg",
+        "title": "The Smashing Machine",
+        "type": "movie"
+      },
+      {
+        "id": 592643,
+        "posterPath": "/Foi2Via2fIACRJMB4934D5MP3j.jpg",
+        "title": "Embattled",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Rafał Lipski",
+      "Maciej Kawulski"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -131,7 +265,14 @@
     }
   ],
   "id": 1536001,
-  "keywords": [],
+  "keywords": [
+    "love",
+    "struggle for survival",
+    "wild man",
+    "outsider",
+    "man against nature",
+    "blood revenge"
+  ],
   "languages": [
     {
       "code": "pl",
@@ -140,8 +281,9 @@
   ],
   "originalTitle": "Dziki",
   "overview": "The story of WILD transports viewers to a world where myth intertwines with history – the mysterious, majestic 17th-century Carpathians. At the center of the story is a half-wild, mute warrior – raised by both animals and mountain people. His fate intertwines with the brutal mission of an imperial inquisitor who, under the pretext of recovering stolen papal insignia, unleashes a bloody revenge. Against the backdrop of monumental mountains, a duel between two worlds unfolds – nature and civilization, freedom and fanaticism, instinct and power.",
-  "popularity": 0.6602,
+  "popularity": 0.4696,
   "posterPath": "/lvj4tpWXgdmtErNca5DgBSvPjax.jpg",
+  "primaryTrailer": null,
   "rating": 5.7,
   "regionGaps": {
     "AE": {
@@ -167,7 +309,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

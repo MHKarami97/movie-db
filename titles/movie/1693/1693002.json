@@ -5,14 +5,104 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-06-04",
   "externalIds": {
     "imdbId": "tt42192165"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/yKeYZOmBMQUMKpMlJJF8q4riYpl.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Lucy Bowden"
+    ],
+    "networks": [],
+    "posters": [
+      "/ibTNWrpUGsSuv7PbVRIgr97jDVs.jpg",
+      "/9f8Qi7xEZCDSytM5theOokwpZI0.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1699155,
+        "posterPath": "/dOWWCLSwXS1MBtGEFeItbloiUEN.jpg",
+        "title": "Maternal Instinct",
+        "type": "movie"
+      },
+      {
+        "id": 473415,
+        "posterPath": "/agHt57rWI2MvteLhuCXAJtWcKYL.jpg",
+        "title": "Voyeur",
+        "type": "movie"
+      },
+      {
+        "id": 1758536,
+        "posterPath": "/8MmN3JmgscGiAP3bUlrc2rLsGDq.jpg",
+        "title": "The Widower: 'Til Death Do Us Part",
+        "type": "movie"
+      },
+      {
+        "id": 455479,
+        "posterPath": "/fSTd5RGN6ybRJWocc8tAIlmvEX7.jpg",
+        "title": "Out of Thin Air",
+        "type": "movie"
+      },
+      {
+        "id": 1662317,
+        "posterPath": "/veskdPx4YUTmkrFrTs6zRJ8VV4E.jpg",
+        "title": "The Crash",
+        "type": "movie"
+      },
+      {
+        "id": 477331,
+        "posterPath": "/8LDeHrG8RBluJ7IkPgBaOMkU3fl.jpg",
+        "title": "Long Shot",
+        "type": "movie"
+      },
+      {
+        "id": 1723460,
+        "posterPath": "/bKrqQGLlIM8qjCjWhHTg6AhrlsY.jpg",
+        "title": "A Toxic Love Story",
+        "type": "movie"
+      },
+      {
+        "id": 1360610,
+        "posterPath": "/zQ32RXVzrNq93TgfKMP4Q3rkzDe.jpg",
+        "title": "The Menendez Brothers",
+        "type": "movie"
+      },
+      {
+        "id": 1591516,
+        "posterPath": "/xCawp08whOaJS434IDlBytX7sSm.jpg",
+        "title": "Evil Influencer: The Jodi Hildebrandt Story",
+        "type": "movie"
+      },
+      {
+        "id": 1550569,
+        "posterPath": "/iBCorGTwpXhIOeWwTA21HC5Rprx.jpg",
+        "title": "Aileen: Queen of the Serial Killers",
+        "type": "movie"
+      },
+      {
+        "id": 810731,
+        "posterPath": "/7LDUzYcqmch380p725onQ5BhV9Y.jpg",
+        "title": "Why Did You Kill Me?",
+        "type": "movie"
+      },
+      {
+        "id": 621753,
+        "posterPath": "/4qzgxaWtAtl19YwHvtQ1E8Kju6P.jpg",
+        "title": "Bikram: Yogi, Guru, Predator",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -25,17 +115,48 @@
     }
   ],
   "id": 1693002,
-  "keywords": [],
+  "keywords": [
+    "london, england",
+    "scotland yard",
+    "wimbledon",
+    "true crime"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [],
+    "country": "United Kingdom",
+    "director": "Lucy Bowden",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Documentary",
+      "Crime"
+    ],
+    "imdbId": "tt42192165",
+    "language": "English",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYTZjMjE0OGItYWI1Yy00NWI2LTg5NDYtZTRmODQ5MTgyMGJjXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "released": "04 Jun 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "The Murder of Rachel Nickell",
   "overview": "A young mother is killed in broad daylight on London's Wimbledon Common — in front of her toddler. This documentary examines the yearslong murder case.",
-  "popularity": 1.289,
+  "popularity": 1.154,
   "posterPath": "/ibTNWrpUGsSuv7PbVRIgr97jDVs.jpg",
+  "primaryTrailer": {
+    "key": "Vj5uaeZTKRM",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-04-28",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.3,
   "regionGaps": {
     "AE": {
@@ -65,7 +186,7 @@
     }
   },
   "runtime": 96,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -75,12 +196,15 @@
   "videos": [
     {
       "key": "Vj5uaeZTKRM",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-04-28",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 38,
+  "voteCount": 40,
   "watchProviders": {
     "AE": {
       "ads": [],

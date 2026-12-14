@@ -60,6 +60,42 @@
       "id": 1371894,
       "name": "Kaitlyn Dias",
       "profilePath": "/oO1srX4pLR87A7YRHayjwKKKqjp.jpg"
+    },
+    {
+      "character": "Principle Kulhawk",
+      "id": 6734,
+      "name": "Ken Davitian",
+      "profilePath": "/odykKQKSJDDJ5O5Drq1RVNaTbqM.jpg"
+    },
+    {
+      "character": "Officer Ronnie",
+      "id": 1372419,
+      "name": "Christopher Bryan Gomez",
+      "profilePath": "/w5jsleMaxpheZSS2fqNSzkJJgci.jpg"
+    },
+    {
+      "character": "Wendi",
+      "id": 3086512,
+      "name": "Amber Kloss",
+      "profilePath": null
+    },
+    {
+      "character": "Mrs. Wilkie",
+      "id": 5441389,
+      "name": "Alicia Campbell",
+      "profilePath": null
+    },
+    {
+      "character": "Mr. Little",
+      "id": 1317863,
+      "name": "Tyrone Tann",
+      "profilePath": null
+    },
+    {
+      "character": "October",
+      "id": 2228561,
+      "name": "Marle Schaefer",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -84,7 +120,100 @@
   "externalIds": {
     "imdbId": "tt32598608"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/3vyGQNjKZVCsh07oyFOMJQISNrU.jpg"
+    ],
+    "budget": 50000,
+    "creators": [],
+    "directors": [
+      "Robbie Dias"
+    ],
+    "networks": [],
+    "posters": [
+      "/9zEKSV7fc1yVOwgN9UlDk0RlYwo.jpg",
+      "/gsgJI9j0Gv4KiNmYGMjBaFKDge3.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 57789,
+        "posterPath": "/pJZF7RqItBs05TcnRh7ux3sTeAb.jpg",
+        "title": "Double, Double, Toil and Trouble",
+        "type": "movie"
+      },
+      {
+        "id": 58664,
+        "posterPath": "/8wLYv3u9Gg1iF2CAX79nkMBFM71.jpg",
+        "title": "Mostly Ghostly",
+        "type": "movie"
+      },
+      {
+        "id": 1022964,
+        "posterPath": "/of6Ds591FJTKoBHYjDFzH6jlTyK.jpg",
+        "title": "Candy Cane Lane",
+        "type": "movie"
+      },
+      {
+        "id": 78080,
+        "posterPath": "/wuBKbz0bZUdTAhU26A62AIlvE5A.jpg",
+        "title": "Beethoven's Christmas Adventure",
+        "type": "movie"
+      },
+      {
+        "id": 423108,
+        "posterPath": "/xbSuFiJbbBWCkyCCKIMfuDCA4yV.jpg",
+        "title": "The Conjuring: The Devil Made Me Do It",
+        "type": "movie"
+      },
+      {
+        "id": 1033052,
+        "posterPath": "/56yQqjnGo9Ky65bSSGxz5vDaNUo.jpg",
+        "title": "The Mean One",
+        "type": "movie"
+      },
+      {
+        "id": 463821,
+        "posterPath": "/qM66Hv4ByAxnilr0jaqCA9uOD4Y.jpg",
+        "title": "The House with a Clock in Its Walls",
+        "type": "movie"
+      },
+      {
+        "id": 17681,
+        "posterPath": "/ljEEGImypBFGoXU7eZSTo4vE9nC.jpg",
+        "title": "Scooby-Doo! and the Witch's Ghost",
+        "type": "movie"
+      },
+      {
+        "id": 16342,
+        "posterPath": "/vTyc2ahe0qq7BVBlPD3L4zAl7WU.jpg",
+        "title": "The Children",
+        "type": "movie"
+      },
+      {
+        "id": 519473,
+        "posterPath": "/g805FevFI8BkmvorvyITZ1kGJcr.jpg",
+        "title": "Nancy Drew and the Hidden Staircase",
+        "type": "movie"
+      },
+      {
+        "id": 8922,
+        "posterPath": "/g410Y1U1ELbmJG14Zru3UAimm1G.jpg",
+        "title": "Jeepers Creepers",
+        "type": "movie"
+      },
+      {
+        "id": 362105,
+        "posterPath": "/z3qgKFySWDs7vCjMn5gSxGV2fpI.jpg",
+        "title": "R.L. Stine's Monsterville: The Cabinet of Souls",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Marc Gottlieb"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -105,12 +234,41 @@
     }
   ],
   "id": 1540678,
-  "keywords": [],
+  "keywords": [
+    "christmas horror",
+    "christmas",
+    "indie horror",
+    "mystery",
+    "daniel roebuck",
+    "lisa wilcox"
+  ],
   "languages": [],
+  "omdb": {
+    "actors": [
+      "Daniel Roebuck",
+      "Lisa Wilcox",
+      "Sadie Katz"
+    ],
+    "country": "United States",
+    "director": "Robbie Dias",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Horror"
+    ],
+    "imdbId": "tt32598608",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTk2MDRkNmMtZDIyOC00ZTJlLTllZDUtN2NjY2YyODhkMzlmXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "04 Sep 2025",
+    "writers": [
+      "Marc Gottlieb"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "How to Kill Your Family On Christmas",
   "overview": "A pair off their rocker grandparents kidnap a 8th grader to present as a Christmas gift for their daughter and her husband. The preteen picks off the whacked out family one by one after being manipulated by the teen daughter of the couple.",
-  "popularity": 1.4254,
+  "popularity": 1.1339,
   "posterPath": "/9zEKSV7fc1yVOwgN9UlDk0RlYwo.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -140,8 +298,8 @@
     }
   },
   "runtime": 82,
-  "schemaVersion": 2,
-  "status": "Post Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "How to Kill Your Family On Christmas",

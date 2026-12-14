@@ -41,7 +41,7 @@
       "character": "Ignacio",
       "id": 1255920,
       "name": "Nicolás Montero",
-      "profilePath": "/owlBtK9By29SgtqWXUMBAK7QVaM.jpg"
+      "profilePath": "/pXTkc9nWNldaqqWe0DWb2lE0Tv5.jpg"
     },
     {
       "character": "Capitán de Navío Lopez",
@@ -72,7 +72,96 @@
   "externalIds": {
     "imdbId": "tt44112113"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Riccardo Gabrielli R."
+    ],
+    "networks": [],
+    "posters": [
+      "/nG76abk6aYIHz8eJIcbHIpX0kyb.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 77221,
+        "posterPath": "/9ikn974ObBFOnIre7JE4tDwQnGd.jpg",
+        "title": "Black Gold",
+        "type": "movie"
+      },
+      {
+        "id": 23305,
+        "posterPath": "/wXYKA6s6iFSYerh0nwb2zySFKvB.jpg",
+        "title": "The Warrior",
+        "type": "movie"
+      },
+      {
+        "id": 472500,
+        "posterPath": "/46rCwwajqDkruT2cJyW1DWhyJrv.jpg",
+        "title": "End of Sentence",
+        "type": "movie"
+      },
+      {
+        "id": 15397,
+        "posterPath": "/cPoiPR15ylyBCNIr9zmUAzEb1Jm.jpg",
+        "title": "I Am David",
+        "type": "movie"
+      },
+      {
+        "id": 62676,
+        "posterPath": "/1ytI3G3dT6j888ySOwYhpJHz8ED.jpg",
+        "title": "Limbo",
+        "type": "movie"
+      },
+      {
+        "id": 1116488,
+        "posterPath": "/f2YbkFMN27uqAWqmWZmfj3CE1tF.jpg",
+        "title": "The Shepherd",
+        "type": "movie"
+      },
+      {
+        "id": 1000475,
+        "posterPath": "/bAKCbByXeZ9UyFKIR04ry4fCQX3.jpg",
+        "title": "River Wild",
+        "type": "movie"
+      },
+      {
+        "id": 14842,
+        "posterPath": "/zcL30rZ71NfoCQtTwPlJiLI40qr.jpg",
+        "title": "44 Minutes: The North Hollywood Shoot-Out",
+        "type": "movie"
+      },
+      {
+        "id": 547090,
+        "posterPath": "/f33covTdn10G4IE7fJ0RbDU9l7K.jpg",
+        "title": "Cave Rescue",
+        "type": "movie"
+      },
+      {
+        "id": 346687,
+        "posterPath": "/krupbFlSTnnKIjpRryrg2CTdeIL.jpg",
+        "title": "The Water Man",
+        "type": "movie"
+      },
+      {
+        "id": 1636891,
+        "posterPath": "/kQbmqipH7YvmILnB0PF8faOEcUp.jpg",
+        "title": "Mexicali",
+        "type": "movie"
+      },
+      {
+        "id": 230652,
+        "posterPath": "/gJfzdiL6XkFRB5Oh57D7VijT4OK.jpg",
+        "title": "Pirates of the Caribbean: Tales of the Code: Wedlocked",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Riccardo Gabrielli R."
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -86,12 +175,45 @@
   ],
   "id": 1791526,
   "keywords": [],
-  "languages": [],
+  "languages": [
+    {
+      "code": "es",
+      "name": "Spanish"
+    }
+  ],
+  "omdb": {
+    "actors": [
+      "Juan Pablo Raba",
+      "Carolina Guerra",
+      "Marlon Moreno"
+    ],
+    "country": "Colombia",
+    "director": "Riccardo Gabrielli R.",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Adventure",
+      "Drama"
+    ],
+    "imdbId": "tt44112113",
+    "imdbRating": 6.1,
+    "imdbVotes": 55,
+    "language": "Spanish",
+    "plot": "Pacífico follows a group of divers who travel to Malpelo Island to embark on the adventure of a lifetime. During their final dive, they disappear into the Pacific Ocean when a powerful current pulls them apart and carries them in ...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYWQxMjgyMTItMWU5Mi00ZTkwLTlkNDAtMTBmMWEwMGJjZjVmXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "released": "08 Oct 2026",
+    "runtimeMinutes": 93,
+    "writers": [
+      "Riccardo Gabrielli R."
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Pacifico",
   "overview": "",
-  "popularity": 1.6678,
-  "posterPath": "/2cyYr8nWZ4CaWhpDttOm82ghr9M.jpg",
-  "rating": 0,
+  "popularity": 1.3162,
+  "posterPath": "/nG76abk6aYIHz8eJIcbHIpX0kyb.jpg",
+  "primaryTrailer": null,
+  "rating": 6.4,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -116,7 +238,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -124,109 +246,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 0,
-  "watchProviders": {
-    "GB": {
-      "ads": [
-        {
-          "id": 538,
-          "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-          "name": "Plex"
-        }
-      ],
-      "buy": [
-        {
-          "id": 2,
-          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
-          "name": "Apple TV Store"
-        },
-        {
-          "id": 10,
-          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
-          "name": "Amazon Video"
-        }
-      ],
-      "flatrate": [],
-      "free": [],
-      "link": "https://www.themoviedb.org/movie/1791526-pacifico/watch?locale=GB",
-      "rent": [
-        {
-          "id": 2,
-          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
-          "name": "Apple TV Store"
-        },
-        {
-          "id": 10,
-          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
-          "name": "Amazon Video"
-        }
-      ]
-    },
-    "US": {
-      "ads": [
-        {
-          "id": 538,
-          "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-          "name": "Plex"
-        },
-        {
-          "id": 2077,
-          "logoPath": "/1gC0K43JMyMtVpqczxvwBp0pkxn.png",
-          "name": "Plex Channel"
-        },
-        {
-          "id": 1957,
-          "logoPath": "/rqCIpmrCBpnL6oliak6E1mrq5DD.png",
-          "name": "Cineverse"
-        }
-      ],
-      "buy": [
-        {
-          "id": 10,
-          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
-          "name": "Amazon Video"
-        },
-        {
-          "id": 2,
-          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
-          "name": "Apple TV Store"
-        },
-        {
-          "id": 3,
-          "logoPath": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
-          "name": "Google Play Movies"
-        },
-        {
-          "id": 192,
-          "logoPath": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
-          "name": "YouTube"
-        }
-      ],
-      "flatrate": [],
-      "free": [],
-      "link": "https://www.themoviedb.org/movie/1791526-pacifico/watch?locale=US",
-      "rent": [
-        {
-          "id": 10,
-          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
-          "name": "Amazon Video"
-        },
-        {
-          "id": 2,
-          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
-          "name": "Apple TV Store"
-        },
-        {
-          "id": 3,
-          "logoPath": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
-          "name": "Google Play Movies"
-        },
-        {
-          "id": 192,
-          "logoPath": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
-          "name": "YouTube"
-        }
-      ]
-    }
-  }
+  "voteCount": 19,
+  "watchProviders": {}
 }

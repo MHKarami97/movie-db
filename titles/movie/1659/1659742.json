@@ -60,18 +60,119 @@
       "id": 6126046,
       "name": "Cole Buhler",
       "profilePath": null
+    },
+    {
+      "character": "Nurse #2",
+      "id": 6160790,
+      "name": "Emma Garlitz",
+      "profilePath": null
+    },
+    {
+      "character": "Dr. Jacobo",
+      "id": 6158729,
+      "name": "Isaiah Raisor",
+      "profilePath": null
     }
   ],
   "companies": [],
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2027-01-01",
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "budget": 8000,
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Hayden Buhler"
+    ],
+    "networks": [],
+    "posters": [
+      "/a0M3MgOgcrs9jMb7VoA6syGahwk.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 17898,
+        "posterPath": "/52CvWYuJyWcMTPvsfcmsxaVHi7f.jpg",
+        "title": "Silver Bullet",
+        "type": "movie"
+      },
+      {
+        "id": 1134048,
+        "posterPath": "/qZseaOw1BgLkJsfiEmNpS1KhH8d.jpg",
+        "title": "Marshmallow",
+        "type": "movie"
+      },
+      {
+        "id": 1043197,
+        "posterPath": "/qa5aZpO8tQqhlDaE0flalS1TuIS.jpg",
+        "title": "Dust Bunny",
+        "type": "movie"
+      },
+      {
+        "id": 814889,
+        "posterPath": "/3EpZ2ksjijmdr8BhISP03PYzNFW.jpg",
+        "title": "Never Let Go",
+        "type": "movie"
+      },
+      {
+        "id": 19185,
+        "posterPath": "/7WkSCClUvcAq8JNEp4pM4A9hiDU.jpg",
+        "title": "Night of the Living Dead",
+        "type": "movie"
+      },
+      {
+        "id": 532408,
+        "posterPath": "/pYwZdnXVnVxAr7dx4MEK7tTK9gI.jpg",
+        "title": "The Boogeyman",
+        "type": "movie"
+      },
+      {
+        "id": 14397,
+        "posterPath": "/mxs3ox33B3IWs6jMAS3EZ0TckXm.jpg",
+        "title": "Whisper",
+        "type": "movie"
+      },
+      {
+        "id": 713364,
+        "posterPath": "/6ep6gw90TJ8bYvJC6hEDo8SxjoJ.jpg",
+        "title": "Clown in a Cornfield",
+        "type": "movie"
+      },
+      {
+        "id": 675531,
+        "posterPath": "/sFBDjWdw8gHSI2dMivP7H52iwvp.jpg",
+        "title": "Dark Harvest",
+        "type": "movie"
+      },
+      {
+        "id": 1141182,
+        "posterPath": "/dQdIj2OYELhLzECWONY932wGRxA.jpg",
+        "title": "Die Alone",
+        "type": "movie"
+      },
+      {
+        "id": 287084,
+        "posterPath": "/dHXH9Gzk14am6KFFG7B3W60P5R4.jpg",
+        "title": "The Town That Dreaded Sundown",
+        "type": "movie"
+      },
+      {
+        "id": 53459,
+        "posterPath": "/pVIEx8sru5F6NErffwVxs815VYY.jpg",
+        "title": "F",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -80,7 +181,9 @@
     }
   ],
   "id": 1659742,
-  "keywords": [],
+  "keywords": [
+    "indie horror"
+  ],
   "languages": [
     {
       "code": "en",
@@ -89,8 +192,9 @@
   ],
   "originalTitle": "All Legs",
   "overview": "On their annual summer camp, a group of Boy Scouts are attacked in the woods by a creature with legs for arms.",
-  "popularity": 0.279,
+  "popularity": 0.4727,
   "posterPath": "/a0M3MgOgcrs9jMb7VoA6syGahwk.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -120,7 +224,7 @@
     }
   },
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "He doesn't need hands to fuck you up",
   "theatricalDate": null,

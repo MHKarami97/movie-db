@@ -60,6 +60,24 @@
       "id": 4331868,
       "name": "Daria Petrichenko",
       "profilePath": "/encOadgSIIjvkuO1atlzMEefRIC.jpg"
+    },
+    {
+      "character": "",
+      "id": 2778331,
+      "name": "Elena Volik",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 5687060,
+      "name": "Telman Suleymanov",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 4575118,
+      "name": "Yuliya Dashchinskaya",
+      "profilePath": null
     }
   ],
   "companies": [],
@@ -73,7 +91,97 @@
   "externalIds": {
     "imdbId": "tt37188731"
   },
-  "fetchedAt": 1794946854500,
+  "extra": {
+    "backdrops": [
+      "/7uKqQbAuL3av9nq4MWrIsNFqSGJ.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Ivan Kulnev"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 916605,
+        "posterPath": "/bSqpOGzaKBdGkBLmcm1JJIVryYy.jpg",
+        "title": "The Infernal Machine",
+        "type": "movie"
+      },
+      {
+        "id": 24461,
+        "posterPath": "/kpVKZeMaTf6twAQycbccbeFjBDE.jpg",
+        "title": "Asylum",
+        "type": "movie"
+      },
+      {
+        "id": 257117,
+        "posterPath": "/sbLeLo1cfJW2ySXslEA6G7y0vb0.jpg",
+        "title": "Blood Punch",
+        "type": "movie"
+      },
+      {
+        "id": 1160003,
+        "posterPath": "/tfNFmBGBVF1biwOTBgFONAeCaDZ.jpg",
+        "title": "Night of the Hunted",
+        "type": "movie"
+      },
+      {
+        "id": 814800,
+        "posterPath": "/oHhD5jD4S5ElPNNFCDKXJAzMZ5h.jpg",
+        "title": "Goodnight Mommy",
+        "type": "movie"
+      },
+      {
+        "id": 20847,
+        "posterPath": "/jY89jWUNT53D854qY4J7T6RsywL.jpg",
+        "title": "The Needle",
+        "type": "movie"
+      },
+      {
+        "id": 132137,
+        "posterPath": "/9VHFRTE8TWSL2ivZaVcUEu6ACc1.jpg",
+        "title": "Werewolf: The Beast Among Us",
+        "type": "movie"
+      },
+      {
+        "id": 442947,
+        "posterPath": "/rGQ5owiGxmY7J2drGNdDKxUFlmy.jpg",
+        "title": "A Gentle Creature",
+        "type": "movie"
+      },
+      {
+        "id": 543917,
+        "posterPath": "/u9UfbDVilnhT3fa82aTFs3O0TsA.jpg",
+        "title": "Bloodline",
+        "type": "movie"
+      },
+      {
+        "id": 443072,
+        "posterPath": "/pOv76Cr5wHLUYyjHvk0C33GaWC8.jpg",
+        "title": "Fanny Lye Deliver'd",
+        "type": "movie"
+      },
+      {
+        "id": 1142414,
+        "posterPath": "/46Um9OTHNA390mMxwpSSc2m35Zp.jpg",
+        "title": "Cheat",
+        "type": "movie"
+      },
+      {
+        "id": 187,
+        "posterPath": "/cByFo9vMktkRsZ6ji6FvOZggBWv.jpg",
+        "title": "Sin City",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Georgy Zhitkov",
+      "Yuliya Lemark"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -93,10 +201,38 @@
       "name": "Russian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Yuliya Dalinskaya",
+      "Nikandr Kiryanov",
+      "Roman Kurtsyn"
+    ],
+    "country": "Russia",
+    "director": "Ivan Kulnev",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Mystery",
+      "Thriller"
+    ],
+    "imdbId": "tt37188731",
+    "imdbRating": 3.9,
+    "imdbVotes": 11,
+    "language": "Russian",
+    "plot": "Nine passengers on the Perm-Antalya flight find themselves locked in the airport's border control zone. It appears that they were gathered there for a reason.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjgxNWVlYjctZWZhZC00NjkyLWE4ZTAtZGUzMDA2NWNlZjY3XkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+    "released": "14 May 2026",
+    "runtimeMinutes": 90,
+    "writers": [
+      "Georgiy Zhitkov"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Аэропорт",
   "overview": "Nine passengers on the Perm-Antalya flight find themselves locked in the airport's border control zone. It appears that they were gathered there for a reason.",
-  "popularity": 1.3944,
+  "popularity": 1.3166,
   "posterPath": "/xSseKdq2mIzvcFnP6YQaoP4iutj.jpg",
+  "primaryTrailer": null,
   "rating": 4.7,
   "regionGaps": {
     "AE": {
@@ -122,7 +258,7 @@
   },
   "releaseDates": {},
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

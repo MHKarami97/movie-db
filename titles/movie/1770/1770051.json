@@ -18,7 +18,98 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "budget": 500,
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Anthonee Smith"
+    ],
+    "networks": [],
+    "posters": [
+      "/q7tb4tli0pZpzzYPADNIwDHzODn.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 21925,
+        "posterPath": "/ljUamOgAyFoUcOAmVQdoYYwmqGh.jpg",
+        "title": "Naqoyqatsi",
+        "type": "movie"
+      },
+      {
+        "id": 11314,
+        "posterPath": "/6zCNciRcob8lwuydVXgq0esla8L.jpg",
+        "title": "Koyaanisqatsi",
+        "type": "movie"
+      },
+      {
+        "id": 1447853,
+        "posterPath": "/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
+        "title": "Oasis: Don't Look Back in Anger",
+        "type": "movie"
+      },
+      {
+        "id": 101267,
+        "posterPath": "/yPW5Lmptt7z8rCYtVYjkpyjI3SY.jpg",
+        "title": "Katy Perry: Part of Me",
+        "type": "movie"
+      },
+      {
+        "id": 24348,
+        "posterPath": "/xh8Pvtq4dYry9B4uRT3VbmSI4Wi.jpg",
+        "title": "Powaqqatsi",
+        "type": "movie"
+      },
+      {
+        "id": 193524,
+        "posterPath": "/g6RMrCPKwBJpPnqqzfKjGnVxzQM.jpg",
+        "title": "The Stone Roses: Made of Stone",
+        "type": "movie"
+      },
+      {
+        "id": 79201,
+        "posterPath": "/vIIrzyd2RI5uXwVtvJm28gU34kK.jpg",
+        "title": "God Bless Ozzy Osbourne",
+        "type": "movie"
+      },
+      {
+        "id": 32742,
+        "posterPath": "/u1x1J8O9mm7uMvFvbPQhaZerbSU.jpg",
+        "title": "Nirvana: Live! Tonight! Sold Out!!",
+        "type": "movie"
+      },
+      {
+        "id": 16301,
+        "posterPath": "/pqoZkkOVWE5f0H8jnrFRc7KAHs7.jpg",
+        "title": "End of the Century: The Story of the Ramones",
+        "type": "movie"
+      },
+      {
+        "id": 229296,
+        "posterPath": "/WxwzHNSumoYLP15QppvomGJJYr.jpg",
+        "title": "Justin Bieber's Believe",
+        "type": "movie"
+      },
+      {
+        "id": 512191,
+        "posterPath": "/kTMIYVGKeXsIcVumZvyapkhvQiY.jpg",
+        "title": "Howard",
+        "type": "movie"
+      },
+      {
+        "id": 1400381,
+        "posterPath": "/rrKe8bC6UKFKvfZHvbwA9Bq5hkR.jpg",
+        "title": "It's Never Over, Jeff Buckley",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Anthonee Smith"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -31,12 +122,26 @@
     }
   ],
   "id": 1770051,
-  "keywords": [],
+  "keywords": [
+    "narration",
+    "nature documentary",
+    "vaporwave",
+    "experimental"
+  ],
   "languages": [],
   "originalTitle": "Animals",
   "overview": "Still trapped in a doomsday bunker the scientist continues his mission to narrate over footage of the natural world, hoping if animals ever return to this planet they will be cherished.",
-  "popularity": 0.4237,
+  "popularity": 0.5441,
   "posterPath": "/q7tb4tli0pZpzzYPADNIwDHzODn.jpg",
+  "primaryTrailer": {
+    "key": "VUkx17F9WnM",
+    "language": "en",
+    "name": "Animals/Plants: OfficialTrailer",
+    "official": false,
+    "publishedAt": "2026-09-13",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -66,7 +171,7 @@
     }
   },
   "runtime": 59,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Planned",
   "tagline": "Its the Cats Pajamas",
   "theatricalDate": "2027-01-15",
@@ -76,8 +181,11 @@
   "videos": [
     {
       "key": "VUkx17F9WnM",
+      "language": "en",
       "name": "Animals/Plants: OfficialTrailer",
       "official": false,
+      "publishedAt": "2026-09-13",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

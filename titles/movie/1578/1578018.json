@@ -60,6 +60,18 @@
       "id": 988619,
       "name": "Frank Rodriguez",
       "profilePath": "/bsZBrGaklG5HQTyWxgh492JHjLD.jpg"
+    },
+    {
+      "character": "Escultor",
+      "id": 3263876,
+      "name": "Paco Saldaña",
+      "profilePath": null
+    },
+    {
+      "character": "Antonio",
+      "id": 1255536,
+      "name": "Salvador Zerboni",
+      "profilePath": "/o3B4jUuSHRAtjwjOGTgtAFK4f8f.jpg"
     }
   ],
   "companies": [
@@ -77,9 +89,101 @@
   ],
   "digitalDate": null,
   "externalIds": {
-    "imdbId": "tt34937388"
+    "imdbId": "tt34937388",
+    "wikidataId": "Q142153624"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/xh2IXxK62vZeLAn0VQmJLRH3ObU.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Miguel Ángel Pérez"
+    ],
+    "networks": [],
+    "posters": [
+      "/bfburbW7SnLBscRe2hWneN6z9vB.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 520318,
+        "posterPath": "/lfA46pZbk4kxIaQvHyBPq0KH84Q.jpg",
+        "title": "Fatima",
+        "type": "movie"
+      },
+      {
+        "id": 430446,
+        "posterPath": "/oucoXiLsc07YryywgjddmU3YoDV.jpg",
+        "title": "Come Sunday",
+        "type": "movie"
+      },
+      {
+        "id": 24590,
+        "posterPath": "/1JYNHj83ELXg38427fnAc02auBV.jpg",
+        "title": "Conversations with God",
+        "type": "movie"
+      },
+      {
+        "id": 72116,
+        "posterPath": "/4Iv7BLGEAVaU4KvAMD1hc1G6D6M.jpg",
+        "title": "No One Would Tell",
+        "type": "movie"
+      },
+      {
+        "id": 615466,
+        "posterPath": "/4QIpIHoYdlt9ekD6mSIxe0FylpR.jpg",
+        "title": "All Together Now",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 550958,
+        "posterPath": "/qcRIVBS5pGDV2ZeKJZtVDQsgCxm.jpg",
+        "title": "Holy Lands",
+        "type": "movie"
+      },
+      {
+        "id": 541339,
+        "posterPath": "/eCy2Kz2EKEP4axNzcBpgXKtEXCU.jpg",
+        "title": "The Good Girls",
+        "type": "movie"
+      },
+      {
+        "id": 29989,
+        "posterPath": "/lRKQ0CXJF1cIO1kc2XqdWptbaAX.jpg",
+        "title": "Skin",
+        "type": "movie"
+      },
+      {
+        "id": 28932,
+        "posterPath": "/yiqQHB0vZg9O6z7VvAefV3fSPqX.jpg",
+        "title": "F.I.S.T.",
+        "type": "movie"
+      },
+      {
+        "id": 492613,
+        "posterPath": "/9kX7Yew8IHsTtBsOcktA9BEjoNo.jpg",
+        "title": "The Parts You Lose",
+        "type": "movie"
+      },
+      {
+        "id": 113294,
+        "posterPath": "/wrsIUs4esWv3oncNpRI4ERon4bF.jpg",
+        "title": "Fast Girls",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Francisco Pérez"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -95,11 +199,35 @@
       "name": "Spanish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Salvador Zerboni",
+      "Miguel Angel Pérez",
+      "Frank Rodríguez"
+    ],
+    "country": "Mexico",
+    "director": "Miguel Angel Pérez",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt34937388",
+    "imdbVotes": 84,
+    "language": "Spanish",
+    "plot": "The true story of the sacred heart, told by Father Arturo Cornejo.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzAyMjkzOTAtNWExOC00NDlhLTlkZmItOWJmZGE0ZTZjZWYxXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "22 Jan 2026",
+    "runtimeMinutes": 86,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Bendito corazón",
   "overview": "The true story of the sacred heart, told by Father Arturo Cornejo.",
-  "popularity": 0.7202,
+  "popularity": 1.7703,
   "posterPath": "/iAUKEORVdNcSaXGIdJ7QKJrBxVr.jpg",
-  "rating": 7.8,
+  "primaryTrailer": null,
+  "rating": 7.9,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -124,7 +252,7 @@
   },
   "releaseDates": {},
   "runtime": 86,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -132,7 +260,7 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 36,
+  "voteCount": 37,
   "watchProviders": {
     "US": {
       "ads": [],

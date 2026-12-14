@@ -80,7 +80,102 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/3NwDQuzOOkPgq50V9533Q4gMxHK.jpg",
+      "/fqvTfKVEWFODpv6VKJdV43yeivK.jpg",
+      "/qXvUuto0EbPQWkn5IGoa7qheFeZ.jpg",
+      "/hjzghEYM7FANZdz4NqTLbOD40IG.jpg",
+      "/jnZPhSQ0R0Dgr0PcjYhBMaGcqkN.jpg",
+      "/zSJXF3NEQIUBaG7JkBTCCt8NthS.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Nathalie Teirlinck"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1220515,
+        "posterPath": "/uDMrdPAQHjvbSxFiYrWWVE3dYrD.jpg",
+        "title": "Treasure",
+        "type": "movie"
+      },
+      {
+        "id": 259956,
+        "posterPath": "/h2V85AL6bt5jQi7rLHKy9CSLlFd.jpg",
+        "title": "About Alex",
+        "type": "movie"
+      },
+      {
+        "id": 833257,
+        "posterPath": "/ziDXGs2Up7o51Lp55zAeyrQo6JH.jpg",
+        "title": "Juniper",
+        "type": "movie"
+      },
+      {
+        "id": 542714,
+        "posterPath": "/b7tHjke4TIaFWuzg26FwsACHUUC.jpg",
+        "title": "Sometimes Always Never",
+        "type": "movie"
+      },
+      {
+        "id": 97683,
+        "posterPath": "/jG4zHt58EdEfU3roStWjzO9lK7Z.jpg",
+        "title": "Fat Kid Rules The World",
+        "type": "movie"
+      },
+      {
+        "id": 1077661,
+        "posterPath": "/i4vkr30zcBnVH2XCXUxyuFTX5JR.jpg",
+        "title": "The Adults",
+        "type": "movie"
+      },
+      {
+        "id": 419459,
+        "posterPath": "/p7RVsyi67S95RyNJjX99E1MaOsA.jpg",
+        "title": "Landline",
+        "type": "movie"
+      },
+      {
+        "id": 436459,
+        "posterPath": "/uJMknKxZagbhAYiiMjEaFnsZzRR.jpg",
+        "title": "Almost Friends",
+        "type": "movie"
+      },
+      {
+        "id": 433503,
+        "posterPath": "/5D9mvVo7nJ7YYZXoNKQiABYAR55.jpg",
+        "title": "The House of Tomorrow",
+        "type": "movie"
+      },
+      {
+        "id": 381069,
+        "posterPath": "/xsE4ApQf4by53uG7QOdypQRakp.jpg",
+        "title": "Little Sister",
+        "type": "movie"
+      },
+      {
+        "id": 660609,
+        "posterPath": "/neUgCuBhafxYQyXTKxwjQejqqa7.jpg",
+        "title": "Uncorked",
+        "type": "movie"
+      },
+      {
+        "id": 27834,
+        "posterPath": "/qembyZYP4BSGoh9djmh8ga2nVfG.jpg",
+        "title": "CQ",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Nathalie Teirlinck",
+      "Angelo Tijssens"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -97,13 +192,14 @@
   "languages": [
     {
       "code": "nl",
-      "name": "Dutch"
+      "name": "Dutch; Flemish"
     }
   ],
   "originalTitle": "Jonah Was Here",
   "overview": "When Bob finds himself in the student room of his deceased son Jonah, the fifty-something finds himself unable to leave. He dives into his son's unfinished student life where unexpected encounters and discoveries await.",
-  "popularity": 0.5588,
+  "popularity": 0.5357,
   "posterPath": "/xSYVndajjUkrCSO05pEY6Jyj5zu.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -129,7 +225,7 @@
   },
   "releaseDates": {},
   "runtime": 100,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

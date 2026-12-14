@@ -24,9 +24,32 @@
       "id": 136170,
       "name": "Grégoire Colin",
       "profilePath": "/jtolsceVVsMT1wWi8m8pdtaUE4f.jpg"
+    },
+    {
+      "character": "",
+      "id": 2024507,
+      "name": "Baptiste Carrion-Weiss",
+      "profilePath": "/6opecRYiBSoKxC75JRfW0mvnFT6.jpg"
+    },
+    {
+      "character": "",
+      "id": 2503502,
+      "name": "Dimitri Doré",
+      "profilePath": null
     }
   ],
-  "companies": [],
+  "companies": [
+    {
+      "id": 226061,
+      "logoPath": null,
+      "name": "Loveboat"
+    },
+    {
+      "id": 92840,
+      "logoPath": "/4LyDs7gsAMq5sg3fPjUa1P52emj.png",
+      "name": "Logical Pictures"
+    }
+  ],
   "countries": [
     {
       "code": "FR",
@@ -35,9 +58,100 @@
   ],
   "digitalDate": null,
   "externalIds": {
-    "imdbId": "tt33511122"
+    "imdbId": "tt33511122",
+    "wikidataId": "Q142415622"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "budget": 467000,
+    "creators": [],
+    "directors": [
+      "Nicolas Saada"
+    ],
+    "networks": [],
+    "posters": [
+      "/A5MjyJwP9PrfqlHw5iKUWykQyOn.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 740903,
+        "posterPath": "/jEuKhYfeS4dz0uQj1yTZ2Gl8yNH.jpg",
+        "title": "The Unhealer",
+        "type": "movie"
+      },
+      {
+        "id": 852436,
+        "posterPath": "/9bqCOYbUyjfoe2F6hMqCKZMVyBi.jpg",
+        "title": "Let Her Kill You",
+        "type": "movie"
+      },
+      {
+        "id": 858096,
+        "posterPath": "/yEWO77ClYNqNGMg98v2XNzV8Vx1.jpg",
+        "title": "Saloum",
+        "type": "movie"
+      },
+      {
+        "id": 1023915,
+        "posterPath": "/l67ir3kU53FYd6Vjwhqrkih1H1P.jpg",
+        "title": "2073",
+        "type": "movie"
+      },
+      {
+        "id": 57412,
+        "posterPath": "/pQJvgDUJRtsUiv4UzGzBCGel95d.jpg",
+        "title": "Peter Ibbetson",
+        "type": "movie"
+      },
+      {
+        "id": 242095,
+        "posterPath": "/r5v3gzfxtnO9bKebs5Ujee6LLP1.jpg",
+        "title": "The Signal",
+        "type": "movie"
+      },
+      {
+        "id": 522526,
+        "posterPath": "/zTYdMdMeMxkPxzLtbkP44HThIAW.jpg",
+        "title": "Mona Lisa and the Blood Moon",
+        "type": "movie"
+      },
+      {
+        "id": 965890,
+        "posterPath": "/ztghAnb7nuhZ6q11cx1F9gBAJ6m.jpg",
+        "title": "Vincent Must Die",
+        "type": "movie"
+      },
+      {
+        "id": 916605,
+        "posterPath": "/bSqpOGzaKBdGkBLmcm1JJIVryYy.jpg",
+        "title": "The Infernal Machine",
+        "type": "movie"
+      },
+      {
+        "id": 324670,
+        "posterPath": "/5yprxs7ZyBr58RsTQJrKCVmqk8X.jpg",
+        "title": "Spectral",
+        "type": "movie"
+      },
+      {
+        "id": 522016,
+        "posterPath": "/xef9Ht77B2igqZv754HNdW8qZCk.jpg",
+        "title": "The 355",
+        "type": "movie"
+      },
+      {
+        "id": 1371151,
+        "posterPath": "/mMUVnkcx2VawTBJYnnnRN8fxJpb.jpg",
+        "title": "Off the Grid",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Nicolas Saada"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -50,7 +164,9 @@
     }
   ],
   "id": 1614481,
-  "keywords": [],
+  "keywords": [
+    "festival du film fantastique de strasbourg"
+  ],
   "languages": [
     {
       "code": "en",
@@ -61,10 +177,12 @@
       "name": "French"
     }
   ],
-  "originalTitle": "Le Facteur humain",
+  "originalTitle": "Le facteur humain",
   "overview": "Simon, a disillusioned developer, carries a secret that could dismantle modern society: a code capable of remote neural hijacking. Hunted by his former architects, he seeks sanctuary within the echoing halls of the Musée d’Orsay—one of Paris’s final \"safe zones\" in a world of total digital surveillance. There, among the relics of the past, he must join a clandestine resistance to protect the future of human autonomy.",
-  "posterPath": null,
-  "rating": 0,
+  "popularity": 1.2594,
+  "posterPath": "/A5MjyJwP9PrfqlHw5iKUWykQyOn.jpg",
+  "primaryTrailer": null,
+  "rating": 4,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -89,14 +207,14 @@
   },
   "releaseDates": {},
   "runtime": 62,
-  "schemaVersion": 2,
-  "status": "In Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "Danger",
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 0,
+  "voteCount": 1,
   "watchProviders": {}
 }

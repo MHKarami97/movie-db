@@ -60,6 +60,24 @@
       "id": 5061200,
       "name": "Thomas Vercruysse",
       "profilePath": "/dWdCKCHvYfYirCLSjq91LNssg5w.jpg"
+    },
+    {
+      "character": "",
+      "id": 4808333,
+      "name": "Mickael Duprat",
+      "profilePath": "/a9YvhkqLLuZvtYHPZKMv1CdDRvf.jpg"
+    },
+    {
+      "character": "",
+      "id": 4808421,
+      "name": "Axel Oudot",
+      "profilePath": "/17oiihvRMpJt81J3BywxDl5ZOVE.jpg"
+    },
+    {
+      "character": "",
+      "id": 5699282,
+      "name": "Claire Poirson",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -99,7 +117,105 @@
     "imdbId": "tt34190269",
     "wikidataId": "Q140237300"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/an4PaIJnWhGdBVXS1jGKTdGvgwN.jpg",
+      "/xOGwQngYEyiHBJHDEQ05IRO2SMB.jpg",
+      "/e6qUy19yxjVrAp2Hi8eqcLDjy7x.jpg",
+      "/fEQnuS0hd5AsmWVbNDjbtUYHEgP.jpg",
+      "/c1bvI4PS8hXpT1JkLb0koqVF3nM.jpg",
+      "/17gSScTa3rHIuaP5QMtUyhOgTN0.jpg",
+      "/kZcxksWMmufmdzr0jwipkMs289M.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Gaya Jiji"
+    ],
+    "networks": [],
+    "posters": [
+      "/pTeXa1wy72goWyLr78DR5JYy73I.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1507877,
+        "posterPath": "/xU8iyvhGQQIU9geuFxPbyNquhdX.jpg",
+        "title": "Another Day",
+        "type": "movie"
+      },
+      {
+        "id": 259958,
+        "posterPath": "/6Ko4A0fC06dE40QQqw1wfKEao4r.jpg",
+        "title": "Alex of Venice",
+        "type": "movie"
+      },
+      {
+        "id": 44164,
+        "posterPath": "/7iRACW1bYueLZJ7CpyWMJgB1Ta4.jpg",
+        "title": "Chaos",
+        "type": "movie"
+      },
+      {
+        "id": 333367,
+        "posterPath": "/eCMOtpzERbm065R03t8XbD5oogn.jpg",
+        "title": "Sky",
+        "type": "movie"
+      },
+      {
+        "id": 67443,
+        "posterPath": "/1Lte67fTCBElypPoyPfiA5UxysW.jpg",
+        "title": "La Belle Équipe",
+        "type": "movie"
+      },
+      {
+        "id": 271919,
+        "posterPath": "/xVPxeYMU5mPbGfqF7Rs2ZmtGqbu.jpg",
+        "title": "The Cage",
+        "type": "movie"
+      },
+      {
+        "id": 895659,
+        "posterPath": "/t5UGtAsH24q3t9GQpj0A7t9HXY9.jpg",
+        "title": "The Passengers of the Night",
+        "type": "movie"
+      },
+      {
+        "id": 114862,
+        "posterPath": "/zWQLZ4RqapEU6BFDR2o9Pbt6bBB.jpg",
+        "title": "The Kick of Sirocco",
+        "type": "movie"
+      },
+      {
+        "id": 364223,
+        "posterPath": "/vlw625tmRD1qFIy4JiOZzQKc98P.jpg",
+        "title": "Strange Weather",
+        "type": "movie"
+      },
+      {
+        "id": 966488,
+        "posterPath": "/qcGjol7ZnN5H8QjVdkb7tPk3ZVE.jpg",
+        "title": "All to Play For",
+        "type": "movie"
+      },
+      {
+        "id": 601188,
+        "posterPath": "/6UtoJxE0YkuE3LNkL39bWrrYpwx.jpg",
+        "title": "Between Two Worlds",
+        "type": "movie"
+      },
+      {
+        "id": 209282,
+        "posterPath": "/jo9AfceTbWND9uPjbZCFvzWyJgT.jpg",
+        "title": "Violette",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Gaya Jiji",
+      "Sarah Angeleni"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -117,7 +233,7 @@
   ],
   "originalTitle": "L’Étrangère",
   "overview": "Woman flees war-torn Syria, leaving family behind. Seeking asylum in Bordeaux, she meets French lawyer who helps her rebuild life. Unexpected relationship forms between them amid her struggle to resettle.",
-  "popularity": 0.6006,
+  "popularity": 0.4339,
   "posterPath": "/joEFUQTF4ZDdacGrDQmZqrgl948.jpg",
   "primaryTrailer": null,
   "rating": 7.3,
@@ -145,7 +261,7 @@
   },
   "releaseDates": {},
   "runtime": 101,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

@@ -23,14 +23,115 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-04-14",
   "externalIds": {
     "imdbId": "tt41592024"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/cMsaUi1S0DQf9lbJrDuNtqXRleJ.jpg",
+      "/vSTlbow1yx2L85EEUhFiJOMo4LY.jpg",
+      "/9mv23RwcyWKgeEcZ4IKujJunzlS.jpg",
+      "/oWOxkjt8OQNwYjlXCxCvvYGQab7.jpg",
+      "/tsyybaNumCqko3J3aQV2yHPNh7v.jpg",
+      "/qFS8eIqPru63i2jP6jg3Xti765J.jpg",
+      "/h6LRUm6EhIH1aXSmOazTuqgWnxq.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "David Paul Meyer"
+    ],
+    "homepage": "https://www.netflix.com/title/82079393",
+    "networks": [],
+    "posters": [
+      "/nGbo6kZLHwcyBJOgr5b36OvBPPe.jpg",
+      "/cjAYNWIMxQa693Chsj5Xd6Jv8gh.jpg",
+      "/dgbviOjQV7z9ubNsOnE3C5Pc1jA.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 17159,
+        "posterPath": "/irVU3PHIdg36Rh8tSKnKCdmHLEO.jpg",
+        "title": "Eddie Murphy Raw",
+        "type": "movie"
+      },
+      {
+        "id": 1244705,
+        "posterPath": "/qiLCOoJoMrheVzbgrurjp57upf8.jpg",
+        "title": "Adam Sandler: Love You",
+        "type": "movie"
+      },
+      {
+        "id": 517596,
+        "posterPath": "/ykIpbOWvqx3Jz6oMFss5ldIVkfU.jpg",
+        "title": "Adam Sandler: 100% Fresh",
+        "type": "movie"
+      },
+      {
+        "id": 459295,
+        "posterPath": "/bvTyPBdS4tiJ4Nv2zPnT9kAjSoD.jpg",
+        "title": "Sarah Silverman: A Speck of Dust",
+        "type": "movie"
+      },
+      {
+        "id": 355178,
+        "posterPath": "/bZji0NPuue5QkO9K5ypvb4CoRnj.jpg",
+        "title": "Amy Schumer: Live at the Apollo",
+        "type": "movie"
+      },
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 973164,
+        "posterPath": "/ry2HDP5KyEV3R7htXlFAeQbbXgf.jpg",
+        "title": "Ricky Gervais: SuperNature",
+        "type": "movie"
+      },
+      {
+        "id": 1215439,
+        "posterPath": "/AfRIwykHu9taHgq9DHktdwVLmWC.jpg",
+        "title": "Dave Chappelle: The Dreamer",
+        "type": "movie"
+      },
+      {
+        "id": 191489,
+        "posterPath": "/3bjakdfXXzQ1M82vpqyQXH85lz0.jpg",
+        "title": "Bill Burr: You People Are All The Same",
+        "type": "movie"
+      },
+      {
+        "id": 624932,
+        "posterPath": "/onTLKNYvTQ7f86LQZEj6EAUmpjt.jpg",
+        "title": "Dave Chappelle: Sticks & Stones",
+        "type": "movie"
+      },
+      {
+        "id": 879540,
+        "posterPath": "/lSK4iExkkVnrA8iPxZwbs8IfnUy.jpg",
+        "title": "Dave Chappelle: The Closer",
+        "type": "movie"
+      },
+      {
+        "id": 1262852,
+        "posterPath": "/5ntu2EZsk1HDaV7OjhZJT7OumSt.jpg",
+        "title": "Jimmy Carr: Natural Born Killer",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Trevor Noah"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -39,17 +140,53 @@
     }
   ],
   "id": 1666433,
-  "keywords": [],
+  "keywords": [
+    "stand-up comedy"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Trevor Noah"
+    ],
+    "country": "United States",
+    "director": "David Paul Meyer",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt41592024",
+    "imdbRating": 6.8,
+    "imdbVotes": 1295,
+    "language": "English",
+    "plot": "From unexpected social media beef to a therapist's truth bomb, Trevor Noah turns chaos into comedy in this hilariously sharp, playful stand-up set.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzY3MGM3YzItMzQ4Yi00NDc1LWFhYjAtNWExMWMwY2UzNjBlXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "rated": "TV-MA",
+    "released": "14 Apr 2026",
+    "runtimeMinutes": 68,
+    "writers": [
+      "Trevor Noah"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Trevor Noah: Joy in the Trenches",
   "overview": "From unexpected social media beef to a therapist's truth bomb, Trevor Noah turns chaos into comedy in this hilariously sharp, playful stand-up set.",
-  "popularity": 1.1405,
+  "popularity": 1.4807,
   "posterPath": "/nGbo6kZLHwcyBJOgr5b36OvBPPe.jpg",
+  "primaryTrailer": {
+    "key": "xSnV_igzU4c",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-04-08",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.8,
   "regionGaps": {
     "AE": {
@@ -85,7 +222,7 @@
     }
   },
   "runtime": 68,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Find the funny in the fallout.",
   "theatricalDate": null,
@@ -95,8 +232,11 @@
   "videos": [
     {
       "key": "xSnV_igzU4c",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-04-08",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

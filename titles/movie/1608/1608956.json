@@ -5,7 +5,90 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 11351,
+        "posterPath": "/u2ghDfjcs3y5c8ata3COc4pWiAN.jpg",
+        "title": "Jeepers Creepers 2",
+        "type": "movie"
+      },
+      {
+        "id": 308531,
+        "posterPath": "/euVaCiCWz3AALcQXHT6aUqdGUo6.jpg",
+        "title": "Teenage Mutant Ninja Turtles: Out of the Shadows",
+        "type": "movie"
+      },
+      {
+        "id": 8856,
+        "posterPath": "/k0OwgRR6PNu7h3SiqpCbRdZWNaG.jpg",
+        "title": "The Karate Kid Part II",
+        "type": "movie"
+      },
+      {
+        "id": 744275,
+        "posterPath": "/dU4HfnTEJDf9KvxGS9hgO7BVeju.jpg",
+        "title": "After We Fell",
+        "type": "movie"
+      },
+      {
+        "id": 1506560,
+        "posterPath": "/16oqRrWVzQm6qdGfBxvziZ2UiMT.jpg",
+        "title": "Clash of the Thundermans",
+        "type": "movie"
+      },
+      {
+        "id": 505642,
+        "posterPath": "/sv1xJUazXeYqALzczSZ3O6nkH75.jpg",
+        "title": "Black Panther: Wakanda Forever",
+        "type": "movie"
+      },
+      {
+        "id": 18224,
+        "posterPath": "/aFxHUekr0n4ZHRD4tnzow3oqLBK.jpg",
+        "title": "Bionicle 3: Web of Shadows",
+        "type": "movie"
+      },
+      {
+        "id": 299534,
+        "posterPath": "/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
+        "title": "Avengers: Endgame",
+        "type": "movie"
+      },
+      {
+        "id": 613504,
+        "posterPath": "/kiX7UYfOpYrMFSAGbI6j1pFkLzQ.jpg",
+        "title": "After We Collided",
+        "type": "movie"
+      },
+      {
+        "id": 744276,
+        "posterPath": "/moogpu8rNkEjTgFyLXwhPghft5w.jpg",
+        "title": "After Ever Happy",
+        "type": "movie"
+      },
+      {
+        "id": 615677,
+        "posterPath": "/1S21HpcKY6uQ9UAw68aICmrJaq6.jpg",
+        "title": "We Can Be Heroes",
+        "type": "movie"
+      },
+      {
+        "id": 62527,
+        "posterPath": "/nYSEqCT49HsxOs8MVXRnOHxfgFx.jpg",
+        "title": "Johnny Kapahala: Back on Board",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [],
   "id": 1608956,
@@ -13,8 +96,9 @@
   "languages": [],
   "originalTitle": "Lesai: The Movie",
   "overview": "After the death of his parents, lesai is apart of a project that ended of going wrong, but will Lesai Justin and ivailo stop this new villain before it too late?",
-  "popularity": 0.0066,
+  "popularity": 0.0285,
   "posterPath": null,
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -44,7 +128,7 @@
     }
   },
   "runtime": 180,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Rumored",
   "tagline": "Lesai",
   "theatricalDate": "2028-10-27",

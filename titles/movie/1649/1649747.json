@@ -60,6 +60,36 @@
       "id": 1102159,
       "name": "Shawn C. Phillips",
       "profilePath": "/uwD6uNgsPLxyyNxgNNs0f4emlma.jpg"
+    },
+    {
+      "character": "Mary",
+      "id": 3162692,
+      "name": "Nicole Butler",
+      "profilePath": "/m673masQefwpLW9fahfDKece978.jpg"
+    },
+    {
+      "character": "Teacher Andy",
+      "id": 2974914,
+      "name": "Michael Mau",
+      "profilePath": "/u4cwwc3HTAKtYsc1lPkrXwnp99i.jpg"
+    },
+    {
+      "character": "Roger",
+      "id": 1709727,
+      "name": "Mir Waiss Najibi",
+      "profilePath": "/e6vd0dHjRhxJGxxODCqkhcAJNPP.jpg"
+    },
+    {
+      "character": "Cory",
+      "id": 1935905,
+      "name": "Grayson Thorne Kilpatrick",
+      "profilePath": "/17xq5SJh6GTr9a2nRmDhxH3TUZ7.jpg"
+    },
+    {
+      "character": "Angel",
+      "id": 4438919,
+      "name": "Angela Russell Moore",
+      "profilePath": null
     }
   ],
   "companies": [],
@@ -68,7 +98,100 @@
   "externalIds": {
     "imdbId": "tt31947445"
   },
-  "fetchedAt": 1794596645770,
+  "extra": {
+    "backdrops": [
+      "/nLeIuY4p5qFPK7FEdZtnFRKUdNO.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Quinn Gardner"
+    ],
+    "networks": [],
+    "posters": [
+      "/cn8ZMXmbPMn8KxFJDZ6roT5vyP8.jpg",
+      "/jVDrfvX7AglorBO2ytxMX2kxL8o.jpg",
+      "/x7hWogqaSfOSNSrb1fl1VWXrw7Y.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 16159,
+        "posterPath": "/azGQ5X7stOwG8mc9VhX4yRu56lY.jpg",
+        "title": "Sundown: The Vampire in Retreat",
+        "type": "movie"
+      },
+      {
+        "id": 893338,
+        "posterPath": "/k5WreZUBFqeR1Er4AAecffp6ay0.jpg",
+        "title": "Gatlopp: Hell of a Game",
+        "type": "movie"
+      },
+      {
+        "id": 27381,
+        "posterPath": "/bloBdkHtAHSAJWa31Gls59z0xfb.jpg",
+        "title": "Innocent Blood",
+        "type": "movie"
+      },
+      {
+        "id": 19064,
+        "posterPath": "/eK3dxRrMQGpZ1kLD9wdyOI8urFZ.jpg",
+        "title": "Once Bitten",
+        "type": "movie"
+      },
+      {
+        "id": 3053,
+        "posterPath": "/nqk9oTXRaukSyhFAwBGGgEnLl43.jpg",
+        "title": "The Fearless Vampire Killers",
+        "type": "movie"
+      },
+      {
+        "id": 11797,
+        "posterPath": "/euIh75MwNDrYkTEVSkw7VXWGXoE.jpg",
+        "title": "Fright Night",
+        "type": "movie"
+      },
+      {
+        "id": 1481603,
+        "posterPath": "/fnq6itOtvCXRBjwuq96hkYu0pCX.jpg",
+        "title": "Hold the Fort",
+        "type": "movie"
+      },
+      {
+        "id": 576004,
+        "posterPath": "/cnmR5lXN8xLDvvtqMviuRaKavnU.jpg",
+        "title": "Porno",
+        "type": "movie"
+      },
+      {
+        "id": 929230,
+        "posterPath": "/eS9qM562NoUoqYlcUrOUzzDfQOx.jpg",
+        "title": "Onyx the Fortuitous and the Talisman of Souls",
+        "type": "movie"
+      },
+      {
+        "id": 18632,
+        "posterPath": "/w1Fgu2GxGTy4I5zQN3lkMNu4z6e.jpg",
+        "title": "A Dog's Breakfast",
+        "type": "movie"
+      },
+      {
+        "id": 218784,
+        "posterPath": "/uOfXM61tr3sDoyyAaNTDyfxxyaE.jpg",
+        "title": "Freaks of Nature",
+        "type": "movie"
+      },
+      {
+        "id": 755566,
+        "posterPath": "/tkl7n5r542S40hnYDI27lGNCACu.jpg",
+        "title": "Day Shift",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Ashley Hargrove"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -90,8 +213,17 @@
   ],
   "originalTitle": "Marriage Bites",
   "overview": "Rebuilding a stale marriage, Martin and Linda face an unexpected challenge when Martin is bitten by a vampire, leading them to test vampire theories and protect their town from the undead.",
-  "popularity": 0.968,
+  "popularity": 1.2431,
   "posterPath": "/x7hWogqaSfOSNSrb1fl1VWXrw7Y.jpg",
+  "primaryTrailer": {
+    "key": "WJ_4bHoApJk",
+    "language": "en",
+    "name": "Marriage Bites Trailer 2",
+    "official": false,
+    "publishedAt": "2026-01-06",
+    "size": 2160,
+    "type": "Trailer"
+  },
   "rating": 3.3,
   "regionGaps": {
     "AE": {
@@ -121,7 +253,7 @@
     }
   },
   "runtime": 109,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -131,14 +263,20 @@
   "videos": [
     {
       "key": "WJ_4bHoApJk",
+      "language": "en",
       "name": "Marriage Bites Trailer 2",
       "official": false,
+      "publishedAt": "2026-01-06",
+      "size": 2160,
       "type": "Trailer"
     },
     {
       "key": "vw-CgAecHro",
+      "language": "en",
       "name": "Marriage Bites Movie Teaser Trailer",
       "official": false,
+      "publishedAt": "2025-10-29",
+      "size": 720,
       "type": "Teaser"
     }
   ],

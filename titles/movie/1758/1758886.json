@@ -38,7 +38,97 @@
     "imdbId": "tt8784060",
     "wikidataId": "Q141237885"
   },
-  "fetchedAt": 1793732202619,
+  "extra": {
+    "backdrops": [
+      "/89r1vWrF0ZrD1lMbBNpFIn16vsO.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Basile Monnot",
+      "Samy Bouyssié"
+    ],
+    "networks": [],
+    "posters": [
+      "/lxoLh7Zgj5I5Ixcj2uXDxuCCdSp.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 21925,
+        "posterPath": "/ljUamOgAyFoUcOAmVQdoYYwmqGh.jpg",
+        "title": "Naqoyqatsi",
+        "type": "movie"
+      },
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 22521,
+        "posterPath": "/10HlzNT0pqblQKgfo8fe7vPNxvG.jpg",
+        "title": "Terror's Advocate",
+        "type": "movie"
+      },
+      {
+        "id": 28900,
+        "posterPath": "/vmayq2Waak7cqmDLNYnB1lzxEiu.jpg",
+        "title": "Halloween: 25 Years of Terror",
+        "type": "movie"
+      },
+      {
+        "id": 173210,
+        "posterPath": "/xxc7xbBOFqZEE57q375UZu0JsqZ.jpg",
+        "title": "Downloaded",
+        "type": "movie"
+      },
+      {
+        "id": 446173,
+        "posterPath": "/5UAtolZFuOFYqUpHcDYamsVKWvb.jpg",
+        "title": "Ex Libris: The New York Public Library",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 84309,
+        "posterPath": "/6CbjWJpB4TowXNXykRoUzqvyfVH.jpg",
+        "title": "Marina Abramović: The Artist Is Present",
+        "type": "movie"
+      },
+      {
+        "id": 936643,
+        "posterPath": "/pQOLNPHe4rwXl3RpKNa0VWjYNLR.jpg",
+        "title": "Marvel Studios Assembled: The Making of Hawkeye",
+        "type": "movie"
+      },
+      {
+        "id": 450945,
+        "posterPath": "/96ScsrVx2tAlWuiZYgqwcuGYdYK.jpg",
+        "title": "I Am Heath Ledger",
+        "type": "movie"
+      },
+      {
+        "id": 631344,
+        "posterPath": "/5tSfBoK93MzBqcOgerg9uepG9kn.jpg",
+        "title": "A Love Song for Latasha",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -60,9 +150,10 @@
   ],
   "originalTitle": "Papa où t'es ?",
   "overview": "",
-  "popularity": 0.6515,
+  "popularity": 0.4778,
   "posterPath": "/3HqZ26kFQnyJKVgtzu8MnrzKBLX.jpg",
-  "rating": 6.3,
+  "primaryTrailer": null,
+  "rating": 6.4,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -87,7 +178,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -95,6 +186,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 5,
+  "voteCount": 7,
   "watchProviders": {}
 }

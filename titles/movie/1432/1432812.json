@@ -64,7 +64,101 @@
     "imdbId": "tt38783079",
     "wikidataId": "Q137187131"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/2oxxjlqFCuVU5Q5CV0X2jo6JaTB.jpg",
+      "/ibLN653qphhtXlQsBC7bt007PcE.jpg",
+      "/3DjQuQ4aETiJaPhrc0puNJ1vyOb.jpg",
+      "/qRtGtGfcmjak0MvVR0zbSKPE9Gy.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "James Huth"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1564831,
+        "posterPath": "/bLBhICyMLetKIzLg6rKHiUp9kaL.jpg",
+        "title": "Tombé du ciel",
+        "type": "movie"
+      },
+      {
+        "id": 119738,
+        "posterPath": "/lR1ssqRzslQx9WtTOKnfgqbNB1y.jpg",
+        "title": "Thunderstruck",
+        "type": "movie"
+      },
+      {
+        "id": 54540,
+        "posterPath": "/k3IHj3utp8m0X1KpNHyfOIsypE1.jpg",
+        "title": "Beverly Hills Chihuahua 2",
+        "type": "movie"
+      },
+      {
+        "id": 929340,
+        "posterPath": "/5QeoDiiIFY9VF87Rm79WpCFZbwf.jpg",
+        "title": "A Christmas Story Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 605735,
+        "posterPath": "/ih0727BoT24cg87aOVfppZyqzNQ.jpg",
+        "title": "10 Days with Dad",
+        "type": "movie"
+      },
+      {
+        "id": 592834,
+        "posterPath": "/n2C6jRK9PtPIs99RQhKtqGlsnsO.jpg",
+        "title": "My Spy",
+        "type": "movie"
+      },
+      {
+        "id": 49522,
+        "posterPath": "/2APY35DdgOmQIJlVpnjI7Kanjyb.jpg",
+        "title": "Nativity!",
+        "type": "movie"
+      },
+      {
+        "id": 33871,
+        "posterPath": "/59GoXODSKpd3yMXgM4xXlNmf7jq.jpg",
+        "title": "Merry Christmas, Drake & Josh",
+        "type": "movie"
+      },
+      {
+        "id": 84331,
+        "posterPath": "/gdk7yXdoJoXZ9nhBo1lkea0TbfG.jpg",
+        "title": "Recess: All Growed Down",
+        "type": "movie"
+      },
+      {
+        "id": 740844,
+        "posterPath": "/s1qOqNtUVHvO0q7QyjvoIjPuyeu.jpg",
+        "title": "Little Nicholas' Treasure",
+        "type": "movie"
+      },
+      {
+        "id": 32471,
+        "posterPath": "/2fpG1PiHPHdLt8X2e7WAct7EVB7.jpg",
+        "title": "Mixtape",
+        "type": "movie"
+      },
+      {
+        "id": 772,
+        "posterPath": "/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg",
+        "title": "Home Alone 2: Lost in New York",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "James Huth",
+      "Laurent Tirard",
+      "Benjamin Dupas"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -84,9 +178,35 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Patrick Timsit",
+      "Isabelle Nanty",
+      "Théa De Boeck"
+    ],
+    "country": "France, Luxembourg, Belgium",
+    "director": "James Huth",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Family"
+    ],
+    "imdbId": "tt38783079",
+    "imdbVotes": 39,
+    "language": "French",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjM4NWM4N2YtYjdkYS00MmMyLTk1MzYtODkyYWJkZGZhNWU4XkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "10 Dec 2025",
+    "runtimeMinutes": 94,
+    "writers": [
+      "Benjamin Dupas",
+      "James Huth",
+      "Sonja Shillito"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "À la poursuite du Père Noël !",
   "overview": "Zoé, an 8-year-old girl, wants to get a BB gun from Santa Claus to get revenge on Timothée, a classmate who annoys her by playing with his Lego robot. Her mother, Nadia, works for Timothée's parents, which complicates her quest for revenge. When she discovers that her Christmas wish hasn't been granted, Zoé is determined to find Santa and force him to grant her wish. And her luck changes when she hears an advertisement revealing that Santa Claus, in person, is on parade every day at Parc Enchanté, the famous amusement park...",
-  "popularity": 1.2624,
+  "popularity": 1.3467,
   "posterPath": "/xqDooVZxeUCoF9avNpZBrlbv9gZ.jpg",
   "primaryTrailer": {
     "key": "ug3Ax-vrEkw",
@@ -122,7 +242,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

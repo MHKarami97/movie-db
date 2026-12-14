@@ -48,6 +48,30 @@
       "id": 124761,
       "name": "Francesco Brandi",
       "profilePath": "/wCcw38ZRYPA2ci3D4NRqUhPEljT.jpg"
+    },
+    {
+      "character": "Bebo",
+      "id": 127016,
+      "name": "Bebo Storti",
+      "profilePath": "/3lEO3BLh7a2sKjXxy8KlRyPUKQ1.jpg"
+    },
+    {
+      "character": "Pink",
+      "id": 2523045,
+      "name": "Marianna Folli",
+      "profilePath": "/125QvXFEwamrnuodU2o4XCv5MID.jpg"
+    },
+    {
+      "character": "Sabrina",
+      "id": 2200569,
+      "name": "Erica Del Bianco",
+      "profilePath": "/81zWwUziDBRMw4u2y6CxW1PBbe5.jpg"
+    },
+    {
+      "character": "Figlio Mathias",
+      "id": 4287510,
+      "name": "Edward Wray",
+      "profilePath": "/sbCDBkYH3obpRomzFvPFUxETAp3.jpg"
     }
   ],
   "companies": [
@@ -88,7 +112,98 @@
     "imdbId": "tt37331792",
     "wikidataId": "Q138012622"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/hk6tV2KIP8MkkDBNpvWRnvUrKyG.jpg",
+      "/mnL3wquD6tLqVyQRMmGFYoSkjzj.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Antonio Albanese"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 61930,
+        "posterPath": "/7yxgsYHa1RCUYdnSyc73uazjgpT.jpg",
+        "title": "Bagnomaria",
+        "type": "movie"
+      },
+      {
+        "id": 17974,
+        "posterPath": "/9q3b1tVa4LO2Xx3JUcjThdV3b12.jpg",
+        "title": "The Birds, the Bees and the Italians",
+        "type": "movie"
+      },
+      {
+        "id": 606562,
+        "posterPath": "/iDMEwUG80avoWoQ85ge6VoVyCrv.jpg",
+        "title": "The Most Beautiful Day in the World",
+        "type": "movie"
+      },
+      {
+        "id": 61799,
+        "posterPath": "/jCofiNBGNtJLgHDe9ig7e3abgwK.jpg",
+        "title": "A Girl in Australia",
+        "type": "movie"
+      },
+      {
+        "id": 25606,
+        "posterPath": "/elGj4wK8fz5NT0weWitmfGizpr8.jpg",
+        "title": "Fantozzi",
+        "type": "movie"
+      },
+      {
+        "id": 999582,
+        "posterPath": "/1Cg4G1iQpisGXmWqns5uo4I6fPk.jpg",
+        "title": "Babes",
+        "type": "movie"
+      },
+      {
+        "id": 26285,
+        "posterPath": "/axZDc4lmjlQTiInmoVye2Ad1qSK.jpg",
+        "title": "Fantozzi Still Suffers",
+        "type": "movie"
+      },
+      {
+        "id": 45004,
+        "posterPath": "/pcDAZ2pSmS6fgJKB8lEqlEhA8d2.jpg",
+        "title": "The New Monsters",
+        "type": "movie"
+      },
+      {
+        "id": 231565,
+        "posterPath": "/lvVHTqEtz4bHOl8rf10MbN9CkDf.jpg",
+        "title": "Zoran: My Nephew the Idiot",
+        "type": "movie"
+      },
+      {
+        "id": 57998,
+        "posterPath": "/x6KPHqA8MUw1JYQ8u6qGNM5z3WI.jpg",
+        "title": "Totòtruffa '62",
+        "type": "movie"
+      },
+      {
+        "id": 50190,
+        "posterPath": "/9pzhF6unudbWHGNAX29ZPRV3aeJ.jpg",
+        "title": "The Monk of Monza",
+        "type": "movie"
+      },
+      {
+        "id": 58191,
+        "posterPath": "/uF1o872Shzi4JdxzgkSLJ1lNwOf.jpg",
+        "title": "He's Worse than Me",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Antonio Albanese",
+      "Piero Guerrera"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -106,8 +221,9 @@
   ],
   "originalTitle": "Lavoreremo da grandi",
   "overview": "Three friends, Beppe, Umberto, and Gigi, await the arrival of young Toni to celebrate his newfound freedom. After an evening of heavy drinking at the village bar, the car they're about to drive home in hits something. Or rather, someone. Setting off a series of relentless bad decisions, the four flee and take refuge at Umberto's house. It will be a long night of plot twists, paradoxical and ridiculous situations, encounters and clashes between the protagonists and other improbable figures who populate that interminable day. Until the most unimaginable of solutions arrives at first light.",
-  "popularity": 0.5608,
-  "posterPath": "/lRpHSwgcjcGrysxixDTek1ONiph.jpg",
+  "popularity": 0.5245,
+  "posterPath": "/73rycpKhykMonuXJxigc0LHMlVu.jpg",
+  "primaryTrailer": null,
   "rating": 5.4,
   "regionGaps": {
     "AE": {
@@ -133,7 +249,7 @@
   },
   "releaseDates": {},
   "runtime": 91,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -141,6 +257,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 71,
+  "voteCount": 73,
   "watchProviders": {}
 }

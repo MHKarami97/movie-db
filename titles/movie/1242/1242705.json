@@ -60,6 +60,30 @@
       "id": 1638062,
       "name": "Elias Anton",
       "profilePath": "/4hnbwBjxK4lSR5tbNvcgcFSIt4r.jpg"
+    },
+    {
+      "character": "Dianne",
+      "id": 1530784,
+      "name": "Fiona Harris",
+      "profilePath": "/1vd30zOSVv8Z5YFTe7HHMoMSsAz.jpg"
+    },
+    {
+      "character": "Lucy",
+      "id": 5258854,
+      "name": "Olivia Piplios",
+      "profilePath": null
+    },
+    {
+      "character": "Dhruv",
+      "id": 3710332,
+      "name": "Firdi Billimoria",
+      "profilePath": null
+    },
+    {
+      "character": "Cameron",
+      "id": 5164328,
+      "name": "Oliver Coleman",
+      "profilePath": "/eklvmIMS11ORvwOhU1oVCkFcjs0.jpg"
     }
   ],
   "companies": [
@@ -110,7 +134,115 @@
     "imdbId": "tt9425856",
     "wikidataId": "Q132527243"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [
+      "/p3QVGwMKIrVhA2GpruG1VT00wpI.jpg",
+      "/3sw0lk31Pcx8Y7CaSht8GnMFjxd.jpg",
+      "/1dqVzq5kM2uQKaYSb3fnETfLXyJ.jpg",
+      "/pPVU8mnhZRTMoWlQLIQanhZJyYH.jpg",
+      "/ePaeU197bqCbRnkmNWAUc56UoRc.jpg",
+      "/PRSm4sO227PpORSwKA464selra.jpg",
+      "/nbVDU2HRkLs0BqfE2azoLTwL7mJ.jpg",
+      "/vue5pYWzCnvX1kkFMae0USKdRrB.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Nicholas Clifford"
+    ],
+    "homepage": "https://protagonistpictures.com/film/one-more-shot",
+    "networks": [],
+    "posters": [
+      "/5lYkkKgZxuafkpHkyyRazyHldth.jpg",
+      "/ioQruwzR6uauSigfH8YNyREL1Qu.jpg",
+      "/7WnIInZrREIUdjM41K8ITkhGF3Y.jpg",
+      "/5i3nkTYmmUbOXdvxVGWHWd3T7lx.jpg",
+      "/jmXKt5ky7v5T0KlJlEKdtbvGDSm.jpg",
+      "/zSkzKxGYChObJewWIzGDwsouK7.jpg",
+      "/3XRKHIQt8CEACxvXDJnIiTRDHh6.jpg",
+      "/cFtRpohPSqAqizD9iWEKNmFeuBh.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1143128,
+        "posterPath": "/aKrwq3HeyFcl5MXb7tcsileoF9I.jpg",
+        "title": "Omni Loop",
+        "type": "movie"
+      },
+      {
+        "id": 994133,
+        "posterPath": "/iPrNuDIfbBdrTRxHvZiooPLxPB8.jpg",
+        "title": "Relax, I'm from the Future",
+        "type": "movie"
+      },
+      {
+        "id": 10013,
+        "posterPath": "/tfuQcvQmURiMqB2VPwytU3cPpEm.jpg",
+        "title": "Peggy Sue Got Married",
+        "type": "movie"
+      },
+      {
+        "id": 976720,
+        "posterPath": "/etvK8ni1adjXU8obDpdUxTTQT6n.jpg",
+        "title": "Vesper",
+        "type": "movie"
+      },
+      {
+        "id": 22494,
+        "posterPath": "/r67KzlHkdiwe3fBWzImEkNOg1Y.jpg",
+        "title": "Frequently Asked Questions About Time Travel",
+        "type": "movie"
+      },
+      {
+        "id": 828947,
+        "posterPath": "/rVKMA2j8m8hWgsDyXOllXp8DsWI.jpg",
+        "title": "Beavis and Butt-Head Do the Universe",
+        "type": "movie"
+      },
+      {
+        "id": 157834,
+        "posterPath": "/j2sEI9FOaJszidVatzIaaMPdLsm.jpg",
+        "title": "The Zero Theorem",
+        "type": "movie"
+      },
+      {
+        "id": 521936,
+        "posterPath": "/thHCbZVdA4DL0R8f84aUz83FSgg.jpg",
+        "title": "Mega Time Squad",
+        "type": "movie"
+      },
+      {
+        "id": 13856,
+        "posterPath": "/5oGxZ9Itu8buWnB15p6sri3zh9n.jpg",
+        "title": "Special",
+        "type": "movie"
+      },
+      {
+        "id": 491037,
+        "posterPath": "/1B38NHh9C4jHFaKMVAAHssEmvpc.jpg",
+        "title": "The Mandela Effect",
+        "type": "movie"
+      },
+      {
+        "id": 251516,
+        "posterPath": "/f1QpIlCqlFXp1hjnLplXb5irxip.jpg",
+        "title": "Kung Fury",
+        "type": "movie"
+      },
+      {
+        "id": 419459,
+        "posterPath": "/p7RVsyi67S95RyNJjX99E1MaOsA.jpg",
+        "title": "Landline",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Alice Foulcher",
+      "Gregory Erdstein"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": 0,
   "genres": [
     {
@@ -127,7 +259,12 @@
     }
   ],
   "id": 1242705,
-  "keywords": [],
+  "keywords": [
+    "new year's eve",
+    "y2k",
+    "time loop",
+    "1990s"
+  ],
   "languages": [
     {
       "code": "en",
@@ -140,7 +277,7 @@
   ],
   "originalTitle": "One More Shot",
   "overview": "New Years Eve. 1999. Minnie discovers a bottle of time travelling tequila. Each shot takes her back to the start of the night - giving her a bottle’s worth of shots to win back her old flame Joe, and change the course of her millennium.",
-  "popularity": 1.0421,
+  "popularity": 1.0819,
   "posterPath": "/5lYkkKgZxuafkpHkyyRazyHldth.jpg",
   "primaryTrailer": {
     "key": "pJuOZ2teqsU",
@@ -185,7 +322,7 @@
     }
   },
   "runtime": 92,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Party like it's 1999.",
   "theatricalDate": "2025-12-12",

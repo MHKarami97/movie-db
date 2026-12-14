@@ -44,7 +44,114 @@
     "imdbId": "tt43619305",
     "wikidataId": "Q140770843"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/c3hLMqh2QqJd7m1ar6rxw9eio35.jpg",
+      "/AjkfEwkDsr3Cp9wfdrlgNzaX4gb.jpg",
+      "/nS76MtzDh2S0b5rtcTlWntWQofj.jpg",
+      "/oJbIL33WeWDcoeKpmpGXPArYKR.jpg",
+      "/kHIBNJ7rZDTyjRImmXPDgjK3YTJ.jpg",
+      "/boJCiQH5zmNgSHewiQFBezZrsFW.jpg",
+      "/t7afFRcE0Va17l0Urdzffc8nJXM.jpg",
+      "/lTNnCPBZxI7Bjza5IjsUXhfpvMf.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Alexandra Lacey"
+    ],
+    "homepage": "https://www.netflix.com/title/81923353",
+    "networks": [],
+    "posters": [
+      "/zPIWnGxBnE2DnraoTpX60pHmUr0.jpg",
+      "/bKrqQGLlIM8qjCjWhHTg6AhrlsY.jpg",
+      "/9CmyFXKqQRVbGGxyJE6kp7fhrHa.jpg",
+      "/anjdwbS1hAenoskvwy9C9WjOdfT.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1758536,
+        "posterPath": "/8MmN3JmgscGiAP3bUlrc2rLsGDq.jpg",
+        "title": "The Widower: 'Til Death Do Us Part",
+        "type": "movie"
+      },
+      {
+        "id": 473415,
+        "posterPath": "/agHt57rWI2MvteLhuCXAJtWcKYL.jpg",
+        "title": "Voyeur",
+        "type": "movie"
+      },
+      {
+        "id": 1517772,
+        "posterPath": "/nu3LtgefE2lsgYw1hxHZFoBXk9U.jpg",
+        "title": "Unknown Number: The High School Catfish",
+        "type": "movie"
+      },
+      {
+        "id": 1400780,
+        "posterPath": "/5AFbcDGT78cLZTyHTSDBohczjuO.jpg",
+        "title": "Come See Me in the Good Light",
+        "type": "movie"
+      },
+      {
+        "id": 430830,
+        "posterPath": "/beWrI8ykYq95C0VSWrBoz4dec23.jpg",
+        "title": "Nobody Speak: Trials of the Free Press",
+        "type": "movie"
+      },
+      {
+        "id": 1591516,
+        "posterPath": "/xCawp08whOaJS434IDlBytX7sSm.jpg",
+        "title": "Evil Influencer: The Jodi Hildebrandt Story",
+        "type": "movie"
+      },
+      {
+        "id": 69480,
+        "posterPath": "/eTjP19ezcIb2fMLOgjWheBVcGV.jpg",
+        "title": "Tabloid",
+        "type": "movie"
+      },
+      {
+        "id": 1699155,
+        "posterPath": "/dOWWCLSwXS1MBtGEFeItbloiUEN.jpg",
+        "title": "Maternal Instinct",
+        "type": "movie"
+      },
+      {
+        "id": 1461714,
+        "posterPath": "/6KpfMouMavYr1UwTz6612YhYjbs.jpg",
+        "title": "My Mom Jayne",
+        "type": "movie"
+      },
+      {
+        "id": 1662317,
+        "posterPath": "/veskdPx4YUTmkrFrTs6zRJ8VV4E.jpg",
+        "title": "The Crash",
+        "type": "movie"
+      },
+      {
+        "id": 1114590,
+        "posterPath": "/mybL2Hd3PvsY7Qyjf7W6BKsoECu.jpg",
+        "title": "Anna Nicole Smith: You Don't Know Me",
+        "type": "movie"
+      },
+      {
+        "id": 1477565,
+        "posterPath": "/y9Cj69SURNbq5PpDw5u6OyAy2l.jpg",
+        "title": "Trainwreck: The Real Project X",
+        "type": "movie"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Gordon",
+        "content": "I am not sure what I just watched.\r\n\r\nAt first. It made sense and then it went WAY off the deep end.\r\n\r\nBy the 3nd of it the message is clear:\r\n\r\nNo matter how crazy the OTHER people involved are, if you are White and have a penis, it is always your fault.",
+        "url": "https://www.themoviedb.org/review/6a68266abeb215acae4f6574"
+      }
+    ],
+    "writers": []
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -53,7 +160,9 @@
     }
   ],
   "id": 1723460,
-  "keywords": [],
+  "keywords": [
+    "crime documentary"
+  ],
   "languages": [
     {
       "code": "en",
@@ -89,9 +198,18 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "A Toxic Love Story",
   "overview": "A string of threatening emails escalates into a revenge plot involving a newly married US marshal and his ex-girlfriend.",
-  "popularity": 2.521,
-  "posterPath": "/9CmyFXKqQRVbGGxyJE6kp7fhrHa.jpg",
-  "rating": 6.4,
+  "popularity": 2.6715,
+  "posterPath": "/bKrqQGLlIM8qjCjWhHTg6AhrlsY.jpg",
+  "primaryTrailer": {
+    "key": "9k9SYlMy9qs",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-06-29",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 6.5,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -123,7 +241,7 @@
     }
   },
   "runtime": 91,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -133,12 +251,15 @@
   "videos": [
     {
       "key": "9k9SYlMy9qs",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-06-29",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 61,
+  "voteCount": 72,
   "watchProviders": {
     "AE": {
       "ads": [],

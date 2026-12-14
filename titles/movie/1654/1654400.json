@@ -10,14 +10,19 @@
   ],
   "companies": [
     {
-      "id": 76049,
-      "logoPath": "/tam9pIV4QK1ZPwdxBgtVkK1WTYC.png",
-      "name": "Cinema Foundation of Russia"
-    },
-    {
       "id": 46315,
       "logoPath": "/gVDwwgWNdinSiRWq3ncIGd8rBto.png",
       "name": "Voronezh Animation Studio"
+    },
+    {
+      "id": 54307,
+      "logoPath": "/c6zhUONn8UMP6vdDHXrxpGxuzh2.png",
+      "name": "Mars Media Entertainment"
+    },
+    {
+      "id": 318,
+      "logoPath": "/q0UG4oZERwIywJdDPF4lRlvdYGW.png",
+      "name": "CTB Film Company"
     }
   ],
   "countries": [
@@ -28,7 +33,98 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Alexey Zamyslov",
+      "Aleksey Tsitsilin",
+      "Olga Mayborodina"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 926899,
+        "posterPath": "/xhE1EYcD6U7m5R8AT7yf29CCxia.jpg",
+        "title": "The House",
+        "type": "movie"
+      },
+      {
+        "id": 377883,
+        "posterPath": "/AwCzt2CX3OmWfwvWQImHJMSF5fQ.jpg",
+        "title": "Kikoriki. Legend of the Golden Dragon",
+        "type": "movie"
+      },
+      {
+        "id": 426242,
+        "posterPath": "/ueIfY5LqYNBG1WVnkrZTdJq3TWc.jpg",
+        "title": "Where Is Anne Frank",
+        "type": "movie"
+      },
+      {
+        "id": 65215,
+        "posterPath": "/pgbMydwYuHlGcaASQMA963qpSH3.jpg",
+        "title": "Stewie Griffin: The Untold Story",
+        "type": "movie"
+      },
+      {
+        "id": 15035,
+        "posterPath": "/lmuw7qp5ldc0hOYx8HykhzAi8gH.jpg",
+        "title": "Fire and Ice",
+        "type": "movie"
+      },
+      {
+        "id": 13253,
+        "posterPath": "/bx8OVOBn5WP9TJJuOpRzyMCdzzb.jpg",
+        "title": "Futurama: Bender's Game",
+        "type": "movie"
+      },
+      {
+        "id": 511817,
+        "posterPath": "/5dsX6UAHqkQz1kiV8bs8SvjyVNa.jpg",
+        "title": "Wendell & Wild",
+        "type": "movie"
+      },
+      {
+        "id": 1716513,
+        "posterPath": "/vim76mMXig00YRxN2iGYJASoGkP.jpg",
+        "title": "Extreme Makeover: Homer Edition",
+        "type": "movie"
+      },
+      {
+        "id": 1029119,
+        "posterPath": "/hjVIpMS8gOEaLB87kpgEOqdDCrk.jpg",
+        "title": "Minions & More Volume 1",
+        "type": "movie"
+      },
+      {
+        "id": 595172,
+        "posterPath": "/vtfsNxAsDHElFvYHUc9Khwqg17Y.jpg",
+        "title": "The Pilgrim's Progress",
+        "type": "movie"
+      },
+      {
+        "id": 21290,
+        "posterPath": "/lJJ5ePSlmx3BZ8jFPndboIA60iH.jpg",
+        "title": "Strings",
+        "type": "movie"
+      },
+      {
+        "id": 270768,
+        "posterPath": "/mEtyZBbVl0sx0y1blYuVDgeNLkr.jpg",
+        "title": "Daredevil vs. Spider-Man",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Vladimir Nikolaev",
+      "Alexey Zamyslov",
+      "Korney Chukovsky"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -46,8 +142,9 @@
   ],
   "originalTitle": "Айболит",
   "overview": "Aibolit, who has been sent to a five-star hotel for forced rest, learns from Chi-Chi, a pet monkey, that an epidemic has begun among animals in Africa. Together with Chi-Chi, he goes to Africa in a hot air balloon, which takes tourists. Together they learn that the epidemic is the machinations of the evil robber Barmaley, who cannot deny his little daughter Leia anything.",
-  "popularity": 1.4925,
+  "popularity": 1.061,
   "posterPath": "/rZUw1SmgkZYMO1E0vYLT6ZUZ3WT.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -73,7 +170,7 @@
   },
   "releaseDates": {},
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,

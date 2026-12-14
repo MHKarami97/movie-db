@@ -60,6 +60,30 @@
       "id": 5913609,
       "name": "Fabio Espinosa",
       "profilePath": null
+    },
+    {
+      "character": "Jutge Cànoves",
+      "id": 935934,
+      "name": "Pep Tosar",
+      "profilePath": "/smKTVFGwQxxB7xViCg7pp3TST9R.jpg"
+    },
+    {
+      "character": "Toni García",
+      "id": 3350373,
+      "name": "Sergio Pozo",
+      "profilePath": "/zmbp1lwHFL8pzzIEKlYZf4NO3Uo.jpg"
+    },
+    {
+      "character": "Chiqui",
+      "id": 4330511,
+      "name": "Merche Heredia",
+      "profilePath": "/elGefZQIaDrXVebp5W1QDz5XMsK.jpg"
+    },
+    {
+      "character": "Quito",
+      "id": 1328059,
+      "name": "Toni Climent",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -94,7 +118,99 @@
     "imdbId": "tt36151341",
     "wikidataId": "Q138390379"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/3oLQ7vyfhvqANR51bnukJZG80TD.jpg",
+      "/9kFq3KxGGCxRwU7tk3qdrR0Bi7X.jpg",
+      "/kjfRHdIayOxP6xHBGizsFMwwqjm.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "David Ilundain"
+    ],
+    "homepage": "https://www.iniciafilms.com/en/mallorca-confidential/",
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1155324,
+        "posterPath": "/qtNdrKvD5MqvUbAQEja5WaKuVN1.jpg",
+        "title": "King Ivory",
+        "type": "movie"
+      },
+      {
+        "id": 31692,
+        "posterPath": "/oiKWmtkGVOHR9Z49qZkkDkCeKyO.jpg",
+        "title": "The Public Eye",
+        "type": "movie"
+      },
+      {
+        "id": 48129,
+        "posterPath": "/w4sxXgXpALEDFexRZE9cb3j8bb2.jpg",
+        "title": "Run",
+        "type": "movie"
+      },
+      {
+        "id": 1020662,
+        "posterPath": "/3u1idRG0En5tilIhsgiHl9D06OL.jpg",
+        "title": "Inside Man",
+        "type": "movie"
+      },
+      {
+        "id": 23847,
+        "posterPath": "/ooxttcglcMbcCX58jzXibGEybKB.jpg",
+        "title": "Across 110th Street",
+        "type": "movie"
+      },
+      {
+        "id": 1024627,
+        "posterPath": "/uj6BjK7OXSCDhg0AjC2duL34vwQ.jpg",
+        "title": "The System",
+        "type": "movie"
+      },
+      {
+        "id": 651589,
+        "posterPath": "/pUT5Fa1TskzkTmATpYGiW49PTEg.jpg",
+        "title": "Sky High",
+        "type": "movie"
+      },
+      {
+        "id": 1621552,
+        "posterPath": "/alpf5v4UqSFawPmG9RX03Or4BDk.jpg",
+        "title": "Facing El Chapo",
+        "type": "movie"
+      },
+      {
+        "id": 190955,
+        "posterPath": "/7tMuywiZUoaAihEIkCu3BAL1xPC.jpg",
+        "title": "Blood Ties",
+        "type": "movie"
+      },
+      {
+        "id": 1659087,
+        "posterPath": "/9ISjrhA38HpSSGtfiCk8lpziC3K.jpg",
+        "title": "180",
+        "type": "movie"
+      },
+      {
+        "id": 19092,
+        "posterPath": "/u23m3ILOMFRj0J7fKbmkioZPSqt.jpg",
+        "title": "Above the Rim",
+        "type": "movie"
+      },
+      {
+        "id": 950063,
+        "posterPath": "/cd4n38adySpFP6ANJQBoNdgMJZ3.jpg",
+        "title": "The Devil You Know",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Amèlia Mora"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -111,7 +227,9 @@
     }
   ],
   "id": 1447879,
-  "keywords": [],
+  "keywords": [
+    "drug cartel"
+  ],
   "languages": [
     {
       "code": "ca",
@@ -124,7 +242,7 @@
   ],
   "originalTitle": "Mallorca confidencial",
   "overview": "Mallorca, 2007. La Chusa, the matriarch of a shantytown, runs the drug market with the support of neighbors, traffickers, and police. But when she suffers a massive robbery, she sees her power and her family shaken.",
-  "popularity": 0.6711,
+  "popularity": 0.4712,
   "posterPath": "/v2kPpCxw4Dr2CLsOt6Yco1mS4LY.jpg",
   "primaryTrailer": null,
   "rating": 5.7,
@@ -152,7 +270,7 @@
   },
   "releaseDates": {},
   "runtime": 90,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -160,6 +278,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 15,
+  "voteCount": 16,
   "watchProviders": {}
 }

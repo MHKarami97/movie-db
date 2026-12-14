@@ -53,7 +53,7 @@
   "companies": [
     {
       "id": 54245,
-      "logoPath": null,
+      "logoPath": "/jmrowUTTvBR1KGmSehOQlQY9Iql.png",
       "name": "Silesia Film"
     },
     {
@@ -78,7 +78,96 @@
     "imdbId": "tt33265399",
     "wikidataId": "Q141751615"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/u5AF5GTdDwDAe4p4o5Y6wCmxzer.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Maciej Sobieszczański"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 77985,
+        "posterPath": "/tWDuhuZaH6lsCnkBYXuWxJPJnkI.jpg",
+        "title": "Maria's Lovers",
+        "type": "movie"
+      },
+      {
+        "id": 111473,
+        "posterPath": "/1qurTmuj36prAz4BG71hC9r2n02.jpg",
+        "title": "The Invisible Woman",
+        "type": "movie"
+      },
+      {
+        "id": 615115,
+        "posterPath": "/nI9tlSTnSn3YWIQl8ir3I0CgNnz.jpg",
+        "title": "The Secrets We Keep",
+        "type": "movie"
+      },
+      {
+        "id": 14061,
+        "posterPath": "/uo7ZDvipL2OZu6G44hDP0sjDZ9n.jpg",
+        "title": "The Edge of Love",
+        "type": "movie"
+      },
+      {
+        "id": 85654,
+        "posterPath": "/1lCi4gHuQmnqn5laJFYZZfaEW9F.jpg",
+        "title": "Fire with Fire",
+        "type": "movie"
+      },
+      {
+        "id": 14766,
+        "posterPath": "/riT2rqSggvjG2NeXFu4Z1KIvbul.jpg",
+        "title": "Affinity",
+        "type": "movie"
+      },
+      {
+        "id": 4415,
+        "posterPath": "/3TOgmlIY8X3WjIjvU7Z0jqeNkyU.jpg",
+        "title": "Les Misérables",
+        "type": "movie"
+      },
+      {
+        "id": 245700,
+        "posterPath": "/rnVhl1PFSOoW5c6UhZJZt5TV98p.jpg",
+        "title": "Mr. Turner",
+        "type": "movie"
+      },
+      {
+        "id": 45822,
+        "posterPath": "/dS5iYRI8zYbaqpuj72Z3zP8gCyu.jpg",
+        "title": "Little Rose",
+        "type": "movie"
+      },
+      {
+        "id": 426618,
+        "posterPath": "/omKzydOrom9kpdfQUE0G9Y9sPl0.jpg",
+        "title": "Where Hands Touch",
+        "type": "movie"
+      },
+      {
+        "id": 31619,
+        "posterPath": "/vTPZiHQDl7d67V9u7BSjiH3jwRL.jpg",
+        "title": "Against the Wall",
+        "type": "movie"
+      },
+      {
+        "id": 14687,
+        "posterPath": "/zoxl3RaZiCBmZIk3fmmw61rOV69.jpg",
+        "title": "Eichmann",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Maciej Sobieszczański"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -95,7 +184,11 @@
     }
   ],
   "id": 1325963,
-  "keywords": [],
+  "keywords": [
+    "imprisonment",
+    "post world war ii",
+    "1940s"
+  ],
   "languages": [
     {
       "code": "pl",
@@ -104,7 +197,7 @@
   ],
   "originalTitle": "Przez ścianę",
   "overview": "In November 1947, Wieslawa Pajdak was arrested for her activities in the anti-communist underground and sent to prison on Rakowiecka Street. A few days later, Jerzy Smiechowski was placed in the next cell. One night, they begin talking through the wall via Morse code. Although it's hard to believe, this is how they met and fell in love. They got engaged through a wall. Seven years later, they married in prison, where they met for the first time. They lived together for fifty years.",
-  "popularity": 0.6376,
+  "popularity": 0.4903,
   "posterPath": "/A5oOUvnBSqoAyYgxglVUuYRoDZp.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -132,7 +225,7 @@
   },
   "releaseDates": {},
   "runtime": 120,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

@@ -60,6 +60,30 @@
       "id": 130609,
       "name": "Jonno Roberts",
       "profilePath": "/6r8F57fYRgWWNVWp11B9a1E8qiS.jpg"
+    },
+    {
+      "character": "Doctor",
+      "id": 1683915,
+      "name": "Colin McColl",
+      "profilePath": null
+    },
+    {
+      "character": "Coachman",
+      "id": 6344017,
+      "name": "Paul Stroobant",
+      "profilePath": null
+    },
+    {
+      "character": "Valet",
+      "id": 6344019,
+      "name": "John Davern",
+      "profilePath": null
+    },
+    {
+      "character": "Wilkie",
+      "id": 6344025,
+      "name": "Elliot Andrews",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -98,7 +122,113 @@
     "imdbId": "tt15284556",
     "wikidataId": "Q131613343"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/fAVvEWnBCmJMouBvtXR35fg62xN.jpg",
+      "/jgZwLB4izcs64560nnlVcxkHpSD.jpg",
+      "/c4w0cHapoKndfq4fXnDoUyW90Xd.jpg",
+      "/vSMNXxV60q9rTUyjEJo0lIJdQfX.jpg",
+      "/12wWWXylSEGoBXT63IQEVSMtget.jpg",
+      "/sdyFxaJbWPgmsHwWjy6HfwWbBTT.jpg",
+      "/f6AH7uQJ2BmDI8sCE6Xa4qr5WIu.jpg",
+      "/m7ACekqoGmAshCdz8kX9NBf8z8q.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Taratoa Stappard"
+    ],
+    "networks": [],
+    "posters": [
+      "/tD9yi1i2t6cgXDrqaBRzjUy7bEX.jpg",
+      "/a2grH0utOOUIVA6YydwvAZdHvru.jpg",
+      "/cbi0Zk6al2CbmN87MmaPU6v58jF.jpg",
+      "/adqbx2gz6Uemc4TFVndrTRt4Bj1.jpg",
+      "/vQR8BKSHzykKqMr9j0grlk8Hleu.jpg",
+      "/kofb4wRbpzg71vjcPu1HDwcDweo.jpg",
+      "/kbhqPDnqGBfmTf5Yu5f8fBj6tfp.jpg",
+      "/hUS1ZdRTfmQygDXuJNTxJjC8QhR.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 772973,
+        "posterPath": "/p1hH2FXEUHuY5kzm9bEBxEmdD8D.jpg",
+        "title": "The Inhabitant",
+        "type": "movie"
+      },
+      {
+        "id": 33195,
+        "posterPath": "/qH3QzgkqJYcTVs5QoH9SOE80B8q.jpg",
+        "title": "Triage",
+        "type": "movie"
+      },
+      {
+        "id": 35280,
+        "posterPath": "/aD6ucPw41W8RImWzFSFeWkHrpiR.jpg",
+        "title": "The Other",
+        "type": "movie"
+      },
+      {
+        "id": 29143,
+        "posterPath": "/b6njtFr9IkmJGzwCkZWpDIYI1oC.jpg",
+        "title": "Eyes of Laura Mars",
+        "type": "movie"
+      },
+      {
+        "id": 1381027,
+        "posterPath": "/eWb841fMkSNly5gfL9J1N0xzVYI.jpg",
+        "title": "Good Boy",
+        "type": "movie"
+      },
+      {
+        "id": 72432,
+        "posterPath": "/sQD8NLW8ZsKHZMx9n7dLHSDgseH.jpg",
+        "title": "Puncture",
+        "type": "movie"
+      },
+      {
+        "id": 1081208,
+        "posterPath": "/kz6oqKyKCjmR8V1JdnF9brp9DSn.jpg",
+        "title": "The Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 681986,
+        "posterPath": "/mA6Vztb6ZkcQq8GiOpePWqQGMDy.jpg",
+        "title": "The Last Thing Mary Saw",
+        "type": "movie"
+      },
+      {
+        "id": 1082063,
+        "posterPath": "/ri9cazZeb7QKlmJpLZ7PpJelHb.jpg",
+        "title": "Amelia’s Children",
+        "type": "movie"
+      },
+      {
+        "id": 1339206,
+        "posterPath": "/t45V9B1kSvwVpupWie1t9e1YWXe.jpg",
+        "title": "The Surrender",
+        "type": "movie"
+      },
+      {
+        "id": 51245,
+        "posterPath": "/pEh8Dz0bNnwULHXbZPhD84vtaM2.jpg",
+        "title": "Inseparable",
+        "type": "movie"
+      },
+      {
+        "id": 71373,
+        "posterPath": "/y7SL4Tl0I2iv6sCZuKYNluTEtJz.jpg",
+        "title": "Black Rainbow",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Taratoa Stappard"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": 53,
   "genres": [
     {
@@ -115,7 +245,14 @@
     }
   ],
   "id": 1364953,
-  "keywords": [],
+  "keywords": [
+    "mysterious",
+    "shocking",
+    "candid",
+    "suspenseful",
+    "enraged",
+    "informative"
+  ],
   "languages": [
     {
       "code": "en",
@@ -155,7 +292,7 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Mārama",
   "overview": "1859. When a young Māori woman is summoned from New Zealand to North Yorkshire, she uncovers her horrific colonial heritage and is compelled to confront and destroy the titled Englishman who devastated her family.",
-  "popularity": 2.5342,
+  "popularity": 2.4971,
   "posterPath": "/tD9yi1i2t6cgXDrqaBRzjUy7bEX.jpg",
   "primaryTrailer": {
     "key": "qRQrXmHW8p4",
@@ -201,7 +338,7 @@
     }
   },
   "runtime": 89,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "A Māori gothic story of retribution.",
   "theatricalDate": "2026-04-17",

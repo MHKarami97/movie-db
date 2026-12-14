@@ -1,18 +1,186 @@
 {
   "backdropPath": "/3rjqVljJbyOffiadO6DpX2xW0qZ.jpg",
-  "cast": [],
-  "companies": [],
-  "countries": [],
+  "cast": [
+    {
+      "character": "Beth",
+      "id": 1155671,
+      "name": "Maria Rossing",
+      "profilePath": "/gZp7e0l0GUCO84aeVTBP7AQtefd.jpg"
+    },
+    {
+      "character": "Rita",
+      "id": 6120,
+      "name": "Bodil Jørgensen",
+      "profilePath": "/kRkN87GCdgQGFOhsPltP4rAiqJq.jpg"
+    },
+    {
+      "character": "Judy",
+      "id": 2040126,
+      "name": "Rikke Bilde",
+      "profilePath": "/yrTORThdpftIdclN2IbFVhtKUlB.jpg"
+    },
+    {
+      "character": "Poul-Erik",
+      "id": 1184,
+      "name": "Anders W. Berthelsen",
+      "profilePath": "/yEaRQLSOTcGsVHCkKEusb6PfUCE.jpg"
+    },
+    {
+      "character": "Ricardo",
+      "id": 1515583,
+      "name": "Marco Grimnitz",
+      "profilePath": "/yN6QAzz3eSUu6BZfwzQvJLXDf8u.jpg"
+    },
+    {
+      "character": "Kalle",
+      "id": 219770,
+      "name": "Jimmy Jørgensen",
+      "profilePath": "/pH4T3pYcLqCvKuzpgt1ZPbKxoDR.jpg"
+    },
+    {
+      "character": "Niller",
+      "id": 1546915,
+      "name": "Jesper Riefensthal",
+      "profilePath": "/9WERVhBcbauIBUZrIErVmOj5wz4.jpg"
+    },
+    {
+      "character": "Harald",
+      "id": 88145,
+      "name": "Peter Schrøder",
+      "profilePath": "/3q1XG8FoKCl0x3d10gAWeA4GqA5.jpg"
+    },
+    {
+      "character": "Ebbe",
+      "id": 4455,
+      "name": "Ulrich Thomsen",
+      "profilePath": "/qjXAPbuO8CicunlQs07c1fbFG67.jpg"
+    }
+  ],
+  "companies": [
+    {
+      "id": 48986,
+      "logoPath": null,
+      "name": "Scanbox"
+    },
+    {
+      "id": 640,
+      "logoPath": null,
+      "name": "FilmFyn"
+    }
+  ],
+  "countries": [
+    {
+      "code": "DK",
+      "name": "Denmark"
+    }
+  ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt40226198"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/3rjqVljJbyOffiadO6DpX2xW0qZ.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Henrik Ruben Genz"
+    ],
+    "networks": [],
+    "posters": [
+      "/pWey5k2DF5zJPrjpHBHRwXrGfvo.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1077661,
+        "posterPath": "/i4vkr30zcBnVH2XCXUxyuFTX5JR.jpg",
+        "title": "The Adults",
+        "type": "movie"
+      },
+      {
+        "id": 259956,
+        "posterPath": "/h2V85AL6bt5jQi7rLHKy9CSLlFd.jpg",
+        "title": "About Alex",
+        "type": "movie"
+      },
+      {
+        "id": 419459,
+        "posterPath": "/p7RVsyi67S95RyNJjX99E1MaOsA.jpg",
+        "title": "Landline",
+        "type": "movie"
+      },
+      {
+        "id": 436459,
+        "posterPath": "/uJMknKxZagbhAYiiMjEaFnsZzRR.jpg",
+        "title": "Almost Friends",
+        "type": "movie"
+      },
+      {
+        "id": 1220515,
+        "posterPath": "/uDMrdPAQHjvbSxFiYrWWVE3dYrD.jpg",
+        "title": "Treasure",
+        "type": "movie"
+      },
+      {
+        "id": 833257,
+        "posterPath": "/ziDXGs2Up7o51Lp55zAeyrQo6JH.jpg",
+        "title": "Juniper",
+        "type": "movie"
+      },
+      {
+        "id": 88057,
+        "posterPath": "/lRDn3rLSYPiLPurOOWYy3iCMFet.jpg",
+        "title": "A Beginner's Guide to Endings",
+        "type": "movie"
+      },
+      {
+        "id": 28059,
+        "posterPath": "/7PdRbG09K9JHYyOwwCSn3OdJb0N.jpg",
+        "title": "SubUrbia",
+        "type": "movie"
+      },
+      {
+        "id": 542714,
+        "posterPath": "/b7tHjke4TIaFWuzg26FwsACHUUC.jpg",
+        "title": "Sometimes Always Never",
+        "type": "movie"
+      },
+      {
+        "id": 889598,
+        "posterPath": "/hQPk5oULFxeezq5Viq9SqjLoeDG.jpg",
+        "title": "An Irish Goodbye",
+        "type": "movie"
+      },
+      {
+        "id": 660609,
+        "posterPath": "/neUgCuBhafxYQyXTKxwjQejqqa7.jpg",
+        "title": "Uncorked",
+        "type": "movie"
+      },
+      {
+        "id": 829774,
+        "posterPath": "/zXr6AziPii0NFpbTANNpLrOPxRP.jpg",
+        "title": "Somewhere in Queens",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Henrik Ruben Genz",
+      "Bo Hr. Hansen",
+      "Ninna Tangaa"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
       "id": 18,
       "name": "Drama"
+    },
+    {
+      "id": 35,
+      "name": "Comedy"
     }
   ],
   "id": 1762653,
@@ -23,10 +191,44 @@
       "name": "Danish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Anders W. Berthelsen",
+      "Rikke Bilde",
+      "Marco Grimnitz"
+    ],
+    "country": "Denmark",
+    "director": "Henrik Ruben Genz",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt40226198",
+    "language": "Danish",
+    "plot": "Who in a group of siblings takes responsibility when an aging father can no longer manage to live by himself? Three sisters rejoin at their father's house. Forced to face each other, they are soon called back in their old sibling ...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTJjOWQzZGItYzUxZi00YzZhLThjODctNTBmMGM3MTIzMWEzXkEyXkFqcGc@._V1_QL75_UX444_.jpg",
+    "released": "07 Jan 2027",
+    "writers": [
+      "Henrik Ruben Genz",
+      "Bo Hr. Hansen",
+      "Ninna Tangaa"
+    ],
+    "year": "2027"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Hvad stiller vi op med far?",
-  "overview": "",
-  "popularity": 0.6055,
-  "posterPath": "/pWey5k2DF5zJPrjpHBHRwXrGfvo.jpg",
+  "overview": "Who in a group of siblings takes responsibility when an aging father can no longer manage to live by himself? Three sisters rejoin at their father's house. Forced to face each other, they are soon called back in their old sibling roles.",
+  "popularity": 1.34,
+  "posterPath": "/mIALeEZB7hKJ3rKXx82SC4l0FwP.jpg",
+  "primaryTrailer": {
+    "key": "4J2nonoRAZM",
+    "language": "en",
+    "name": "HVAD STILLER VI OP MED FAR? trailer - biografpremiere 7. januar 2027",
+    "official": true,
+    "publishedAt": "2026-10-09",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -52,14 +254,24 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,
   "title": "Hvad stiller vi op med far?",
   "translations": {},
   "type": "movie",
-  "videos": [],
+  "videos": [
+    {
+      "key": "4J2nonoRAZM",
+      "language": "en",
+      "name": "HVAD STILLER VI OP MED FAR? trailer - biografpremiere 7. januar 2027",
+      "official": true,
+      "publishedAt": "2026-10-09",
+      "size": 1080,
+      "type": "Trailer"
+    }
+  ],
   "voteCount": 0,
   "watchProviders": {}
 }

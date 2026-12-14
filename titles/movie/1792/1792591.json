@@ -50,7 +50,96 @@
     "imdbId": "tt28024961",
     "instagramId": "atesseries"
   },
-  "fetchedAt": 1793504874718,
+  "extra": {
+    "backdrops": [
+      "/zJQbnp2A7inVG0h1FgBKy0wO5XA.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Savaş Satış"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 758935,
+        "posterPath": "/kWOXx85fcVm408Cpg0Tw5NhDA4f.jpg",
+        "title": "Blindfire",
+        "type": "movie"
+      },
+      {
+        "id": 256474,
+        "posterPath": "/zLqmFJWiXnkhKFmx1dbsARwNWgu.jpg",
+        "title": "In the Blood",
+        "type": "movie"
+      },
+      {
+        "id": 27953,
+        "posterPath": "/q8mpVlzCOoF92bHICJkJQGodqVN.jpg",
+        "title": "For Love and Honor",
+        "type": "movie"
+      },
+      {
+        "id": 13054,
+        "posterPath": "/k8lbsM0Nl0c1Qp7NnARWjS6TTRA.jpg",
+        "title": "Rise of the Footsoldier",
+        "type": "movie"
+      },
+      {
+        "id": 245527,
+        "posterPath": "/mnvkok7eVau9Fg8BMDuwmk8JCZw.jpg",
+        "title": "Convict",
+        "type": "movie"
+      },
+      {
+        "id": 36884,
+        "posterPath": "/3r3ENoHaOt4dUrqRKiKa3sqfMa0.jpg",
+        "title": "No Retreat, No Surrender 3: Blood Brothers",
+        "type": "movie"
+      },
+      {
+        "id": 10877,
+        "posterPath": "/tGIJhBejmredgUZRNdteZyiahag.jpg",
+        "title": "Exit Wounds",
+        "type": "movie"
+      },
+      {
+        "id": 512239,
+        "posterPath": "/elf6HOIOAwMlxc4ZBsprEc5VQHc.jpg",
+        "title": "The Corrupted",
+        "type": "movie"
+      },
+      {
+        "id": 4413,
+        "posterPath": "/tdbOFY9ZnmOcxbNThJqGaIGCOow.jpg",
+        "title": "The Brave One",
+        "type": "movie"
+      },
+      {
+        "id": 627076,
+        "posterPath": "/1XixAUZcBhdqxqkDAimbZQcLnHE.jpg",
+        "title": "Savage",
+        "type": "movie"
+      },
+      {
+        "id": 6723,
+        "posterPath": "/pr37i12Qe1gGxMBf6GTIDZvfFIT.jpg",
+        "title": "The Rookie",
+        "type": "movie"
+      },
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Savaş Satış"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -67,7 +156,10 @@
     }
   ],
   "id": 1792591,
-  "keywords": [],
+  "keywords": [
+    "revenge",
+    "intikam"
+  ],
   "languages": [
     {
       "code": "tr",
@@ -85,8 +177,9 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Ateş",
   "overview": "After his older brother, Chief Inspector Ali, is killed in the line of duty, Special Forces Major Ateş sets out to uncover the shadowy organization responsible for his death. As his investigation brings him closer to the truth, he faces increasingly dangerous challenges that threaten both his personal life and military career. Driven by grief and a desire for justice, Ateş finds himself caught in a growing conflict between doing what is right and seeking revenge.",
-  "popularity": 2.3727,
+  "popularity": 1.6618,
   "posterPath": "/wvccdxZHLR3QHGQEdDoHEZronup.jpg",
+  "primaryTrailer": null,
   "rating": 8.2,
   "regionGaps": {
     "AE": {
@@ -112,7 +205,7 @@
   },
   "releaseDates": {},
   "runtime": 94,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Between justice and revenge, the line begins to blur.",
   "theatricalDate": null,

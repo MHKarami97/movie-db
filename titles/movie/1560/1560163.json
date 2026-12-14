@@ -60,6 +60,12 @@
       "id": 927732,
       "name": "Oleksii Vertynskyi",
       "profilePath": "/xhlUbcJF6xnKieDB2dgEEFVRvjo.jpg"
+    },
+    {
+      "character": "",
+      "id": 1688976,
+      "name": "Anna Salivanchuk",
+      "profilePath": "/fpxcarhpTdg0gUoz5xvh9yNqT55.jpg"
     }
   ],
   "companies": [
@@ -82,7 +88,92 @@
     "instagramId": "heavenlyoffice.movie",
     "wikidataId": "Q139575621"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Artur Lerman"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 668461,
+        "posterPath": "/tfae1vtjzlE73DPJGlHq88sZKX3.jpg",
+        "title": "Slumberland",
+        "type": "movie"
+      },
+      {
+        "id": 621870,
+        "posterPath": "/qnO3aXSqkKCDw5cEVyNUDexI4NJ.jpg",
+        "title": "Secret Society of Second-Born Royals",
+        "type": "movie"
+      },
+      {
+        "id": 832502,
+        "posterPath": "/i6ye8ueFhVE5pXatgyRrZ83LBD8.jpg",
+        "title": "The Monkey King",
+        "type": "movie"
+      },
+      {
+        "id": 51939,
+        "posterPath": "/QkWtQ5Vle4w8MzgpsLtwDpw28q.jpg",
+        "title": "Beat the Devil",
+        "type": "movie"
+      },
+      {
+        "id": 24884,
+        "posterPath": "/9HWUhtFd2QBvFNmI8nbWcv1apgs.jpg",
+        "title": "B.O.B.'s Big Break",
+        "type": "movie"
+      },
+      {
+        "id": 981848,
+        "posterPath": "/5Z9KqbOA8WbInbmB0TsO62L7QIy.jpg",
+        "title": "Double Threat",
+        "type": "movie"
+      },
+      {
+        "id": 416153,
+        "posterPath": "/5YHjyjd2N0ZXcnGuB8G1nIa6h9t.jpg",
+        "title": "Arctic Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 560044,
+        "posterPath": "/9WrMmjdZvpxLQh1tCQ9tOd1asOb.jpg",
+        "title": "The Willoughbys",
+        "type": "movie"
+      },
+      {
+        "id": 25132,
+        "posterPath": "/mgVuriiCXK1cGoXzZD7kO9w28DF.jpg",
+        "title": "Shorts",
+        "type": "movie"
+      },
+      {
+        "id": 1130818,
+        "posterPath": "/itUAkQmihFmRxMYTa3AkvIzMCV4.jpg",
+        "title": "Sheroes",
+        "type": "movie"
+      },
+      {
+        "id": 15909,
+        "posterPath": "/1KCgtq413cBz1qgMT0gkPX67xzZ.jpg",
+        "title": "Kermit's Swamp Years",
+        "type": "movie"
+      },
+      {
+        "id": 1832,
+        "posterPath": "/oxhHl2YokTqcP44QK5tiTgjgLgk.jpg",
+        "title": "Dogma",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -108,8 +199,9 @@
   ],
   "originalTitle": "Ігри небесної канцелярії",
   "overview": "Four carefree bachelors get into a car accident after a night of partying and find themselves in purgatory — a world of endless bureaucracy and chaotic digital reforms. At the Heaven’s Office, they receive their sentence: a direct express train to hell. Using their charm, they convince the purgatory secretary to give them a chance — seven days on Earth to atone for their sins. But once back, they realize they’ve fallen into a trap hidden in the perfectly ironic fine print of heaven.",
-  "popularity": 0.554,
+  "popularity": 0.7924,
   "posterPath": "/uzlAITkr60f4vzPNqPfj2wZHNrb.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -135,7 +227,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,

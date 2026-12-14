@@ -2,7 +2,7 @@
   "backdropPath": "/9j9DtcTGSSZJVrimys2emN5kVh3.jpg",
   "cast": [
     {
-      "character": "Ranjan Dubey",
+      "character": "Ranjan",
       "id": 1179460,
       "name": "Pankaj Tripathi",
       "profilePath": "/429hnZC7O6GEDs7DWHdYMI27h8I.jpg"
@@ -14,22 +14,46 @@
       "profilePath": "/916bFZvv5LjB1C3ZuJRrMfvs7oa.jpg"
     },
     {
-      "character": "",
+      "character": "Rajaram",
       "id": 230440,
       "name": "Brijendra Kala",
       "profilePath": "/wogG1hX0EHzAhnfnGpN3tY3Ch6n.jpg"
     },
     {
-      "character": "",
+      "character": "Tamanna",
       "id": 2163264,
       "name": "Sunita Rajwar",
       "profilePath": "/cEhnGiU6arxA4vxZCUspFWDP76F.jpg"
     },
     {
-      "character": "",
+      "character": "Harishankar",
       "id": 1758521,
       "name": "Vijayant Kohli",
       "profilePath": "/dzzewlf0Z5dEkVxu4QkH86xUEx4.jpg"
+    },
+    {
+      "character": "Bhoop Singh",
+      "id": 86064,
+      "name": "Mukesh Tiwari",
+      "profilePath": "/37GTjltEJHpi1lQmLmHKJYTpxjj.jpg"
+    },
+    {
+      "character": "Babita",
+      "id": 2271007,
+      "name": "Neelu Dogra",
+      "profilePath": null
+    },
+    {
+      "character": "Chaurasiya",
+      "id": 3569137,
+      "name": "Kumar Saurabh",
+      "profilePath": null
+    },
+    {
+      "character": "Babli",
+      "id": 6650776,
+      "name": "Simran Awasthi",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -52,9 +76,106 @@
   ],
   "digitalDate": null,
   "externalIds": {
-    "imdbId": "tt37200939"
+    "imdbId": "tt37200939",
+    "wikidataId": "Q142173345"
   },
-  "fetchedAt": 1794511516390,
+  "extra": {
+    "backdrops": [
+      "/9j9DtcTGSSZJVrimys2emN5kVh3.jpg",
+      "/PPjNOAXZBCbW1EiOobqbZa9HBo.jpg",
+      "/fJhbT2QyqC1zZ5apUyaFVfqoGhP.jpg",
+      "/7j6Krwf0AyPHldoowHkdLphHjxE.jpg",
+      "/tez7bvfUwniF07SQm1W3ivtWbxa.jpg",
+      "/eS7fj8cQQBSi7NpuLHHRHplXeD4.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Varun V. Sharma"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 800301,
+        "posterPath": "/uJJYCo87r6qtsaTRENatoYuE9pI.jpg",
+        "title": "What's Love Got to Do with It?",
+        "type": "movie"
+      },
+      {
+        "id": 818612,
+        "posterPath": "/mFeXAZ1oOECPqEu8c2i4L5LmNyY.jpg",
+        "title": "Wedding Season",
+        "type": "movie"
+      },
+      {
+        "id": 627103,
+        "posterPath": "/5NyNfNop1gOLapYUdCA2VwCwbvk.jpg",
+        "title": "Love, Weddings & Other Disasters",
+        "type": "movie"
+      },
+      {
+        "id": 1167725,
+        "posterPath": "/1yDSZj3EE63u0XjqGmmx1urZc04.jpg",
+        "title": "Love Is in the Air",
+        "type": "movie"
+      },
+      {
+        "id": 36515,
+        "posterPath": "/fEKnwl4m8DRn7MkAqWIt6RN2y67.jpg",
+        "title": "The Prince & Me 4: The Elephant Adventure",
+        "type": "movie"
+      },
+      {
+        "id": 590401,
+        "posterPath": "/8EHL6nt0sWwEPi8pI0x4u4Jb5oE.jpg",
+        "title": "De De Pyaar De",
+        "type": "movie"
+      },
+      {
+        "id": 45002,
+        "posterPath": "/5TO4G6CZMxWeHfGqJhuc0Y0MPl2.jpg",
+        "title": "Chamatkar",
+        "type": "movie"
+      },
+      {
+        "id": 20495,
+        "posterPath": "/9PqBPlaO5wLI7LPMaJNLoIiSSSA.jpg",
+        "title": "Mujhse Shaadi Karogi",
+        "type": "movie"
+      },
+      {
+        "id": 24827,
+        "posterPath": "/zDpPrcBTVmbFoKcI2TSuhhdoTa0.jpg",
+        "title": "Ajab Prem Ki Ghazab Kahani",
+        "type": "movie"
+      },
+      {
+        "id": 16899,
+        "posterPath": "/1VO09so985ZSbEj0JnuebHMqTip.jpg",
+        "title": "Easy Virtue",
+        "type": "movie"
+      },
+      {
+        "id": 806643,
+        "posterPath": "/p8i1MN7DiqHWVGLluRUaPqEOyhb.jpg",
+        "title": "This Little Love of Mine",
+        "type": "movie"
+      },
+      {
+        "id": 22100,
+        "posterPath": "/wm2TaGTXpy30WNLuZaqagIMbf1K.jpg",
+        "title": "Watching the Detectives",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Brijendra Kala",
+      "Varun V. Sharma",
+      "Ali Abbas Zafar"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -96,10 +217,19 @@
   },
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "पारिवारिक मनुरंजन",
-  "overview": "Lucknow's most eligible bachelor finds unexpected love when his charming househelp enters his life, sparking romance, laughs and twists.",
-  "popularity": 2.8912,
+  "overview": "Ranjan Dubey, Lucknow's most eligible bachelor, finds his search for a bride taking an unexpected turn when Helen, his charming new househelp, walks into his life. With everyone having an opinion on this unlikely duo, will their companionship blossom into love?",
+  "popularity": 3.5616,
   "posterPath": "/2gKGkD0pN2Ss9LrHA6tv5hEjHOs.jpg",
-  "rating": 0,
+  "primaryTrailer": {
+    "key": "ym4y_aPk0io",
+    "language": "en",
+    "name": "Parivarik ManuRanjan | Official Trailer | Sony LIV | Streaming from 13 November",
+    "official": true,
+    "publishedAt": "2026-11-05",
+    "size": 2160,
+    "type": "Trailer"
+  },
+  "rating": 4.2,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -123,8 +253,8 @@
     }
   },
   "releaseDates": {},
-  "runtime": 115,
-  "schemaVersion": 2,
+  "runtime": 114,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -134,17 +264,23 @@
   "videos": [
     {
       "key": "ym4y_aPk0io",
+      "language": "en",
       "name": "Parivarik ManuRanjan | Official Trailer | Sony LIV | Streaming from 13 November",
       "official": true,
+      "publishedAt": "2026-11-05",
+      "size": 2160,
       "type": "Trailer"
     },
     {
       "key": "Rem5PB5kR1U",
+      "language": "en",
       "name": "Official Teaser",
       "official": true,
+      "publishedAt": "2026-10-23",
+      "size": 1080,
       "type": "Teaser"
     }
   ],
-  "voteCount": 0,
+  "voteCount": 6,
   "watchProviders": {}
 }

@@ -60,6 +60,36 @@
       "id": 5169515,
       "name": "Harleen Sahota",
       "profilePath": "/kSS15CZt755bgROm4BtTKOQOnpq.jpg"
+    },
+    {
+      "character": "Tomo",
+      "id": 3632271,
+      "name": "Lore Adewusi",
+      "profilePath": "/ekQVd2ZWFSCTndJ3MIOUsWasxQN.jpg"
+    },
+    {
+      "character": "Baby Charlie",
+      "id": 6506879,
+      "name": "Macaule-Cole Jonson",
+      "profilePath": null
+    },
+    {
+      "character": "Mrs Cusack",
+      "id": 211617,
+      "name": "Eleanor Methven",
+      "profilePath": "/pmmASxBlc2bkXSUCmD45OlavpDB.jpg"
+    },
+    {
+      "character": "Ferry Passenger (uncredited)",
+      "id": 5231296,
+      "name": "Ian Dillon",
+      "profilePath": "/wAomisp4Sk8X3JcI6SecNWd5h86.jpg"
+    },
+    {
+      "character": "Pub Patron (uncredited)",
+      "id": 5848502,
+      "name": "Eleanor Jordan O'Farrell",
+      "profilePath": "/77xW67Uz4BI7E8PjSg84bYuMlOF.jpg"
     }
   ],
   "companies": [
@@ -118,7 +148,105 @@
     "imdbId": "tt31216533",
     "wikidataId": "Q130532686"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [
+      "/zpH5kZbQYcbRFTurvptemtFozy0.jpg",
+      "/smTYZM6iSRwB9BJXFkOTQ0rG1VM.jpg",
+      "/yXmTH6JXKe2OFpVGDsdxeUlDOnH.jpg",
+      "/hoERFO3qpUVZU5LYDBCSeEJDYqL.jpg",
+      "/mv0xh2HEhqjO1z8EzUEuMivUBv.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Morgan Matthews"
+    ],
+    "networks": [],
+    "posters": [
+      "/FhRosui9MSdxdyD3h0skOFhqED.jpg",
+      "/cS753kqnrgJYgdhusx2t2wVGb21.jpg",
+      "/9HWmzAlXqSaCUlVmB8XRvfZjHel.jpg",
+      "/znklqX5UeCcefjB5JtxKv2m7D0L.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 509932,
+        "posterPath": "/mF2ZYPwhMwRp1rJSCI7KKIkw4fc.jpg",
+        "title": "The True Adventures of Wolfboy",
+        "type": "movie"
+      },
+      {
+        "id": 1233655,
+        "posterPath": "/s1SNVyTWWmvpWK439bOrRF9xywS.jpg",
+        "title": "Omaha",
+        "type": "movie"
+      },
+      {
+        "id": 30177,
+        "posterPath": "/oFmmEyjD3tnA8NbbasfeDFMaAjY.jpg",
+        "title": "A Tree Grows in Brooklyn",
+        "type": "movie"
+      },
+      {
+        "id": 21291,
+        "posterPath": "/l43BVUdXxbsSt3stBgiW53Dql1n.jpg",
+        "title": "Dad",
+        "type": "movie"
+      },
+      {
+        "id": 591629,
+        "posterPath": "/uGLbtsn1yzRMe8rTVN8jGo4naYf.jpg",
+        "title": "Lady Driver",
+        "type": "movie"
+      },
+      {
+        "id": 575773,
+        "posterPath": "/8Mg4ew6drIax6ZmeY22dxM8ujBk.jpg",
+        "title": "Rocks",
+        "type": "movie"
+      },
+      {
+        "id": 460064,
+        "posterPath": "/5L9bDg7f3AycCagYwgwaKa52yKe.jpg",
+        "title": "Edie",
+        "type": "movie"
+      },
+      {
+        "id": 1102493,
+        "posterPath": "/rdcO38cbWFg002nXg5QYtk7Tz4L.jpg",
+        "title": "Small Things Like These",
+        "type": "movie"
+      },
+      {
+        "id": 80219,
+        "posterPath": "/oI6BivZQsKj5uZLsudJOke8rc1S.jpg",
+        "title": "Homeless to Harvard: The Liz Murray Story",
+        "type": "movie"
+      },
+      {
+        "id": 448677,
+        "posterPath": "/1tYVrPAplzu642OgNCkhHUy0gcC.jpg",
+        "title": "Head Full of Honey",
+        "type": "movie"
+      },
+      {
+        "id": 205220,
+        "posterPath": "/eBUv2GmGdXmCk1AaSOmyiu70hN8.jpg",
+        "title": "Philomena",
+        "type": "movie"
+      },
+      {
+        "id": 36040,
+        "posterPath": "/24vooYt5StgtgcQObVr1GHuM5gy.jpg",
+        "title": "Walkabout",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Malcolm Campbell"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": null,
   "genres": [
     {
@@ -127,7 +255,13 @@
     }
   ],
   "id": 1242876,
-  "keywords": [],
+  "keywords": [
+    "based on novel or book",
+    "road trip",
+    "ireland",
+    "broken family",
+    "teen runaway"
+  ],
   "languages": [
     {
       "code": "en",
@@ -153,7 +287,7 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "500 Miles",
   "overview": "A broken family is forced to come together when 16-year-old Finn and his livewire younger brother Charlie run away from trouble at home in England to reach their estranged grandfather on Ireland’s stunning and wild west coast.",
-  "popularity": 2.3797,
+  "popularity": 3.0556,
   "posterPath": "/FhRosui9MSdxdyD3h0skOFhqED.jpg",
   "primaryTrailer": {
     "key": "M0pP7xKvFJ0",
@@ -193,7 +327,7 @@
     }
   },
   "runtime": 102,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Hope will lead you home.",
   "theatricalDate": "2026-06-26",

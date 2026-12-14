@@ -60,6 +60,36 @@
       "id": 2958261,
       "name": "Igor Latta",
       "profilePath": null
+    },
+    {
+      "character": "Adam",
+      "id": 5664574,
+      "name": "Samuel Ducár",
+      "profilePath": "/l1l6iBB7mnoWTPJvsW4Jn9qUMNM.jpg"
+    },
+    {
+      "character": "Koloman",
+      "id": 1191713,
+      "name": "Cyril Drozda",
+      "profilePath": "/mP9boCIO3gJctrF3WxNtzvu6Jsq.jpg"
+    },
+    {
+      "character": "Michaela",
+      "id": 3949565,
+      "name": "Zdenka Kvasková",
+      "profilePath": null
+    },
+    {
+      "character": "Teacher",
+      "id": 3017196,
+      "name": "Marián Marko",
+      "profilePath": null
+    },
+    {
+      "character": "Doctor",
+      "id": 1551028,
+      "name": "Ivan Krúpa",
+      "profilePath": "/e29cD5bjGfHDCMruF4Hd7olIRk9.jpg"
     }
   ],
   "companies": [
@@ -109,7 +139,107 @@
     "instagramId": "filmpotopa",
     "wikidataId": "Q139881235"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/juGU6Im5v4L8tpuqPVEDatwwfio.jpg",
+      "/AiohUJHjy1q2OZfH41plACNWGSy.jpg",
+      "/zJcoroOjCT0RtDwHGb7AXgiCWgn.jpg",
+      "/eMtC6SJruFCRMfbJezWdPcvQP1K.jpg",
+      "/6q8xtZPS0MJEQuHLAuQISGHVQiP.jpg",
+      "/uNKUjxeNir7reqdnijJIINec0Yo.jpg",
+      "/mjDh51dVj8rILH6Uc40sqBuJusR.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Martin Gonda"
+    ],
+    "homepage": "https://en.filmpotopa.sk/",
+    "networks": [],
+    "posters": [
+      "/qtom3MULMUp4vFA3rEkTwEIfWVe.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 461115,
+        "posterPath": "/dAm0OgBJIuWq5HU9r3iQCenYuvA.jpg",
+        "title": "Radium Girls",
+        "type": "movie"
+      },
+      {
+        "id": 70925,
+        "posterPath": "/tMOAXwYuXCCmj7DvJW1e3Wafeib.jpg",
+        "title": "Oranges and Sunshine",
+        "type": "movie"
+      },
+      {
+        "id": 1243381,
+        "posterPath": "/wpApuf1xky92ug8n5mP5aP7DiDy.jpg",
+        "title": "Mary",
+        "type": "movie"
+      },
+      {
+        "id": 58882,
+        "posterPath": "/lhhlq19I9BjcfmGLZc7SzHQULo0.jpg",
+        "title": "Snow Flower and the Secret Fan",
+        "type": "movie"
+      },
+      {
+        "id": 684281,
+        "posterPath": "/j2QwbzBQNEw0Wx8ijiCqDZv3TVP.jpg",
+        "title": "Adventures of a Mathematician",
+        "type": "movie"
+      },
+      {
+        "id": 227859,
+        "posterPath": "/yk8xDUbvnJIElgnkW3YZ3eAwiLO.jpg",
+        "title": "The Book of Daniel",
+        "type": "movie"
+      },
+      {
+        "id": 777270,
+        "posterPath": "/3mInLZyPOVLsZRsBwNHi3UJXXnm.jpg",
+        "title": "Belfast",
+        "type": "movie"
+      },
+      {
+        "id": 292011,
+        "posterPath": "/5Lgkm8jt4roAFPZQ52fKMhVmDaZ.jpg",
+        "title": "Richard Jewell",
+        "type": "movie"
+      },
+      {
+        "id": 760336,
+        "posterPath": "/1SOiUTDnwW9gU4GzSIsOCQUlHJF.jpg",
+        "title": "Munich - The Edge of War",
+        "type": "movie"
+      },
+      {
+        "id": 763144,
+        "posterPath": "/co1GhkWdgt2J0LRTEJjHntkMrj3.jpg",
+        "title": "The Last Rifleman",
+        "type": "movie"
+      },
+      {
+        "id": 589612,
+        "posterPath": "/cK5D0ss2LLSZtOZKvgOVTcCdXIE.jpg",
+        "title": "A Call to Spy",
+        "type": "movie"
+      },
+      {
+        "id": 245700,
+        "posterPath": "/rnVhl1PFSOoW5c6UhZJZt5TV98p.jpg",
+        "title": "Mr. Turner",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Martin Šuster",
+      "Martin Gonda",
+      "Dominika Udvorková"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -122,7 +252,9 @@
     }
   ],
   "id": 1567441,
-  "keywords": [],
+  "keywords": [
+    "coming of age"
+  ],
   "languages": [
     {
       "code": "sk",
@@ -131,8 +263,17 @@
   ],
   "originalTitle": "Potopa",
   "overview": "In communist Czechoslovakia in 1980, 15-year-old Mara dreams of leaving her village to study in the city and become a pilot. But her father, a widowed Ruthenian farmer, insists she stay and work the land. When her village faces destruction due to a new dam, their generational conflict intensifies, revealing the struggle between tradition, identity, and the desire for freedom in a context of historical change.",
-  "popularity": 1.0016,
+  "popularity": 0.9071,
   "posterPath": "/qtom3MULMUp4vFA3rEkTwEIfWVe.jpg",
+  "primaryTrailer": {
+    "key": "owbuJoOTGcY",
+    "language": "en",
+    "name": "POTOPA - OFICIÁLNY TRAILER - V KINÁCH OD 4. DECEMBRA",
+    "official": true,
+    "publishedAt": "2025-11-19",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 8.2,
   "regionGaps": {
     "AE": {
@@ -158,7 +299,7 @@
   },
   "releaseDates": {},
   "runtime": 102,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -168,8 +309,11 @@
   "videos": [
     {
       "key": "owbuJoOTGcY",
+      "language": "en",
       "name": "POTOPA - OFICIÁLNY TRAILER - V KINÁCH OD 4. DECEMBRA",
       "official": true,
+      "publishedAt": "2025-11-19",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

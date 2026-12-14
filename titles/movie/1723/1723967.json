@@ -58,7 +58,100 @@
     "instagramId": "theleachingfilm",
     "wikidataId": "Q140753051"
   },
-  "fetchedAt": 1793732202619,
+  "extra": {
+    "backdrops": [
+      "/sH85TD7mzEErRQhbodSP1hBkMdw.jpg",
+      "/t9afTcZSFh4uYy6davoJ1WmtyIm.jpg"
+    ],
+    "budget": 45,
+    "creators": [],
+    "directors": [
+      "Evan Showalter"
+    ],
+    "networks": [],
+    "posters": [
+      "/8xdLmP9ksISVyNg0kKUlI3DWtQg.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1314829,
+        "posterPath": "/g1v1ogfa8PCvcYJ1JSmrqbcHMAP.jpg",
+        "title": "Monkey’s Magic Merry Go Round",
+        "type": "movie"
+      },
+      {
+        "id": 814889,
+        "posterPath": "/3EpZ2ksjijmdr8BhISP03PYzNFW.jpg",
+        "title": "Never Let Go",
+        "type": "movie"
+      },
+      {
+        "id": 854188,
+        "posterPath": "/jDXAaMLk7NNXdXZkeTMtr4xo6f5.jpg",
+        "title": "The Kindred",
+        "type": "movie"
+      },
+      {
+        "id": 711705,
+        "posterPath": "/wX1t2sPKN2JGzp0rcg4sVx8fyid.jpg",
+        "title": "They Reach",
+        "type": "movie"
+      },
+      {
+        "id": 1089123,
+        "posterPath": "/nEWbEBs8BalwasA4Un8rll3kauT.jpg",
+        "title": "Daddy's Head",
+        "type": "movie"
+      },
+      {
+        "id": 1141182,
+        "posterPath": "/dQdIj2OYELhLzECWONY932wGRxA.jpg",
+        "title": "Die Alone",
+        "type": "movie"
+      },
+      {
+        "id": 554636,
+        "posterPath": "/ibPT9S9zA2Q3ung84PRrBoUdPa3.jpg",
+        "title": "Reborn",
+        "type": "movie"
+      },
+      {
+        "id": 1083858,
+        "posterPath": "/4c3rU9R5oYexKFWaAHAc195B0RN.jpg",
+        "title": "The Angry Black Girl and Her Monster",
+        "type": "movie"
+      },
+      {
+        "id": 1089951,
+        "posterPath": "/kWUrJ9WiEpTGoDjlw2UhNHiUueW.jpg",
+        "title": "The Ghost Within",
+        "type": "movie"
+      },
+      {
+        "id": 17898,
+        "posterPath": "/52CvWYuJyWcMTPvsfcmsxaVHi7f.jpg",
+        "title": "Silver Bullet",
+        "type": "movie"
+      },
+      {
+        "id": 532408,
+        "posterPath": "/pYwZdnXVnVxAr7dx4MEK7tTK9gI.jpg",
+        "title": "The Boogeyman",
+        "type": "movie"
+      },
+      {
+        "id": 476299,
+        "posterPath": "/ma9gY6OikBev8MsMaeA6h2EIdGo.jpg",
+        "title": "Ghostland",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Evan Showalter"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -69,10 +162,42 @@
   "id": 1723967,
   "keywords": [],
   "languages": [],
+  "omdb": {
+    "actors": [
+      "Reese Parish",
+      "DeVaughn Loman",
+      "Sandon Sylva"
+    ],
+    "country": "United States",
+    "director": "Evan Showalter",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Horror"
+    ],
+    "imdbId": "tt30516208",
+    "language": "English",
+    "plot": "After waking up on her father's isolated forest property with amnesia, Vivian must use her limited memory to piece together the nightmarish truth, all the while being tormented by the undead, a giant leech monster, and her \"father.\"",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMWQxOTkyMzEtYjVmOC00NGI4LTgxMTgtMjY4MWRhNjc5YWY4XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "released": "07 Jul 2026",
+    "writers": [
+      "Evan Showalter"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "The Leaching",
   "overview": "After waking up on her father's isolated forest property with amnesia, Vivian must use her limited memory to piece together the nightmarish truth, all the while being tormented by the undead, a giant leech monster, and her \"father.\"",
-  "popularity": 0.806,
+  "popularity": 4.3125,
   "posterPath": "/8xdLmP9ksISVyNg0kKUlI3DWtQg.jpg",
+  "primaryTrailer": {
+    "key": "mXIQeadgKgo",
+    "language": "en",
+    "name": "THE LEACHING - Official Trailer",
+    "official": true,
+    "publishedAt": "2026-06-30",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 5.7,
   "regionGaps": {
     "AE": {
@@ -102,7 +227,7 @@
     }
   },
   "runtime": 75,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Family Can Be So Draining",
   "theatricalDate": null,
@@ -112,8 +237,11 @@
   "videos": [
     {
       "key": "mXIQeadgKgo",
+      "language": "en",
       "name": "THE LEACHING - Official Trailer",
       "official": true,
+      "publishedAt": "2026-06-30",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

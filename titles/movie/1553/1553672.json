@@ -60,6 +60,54 @@
       "id": 5670163,
       "name": "Luca Davidhaimann",
       "profilePath": null
+    },
+    {
+      "character": "Merlin",
+      "id": 4887904,
+      "name": "Linus Bade",
+      "profilePath": null
+    },
+    {
+      "character": "Julian",
+      "id": 3544066,
+      "name": "Johannes Berzl",
+      "profilePath": "/oS185raj2gBvC9AD9iaTpT6ecVS.jpg"
+    },
+    {
+      "character": "Matthias",
+      "id": 67918,
+      "name": "Tobias van Dieken",
+      "profilePath": "/z2taNBmkBIrIgA9Zn80iCO8h10K.jpg"
+    },
+    {
+      "character": "Muriel",
+      "id": 572644,
+      "name": "Bettina Mittendorfer",
+      "profilePath": "/6TSe26ctGPvmZRKDgul1Gos6old.jpg"
+    },
+    {
+      "character": "Schwanitz",
+      "id": 36327,
+      "name": "Patrick Finger",
+      "profilePath": "/UQ2l7K7kjXV8hsH8ThTVOQkRxm.jpg"
+    },
+    {
+      "character": "Judge",
+      "id": 36501,
+      "name": "Karin Thaler",
+      "profilePath": "/fOObh9ZzIVDBgOPrqqjoBeOWFDO.jpg"
+    },
+    {
+      "character": "Rico",
+      "id": 17544,
+      "name": "Dieter Landuris",
+      "profilePath": "/aWitY00Tc8YOv4nPyaRE6C0OVRx.jpg"
+    },
+    {
+      "character": "Stefan",
+      "id": 1556154,
+      "name": "Julius Forster",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -80,7 +128,96 @@
     "imdbId": "tt37800509",
     "wikidataId": "Q137946795"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/psKWMzfuVZ28TGXiyhmKni5jRsf.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Marc Rothemund"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 564140,
+        "posterPath": "/9v8dhdYwTeXzzw2fDb05TrvhWH1.jpg",
+        "title": "Cold Feet",
+        "type": "movie"
+      },
+      {
+        "id": 11485,
+        "posterPath": "/ks3aoQBDphwelCWkk6KG8n9KIXH.jpg",
+        "title": "Take the Money and Run",
+        "type": "movie"
+      },
+      {
+        "id": 74723,
+        "posterPath": "/1ndojRuuCbKfqt9YgHotJ8aP4gP.jpg",
+        "title": "Dog Gone",
+        "type": "movie"
+      },
+      {
+        "id": 24109,
+        "posterPath": "/obBXkCU29eRzbVX5erjrAxugOpN.jpg",
+        "title": "Fun with Dick and Jane",
+        "type": "movie"
+      },
+      {
+        "id": 36267,
+        "posterPath": "/tE7YBzz8qigI3MSemIQu2fglLWZ.jpg",
+        "title": "Mr. Bones",
+        "type": "movie"
+      },
+      {
+        "id": 50327,
+        "posterPath": "/muzQuNYEQfZEPIN7G5shtKKT3fP.jpg",
+        "title": "To Grandmother's House We Go",
+        "type": "movie"
+      },
+      {
+        "id": 11001,
+        "posterPath": "/jek2osBtFhzU6Hjj7yp1egOtbqO.jpg",
+        "title": "Blue Streak",
+        "type": "movie"
+      },
+      {
+        "id": 19017,
+        "posterPath": "/8hLvJUBEFFQHgiJIPXywRD9KZft.jpg",
+        "title": "Dirty Mary Crazy Larry",
+        "type": "movie"
+      },
+      {
+        "id": 566565,
+        "posterPath": "/rCAZcvvbHtI9M3EQ2qGXTjdBrLQ.jpg",
+        "title": "Click & Collect",
+        "type": "movie"
+      },
+      {
+        "id": 33871,
+        "posterPath": "/59GoXODSKpd3yMXgM4xXlNmf7jq.jpg",
+        "title": "Merry Christmas, Drake & Josh",
+        "type": "movie"
+      },
+      {
+        "id": 25132,
+        "posterPath": "/mgVuriiCXK1cGoXzZD7kO9w28DF.jpg",
+        "title": "Shorts",
+        "type": "movie"
+      },
+      {
+        "id": 46094,
+        "posterPath": "/lY1yhtg0DRaMTzclYCXo0sP1kAV.jpg",
+        "title": "The Air Up There",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Murmel Clausen"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -89,7 +226,10 @@
     }
   ],
   "id": 1553672,
-  "keywords": [],
+  "keywords": [
+    "on the run",
+    "jewel robbery"
+  ],
   "languages": [
     {
       "code": "de",
@@ -98,8 +238,9 @@
   ],
   "originalTitle": "Das gewisse Etwas",
   "overview": "After a jewelry heist, a father and son are on the run from the police. They find refuge in a coach full of people with disabilities who are on their way to a holiday camp in the Alpine foothills with their carer. Without further ado, they pretend to be a missing fellow passenger and his carer.",
-  "popularity": 1.0819,
+  "popularity": 0.884,
   "posterPath": "/dJnkqo2KE5s5zqRQsg5kvGMMHC1.jpg",
+  "primaryTrailer": null,
   "rating": 6.9,
   "regionGaps": {
     "AE": {
@@ -125,7 +266,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

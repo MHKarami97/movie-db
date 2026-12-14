@@ -60,6 +60,30 @@
       "id": 6156422,
       "name": "Kieran McKenzie",
       "profilePath": null
+    },
+    {
+      "character": "Himself",
+      "id": 6156423,
+      "name": "Connor Sobieri",
+      "profilePath": null
+    },
+    {
+      "character": "Himself",
+      "id": 6156424,
+      "name": "Dylan K. Smith",
+      "profilePath": null
+    },
+    {
+      "character": "Himself",
+      "id": 6156426,
+      "name": "Matthew Garcia",
+      "profilePath": null
+    },
+    {
+      "character": "Street Guitarist",
+      "id": 6156427,
+      "name": "Isaac Romagosa",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -81,14 +105,105 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
   "externalIds": {
     "instagramId": "jazzsuavedoc"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/neCC6a4lmjn96i07NBUFLqQ8OlI.jpg"
+    ],
+    "budget": 30000,
+    "creators": [],
+    "directors": [
+      "José Estella"
+    ],
+    "homepage": "https://www.sohofilmgroup.com/jazzsuave",
+    "networks": [],
+    "posters": [
+      "/skpQrhVGgkxqMl0dKE064omNIlj.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 752939,
+        "posterPath": "/aSs7V3ryvxCSpcXcxf9NY8YBtGC.jpg",
+        "title": "Shawn Mendes: In Wonder",
+        "type": "movie"
+      },
+      {
+        "id": 617773,
+        "posterPath": "/aT5lsPynkYhDgFZH48jdNLobnZY.jpg",
+        "title": "Western Stars",
+        "type": "movie"
+      },
+      {
+        "id": 1022256,
+        "posterPath": "/oMpsswJv8x4vnOnIKqs4xJs2Kn3.jpg",
+        "title": "Selena Gomez: My Mind & Me",
+        "type": "movie"
+      },
+      {
+        "id": 83589,
+        "posterPath": "/8e5f9fMU1FtWPmZZTrvqk3hCG81.jpg",
+        "title": "LCD Soundsystem: Shut Up and Play the Hits",
+        "type": "movie"
+      },
+      {
+        "id": 1447853,
+        "posterPath": "/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
+        "title": "Oasis: Don't Look Back in Anger",
+        "type": "movie"
+      },
+      {
+        "id": 668800,
+        "posterPath": "/sHVeVCNhlY2asvoGsSMP5HOLbCI.jpg",
+        "title": "David Byrne's American Utopia",
+        "type": "movie"
+      },
+      {
+        "id": 664416,
+        "posterPath": "/mph9vxXnEgiFrkrUqMk40DpPtEX.jpg",
+        "title": "Beastie Boys Story",
+        "type": "movie"
+      },
+      {
+        "id": 939790,
+        "posterPath": "/v8tVvNTIDL2KP7a5iLDtqF2NhNL.jpg",
+        "title": "OLIVIA RODRIGO: driving home 2 u (a SOUR film)",
+        "type": "movie"
+      },
+      {
+        "id": 44825,
+        "posterPath": "/bK0KMcbe3LMIoCIBiIAlIRONJKL.jpg",
+        "title": "Live Aid",
+        "type": "movie"
+      },
+      {
+        "id": 1515899,
+        "posterPath": "/zfFvltKHntGBupFuubx3r61v48e.jpg",
+        "title": "Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D)",
+        "type": "movie"
+      },
+      {
+        "id": 479626,
+        "posterPath": "/obVlatSLP94kmml5UaCjLsdWPWG.jpg",
+        "title": "Avicii: True Stories",
+        "type": "movie"
+      },
+      {
+        "id": 597965,
+        "posterPath": "/b2L91hIyRSpM59ArCCJk0U02XWv.jpg",
+        "title": "The Show Must Go On: The Queen + Adam Lambert Story",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -101,7 +216,14 @@
     }
   ],
   "id": 1677482,
-  "keywords": [],
+  "keywords": [
+    "new york city",
+    "jazz",
+    "documentary",
+    "doc",
+    "jazz suave",
+    "suave"
+  ],
   "languages": [
     {
       "code": "en",
@@ -114,8 +236,9 @@
   ],
   "originalTitle": "Jazz Suave",
   "overview": "Amid the frenetic pace of New York City, a group of young musicians confronts the paradox of pursuing a professional career in the world of jazz while struggling for economic survival. Their experience highlights how, at times, artistic life and financial stability appear to follow irreconcilable paths.",
-  "popularity": 0.8553,
+  "popularity": 1.0242,
   "posterPath": "/skpQrhVGgkxqMl0dKE064omNIlj.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -141,7 +264,7 @@
   },
   "releaseDates": {},
   "runtime": 60,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": null,

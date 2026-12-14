@@ -60,6 +60,48 @@
       "id": 6381515,
       "name": "Lakshya Dhiman",
       "profilePath": null
+    },
+    {
+      "character": "Basketball Player",
+      "id": 6381524,
+      "name": "Robert Payne Florence",
+      "profilePath": null
+    },
+    {
+      "character": "Neighbor",
+      "id": 5941507,
+      "name": "Joy Goodrich",
+      "profilePath": null
+    },
+    {
+      "character": "Neighbor",
+      "id": 5353179,
+      "name": "Travis Land",
+      "profilePath": null
+    },
+    {
+      "character": "Basketball Player",
+      "id": 6381534,
+      "name": "Donald Loum",
+      "profilePath": null
+    },
+    {
+      "character": "Liam",
+      "id": 4525934,
+      "name": "Dusty Garner",
+      "profilePath": null
+    },
+    {
+      "character": "Ahsan",
+      "id": 109669,
+      "name": "Fahim Fazli",
+      "profilePath": "/hNjSzr3quACIMwotRaRM2yKi9fU.jpg"
+    },
+    {
+      "character": "Neighbor",
+      "id": 5974440,
+      "name": "Luke DePron",
+      "profilePath": "/7HvmLCcwmfTw3Hn423RUjzanOlK.jpg"
     }
   ],
   "companies": [
@@ -72,14 +114,114 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-01-27",
   "externalIds": {
     "imdbId": "tt34673881"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/3m4jsYrVGx5hZCofSaUd6eNWzXD.jpg",
+      "/83uchihWWD5Kd6OcPI7R51gcn1k.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "LeeAnne Bauer",
+      "David M. Parks"
+    ],
+    "networks": [],
+    "posters": [
+      "/gFy3I3hJeLKKJt8EGpc1ZbGTwoH.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1499984,
+        "posterPath": "/qLN16AeIjS5P5Kk5B6pBi1Mh1mi.jpg",
+        "title": "Gladiator Underground",
+        "type": "movie"
+      },
+      {
+        "id": 522016,
+        "posterPath": "/xef9Ht77B2igqZv754HNdW8qZCk.jpg",
+        "title": "The 355",
+        "type": "movie"
+      },
+      {
+        "id": 17143,
+        "posterPath": "/aTnstXEsEMvBUisyYlyAaOsMVV2.jpg",
+        "title": "Fast Track: No Limits",
+        "type": "movie"
+      },
+      {
+        "id": 13534,
+        "posterPath": "/31pWUvnGn8ldxj4O95UuH1SOtLm.jpg",
+        "title": "How to Rob a Bank",
+        "type": "movie"
+      },
+      {
+        "id": 13064,
+        "posterPath": "/4TPCzvOoQmmParPjgHCiqqiVYIJ.jpg",
+        "title": "Airborne",
+        "type": "movie"
+      },
+      {
+        "id": 423087,
+        "posterPath": "/wgHFllRwPp5CUVbWNmQGX6lRBWt.jpg",
+        "title": "6 Below: Miracle on the Mountain",
+        "type": "movie"
+      },
+      {
+        "id": 19345,
+        "posterPath": "/iAlUN6XFuvSz1it58aH2cuEITrt.jpg",
+        "title": "Black Widow",
+        "type": "movie"
+      },
+      {
+        "id": 1419229,
+        "posterPath": "/7YZ0JRRD7mt8Ov9eIEGWMbDybx2.jpg",
+        "title": "Silent Zone",
+        "type": "movie"
+      },
+      {
+        "id": 450519,
+        "posterPath": "/fAYKtIztKn3JaF4Na2l5jYhNCDb.jpg",
+        "title": "The Fast and the Fierce",
+        "type": "movie"
+      },
+      {
+        "id": 24528,
+        "posterPath": "/qZTCweihd6H8IM2W1Bgk7M3HKrf.jpg",
+        "title": "Killer Bean Forever",
+        "type": "movie"
+      },
+      {
+        "id": 27590,
+        "posterPath": "/8qHvL1w0NYemVeppB1UKlAd1pS0.jpg",
+        "title": "Gotcha!",
+        "type": "movie"
+      },
+      {
+        "id": 21779,
+        "posterPath": "/eLxVPMCV3IWiOKwxRKoSZqpT8lY.jpg",
+        "title": "The Silencers",
+        "type": "movie"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "apothecaryentertainment",
+        "content": "A really solid indie action thriller. The VFX leave a little to be desired at times, but I thought the performances were solid and the visuals were a lot better than many other indies.",
+        "url": "https://www.themoviedb.org/review/69880631db18961c2a5ca82e"
+      }
+    ],
+    "writers": [
+      "LeeAnne Bauer",
+      "David M. Parks"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -92,18 +234,59 @@
     }
   ],
   "id": 1624183,
-  "keywords": [],
+  "keywords": [
+    "shocking",
+    "aggressive",
+    "dramatic"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "LeeAnne Bauer",
+      "Mike Ferguson",
+      "Twana Barnett"
+    ],
+    "country": "United States",
+    "director": "LeeAnne Bauer, David M. Parks",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Action",
+      "Crime"
+    ],
+    "imdbId": "tt34673881",
+    "imdbRating": 4,
+    "imdbVotes": 635,
+    "language": "English",
+    "plot": "After a nuclear strike devastates California, a group of veterans and criminals trapped in a warehouse must fight to survive marauders, radiation, and each other in a world where the line between good and evil is gone.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjUxZTczYzAtODcyMi00YTQzLTgxN2QtYjQ5N2E0OTc4MDI5XkEyXkFqcGc@._V1_QL75_UX380_CR0,20,380,562_.jpg",
+    "released": "27 Jan 2026",
+    "runtimeMinutes": 82,
+    "writers": [
+      "LeeAnne Bauer",
+      "David M. Parks"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Blackout",
   "overview": "After a nuclear strike devastates California, a group of veterans and criminals trapped in a warehouse must fight to survive marauders, radiation, and each other in a world where the line between good and evil is gone.",
-  "popularity": 1.1646,
+  "popularity": 1.3267,
   "posterPath": "/gFy3I3hJeLKKJt8EGpc1ZbGTwoH.jpg",
-  "rating": 5.9,
+  "primaryTrailer": {
+    "key": "GHKqcxCQLBE",
+    "language": "en",
+    "name": "BLACKOUT (2026) – Official Trailer | Post-Apocalyptic Thriller | @BreakingGlassPictures",
+    "official": false,
+    "publishedAt": "2026-01-28",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 6.5,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -132,7 +315,7 @@
     }
   },
   "runtime": 80,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -142,12 +325,15 @@
   "videos": [
     {
       "key": "GHKqcxCQLBE",
+      "language": "en",
       "name": "BLACKOUT (2026) – Official Trailer | Post-Apocalyptic Thriller | @BreakingGlassPictures",
       "official": false,
+      "publishedAt": "2026-01-28",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 11,
+  "voteCount": 13,
   "watchProviders": {
     "GB": {
       "ads": [
@@ -166,14 +352,14 @@
     "US": {
       "ads": [
         {
+          "id": 332,
+          "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name": "Fandango at Home Free"
+        },
+        {
           "id": 538,
           "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
           "name": "Plex"
-        },
-        {
-          "id": 2077,
-          "logoPath": "/1gC0K43JMyMtVpqczxvwBp0pkxn.png",
-          "name": "Plex Channel"
         },
         {
           "id": 73,
@@ -201,6 +387,11 @@
           "id": 192,
           "logoPath": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
           "name": "YouTube"
+        },
+        {
+          "id": 7,
+          "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name": "Fandango At Home"
         }
       ],
       "flatrate": [],
@@ -237,6 +428,11 @@
           "id": 192,
           "logoPath": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
           "name": "YouTube"
+        },
+        {
+          "id": 7,
+          "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name": "Fandango At Home"
         }
       ]
     }

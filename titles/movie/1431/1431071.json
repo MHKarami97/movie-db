@@ -60,6 +60,48 @@
       "id": 4442105,
       "name": "Diwanshu Gambhir",
       "profilePath": null
+    },
+    {
+      "character": "Inaaya Kothari",
+      "id": 5544258,
+      "name": "Freya Kothari",
+      "profilePath": null
+    },
+    {
+      "character": "Inspector Rathi",
+      "id": 4443704,
+      "name": "Bhupendra Chauhan",
+      "profilePath": null
+    },
+    {
+      "character": "Pramod Mishra",
+      "id": 3100635,
+      "name": "Dev Chauhan",
+      "profilePath": null
+    },
+    {
+      "character": "Judge Rajiv Menon",
+      "id": 3462330,
+      "name": "Ajay Madhok",
+      "profilePath": null
+    },
+    {
+      "character": "Jhanvi Shenoy",
+      "id": 6209712,
+      "name": "Divija Gambhir",
+      "profilePath": null
+    },
+    {
+      "character": "Adv. Prakash Malhotra",
+      "id": 4074870,
+      "name": "Saad Baba",
+      "profilePath": null
+    },
+    {
+      "character": "Atmaram",
+      "id": 5544960,
+      "name": "Aatm Prakash Mishra",
+      "profilePath": "/iOG4REjS4hhEUb1iCLBtQH3ftKJ.jpg"
     }
   ],
   "companies": [
@@ -89,7 +131,104 @@
     "imdbId": "tt36201830",
     "wikidataId": "Q139916847"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/bMKKNOZpdQEhLMIdObIrL1P6Q9v.jpg",
+      "/7f9ZaTwyqQOJtNWUS7xZgWQOzSt.jpg"
+    ],
+    "certification": "PG-13",
+    "creators": [],
+    "directors": [
+      "Ashwiny Iyer Tiwari"
+    ],
+    "networks": [],
+    "posters": [
+      "/3CHAik3lXV1DJG3Y39nBlLnJdMH.jpg",
+      "/blKVYi5VbsYlr1Fg5pm72ta7IN5.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 415358,
+        "posterPath": "/6xNhnyKm2M5FEOY7xv5iKiQ5P3.jpg",
+        "title": "Pink",
+        "type": "movie"
+      },
+      {
+        "id": 99749,
+        "posterPath": "/oW6HqRb2DiyptApYUn527FkpgMw.jpg",
+        "title": "Rampage",
+        "type": "movie"
+      },
+      {
+        "id": 240916,
+        "posterPath": "/n0BUpxa6E8PYoZWbx5g6CxbdalX.jpg",
+        "title": "Reasonable Doubt",
+        "type": "movie"
+      },
+      {
+        "id": 26712,
+        "posterPath": "/k7FAq6mmLfsC6htX6f5zKwbw8LF.jpg",
+        "title": "The Enforcer",
+        "type": "movie"
+      },
+      {
+        "id": 846956,
+        "posterPath": "/gMtIlf5hq9RwiUtq8dFdrX8aRGK.jpg",
+        "title": "Rogue Agent",
+        "type": "movie"
+      },
+      {
+        "id": 31598,
+        "posterPath": "/q45dAIysDhTNiLrqAyhEhWwxxCj.jpg",
+        "title": "Q & A",
+        "type": "movie"
+      },
+      {
+        "id": 560016,
+        "posterPath": "/4lhR4L2vzzjl68P1zJyCH755Oz4.jpg",
+        "title": "Monkey Man",
+        "type": "movie"
+      },
+      {
+        "id": 1145725,
+        "posterPath": "/pYrmTaOnMgvS59OKSxkCSrhISoL.jpg",
+        "title": "Tyler Perry's Duplicity",
+        "type": "movie"
+      },
+      {
+        "id": 40814,
+        "posterPath": "/tstF6JMrZe75AdEAoPejwPrDfMA.jpg",
+        "title": "Crimes of Passion",
+        "type": "movie"
+      },
+      {
+        "id": 12623,
+        "posterPath": "/hL79lrrMgRZO21otWbTTiljufeU.jpg",
+        "title": "Suspect",
+        "type": "movie"
+      },
+      {
+        "id": 43549,
+        "posterPath": "/zy6hJYii2PJfMRoUBlULhfuLsgL.jpg",
+        "title": "The Experiment",
+        "type": "movie"
+      },
+      {
+        "id": 866463,
+        "posterPath": "/soIgqZBoTiTgMqUW0JtxsPWAilQ.jpg",
+        "title": "Reptile",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Arun Sukumar",
+      "Harman Baweja",
+      "Ashwiny Iyer Tiwari",
+      "Tasneem Lokhandwala"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -98,16 +237,52 @@
     }
   ],
   "id": 1431071,
-  "keywords": [],
+  "keywords": [
+    "truth",
+    "justice",
+    "courtroom drama",
+    "legal system",
+    "power dynamics",
+    "class divide",
+    "public prosecutor"
+  ],
   "languages": [
     {
       "code": "hi",
       "name": "Hindi"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Sonakshi Sinha",
+      "Jyotika",
+      "Ashutosh Gowariker"
+    ],
+    "country": "India",
+    "director": "Ashwiny Iyer Tiwari",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "imdbId": "tt36201830",
+    "language": "Hindi",
+    "plot": "Privileged prosecutor Neha Rajvansh and humble stenographer Sarika Rawat's lives collide in a system where power shapes truth, forcing them to question the meaning of justice.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOGEyMzAxZTEtNTMzZi00NTU5LTg2OTktNzM2YTYxMzdkODE3XkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "released": "22 May 2026",
+    "rtScore": 54,
+    "runtimeMinutes": 123,
+    "writers": [
+      "Harman Baweja",
+      "Akshat Ghildial",
+      "Tasneem Lokhandwala"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "सिस्टम",
   "overview": "When Neha Rajvansh, a privileged public prosecutor, meets Sarika Rawat, a courtroom stenographer from a humble background, their lives are thrown into upheaval where power defines truth, blurring the system and raising a question of what justice truly means to them.",
-  "popularity": 1.9322,
+  "popularity": 1.7806,
   "posterPath": "/ddSTqsxOoXs77xnKpP7XBPqiero.jpg",
   "primaryTrailer": {
     "key": "AdZ_I4ySZoI",
@@ -150,7 +325,7 @@
     }
   },
   "runtime": 124,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

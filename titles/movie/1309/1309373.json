@@ -48,7 +48,105 @@
     "imdbId": "tt32368068",
     "wikidataId": "Q136789573"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/aUoZx5eljCac6fhKK4dafIvTYDY.jpg",
+      "/suI3sL774dUh6LQoJfSVPaSEVFa.jpg",
+      "/wbY6buSViBVILpvXcoQKIlNlggy.jpg",
+      "/x5t6XUYR6X15UJivEPzERwZZUZc.jpg",
+      "/sHDM3lELYTSZQX07KeDgEqoyU8Q.jpg",
+      "/pSSrtr0oCtScPrgbIVPfYoQtvaG.jpg",
+      "/auKsQ2aW9x1fSh3baC3RSQaJM6k.jpg",
+      "/f6Usxb7hGreZre15Qt06zEF91Hu.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Vincent Munier"
+    ],
+    "homepage": "https://www.whispersinthewoodsfilm.com/",
+    "networks": [],
+    "posters": [
+      "/2e70jG8dxHUGmuZ1uUsYGmHoU8O.jpg",
+      "/6UCVRxRpZRXfDUPu9vwoGUEPYQ3.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 24348,
+        "posterPath": "/xh8Pvtq4dYry9B4uRT3VbmSI4Wi.jpg",
+        "title": "Powaqqatsi",
+        "type": "movie"
+      },
+      {
+        "id": 21925,
+        "posterPath": "/ljUamOgAyFoUcOAmVQdoYYwmqGh.jpg",
+        "title": "Naqoyqatsi",
+        "type": "movie"
+      },
+      {
+        "id": 72334,
+        "posterPath": "/zmqWHkCXHM9n28zqL2LrPmJ5a7W.jpg",
+        "title": "Chimpanzee",
+        "type": "movie"
+      },
+      {
+        "id": 352342,
+        "posterPath": "/r4qXN4TSGsKjJDCU0hvgEfufVFK.jpg",
+        "title": "Seasons",
+        "type": "movie"
+      },
+      {
+        "id": 541572,
+        "posterPath": "/26hkYwRR6VsdjoelsOLpB5Cx1HD.jpg",
+        "title": "The Elephant Queen",
+        "type": "movie"
+      },
+      {
+        "id": 497802,
+        "posterPath": "/htfqp08gdzv9TTYNTFW0iBk7RB7.jpg",
+        "title": "Pandas",
+        "type": "movie"
+      },
+      {
+        "id": 9305,
+        "posterPath": "/OPoiGrzNr5FWoczXH5Gs1cReec.jpg",
+        "title": "Microcosmos",
+        "type": "movie"
+      },
+      {
+        "id": 128216,
+        "posterPath": "/aVDtDW3qP0je1Cy87GDfijG9W4c.jpg",
+        "title": "Stories We Tell",
+        "type": "movie"
+      },
+      {
+        "id": 413765,
+        "posterPath": "/pgtQceTZKylB2B237t18h2pOXpE.jpg",
+        "title": "David Lynch: The Art Life",
+        "type": "movie"
+      },
+      {
+        "id": 1667,
+        "posterPath": "/o9xJ1xG1WKlHkl8ACqq0LShOuMu.jpg",
+        "title": "March of the Penguins",
+        "type": "movie"
+      },
+      {
+        "id": 1094473,
+        "posterPath": "/vWNVHtwOhcoOEUSrY1iHRGbgH8O.jpg",
+        "title": "Bambi: A Tale of Life in the Woods",
+        "type": "movie"
+      },
+      {
+        "id": 10946,
+        "posterPath": "/xybnXW6E28W9agiwUeGLbTYS454.jpg",
+        "title": "Earth",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -57,7 +155,18 @@
     }
   ],
   "id": 1309373,
-  "keywords": [],
+  "keywords": [
+    "nature documentary",
+    "vosges",
+    "father son relationship",
+    "human in nature",
+    "multi generational",
+    "animals & nature",
+    "animal documentary",
+    "father son bond",
+    "human-nature connection",
+    "father and son"
+  ],
   "languages": [
     {
       "code": "fr",
@@ -87,7 +196,7 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Le Chant des forêts",
   "overview": "In the heart of the tranquil Vosges forests, where lynxes, bears and deer roam freely, Vincent Munier accompanies his father on his expeditions. He not only seeks to capture the visual wonders of this forest kingdom, but also aims to make its sounds audible. Every whisper of the forest is a reminder of the knowledge of nature that his father once imbued in him – knowledge that Vincent now passes on to his own son. Vincent Munier combines breathtaking footage of nature and its sounds to create a fairytale-like cinematic experience that slows time down.",
-  "popularity": 2.7399,
+  "popularity": 2.941,
   "posterPath": "/6UCVRxRpZRXfDUPu9vwoGUEPYQ3.jpg",
   "primaryTrailer": {
     "key": "jNgDillNElk",
@@ -128,7 +237,7 @@
     }
   },
   "runtime": 99,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-11-13",

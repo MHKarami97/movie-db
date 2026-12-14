@@ -106,7 +106,103 @@
     "imdbId": "tt34753359",
     "wikidataId": "Q142133283"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [
+      "/diniKRhUpQEXfhWlfznickodYNa.jpg",
+      "/c0JoiJJl7xdYechERm3PNu9ljje.jpg",
+      "/v2dDHtrbKJGsGWFUbaKU437iMWR.jpg",
+      "/kndEMq5XsSbs9fCwA2pBKWctRBH.jpg",
+      "/7p8yFCytWjnUgjYIRM0RhJsIGOg.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Frederik Du Chau"
+    ],
+    "networks": [],
+    "posters": [
+      "/uh38USZfVXCYCUlj0JUKDeHljfh.jpg",
+      "/r6iFygGBInvQx55JdqYCXLlcTcc.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 570480,
+        "posterPath": "/yfTXk9T3iNxuOcnA72AirzueLxL.jpg",
+        "title": "Trouble",
+        "type": "movie"
+      },
+      {
+        "id": 412117,
+        "posterPath": "/s9xg4V5EDKiphgIksVJ9gewBM11.jpg",
+        "title": "The Secret Life of Pets 2",
+        "type": "movie"
+      },
+      {
+        "id": 19016,
+        "posterPath": "/cpaynGAqDjr0N5I92JEEqW0dpTl.jpg",
+        "title": "Clifford's Really Big Movie",
+        "type": "movie"
+      },
+      {
+        "id": 1207830,
+        "posterPath": "/1agSI7NGvagr720za8XAubtqUoB.jpg",
+        "title": "Gracie & Pedro: Pets to the Rescue",
+        "type": "movie"
+      },
+      {
+        "id": 774370,
+        "posterPath": "/89wNiexZdvLQ41OQWIsQy4O6jAQ.jpg",
+        "title": "Dog Man",
+        "type": "movie"
+      },
+      {
+        "id": 416153,
+        "posterPath": "/5YHjyjd2N0ZXcnGuB8G1nIa6h9t.jpg",
+        "title": "Arctic Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 9948,
+        "posterPath": "/o3b8nenAzu5OJk7sbPJURwmeHSV.jpg",
+        "title": "The Fox and the Hound 2",
+        "type": "movie"
+      },
+      {
+        "id": 675445,
+        "posterPath": "/jXavWyam2VPR6bOhLwwuP3K2Hw4.jpg",
+        "title": "PAW Patrol: The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 778855,
+        "posterPath": "/2v6f1EqTo4FUxVT9MDXpF6158AX.jpg",
+        "title": "Chickenhare and the Hamster of Darkness",
+        "type": "movie"
+      },
+      {
+        "id": 638134,
+        "posterPath": "/gtwqIYSOCRwEndZTg9s6iWjEZc1.jpg",
+        "title": "Pets United",
+        "type": "movie"
+      },
+      {
+        "id": 13690,
+        "posterPath": "/lM4bahouPblYcfngZtnNSkaWxCU.jpg",
+        "title": "Open Season 2",
+        "type": "movie"
+      },
+      {
+        "id": 664236,
+        "posterPath": "/9cnHvJPXNNxhnxHdDWHIEmxoilF.jpg",
+        "title": "Extinct",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Stephen Leslie"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": null,
   "genres": [
     {
@@ -127,7 +223,11 @@
     }
   ],
   "id": 1247047,
-  "keywords": [],
+  "keywords": [
+    "india",
+    "lost dog",
+    "3d animation"
+  ],
   "languages": [
     {
       "code": "en",
@@ -136,7 +236,7 @@
   ],
   "originalTitle": "Bollywoof",
   "overview": "A very British springer spaniel is lost in India, trying to find his human family. Basil the spaniel must team up with a streetwise Bollywood-obsessed street dog to survive.",
-  "popularity": 0.8011,
+  "popularity": 0.8538,
   "posterPath": "/uh38USZfVXCYCUlj0JUKDeHljfh.jpg",
   "primaryTrailer": {
     "key": "hQ2fHfPLTAE",
@@ -177,7 +277,7 @@
     }
   },
   "runtime": 95,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2027-01-22",

@@ -60,6 +60,36 @@
       "id": 551791,
       "name": "Agnès Sourdillon",
       "profilePath": "/xK0IldLZ0SCjO1eShwGJnvsyUmu.jpg"
+    },
+    {
+      "character": "Zach le Vigile",
+      "id": 1123785,
+      "name": "Yannick Choirat",
+      "profilePath": "/e731ITPWEOjD1xY4TH6VvO8qY7v.jpg"
+    },
+    {
+      "character": "Mabrouk",
+      "id": 1636467,
+      "name": "David Ayala",
+      "profilePath": "/g1FlhpnXANAvr80osb0rpazI5V6.jpg"
+    },
+    {
+      "character": "Réceptionniste hôtel",
+      "id": 3502382,
+      "name": "Rufo Quintavalle",
+      "profilePath": "/ghtsyKuMnF5lrKFS0AsvHo1Crlo.jpg"
+    },
+    {
+      "character": "Octave",
+      "id": 6002506,
+      "name": "Milo Taft",
+      "profilePath": "/t9FASpeJnHWN4qWinbaqyJy3guu.jpg"
+    },
+    {
+      "character": "Le Sauveteur",
+      "id": 3283669,
+      "name": "David Liam",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -85,7 +115,101 @@
     "imdbId": "tt39149806",
     "wikidataId": "Q138522332"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/vmgg3BZ7xSTawLcm2ATg7telLpF.jpg",
+      "/3g3MJ0UOXJNzvIngqjmsKi8uzAt.jpg",
+      "/70UOijOXptR5xaaPzwujBWjsMot.jpg",
+      "/dJ2s4d09B52PBtZviANVYLs1kYD.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Pascal Bonitzer"
+    ],
+    "networks": [],
+    "posters": [
+      "/zj01yn0LafYMbIeDBsz05ubAxam.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 441183,
+        "posterPath": "/zbQQrOclR6G4r3T3EuOjp0f6VG9.jpg",
+        "title": "Light of My Life",
+        "type": "movie"
+      },
+      {
+        "id": 336199,
+        "posterPath": "/dZAC0ziklqOoL9MC0dfuy4JxbMU.jpg",
+        "title": "Macadam Stories",
+        "type": "movie"
+      },
+      {
+        "id": 1079311,
+        "posterPath": "/6sR2P5P5SE8wZwMsfsLCO7J7Drp.jpg",
+        "title": "The Kingdom",
+        "type": "movie"
+      },
+      {
+        "id": 607259,
+        "posterPath": "/wvqO1gTAMZIFGi3Ioq1BN6KV95R.jpg",
+        "title": "Fatherhood",
+        "type": "movie"
+      },
+      {
+        "id": 544415,
+        "posterPath": "/416Pzzz2xzkSEOdiGMz1EOrKcBm.jpg",
+        "title": "Tigertail",
+        "type": "movie"
+      },
+      {
+        "id": 803694,
+        "posterPath": "/5oDu0n0vc7D3t3RhxHDrT0Ezcoa.jpg",
+        "title": "Other People's Children",
+        "type": "movie"
+      },
+      {
+        "id": 9583,
+        "posterPath": "/hI05FJ8wgPROHQgLtfJ4ZuH3l4b.jpg",
+        "title": "Divine Secrets of the Ya-Ya Sisterhood",
+        "type": "movie"
+      },
+      {
+        "id": 1214469,
+        "posterPath": "/aqSuuJdNYmx1Gsd0J8lqfzMADfE.jpg",
+        "title": "Ghostlight",
+        "type": "movie"
+      },
+      {
+        "id": 1003504,
+        "posterPath": "/aKeBqIoBGtXUuWc2RkZdUPVuoyc.jpg",
+        "title": "Bon Voyage, Marie",
+        "type": "movie"
+      },
+      {
+        "id": 989238,
+        "posterPath": "/uOq2Z3O7ubFTWxotBdtLLDtBjgL.jpg",
+        "title": "No Love Lost",
+        "type": "movie"
+      },
+      {
+        "id": 542714,
+        "posterPath": "/b7tHjke4TIaFWuzg26FwsACHUUC.jpg",
+        "title": "Sometimes Always Never",
+        "type": "movie"
+      },
+      {
+        "id": 1076555,
+        "posterPath": "/5adCdPAWnvkEOeeawowpjBnG7vP.jpg",
+        "title": "Auction",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Sophie Fillières"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -98,16 +222,42 @@
     }
   ],
   "id": 1454680,
-  "keywords": [],
+  "keywords": [
+    "father daughter reunion",
+    "father daughter relationship",
+    "distant father"
+  ],
   "languages": [
     {
       "code": "fr",
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Fabrice Luchini",
+      "Chiara Mastroianni",
+      "Marie Narbonne"
+    ],
+    "country": "France",
+    "director": "Pascal Bonitzer",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt39149806",
+    "imdbVotes": 7,
+    "language": "French",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMGMyNGE4YTEtMzA1Yi00OTY4LWI5ODctYmQxOTk5YmI4NjM5XkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "11 Mar 2026",
+    "runtimeMinutes": 88,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Victor comme tout le monde",
   "overview": "Imbued with Victor Hugo, the actor Robert Zucchini searches for his place between the stage and life. Every evening, he fills theaters by sharing his love of words. Until the day his daughter, whom he hasn’t seen grow up, reappears.",
-  "popularity": 1.8558,
+  "popularity": 2.1958,
   "posterPath": "/eQnsG3eFupvzgn6BWuCNAFqlgMT.jpg",
   "primaryTrailer": {
     "key": "XQxxIeqOI10",
@@ -118,7 +268,7 @@
     "size": 1080,
     "type": "Trailer"
   },
-  "rating": 6.1,
+  "rating": 6,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -143,7 +293,7 @@
   },
   "releaseDates": {},
   "runtime": 89,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -161,7 +311,7 @@
       "type": "Trailer"
     }
   ],
-  "voteCount": 39,
+  "voteCount": 40,
   "watchProviders": {
     "US": {
       "ads": [],

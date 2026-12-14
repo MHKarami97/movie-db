@@ -72,7 +72,105 @@
     "imdbId": "tt30343126",
     "wikidataId": "Q139591152"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [
+      "/fH4pbzTCP1EWbZ1BoCtx7lgRb1F.jpg",
+      "/fo1Ant2p0XAJqPGbrz1Xw8YvgXk.jpg",
+      "/1gBuEFxTr5o50gSgoW2VWMAFRoF.jpg",
+      "/6BBfr7UPVGpb48Txs4MC8c4L5j7.jpg",
+      "/2bmHuYUziObIaVVtpXNJ4Z7Y1vu.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Jim Rash"
+    ],
+    "networks": [],
+    "posters": [
+      "/aVt8ubqnuBU8R5MVNbuf9OTy8sa.jpg",
+      "/odnel7VLYHTdW3OdgRl7N5nSlpM.jpg",
+      "/pNnC6lXUtqM3TyoZC84xkmze2bV.jpg",
+      "/vRxxNZX4Q9t7Mbha7t2mZPLfbHA.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1127628,
+        "posterPath": "/iLamE7RrYElb0AuzAjqNuN2Sq8X.jpg",
+        "title": "The Thing with Feathers",
+        "type": "movie"
+      },
+      {
+        "id": 634544,
+        "posterPath": "/u3yozs3oGY0ubwf4cKQKOMWqNx3.jpg",
+        "title": "Uncle Frank",
+        "type": "movie"
+      },
+      {
+        "id": 248212,
+        "posterPath": "/4u0iIdNdaTtTg0xY3If9HRZfPYR.jpg",
+        "title": "Lilting",
+        "type": "movie"
+      },
+      {
+        "id": 21634,
+        "posterPath": "/1viFwXluAettogGDsTrSUUg29lZ.jpg",
+        "title": "Prayers for Bobby",
+        "type": "movie"
+      },
+      {
+        "id": 27585,
+        "posterPath": "/zTUQXwMn4ndt5AAcDvJCi14ZY2B.jpg",
+        "title": "Rabbit Hole",
+        "type": "movie"
+      },
+      {
+        "id": 758679,
+        "posterPath": "/6EtPToJlGpjyuIxkIoztnBXYFgJ.jpg",
+        "title": "Mothers' Instinct",
+        "type": "movie"
+      },
+      {
+        "id": 345938,
+        "posterPath": "/doAzav9kfdtsoSdw1MDFvjKq3J4.jpg",
+        "title": "The Shack",
+        "type": "movie"
+      },
+      {
+        "id": 10740,
+        "posterPath": "/z70iQ61WqhxETAz8ar2oD8pkIM.jpg",
+        "title": "Birth",
+        "type": "movie"
+      },
+      {
+        "id": 47697,
+        "posterPath": "/61A7EJqfMsrQO0YWsUWq8gbgbu0.jpg",
+        "title": "Othello",
+        "type": "movie"
+      },
+      {
+        "id": 4975,
+        "posterPath": "/5zPTMTbYPhXXzAo5UQkeSpcmSMl.jpg",
+        "title": "Love Is the Devil: Study for a Portrait of Francis Bacon",
+        "type": "movie"
+      },
+      {
+        "id": 253331,
+        "posterPath": "/hOxxudUwgh5KGC7LtxDCkkwn1YP.jpg",
+        "title": "Black or White",
+        "type": "movie"
+      },
+      {
+        "id": 157827,
+        "posterPath": "/26hoecTKEAXswDwk4nUE4SEcPg2.jpg",
+        "title": "Louder Than Bombs",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jim Rash"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": null,
   "genres": [
     {
@@ -81,7 +179,14 @@
     }
   ],
   "id": 1232667,
-  "keywords": [],
+  "keywords": [
+    "widow",
+    "lgbt",
+    "death of husband",
+    "gay theme",
+    "mother son estrangement",
+    "grieving widow"
+  ],
   "languages": [
     {
       "code": "en",
@@ -112,7 +217,7 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Miss You, Love You",
   "overview": "Forced to plan her late husband's funeral with her estranged gay son's assistant, a blunt, grieving widow forms an unlikely bond with the total stranger as confronting their shared grief surfaces deep family secrets and long-held resentments.",
-  "popularity": 2.5769,
+  "popularity": 2.4092,
   "posterPath": "/aVt8ubqnuBU8R5MVNbuf9OTy8sa.jpg",
   "primaryTrailer": {
     "key": "qriWSK376U0",
@@ -153,7 +258,7 @@
     }
   },
   "runtime": 98,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "People have a funny way of growing on you.",
   "theatricalDate": null,
@@ -171,7 +276,7 @@
       "type": "Trailer"
     }
   ],
-  "voteCount": 24,
+  "voteCount": 25,
   "watchProviders": {
     "GB": {
       "ads": [],

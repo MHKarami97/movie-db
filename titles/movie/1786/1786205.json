@@ -44,7 +44,96 @@
   "externalIds": {
     "imdbId": "tt43619698"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Sean Stencil"
+    ],
+    "networks": [],
+    "posters": [
+      "/cpxuro102TZhTrk2YOoVV16QviI.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 554279,
+        "posterPath": "/gCdjZCWM9x9vAbtkvZiIIYL7tOB.jpg",
+        "title": "Return to Christmas Creek",
+        "type": "movie"
+      },
+      {
+        "id": 744941,
+        "posterPath": "/5Izo5eJ9aOCd6Ikf0M5sxCzZnNc.jpg",
+        "title": "Dear Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 550035,
+        "posterPath": "/wNs1pd1EBQKxJqnQaIkbpCw5gd8.jpg",
+        "title": "Christmas Made to Order",
+        "type": "movie"
+      },
+      {
+        "id": 630898,
+        "posterPath": "/wyUxSIQdtyuEtE85KoFzYHffFNn.jpg",
+        "title": "A Blue Ridge Mountain Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 627470,
+        "posterPath": "/qHdX3ws03MPW3DdUM4SFY5Lhz2S.jpg",
+        "title": "Twinkle All the Way",
+        "type": "movie"
+      },
+      {
+        "id": 630921,
+        "posterPath": "/ulLuMX7E9ddrTeLga0SiohrFGwT.jpg",
+        "title": "Christmas in Evergreen: Tidings of Joy",
+        "type": "movie"
+      },
+      {
+        "id": 421626,
+        "posterPath": "/60yNcrGKymskuN9OcO4BeNNn3q0.jpg",
+        "title": "Sleigh Bells Ring",
+        "type": "movie"
+      },
+      {
+        "id": 737779,
+        "posterPath": "/6ZgaL0HewMSMlvV6FHXG7VwtTMe.jpg",
+        "title": "Chateau Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 550025,
+        "posterPath": "/c7sbYi97TdjSPwUboF802yWidPP.jpg",
+        "title": "Christmas in Evergreen: Letters to Santa",
+        "type": "movie"
+      },
+      {
+        "id": 238018,
+        "posterPath": "/aNfEqYoL7q1Pi6C9aMiaWjSVEnB.jpg",
+        "title": "The Christmas Ornament",
+        "type": "movie"
+      },
+      {
+        "id": 480626,
+        "posterPath": "/qx2FnjqJGlw8BgIYRGVyid7rJ18.jpg",
+        "title": "The Christmas Cottage",
+        "type": "movie"
+      },
+      {
+        "id": 630916,
+        "posterPath": "/qR7u96cUlmZ7B9jB8Yyv0teszrm.jpg",
+        "title": "Christmas at the Plaza",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Sean Stencil"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -57,12 +146,22 @@
     }
   ],
   "id": 1786205,
-  "keywords": [],
+  "keywords": [
+    "holiday",
+    "romance",
+    "reunion",
+    "hometown",
+    "childhood friends",
+    "christmas",
+    "event planner",
+    "treehouse"
+  ],
   "languages": [],
   "originalTitle": "The Christmas Treehouse",
   "overview": "When Emma returns to her hometown for Christmas after years away, she reconnects with Ryan, who never left. Drawn together by holiday traditions and a treasured childhood treehouse, old feelings resurface, revealing that love may be closer than she imagined.",
-  "popularity": 0.5942,
+  "popularity": 1.5952,
   "posterPath": "/cpxuro102TZhTrk2YOoVV16QviI.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -92,8 +191,8 @@
     }
   },
   "runtime": 87,
-  "schemaVersion": 2,
-  "status": "In Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "The Christmas Treehouse",

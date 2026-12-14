@@ -12,14 +12,105 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-04-22",
   "externalIds": {
     "imdbId": "tt39444813"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/u2ooGTDAKlbLgwBSsBdTvAXSEgk.jpg",
+      "/a0lCj2gLLmdXHKeLkM38jAKR6fI.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Amy Scott"
+    ],
+    "homepage": "https://www.netflix.com/title/82152341",
+    "networks": [],
+    "posters": [
+      "/axIiOZ0yVD258CTpbw7mTF9h6Ph.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 15675,
+        "posterPath": "/c7DPRQN44hihnaijY69OWOVGqNZ.jpg",
+        "title": "Neil Young: Heart of Gold",
+        "type": "movie"
+      },
+      {
+        "id": 78192,
+        "posterPath": "/tOCYV9JCXXFtb7YehKXJBMKI4aD.jpg",
+        "title": "Michael Jackson: The Life of an Icon",
+        "type": "movie"
+      },
+      {
+        "id": 193524,
+        "posterPath": "/g6RMrCPKwBJpPnqqzfKjGnVxzQM.jpg",
+        "title": "The Stone Roses: Made of Stone",
+        "type": "movie"
+      },
+      {
+        "id": 13963,
+        "posterPath": "/2K7CFH0AIHnGrA4yQjPCoIB5CmQ.jpg",
+        "title": "The Last Waltz",
+        "type": "movie"
+      },
+      {
+        "id": 653567,
+        "posterPath": "/z1HiEB1UEfdA5fPkngekjQ2vlCC.jpg",
+        "title": "Miss Americana",
+        "type": "movie"
+      },
+      {
+        "id": 13222,
+        "posterPath": "/7c5FUlodgZl52tMlpw2G64kqttt.jpg",
+        "title": "The Devil and Daniel Johnston",
+        "type": "movie"
+      },
+      {
+        "id": 412924,
+        "posterPath": "/gMHLEKTB22J212To1gSnundcIhH.jpg",
+        "title": "Supersonic",
+        "type": "movie"
+      },
+      {
+        "id": 597965,
+        "posterPath": "/b2L91hIyRSpM59ArCCJk0U02XWv.jpg",
+        "title": "The Show Must Go On: The Queen + Adam Lambert Story",
+        "type": "movie"
+      },
+      {
+        "id": 1400784,
+        "posterPath": "/9dNDTnc2KsX7g73V5l1D0YCAQqa.jpg",
+        "title": "Selena y Los Dinos: A Family's Legacy",
+        "type": "movie"
+      },
+      {
+        "id": 137285,
+        "posterPath": "/7rGmjuPjtddvMcfrvaRuxIzCUew.jpg",
+        "title": "Crossfire Hurricane",
+        "type": "movie"
+      },
+      {
+        "id": 79201,
+        "posterPath": "/vIIrzyd2RI5uXwVtvJm28gU34kK.jpg",
+        "title": "God Bless Ozzy Osbourne",
+        "type": "movie"
+      },
+      {
+        "id": 507256,
+        "posterPath": "/j1c6dTycYBMZs2T1wKA6bknLLa6.jpg",
+        "title": "Whitney",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -32,7 +123,9 @@
     }
   ],
   "id": 1624613,
-  "keywords": [],
+  "keywords": [
+    "country music"
+  ],
   "languages": [
     {
       "code": "en",
@@ -41,8 +134,17 @@
   ],
   "originalTitle": "Lainey Wilson: Keepin' Country Cool",
   "overview": "Lainey Wilson redefines what it means to be a modern country star while exploring her struggles and triumphs at a pivotal career moment.",
-  "popularity": 0.9891,
+  "popularity": 0.7653,
   "posterPath": "/axIiOZ0yVD258CTpbw7mTF9h6Ph.jpg",
+  "primaryTrailer": {
+    "key": "WppBQWgPHLA",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-04-08",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.8,
   "regionGaps": {
     "AE": {
@@ -72,7 +174,7 @@
     }
   },
   "runtime": 83,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -82,14 +184,20 @@
   "videos": [
     {
       "key": "WppBQWgPHLA",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-04-08",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "Q-5Z4UfFddc",
+      "language": "en",
       "name": "Sneak Peek",
       "official": true,
+      "publishedAt": "2026-03-17",
+      "size": 1080,
       "type": "Clip"
     }
   ],

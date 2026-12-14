@@ -60,6 +60,18 @@
       "id": 141004,
       "name": "Bassem Samra",
       "profilePath": "/tKhneTl9BL6W1jIgTV43o5duFPx.jpg"
+    },
+    {
+      "character": "",
+      "id": 2059005,
+      "name": "Khaled Kamal",
+      "profilePath": "/hFLJEGbDpTfly0ffYXPNDAJX4ch.jpg"
+    },
+    {
+      "character": "",
+      "id": 1574798,
+      "name": "Aly Sobhy",
+      "profilePath": "/rdfCcZOwbfA1tgOilGfzfelBtHv.jpg"
     }
   ],
   "companies": [
@@ -82,7 +94,94 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1796017306225,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Ahmad Alaa Aldeeb"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 422566,
+        "posterPath": "/mwzDHusFqeYnJQFyDvokJknpyQb.jpg",
+        "title": "I Still Hide to Smoke",
+        "type": "movie"
+      },
+      {
+        "id": 530956,
+        "posterPath": "/8xiV8j18GhWnnrfMGaDR0E5oOif.jpg",
+        "title": "All Day and a Night",
+        "type": "movie"
+      },
+      {
+        "id": 20857,
+        "posterPath": "/9RMcwwnK8a9WCt8dVlwmtNsFCg3.jpg",
+        "title": "Hardball",
+        "type": "movie"
+      },
+      {
+        "id": 692989,
+        "posterPath": "/lv8OxXYRQRfA08YJt6eatbPnzcT.jpg",
+        "title": "Lorelei",
+        "type": "movie"
+      },
+      {
+        "id": 547590,
+        "posterPath": "/6LSJL2KHUAxSjDTWA5V5Cr7sNNd.jpg",
+        "title": "El Chicano",
+        "type": "movie"
+      },
+      {
+        "id": 545237,
+        "posterPath": "/mSTrRgXGzu2t1jVhTexIqwSHlk7.jpg",
+        "title": "The Nest",
+        "type": "movie"
+      },
+      {
+        "id": 615466,
+        "posterPath": "/4QIpIHoYdlt9ekD6mSIxe0FylpR.jpg",
+        "title": "All Together Now",
+        "type": "movie"
+      },
+      {
+        "id": 32636,
+        "posterPath": "/sYkkHsqXyUcFoLbXt4WNwnRRpT1.jpg",
+        "title": "Vanya on 42nd Street",
+        "type": "movie"
+      },
+      {
+        "id": 113294,
+        "posterPath": "/wrsIUs4esWv3oncNpRI4ERon4bF.jpg",
+        "title": "Fast Girls",
+        "type": "movie"
+      },
+      {
+        "id": 413452,
+        "posterPath": "/7PcdXBLsTaZKSO2aUONgPlZVriK.jpg",
+        "title": "Cardboard Boxer",
+        "type": "movie"
+      },
+      {
+        "id": 14882,
+        "posterPath": "/gHu64aEbNpkKM8Hh2NFDu45y3B6.jpg",
+        "title": "Hounddog",
+        "type": "movie"
+      },
+      {
+        "id": 565348,
+        "posterPath": "/y2nzyAsOufAhqEEhsr0ArTCQBPz.jpg",
+        "title": "Adopt a Highway",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Haitham Dabbour"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -100,8 +199,9 @@
   ],
   "originalTitle": "بحر",
   "overview": "It follows a struggling young man facing the pressures of life and unemployment crises in the city of Port Said. Things take a turn when he falls for a girl who works in the circus, while entering into sharp confrontations and unexpected clashes with his opponents.",
-  "popularity": 1.204,
+  "popularity": 1.1892,
   "posterPath": "/fBT5ULwed8EerPjuNkFClzZ0l4D.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -127,7 +227,7 @@
   },
   "releaseDates": {},
   "runtime": 120,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "A world of waves... a sea of debt.",
   "theatricalDate": null,

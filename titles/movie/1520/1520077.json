@@ -82,7 +82,99 @@
   "externalIds": {
     "imdbId": "tt37895040"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/jcQ2bMwxXi5k2aLvVHH9NOacXhd.jpg",
+      "/6IkPOnztdyvO9uXnQ2PvlLtoMbZ.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Selma Sunniva"
+    ],
+    "homepage": "https://www.mannafilm.dk/girl-beast",
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 253484,
+        "posterPath": "/vQy6jouS9zXZISCxYLmDRzVWZhm.jpg",
+        "title": "1 Chance 2 Dance",
+        "type": "movie"
+      },
+      {
+        "id": 846956,
+        "posterPath": "/gMtIlf5hq9RwiUtq8dFdrX8aRGK.jpg",
+        "title": "Rogue Agent",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 15568,
+        "posterPath": "/gPmRGO7iwVRWNd0n5ePWLfSHeuH.jpg",
+        "title": "Gracie",
+        "type": "movie"
+      },
+      {
+        "id": 544415,
+        "posterPath": "/416Pzzz2xzkSEOdiGMz1EOrKcBm.jpg",
+        "title": "Tigertail",
+        "type": "movie"
+      },
+      {
+        "id": 653744,
+        "posterPath": "/tABtj9BwYVDCM69h7AK38MDgw64.jpg",
+        "title": "Sergio",
+        "type": "movie"
+      },
+      {
+        "id": 31165,
+        "posterPath": "/2umd8KCnjamgEk9RpSUDQ9TltbW.jpg",
+        "title": "Inside I'm Dancing",
+        "type": "movie"
+      },
+      {
+        "id": 413337,
+        "posterPath": "/uLH92vwvTlOjnSCG5JqJtH1fT9p.jpg",
+        "title": "Girl in the Box",
+        "type": "movie"
+      },
+      {
+        "id": 501624,
+        "posterPath": "/OKtXyFe0BwIlZ0BKXxFbez67sy.jpg",
+        "title": "Girl in the Bunker",
+        "type": "movie"
+      },
+      {
+        "id": 1212271,
+        "posterPath": "/9XTM42IJST6lwPxtK2iUwNaFvCT.jpg",
+        "title": "Eleanor the Great",
+        "type": "movie"
+      },
+      {
+        "id": 13571,
+        "posterPath": "/iRchyRu07YagzHv9bQ7Jfz1CsAc.jpg",
+        "title": "True Colors",
+        "type": "movie"
+      },
+      {
+        "id": 283698,
+        "posterPath": "/pSLlzA8bJWaLjrm7F7IAhJiHNVi.jpg",
+        "title": "Hungry Hearts",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Sissel Dalsgaard Thomsen",
+      "Selma Sunniva"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -100,7 +192,7 @@
   ],
   "originalTitle": "Pigedyr",
   "overview": "Sara only feels desire if she’s desired. From age 13 to 18, she learns to weaponize her sexuality in a world ruled by the male gaze. Both victim and manipulator, she pushes the boundaries of love, power, and self-destruction, until the game she thought she controlled threatens to consume her.",
-  "popularity": 0.6107,
+  "popularity": 0.588,
   "posterPath": "/iKViR2nFKephtKNI63FWY8RTTFs.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -126,9 +218,13 @@
       "theatricalDate": null
     }
   },
-  "releaseDates": {},
+  "releaseDates": {
+    "US": {
+      "premiere": "2027-01-22"
+    }
+  },
   "runtime": 124,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "“I can only desire, if I am desired”",
   "theatricalDate": null,

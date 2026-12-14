@@ -55,7 +55,97 @@
   "externalIds": {
     "imdbId": "tt40705143"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/a2PyqyjREwjnrjdJyJtHfSQOxyf.jpg",
+      "/whDpUCsX9W7siUAccDA49IJdBmz.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Rodante Pajemna Jr."
+    ],
+    "networks": [],
+    "posters": [
+      "/8zYU8hlKR5111IToxXvv5575tZG.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 417688,
+        "posterPath": "/aLFt9swGFQpujVXzbj9LWowjX6C.jpg",
+        "title": "Pimp",
+        "type": "movie"
+      },
+      {
+        "id": 1636891,
+        "posterPath": "/kQbmqipH7YvmILnB0PF8faOEcUp.jpg",
+        "title": "Mexicali",
+        "type": "movie"
+      },
+      {
+        "id": 283698,
+        "posterPath": "/pSLlzA8bJWaLjrm7F7IAhJiHNVi.jpg",
+        "title": "Hungry Hearts",
+        "type": "movie"
+      },
+      {
+        "id": 28054,
+        "posterPath": "/6bMixbyW8y1klTJDy7ETAt9h1eJ.jpg",
+        "title": "Suburbia",
+        "type": "movie"
+      },
+      {
+        "id": 11009,
+        "posterPath": "/ylA7E5Md21aqgzxbwa2dFxX8LKV.jpg",
+        "title": "Saturday Night Fever",
+        "type": "movie"
+      },
+      {
+        "id": 436932,
+        "posterPath": "/kvL3CZRILLJ9STxRadGXI0MOeac.jpg",
+        "title": "Jawbone",
+        "type": "movie"
+      },
+      {
+        "id": 1029446,
+        "posterPath": "/4a0X2GKDmhhp1U2FUKtKY6uNQHL.jpg",
+        "title": "Selina's Gold",
+        "type": "movie"
+      },
+      {
+        "id": 6723,
+        "posterPath": "/pr37i12Qe1gGxMBf6GTIDZvfFIT.jpg",
+        "title": "The Rookie",
+        "type": "movie"
+      },
+      {
+        "id": 50380,
+        "posterPath": "/5nWDXa8zOK0Jf2dVjBtUgmsw8fs.jpg",
+        "title": "Lockdown",
+        "type": "movie"
+      },
+      {
+        "id": 15869,
+        "posterPath": "/bk7685BYE1GZmChtcvg1jAZpa0G.jpg",
+        "title": "Cheaters",
+        "type": "movie"
+      },
+      {
+        "id": 79026,
+        "posterPath": "/10J7EQ8WvMYku8lcZrLewV2Ko4I.jpg",
+        "title": "El padrino: The Latin Godfather",
+        "type": "movie"
+      },
+      {
+        "id": 371462,
+        "posterPath": "/l8bHUNWu1EMvVV5LGcdWFSUwJay.jpg",
+        "title": "Mammal",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -64,7 +154,10 @@
     }
   ],
   "id": 1669051,
-  "keywords": [],
+  "keywords": [
+    "softcore",
+    "sexy"
+  ],
   "languages": [
     {
       "code": "tl",
@@ -95,9 +188,18 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Kesong puti",
   "overview": "Have a taste of VMX Newest Temptation Apphle Celso. Lena, a Kesong Puti vendor, meets a charming dairy supplier Manny. Their chemistry sparks a daring secret that transforms her humble cheese into their town’s obsession.",
-  "popularity": 3.5317,
+  "popularity": 3.5816,
   "posterPath": "/8zYU8hlKR5111IToxXvv5575tZG.jpg",
-  "rating": 5.3,
+  "primaryTrailer": {
+    "key": "DDW1sMYwhTo",
+    "language": "en",
+    "name": "KESONG PUTI Official Trailer | Apphle Celso & Rinoa Halili | VMX",
+    "official": true,
+    "publishedAt": "2026-04-01",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 6.5,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -122,7 +224,7 @@
   },
   "releaseDates": {},
   "runtime": 78,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -132,11 +234,14 @@
   "videos": [
     {
       "key": "DDW1sMYwhTo",
+      "language": "en",
       "name": "KESONG PUTI Official Trailer | Apphle Celso & Rinoa Halili | VMX",
       "official": true,
+      "publishedAt": "2026-04-01",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 6,
+  "voteCount": 8,
   "watchProviders": {}
 }

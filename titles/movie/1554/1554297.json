@@ -54,7 +54,104 @@
   "externalIds": {
     "imdbId": "tt38492786"
   },
-  "fetchedAt": 1796691946649,
+  "extra": {
+    "backdrops": [
+      "/6FdzOGQFh72iv0TwUBo1hSfH1zN.jpg",
+      "/2aXoFITPCUZXgfGqgOSen5IDKu2.jpg",
+      "/f8pNtLKgqdHXHlvwU8M1oFtEXSd.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "John Morrison Newman"
+    ],
+    "networks": [],
+    "posters": [
+      "/8zmJbO0UmWWnM2KL5QAorRskYvi.jpg",
+      "/rtpT0oFSJOyvsIXoUa0yRKlBzZU.jpg",
+      "/u4ibfWMsPuPqT3Qi4wKHv7Hxmdd.jpg",
+      "/dFtwHOzxgsxCqrq2NeNGnOpFHi9.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 795980,
+        "posterPath": "/50dVUPdEI1qWhiTnIWN3NIZqftn.jpg",
+        "title": "As Luck Would Have It",
+        "type": "movie"
+      },
+      {
+        "id": 525452,
+        "posterPath": "/wQvrNB7XnC8rHP8tbHyiPCjEYqK.jpg",
+        "title": "Marrying Mr. Darcy",
+        "type": "movie"
+      },
+      {
+        "id": 971503,
+        "posterPath": "/d6ncfmoJksPy7ApH587XOmHcN5x.jpg",
+        "title": "A Merry Christmas Wish",
+        "type": "movie"
+      },
+      {
+        "id": 1026941,
+        "posterPath": "/oxA95knlryWfwtR52kb7sKGNSsy.jpg",
+        "title": "Christmas at the Drive-In",
+        "type": "movie"
+      },
+      {
+        "id": 1012669,
+        "posterPath": "/xO9hRWjxEGVzwC14QwD28SlYQOM.jpg",
+        "title": "A Prince in Paradise",
+        "type": "movie"
+      },
+      {
+        "id": 315134,
+        "posterPath": "/9ozs4hUFvbnh24XG86JMWKrQz7P.jpg",
+        "title": "Surprised by Love",
+        "type": "movie"
+      },
+      {
+        "id": 881853,
+        "posterPath": "/rKaJoJlrrxn1lTVoukWtysjyIjn.jpg",
+        "title": "The Enchanted Christmas Cake",
+        "type": "movie"
+      },
+      {
+        "id": 932430,
+        "posterPath": "/zVgRfuBvsFTU4mFvDt1Qlqo1CRo.jpg",
+        "title": "Prom Pact",
+        "type": "movie"
+      },
+      {
+        "id": 690211,
+        "posterPath": "/pBe7UPnqfEsMesPqx4j3pHmfYJr.jpg",
+        "title": "Love on Harbor Island",
+        "type": "movie"
+      },
+      {
+        "id": 1175674,
+        "posterPath": "/p3uZr6keOKa3P5iRdIHeozactwi.jpg",
+        "title": "Coupled Up for Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 497411,
+        "posterPath": "/aYo2NBTFKySIRjT96fmIGSVmeWU.jpg",
+        "title": "Secret Millionaire",
+        "type": "movie"
+      },
+      {
+        "id": 809340,
+        "posterPath": "/oz71mRn4UeiE7wr7KV5mUwsncA3.jpg",
+        "title": "Her Pen Pal",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Danica McKellar",
+      "Riley Weston"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -78,11 +175,46 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Danica McKellar",
+      "Jesse Hutch",
+      "John Posey"
+    ],
+    "country": "United States",
+    "director": "John Morrison Newman",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Romance"
+    ],
+    "imdbId": "tt38492786",
+    "imdbRating": 6.5,
+    "imdbVotes": 408,
+    "plot": "After a car wreck leaves her with amnesia, a real estate exec recovers at a small town inn at Christmas. Unaware of their past connection, she falls for the innkeeper's son - until her returning memories jeopardize their budding r...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMGFmNjBlN2EtOGQ0Yi00OTE1LTlmZTktYTIwYWI2ODcyYjFiXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "released": "13 Dec 2025",
+    "runtimeMinutes": 84,
+    "writers": [
+      "Danica McKellar",
+      "Riley Weston"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Have We Met This Christmas?",
   "overview": "After a car accident leaves ambitious real estate executive Katie Sloan (McKellar) with amnesia at a cozy mountain inn, she unexpectedly falls for the innkeeper’s son (Hutch) from her forgotten past – while helping his family fight to save their beloved lodge before her memory returns and threatens their second chance at love.",
-  "popularity": 1.5153,
+  "popularity": 1.6862,
   "posterPath": "/8zmJbO0UmWWnM2KL5QAorRskYvi.jpg",
-  "rating": 7.8,
+  "primaryTrailer": {
+    "key": "5U8KfAMEx7w",
+    "language": "en",
+    "name": "Trailer",
+    "official": true,
+    "publishedAt": "2025-12-10",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 7.5,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -111,7 +243,7 @@
     }
   },
   "runtime": 84,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -121,12 +253,15 @@
   "videos": [
     {
       "key": "5U8KfAMEx7w",
+      "language": "en",
       "name": "Trailer",
       "official": true,
+      "publishedAt": "2025-12-10",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 5,
+  "voteCount": 6,
   "watchProviders": {
     "US": {
       "ads": [
@@ -139,6 +274,11 @@
           "id": 332,
           "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
           "name": "Fandango at Home Free"
+        },
+        {
+          "id": 73,
+          "logoPath": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png",
+          "name": "Tubi TV"
         }
       ],
       "buy": [],
@@ -147,6 +287,11 @@
           "id": 9,
           "logoPath": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
           "name": "Amazon Prime Video"
+        },
+        {
+          "id": 257,
+          "logoPath": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name": "fuboTV"
         },
         {
           "id": 386,

@@ -75,7 +75,96 @@
   "externalIds": {
     "imdbId": "tt39366460"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Antoine Giorgini"
+    ],
+    "networks": [],
+    "posters": [
+      "/gSqxY22MAa3THH3qqMJdXf25Whx.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 24918,
+        "posterPath": "/qw0yZKqdWyakNRasQ3NvEiRyZpN.jpg",
+        "title": "The Twelve Chairs",
+        "type": "movie"
+      },
+      {
+        "id": 1000094,
+        "posterPath": "/mGrK0abxaghXBIyLosmBscD9Wb7.jpg",
+        "title": "Le Clan",
+        "type": "movie"
+      },
+      {
+        "id": 21145,
+        "posterPath": "/hVBndYreVtlBhIb0K4uSwmnGVSf.jpg",
+        "title": "Louise-Michel",
+        "type": "movie"
+      },
+      {
+        "id": 999582,
+        "posterPath": "/1Cg4G1iQpisGXmWqns5uo4I6fPk.jpg",
+        "title": "Babes",
+        "type": "movie"
+      },
+      {
+        "id": 1496491,
+        "posterPath": "/1RYOtCOlAV2Xeztv7nUnbFSYGpr.jpg",
+        "title": "Comédie-Française",
+        "type": "movie"
+      },
+      {
+        "id": 7288,
+        "posterPath": "/mCQ4oO9djqcthBRD3ftTnR8qSP7.jpg",
+        "title": "Duplex",
+        "type": "movie"
+      },
+      {
+        "id": 1368830,
+        "posterPath": "/rOYf8JDUsCI4EoHeS2p399Q9wyi.jpg",
+        "title": "Chers parents",
+        "type": "movie"
+      },
+      {
+        "id": 1398050,
+        "posterPath": "/hHbzSzjJnmcq02l2razSScBEVBf.jpg",
+        "title": "Driver's Ed",
+        "type": "movie"
+      },
+      {
+        "id": 24109,
+        "posterPath": "/obBXkCU29eRzbVX5erjrAxugOpN.jpg",
+        "title": "Fun with Dick and Jane",
+        "type": "movie"
+      },
+      {
+        "id": 765822,
+        "posterPath": "/8ksyjPxZ3aEgZYQX1Bw1LBkE7ns.jpg",
+        "title": "The Nannies",
+        "type": "movie"
+      },
+      {
+        "id": 965791,
+        "posterPath": "/teTTgwreGDfroU1A6VJWqoUpJBt.jpg",
+        "title": "A Difficult Year",
+        "type": "movie"
+      },
+      {
+        "id": 598133,
+        "posterPath": "/rYUbFhuHc13cET2PSrevbVC92y8.jpg",
+        "title": "The F**k-It List",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Antoine Giorgini"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -91,10 +180,31 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "David Ayala",
+      "Anthony Bajon",
+      "Gaëlle Battut"
+    ],
+    "country": "France",
+    "director": "Antoine Giorgini",
+    "fetchedAt": 1797565095603,
+    "genres": [],
+    "imdbId": "tt39366460",
+    "language": "French",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjlmYjNhYzAtY2ZiZC00MGM1LTk0MGUtZWRjODAwY2M4MGM4XkEyXkFqcGc@._V1_QL75_UX280_CR0,25,280,280_.jpg",
+    "released": "24 Aug 2026",
+    "writers": [
+      "Antoine Giorgini"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Les princes",
-  "overview": "",
-  "popularity": 0.7282,
-  "posterPath": null,
+  "overview": "When three working-class friends find hidden gold on a renovation job, their dream of a better life puts their morals and friendship to the test.",
+  "popularity": 1.681,
+  "posterPath": "/gSqxY22MAa3THH3qqMJdXf25Whx.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -120,11 +230,11 @@
   },
   "releaseDates": {},
   "runtime": 88,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
-  "title": "Les princes",
+  "title": "More Than Gold",
   "translations": {},
   "type": "movie",
   "videos": [],

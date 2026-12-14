@@ -60,6 +60,18 @@
       "id": 1071450,
       "name": "Bill Monroe",
       "profilePath": "/3IaTpsOsmnTJmF2DH6V4K3pWfid.jpg"
+    },
+    {
+      "character": "Self (archive footage)",
+      "id": 1226857,
+      "name": "Judy Collins",
+      "profilePath": "/9kTqKcPDhgnbROF9E4xvddxWu2.jpg"
+    },
+    {
+      "character": "Self (archive footage)",
+      "id": 96170,
+      "name": "Howlin' Wolf",
+      "profilePath": "/ivkSyJDyF88KVKquJfsCb2qJGEc.jpg"
     }
   ],
   "companies": [],
@@ -73,7 +85,98 @@
   "externalIds": {
     "imdbId": "tt36986222"
   },
-  "fetchedAt": 1796387313629,
+  "extra": {
+    "backdrops": [
+      "/vbzRJztuIBiwr1x0OL7xe1qz0Q4.jpg",
+      "/lx8jW3Ngy5PIoFP7vvGWzLYvbVV.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Robert Gordon"
+    ],
+    "networks": [],
+    "posters": [
+      "/sz4fxbgf5qRvnRLQ5hJIPCXA6EY.jpg",
+      "/dvKsN3OH5ad3QCIbBOgzOAb1ZsP.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 44848,
+        "posterPath": "/4ZFYFv4YOFZGzbAHUVJFBFI2AUa.jpg",
+        "title": "The Decline of Western Civilization Part III",
+        "type": "movie"
+      },
+      {
+        "id": 1447853,
+        "posterPath": "/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
+        "title": "Oasis: Don't Look Back in Anger",
+        "type": "movie"
+      },
+      {
+        "id": 1022256,
+        "posterPath": "/oMpsswJv8x4vnOnIKqs4xJs2Kn3.jpg",
+        "title": "Selena Gomez: My Mind & Me",
+        "type": "movie"
+      },
+      {
+        "id": 574638,
+        "posterPath": "/ixxELBgYj9OH8hz0XCrcZOJpIx9.jpg",
+        "title": "Rolling Thunder Revue: A Bob Dylan Story by Martin Scorsese",
+        "type": "movie"
+      },
+      {
+        "id": 127509,
+        "posterPath": "/NexnTuyXokEYori4efMBZRE1Cg.jpg",
+        "title": "Bad 25",
+        "type": "movie"
+      },
+      {
+        "id": 159014,
+        "posterPath": "/6iRxKxfE6SB586cQV3BH8NSMzoZ.jpg",
+        "title": "20 Feet from Stardom",
+        "type": "movie"
+      },
+      {
+        "id": 391698,
+        "posterPath": "/A6q7Jy4vXgXXoCoHX4lpCaKvcMV.jpg",
+        "title": "The Beatles: Eight Days a Week - The Touring Years",
+        "type": "movie"
+      },
+      {
+        "id": 97610,
+        "posterPath": "/z8U2FGiRoyCej0Mh8VU6iAZVRY9.jpg",
+        "title": "Beware of Mr. Baker",
+        "type": "movie"
+      },
+      {
+        "id": 193524,
+        "posterPath": "/g6RMrCPKwBJpPnqqzfKjGnVxzQM.jpg",
+        "title": "The Stone Roses: Made of Stone",
+        "type": "movie"
+      },
+      {
+        "id": 84342,
+        "posterPath": "/vXEZjHxxwaQqKnkE92paaXg5bV1.jpg",
+        "title": "Something from Nothing: The Art of Rap",
+        "type": "movie"
+      },
+      {
+        "id": 797309,
+        "posterPath": "/wwMZiuoucmdVxZmj4HjYSLwAFJh.jpg",
+        "title": "Biggie: I Got a Story to Tell",
+        "type": "movie"
+      },
+      {
+        "id": 32742,
+        "posterPath": "/u1x1J8O9mm7uMvFvbPQhaZerbSU.jpg",
+        "title": "Nirvana: Live! Tonight! Sold Out!!",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -95,8 +198,9 @@
   ],
   "originalTitle": "Newport and the Great Folk Dream",
   "overview": "Powerful music leaps from the air and can change the actual world. At the Newport Folk Festivals in the early 1960s, the molecules were electric with rebellion and democracy, with anger and hope. Musicians drove that change — Bob Dylan, Joan Baez and Pete Seeger but also banjo players from coal country, remote Georgia gospel artists, rural Canadian fishermen, and the opportunities created for the urban kids to mingle with those they’d not ordinarily encounter.",
-  "popularity": 0.7768,
+  "popularity": 0.5876,
   "posterPath": "/sz4fxbgf5qRvnRLQ5hJIPCXA6EY.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -126,7 +230,7 @@
     }
   },
   "runtime": 99,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2027-03-19",

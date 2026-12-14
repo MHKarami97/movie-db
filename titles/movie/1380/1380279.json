@@ -60,6 +60,12 @@
       "id": 3327616,
       "name": "Melanie Martyn",
       "profilePath": null
+    },
+    {
+      "character": "Cop",
+      "id": 3545700,
+      "name": "Clive Hawkins",
+      "profilePath": "/bgRcs2KDQTvmwA2EZuaaUzxjbrt.jpg"
     }
   ],
   "companies": [
@@ -79,7 +85,106 @@
   "externalIds": {
     "imdbId": "tt29011291"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/7Xb6T5B2wQy0dcKVlgriyVqYDdt.jpg",
+      "/l3AQcfm2EhgoUB8CxTgkIq9S4h9.jpg",
+      "/cTjazrMdnsrhyL4NpBlcjJL3kzG.jpg",
+      "/fyBR6O0v6uMaXGkatswQloxPodM.jpg",
+      "/xryTUCRF2V9GGqMRhCEhKIKrqCf.jpg",
+      "/8rrjjHmck3somw0X1hkYPLGMWD5.jpg",
+      "/3o2uSbVumKOxe9fHyZmI5hHxCVP.jpg"
+    ],
+    "budget": 250000,
+    "creators": [],
+    "directors": [
+      "Samuel Gonzalez Jr."
+    ],
+    "networks": [],
+    "posters": [
+      "/t4sdHbi3DTqypx74BE03gVRBsbF.jpg",
+      "/4Fj40Qh6sLbyQvaf4g4QLPbte4M.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 26558,
+        "posterPath": "/oCGUSrJVVjFPwkxcdVnOa7880S.jpg",
+        "title": "Combat Shock",
+        "type": "movie"
+      },
+      {
+        "id": 9967,
+        "posterPath": "/92gPncxWevFlPLOz0a0uoob7jFL.jpg",
+        "title": "Uncommon Valor",
+        "type": "movie"
+      },
+      {
+        "id": 8988,
+        "posterPath": "/5lR2o3EQ6keYI7R2NtO40fHpvGZ.jpg",
+        "title": "Stop-Loss",
+        "type": "movie"
+      },
+      {
+        "id": 11296,
+        "posterPath": "/weIn0Huxx4SQU8PB5ZggzA4PLIE.jpg",
+        "title": "Birdy",
+        "type": "movie"
+      },
+      {
+        "id": 19855,
+        "posterPath": "/eMJYqr5zs7rz54oZhiX4ez1BI5E.jpg",
+        "title": "The War",
+        "type": "movie"
+      },
+      {
+        "id": 2291,
+        "posterPath": "/ufLcHIi1aXjjH8MediAMvnwDsVI.jpg",
+        "title": "Jacob's Ladder",
+        "type": "movie"
+      },
+      {
+        "id": 39787,
+        "posterPath": "/i3tnWvBTV6d0YOldO3guhpLS8WT.jpg",
+        "title": "Jacknife",
+        "type": "movie"
+      },
+      {
+        "id": 442065,
+        "posterPath": "/bMG8c80lyEkBXVgyHVqsdQhjgf6.jpg",
+        "title": "The Last Full Measure",
+        "type": "movie"
+      },
+      {
+        "id": 11778,
+        "posterPath": "/bbGtogDZOg09bm42KIpCXUXICkh.jpg",
+        "title": "The Deer Hunter",
+        "type": "movie"
+      },
+      {
+        "id": 2604,
+        "posterPath": "/c5gSie6ZA90iBs62yNM5MV4y9R7.jpg",
+        "title": "Born on the Fourth of July",
+        "type": "movie"
+      },
+      {
+        "id": 10142,
+        "posterPath": "/3SerZUDoU9TMCXMsQqiXvSWm0uL.jpg",
+        "title": "Casualties of War",
+        "type": "movie"
+      },
+      {
+        "id": 463800,
+        "posterPath": "/e6qVOjp3QKHrA7k2sAbJSlDXkRM.jpg",
+        "title": "Firebase",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Samuel Gonzalez Jr."
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -96,7 +201,13 @@
     }
   ],
   "id": 1380279,
-  "keywords": [],
+  "keywords": [
+    "vietnam veteran",
+    "post-traumatic stress disorder (ptsd)",
+    "paranoia",
+    "independent film",
+    "psychological drama"
+  ],
   "languages": [
     {
       "code": "en",
@@ -105,7 +216,7 @@
   ],
   "originalTitle": "The Plastic Men",
   "overview": "Vietnam veteran Jonathan Teller suffers from guilt and paranoid delusions. He decides to take his own life, but as he struggles to come to terms with his choice and reality, a chance encounter changes everything.",
-  "popularity": 0.9359,
+  "popularity": 0.5942,
   "posterPath": "/t4sdHbi3DTqypx74BE03gVRBsbF.jpg",
   "primaryTrailer": null,
   "rating": 6.8,
@@ -137,7 +248,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "No one commits suicide because they want to die. They do it to stop... something.",
   "theatricalDate": null,

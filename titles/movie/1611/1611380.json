@@ -78,7 +78,100 @@
     "imdbId": "tt35495331",
     "wikidataId": "Q137730939"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/mFNUFnQzvDJI9TLHa2YkofHf41W.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Saskia Bernaola"
+    ],
+    "networks": [],
+    "posters": [
+      "/bROXFE4IT4Dm7EuvdjMazUFXLbg.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1341138,
+        "posterPath": "/uhx4YjT9YbSxrKVE7GWJdjI412J.jpg",
+        "title": "Spa Weekend",
+        "type": "movie"
+      },
+      {
+        "id": 91739,
+        "posterPath": "/kDUEegV4P8odhUTjHE2e2kWMZo3.jpg",
+        "title": "Much Ado About Nothing",
+        "type": "movie"
+      },
+      {
+        "id": 375794,
+        "posterPath": "/6HfyXfIEywLa2HvcswKi44dDKxL.jpg",
+        "title": "No manches, Frida",
+        "type": "movie"
+      },
+      {
+        "id": 17159,
+        "posterPath": "/irVU3PHIdg36Rh8tSKnKCdmHLEO.jpg",
+        "title": "Eddie Murphy Raw",
+        "type": "movie"
+      },
+      {
+        "id": 598133,
+        "posterPath": "/rYUbFhuHc13cET2PSrevbVC92y8.jpg",
+        "title": "The F**k-It List",
+        "type": "movie"
+      },
+      {
+        "id": 1398050,
+        "posterPath": "/hHbzSzjJnmcq02l2razSScBEVBf.jpg",
+        "title": "Driver's Ed",
+        "type": "movie"
+      },
+      {
+        "id": 513399,
+        "posterPath": "/xKT9Mv1SB7pW9TLOcmhcm9BH4Pc.jpg",
+        "title": "Super Crazy",
+        "type": "movie"
+      },
+      {
+        "id": 1471345,
+        "posterPath": "/21WlZtv1GZgiD2qAVHOkg63LRmU.jpg",
+        "title": "Homo Argentum",
+        "type": "movie"
+      },
+      {
+        "id": 1662958,
+        "posterPath": "/7HDsSxJ4Vve54cNmpk7Qtmai77n.jpg",
+        "title": "Louis C.K.: Ridiculous",
+        "type": "movie"
+      },
+      {
+        "id": 1208476,
+        "posterPath": "/i4fbnHXE7qW6AT41xv9XLekvJeZ.jpg",
+        "title": "Ricky Gervais: Armageddon",
+        "type": "movie"
+      },
+      {
+        "id": 71552,
+        "posterPath": "/de5QBIdVR4dnkBZ4a0zjkS4lTg.jpg",
+        "title": "American Reunion",
+        "type": "movie"
+      },
+      {
+        "id": 521844,
+        "posterPath": "/pUeMpXt2iJIevr8qWq81tpacL2R.jpg",
+        "title": "The Wedding Year",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Rogger Vergara Adrianzén",
+      "Paco Bardales",
+      "Dorian Fernández-Moris"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -87,7 +180,9 @@
     }
   ],
   "id": 1611380,
-  "keywords": [],
+  "keywords": [
+    "femininity"
+  ],
   "languages": [
     {
       "code": "es",
@@ -96,8 +191,9 @@
   ],
   "originalTitle": "Mi mejor enemiga",
   "overview": "Valeria and her former high school classmates reunite twenty-five years later at the place where they shared their last unforgettable summer. During the reunion, old rivalries resurface, leading them into hilarious situations where they will discover the true value of friendship and the weight of the past on the present.",
-  "popularity": 0.398,
+  "popularity": 0.4265,
   "posterPath": "/tZ5I6cq7TpsY7nwpM4n47p7XcZK.jpg",
+  "primaryTrailer": null,
   "rating": 7,
   "regionGaps": {
     "AE": {
@@ -123,7 +219,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

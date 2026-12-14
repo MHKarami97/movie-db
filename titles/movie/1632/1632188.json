@@ -2,52 +2,58 @@
   "backdropPath": "/ArRgIhvBRwHjVNYUh7acGpAaf1z.jpg",
   "cast": [
     {
-      "character": "",
+      "character": "Angela",
       "id": 1640896,
       "name": "Vanessa Scalera",
       "profilePath": "/kwkp4W8iypN1Xqp8AoLYJ5Bwhrt.jpg"
     },
     {
-      "character": "",
+      "character": "Antonio",
       "id": 1871368,
       "name": "Lino Musella",
       "profilePath": "/xZuVRh6zyh4fo5QsxERHu25l3P4.jpg"
     },
     {
-      "character": "",
+      "character": "Benedetta",
       "id": 1413811,
       "name": "Elena Radonicich",
       "profilePath": "/xgmsh9xgsELIuHNwVOmUTxeoriC.jpg"
     },
     {
-      "character": "",
+      "character": "Paola",
       "id": 120137,
       "name": "Ivana Lotito",
       "profilePath": "/wjo35bFCQchtIT0kDFhgcb4FmBI.jpg"
     },
     {
-      "character": "",
+      "character": "Giulio Simonetti",
       "id": 226353,
       "name": "Tommaso Ragno",
-      "profilePath": "/jxCSg7hYjhilnYpTjXCFjGox5v6.jpg"
+      "profilePath": "/8UBE949Nujr6CdHZw6W3m1yMCjs.jpg"
     },
     {
-      "character": "",
+      "character": "Valentina",
       "id": 6363808,
       "name": "Nicole Malaj",
       "profilePath": "/4jk6G1Y6Vop2Fzc2rLZkxy43bmT.jpg"
     },
     {
-      "character": "",
+      "character": "Andrea",
       "id": 2421947,
       "name": "Samuele Mazza",
       "profilePath": "/gug8DGtG3TbAQWu7Kh3AdaxPGuB.jpg"
     },
     {
-      "character": "",
+      "character": "Edoardo",
       "id": 1587368,
       "name": "Toni Laudadio",
       "profilePath": "/jVsZVFrYx1sNvYBFWOUpL8a2MYi.jpg"
+    },
+    {
+      "character": "Don Girolamo",
+      "id": 992162,
+      "name": "Giovanni Franzoni",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -83,7 +89,101 @@
     "imdbId": "tt34621251",
     "wikidataId": "Q140965602"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/ArRgIhvBRwHjVNYUh7acGpAaf1z.jpg",
+      "/5Y0j7detCvtlTJeiLYH9eEefIfT.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Edoardo De Angelis"
+    ],
+    "networks": [],
+    "posters": [
+      "/2dNTJawmxGsKksniY9A4EZgyjDS.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1243800,
+        "posterPath": "/zCqNZrnNLEqL09rNweUvIpvlcAa.jpg",
+        "title": "Paternal Leave",
+        "type": "movie"
+      },
+      {
+        "id": 244088,
+        "posterPath": "/nQxQ2N2wXksZnHa2ZzdwCbDtmkE.jpg",
+        "title": "Human Capital",
+        "type": "movie"
+      },
+      {
+        "id": 1013221,
+        "posterPath": "/yVYTR3TA8c3eoHPAg2lwt3UBWmK.jpg",
+        "title": "100 Sundays",
+        "type": "movie"
+      },
+      {
+        "id": 541724,
+        "posterPath": "/t0xCqVcXlq1rPpsF6M4kzpzKypR.jpg",
+        "title": "Nostalgia",
+        "type": "movie"
+      },
+      {
+        "id": 1013869,
+        "posterPath": "/kdk0lLZdvtG3QbKYHp1chcIEGEV.jpg",
+        "title": "Finally Dawn",
+        "type": "movie"
+      },
+      {
+        "id": 333367,
+        "posterPath": "/eCMOtpzERbm065R03t8XbD5oogn.jpg",
+        "title": "Sky",
+        "type": "movie"
+      },
+      {
+        "id": 69557,
+        "posterPath": "/5llEDfwte6SnAd2grP065N95yeo.jpg",
+        "title": "The Pumpkin Eater",
+        "type": "movie"
+      },
+      {
+        "id": 550958,
+        "posterPath": "/qcRIVBS5pGDV2ZeKJZtVDQsgCxm.jpg",
+        "title": "Holy Lands",
+        "type": "movie"
+      },
+      {
+        "id": 159474,
+        "posterPath": "/x0kjfRJHgeKexlg4xrwB0uiwudw.jpg",
+        "title": "The Lovemakers",
+        "type": "movie"
+      },
+      {
+        "id": 606865,
+        "posterPath": "/bBpfslKNy6VCTMu48o0sslJZgKy.jpg",
+        "title": "The Macaluso Sisters",
+        "type": "movie"
+      },
+      {
+        "id": 45799,
+        "posterPath": "/zHCK2Czp4kx8TSaU7Hyh2UYFUOc.jpg",
+        "title": "Everybody's Fine",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Francesco Piccolo",
+      "Ilaria Macchia",
+      "Edoardo De Angelis"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -99,11 +199,48 @@
       "name": "Italian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Elena Radonicich",
+      "Ivana Lotito",
+      "Vanessa Scalera"
+    ],
+    "awards": "1 nomination total",
+    "country": "Italy",
+    "director": "Edoardo De Angelis",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "imdbId": "tt34621251",
+    "language": "Italian",
+    "plot": "Antonio built a successful life in Milan, far from his excessive mother Angela. She arrives for Christmas, turning dinner into an emotional battlefield that unearths past misunderstandings and transforms their bond.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMzllNzNhZmYtMWQzMy00YzJmLTk0NDItNmZmZjRmNmM5YTQwXkEyXkFqcGc@._V1_QL75_UY562_CR233,0,380,562_.jpg",
+    "released": "09 Sep 2026",
+    "runtimeMinutes": 93,
+    "writers": [
+      "Antonio Franchini",
+      "Ilaria Macchia",
+      "Francesco Piccolo"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Il fuoco che ti porti dentro",
   "overview": "Antonio, who fled Naples many years ago, has built a family and a successful career in Milan, far from his mother Angela — a woman excessive in both her virtues and her flaws, irresistible, old-fashioned and hostile like few others — who has come to visit for Christmas and seems determined to stay.  Christmas Eve dinner becomes an emotional battlefield, at once comic and fierce, bringing to the surface a past of impositions and misunderstandings. With a stubborn capon that refuses to end up in the pot, a daughter whose arrival remains uncertain, and an unexpected distinguished guest, the evening turns into a reckoning between mother and son destined to change the meaning of their bond forever: a love that burns like a fire within, one that never dies out — not even by leaving.",
-  "popularity": 1.4149,
+  "popularity": 1.9998,
   "posterPath": "/kCfIZpqRsBe39Y1lUCxOAjgQ5VR.jpg",
-  "rating": 0,
+  "primaryTrailer": {
+    "key": "5449efUJl90",
+    "language": "en",
+    "name": "BIFF2026 Trailer | 메리 크리스마스, 엄마 The Fire Within You | 월드 시네마",
+    "official": false,
+    "publishedAt": "2026-09-09",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 6.8,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -128,7 +265,7 @@
   },
   "releaseDates": {},
   "runtime": 93,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -138,11 +275,14 @@
   "videos": [
     {
       "key": "5449efUJl90",
+      "language": "en",
       "name": "BIFF2026 Trailer | 메리 크리스마스, 엄마 The Fire Within You | 월드 시네마",
       "official": false,
+      "publishedAt": "2026-09-09",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 0,
+  "voteCount": 13,
   "watchProviders": {}
 }

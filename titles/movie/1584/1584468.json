@@ -17,7 +17,7 @@
       "character": "",
       "id": 1706611,
       "name": "Ashley Sutton",
-      "profilePath": null
+      "profilePath": "/l8ETEXscHWlg4AKlhfAiXg6eQia.jpg"
     },
     {
       "character": "",
@@ -38,7 +38,102 @@
   "externalIds": {
     "imdbId": "tt27660975"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/zVOAg4JDRB7SvhIBP7rZdYUMOZf.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Brian Barnard",
+      "Tommy Walton"
+    ],
+    "networks": [],
+    "posters": [
+      "/6nc1ovWJrJGOz3XQAuTlNm7ueki.jpg",
+      "/cckUVyKiEmi9pCTcIefVqnP8oin.jpg",
+      "/dHjRrYBGZbE132uHixooEY8rQBr.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 780609,
+        "posterPath": "/jo1Kv3P3UgDVk7JnUFr2Cl8WWUM.jpg",
+        "title": "Men",
+        "type": "movie"
+      },
+      {
+        "id": 11336,
+        "posterPath": "/9yTVaeS8eIkOpbwIycVFm7EQrgF.jpg",
+        "title": "The Dead Zone",
+        "type": "movie"
+      },
+      {
+        "id": 499932,
+        "posterPath": "/bVL7LGq528h3KzeNI90HOVbV5uW.jpg",
+        "title": "The Devil All the Time",
+        "type": "movie"
+      },
+      {
+        "id": 225285,
+        "posterPath": "/uqQT68BJ2Skiuk5S2elmvAijmfJ.jpg",
+        "title": "Blackwood",
+        "type": "movie"
+      },
+      {
+        "id": 21168,
+        "posterPath": "/ehUosbTVyCQtf6nAfpmQ8Q3XSd7.jpg",
+        "title": "The Reflecting Skin",
+        "type": "movie"
+      },
+      {
+        "id": 561362,
+        "posterPath": "/lrsPIRkKZWTKbd3C0sSj7a3lMES.jpg",
+        "title": "Rust Creek",
+        "type": "movie"
+      },
+      {
+        "id": 76640,
+        "posterPath": "/3tP4r47v8v6mEj5X5RuG9y8Frbh.jpg",
+        "title": "The Last Stand",
+        "type": "movie"
+      },
+      {
+        "id": 12149,
+        "posterPath": "/jGuobXsIJOV3FmM4gRlK4QQMIos.jpg",
+        "title": "Frailty",
+        "type": "movie"
+      },
+      {
+        "id": 36459,
+        "posterPath": "/mBd0BYXAUdEwoXWuFZ4ovzcVqAc.jpg",
+        "title": "Man in the Shadow",
+        "type": "movie"
+      },
+      {
+        "id": 603119,
+        "posterPath": "/dnN1ncxEOO1TY0gYL2FWxJqlhlL.jpg",
+        "title": "The Silencing",
+        "type": "movie"
+      },
+      {
+        "id": 102629,
+        "posterPath": "/yM2bXInHW0CQdRDgM5GiJjAV1QQ.jpg",
+        "title": "El Gringo",
+        "type": "movie"
+      },
+      {
+        "id": 8398,
+        "posterPath": "/2E4kavcbPDFB4imBaEvDwS1QZqu.jpg",
+        "title": "The Hitcher",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jody Thompson",
+      "Randy McDowell"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -47,7 +142,13 @@
     }
   ],
   "id": 1584468,
-  "keywords": [],
+  "keywords": [
+    "post-traumatic stress disorder (ptsd)",
+    "precognition",
+    "told in flashback",
+    "rural sheriff",
+    "tbi"
+  ],
   "languages": [
     {
       "code": "en",
@@ -56,8 +157,17 @@
   ],
   "originalTitle": "Down River",
   "overview": "A sheriff and deputy probe a crime at an abandoned farmhouse in West Virginia's coal country. Their investigation uncovers dark secrets that endanger both the town and the sheriff's grip on reality.",
-  "popularity": 1.1648,
+  "popularity": 0.8254,
   "posterPath": "/6nc1ovWJrJGOz3XQAuTlNm7ueki.jpg",
+  "primaryTrailer": {
+    "key": "uEUK05YPAfk",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2025-11-19",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 5.6,
   "regionGaps": {
     "AE": {
@@ -87,7 +197,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Some bridges shouldn't be crossed",
   "theatricalDate": null,
@@ -97,18 +207,24 @@
   "videos": [
     {
       "key": "d_mZlfz3hRM",
+      "language": "en",
       "name": "\"Shep Shootout\"",
       "official": true,
+      "publishedAt": "2025-12-08",
+      "size": 1080,
       "type": "Clip"
     },
     {
       "key": "uEUK05YPAfk",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2025-11-19",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 7,
+  "voteCount": 8,
   "watchProviders": {
     "GB": {
       "ads": [],
@@ -136,11 +252,6 @@
           "id": 538,
           "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
           "name": "Plex"
-        },
-        {
-          "id": 2077,
-          "logoPath": "/1gC0K43JMyMtVpqczxvwBp0pkxn.png",
-          "name": "Plex Channel"
         },
         {
           "id": 613,

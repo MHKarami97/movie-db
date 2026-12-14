@@ -60,6 +60,18 @@
       "id": 6159878,
       "name": "Eva Tirado",
       "profilePath": "/3eomiRRGV0MzsUxqUZhLk66qIRg.jpg"
+    },
+    {
+      "character": "Amanda",
+      "id": 1956327,
+      "name": "Tania Watson",
+      "profilePath": "/mk7cuiAvPiz1EO0rYs3fhbITpb8.jpg"
+    },
+    {
+      "character": "Señora Tranvía",
+      "id": 1331728,
+      "name": "Adelfa Calvo",
+      "profilePath": "/uC6ZquT9cTTgZfJ1SLMTYZXrU1u.jpg"
     }
   ],
   "companies": [
@@ -89,7 +101,106 @@
   "externalIds": {
     "imdbId": "tt34865348"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/tlAT4zOqxGv0MCkDvuxJDx3nvKK.jpg",
+      "/gsFWhTWjzbsKKfE8kOWoO9TPvzy.jpg",
+      "/33a19TLYFx16mKsJ6Zb2CJfAsrv.jpg",
+      "/tNc3JLpVWiDAAEdvv247rU6ZEK1.jpg",
+      "/sV9mppcg43W9gwzP9pWHHfMWCvv.jpg",
+      "/kTBMq5TtdvJcE7RWBYETjZmKizo.jpg",
+      "/lbCzwf05GSNCTdegax6NDLbW0p5.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Nacho La Casa"
+    ],
+    "networks": [],
+    "posters": [
+      "/yhDTLlfTxoskcylHwOQE9hOZqIV.jpg",
+      "/dYnf11rPTqdoXONvVU3OgvNeMe6.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 958186,
+        "posterPath": "/gBIQrOpneWqOYA1ZBIvaClm8zuH.jpg",
+        "title": "Tótem",
+        "type": "movie"
+      },
+      {
+        "id": 62395,
+        "posterPath": "/w4uW544NZnP9gAtYigkJCewDmi1.jpg",
+        "title": "The Miracle of Marcelino",
+        "type": "movie"
+      },
+      {
+        "id": 1600028,
+        "posterPath": "/heC13pt4SV7y3HF5lWNzf0u729j.jpg",
+        "title": "A Father's Miracle",
+        "type": "movie"
+      },
+      {
+        "id": 1034387,
+        "posterPath": "/xXDegCxZZLP66xghr8N5VMnhCga.jpg",
+        "title": "Chinas",
+        "type": "movie"
+      },
+      {
+        "id": 785522,
+        "posterPath": "/e8yxFPOvNmhlfUXBqiNvvpMI4t5.jpg",
+        "title": "Skater Girl",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 692989,
+        "posterPath": "/lv8OxXYRQRfA08YJt6eatbPnzcT.jpg",
+        "title": "Lorelei",
+        "type": "movie"
+      },
+      {
+        "id": 530956,
+        "posterPath": "/8xiV8j18GhWnnrfMGaDR0E5oOif.jpg",
+        "title": "All Day and a Night",
+        "type": "movie"
+      },
+      {
+        "id": 670981,
+        "posterPath": "/n9nMTsuaWRwKe0GfAmEGMEILqog.jpg",
+        "title": "Prayers for the Stolen",
+        "type": "movie"
+      },
+      {
+        "id": 260934,
+        "posterPath": "/A3LEGz18fTXT1ot2TEtgFCPIOQY.jpg",
+        "title": "Canon (Fidelidad al límite)",
+        "type": "movie"
+      },
+      {
+        "id": 653708,
+        "posterPath": "/qTCdyHTibEl90w6rDxTTHTX9k3O.jpg",
+        "title": "Herself",
+        "type": "movie"
+      },
+      {
+        "id": 113294,
+        "posterPath": "/wrsIUs4esWv3oncNpRI4ERon4bF.jpg",
+        "title": "Fast Girls",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Nacho La Casa",
+      "Juan Apolo"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -105,9 +216,31 @@
       "name": "Spanish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Macarena García",
+      "Hugo Silva",
+      "Daniel Mantero"
+    ],
+    "country": "Spain",
+    "director": "Nacho La Casa",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt34865348",
+    "language": "Spanish",
+    "writers": [
+      "Juan Apolo",
+      "Nacho La Casa",
+      "Alejandro Palomas"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Un hijo",
   "overview": "Maria, an inexperienced school psychologist, senses that behind the apparent happiness of an eight-year-old boy, who has just arrived at the school, lies a secret, the consequences of which are unpredictable. If she is to find out, she will have to decipher what Guille’s mind translates into drawings, as well as overcoming his father’s intransigence.",
-  "popularity": 1.442,
+  "popularity": 1.2747,
   "posterPath": "/dYnf11rPTqdoXONvVU3OgvNeMe6.jpg",
   "primaryTrailer": {
     "key": "U6aVs6Xdvxk",
@@ -118,7 +251,7 @@
     "size": 1080,
     "type": "Trailer"
   },
-  "rating": 8.2,
+  "rating": 8.1,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -143,7 +276,7 @@
   },
   "releaseDates": {},
   "runtime": 95,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -161,6 +294,6 @@
       "type": "Trailer"
     }
   ],
-  "voteCount": 21,
+  "voteCount": 23,
   "watchProviders": {}
 }

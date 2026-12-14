@@ -60,6 +60,24 @@
       "id": 33663,
       "name": "Donald Trump",
       "profilePath": "/oDmVFoqIzxOyZejGjy3J5QrUmjM.jpg"
+    },
+    {
+      "character": "Self (archive footage)",
+      "id": 4799516,
+      "name": "Fabiano Caruana",
+      "profilePath": null
+    },
+    {
+      "character": "Self (archive footage)",
+      "id": 91609,
+      "name": "Joe Rogan",
+      "profilePath": "/mWb6QIsGGHMdhN9yVGZXCHQIRzS.jpg"
+    },
+    {
+      "character": "Self (archive footage)",
+      "id": 131133,
+      "name": "Trevor Noah",
+      "profilePath": "/aieKi9QnuEjBV2j46UR4NIIqa0K.jpg"
     }
   ],
   "companies": [
@@ -77,14 +95,114 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
   "externalIds": {
-    "imdbId": "tt40224399"
+    "imdbId": "tt40224399",
+    "wikidataId": "Q141416689"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/8SEs6yUgrE5shU8tqXuR2MQIdlc.jpg",
+      "/6sTORLEGSi0qfqrsBiJ6u4a3y2O.jpg",
+      "/7U87dOrW4Kegr3LomRJLtMFrMQR.jpg",
+      "/SIbjkLB2y4GmQvqiAlLhe6CpdM.jpg",
+      "/pFn30SGRvoniEtT8XAnsR2oKjRT.jpg",
+      "/xMYkq9lj14LJHXoFo6kHAd8lLiH.jpg",
+      "/pxYFKrZqfxgjZaFy0sxjA9ZK651.jpg",
+      "/3FevDIGAcrMGQNbAcheV4WwqhXI.jpg"
+    ],
+    "collection": "Untold Collection",
+    "creators": [],
+    "directors": [
+      "Thomas Tancred"
+    ],
+    "homepage": "https://www.netflix.com/title/81582391",
+    "networks": [],
+    "posters": [
+      "/oC68KgbyFiraKJRdUedQI9aXBF.jpg",
+      "/mQXUZV8RQPl3HFxoXpeBhg1yXPh.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 438137,
+        "posterPath": "/sMS6f2uBu0tyGK9iowA21La9F1o.jpg",
+        "title": "Becoming Warren Buffett",
+        "type": "movie"
+      },
+      {
+        "id": 1273196,
+        "posterPath": "/w1IYhFVW2XyKfkIyZ65jZ2Uyn6Y.jpg",
+        "title": "Jim Henson Idea Man",
+        "type": "movie"
+      },
+      {
+        "id": 502157,
+        "posterPath": "/8hq5wonzDE2QMzbstevEkRJK0X6.jpg",
+        "title": "The Bill Murray Stories: Life Lessons Learned from a Mythical Man",
+        "type": "movie"
+      },
+      {
+        "id": 1214667,
+        "posterPath": "/78yTLvtsMntVN1cLfzBuZj870pe.jpg",
+        "title": "Making Squid Game: The Challenge",
+        "type": "movie"
+      },
+      {
+        "id": 961722,
+        "posterPath": "/cVdkjqmIipF2DCvDwt16BRv7e9o.jpg",
+        "title": "Sidney",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 58496,
+        "posterPath": "/nZbLCbRoP6iJq5sr8daHQzjnzFh.jpg",
+        "title": "Senna",
+        "type": "movie"
+      },
+      {
+        "id": 1155770,
+        "posterPath": "/xsDb7JlPS6QnI26bTP3sREz9n0K.jpg",
+        "title": "The Pigeon Tunnel",
+        "type": "movie"
+      },
+      {
+        "id": 84309,
+        "posterPath": "/6CbjWJpB4TowXNXykRoUzqvyfVH.jpg",
+        "title": "Marina Abramović: The Artist Is Present",
+        "type": "movie"
+      },
+      {
+        "id": 256561,
+        "posterPath": "/ohLJT2UiFLsiw3SeXrbw6dxT7Fg.jpg",
+        "title": "Free to Play",
+        "type": "movie"
+      },
+      {
+        "id": 869250,
+        "posterPath": "/kKG9gieki5wgEcVXLfnX1lbOcrO.jpg",
+        "title": "Being James Bond",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -93,17 +211,55 @@
     }
   ],
   "id": 1641962,
-  "keywords": [],
+  "keywords": [
+    "chess",
+    "based on true story",
+    "chess champion",
+    "chess match"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Hans Niemann",
+      "Danny Rensch",
+      "Erik Allebest"
+    ],
+    "director": "Thomas Tancred",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Documentary",
+      "Biography",
+      "Crime"
+    ],
+    "imdbId": "tt40224399",
+    "imdbRating": 6.9,
+    "imdbVotes": 1483,
+    "plot": "How did a game between two Chess Grandmasters turn into a bizarre scandal? This documentary follows a stranger story that surpasses fiction.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BM2ZiMTM3NDgtZTk2My00NDViLThlZGYtYmFmZDQ3NTA2M2U3XkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "released": "07 Apr 2026",
+    "runtimeMinutes": 74,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Untold: Chess Mates",
   "overview": "Magnus Carlsen, widely regarded as the greatest chess player of all time, is challenged by Hans Niemann, a rising star who capitalizes on the meteoric growth of online chess. Niemann’s ascension culminated in an epic, controversy-shrouded victory over Carlsen at the 2022 Sinquefield Cup, which eventually led to allegations and revelations of cheating. Determined to clear his name, Niemann fights his way back to the top of the chess world, setting the stage for a high-stakes rematch with Carlsen in 2024.",
-  "popularity": 1.2585,
+  "popularity": 1.1507,
   "posterPath": "/oC68KgbyFiraKJRdUedQI9aXBF.jpg",
+  "primaryTrailer": {
+    "key": "4k7lkMdZorE",
+    "language": "en",
+    "name": "Trailer",
+    "official": true,
+    "publishedAt": "2026-03-10",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7,
   "regionGaps": {
     "AE": {
@@ -133,7 +289,7 @@
     }
   },
   "runtime": 75,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -143,12 +299,15 @@
   "videos": [
     {
       "key": "4k7lkMdZorE",
+      "language": "en",
       "name": "Trailer",
       "official": true,
+      "publishedAt": "2026-03-10",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 40,
+  "voteCount": 45,
   "watchProviders": {
     "AE": {
       "ads": [],

@@ -60,6 +60,12 @@
       "id": 3389990,
       "name": "Oleg Artamonov",
       "profilePath": null
+    },
+    {
+      "character": "Guest at the Reception",
+      "id": 3882783,
+      "name": "Serhii Korotun",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -82,7 +88,105 @@
     "instagramId": "vsi_vidtinky_spokusy.film",
     "wikidataId": "Q135684529"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/ZltKvK15wCfzXQevaiOLzWjdcN.jpg",
+      "/iyo90OITRpv825E8U0uhSVawrMQ.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Iryna Gromozda"
+    ],
+    "homepage": "https://solarmedia.biz/projects/features/in-her-eyes",
+    "networks": [],
+    "posters": [
+      "/ur9NPjYIcsM1BM096mmiWW53w7J.jpg",
+      "/nk37dLH9cgRlJGKgsuzcRYCWDrq.jpg",
+      "/i58R9AbTNTripxEhbH4jxRXzniC.jpg",
+      "/c5WwwhHuxuuDlisN6miFMv99F6z.jpg",
+      "/15pnJcYsi0BT0M5osKlDoSrFf6R.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 65869,
+        "posterPath": "/sTexeAs91LXC3qp8SbI73pYsqVr.jpg",
+        "title": "Attraction",
+        "type": "movie"
+      },
+      {
+        "id": 1128377,
+        "posterPath": "/rnrrZfFiUIpL00wUh15OBKStnDD.jpg",
+        "title": "In Cold Light",
+        "type": "movie"
+      },
+      {
+        "id": 916605,
+        "posterPath": "/bSqpOGzaKBdGkBLmcm1JJIVryYy.jpg",
+        "title": "The Infernal Machine",
+        "type": "movie"
+      },
+      {
+        "id": 13686,
+        "posterPath": "/sUrutQD8Xaaf1byXupXDCVPq1lv.jpg",
+        "title": "The Kovak Box",
+        "type": "movie"
+      },
+      {
+        "id": 763788,
+        "posterPath": "/8RqdjlPjyN59FnMkw5nnpaRXJde.jpg",
+        "title": "Dangerous",
+        "type": "movie"
+      },
+      {
+        "id": 375846,
+        "posterPath": "/hlJSkTnCZsotjOJjAA5jrdckH0o.jpg",
+        "title": "Bad Sister",
+        "type": "movie"
+      },
+      {
+        "id": 1482547,
+        "posterPath": "/cO7J0XSVKPlAjUCMWC7DVBn1Py2.jpg",
+        "title": "Zip Wire",
+        "type": "movie"
+      },
+      {
+        "id": 970347,
+        "posterPath": "/6PCnxKZZIVRanWb710pNpYVkCSw.jpg",
+        "title": "The Killer",
+        "type": "movie"
+      },
+      {
+        "id": 938150,
+        "posterPath": "/rBZA12Hf4yZZgud6iPuFU49L7zk.jpg",
+        "title": "Wardriver",
+        "type": "movie"
+      },
+      {
+        "id": 1469354,
+        "posterPath": "/6TNFZnJ5CU0uFQxGaO9dbqriiI7.jpg",
+        "title": "Border Hunters",
+        "type": "movie"
+      },
+      {
+        "id": 1094319,
+        "posterPath": "/c9f6mFZqkyz4AD0sxGmynE1pe0v.jpg",
+        "title": "The Best Man",
+        "type": "movie"
+      },
+      {
+        "id": 999205,
+        "posterPath": "/8ZfKo5349nEssW0n2wqNf4vPtbZ.jpg",
+        "title": "Stowaway",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Serhii Korotun",
+      "Iryna Gromozda"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -95,7 +199,9 @@
     }
   ],
   "id": 1527004,
-  "keywords": [],
+  "keywords": [
+    "austria-hungary"
+  ],
   "languages": [
     {
       "code": "uk",
@@ -128,8 +234,9 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Всі відтінки спокуси",
   "overview": "In Lemberg (Lviv) in 1897, Amelia Kryzhevska-Zeg returns to the family estate where she grew up after her honeymoon. She is full of hope for the future and dreams of opening her own pharmacy. But gradually, her childhood home turns into a treacherous trap, and Amelia's plans become unfulfillable desires.",
-  "popularity": 2.7559,
+  "popularity": 2.9047,
   "posterPath": "/ur9NPjYIcsM1BM096mmiWW53w7J.jpg",
+  "primaryTrailer": null,
   "rating": 6.1,
   "regionGaps": {
     "AE": {
@@ -155,7 +262,7 @@
   },
   "releaseDates": {},
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

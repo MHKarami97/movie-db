@@ -76,9 +76,105 @@
   ],
   "digitalDate": null,
   "externalIds": {
-    "imdbId": "tt33063108"
+    "imdbId": "tt33063108",
+    "wikidataId": "Q142359522"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/hvBTOSiGzpr5KGXAS0rHN9ZXnwQ.jpg",
+      "/6909DWJtdQRZTI4B8rX0sR9wXnT.jpg",
+      "/1eiMhbHiTR0K60EEkGPtd0tgzHl.jpg",
+      "/jFSqGuKXD5B3o20990y7reqKuQC.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Frédérick Pelletier"
+    ],
+    "networks": [],
+    "posters": [
+      "/b4HO8FoIrXuZm2EqF2CwkiZxgt9.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 9736,
+        "posterPath": "/g7n9ax9lKXdj6w9FZCptIcC3sgW.jpg",
+        "title": "Love Me No More",
+        "type": "movie"
+      },
+      {
+        "id": 35164,
+        "posterPath": "/mmSS9WKmtjBzax2amx60p3HAu3L.jpg",
+        "title": "In the Beginning",
+        "type": "movie"
+      },
+      {
+        "id": 453350,
+        "posterPath": "/lf6qe9pRD26awaV4v4ObYgz2GAx.jpg",
+        "title": "Bloody Milk",
+        "type": "movie"
+      },
+      {
+        "id": 601188,
+        "posterPath": "/6UtoJxE0YkuE3LNkL39bWrrYpwx.jpg",
+        "title": "Between Two Worlds",
+        "type": "movie"
+      },
+      {
+        "id": 67443,
+        "posterPath": "/1Lte67fTCBElypPoyPfiA5UxysW.jpg",
+        "title": "La Belle Équipe",
+        "type": "movie"
+      },
+      {
+        "id": 603055,
+        "posterPath": "/ldfpFnA5VQK5jiYrhREnhxlUgkG.jpg",
+        "title": "Bennett's War",
+        "type": "movie"
+      },
+      {
+        "id": 719463,
+        "posterPath": "/srN0iA97EfjZReGlGyDNcDh8ZPs.jpg",
+        "title": "Haute Couture",
+        "type": "movie"
+      },
+      {
+        "id": 395449,
+        "posterPath": "/55KErHWVB6Vnx31wJx0EUSSaT0p.jpg",
+        "title": "The New Life of Paul Sneijder",
+        "type": "movie"
+      },
+      {
+        "id": 833417,
+        "posterPath": "/nH6MyOu4wdHnI3Im7PtpaqVRGQB.jpg",
+        "title": "Full Time",
+        "type": "movie"
+      },
+      {
+        "id": 988361,
+        "posterPath": "/8wxb1kb30QSOFMBx59nXqPB73nu.jpg",
+        "title": "Shepherds",
+        "type": "movie"
+      },
+      {
+        "id": 18684,
+        "posterPath": "/9iyvjDZgbbMTgoAbsVk7B4GvTjR.jpg",
+        "title": "Kid Galahad",
+        "type": "movie"
+      },
+      {
+        "id": 565348,
+        "posterPath": "/y2nzyAsOufAhqEEhsr0ArTCQBPz.jpg",
+        "title": "Adopt a Highway",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Frédérick Pelletier",
+      "Simon Lavoie"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -96,8 +192,17 @@
   ],
   "originalTitle": "Un homme libre",
   "overview": "To make a quick buck, a young Quebec worker arrives in Fort McMurray. Obsessed with his ambitions, he finds himself in a difficult situation following a workplace accident.",
-  "popularity": 0.2835,
-  "posterPath": null,
+  "popularity": 0.315,
+  "posterPath": "/b4HO8FoIrXuZm2EqF2CwkiZxgt9.jpg",
+  "primaryTrailer": {
+    "key": "c3qIvbWO2EI",
+    "language": "en",
+    "name": "A Free Man - Trailer",
+    "official": true,
+    "publishedAt": "2026-11-04",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -123,14 +228,24 @@
   },
   "releaseDates": {},
   "runtime": 91,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
-  "title": "Un homme libre",
+  "title": "A Free Man",
   "translations": {},
   "type": "movie",
-  "videos": [],
+  "videos": [
+    {
+      "key": "c3qIvbWO2EI",
+      "language": "en",
+      "name": "A Free Man - Trailer",
+      "official": true,
+      "publishedAt": "2026-11-04",
+      "size": 1080,
+      "type": "Trailer"
+    }
+  ],
   "voteCount": 0,
   "watchProviders": {}
 }

@@ -64,7 +64,105 @@
   "externalIds": {
     "imdbId": "tt37957361"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/fiMhHTj1BcYBdM15hRLbSNg3hBs.jpg",
+      "/rondNzbGd4WBEfDiH69XVd3nOxg.jpg",
+      "/cAnQyloOZJW21BSRqGKn9pvy5oA.jpg",
+      "/iYOPVHPIu0eYTRsXjqrp0oCRnTi.jpg",
+      "/3zARETXjZuOFnOWtLYkqpoxGpjq.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Lukas Rinker"
+    ],
+    "homepage": "https://www.free-wind.de/",
+    "networks": [],
+    "posters": [
+      "/bo0H9q5bKJNmdmx1dupzuOQQrir.jpg",
+      "/yGQXwkScqqxNSMfQ6UCxFYehepe.jpg",
+      "/tvEZrO747iVcVKnBPcbRLl74TCp.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 831946,
+        "posterPath": "/jBKNAfANo4e3rzJtb7aHfYNd7b3.jpg",
+        "title": "Interceptor",
+        "type": "movie"
+      },
+      {
+        "id": 833425,
+        "posterPath": "/5cnLoWq9o5tuLe1Zq4BTX4LwZ2B.jpg",
+        "title": "No Exit",
+        "type": "movie"
+      },
+      {
+        "id": 1093995,
+        "posterPath": "/gKNxccXBO8lAyLIxE9R6kmVI3C2.jpg",
+        "title": "Chief of Station",
+        "type": "movie"
+      },
+      {
+        "id": 333371,
+        "posterPath": "/q8A39vcBDruhvoDTJd6L8a4lnTi.jpg",
+        "title": "10 Cloverfield Lane",
+        "type": "movie"
+      },
+      {
+        "id": 522016,
+        "posterPath": "/xef9Ht77B2igqZv754HNdW8qZCk.jpg",
+        "title": "The 355",
+        "type": "movie"
+      },
+      {
+        "id": 1482547,
+        "posterPath": "/cO7J0XSVKPlAjUCMWC7DVBn1Py2.jpg",
+        "title": "Zip Wire",
+        "type": "movie"
+      },
+      {
+        "id": 1659087,
+        "posterPath": "/9ISjrhA38HpSSGtfiCk8lpziC3K.jpg",
+        "title": "180",
+        "type": "movie"
+      },
+      {
+        "id": 1263337,
+        "posterPath": "/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
+        "title": "Heart of the Beast",
+        "type": "movie"
+      },
+      {
+        "id": 966822,
+        "posterPath": "/8uolIihwip3a0OtQ5gLhjSh8URA.jpg",
+        "title": "Unit 234",
+        "type": "movie"
+      },
+      {
+        "id": 1280450,
+        "posterPath": "/njU663VbT88zZjsJYizfWcam6sS.jpg",
+        "title": "Stolen Girl",
+        "type": "movie"
+      },
+      {
+        "id": 1000475,
+        "posterPath": "/bAKCbByXeZ9UyFKIR04ry4fCQX3.jpg",
+        "title": "River Wild",
+        "type": "movie"
+      },
+      {
+        "id": 1469354,
+        "posterPath": "/6TNFZnJ5CU0uFQxGaO9dbqriiI7.jpg",
+        "title": "Border Hunters",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Lukas Rinker"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -77,7 +175,12 @@
     }
   ],
   "id": 1481529,
-  "keywords": [],
+  "keywords": [
+    "winter",
+    "snow",
+    "avalanche",
+    "cable car"
+  ],
   "languages": [
     {
       "code": "en",
@@ -111,7 +214,7 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "Frostbite",
   "overview": "A \"controlled” avalanche blast goes terribly wrong, and environmental officer Martia and her family find themselves trapped under the ice in a crashed cable car. Battling their wounds, the cold, and inner demons, they soon learn that, just as bad as they want out, something wants in.",
-  "popularity": 9.6268,
+  "popularity": 6.2598,
   "posterPath": "/bo0H9q5bKJNmdmx1dupzuOQQrir.jpg",
   "primaryTrailer": {
     "key": "0efDA5-SfYI",
@@ -122,7 +225,7 @@
     "size": 1080,
     "type": "Trailer"
   },
-  "rating": 6.2,
+  "rating": 5.7,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -154,7 +257,7 @@
     }
   },
   "runtime": 82,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Surviving the disaster was only the beginning.",
   "theatricalDate": null,
@@ -172,6 +275,6 @@
       "type": "Trailer"
     }
   ],
-  "voteCount": 9,
+  "voteCount": 12,
   "watchProviders": {}
 }

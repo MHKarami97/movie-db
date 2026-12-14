@@ -76,7 +76,97 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1796806922997,
+  "extra": {
+    "backdrops": [
+      "/2xbcQOwsef0CXToyoKozDB4Y9hc.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Yudi Zhang"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 41003,
+        "posterPath": "/nUxEeMzDNIrxlUXTmg3ApKj4EhU.jpg",
+        "title": "White Palace",
+        "type": "movie"
+      },
+      {
+        "id": 47525,
+        "posterPath": "/4UAR1KJNyvBdhTXmmlxqROUCxi2.jpg",
+        "title": "The Magic of Ordinary Days",
+        "type": "movie"
+      },
+      {
+        "id": 797787,
+        "posterPath": "/sGFS01I30wgAtsWF2HXFPVmRAmd.jpg",
+        "title": "Man in Love",
+        "type": "movie"
+      },
+      {
+        "id": 1260951,
+        "posterPath": "/l65OFHGSxAtXv3SLxDYRR1qu2FV.jpg",
+        "title": "Her Story",
+        "type": "movie"
+      },
+      {
+        "id": 14834,
+        "posterPath": "/8gmdToawg8gaSe9yWZjQ10v7noL.jpg",
+        "title": "Not Easily Broken",
+        "type": "movie"
+      },
+      {
+        "id": 745376,
+        "posterPath": "/xyGsnp4Ld5PmJYYWnfuYYoENhHt.jpg",
+        "title": "Hello, Goodbye, and Everything in Between",
+        "type": "movie"
+      },
+      {
+        "id": 744114,
+        "posterPath": "/wdbiMjXd4CxPfCx4r4Jfy8cGec0.jpg",
+        "title": "My Policeman",
+        "type": "movie"
+      },
+      {
+        "id": 50542,
+        "posterPath": "/xWMGWlhRVVKd666QaBR7D7Hd7og.jpg",
+        "title": "Under the Hawthorn Tree",
+        "type": "movie"
+      },
+      {
+        "id": 17422,
+        "posterPath": "/kr0UdRRdjZigVfdYoik9kPy97hk.jpg",
+        "title": "Summer Palace",
+        "type": "movie"
+      },
+      {
+        "id": 47359,
+        "posterPath": "/qanKEFnNtHCOFVqu3fEl2drrLWR.jpg",
+        "title": "Racing with the Moon",
+        "type": "movie"
+      },
+      {
+        "id": 928720,
+        "posterPath": "/wUf7BWSN16KOdO70P3UOy5FRWRg.jpg",
+        "title": "Return to Dust",
+        "type": "movie"
+      },
+      {
+        "id": 226857,
+        "posterPath": "/7WDqvNmy4p6IJx8JjvzOtaV2IRr.jpg",
+        "title": "Endless Love",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Zhao Yue",
+      "Jiang Youyou"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -89,7 +179,12 @@
     }
   ],
   "id": 1609560,
-  "keywords": [],
+  "keywords": [
+    "based on novel or book",
+    "romance",
+    "older man younger woman relationship",
+    "web series"
+  ],
   "languages": [
     {
       "code": "zh",
@@ -98,9 +193,10 @@
   ],
   "originalTitle": "偷偷藏不住",
   "overview": "Sang Zhi quietly falls for Duan Jiaxu, her older brother’s college roommate. Years later, a chance reunion allows their once-hidden feelings to resurface, gradually turning an unspoken crush into a heartfelt romance.",
-  "popularity": 1.9371,
+  "popularity": 1.6043,
   "posterPath": "/fPP5X3xlc94r5JsGBmrQYdNb9Xv.jpg",
-  "rating": 0,
+  "primaryTrailer": null,
+  "rating": 6,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -130,7 +226,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-12-12",
@@ -138,6 +234,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 0,
+  "voteCount": 1,
   "watchProviders": {}
 }

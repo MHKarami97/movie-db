@@ -12,6 +12,24 @@
       "id": 939150,
       "name": "Charlotte Vandermeersch",
       "profilePath": "/xriJZiU8A8E72CloWsZnsjTvZTT.jpg"
+    },
+    {
+      "character": "",
+      "id": 2004937,
+      "name": "Esther Perel",
+      "profilePath": "/8NehsNybPDzcHPgC06Udp4ykMlT.jpg"
+    },
+    {
+      "character": "",
+      "id": 1033745,
+      "name": "Camille Rutherford",
+      "profilePath": "/8Iq8Gi1YsGNQ3gnxaVptXj68zVY.jpg"
+    },
+    {
+      "character": "",
+      "id": 1653906,
+      "name": "Naomi Velissariou",
+      "profilePath": "/6i0VuuE4cJF5J53rq7M9zHUrS6A.jpg"
     }
   ],
   "companies": [
@@ -36,14 +54,29 @@
       "name": "MUBI"
     },
     {
-      "id": 7306,
-      "logoPath": "/iqCkzLmACmrws2tHO2USRLkJqXY.png",
-      "name": "The Match Factory"
-    },
-    {
       "id": 142269,
       "logoPath": "/ggrWFqk5mPMks0vE3aCy3l9e0dv.png",
       "name": "IPR.VC"
+    },
+    {
+      "id": 92187,
+      "logoPath": "/yrAyYme1zlZtHuhlWS3DlFAj762.png",
+      "name": "Proximus"
+    },
+    {
+      "id": 12025,
+      "logoPath": "/sLVmKLJ2E0KSsfKiIYDjo4v6Y5l.png",
+      "name": "VRT"
+    },
+    {
+      "id": 113342,
+      "logoPath": null,
+      "name": "Entourage Pictures"
+    },
+    {
+      "id": 288180,
+      "logoPath": "/pHnSFcpKVcI5M6FLEDCmhvPB5GV.png",
+      "name": "Circle One"
     }
   ],
   "countries": [
@@ -60,12 +93,12 @@
       "name": "United Kingdom"
     },
     {
-      "code": "DE",
-      "name": "Germany"
-    },
-    {
       "code": "FI",
       "name": "Finland"
+    },
+    {
+      "code": "FR",
+      "name": "France"
     }
   ],
   "digitalDate": null,
@@ -73,7 +106,102 @@
     "imdbId": "tt38608081",
     "wikidataId": "Q138793665"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/sUsilL87qamoWLLV9E7Liop2NcG.jpg",
+      "/uNKvJyZcSAzuE7D6YPw8zeN3vHT.jpg",
+      "/4qHopjHXCRXA27FpQgYJfnsxlpW.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Felix van Groeningen"
+    ],
+    "networks": [],
+    "posters": [
+      "/9vvaZNsGyTSqQslrHVl9yg8j5nv.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 95608,
+        "posterPath": "/8e6Q7N2qJ7utBrf6pyf3EiLADja.jpg",
+        "title": "The Only Living Boy in New York",
+        "type": "movie"
+      },
+      {
+        "id": 69557,
+        "posterPath": "/5llEDfwte6SnAd2grP065N95yeo.jpg",
+        "title": "The Pumpkin Eater",
+        "type": "movie"
+      },
+      {
+        "id": 753,
+        "posterPath": "/qTkhxFQ0o6DEtTtPXkv4IA5M90J.jpg",
+        "title": "Faces",
+        "type": "movie"
+      },
+      {
+        "id": 114155,
+        "posterPath": "/eEeuxFscc6NLdyhpvqBGsHgpqV3.jpg",
+        "title": "Effie Gray",
+        "type": "movie"
+      },
+      {
+        "id": 235271,
+        "posterPath": "/fAERrD6vvmznDoL99wlgjhSfPcH.jpg",
+        "title": "Addicted",
+        "type": "movie"
+      },
+      {
+        "id": 14,
+        "posterPath": "/wby9315QzVKdW9BonAefg8jGTTb.jpg",
+        "title": "American Beauty",
+        "type": "movie"
+      },
+      {
+        "id": 13560,
+        "posterPath": "/a2zqJWEAqSyPS7VZP0biBdJIpHn.jpg",
+        "title": "Max",
+        "type": "movie"
+      },
+      {
+        "id": 376004,
+        "posterPath": "/7weaBxcimjsN9zi89Dfk4fZFCUE.jpg",
+        "title": "Adulterers",
+        "type": "movie"
+      },
+      {
+        "id": 283698,
+        "posterPath": "/pSLlzA8bJWaLjrm7F7IAhJiHNVi.jpg",
+        "title": "Hungry Hearts",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 63493,
+        "posterPath": "/cTaDS6CTIfZ5MH189ub6oE1FATk.jpg",
+        "title": "The Ledge",
+        "type": "movie"
+      },
+      {
+        "id": 113294,
+        "posterPath": "/wrsIUs4esWv3oncNpRI4ERon4bF.jpg",
+        "title": "Fast Girls",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Anne Paulicevich",
+      "Felix van Groeningen",
+      "Charlotte Vandermeersch"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -82,7 +210,9 @@
     }
   ],
   "id": 1558094,
-  "keywords": [],
+  "keywords": [
+    "affair"
+  ],
   "languages": [
     {
       "code": "fr",
@@ -98,13 +228,22 @@
     },
     {
       "code": "nl",
-      "name": "Dutch"
+      "name": "Dutch; Flemish"
     }
   ],
   "originalTitle": "Let Love In",
   "overview": "After an affair comes to light, a couple's world unravels. Through confronting painful truths, they discover their crisis becomes a path to deeper connection and a new understanding of love.",
-  "popularity": 0.7958,
+  "popularity": 0.9395,
   "posterPath": "/9vvaZNsGyTSqQslrHVl9yg8j5nv.jpg",
+  "primaryTrailer": {
+    "key": "jfPzp-PnQxA",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-12-10",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -130,14 +269,33 @@
   },
   "releaseDates": {},
   "runtime": 120,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": null,
   "title": "Let Love In",
   "translations": {},
   "type": "movie",
-  "videos": [],
+  "videos": [
+    {
+      "key": "jfPzp-PnQxA",
+      "language": "en",
+      "name": "Official Trailer",
+      "official": true,
+      "publishedAt": "2026-12-10",
+      "size": 1080,
+      "type": "Trailer"
+    },
+    {
+      "key": "hp7j4thiMxs",
+      "language": "en",
+      "name": "Trailer tomorrow",
+      "official": true,
+      "publishedAt": "2026-12-09",
+      "size": 1080,
+      "type": "Teaser"
+    }
+  ],
   "voteCount": 0,
   "watchProviders": {}
 }

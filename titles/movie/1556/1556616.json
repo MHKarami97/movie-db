@@ -60,6 +60,24 @@
       "id": 4699106,
       "name": "Rüya Andaç",
       "profilePath": "/kY25lnqt3Fx51NkxFun98wi2tgm.jpg"
+    },
+    {
+      "character": "Doruk",
+      "id": 3898247,
+      "name": "Emirhan Dönmez",
+      "profilePath": "/ok4QLxf9dbMF6IZ3ORHZfqOFtVn.jpg"
+    },
+    {
+      "character": "Office Manager",
+      "id": 3664890,
+      "name": "Esra Akkaya",
+      "profilePath": "/orCTnbcY8gGGIEP8ixO09q5fZk5.jpg"
+    },
+    {
+      "character": "Asya",
+      "id": 3846573,
+      "name": "İpek Ersan",
+      "profilePath": "/xAGVYuURNxfnRP44taahiB2yWnb.jpg"
     }
   ],
   "companies": [
@@ -79,7 +97,100 @@
   "externalIds": {
     "imdbId": "tt38897659"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/5fA3ko0ZHkysz1aNO78jRsey4k4.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Erdem Tepegöz"
+    ],
+    "networks": [],
+    "posters": [
+      "/81xUChgVphBFehihIgbXbyneZXP.jpg",
+      "/pZUHHmnLkA9810nJ4EScjXgQe1F.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 361475,
+        "posterPath": "/6TZ4H3iOHcpWr9zmClps3jZGhQV.jpg",
+        "title": "Departure",
+        "type": "movie"
+      },
+      {
+        "id": 160139,
+        "posterPath": "/eiRx3hjU2eTUQsTx8PNn6P0L2IY.jpg",
+        "title": "Night Train to Lisbon",
+        "type": "movie"
+      },
+      {
+        "id": 302528,
+        "posterPath": "/x496Ip0weJYfsEX23eNyzG4MjXV.jpg",
+        "title": "Remember",
+        "type": "movie"
+      },
+      {
+        "id": 25208,
+        "posterPath": "/xWjoiGvFZPXuBi93reGblvDHIax.jpg",
+        "title": "The Caveman's Valentine",
+        "type": "movie"
+      },
+      {
+        "id": 31005,
+        "posterPath": "/2euV4acuuf7HulTNVwkMYSZ6IOp.jpg",
+        "title": "Moonlight Mile",
+        "type": "movie"
+      },
+      {
+        "id": 30072,
+        "posterPath": "/12z5oCy4s3GBOUrNCWvcKYBK4eI.jpg",
+        "title": "Possession",
+        "type": "movie"
+      },
+      {
+        "id": 51245,
+        "posterPath": "/pEh8Dz0bNnwULHXbZPhD84vtaM2.jpg",
+        "title": "Inseparable",
+        "type": "movie"
+      },
+      {
+        "id": 27359,
+        "posterPath": "/3AGFRKdzgfkBseQWZgLaZIa1K38.jpg",
+        "title": "Brand Upon the Brain!",
+        "type": "movie"
+      },
+      {
+        "id": 574451,
+        "posterPath": "/tDKlFXWCvIkP2Xl2nMdI49kzwZx.jpg",
+        "title": "Turtles All the Way Down",
+        "type": "movie"
+      },
+      {
+        "id": 382614,
+        "posterPath": "/suLFg4UjvM5BoDipg2Wu3gZ802T.jpg",
+        "title": "The Book of Henry",
+        "type": "movie"
+      },
+      {
+        "id": 447362,
+        "posterPath": "/bP7u19opmHXYeTCUwGjlLldmUMc.jpg",
+        "title": "Life in a Year",
+        "type": "movie"
+      },
+      {
+        "id": 480632,
+        "posterPath": "/1q171RMGfBIq36kGRwPznaxoKM2.jpg",
+        "title": "Karen Kingsbury's Maggie's Christmas Miracle",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Aylin Alıveren",
+      "Aslı Ilgın Kopuz"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -96,7 +207,10 @@
     }
   ],
   "id": 1556616,
-  "keywords": [],
+  "keywords": [
+    "coming of age",
+    "overprotective mother"
+  ],
   "languages": [
     {
       "code": "tr",
@@ -129,9 +243,10 @@
   "omdbCheckedAt": 1797133486846,
   "originalTitle": "Yaz Evi",
   "overview": "Selin travels back in time at a summer house and finds herself in her mother's youth, changing her family's fate and rebuilding her own life.",
-  "popularity": 4.7112,
+  "popularity": 5.2388,
   "posterPath": "/81xUChgVphBFehihIgbXbyneZXP.jpg",
-  "rating": 6.8,
+  "primaryTrailer": null,
+  "rating": 6.6,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -156,7 +271,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -164,7 +279,7 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 25,
+  "voteCount": 29,
   "watchProviders": {
     "AE": {
       "ads": [],

@@ -9,12 +9,6 @@
     },
     {
       "character": "",
-      "id": 3395530,
-      "name": "Elizaveta Ischenko",
-      "profilePath": "/2d72QNOealFB8BvE79hu4cclSix.jpg"
-    },
-    {
-      "character": "",
       "id": 124426,
       "name": "Ekaterina Klimova",
       "profilePath": "/fZrzssxxq8VWbQLwWZARqmF2lAF.jpg"
@@ -24,6 +18,12 @@
       "id": 2107021,
       "name": "Mikhail Troynik",
       "profilePath": "/NYHEx4fG5HSWIaR2cYzADw2xXh.jpg"
+    },
+    {
+      "character": "",
+      "id": 3395530,
+      "name": "Elizaveta Ischenko",
+      "profilePath": "/2d72QNOealFB8BvE79hu4cclSix.jpg"
     },
     {
       "character": "",
@@ -56,8 +56,99 @@
     }
   ],
   "digitalDate": null,
-  "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "externalIds": {
+    "imdbId": "tt53530208"
+  },
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Sergey Kharchenko"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 259956,
+        "posterPath": "/h2V85AL6bt5jQi7rLHKy9CSLlFd.jpg",
+        "title": "About Alex",
+        "type": "movie"
+      },
+      {
+        "id": 419459,
+        "posterPath": "/p7RVsyi67S95RyNJjX99E1MaOsA.jpg",
+        "title": "Landline",
+        "type": "movie"
+      },
+      {
+        "id": 27834,
+        "posterPath": "/qembyZYP4BSGoh9djmh8ga2nVfG.jpg",
+        "title": "CQ",
+        "type": "movie"
+      },
+      {
+        "id": 433503,
+        "posterPath": "/5D9mvVo7nJ7YYZXoNKQiABYAR55.jpg",
+        "title": "The House of Tomorrow",
+        "type": "movie"
+      },
+      {
+        "id": 172631,
+        "posterPath": "/RiUNV96HPP14OfB7ILEOe2Vj26.jpg",
+        "title": "Family Weekend",
+        "type": "movie"
+      },
+      {
+        "id": 95755,
+        "posterPath": "/z7j98OiCC6v0gOXJ9VF5t2kV169.jpg",
+        "title": "Small Apartments",
+        "type": "movie"
+      },
+      {
+        "id": 436459,
+        "posterPath": "/uJMknKxZagbhAYiiMjEaFnsZzRR.jpg",
+        "title": "Almost Friends",
+        "type": "movie"
+      },
+      {
+        "id": 829774,
+        "posterPath": "/zXr6AziPii0NFpbTANNpLrOPxRP.jpg",
+        "title": "Somewhere in Queens",
+        "type": "movie"
+      },
+      {
+        "id": 132759,
+        "posterPath": "/xBleDzZjflA134JXxlDAKsOk58l.jpg",
+        "title": "Soulless",
+        "type": "movie"
+      },
+      {
+        "id": 203780,
+        "posterPath": "/5p7A4sspSNNh0rmIkFpM2abZaDB.jpg",
+        "title": "The Game of Truth",
+        "type": "movie"
+      },
+      {
+        "id": 833257,
+        "posterPath": "/ziDXGs2Up7o51Lp55zAeyrQo6JH.jpg",
+        "title": "Juniper",
+        "type": "movie"
+      },
+      {
+        "id": 1220515,
+        "posterPath": "/uDMrdPAQHjvbSxFiYrWWVE3dYrD.jpg",
+        "title": "Treasure",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Gosha Kutsenko",
+      "Anastasia Volynets",
+      "Sergey Kharchenko"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -79,8 +170,9 @@
   ],
   "originalTitle": "Ночной гость",
   "overview": "The film's protagonist, Olga, returns home unexpectedly early and stumbles upon a surprising scene. From there, things rapidly escalate: a mysterious \"night guest\" appears, old family conflicts resurface, and the night becomes filled with candid confessions, sudden twists, and utter chaos.",
-  "popularity": 0.6853,
-  "posterPath": null,
+  "popularity": 1.04,
+  "posterPath": "/glIB4q4ktPGn11VeNbGxN1peg6t.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -105,9 +197,9 @@
     }
   },
   "releaseDates": {},
-  "runtime": 80,
-  "schemaVersion": 2,
-  "status": "Post Production",
+  "runtime": 92,
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "Ночной гость",

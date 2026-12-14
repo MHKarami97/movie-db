@@ -60,6 +60,60 @@
       "id": 1120448,
       "name": "Anna Próchniak",
       "profilePath": "/1WJcxrIzMp75HLm75HW9V9rxBZi.jpg"
+    },
+    {
+      "character": "Maciej Gąsienica",
+      "id": 1801853,
+      "name": "Grzegorz Palkowski",
+      "profilePath": "/al2WihwksNlnkIw1osOqjJGsVvN.jpg"
+    },
+    {
+      "character": "Tanya",
+      "id": 2300092,
+      "name": "Daria Polunina",
+      "profilePath": "/esCjyzWv17Z9D8bjmBOQWasvG52.jpg"
+    },
+    {
+      "character": "Wanda",
+      "id": 1345431,
+      "name": "Magdalena Koleśnik",
+      "profilePath": "/30walVoEuW2hn7LQuJXsaZZqQ0m.jpg"
+    },
+    {
+      "character": "Driver",
+      "id": 652,
+      "name": "Paul Freeman",
+      "profilePath": "/qrjgLfuNdXektuBwNL6onZBkbHw.jpg"
+    },
+    {
+      "character": "Cejtlin",
+      "id": 1916752,
+      "name": "Viktor Zhdanov",
+      "profilePath": "/dqkf55hcZimLtjpgxj39Zu4EmGa.jpg"
+    },
+    {
+      "character": "Pułkownik Wojska Polskiego",
+      "id": 6280338,
+      "name": "Jacek Borzecki",
+      "profilePath": null
+    },
+    {
+      "character": "Lotnik",
+      "id": 3269221,
+      "name": "Jan Kardasiński",
+      "profilePath": "/iz4jIxYbxB7OTTIOEsQ3jOxkonS.jpg"
+    },
+    {
+      "character": "Jeniec",
+      "id": 4418613,
+      "name": "Maciej Kukiałka",
+      "profilePath": null
+    },
+    {
+      "character": "Lotnik",
+      "id": 3215443,
+      "name": "Patryk Michalak",
+      "profilePath": "/iPqJwMXvBXqh67RBwBG8jP7dBxg.jpg"
     }
   ],
   "companies": [
@@ -117,7 +171,103 @@
     "imdbId": "tt32869207",
     "wikidataId": "Q138228988"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/vdEBPtIH2NtD1ddVNuxm7DbG3Ab.jpg",
+      "/9mFoNYawN0UJh1ZkzVib3GsdhMq.jpg",
+      "/xhkQCLbvaGkX85WjTbkabXIauFk.jpg",
+      "/mNoETllugJyTzMBbk2qNdjTFk8T.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Łukasz Palkowski"
+    ],
+    "networks": [],
+    "posters": [
+      "/hbkGSbaH5stix008VRYQBBUYwhQ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1079244,
+        "posterPath": "/9WtImcI6k9XOcnPmSeN2Kzpf4ay.jpg",
+        "title": "Bonhoeffer: Pastor. Spy. Assassin",
+        "type": "movie"
+      },
+      {
+        "id": 683556,
+        "posterPath": "/nQqLA58PeF0ofPzq36lNUFRSzCa.jpg",
+        "title": "We Go In at Dawn",
+        "type": "movie"
+      },
+      {
+        "id": 37684,
+        "posterPath": "/JrkndJe6vmkrMorF7l3TjuTvB9.jpg",
+        "title": "36 Hours",
+        "type": "movie"
+      },
+      {
+        "id": 1026880,
+        "posterPath": "/lN6iCgTgpNlylelUctrA29wJx4W.jpg",
+        "title": "Irena's Vow",
+        "type": "movie"
+      },
+      {
+        "id": 1328803,
+        "posterPath": "/uHNuUIdF35dRSLQQ5Ej0aOhmvB3.jpg",
+        "title": "Prisoner of War",
+        "type": "movie"
+      },
+      {
+        "id": 491926,
+        "posterPath": "/As22MQ8G3ILsdzsSIv1u9qEz6hE.jpg",
+        "title": "Resistance",
+        "type": "movie"
+      },
+      {
+        "id": 1443940,
+        "posterPath": "/ArDLn658OjT3dMThIi4GDQJRuY3.jpg",
+        "title": "Truth & Treason",
+        "type": "movie"
+      },
+      {
+        "id": 999125,
+        "posterPath": "/tu8XMqMlAmNnBCo1xQ0IVj34wxz.jpg",
+        "title": "Filip",
+        "type": "movie"
+      },
+      {
+        "id": 424,
+        "posterPath": "/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg",
+        "title": "Schindler's List",
+        "type": "movie"
+      },
+      {
+        "id": 13922,
+        "posterPath": "/k5Q76tzV2T4RtDdYwNj64c1qQ16.jpg",
+        "title": "The Great Raid",
+        "type": "movie"
+      },
+      {
+        "id": 615115,
+        "posterPath": "/nI9tlSTnSn3YWIQl8ir3I0CgNnz.jpg",
+        "title": "The Secrets We Keep",
+        "type": "movie"
+      },
+      {
+        "id": 25318,
+        "posterPath": "/sAeljrIHTtKgJ2BaVoa9oCTmD4u.jpg",
+        "title": "Escape from Sobibor",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Agatha Dominik",
+      "Dżamila Ankiewicz",
+      "Robert Gliński"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -134,7 +284,18 @@
     }
   ],
   "id": 1306884,
-  "keywords": [],
+  "keywords": [
+    "espionage",
+    "resistance",
+    "world war ii",
+    "prisoner of war",
+    "survival",
+    "pianist",
+    "indoctrination",
+    "historical drama",
+    "psychological manipulation",
+    "russian prison"
+  ],
   "languages": [
     {
       "code": "en",
@@ -153,9 +314,35 @@
       "name": "Russian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Jakub Gierszal",
+      "Aidan Gillen",
+      "Julia Pietrucha"
+    ],
+    "country": "Poland, Ireland, Ukraine",
+    "director": "Lukasz Palkowski",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "History",
+      "Thriller"
+    ],
+    "imdbId": "tt32869207",
+    "language": "Polish, English, Russian",
+    "plot": "Confronted with a malevolent interrogator in a Soviet prisoner-of-war camp, a young Polish lieutenant fights for his life and the soul of his country.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDAwOWEyZDUtOTY5MC00N2JkLWJjYjYtZGZjN2M1YzQyNWU3XkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "27 Feb 2026",
+    "writers": [
+      "Dzamila Ankiewicz",
+      "Agatha Dominik",
+      "Robert Glinski"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Pojedynek",
   "overview": "The year is 1939. The world is falling into chaos. Thousands of Poles, held by the Russians in a former monastery, are subjected to brutal indoctrination. An ambitious enemy agent makes it a point of honour to break the resistance of one of them. He is a young, world-famous pianist, respected by his fellow prisoners. His capitulation may result in winning many others over to the enemy's side. An insidious game begins, full of sophisticated manipulation, threats and promises. Can the young artist, a loving father and husband, win a duel with an agent backed by the power and perfidy of the Russian system?",
-  "popularity": 1.4642,
+  "popularity": 1.0864,
   "posterPath": "/hbkGSbaH5stix008VRYQBBUYwhQ.jpg",
   "primaryTrailer": null,
   "rating": 6.9,
@@ -183,7 +370,7 @@
   },
   "releaseDates": {},
   "runtime": 113,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

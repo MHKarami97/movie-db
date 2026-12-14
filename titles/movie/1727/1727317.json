@@ -79,7 +79,101 @@
     "imdbId": "tt38453653",
     "instagramId": "@theexitstate"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/9mRvuRKCmF4af1JlaN8vOvV8wzb.jpg",
+      "/kl5QHvwFYJfqgIdWBrOGnkmDu9j.jpg"
+    ],
+    "budget": 150000,
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Gabriela Ledesma"
+    ],
+    "homepage": "http://www.theexitstate.com",
+    "networks": [],
+    "posters": [
+      "/80oQCwA8SJrjBiFarxzkEXZxxDT.jpg",
+      "/4ngrMtl77HHHGMZYhG0j7Q5pOH.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 306947,
+        "posterPath": "/esubm23z8N5JUA1wQ5yLSjLicDx.jpg",
+        "title": "The Invitation",
+        "type": "movie"
+      },
+      {
+        "id": 854467,
+        "posterPath": "/8y1rfKHot8DF0cQhGvKXtYsMjNx.jpg",
+        "title": "Indemnity",
+        "type": "movie"
+      },
+      {
+        "id": 1472951,
+        "posterPath": "/8Cw8GF9wG63kF8pRRXwOx2kXGt.jpg",
+        "title": "Infiltrate",
+        "type": "movie"
+      },
+      {
+        "id": 434853,
+        "posterPath": "/uje1ecKMnNpZp0at5TxlvVgVXqI.jpg",
+        "title": "Space/Time",
+        "type": "movie"
+      },
+      {
+        "id": 25738,
+        "posterPath": "/rjeeFJdqE7JWBXPVXas3dDxrlTf.jpg",
+        "title": "He Ran All the Way",
+        "type": "movie"
+      },
+      {
+        "id": 623520,
+        "posterPath": "/r7U6HTvhFV6z9bvIyPydJeVI3Ao.jpg",
+        "title": "Z",
+        "type": "movie"
+      },
+      {
+        "id": 71701,
+        "posterPath": "/ngQlrgkqQe67nL6GvvsjY0kdG4O.jpg",
+        "title": "The Damned",
+        "type": "movie"
+      },
+      {
+        "id": 32627,
+        "posterPath": "/qrdrQkgQoPYhE22ntyY8P3gzwLv.jpg",
+        "title": "The MacKintosh Man",
+        "type": "movie"
+      },
+      {
+        "id": 37342,
+        "posterPath": "/ttiI7okdfXITHGLS2E9aijKGhOy.jpg",
+        "title": "Maniac",
+        "type": "movie"
+      },
+      {
+        "id": 335866,
+        "posterPath": "/lrfuzgSXoCGW0g3AsF4kmOV7ddl.jpg",
+        "title": "Circle",
+        "type": "movie"
+      },
+      {
+        "id": 25955,
+        "posterPath": "/et4fY4BxLyAPwxvUFUbzCUrGsjR.jpg",
+        "title": "Pickup on South Street",
+        "type": "movie"
+      },
+      {
+        "id": 178146,
+        "posterPath": "/AuLuO1pEy8yAYTIROv0uH6cuXa9.jpg",
+        "title": "The Lady Vanishes",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -92,7 +186,18 @@
     }
   ],
   "id": 1727317,
-  "keywords": [],
+  "keywords": [
+    "government",
+    "escape",
+    "conspiracy",
+    "psychological thriller",
+    "political",
+    "suspense",
+    "authoritarian regime",
+    "mystery",
+    "female director",
+    "dystopian future"
+  ],
   "languages": [
     {
       "code": "en",
@@ -101,9 +206,18 @@
   ],
   "originalTitle": "The Exit State",
   "overview": "In the not-too-distant future, a group of American citizens attempt to flee the country to escape an authoritarian regime, but their path to freedom quickly becomes a dystopian nightmare.",
-  "popularity": 0.5606,
+  "popularity": 0.5113,
   "posterPath": "/80oQCwA8SJrjBiFarxzkEXZxxDT.jpg",
-  "rating": 3.7,
+  "primaryTrailer": {
+    "key": "0eH051yoikY",
+    "language": "en",
+    "name": "The Exit State | Official Trailer | Chroma",
+    "official": true,
+    "publishedAt": "2026-10-09",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 4.9,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -133,7 +247,7 @@
     }
   },
   "runtime": 92,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Make yourself at home.",
   "theatricalDate": null,
@@ -143,12 +257,15 @@
   "videos": [
     {
       "key": "0eH051yoikY",
+      "language": "en",
       "name": "The Exit State | Official Trailer | Chroma",
       "official": true,
+      "publishedAt": "2026-10-09",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 3,
+  "voteCount": 5,
   "watchProviders": {
     "US": {
       "ads": [],

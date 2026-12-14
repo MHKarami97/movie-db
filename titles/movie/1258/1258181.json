@@ -119,7 +119,105 @@
     "imdbId": "tt39299437",
     "wikidataId": "Q139078971"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [
+      "/rFST4zAaG20VSIxSvYO57nhkkV4.jpg",
+      "/5wpgAfHPn5tQyMh9p7WDf62604J.jpg",
+      "/kRj1Dod3w9DZSJV37GTp7WkzsVn.jpg",
+      "/6PcXGGCKHJuWroKho8HWhKu1qP1.jpg",
+      "/4SEzanB0GFE1vWr0JN6Bmpe9SYW.jpg",
+      "/c1MdZIXssG4IiFynyiul65Rm9NH.jpg",
+      "/f93XumtsRLBIhGUJ8N2mODIW66E.jpg",
+      "/sfXhrnJJjOmD4pr1dhGutZ7l4Zo.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Charline Bourgeois-Tacquet"
+    ],
+    "networks": [],
+    "posters": [
+      "/gOV2770kfWtqh3FWk95cWA9rmmT.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1421963,
+        "posterPath": "/cG7vVbQjHmSubgLWbKdHlvQhr2V.jpg",
+        "title": "Whatever It Takes",
+        "type": "movie"
+      },
+      {
+        "id": 651881,
+        "posterPath": "/iEzAKYpwdfFprRV39B7GxJoz9LV.jpg",
+        "title": "Bye Bye Morons",
+        "type": "movie"
+      },
+      {
+        "id": 41496,
+        "posterPath": "/gHV1B2wNGahuMCH7ST3osXGs2Cf.jpg",
+        "title": "A Dog Year",
+        "type": "movie"
+      },
+      {
+        "id": 300686,
+        "posterPath": "/fmjyKrH64UPndnUEkTWOOHcT5xU.jpg",
+        "title": "Chloe and Theo",
+        "type": "movie"
+      },
+      {
+        "id": 803694,
+        "posterPath": "/5oDu0n0vc7D3t3RhxHDrT0Ezcoa.jpg",
+        "title": "Other People's Children",
+        "type": "movie"
+      },
+      {
+        "id": 783558,
+        "posterPath": "/i5brVH61okbGfeQntpvMu3Vgha2.jpg",
+        "title": "Fly Me Away",
+        "type": "movie"
+      },
+      {
+        "id": 989238,
+        "posterPath": "/uOq2Z3O7ubFTWxotBdtLLDtBjgL.jpg",
+        "title": "No Love Lost",
+        "type": "movie"
+      },
+      {
+        "id": 43609,
+        "posterPath": "/aO4tSR7YdVUhM7QyXMRlNWNYGcg.jpg",
+        "title": "My Own Love Song",
+        "type": "movie"
+      },
+      {
+        "id": 492613,
+        "posterPath": "/9kX7Yew8IHsTtBsOcktA9BEjoNo.jpg",
+        "title": "The Parts You Lose",
+        "type": "movie"
+      },
+      {
+        "id": 1001736,
+        "posterPath": "/xGacUz5IkYrRtp6MEiiy3hKOte.jpg",
+        "title": "Meet the Barbarians",
+        "type": "movie"
+      },
+      {
+        "id": 583689,
+        "posterPath": "/aLBo1Ca9PggcWY98ItW5ZkdxTuA.jpg",
+        "title": "Moxie",
+        "type": "movie"
+      },
+      {
+        "id": 86391,
+        "posterPath": "/4iNqPEKm45CW77E5JRUK3U846gQ.jpg",
+        "title": "All Together",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Charline Bourgeois-Tacquet"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": null,
   "genres": [
     {
@@ -143,9 +241,38 @@
       "name": "Italian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Léa Drucker",
+      "Mélanie Thierry",
+      "Charles Berling"
+    ],
+    "awards": "1 nomination total",
+    "country": "France, Belgium",
+    "director": "Charline Bourgeois-Tacquet",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt39299437",
+    "imdbRating": 6.1,
+    "imdbVotes": 60,
+    "language": "French",
+    "metascore": 65,
+    "plot": "Gabrielle, a fifty-year-old surgeon, is questioning herself about love, desire, aging, all against the backdrop of a hospital crisis, when a novelist arrives to watch her work for a book she's writing.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzE2ODM4MjMtMmQ5NC00ZTc0LWFmNWYtZjhiMjdkZGE1Y2I4XkEyXkFqcGc@._V1_QL75_UY562_CR279,0,380,562_.jpg",
+    "released": "13 May 2026",
+    "runtimeMinutes": 98,
+    "writers": [
+      "Charline Bourgeois-Tacquet",
+      "Fanny Burdino"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "La vie d'une femme",
   "overview": "Gabrielle, a dedicated surgeon and head of a hospital department, is stretched thin by the weight of responsibility. There is little time left for her private life: a loving husband and a mother who depends on her care. Yet this is the life she wanted, the life she chose. When a novelist comes to observe her at work for a book, her balance begins to shift.",
-  "popularity": 1.6707,
+  "popularity": 2.0487,
   "posterPath": "/9xAYLvWZGASDKJZjt5XgvD7ugsn.jpg",
   "primaryTrailer": null,
   "rating": 6.4,
@@ -177,7 +304,7 @@
     }
   },
   "runtime": 98,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

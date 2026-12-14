@@ -60,6 +60,18 @@
       "id": 558828,
       "name": "Jeffrey Dahmer",
       "profilePath": "/rPdYUPuoMCcoky3hU8tnMJqlXLn.jpg"
+    },
+    {
+      "character": "Self (archive footage)",
+      "id": 1224497,
+      "name": "John Wayne Gacy",
+      "profilePath": "/t8AFVt6aXIEUUCKmDrIOEo9EoDp.jpg"
+    },
+    {
+      "character": "Self (archive footage)",
+      "id": 1217309,
+      "name": "Anderson Cooper",
+      "profilePath": "/p2p0b6NSJb37DdCZSRtatva1Ob9.jpg"
     }
   ],
   "companies": [
@@ -77,14 +89,106 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt40224422"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/6KMv3pPMkPlHoDdy461x3qep6GX.jpg"
+    ],
+    "collection": "Untold Collection",
+    "creators": [],
+    "directors": [
+      "Grace McNally"
+    ],
+    "homepage": "https://www.netflix.com/title/81582389",
+    "networks": [],
+    "posters": [
+      "/6K0qTMozHAzzYVsWQrXxmqCC5wY.jpg",
+      "/hTNgd8wANnYBcCe9N5FsBavdkrc.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 890825,
+        "posterPath": "/8YS9oRn9rcAyBhYELFbGKk1TpFs.jpg",
+        "title": "14 Peaks: Nothing Is Impossible",
+        "type": "movie"
+      },
+      {
+        "id": 1620034,
+        "posterPath": "/z4QdUukg4FnbcwM6qeP6ZCoQZhf.jpg",
+        "title": "Marty, Life Is Short",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 502157,
+        "posterPath": "/8hq5wonzDE2QMzbstevEkRJK0X6.jpg",
+        "title": "The Bill Murray Stories: Life Lessons Learned from a Mythical Man",
+        "type": "movie"
+      },
+      {
+        "id": 89708,
+        "posterPath": "/qodkea4k0pNUmNTl5TJO2PdTqgW.jpg",
+        "title": "Samsara",
+        "type": "movie"
+      },
+      {
+        "id": 1171861,
+        "posterPath": "/DJ9wKCKIprMA3krenGOhNFqofU.jpg",
+        "title": "The Last Repair Shop",
+        "type": "movie"
+      },
+      {
+        "id": 1273196,
+        "posterPath": "/w1IYhFVW2XyKfkIyZ65jZ2Uyn6Y.jpg",
+        "title": "Jim Henson Idea Man",
+        "type": "movie"
+      },
+      {
+        "id": 1214667,
+        "posterPath": "/78yTLvtsMntVN1cLfzBuZj870pe.jpg",
+        "title": "Making Squid Game: The Challenge",
+        "type": "movie"
+      },
+      {
+        "id": 438137,
+        "posterPath": "/sMS6f2uBu0tyGK9iowA21La9F1o.jpg",
+        "title": "Becoming Warren Buffett",
+        "type": "movie"
+      },
+      {
+        "id": 147778,
+        "posterPath": "/kWEPPZKsF3OFNZgyEoFc56I3VOr.jpg",
+        "title": "Showrunners: The Art of Running a TV Show",
+        "type": "movie"
+      },
+      {
+        "id": 13364,
+        "posterPath": "/4FSBT712p6OwawSqLCkloNSqMaM.jpg",
+        "title": "Deliver Us from Evil",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -93,7 +197,13 @@
     }
   ],
   "id": 1641966,
-  "keywords": [],
+  "keywords": [
+    "new jersey",
+    "based on true story",
+    "horse farm",
+    "temporary insanity",
+    "olympics"
+  ],
   "languages": [
     {
       "code": "tr",
@@ -104,10 +214,45 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Lauren Kanarek",
+      "Michael Barisone",
+      "Jonathan Kanarek"
+    ],
+    "country": "United States",
+    "director": "Grace McNally",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Documentary",
+      "Biography",
+      "Crime"
+    ],
+    "imdbId": "tt40224422",
+    "imdbRating": 5.5,
+    "imdbVotes": 649,
+    "language": "English",
+    "plot": "A look at the shocking act of violence and subsequent trial that transpired between a retired Olympic equestrian and the dressage student he took on at his farm in New Jersey.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNWFiNWY5NjUtOGI1OS00OTBkLTgxM2ItMTc3OTYxMGRlN2RkXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "released": "21 Apr 2026",
+    "runtimeMinutes": 73,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Untold: The Shooting at Hawthorne Hill",
   "overview": "A retired Olympic equestrian takes on a new dressage student at his idyllic farm in New Jersey. Over time, tensions mount between the two, leading to 911 calls, cryptic social media posts, and accusations of spying. The feud culminates in a shocking act of violence and a trial that rocked the prestigious and sophisticated world of dressage.",
-  "popularity": 1.6503,
+  "popularity": 1.4701,
   "posterPath": "/6K0qTMozHAzzYVsWQrXxmqCC5wY.jpg",
+  "primaryTrailer": {
+    "key": "FsP18xDSEDY",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-03-26",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.2,
   "regionGaps": {
     "AE": {
@@ -137,7 +282,7 @@
     }
   },
   "runtime": 73,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -147,12 +292,15 @@
   "videos": [
     {
       "key": "FsP18xDSEDY",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-03-26",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 21,
+  "voteCount": 22,
   "watchProviders": {
     "AE": {
       "ads": [],

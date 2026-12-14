@@ -29,7 +29,7 @@
       "character": "fraticello Giacinto",
       "id": 2024496,
       "name": "Francesco Gheghi",
-      "profilePath": "/zwWLGq70LLgzy8G9VnRbOOC13Hu.jpg"
+      "profilePath": "/ijMU09ddrl1odYYBLEwUGnH7o7t.jpg"
     },
     {
       "character": "priore",
@@ -60,6 +60,12 @@
       "id": 6311761,
       "name": "Emanuele Pesacane",
       "profilePath": null
+    },
+    {
+      "character": "Guardia",
+      "id": 1851927,
+      "name": "Gianluca Vannucci",
+      "profilePath": "/5oTGqhku7vdYLUZ2WyJ7L14RMBc.jpg"
     }
   ],
   "companies": [
@@ -90,7 +96,101 @@
     "imdbId": "tt37601990",
     "wikidataId": "Q140603376"
   },
-  "fetchedAt": 1793819640448,
+  "extra": {
+    "backdrops": [
+      "/uceTF8vmIOkIFL98Y9ZGGZ0rAJt.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Giovanni Veronesi"
+    ],
+    "networks": [],
+    "posters": [
+      "/lzXRa7v32P7bX56Cgw7ydP1XFIq.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 300686,
+        "posterPath": "/fmjyKrH64UPndnUEkTWOOHcT5xU.jpg",
+        "title": "Chloe and Theo",
+        "type": "movie"
+      },
+      {
+        "id": 82820,
+        "posterPath": "/Fq4foRnHjIfqzrsYAdhBHpG75R.jpg",
+        "title": "State buoni se potete",
+        "type": "movie"
+      },
+      {
+        "id": 19413,
+        "posterPath": "/rl2wUqZAZSEXymyvH3U7onEQfMN.jpg",
+        "title": "Ugly, Dirty and Bad",
+        "type": "movie"
+      },
+      {
+        "id": 391710,
+        "posterPath": "/kyHBeRgbbhs7kVrZYblVj9u2Xbd.jpg",
+        "title": "A Futile and Stupid Gesture",
+        "type": "movie"
+      },
+      {
+        "id": 846956,
+        "posterPath": "/gMtIlf5hq9RwiUtq8dFdrX8aRGK.jpg",
+        "title": "Rogue Agent",
+        "type": "movie"
+      },
+      {
+        "id": 520318,
+        "posterPath": "/lfA46pZbk4kxIaQvHyBPq0KH84Q.jpg",
+        "title": "Fatima",
+        "type": "movie"
+      },
+      {
+        "id": 401743,
+        "posterPath": "/nRDu3SBQ1hFp2YeLhKa6WONKi3W.jpg",
+        "title": "The Most Hated Woman in America",
+        "type": "movie"
+      },
+      {
+        "id": 172631,
+        "posterPath": "/RiUNV96HPP14OfB7ILEOe2Vj26.jpg",
+        "title": "Family Weekend",
+        "type": "movie"
+      },
+      {
+        "id": 1080936,
+        "posterPath": "/xcqZ0x2PwXx9B7a4Kk3LFdineoO.jpg",
+        "title": "The Last Time We Were Children",
+        "type": "movie"
+      },
+      {
+        "id": 380225,
+        "posterPath": "/pSVdOFu22jGWRHyCoJwIJTYuDBD.jpg",
+        "title": "Like Crazy",
+        "type": "movie"
+      },
+      {
+        "id": 82631,
+        "posterPath": "/7Repugxu8BQXMYSGpzqRrBjFRna.jpg",
+        "title": "Won't Back Down",
+        "type": "movie"
+      },
+      {
+        "id": 28004,
+        "posterPath": "/5QFNhH4jv5V2H3tv5nL7pbeZpg5.jpg",
+        "title": "Tyler Perry's Madea's Family Reunion - The Play",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Giovanni Veronesi",
+      "Nicola Baldoni",
+      "Gianluca Bernardini",
+      "Nicola Deorsola"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -103,7 +203,14 @@
     }
   ],
   "id": 1506710,
-  "keywords": [],
+  "keywords": [
+    "faith",
+    "truth",
+    "freedom",
+    "humanity",
+    "power",
+    "fede"
+  ],
   "languages": [
     {
       "code": "it",
@@ -112,9 +219,10 @@
   ],
   "originalTitle": "Dio ride",
   "overview": "In the heart of the 17th century, Friar Leopoldo da Casamacchia recounts the Gospel with a joy and freedom never seen before. While the Church speaks in Latin, he speaks to the people of a God who is close to them, capable of bringing comfort, hope, and even of laughing alongside them. His voice spreads from village to village, winning over thousands of people and emptying the churches. The echo of his message reaches as far as Rome, where the Pope entrusts the case to Cardinal Maculani, the most influential inquisitor of the time. What begins as a trial turns into an unexpected confrontation, capable of shaking seemingly unshakable convictions. While Leopoldo’s fate seems sealed, doubt begins to change even those who judge him. Because you can silence a voice, but not what that voice has left behind in others.",
-  "popularity": 1.2427,
+  "popularity": 1.1578,
   "posterPath": "/p5cuENoUviYoK6IBHg2FS4oTRGD.jpg",
-  "rating": 8.2,
+  "primaryTrailer": null,
+  "rating": 7,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -139,7 +247,7 @@
   },
   "releaseDates": {},
   "runtime": 114,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -147,6 +255,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 5,
+  "voteCount": 27,
   "watchProviders": {}
 }

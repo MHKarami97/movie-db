@@ -16,7 +16,7 @@
     {
       "character": "Дима",
       "id": 142504,
-      "name": "Aleksandr Yatsenko",
+      "name": "Alexander Yatsenko",
       "profilePath": "/awGoyTiJ5aYI3wuOXMIY62o8Pmf.jpg"
     },
     {
@@ -35,7 +35,7 @@
       "character": "Бабка",
       "id": 6228178,
       "name": "Sergey Shaydakov",
-      "profilePath": null
+      "profilePath": "/7p9xilmiZiatXGoSDEVAe5UGH2L.jpg"
     },
     {
       "character": "Режиссер",
@@ -60,6 +60,24 @@
       "id": 2217888,
       "name": "Alexey Vedernikov",
       "profilePath": "/klYkHIRmvPCKCFplX5y2fhQCPpr.jpg"
+    },
+    {
+      "character": "",
+      "id": 6562963,
+      "name": "Лев Эренбург",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 1540114,
+      "name": "Darya Rumyantseva",
+      "profilePath": "/biPWQBRTfXHYvQIcI6E3CFDpXo4.jpg"
+    },
+    {
+      "character": "",
+      "id": 2265037,
+      "name": "Oleg Ryazantsev",
+      "profilePath": "/gYvLlFBVSrUMsUAM0WWR2OffDEC.jpg"
     }
   ],
   "companies": [
@@ -87,9 +105,105 @@
   ],
   "digitalDate": null,
   "externalIds": {
-    "imdbId": "tt43746658"
+    "imdbId": "tt43746658",
+    "wikidataId": "Q142173788"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/4t0DWOWtuUSjR8uqV6ugJjbgiFh.jpg",
+      "/w3JoKen2756HQUjmlzaz4vvKv9I.jpg",
+      "/fROsjw8oLEfOjIoEdDaYZBNJzr7.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Yulia Trofimova"
+    ],
+    "networks": [],
+    "posters": [
+      "/sb1KZdjSyMM2FJO3hHwiK3rrGpo.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 283698,
+        "posterPath": "/pSLlzA8bJWaLjrm7F7IAhJiHNVi.jpg",
+        "title": "Hungry Hearts",
+        "type": "movie"
+      },
+      {
+        "id": 51272,
+        "posterPath": "/zC2vwbgqMDEEg3jbIZZRuNSKF0X.jpg",
+        "title": "Wolfy",
+        "type": "movie"
+      },
+      {
+        "id": 417688,
+        "posterPath": "/aLFt9swGFQpujVXzbj9LWowjX6C.jpg",
+        "title": "Pimp",
+        "type": "movie"
+      },
+      {
+        "id": 28054,
+        "posterPath": "/6bMixbyW8y1klTJDy7ETAt9h1eJ.jpg",
+        "title": "Suburbia",
+        "type": "movie"
+      },
+      {
+        "id": 442947,
+        "posterPath": "/rGQ5owiGxmY7J2drGNdDKxUFlmy.jpg",
+        "title": "A Gentle Creature",
+        "type": "movie"
+      },
+      {
+        "id": 371462,
+        "posterPath": "/l8bHUNWu1EMvVV5LGcdWFSUwJay.jpg",
+        "title": "Mammal",
+        "type": "movie"
+      },
+      {
+        "id": 15869,
+        "posterPath": "/bk7685BYE1GZmChtcvg1jAZpa0G.jpg",
+        "title": "Cheaters",
+        "type": "movie"
+      },
+      {
+        "id": 30858,
+        "posterPath": "/5YopFtvwt2hJ8h3pwbl3XzXX3iE.jpg",
+        "title": "Terra Nova",
+        "type": "movie"
+      },
+      {
+        "id": 1636891,
+        "posterPath": "/kQbmqipH7YvmILnB0PF8faOEcUp.jpg",
+        "title": "Mexicali",
+        "type": "movie"
+      },
+      {
+        "id": 437623,
+        "posterPath": "/61EFsABnkpUI4aY5MOCH73SvkIW.jpg",
+        "title": "Hostages",
+        "type": "movie"
+      },
+      {
+        "id": 336845,
+        "posterPath": "/j2iCc5fjyJvKRQAW7d6XWwDFzmr.jpg",
+        "title": "Cleveland Abduction",
+        "type": "movie"
+      },
+      {
+        "id": 799546,
+        "posterPath": "/e0vrbTmTf2ZcW5CIS9qJ8FDbsU9.jpg",
+        "title": "Luckiest Girl Alive",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Yulia Trofimova",
+      "Mariya Shulgina",
+      "Evgeniya Gromova"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -105,10 +219,37 @@
       "name": "Russian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Evgeniya Gromova",
+      "Mariya Karpova",
+      "Sergey Melkonyan"
+    ],
+    "country": "Russia",
+    "director": "Yuliya Trofimova",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt43746658",
+    "language": "Russian",
+    "plot": "Maryana is successful divorce lawyer, but her own marriage to Dima is far from ideal. On her birthday, her mother, eccentric provincial actress Margarita. In attempt to stay and bond with her daughter Margarita claims Dima has aff...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzJlZjQ1YjctYmNmYy00ZTBlLTg3MjctZjlkMWMyZjg0ZTM3XkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "released": "17 Dec 2026",
+    "runtimeMinutes": 80,
+    "writers": [
+      "Evgeniya Gromova",
+      "Mariya Shulgina",
+      "Yuliya Trofimova"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Как пережить брак",
   "overview": "Maryana is a successful divorce lawyer, but her own marriage to Dima is far from ideal. On her birthday, her eccentric mother Margarita, a provincial actress, arrives unexpectedly and decides to stay, hoping to reconnect with her daughter. When Margarita claims that Dima is having an affair, Maryana begins to question her husband and their relationship, soon finding herself drawn into a family drama about love, trust, and the ways people try to stay together.",
-  "popularity": 0.9755,
+  "popularity": 1.2144,
   "posterPath": "/sb1KZdjSyMM2FJO3hHwiK3rrGpo.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -132,9 +273,13 @@
       "theatricalDate": null
     }
   },
-  "releaseDates": {},
+  "releaseDates": {
+    "US": {
+      "premiere": "2026-12-04"
+    }
+  },
   "runtime": 79,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

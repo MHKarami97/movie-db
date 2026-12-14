@@ -38,7 +38,100 @@
   "externalIds": {
     "imdbId": "tt33473834"
   },
-  "fetchedAt": 1794630704861,
+  "extra": {
+    "backdrops": [
+      "/4HGguU2fNzhw3GRa1KQ6vGiHLWB.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Brian Skiba"
+    ],
+    "networks": [],
+    "posters": [
+      "/dOO8M71ROj5V8gsC2O2gRt52YDV.jpg",
+      "/6KRj2pauUCtQUtJpXXUCdmIKkS5.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1093995,
+        "posterPath": "/gKNxccXBO8lAyLIxE9R6kmVI3C2.jpg",
+        "title": "Chief of Station",
+        "type": "movie"
+      },
+      {
+        "id": 19345,
+        "posterPath": "/iAlUN6XFuvSz1it58aH2cuEITrt.jpg",
+        "title": "Black Widow",
+        "type": "movie"
+      },
+      {
+        "id": 1659087,
+        "posterPath": "/9ISjrhA38HpSSGtfiCk8lpziC3K.jpg",
+        "title": "180",
+        "type": "movie"
+      },
+      {
+        "id": 461053,
+        "posterPath": "/sGcDltZ2aUgLV7oFxGlpO1oGmc0.jpg",
+        "title": "S.W.A.T.: Under Siege",
+        "type": "movie"
+      },
+      {
+        "id": 56669,
+        "posterPath": "/gHQCFroGpj3Tj4PIU5qFu3ZnVVu.jpg",
+        "title": "Hider in the House",
+        "type": "movie"
+      },
+      {
+        "id": 938150,
+        "posterPath": "/rBZA12Hf4yZZgud6iPuFU49L7zk.jpg",
+        "title": "Wardriver",
+        "type": "movie"
+      },
+      {
+        "id": 32627,
+        "posterPath": "/qrdrQkgQoPYhE22ntyY8P3gzwLv.jpg",
+        "title": "The MacKintosh Man",
+        "type": "movie"
+      },
+      {
+        "id": 127521,
+        "posterPath": "/vH15N6iRLPX9YM2Xalop15hvaLD.jpg",
+        "title": "6 Bullets",
+        "type": "movie"
+      },
+      {
+        "id": 1023915,
+        "posterPath": "/l67ir3kU53FYd6Vjwhqrkih1H1P.jpg",
+        "title": "2073",
+        "type": "movie"
+      },
+      {
+        "id": 43549,
+        "posterPath": "/zy6hJYii2PJfMRoUBlULhfuLsgL.jpg",
+        "title": "The Experiment",
+        "type": "movie"
+      },
+      {
+        "id": 46041,
+        "posterPath": "/hWC6UXgbQZ7HNWbsD95F8gIoll5.jpg",
+        "title": "The Quiller Memorandum",
+        "type": "movie"
+      },
+      {
+        "id": 808023,
+        "posterPath": "/vXHzO26mJaOt4VO7ZFiM6No5ScT.jpg",
+        "title": "The Virtuoso",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Edward Drake",
+      "Corey Large"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -78,14 +171,23 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Scorpion",
   "overview": "A teen’s mistake exposes her father as Scorpion, a retired CIA assassin, forcing them on the run from his former mentor and the deadly operatives of The Zoo.",
-  "popularity": 16.9493,
+  "popularity": 20.9017,
   "posterPath": "/dOO8M71ROj5V8gsC2O2gRt52YDV.jpg",
-  "rating": 0,
+  "primaryTrailer": {
+    "key": "VJE5jMF0oFM",
+    "language": "en",
+    "name": "Scorpion - Official Trailer",
+    "official": true,
+    "publishedAt": "2026-10-11",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 8.1,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
       "gapDays": null,
-      "theatricalDate": "2026-12-03"
+      "theatricalDate": "2026-11-26"
     },
     "CN": {
       "digitalDate": null,
@@ -105,25 +207,69 @@
   },
   "releaseDates": {
     "AE": {
-      "theatrical": "2026-12-03"
+      "theatrical": "2026-11-26"
     }
   },
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
-  "theatricalDate": "2026-12-03",
+  "theatricalDate": "2026-11-26",
   "title": "Scorpion",
   "translations": {},
   "type": "movie",
   "videos": [
     {
       "key": "VJE5jMF0oFM",
+      "language": "en",
       "name": "Scorpion - Official Trailer",
       "official": true,
+      "publishedAt": "2026-10-11",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 0,
-  "watchProviders": {}
+  "voteCount": 15,
+  "watchProviders": {
+    "GB": {
+      "ads": [],
+      "buy": [
+        {
+          "id": 2,
+          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name": "Apple TV Store"
+        },
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        },
+        {
+          "id": 130,
+          "logoPath": "/nNkZ1JKe6vNhzti14KiKEUWHE6H.png",
+          "name": "Sky Store"
+        }
+      ],
+      "flatrate": [],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1767284-scorpion/watch?locale=GB",
+      "rent": [
+        {
+          "id": 2,
+          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name": "Apple TV Store"
+        },
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        },
+        {
+          "id": 130,
+          "logoPath": "/nNkZ1JKe6vNhzti14KiKEUWHE6H.png",
+          "name": "Sky Store"
+        }
+      ]
+    }
+  }
 }

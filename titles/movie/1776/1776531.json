@@ -1,6 +1,13 @@
 {
   "backdropPath": "/51M331d6lEMidnZlAEbTKox5ih4.jpg",
-  "cast": [],
+  "cast": [
+    {
+      "character": "Loner Kid",
+      "id": 6543084,
+      "name": "Ryan Weston",
+      "profilePath": null
+    }
+  ],
   "companies": [
     {
       "id": 15285,
@@ -18,7 +25,102 @@
   "externalIds": {
     "imdbId": "tt46659729"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/51M331d6lEMidnZlAEbTKox5ih4.jpg",
+      "/c39XzFwESkoi4AEqvYqGzNTpUSx.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Ed Perkins"
+    ],
+    "networks": [],
+    "posters": [
+      "/pZ15WSO7UzzJ297SLBMvxHNQDC1.jpg",
+      "/zF5dy2qGp5M0pR58FJ9KbcUiACX.jpg",
+      "/kl3NbDhVvvYkExng2YwMVXLoCeI.jpg",
+      "/2rj3XdPZlhEep0Ukcao8ypV3CXN.jpg",
+      "/fQxB9iretbVK7ops3RgYwDDVWuY.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 21710,
+        "posterPath": "/26KoTqt7297hMcyU98hzlENhZJc.jpg",
+        "title": "Fuck",
+        "type": "movie"
+      },
+      {
+        "id": 1242384,
+        "posterPath": "/AlJKsIzkSU629hEhbRzRb1cSxA1.jpg",
+        "title": "The Antisocial Network: Memes to Mayhem",
+        "type": "movie"
+      },
+      {
+        "id": 1477565,
+        "posterPath": "/y9Cj69SURNbq5PpDw5u6OyAy2l.jpg",
+        "title": "Trainwreck: The Real Project X",
+        "type": "movie"
+      },
+      {
+        "id": 1591516,
+        "posterPath": "/xCawp08whOaJS434IDlBytX7sSm.jpg",
+        "title": "Evil Influencer: The Jodi Hildebrandt Story",
+        "type": "movie"
+      },
+      {
+        "id": 30238,
+        "posterPath": "/fcRUYYyDWLJPlX7D6RPtQwdU7G2.jpg",
+        "title": "Earthlings",
+        "type": "movie"
+      },
+      {
+        "id": 1517772,
+        "posterPath": "/nu3LtgefE2lsgYw1hxHZFoBXk9U.jpg",
+        "title": "Unknown Number: The High School Catfish",
+        "type": "movie"
+      },
+      {
+        "id": 1723460,
+        "posterPath": "/bKrqQGLlIM8qjCjWhHTg6AhrlsY.jpg",
+        "title": "A Toxic Love Story",
+        "type": "movie"
+      },
+      {
+        "id": 38868,
+        "posterPath": "/uzt9AkMIxm84IStnjU1hB4o3bWG.jpg",
+        "title": "A Decade Under the Influence",
+        "type": "movie"
+      },
+      {
+        "id": 95006,
+        "posterPath": "/kVc7VKfZqxrJhNvIvXxX6DuT6lU.jpg",
+        "title": "The Killing of America",
+        "type": "movie"
+      },
+      {
+        "id": 1400780,
+        "posterPath": "/5AFbcDGT78cLZTyHTSDBohczjuO.jpg",
+        "title": "Come See Me in the Good Light",
+        "type": "movie"
+      },
+      {
+        "id": 222724,
+        "posterPath": "/qp9aFykNAJ6qsCbyoGrCkjzkRDY.jpg",
+        "title": "Crystal Lake Memories: The Complete History of Friday the 13th",
+        "type": "movie"
+      },
+      {
+        "id": 1610413,
+        "posterPath": "/iX3ccl1TUNZgu4cNUm1pRLcevww.jpg",
+        "title": "One Last Adventure: The Making of Stranger Things 5",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -27,18 +129,52 @@
     }
   ],
   "id": 1776531,
-  "keywords": [],
+  "keywords": [
+    "clown",
+    "epidemic",
+    "social & cultural documentary",
+    "2010s"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Guilford Adams"
+    ],
+    "country": "United States",
+    "director": "Ed Perkins",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Documentary"
+    ],
+    "imdbId": "tt46659729",
+    "language": "English",
+    "plot": "In 2016, South Carolina children spotted clowns in woods. Reports spread across America, causing lockdowns and probes. Using archival content, and interviews, examines how fear and social media transformed a strange myth into hyst...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGU2MzZlM2UtM2M4OC00NmMxLTgwYTEtZTUwYTI0NTlkYmZhXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "rated": "TV-MA",
+    "released": "12 Oct 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Clown Panic",
-  "overview": "Revisits the bizarre nationwide hysteria of 2016, which began with reports of creepy clowns hiding near woods in South Carolina and quickly spiraled into widespread panic, school lockdowns, and police interventions across the United States. This in-depth documentary features interviews with eyewitnesses, law enforcement officials, cultural commentators, and professional clowns whose livelihoods were impacted by the craze.",
-  "popularity": 1.8958,
+  "overview": "In 2016, South Carolina children spotted clowns in woods. Reports spread across America, causing lockdowns and probes. Using archival content, and interviews, examines how fear and social media transformed a strange myth into hysteria.",
+  "popularity": 1.9892,
   "posterPath": "/pZ15WSO7UzzJ297SLBMvxHNQDC1.jpg",
-  "rating": 3.2,
+  "primaryTrailer": {
+    "key": "Br2CiuQF-Ow",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-09-22",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 3.8,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -67,7 +203,7 @@
     }
   },
   "runtime": 84,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -77,12 +213,15 @@
   "videos": [
     {
       "key": "Br2CiuQF-Ow",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-09-22",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 6,
+  "voteCount": 8,
   "watchProviders": {
     "GB": {
       "ads": [],

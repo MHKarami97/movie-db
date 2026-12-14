@@ -37,7 +37,97 @@
   "externalIds": {
     "imdbId": "tt30227569"
   },
-  "fetchedAt": 1796387313629,
+  "extra": {
+    "backdrops": [
+      "/i6MF5XXL1rDNs94fMROOxTOypR9.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Justice A. Whitaker",
+      "Rolake Bamgbose"
+    ],
+    "networks": [],
+    "posters": [
+      "/t0lrD4wnPeqYpvbAB232LAfRRaj.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 21736,
+        "posterPath": "/a104Pkm7cHsztZK2wGiZFJmMqDs.jpg",
+        "title": "Everest",
+        "type": "movie"
+      },
+      {
+        "id": 59248,
+        "posterPath": "/eOoCBAi8SlzEt8FWPshTSNT4Ecm.jpg",
+        "title": "The Wildest Dream",
+        "type": "movie"
+      },
+      {
+        "id": 890825,
+        "posterPath": "/8YS9oRn9rcAyBhYELFbGKk1TpFs.jpg",
+        "title": "14 Peaks: Nothing Is Impossible",
+        "type": "movie"
+      },
+      {
+        "id": 489471,
+        "posterPath": "/bZQCNGb1II5eWASBhEgJBGxOPUM.jpg",
+        "title": "The Dawn Wall",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 68450,
+        "posterPath": "/q5k4edlPT6TeBnYzicIQSbprQIC.jpg",
+        "title": "The Art of Flight",
+        "type": "movie"
+      },
+      {
+        "id": 621561,
+        "posterPath": "/rLQWByPlwOyLfQAoDA1t9pQaEKV.jpg",
+        "title": "Our Planet: Behind the Scenes",
+        "type": "movie"
+      },
+      {
+        "id": 1461714,
+        "posterPath": "/6KpfMouMavYr1UwTz6612YhYjbs.jpg",
+        "title": "My Mom Jayne",
+        "type": "movie"
+      },
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 704854,
+        "posterPath": "/nI8ZnMvlVtbXZcZN55baRDbGPn3.jpg",
+        "title": "Lost on Everest",
+        "type": "movie"
+      },
+      {
+        "id": 515042,
+        "posterPath": "/v4QfYZMACODlWul9doN9RxE99ag.jpg",
+        "title": "Free Solo",
+        "type": "movie"
+      },
+      {
+        "id": 1015356,
+        "posterPath": "/qxzaYYRAH6gZoyJlnajCvYeL6Ms.jpg",
+        "title": "To Kill a Tiger",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -46,7 +136,10 @@
     }
   ],
   "id": 1676466,
-  "keywords": [],
+  "keywords": [
+    "mountaineering",
+    "mount everest"
+  ],
   "languages": [
     {
       "code": "en",
@@ -59,8 +152,9 @@
   ],
   "originalTitle": "Full Circle: The First All Black Everest Ascent",
   "overview": "An all-Black team sets out to summit Mount Everest not just to make history, but to redefine what it means to climb and who belongs in the mountains.",
-  "popularity": 0.6707,
+  "popularity": 0.8607,
   "posterPath": "/t0lrD4wnPeqYpvbAB232LAfRRaj.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -91,7 +185,7 @@
     }
   },
   "runtime": 91,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2027-01-14",

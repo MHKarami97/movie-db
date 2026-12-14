@@ -60,6 +60,36 @@
       "id": 6363187,
       "name": "Kenneth",
       "profilePath": null
+    },
+    {
+      "character": "Girl Ranjith",
+      "id": 6363189,
+      "name": "Meher",
+      "profilePath": null
+    },
+    {
+      "character": "God",
+      "id": 3769650,
+      "name": "Jeeva Subramanian",
+      "profilePath": "/irAhCy0p7EY8W4igSgt5GAB1EPC.jpg"
+    },
+    {
+      "character": "Zen",
+      "id": 1029027,
+      "name": "Balaji Mohan",
+      "profilePath": "/qQsbdUKAh3RXGKxSqWOxnwrSnOH.jpg"
+    },
+    {
+      "character": "Lakshmi",
+      "id": 6363194,
+      "name": "Manushri",
+      "profilePath": null
+    },
+    {
+      "character": "Doctor Khushbu (Cameo)",
+      "id": 82078,
+      "name": "Khusbhu Sundar",
+      "profilePath": "/cu6ABz6a7iR1hLlCvBUzDSM2vag.jpg"
     }
   ],
   "companies": [
@@ -80,7 +110,101 @@
     "imdbId": "tt36853497",
     "wikidataId": "Q140198226"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/yxKw7DH4aqexI1rBkUnG5rtwaiL.jpg",
+      "/v4Fkzv4wrlGzF3af60Xwxpb5tJk.jpg",
+      "/8yQsbVbYZ1Q4ZtelRrZ2AUanw7M.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Aswin Kandasamy"
+    ],
+    "networks": [],
+    "posters": [
+      "/eLNTJ1Z0CoaTQLGWfbXHvubnq4r.jpg",
+      "/l1sC8FFcQxv4WZ84NHNpC3gveAw.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 724089,
+        "posterPath": "/x5o8cLZfEXMoZczTYWLrUo1P7UJ.jpg",
+        "title": "Gabriel's Inferno: Part II",
+        "type": "movie"
+      },
+      {
+        "id": 470610,
+        "posterPath": "/1ZViaX2oRnI0uM3Gf87Z7eCZ3hE.jpg",
+        "title": "Endless",
+        "type": "movie"
+      },
+      {
+        "id": 763148,
+        "posterPath": "/dxWHyMY4HoXH8LiEhYlga2OtK5B.jpg",
+        "title": "Time Is Up",
+        "type": "movie"
+      },
+      {
+        "id": 172226,
+        "posterPath": "/iJSTzDyF2BKB9mcor7slIOOXSBD.jpg",
+        "title": "In Secret",
+        "type": "movie"
+      },
+      {
+        "id": 29946,
+        "posterPath": "/xgUcUWu7lirlZbMPz21qo8RhK57.jpg",
+        "title": "The Golden Bowl",
+        "type": "movie"
+      },
+      {
+        "id": 744114,
+        "posterPath": "/wdbiMjXd4CxPfCx4r4Jfy8cGec0.jpg",
+        "title": "My Policeman",
+        "type": "movie"
+      },
+      {
+        "id": 1281195,
+        "posterPath": "/y23B9EnC0LDw8zMKlpXJauyLH7k.jpg",
+        "title": "Truly Naked",
+        "type": "movie"
+      },
+      {
+        "id": 390874,
+        "posterPath": "/wRMgle7vPFvSMq5R76JhsH54W4S.jpg",
+        "title": "Ashes in the Snow",
+        "type": "movie"
+      },
+      {
+        "id": 16022,
+        "posterPath": "/fq2Va94FZOImNwNvz0MII3K86Py.jpg",
+        "title": "Nine Lives",
+        "type": "movie"
+      },
+      {
+        "id": 85654,
+        "posterPath": "/1lCi4gHuQmnqn5laJFYZZfaEW9F.jpg",
+        "title": "Fire with Fire",
+        "type": "movie"
+      },
+      {
+        "id": 38583,
+        "posterPath": "/vynOCaKcX3Ypp3PH3FlXdrDjWX4.jpg",
+        "title": "Separate Lies",
+        "type": "movie"
+      },
+      {
+        "id": 888479,
+        "posterPath": "/slLGOl6rTiMVySAYesYUFnJaaTf.jpg",
+        "title": "Game of Love",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Aswin Kandasamy"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -104,9 +228,37 @@
       "name": "Tamil"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Santosh S",
+      "Samyuktha Viswanathan",
+      "VTV Ganesh"
+    ],
+    "country": "India",
+    "director": "Aswin Kandasamy",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Fantasy"
+    ],
+    "imdbId": "tt36853497",
+    "imdbRating": 6.2,
+    "imdbVotes": 618,
+    "language": "Tamil",
+    "plot": "A mystical event binds two souls to one body: a woman appears by day, a man by night. As they learn to coexist, they navigate love, identity, and a dangerous secret that could change everything.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BM2JlN2QwNTItYzc0Ny00NDQ0LTlhODktNzk1NDlmOWQ5YzdkXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "released": "12 Jun 2026",
+    "runtimeMinutes": 130,
+    "writers": [
+      "Aswin Kandasamy"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Double Occupancy",
   "overview": "Rajini transforms between woman by day and man by night, hiding this gender swap from partners creating tangled complications.",
-  "popularity": 1.6141,
+  "popularity": 3.7581,
   "posterPath": "/afwvI8D1SLSMqINJbq0Wi9eCBWt.jpg",
   "primaryTrailer": {
     "key": "uyELlAIvnuM",
@@ -142,7 +294,7 @@
   },
   "releaseDates": {},
   "runtime": 132,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

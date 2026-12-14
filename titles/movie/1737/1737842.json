@@ -29,7 +29,7 @@
       "character": "Mohammed Achour",
       "id": 1458318,
       "name": "Syrus Shahidi",
-      "profilePath": "/mYMfegFlxyBTLMmbts5yeSEUAHP.jpg"
+      "profilePath": null
     },
     {
       "character": "Fatima Achour",
@@ -60,6 +60,12 @@
       "id": 1435039,
       "name": "Vanessa Liautey",
       "profilePath": "/nm0xzuZJr6pi4dGlieIdGpqTxYQ.jpg"
+    },
+    {
+      "character": "Michel Benkemoun",
+      "id": 6509634,
+      "name": "Michel Mimran",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -102,7 +108,108 @@
   "externalIds": {
     "imdbId": "tt43703119"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/zwNiItq4KmxN8tv8CptrbMx2q7I.jpg",
+      "/6mOnM2FNwMeCyjgAyEaAs8XlpoI.jpg",
+      "/9DSFtdW8PQSXkEk6UlHEhtkq9ZM.jpg",
+      "/c27FpHxE1V7ZB4CSfZ9LRw02eGF.jpg",
+      "/faWJIicn9XULlrWhBBVnuR8pfVK.jpg",
+      "/eypZwvTAB6FjX9XzS4xaVwVXgla.jpg",
+      "/3ChfHLYKqgkJKXxIelFZsy8JSMU.jpg",
+      "/2abJYDgtlpyvc4MGUfI3DXrJ3PJ.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Hanaël El Yousfi"
+    ],
+    "networks": [],
+    "posters": [
+      "/1iZuALBzfSpqzq6mLTTu0SWpve7.jpg",
+      "/nv7zcx3Xg6R5lkHR0tmlGYa0BBj.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1507877,
+        "posterPath": "/xU8iyvhGQQIU9geuFxPbyNquhdX.jpg",
+        "title": "Another Day",
+        "type": "movie"
+      },
+      {
+        "id": 786977,
+        "posterPath": "/4gZBTU8atWdtF5vC3WDlXx8qQ67.jpg",
+        "title": "The Origin of Evil",
+        "type": "movie"
+      },
+      {
+        "id": 591629,
+        "posterPath": "/uGLbtsn1yzRMe8rTVN8jGo4naYf.jpg",
+        "title": "Lady Driver",
+        "type": "movie"
+      },
+      {
+        "id": 692989,
+        "posterPath": "/lv8OxXYRQRfA08YJt6eatbPnzcT.jpg",
+        "title": "Lorelei",
+        "type": "movie"
+      },
+      {
+        "id": 102461,
+        "posterPath": "/8dFs6OW8T8Y1R56U2YdlDDBkUPj.jpg",
+        "title": "A Single Girl",
+        "type": "movie"
+      },
+      {
+        "id": 58058,
+        "posterPath": "/q5LWron7LvX1XeKtTNEs47oY6Sf.jpg",
+        "title": "Élisa",
+        "type": "movie"
+      },
+      {
+        "id": 44164,
+        "posterPath": "/7iRACW1bYueLZJ7CpyWMJgB1Ta4.jpg",
+        "title": "Chaos",
+        "type": "movie"
+      },
+      {
+        "id": 15036,
+        "posterPath": "/tij0ItjV75Fa15rxX6tXUvIN3KC.jpg",
+        "title": "Eden Is West",
+        "type": "movie"
+      },
+      {
+        "id": 958244,
+        "posterPath": "/sZpYlLpxViYVtiPwz8pZICpnLMz.jpg",
+        "title": "Love According to Dalva",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 545237,
+        "posterPath": "/mSTrRgXGzu2t1jVhTexIqwSHlk7.jpg",
+        "title": "The Nest",
+        "type": "movie"
+      },
+      {
+        "id": 601188,
+        "posterPath": "/6UtoJxE0YkuE3LNkL39bWrrYpwx.jpg",
+        "title": "Between Two Worlds",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Hanaël El Yousfi",
+      "Raphaël Chevènement",
+      "Mia Grace Brown"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -124,8 +231,17 @@
   ],
   "originalTitle": "Les Filles d'Abraham",
   "overview": "After several years apart, Myriam, a young woman from a Muslim background who grew up in Marseille, reconnects with Eva, who comes from a Jewish family, during the summer vacation. Together, they live out their youth outside the imposed norms. But this carefree summer begins to unravel when a tragedy upends the balance of their social and family circles—and soon, their own destinies.",
-  "popularity": 1.2216,
+  "popularity": 1.0903,
   "posterPath": "/nv7zcx3Xg6R5lkHR0tmlGYa0BBj.jpg",
+  "primaryTrailer": {
+    "key": "1ZQv9n80owo",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-08-21",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -149,9 +265,13 @@
       "theatricalDate": null
     }
   },
-  "releaseDates": {},
+  "releaseDates": {
+    "CN": {
+      "premiere": "2026-12-06"
+    }
+  },
   "runtime": 94,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -161,8 +281,11 @@
   "videos": [
     {
       "key": "1ZQv9n80owo",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-08-21",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

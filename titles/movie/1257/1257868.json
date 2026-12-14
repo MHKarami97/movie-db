@@ -73,7 +73,105 @@
     "imdbId": "tt12477096",
     "wikidataId": "Q134055596"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [
+      "/vzAcTHSYy9cMwuZ73OrxwbqX5bB.jpg",
+      "/iY49LPr1elEKdr5cHZQpOFhO8Cz.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Nora Kirkpatrick"
+    ],
+    "networks": [],
+    "posters": [
+      "/ggYP1ABFG5CavUHif0oLbL7mCF7.jpg",
+      "/69Gf2J4XwskFHbx3ETIarQFazIx.jpg",
+      "/vYFVEjlrObRGW8HlA0eZQXnHDZN.jpg",
+      "/nIJFncIam2c4AAfJXAcLbm7UyE4.jpg",
+      "/jGpP8qY1O45uvnjLaTWsv8ZV6tI.jpg",
+      "/kNjzUr3qqVnJvhcDGKK64eIH249.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 419459,
+        "posterPath": "/p7RVsyi67S95RyNJjX99E1MaOsA.jpg",
+        "title": "Landline",
+        "type": "movie"
+      },
+      {
+        "id": 172631,
+        "posterPath": "/RiUNV96HPP14OfB7ILEOe2Vj26.jpg",
+        "title": "Family Weekend",
+        "type": "movie"
+      },
+      {
+        "id": 41479,
+        "posterPath": "/5YINGouZK9pmPdMPAHv158eQf3o.jpg",
+        "title": "The Joneses",
+        "type": "movie"
+      },
+      {
+        "id": 1082938,
+        "posterPath": "/6lMOpD8XVLKaB5uCsJXt1Fo7XNh.jpg",
+        "title": "On Becoming a Guinea Fowl",
+        "type": "movie"
+      },
+      {
+        "id": 829774,
+        "posterPath": "/zXr6AziPii0NFpbTANNpLrOPxRP.jpg",
+        "title": "Somewhere in Queens",
+        "type": "movie"
+      },
+      {
+        "id": 259956,
+        "posterPath": "/h2V85AL6bt5jQi7rLHKy9CSLlFd.jpg",
+        "title": "About Alex",
+        "type": "movie"
+      },
+      {
+        "id": 893086,
+        "posterPath": "/mXJ2xI7B0Z9WxDjyv18anPsOxeE.jpg",
+        "title": "The Good Neighbor",
+        "type": "movie"
+      },
+      {
+        "id": 671318,
+        "posterPath": "/n5nH4IcSmlYgAil6NOVvn6d35BH.jpg",
+        "title": "¿Y cómo es él?",
+        "type": "movie"
+      },
+      {
+        "id": 27834,
+        "posterPath": "/qembyZYP4BSGoh9djmh8ga2nVfG.jpg",
+        "title": "CQ",
+        "type": "movie"
+      },
+      {
+        "id": 88057,
+        "posterPath": "/lRDn3rLSYPiLPurOOWYy3iCMFet.jpg",
+        "title": "A Beginner's Guide to Endings",
+        "type": "movie"
+      },
+      {
+        "id": 9685,
+        "posterPath": "/f53JBgzYESamcYT3LkUeeoSXPgi.jpg",
+        "title": "Igby Goes Down",
+        "type": "movie"
+      },
+      {
+        "id": 926008,
+        "posterPath": "/9YDW8dCrQyRpppK5985hKY1Mc8X.jpg",
+        "title": "The Beanie Bubble",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Nora Kirkpatrick"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": 0,
   "genres": [
     {
@@ -86,7 +184,10 @@
     }
   ],
   "id": 1257868,
-  "keywords": [],
+  "keywords": [
+    "surrealism",
+    "apologetic"
+  ],
   "languages": [
     {
       "code": "en",
@@ -120,7 +221,7 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Couples Weekend",
   "overview": "What happens when a tree falls in the woods and someone does hear it? Two couples are forced to deal with such a question — and their lives in general — when a New Year's Eve trip to the woods unearths simmering feelings and the secrets they carry threaten to break their seemingly perfect relationships.",
-  "popularity": 2.4303,
+  "popularity": 3.2881,
   "posterPath": "/ggYP1ABFG5CavUHif0oLbL7mCF7.jpg",
   "primaryTrailer": {
     "key": "lAKTiVZT-lw",
@@ -165,7 +266,7 @@
     }
   },
   "runtime": 96,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-05-08",
@@ -225,11 +326,6 @@
           "id": 10,
           "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
           "name": "Amazon Video"
-        },
-        {
-          "id": 130,
-          "logoPath": "/nNkZ1JKe6vNhzti14KiKEUWHE6H.png",
-          "name": "Sky Store"
         }
       ],
       "flatrate": [
@@ -248,19 +344,9 @@
       "link": "https://www.themoviedb.org/movie/1257868-couples-weekend/watch?locale=GB",
       "rent": [
         {
-          "id": 35,
-          "logoPath": "/872dfVu1biZISJ8rO143CZZutPR.png",
-          "name": "Rakuten TV"
-        },
-        {
           "id": 10,
           "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
           "name": "Amazon Video"
-        },
-        {
-          "id": 130,
-          "logoPath": "/nNkZ1JKe6vNhzti14KiKEUWHE6H.png",
-          "name": "Sky Store"
         }
       ]
     },

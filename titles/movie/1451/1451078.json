@@ -85,7 +85,100 @@
     "imdbId": "tt36451817",
     "wikidataId": "Q139554470"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/hxCJcyDnR964ja5mzExvb8UlHLG.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Manasa Sharma"
+    ],
+    "networks": [],
+    "posters": [
+      "/sXwVJJMIPB4duU1mWbagt5ikUtq.jpg",
+      "/x7zwiuC1HTw5XGZ5JrOwF9uFqRy.jpg",
+      "/ih22JYvOXU4K5bThC75uJddWNK6.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 10136,
+        "posterPath": "/9gPphtcGmna90U9CEsWlUVaSkAw.jpg",
+        "title": "The Golden Child",
+        "type": "movie"
+      },
+      {
+        "id": 68735,
+        "posterPath": "/eGi5aoxaZveqNLtE7BZJCuWwR3G.jpg",
+        "title": "Warcraft",
+        "type": "movie"
+      },
+      {
+        "id": 56986,
+        "posterPath": "/rsQbJT4vjyQe6Mpry1i8Tnf86wp.jpg",
+        "title": "Khaleja",
+        "type": "movie"
+      },
+      {
+        "id": 526,
+        "posterPath": "/9gbeNp1SibDT8GyURFebNjwMBrV.jpg",
+        "title": "Ladyhawke",
+        "type": "movie"
+      },
+      {
+        "id": 4011,
+        "posterPath": "/nnl6OWkyPpuMm595hmAxNW3rZFn.jpg",
+        "title": "Beetlejuice",
+        "type": "movie"
+      },
+      {
+        "id": 763215,
+        "posterPath": "/AgHbB9DCE9aE57zkHjSmseszh6e.jpg",
+        "title": "Damsel",
+        "type": "movie"
+      },
+      {
+        "id": 23356,
+        "posterPath": "/lNbVYDqrsMsPJSBYONcao8CkDZG.jpg",
+        "title": "Purgatory",
+        "type": "movie"
+      },
+      {
+        "id": 1003579,
+        "posterPath": "/sKWN5ZzDxnfVixUavs09HfBCCA3.jpg",
+        "title": "Batman: The Doom That Came to Gotham",
+        "type": "movie"
+      },
+      {
+        "id": 123553,
+        "posterPath": "/fspW2P3ggzBjdIw5HpJOw8HKtQK.jpg",
+        "title": "The Mortal Instruments: City of Bones",
+        "type": "movie"
+      },
+      {
+        "id": 16174,
+        "posterPath": "/qufo7G0OTQs1hMtO7B5axnCdm4E.jpg",
+        "title": "Snow Queen",
+        "type": "movie"
+      },
+      {
+        "id": 14728,
+        "posterPath": "/qzpTcjPdhmKmEYx9oJO8y4ZZLU6.jpg",
+        "title": "The Librarian: The Curse of the Judas Chalice",
+        "type": "movie"
+      },
+      {
+        "id": 24869,
+        "posterPath": "/9vYyX7c8gZtxuqd6SiRukRb4gRd.jpg",
+        "title": "Ink",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Manasa Sharma"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -98,7 +191,11 @@
     }
   ],
   "id": 1451078,
-  "keywords": [],
+  "keywords": [
+    "human sacrifice",
+    "demon",
+    "ancestral curse"
+  ],
   "languages": [
     {
       "code": "te",
@@ -133,7 +230,7 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "రాకాస",
   "overview": "Returning home after a decade, an NRI chasing romance inadvertently awakens an ancient darkness long feared by his village. As the threat intensifies, love turns deadly and life hangs in the balance.",
-  "popularity": 2.7183,
+  "popularity": 2.6866,
   "posterPath": "/sXwVJJMIPB4duU1mWbagt5ikUtq.jpg",
   "primaryTrailer": {
     "key": "TJ5dpuZ1cAk",
@@ -176,7 +273,7 @@
     }
   },
   "runtime": 130,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "A homecoming nightmare!",
   "theatricalDate": "2026-04-03",

@@ -60,6 +60,18 @@
       "id": 1510004,
       "name": "Jarred Blakiston",
       "profilePath": "/slwXUIBB8nqyJKM66yM4MhwJvhI.jpg"
+    },
+    {
+      "character": "Buster",
+      "id": 1182667,
+      "name": "Michael Saccente",
+      "profilePath": "/iSOWUE2HzsR4KHBqzkRcvDkgb5H.jpg"
+    },
+    {
+      "character": "Young Kate",
+      "id": 4034655,
+      "name": "Ruby Dawn Hall",
+      "profilePath": "/9rqVY6Dzpmn2nY374tBgIJziSRZ.jpg"
     }
   ],
   "companies": [
@@ -84,7 +96,100 @@
   "externalIds": {
     "imdbId": "tt12820824"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/q2DtL72VU0Ka1xAlL6NfkPgSkTB.jpg",
+      "/pVGpQHjIs8UjZ5wVvgfpLrjBQKF.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Vaughn Stein"
+    ],
+    "networks": [],
+    "posters": [
+      "/qy3n0b9LMioGHTXANT3AoNo5duX.jpg",
+      "/gTrjsz0vHHAyxMzK8yfwrcqUYkR.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 423087,
+        "posterPath": "/wgHFllRwPp5CUVbWNmQGX6lRBWt.jpg",
+        "title": "6 Below: Miracle on the Mountain",
+        "type": "movie"
+      },
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 893086,
+        "posterPath": "/mXJ2xI7B0Z9WxDjyv18anPsOxeE.jpg",
+        "title": "The Good Neighbor",
+        "type": "movie"
+      },
+      {
+        "id": 19052,
+        "posterPath": "/sHbII8OHz2uoyOpPAVYe0LIJcdN.jpg",
+        "title": "Light It Up",
+        "type": "movie"
+      },
+      {
+        "id": 489243,
+        "posterPath": "/cx7CuTtcJvjZAP6ZFWoxylCXKFP.jpg",
+        "title": "The Hummingbird Project",
+        "type": "movie"
+      },
+      {
+        "id": 1145725,
+        "posterPath": "/pYrmTaOnMgvS59OKSxkCSrhISoL.jpg",
+        "title": "Tyler Perry's Duplicity",
+        "type": "movie"
+      },
+      {
+        "id": 32075,
+        "posterPath": "/6Wx9oZ7WUoootNLv70EDq6nyDqW.jpg",
+        "title": "A Dry White Season",
+        "type": "movie"
+      },
+      {
+        "id": 20064,
+        "posterPath": "/8A9DICuchF1woO13mvUb9dmUIj8.jpg",
+        "title": "Little Boy Blue",
+        "type": "movie"
+      },
+      {
+        "id": 339849,
+        "posterPath": "/w5WJMJ6DWPFK0Gx0Ongh0FZBAlK.jpg",
+        "title": "Not Without Hope",
+        "type": "movie"
+      },
+      {
+        "id": 1027497,
+        "posterPath": "/ra2UvHNvZ1oaneSa96I48G4sQ9N.jpg",
+        "title": "Hello",
+        "type": "movie"
+      },
+      {
+        "id": 50380,
+        "posterPath": "/5nWDXa8zOK0Jf2dVjBtUgmsw8fs.jpg",
+        "title": "Lockdown",
+        "type": "movie"
+      },
+      {
+        "id": 846956,
+        "posterPath": "/gMtIlf5hq9RwiUtq8dFdrX8aRGK.jpg",
+        "title": "Rogue Agent",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Tom Furniss"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -106,7 +211,7 @@
   ],
   "originalTitle": "The Canyon",
   "overview": "A woman, struggling to find courage in her troubled life, fights for survival, after a skydiving accident leaves her hanging from a 1000-foot-high ledge in the Grand Canyon.",
-  "popularity": 0.8852,
+  "popularity": 0.8372,
   "posterPath": "/qy3n0b9LMioGHTXANT3AoNo5duX.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -134,7 +239,7 @@
   },
   "releaseDates": {},
   "runtime": 95,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": null,

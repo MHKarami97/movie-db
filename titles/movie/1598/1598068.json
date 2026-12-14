@@ -60,6 +60,30 @@
       "id": 6395310,
       "name": "Kris Goldberg",
       "profilePath": null
+    },
+    {
+      "character": "Teacher",
+      "id": 6395312,
+      "name": "Alice Johnston",
+      "profilePath": null
+    },
+    {
+      "character": "Therapist",
+      "id": 6395321,
+      "name": "Sidney Gerhart",
+      "profilePath": null
+    },
+    {
+      "character": "Mike",
+      "id": 6396360,
+      "name": "Alex Bendarvis",
+      "profilePath": null
+    },
+    {
+      "character": "Mike",
+      "id": 6396362,
+      "name": "Elias Hart",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -72,12 +96,105 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2027-01-01",
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/rmsbCITbAU0AKZ7YiK7mJpTe5Zw.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Michael Joseph Laird"
+    ],
+    "networks": [],
+    "posters": [
+      "/xNmERwfCDJcKHnjSzkwF7NSIjRO.jpg",
+      "/pdqJjj0yd8TFvc6PrufztkuLoAS.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 14882,
+        "posterPath": "/gHu64aEbNpkKM8Hh2NFDu45y3B6.jpg",
+        "title": "Hounddog",
+        "type": "movie"
+      },
+      {
+        "id": 43549,
+        "posterPath": "/zy6hJYii2PJfMRoUBlULhfuLsgL.jpg",
+        "title": "The Experiment",
+        "type": "movie"
+      },
+      {
+        "id": 33408,
+        "posterPath": "/4B0eHFjUYYZlkE1fthC29KVC4CS.jpg",
+        "title": "The Crush",
+        "type": "movie"
+      },
+      {
+        "id": 20857,
+        "posterPath": "/9RMcwwnK8a9WCt8dVlwmtNsFCg3.jpg",
+        "title": "Hardball",
+        "type": "movie"
+      },
+      {
+        "id": 253154,
+        "posterPath": "/cEEsrLIH8LsGkuaU2Ql2FksewfT.jpg",
+        "title": "Imperial Dreams",
+        "type": "movie"
+      },
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 839369,
+        "posterPath": "/zhV7B610l7hjlri4ywikJ18ONuq.jpg",
+        "title": "May December",
+        "type": "movie"
+      },
+      {
+        "id": 244517,
+        "posterPath": "/zIGhe2BXlDSzeCjSudtjS7PYFqS.jpg",
+        "title": "God's Pocket",
+        "type": "movie"
+      },
+      {
+        "id": 586458,
+        "posterPath": "/chTc0F8B9YOiwZDea5LJ8h2q2Qx.jpg",
+        "title": "The Short History of the Long Road",
+        "type": "movie"
+      },
+      {
+        "id": 66092,
+        "posterPath": "/AcumdxTlCtFBQXDjsIsiy1VyjpX.jpg",
+        "title": "I Never Promised You a Rose Garden",
+        "type": "movie"
+      },
+      {
+        "id": 364223,
+        "posterPath": "/vlw625tmRD1qFIy4JiOZzQKc98P.jpg",
+        "title": "Strange Weather",
+        "type": "movie"
+      },
+      {
+        "id": 72432,
+        "posterPath": "/sQD8NLW8ZsKHZMx9n7dLHSDgseH.jpg",
+        "title": "Puncture",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Michael Joseph Laird"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -86,7 +203,12 @@
     }
   ],
   "id": 1598068,
-  "keywords": [],
+  "keywords": [
+    "dark comedy",
+    "coming of age",
+    "thriller",
+    "drama"
+  ],
   "languages": [
     {
       "code": "en",
@@ -99,8 +221,9 @@
   ],
   "originalTitle": "MIKE.",
   "overview": "Based on real events, a young man is consumed by buried trauma and destructive impulses. As family matters pull him into a chaotic downward spiral, he is forced to confront his past before he loses himself forever.",
-  "popularity": 0.2392,
+  "popularity": 0.2772,
   "posterPath": "/xNmERwfCDJcKHnjSzkwF7NSIjRO.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -130,7 +253,7 @@
     }
   },
   "runtime": 60,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": null,

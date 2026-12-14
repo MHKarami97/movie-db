@@ -5,7 +5,7 @@
       "character": "Self",
       "id": 2537837,
       "name": "Doully",
-      "profilePath": "/tCoHeQQ5t3XbvKVbgqWk1yaDkuV.jpg"
+      "profilePath": null
     }
   ],
   "companies": [
@@ -38,7 +38,102 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/2ir9E3xzrj2I0iYL0pr15R9qJ5W.jpg",
+      "/rBizh1Wd6NaumzLsIwqFxchtGrm.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Nicolas Beguet"
+    ],
+    "networks": [],
+    "posters": [
+      "/7cv9IzfcDsy2JwZdC3s98Mcu1r0.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 74510,
+        "posterPath": "/jk7C5sIDHSGiJjBQz6bmPNP1WOF.jpg",
+        "title": "Kevin Hart: Laugh at My Pain",
+        "type": "movie"
+      },
+      {
+        "id": 86705,
+        "posterPath": "/ufE8KAkLQT9u91AgDSc5Oxa3DjW.jpg",
+        "title": "John Mulaney: New in Town",
+        "type": "movie"
+      },
+      {
+        "id": 1244705,
+        "posterPath": "/qiLCOoJoMrheVzbgrurjp57upf8.jpg",
+        "title": "Adam Sandler: Love You",
+        "type": "movie"
+      },
+      {
+        "id": 1262852,
+        "posterPath": "/5ntu2EZsk1HDaV7OjhZJT7OumSt.jpg",
+        "title": "Jimmy Carr: Natural Born Killer",
+        "type": "movie"
+      },
+      {
+        "id": 1195988,
+        "posterPath": "/hnSCLaB4phSI2B4I3ErUlQ1IGLN.jpg",
+        "title": "Matt Rife: Natural Selection",
+        "type": "movie"
+      },
+      {
+        "id": 444705,
+        "posterPath": "/lFGP9COk4X3sBqrkUpbQ78GdnZm.jpg",
+        "title": "Dave Chappelle: The Age of Spin",
+        "type": "movie"
+      },
+      {
+        "id": 355178,
+        "posterPath": "/bZji0NPuue5QkO9K5ypvb4CoRnj.jpg",
+        "title": "Amy Schumer: Live at the Apollo",
+        "type": "movie"
+      },
+      {
+        "id": 57469,
+        "posterPath": "/tSe60nA5St4AVfQqFgllTlw3nOu.jpg",
+        "title": "Patrice O'Neal: Elephant in the Room",
+        "type": "movie"
+      },
+      {
+        "id": 185744,
+        "posterPath": "/uG7J72qZo8fUht8wE6xzjhzVjVi.jpg",
+        "title": "Amy Schumer: Mostly Sex Stuff",
+        "type": "movie"
+      },
+      {
+        "id": 320996,
+        "posterPath": "/gXuT1R89O9Z07dI9dnEHm2lhODr.jpg",
+        "title": "Iliza Shlesinger: Freezing Hot",
+        "type": "movie"
+      },
+      {
+        "id": 101449,
+        "posterPath": "/weUy08h9xGNKutN608aqFWJDM9O.jpg",
+        "title": "Jim Gaffigan: Mr. Universe",
+        "type": "movie"
+      },
+      {
+        "id": 517596,
+        "posterPath": "/ykIpbOWvqx3Jz6oMFss5ldIVkfU.jpg",
+        "title": "Adam Sandler: 100% Fresh",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Zaïd Sahebdin",
+      "Blanche Gardin",
+      "Doully",
+      "Paco Pérez"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -47,7 +142,13 @@
     }
   ],
   "id": 1597512,
-  "keywords": [],
+  "keywords": [
+    "stand-up comedy",
+    "punk",
+    "comedy",
+    "female comedian",
+    "comedy special"
+  ],
   "languages": [
     {
       "code": "fr",
@@ -56,8 +157,9 @@
   ],
   "originalTitle": "Doully : Hier j'arrête !",
   "overview": "",
-  "popularity": 0.6754,
+  "popularity": 0.5761,
   "posterPath": "/nk7cpgoWqA02RA0Ot4oetfm9VNE.jpg",
+  "primaryTrailer": null,
   "rating": 6.7,
   "regionGaps": {
     "AE": {
@@ -83,7 +185,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

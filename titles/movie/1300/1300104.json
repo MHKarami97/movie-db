@@ -60,6 +60,42 @@
       "id": 1027643,
       "name": "Michelle Creber",
       "profilePath": "/voIxo4Nf1Lw1c0aicASjOBjPnDv.jpg"
+    },
+    {
+      "character": "Dean Carrigan",
+      "id": 1674262,
+      "name": "Milo Shandel",
+      "profilePath": "/63dmhzZrsF6TeOFIqcbQrJ2P3Hn.jpg"
+    },
+    {
+      "character": "Casey",
+      "id": 1897633,
+      "name": "Bennett Taylor",
+      "profilePath": "/eYOy0t1Obo7X9J6KsAUmgOfp56o.jpg"
+    },
+    {
+      "character": "Tammy",
+      "id": 3684748,
+      "name": "Marlowe Zimmerman",
+      "profilePath": null
+    },
+    {
+      "character": "Female Student",
+      "id": 1075842,
+      "name": "Lisa Chandler",
+      "profilePath": "/eak6gzmQkFwTGhbYyEykpKaZP4l.jpg"
+    },
+    {
+      "character": "Coed",
+      "id": 2543711,
+      "name": "Sienna Laplante",
+      "profilePath": null
+    },
+    {
+      "character": "Witness",
+      "id": 4870536,
+      "name": "Zelee Ilima",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -79,7 +115,99 @@
   "externalIds": {
     "imdbId": "tt12032074"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/vJJT4WxNaL8jSLPSNeEcqJ5EBUO.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Robin Hays"
+    ],
+    "homepage": "https://www.mylifetime.com/movies/danger-in-the-dorm",
+    "networks": [],
+    "posters": [
+      "/b0aEawu1LVgGIx9yMovKvFZkq7J.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 661329,
+        "posterPath": "/p6XxEalyrxAaXEWrBP7ZUxq9sbS.jpg",
+        "title": "Riddled with Deceit: A Martha's Vineyard Mystery",
+        "type": "movie"
+      },
+      {
+        "id": 416417,
+        "posterPath": "/dVsTv0I24Z3QHTCW6aXv9QzIyT0.jpg",
+        "title": "Miss Marple: They Do It with Mirrors",
+        "type": "movie"
+      },
+      {
+        "id": 348631,
+        "posterPath": "/6tNpD8NCMojed9X9bYyi4IrXpaI.jpg",
+        "title": "Gourmet Detective: A Healthy Place to Die",
+        "type": "movie"
+      },
+      {
+        "id": 325078,
+        "posterPath": "/rqpbgbIlErLBO39Y2kpYCi39Xxa.jpg",
+        "title": "A Bone to Pick: An Aurora Teagarden Mystery",
+        "type": "movie"
+      },
+      {
+        "id": 293879,
+        "posterPath": "/wkJZURN8E8w7wBj4IzeGUUtsaC7.jpg",
+        "title": "Miss Marple: The Murder at the Vicarage",
+        "type": "movie"
+      },
+      {
+        "id": 741755,
+        "posterPath": "/mc5SHXpgl8D5R6AqMF4SvS46bSA.jpg",
+        "title": "Aurora Teagarden Mysteries: Reunited and It Feels So Deadly",
+        "type": "movie"
+      },
+      {
+        "id": 910765,
+        "posterPath": "/76U8bHFPFXgfsdqLNOuNOzTk5tA.jpg",
+        "title": "Aurora Teagarden Mysteries: Haunted By Murder",
+        "type": "movie"
+      },
+      {
+        "id": 515696,
+        "posterPath": "/rGDaMV6ow7Tz4FfDV8dWAJVhUzu.jpg",
+        "title": "Reap What You Sew: An Aurora Teagarden Mystery",
+        "type": "movie"
+      },
+      {
+        "id": 6105,
+        "posterPath": "/n9qvcggDgYq8paZzHfpfih03VKZ.jpg",
+        "title": "Dead Man's Folly",
+        "type": "movie"
+      },
+      {
+        "id": 108211,
+        "posterPath": "/2VVkS2gy8sWtqr5R8Y7hDVIDcav.jpg",
+        "title": "The Elizabeth Smart Story",
+        "type": "movie"
+      },
+      {
+        "id": 465294,
+        "posterPath": "/pYkvJ83mMSjD6UeNriRrhVPnHkA.jpg",
+        "title": "Garage Sale Mystery: A Case Of Murder",
+        "type": "movie"
+      },
+      {
+        "id": 417161,
+        "posterPath": "/jmxqf5dDkTEq0YtRsY5Ti55352h.jpg",
+        "title": "Miss Marple: The Mirror Crack'd from Side to Side",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Ramona Barckert"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -100,7 +228,9 @@
     }
   ],
   "id": 1300104,
-  "keywords": [],
+  "keywords": [
+    "college"
+  ],
   "languages": [
     {
       "code": "en",
@@ -109,7 +239,7 @@
   ],
   "originalTitle": "Danger in the Dorm",
   "overview": "After the murder of her childhood best friend and fellow classmate, Kathleen must catch a killer who's preying on young girls around campus.",
-  "popularity": 1.0274,
+  "popularity": 1.1795,
   "posterPath": "/b0aEawu1LVgGIx9yMovKvFZkq7J.jpg",
   "primaryTrailer": {
     "key": "Mlovm9w_9Mk",
@@ -149,7 +279,7 @@
     }
   },
   "runtime": 86,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

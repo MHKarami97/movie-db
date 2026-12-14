@@ -35,7 +35,7 @@
       "character": "أحمد",
       "id": 3548013,
       "name": "Ahmed Al Rafeay",
-      "profilePath": null
+      "profilePath": "/5LqAy3vlC8GzaHVAsX77RS6FaKU.jpg"
     },
     {
       "character": "سيحا",
@@ -60,6 +60,36 @@
       "id": 4609109,
       "name": "Tasneem Matar",
       "profilePath": "/zoj0wTYQOelWxNnPZcRa2MLOIXD.jpg"
+    },
+    {
+      "character": "مدرس الموسيقي",
+      "id": 1165452,
+      "name": "Yasser Ali Maher",
+      "profilePath": "/pw1xQfBznCp6Y2evajOJ6cfj8c7.jpg"
+    },
+    {
+      "character": "بقلة",
+      "id": 2500824,
+      "name": "Hisham Sharaf",
+      "profilePath": "/mdR6V0vSqh2BDsndpdz3tvGZ8HP.jpg"
+    },
+    {
+      "character": "الأسطي حسين",
+      "id": 3027070,
+      "name": "Hassan Abdulfattah",
+      "profilePath": "/j2wxjDsZlM4Jgt4VAkcPab5qjPe.jpg"
+    },
+    {
+      "character": "الرائد فخر الدين",
+      "id": 1965177,
+      "name": "Ahmed Abdallah Mahmoud",
+      "profilePath": "/n2xBVEhFimmgP92MrKNn7N9lNhu.jpg"
+    },
+    {
+      "character": "أبو العروسة",
+      "id": 1167782,
+      "name": "Ismail Farghaly",
+      "profilePath": "/hfmGFbC0j7opRY4PFDrVlEKbAzk.jpg"
     }
   ],
   "companies": [
@@ -85,7 +115,100 @@
     "imdbId": "tt40887190",
     "wikidataId": "Q138673371"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/aFh0O1steZzPY2pZ5PhjrbGCIoE.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Wael Ihsan"
+    ],
+    "networks": [],
+    "posters": [
+      "/59ti6HUmwFBmL1qLrcXNucc16Hp.jpg",
+      "/rsmAAGRahvfQSB9TpBOKg6VhPrs.jpg",
+      "/gUUtmzh2yZAwhx3zvQC8nelXA9f.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 829774,
+        "posterPath": "/zXr6AziPii0NFpbTANNpLrOPxRP.jpg",
+        "title": "Somewhere in Queens",
+        "type": "movie"
+      },
+      {
+        "id": 419459,
+        "posterPath": "/p7RVsyi67S95RyNJjX99E1MaOsA.jpg",
+        "title": "Landline",
+        "type": "movie"
+      },
+      {
+        "id": 88057,
+        "posterPath": "/lRDn3rLSYPiLPurOOWYy3iCMFet.jpg",
+        "title": "A Beginner's Guide to Endings",
+        "type": "movie"
+      },
+      {
+        "id": 436459,
+        "posterPath": "/uJMknKxZagbhAYiiMjEaFnsZzRR.jpg",
+        "title": "Almost Friends",
+        "type": "movie"
+      },
+      {
+        "id": 671318,
+        "posterPath": "/n5nH4IcSmlYgAil6NOVvn6d35BH.jpg",
+        "title": "¿Y cómo es él?",
+        "type": "movie"
+      },
+      {
+        "id": 31459,
+        "posterPath": "/xmnZQwgNoTuzPr65QwLAEpFu9UP.jpg",
+        "title": "It Runs in the Family",
+        "type": "movie"
+      },
+      {
+        "id": 137347,
+        "posterPath": "/pBqnSEkLMZoEFgOCQLxM7wKmmS0.jpg",
+        "title": "Closer to the Moon",
+        "type": "movie"
+      },
+      {
+        "id": 172631,
+        "posterPath": "/RiUNV96HPP14OfB7ILEOe2Vj26.jpg",
+        "title": "Family Weekend",
+        "type": "movie"
+      },
+      {
+        "id": 1220515,
+        "posterPath": "/uDMrdPAQHjvbSxFiYrWWVE3dYrD.jpg",
+        "title": "Treasure",
+        "type": "movie"
+      },
+      {
+        "id": 556867,
+        "posterPath": "/pMyCYtgfBmMisX3RFc5eH6zIV5Y.jpg",
+        "title": "Breaking News in Yuba County",
+        "type": "movie"
+      },
+      {
+        "id": 717693,
+        "posterPath": "/5eXtK7BQMAYVktjVf78s0scMTdX.jpg",
+        "title": "Playing God",
+        "type": "movie"
+      },
+      {
+        "id": 660609,
+        "posterPath": "/neUgCuBhafxYQyXTKxwjQejqqa7.jpg",
+        "title": "Uncorked",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "3 Bros Workshop"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -105,10 +228,43 @@
       "name": "Arabic"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Muhammad Saad",
+      "Ghada Adel",
+      "Heidy Karam"
+    ],
+    "country": "Egypt",
+    "director": "Wael Ihsan",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt40887190",
+    "imdbRating": 5.5,
+    "imdbVotes": 66,
+    "language": "Arabic",
+    "plot": "A poor family struggles to survive through petty theft, but the father decides to abandon crime after an incident that nearly lands him in prison.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BN2JmZGNkZGItNTQ4OS00NDUzLThmZjMtZmQ3ZWFiOTdlMjBhXkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+    "released": "19 Mar 2026",
+    "runtimeMinutes": 110,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "فاميلي بيزنس",
   "overview": "A poor family struggles to survive through petty theft, but the father decides to abandon crime after an incident that nearly lands him in prison. He devises a different plan: each family member gets a job working for a wealthy family, concealing their familial ties. They constantly confront the stark contrast between their own world and that of their employers.",
-  "popularity": 1.1629,
+  "popularity": 1.0995,
   "posterPath": "/cTkgBDGGDPlUzLJ1zEWmOopoLdV.jpg",
+  "primaryTrailer": {
+    "key": "X8lgM7iVvZs",
+    "language": "en",
+    "name": "الكبير وصل..🔥استنوا فيلم #فاميلي_بيزنس قريبا بجميع دور العرض#رشيدي_فيلم",
+    "official": false,
+    "publishedAt": "2026-03-06",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 4.8,
   "regionGaps": {
     "AE": {
@@ -138,7 +294,7 @@
     }
   },
   "runtime": 118,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -148,8 +304,11 @@
   "videos": [
     {
       "key": "X8lgM7iVvZs",
+      "language": "en",
       "name": "الكبير وصل..🔥استنوا فيلم #فاميلي_بيزنس قريبا بجميع دور العرض#رشيدي_فيلم",
       "official": false,
+      "publishedAt": "2026-03-06",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
@@ -166,7 +325,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/movie/1567555/watch?locale=AE",
+      "link": "https://www.themoviedb.org/movie/1567555-fmyly-byzns/watch?locale=AE",
       "rent": []
     }
   }

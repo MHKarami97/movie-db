@@ -60,6 +60,18 @@
       "id": 5766046,
       "name": "Tamara Semelet",
       "profilePath": null
+    },
+    {
+      "character": "Paul's Father",
+      "id": 1338998,
+      "name": "Roland Vouilloz",
+      "profilePath": "/xRf5kWZAtQsOBLPjmRNHAh9XCGj.jpg"
+    },
+    {
+      "character": "The Doctor",
+      "id": 1536874,
+      "name": "Étienne Fague",
+      "profilePath": "/xubEQ6z64G1BvWMDcGRFQurHHqn.jpg"
     }
   ],
   "companies": [
@@ -113,7 +125,106 @@
     "imdbId": "tt34973241",
     "wikidataId": "Q136434748"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/jwS6mEufcFZpQSBy75VnDdyPSeJ.jpg",
+      "/hsa6h0E8gRkX1RH5n2JfkdNHOcn.jpg",
+      "/uCQDRPyjn1rrlwiX9lqbI6qhGur.jpg",
+      "/5Aa8yATO95xDDkGEorUAmBukZ2P.jpg",
+      "/5lHz2KYXH0bzTADi94w8SS6e9r3.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Marie-Elsa Sgualdo"
+    ],
+    "networks": [],
+    "posters": [
+      "/hPc6n20PAmF5zbdujKV2kGvnCrI.jpg",
+      "/ouU6LcJ0b4wQ0vSi52TRJ2BcS4e.jpg",
+      "/jkyX2SRk0WubnBotDwuKmdwhX0H.jpg",
+      "/AtO3Vgxa90sF29XZ16frC0EPohn.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 684281,
+        "posterPath": "/j2QwbzBQNEw0Wx8ijiCqDZv3TVP.jpg",
+        "title": "Adventures of a Mathematician",
+        "type": "movie"
+      },
+      {
+        "id": 58882,
+        "posterPath": "/lhhlq19I9BjcfmGLZc7SzHQULo0.jpg",
+        "title": "Snow Flower and the Secret Fan",
+        "type": "movie"
+      },
+      {
+        "id": 1083612,
+        "posterPath": "/njyE1IbwfBSISTJKnWKyE7rVJcd.jpg",
+        "title": "The Boy in the Woods",
+        "type": "movie"
+      },
+      {
+        "id": 384581,
+        "posterPath": "/3nsdiyG3B39KKWOI0aVmNaaLXwK.jpg",
+        "title": "Fanny's Journey",
+        "type": "movie"
+      },
+      {
+        "id": 382509,
+        "posterPath": "/6ErrcTPS1xf05ynSN9VmBOf9686.jpg",
+        "title": "Cezanne and I",
+        "type": "movie"
+      },
+      {
+        "id": 42222,
+        "posterPath": "/qHtPzs9eVCilp88c1arq73gH6xk.jpg",
+        "title": "Julia",
+        "type": "movie"
+      },
+      {
+        "id": 753336,
+        "posterPath": "/dY0m1fypdNPp61kcmLdsk7KIR7C.jpg",
+        "title": "Origin",
+        "type": "movie"
+      },
+      {
+        "id": 760336,
+        "posterPath": "/1SOiUTDnwW9gU4GzSIsOCQUlHJF.jpg",
+        "title": "Munich - The Edge of War",
+        "type": "movie"
+      },
+      {
+        "id": 1243381,
+        "posterPath": "/wpApuf1xky92ug8n5mP5aP7DiDy.jpg",
+        "title": "Mary",
+        "type": "movie"
+      },
+      {
+        "id": 436334,
+        "posterPath": "/snZ8Blip3oKY5V19tWded4eoYA0.jpg",
+        "title": "Django",
+        "type": "movie"
+      },
+      {
+        "id": 364051,
+        "posterPath": "/8ZSPkyzq80jBVezRlC80kvV6QZr.jpg",
+        "title": "The Innocents",
+        "type": "movie"
+      },
+      {
+        "id": 53457,
+        "posterPath": "/peGUaf6HrX7jSi1HifX64QJb7pm.jpg",
+        "title": "Sarah's Key",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Nadine Lamari",
+      "Marie-Elsa Sgualdo"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -135,7 +246,7 @@
   ],
   "originalTitle": "À bras-le-corps",
   "overview": "15-year-old Emma, pregnant after a rape, defies her repressive rural Protestant community to carve a path of self-determination, transforming trauma into a catalyst for emancipation while confronting the moral hypocrisy of the village and the spectre of World War II around her.",
-  "popularity": 0.893,
+  "popularity": 0.7754,
   "posterPath": "/hPc6n20PAmF5zbdujKV2kGvnCrI.jpg",
   "primaryTrailer": {
     "key": "sHp54M3xnzo",
@@ -171,7 +282,7 @@
   },
   "releaseDates": {},
   "runtime": 96,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

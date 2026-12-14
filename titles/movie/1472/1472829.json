@@ -60,6 +60,12 @@
       "id": 1169737,
       "name": "Noam Morgensztern",
       "profilePath": "/coDyPa5OugCeHkAhsWxV69cPhaZ.jpg"
+    },
+    {
+      "character": "Le chef des gardes",
+      "id": 5549963,
+      "name": "Arnaud de Grandry",
+      "profilePath": "/zDfU8jonFNlttIMZNTFM5leVa8H.jpg"
     }
   ],
   "companies": [
@@ -85,7 +91,103 @@
     "imdbId": "tt37376862",
     "wikidataId": "Q139715394"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/yiv3EcZxbtzjbPLjSVF7P6amdPu.jpg",
+      "/s4nF8Cm1JHrlDHVtmvHyFkjq10y.jpg",
+      "/du0VWbMwkS5b198lSTBSnpNSoVz.jpg",
+      "/7yRxGcy5IszpbFRSF2JSElVMSQO.jpg",
+      "/2rL71wkCRpUNxNjLcHapE4Qo0xv.jpg",
+      "/zAODBrTx4AeQhImc1qsEvZanELf.jpg",
+      "/6cM8petLbuVnUzViq9wJDyLmLha.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Michel Leclerc"
+    ],
+    "homepage": "https://federationstudios.com/is/moliere-cyrano-and-the-young-king/",
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 55370,
+        "posterPath": "/tPEDn3u2q8q82kREjiGKmfA7rPm.jpg",
+        "title": "The Thief of Paris",
+        "type": "movie"
+      },
+      {
+        "id": 957325,
+        "posterPath": "/w2mhMAkKKIfwhmnpwUicJPAHpN1.jpg",
+        "title": "The Tiger and The President",
+        "type": "movie"
+      },
+      {
+        "id": 1318335,
+        "posterPath": "/cSWYnBFJroVGtf6QeDLAeqhojiS.jpg",
+        "title": "The Rays and Shadows",
+        "type": "movie"
+      },
+      {
+        "id": 684281,
+        "posterPath": "/j2QwbzBQNEw0Wx8ijiCqDZv3TVP.jpg",
+        "title": "Adventures of a Mathematician",
+        "type": "movie"
+      },
+      {
+        "id": 42222,
+        "posterPath": "/qHtPzs9eVCilp88c1arq73gH6xk.jpg",
+        "title": "Julia",
+        "type": "movie"
+      },
+      {
+        "id": 61296,
+        "posterPath": "/zFY7YNUeGr65fWVdPwxQjoyPmkA.jpg",
+        "title": "Stavisky...",
+        "type": "movie"
+      },
+      {
+        "id": 962541,
+        "posterPath": "/fJCDc0KiuYQWIAK4IwOcV2SJbRl.jpg",
+        "title": "Our Brothers",
+        "type": "movie"
+      },
+      {
+        "id": 19753,
+        "posterPath": "/z4gspFa639yUWLSyefP5yCxKgRi.jpg",
+        "title": "Start the Revolution Without Me",
+        "type": "movie"
+      },
+      {
+        "id": 37189,
+        "posterPath": "/rN3XHSal61JWXjuzhoPBZMxhy7e.jpg",
+        "title": "Four Adventures of Reinette and Mirabelle",
+        "type": "movie"
+      },
+      {
+        "id": 645689,
+        "posterPath": "/zXlj7NgSWg0NbK2zfUh0nbGZVuz.jpg",
+        "title": "The Duke",
+        "type": "movie"
+      },
+      {
+        "id": 651881,
+        "posterPath": "/iEzAKYpwdfFprRV39B7GxJoz9LV.jpg",
+        "title": "Bye Bye Morons",
+        "type": "movie"
+      },
+      {
+        "id": 11318,
+        "posterPath": "/1dTSY023ZyBbgVSKDRuA6JLGSnZ.jpg",
+        "title": "The Madness of King George",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Michel Leclerc"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -111,7 +213,7 @@
   ],
   "originalTitle": "Les caprices de l’enfant roi",
   "overview": "During the Paris rebellion, young Louis XIV must be hidden from danger and is secretly replaced at court by a look-alike. Entrusted to the musketeer-poet Cyrano de Bergerac, Louis is sheltered within Madeleine Béjart’s traveling theater troupe, where the actor and aspiring playwright Molière has just joined – unaware their newest member is the future king of France. As Cyrano struggles to handle the arrogant and clumsy young king, he begins writing a bold play for the troupe. Molière, bursting with ideas, transforms the work with wit and heart, awakening his genius for comedy and deepening his secret feelings for Madeleine, while young Louis discovers the joy of theater and the power of friendship. But back in Paris, intrigue is brewing – can the young king return in time before the masquerade is revealed and embrace his true royal destiny?",
-  "popularity": 0.8123,
+  "popularity": 0.6968,
   "posterPath": "/kP1Zl9IpGp28P2x0ogzKcQKkALv.jpg",
   "primaryTrailer": null,
   "rating": 6,
@@ -139,7 +241,7 @@
   },
   "releaseDates": {},
   "runtime": 118,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Wit, love and an undercover prince spark the beginning of French comedy.",
   "theatricalDate": null,

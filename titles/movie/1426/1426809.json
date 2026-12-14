@@ -60,6 +60,60 @@
       "id": 1401236,
       "name": "Reiki von Carlowitz",
       "profilePath": "/lMTjlTZLRmnZ3SCGwWIkIsURPPg.jpg"
+    },
+    {
+      "character": "",
+      "id": 150806,
+      "name": "Milena Tscharntke",
+      "profilePath": "/9rI8w2mIuGAmKHp3MslBK8VBSwq.jpg"
+    },
+    {
+      "character": "Barkeeper",
+      "id": 3859394,
+      "name": "Bene Schulz",
+      "profilePath": "/43wvDDjoE2f46sxklkkf0FtGmle.jpg"
+    },
+    {
+      "character": "Mr. Gelbhaar",
+      "id": 1919367,
+      "name": "David Ruland",
+      "profilePath": "/7Lsarn2jgKIiEUrLVBHf9eaeWfi.jpg"
+    },
+    {
+      "character": "Noel Schmidt",
+      "id": 5961205,
+      "name": "Mathis Li",
+      "profilePath": "/aUhn0g3cV2imyFfnY2wQ8kJOuaL.jpg"
+    },
+    {
+      "character": "Karim",
+      "id": 5498370,
+      "name": "Samir Salim",
+      "profilePath": "/qDimnuZhnREkRymffVOfmCqV3dw.jpg"
+    },
+    {
+      "character": "Frank",
+      "id": 2034379,
+      "name": "Michael del Coco",
+      "profilePath": "/6XRhPEU9ItKak4In2LL2FUNKxks.jpg"
+    },
+    {
+      "character": "Caja",
+      "id": 1528590,
+      "name": "Sophie Hutter",
+      "profilePath": "/uCVGAAkzvugNIefweOtbfy1sdPa.jpg"
+    },
+    {
+      "character": "Naemi",
+      "id": 3599136,
+      "name": "Sogol Faghani",
+      "profilePath": "/6k89GNKGeuF8TZzOeocg0BhGhC8.jpg"
+    },
+    {
+      "character": "Student",
+      "id": 3374031,
+      "name": "Rosie Mason",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -79,7 +133,94 @@
   "externalIds": {
     "imdbId": "tt43716390"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Sonja Heiss"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 315588,
+        "posterPath": "/jji0voa3xDORDgWXezKC5jdx3Q3.jpg",
+        "title": "Dreamgirls",
+        "type": "movie"
+      },
+      {
+        "id": 1341138,
+        "posterPath": "/uhx4YjT9YbSxrKVE7GWJdjI412J.jpg",
+        "title": "Spa Weekend",
+        "type": "movie"
+      },
+      {
+        "id": 26477,
+        "posterPath": "/geA6raOQ8rnEkX31r6a8mteJCW8.jpg",
+        "title": "Back to the Beach",
+        "type": "movie"
+      },
+      {
+        "id": 28333,
+        "posterPath": "/c15TotHYrXPZSzjZCBfbup3fz4V.jpg",
+        "title": "The Ladies Man",
+        "type": "movie"
+      },
+      {
+        "id": 1589248,
+        "posterPath": "/aWLshM7DZECutuQVpMfhDiPZUQC.jpg",
+        "title": "My Best Friend, His Girlfriend and Me",
+        "type": "movie"
+      },
+      {
+        "id": 119738,
+        "posterPath": "/lR1ssqRzslQx9WtTOKnfgqbNB1y.jpg",
+        "title": "Thunderstruck",
+        "type": "movie"
+      },
+      {
+        "id": 1515392,
+        "posterPath": "/hlXud327TatyWD7gVWAQOMoiNoQ.jpg",
+        "title": "Bad Day",
+        "type": "movie"
+      },
+      {
+        "id": 1789549,
+        "posterPath": "/jqGFILLsEDwsLteNDQextojsYFV.jpg",
+        "title": "The Birthday​ Gift​",
+        "type": "movie"
+      },
+      {
+        "id": 7288,
+        "posterPath": "/mCQ4oO9djqcthBRD3ftTnR8qSP7.jpg",
+        "title": "Duplex",
+        "type": "movie"
+      },
+      {
+        "id": 14244,
+        "posterPath": "/cIuIOVRl558GziBkX3GbpsVGaik.jpg",
+        "title": "Chris Rock: Kill the Messenger",
+        "type": "movie"
+      },
+      {
+        "id": 671652,
+        "posterPath": "/k3dWZYGa0Tq1mdOUrUXTF7i2n3z.jpg",
+        "title": "Taylor Tomlinson: Quarter-Life Crisis",
+        "type": "movie"
+      },
+      {
+        "id": 13064,
+        "posterPath": "/4TPCzvOoQmmParPjgHCiqqiVYIJ.jpg",
+        "title": "Airborne",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Sonja Heiss"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -88,16 +229,42 @@
     }
   ],
   "id": 1426809,
-  "keywords": [],
+  "keywords": [
+    "woman director"
+  ],
   "languages": [
     {
       "code": "de",
       "name": "German"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Levy Rico Arcos",
+      "Sogol Faghani",
+      "Claudia Geisler-Bading"
+    ],
+    "country": "Germany",
+    "director": "Sonja Heiss",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt43716390",
+    "language": "German",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDBkMTIyNTUtM2UzOS00NGM5LTg2N2YtMWRhOTQzZDAyZjg3XkEyXkFqcGc@._V1_QL75_UX280_CR0,24,280,280_.jpg",
+    "released": "21 Jan 2027",
+    "runtimeMinutes": 113,
+    "writers": [
+      "Sonja Heiss",
+      "Oliver Ziegenbalg"
+    ],
+    "year": "2027"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Komplizinnen - Vernunft ist keine Lösung",
   "overview": "Amidst sweating attacks, sex escapades, existential fears and the unsuccessful fight against the signs of the times, four women search for happiness and find themselves.",
-  "popularity": 0.849,
+  "popularity": 1.2237,
   "posterPath": "/hCqVybBLggCjMChezcWcJEgMcuo.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -125,7 +292,7 @@
   },
   "releaseDates": {},
   "runtime": 113,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": null,

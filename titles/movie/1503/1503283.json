@@ -1,8 +1,8 @@
 {
-  "backdropPath": "/aT0Wxs6QeILhYHUBRdLi38iPWZX.jpg",
+  "backdropPath": "/1eGwXKgRElxN1b80wK6qk6ddteg.jpg",
   "cast": [
     {
-      "character": "",
+      "character": "S. Ambethkar",
       "id": 1721513,
       "name": "Manikandan",
       "profilePath": "/x54nrbLPVxUaStUt5I2om0WuE6j.jpg"
@@ -14,10 +14,10 @@
       "profilePath": "/7OLDmzgLHo6XLuzmai32JduTOgt.jpg"
     },
     {
-      "character": "",
+      "character": "Malar",
       "id": 2827518,
       "name": "Divya Sripada",
-      "profilePath": "/itwMN7wesRhWfg4eqIRD2UOoYC6.jpg"
+      "profilePath": "/zvW7nDscEZtkZ4HBoEY6zRip9G5.jpg"
     },
     {
       "character": "",
@@ -60,6 +60,30 @@
       "id": 1353425,
       "name": "Lallu Prasath",
       "profilePath": "/f6TVtddrbG1Qk1brFASrpPehpQh.jpg"
+    },
+    {
+      "character": "",
+      "id": 1877510,
+      "name": "Gemini Mani",
+      "profilePath": null
+    },
+    {
+      "character": "Ethirasu",
+      "id": 2998613,
+      "name": "Ragu Esaki",
+      "profilePath": "/vqM2GES6X8xzjv3zAHIyGnaP0oe.jpg"
+    },
+    {
+      "character": "Shanmuga Pandi",
+      "id": 3608748,
+      "name": "Sunil Karthik",
+      "profilePath": "/qm4FjymRlSuDAMGpt09jsvSXAAV.jpg"
+    },
+    {
+      "character": "Sathappan",
+      "id": 3599392,
+      "name": "Kavitha Ravi",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -85,9 +109,103 @@
     "imdbId": "tt43748976",
     "wikidataId": "Q141894450"
   },
-  "fetchedAt": 1796387313629,
+  "extra": {
+    "backdrops": [
+      "/1eGwXKgRElxN1b80wK6qk6ddteg.jpg",
+      "/aT0Wxs6QeILhYHUBRdLi38iPWZX.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Santhosh Kumar"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 786345,
+        "posterPath": "/oTxPji8PY3PL0SK9e4mkt2laJKg.jpg",
+        "title": "Viduthalai: Part I",
+        "type": "movie"
+      },
+      {
+        "id": 10877,
+        "posterPath": "/tGIJhBejmredgUZRNdteZyiahag.jpg",
+        "title": "Exit Wounds",
+        "type": "movie"
+      },
+      {
+        "id": 4959,
+        "posterPath": "/fneofXacvudxNUKyM61UtoilHRI.jpg",
+        "title": "The International",
+        "type": "movie"
+      },
+      {
+        "id": 34379,
+        "posterPath": "/h3F9Pm9Tav6aQolv3DqQ0DVvIYs.jpg",
+        "title": "No Man's Land",
+        "type": "movie"
+      },
+      {
+        "id": 92272,
+        "posterPath": "/2FKlfGq6cxScLrcFUIWGAavFdxA.jpg",
+        "title": "The Organization",
+        "type": "movie"
+      },
+      {
+        "id": 970347,
+        "posterPath": "/6PCnxKZZIVRanWb710pNpYVkCSw.jpg",
+        "title": "The Killer",
+        "type": "movie"
+      },
+      {
+        "id": 595743,
+        "posterPath": "/6Y9fl8tD1xtyUrOHV2MkCYTpzgi.jpg",
+        "title": "SAS: Red Notice",
+        "type": "movie"
+      },
+      {
+        "id": 22314,
+        "posterPath": "/mYteXffai9mmShyGCa4nPhfGCLQ.jpg",
+        "title": "In Too Deep",
+        "type": "movie"
+      },
+      {
+        "id": 1093966,
+        "posterPath": "/1q0dAC3OJZVKQcV2dG5sGvdUGqN.jpg",
+        "title": "Vettaiyan",
+        "type": "movie"
+      },
+      {
+        "id": 848123,
+        "posterPath": "/ipn8khVVC4eToWiGf89WF9J5PJn.jpg",
+        "title": "Black Site",
+        "type": "movie"
+      },
+      {
+        "id": 48129,
+        "posterPath": "/w4sxXgXpALEDFexRZE9cb3j8bb2.jpg",
+        "title": "Run",
+        "type": "movie"
+      },
+      {
+        "id": 26185,
+        "posterPath": "/l2s6ti9dFmqqxd9HvWmegAsC92p.jpg",
+        "title": "McQ",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Santhosh Kumar"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
     {
       "id": 28,
       "name": "Action"
@@ -95,14 +213,14 @@
     {
       "id": 80,
       "name": "Crime"
-    },
-    {
-      "id": 18,
-      "name": "Drama"
     }
   ],
   "id": 1503283,
-  "keywords": [],
+  "keywords": [
+    "police",
+    "protest",
+    "police officer"
+  ],
   "languages": [
     {
       "code": "ta",
@@ -131,15 +249,24 @@
   },
   "omdbCheckedAt": 1797133486846,
   "originalTitle": "மக்கள் காவலன்",
-  "overview": "A simple man is determined to live with dignity until a corrupt system leaves him with just two choices: surrender or resist. What begins as one man's struggle for survival grows into something far larger, forcing him to become a leader he never sought to be. As the battle intensifies, the price of resistance mounts, and the line between an ordinary man and a people's hero begins to disappear.",
-  "popularity": 5.3797,
-  "posterPath": "/jJfKOTpZEquF6Z8ETwGMnAdUoug.jpg",
-  "rating": 0,
+  "overview": "Ambethkar is an honest trainee police officer who tries to do his job sincerely in a caste-divided region with warring factions, only to face hostility from within the system and locals as his fight for dignity turns him into an unintended protector of the people.",
+  "popularity": 4.5245,
+  "posterPath": "/vlMckLoefoqzdeI6YqhcYyYS6Wz.jpg",
+  "primaryTrailer": {
+    "key": "dd8HECibD_E",
+    "language": "en",
+    "name": "Makkal Kaavalan – Official Tamil Movie Trailer",
+    "official": true,
+    "publishedAt": "2026-11-30",
+    "size": 2160,
+    "type": "Trailer"
+  },
+  "rating": 7.4,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
       "gapDays": null,
-      "theatricalDate": null
+      "theatricalDate": "2026-12-10"
     },
     "CN": {
       "digitalDate": null,
@@ -154,30 +281,42 @@
     "US": {
       "digitalDate": null,
       "gapDays": null,
-      "theatricalDate": "2026-12-04"
+      "theatricalDate": null
     }
   },
   "releaseDates": {
-    "US": {
-      "theatricalLimited": "2026-12-04"
+    "AE": {
+      "theatrical": "2026-12-10"
     }
   },
   "runtime": 146,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Heros are not born. They are made.",
-  "theatricalDate": "2026-12-04",
+  "theatricalDate": "2026-12-10",
   "title": "Makkal Kaavalan",
   "translations": {},
   "type": "movie",
   "videos": [
     {
-      "key": "XXK_CYFA870",
-      "name": "Teaser Trailer",
+      "key": "dd8HECibD_E",
+      "language": "en",
+      "name": "Makkal Kaavalan – Official Tamil Movie Trailer",
       "official": true,
+      "publishedAt": "2026-11-30",
+      "size": 2160,
       "type": "Trailer"
+    },
+    {
+      "key": "XXK_CYFA870",
+      "language": "en",
+      "name": "Trailer",
+      "official": true,
+      "publishedAt": "2026-11-29",
+      "size": 2160,
+      "type": "Featurette"
     }
   ],
-  "voteCount": 0,
+  "voteCount": 4,
   "watchProviders": {}
 }

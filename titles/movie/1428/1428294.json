@@ -60,6 +60,24 @@
       "id": 120934,
       "name": "Baladitya",
       "profilePath": null
+    },
+    {
+      "character": "Achyuth’s brother-in-law",
+      "id": 6013769,
+      "name": "Krishna Koushik",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6013770,
+      "name": "Mrinchi Madhavi",
+      "profilePath": null
+    },
+    {
+      "character": "Saadhu",
+      "id": 4162329,
+      "name": "Veer Aryan",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -80,7 +98,101 @@
     "imdbId": "tt32161542",
     "wikidataId": "Q138842732"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/zRRtEqB42EeOhVe4traWDGZwlZQ.jpg",
+      "/r7Dh6Eo6QqOj6KFDIku2ElmSKnL.jpg",
+      "/mXwNErYv2t6RBN0Kbd9onm1uZaY.jpg",
+      "/fKXUBhi04tvsM3Fun39KzD8LnOP.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Hussain Sha Kiran"
+    ],
+    "networks": [],
+    "posters": [
+      "/oiEolT1iJ4UNhFw2GdUpnu8rCjJ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 808023,
+        "posterPath": "/vXHzO26mJaOt4VO7ZFiM6No5ScT.jpg",
+        "title": "The Virtuoso",
+        "type": "movie"
+      },
+      {
+        "id": 899294,
+        "posterPath": "/5NpXoAi3nEQkEgLO09nmotPfyNa.jpg",
+        "title": "Frank and Penelope",
+        "type": "movie"
+      },
+      {
+        "id": 683342,
+        "posterPath": "/qFPu7C23VqLhQXb4F2pW0t9HnSL.jpg",
+        "title": "V",
+        "type": "movie"
+      },
+      {
+        "id": 1024627,
+        "posterPath": "/uj6BjK7OXSCDhg0AjC2duL34vwQ.jpg",
+        "title": "The System",
+        "type": "movie"
+      },
+      {
+        "id": 48129,
+        "posterPath": "/w4sxXgXpALEDFexRZE9cb3j8bb2.jpg",
+        "title": "Run",
+        "type": "movie"
+      },
+      {
+        "id": 1128377,
+        "posterPath": "/rnrrZfFiUIpL00wUh15OBKStnDD.jpg",
+        "title": "In Cold Light",
+        "type": "movie"
+      },
+      {
+        "id": 970347,
+        "posterPath": "/6PCnxKZZIVRanWb710pNpYVkCSw.jpg",
+        "title": "The Killer",
+        "type": "movie"
+      },
+      {
+        "id": 4959,
+        "posterPath": "/fneofXacvudxNUKyM61UtoilHRI.jpg",
+        "title": "The International",
+        "type": "movie"
+      },
+      {
+        "id": 758935,
+        "posterPath": "/kWOXx85fcVm408Cpg0Tw5NhDA4f.jpg",
+        "title": "Blindfire",
+        "type": "movie"
+      },
+      {
+        "id": 14576,
+        "posterPath": "/2uK217wp1SSFgbIcwDaPrzlLd7X.jpg",
+        "title": "Shade",
+        "type": "movie"
+      },
+      {
+        "id": 13483,
+        "posterPath": "/xqooV6lR1Kdx4Q52Sim0aGbDTYP.jpg",
+        "title": "Awake",
+        "type": "movie"
+      },
+      {
+        "id": 13252,
+        "posterPath": "/8KhDbFg9STRlvrOLvaQ7PjOo7XT.jpg",
+        "title": "Cleaner",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Hussain Sha Kiran"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -104,9 +216,29 @@
       "name": "Telugu"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Sree Vishnu",
+      "Reba Monica John",
+      "Racha Ravi"
+    ],
+    "country": "India",
+    "director": "Hussain Sha Kiran",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Thriller"
+    ],
+    "imdbId": "tt32161542",
+    "language": "Telugu",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTU1ODY3N2UtZjZkYy00MGUxLWEzN2MtODU3NDMwZWIzZGJhXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "27 Feb 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "మృత్యుంజయ",
   "overview": "An intense murder investigation unfolds when a man refuses to accept a death casually deemed natural by the police. As he digs deeper, what begins as doubt turns into a relentless pursuit of truth, uncovering layers of deception and danger",
-  "popularity": 2.0481,
+  "popularity": 2.0775,
   "posterPath": "/i3UOdLcukeGvG6jFah3moegzCPw.jpg",
   "primaryTrailer": {
     "key": "gvo59XR5cNc",
@@ -142,7 +274,7 @@
   },
   "releaseDates": {},
   "runtime": 122,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

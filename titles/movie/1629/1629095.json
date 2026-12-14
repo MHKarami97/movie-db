@@ -60,6 +60,18 @@
       "id": 5995367,
       "name": "Jamarr",
       "profilePath": null
+    },
+    {
+      "character": "Polițist local",
+      "id": 5995553,
+      "name": "imoGen",
+      "profilePath": null
+    },
+    {
+      "character": "Al doilea băiat",
+      "id": 6108189,
+      "name": "Cosmin Băicoianu",
+      "profilePath": "/mm05tOkJKp1gxhtAUeA83T0vwNm.jpg"
     }
   ],
   "companies": [],
@@ -73,7 +85,100 @@
   "externalIds": {
     "imdbId": "tt39195606"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/unXrjADknsh0kiQOT7hddvoiOhj.jpg",
+      "/qPEodag2VaBgpflRMnjSOnXdCj8.jpg",
+      "/vmAFIZJD4YhlFRmnySrJ9FcdkKI.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Mihai Bendeac"
+    ],
+    "networks": [],
+    "posters": [
+      "/cuZx5VOMMZ9Saj7ccfFKPrq0gTG.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 14244,
+        "posterPath": "/cIuIOVRl558GziBkX3GbpsVGaik.jpg",
+        "title": "Chris Rock: Kill the Messenger",
+        "type": "movie"
+      },
+      {
+        "id": 119738,
+        "posterPath": "/lR1ssqRzslQx9WtTOKnfgqbNB1y.jpg",
+        "title": "Thunderstruck",
+        "type": "movie"
+      },
+      {
+        "id": 471515,
+        "posterPath": "/m7prbaNnkmPlW3u87Yf8QYeJeNf.jpg",
+        "title": "Adventures in Public School",
+        "type": "movie"
+      },
+      {
+        "id": 24109,
+        "posterPath": "/obBXkCU29eRzbVX5erjrAxugOpN.jpg",
+        "title": "Fun with Dick and Jane",
+        "type": "movie"
+      },
+      {
+        "id": 34000,
+        "posterPath": "/vB5bI215fOPg3rDkOwP1aS4Z2R.jpg",
+        "title": "The Million Pound Note",
+        "type": "movie"
+      },
+      {
+        "id": 158990,
+        "posterPath": "/15SXDNERXh3QEffPxDDbt0DVHij.jpg",
+        "title": "Wrong Cops",
+        "type": "movie"
+      },
+      {
+        "id": 696000,
+        "posterPath": "/qvAymJkltRoaxvievYiJfXGusD3.jpg",
+        "title": "Jerry Seinfeld: 23 Hours to Kill",
+        "type": "movie"
+      },
+      {
+        "id": 61105,
+        "posterPath": "/wMuxOddbhc9tESDKdQtrkzAMPQ6.jpg",
+        "title": "The Honey Pot",
+        "type": "movie"
+      },
+      {
+        "id": 36267,
+        "posterPath": "/tE7YBzz8qigI3MSemIQu2fglLWZ.jpg",
+        "title": "Mr. Bones",
+        "type": "movie"
+      },
+      {
+        "id": 46094,
+        "posterPath": "/lY1yhtg0DRaMTzclYCXo0sP1kAV.jpg",
+        "title": "The Air Up There",
+        "type": "movie"
+      },
+      {
+        "id": 14540,
+        "posterPath": "/8HB4miftuPSJr7kCaS9MenC3PJt.jpg",
+        "title": "Jeff Dunham: Spark of Insanity",
+        "type": "movie"
+      },
+      {
+        "id": 38606,
+        "posterPath": "/bv0yTpB2so7mtjG7VIbZyfuJaO1.jpg",
+        "title": "The Trouble with Angels",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Mihai Bendeac"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -91,8 +196,9 @@
   ],
   "originalTitle": "Băieți de oraș: Golden Boyz",
   "overview": "After a distant relative dies, Malone stands to inherit 9 million euros — but he must earn a university degree to get his hands on the money.",
-  "popularity": 1.4124,
+  "popularity": 1.1668,
   "posterPath": "/cuZx5VOMMZ9Saj7ccfFKPrq0gTG.jpg",
+  "primaryTrailer": null,
   "rating": 7,
   "regionGaps": {
     "AE": {
@@ -118,7 +224,7 @@
   },
   "releaseDates": {},
   "runtime": 100,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

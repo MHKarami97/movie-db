@@ -82,7 +82,100 @@
   "externalIds": {
     "imdbId": "tt49527359"
   },
-  "fetchedAt": 1796449134621,
+  "extra": {
+    "backdrops": [
+      "/lydqt73AF2XG3yExOdvrZUJARcK.jpg",
+      "/ynx67yAwOV9HkMXbWoeSBFI7GHz.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Linda Olte"
+    ],
+    "homepage": "https://trickster.lv/THE-CHILD",
+    "networks": [],
+    "posters": [
+      "/4R4cCFQNZIf9liL4yJLF77xEnq5.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 283698,
+        "posterPath": "/pSLlzA8bJWaLjrm7F7IAhJiHNVi.jpg",
+        "title": "Hungry Hearts",
+        "type": "movie"
+      },
+      {
+        "id": 41240,
+        "posterPath": "/jYFwFOkHwWxaStR21UIgdb96Gzh.jpg",
+        "title": "Bastard Out of Carolina",
+        "type": "movie"
+      },
+      {
+        "id": 151138,
+        "posterPath": "/t3BdC8nEa8TlSg1EqXflhon1BHB.jpg",
+        "title": "The Visit",
+        "type": "movie"
+      },
+      {
+        "id": 20857,
+        "posterPath": "/9RMcwwnK8a9WCt8dVlwmtNsFCg3.jpg",
+        "title": "Hardball",
+        "type": "movie"
+      },
+      {
+        "id": 520390,
+        "posterPath": "/9E9CB9YdhBl2q9tMqqXfKgf9hyP.jpg",
+        "title": "The Kindness of Strangers",
+        "type": "movie"
+      },
+      {
+        "id": 184341,
+        "posterPath": "/rpAYkkc7ltnxnMXOZLPuI9A6cuB.jpg",
+        "title": "Hands of Stone",
+        "type": "movie"
+      },
+      {
+        "id": 646473,
+        "posterPath": "/rqAhYRbOjgPSVzxKYXV9t6gm5fi.jpg",
+        "title": "Dear Zoe",
+        "type": "movie"
+      },
+      {
+        "id": 547590,
+        "posterPath": "/6LSJL2KHUAxSjDTWA5V5Cr7sNNd.jpg",
+        "title": "El Chicano",
+        "type": "movie"
+      },
+      {
+        "id": 552532,
+        "posterPath": "/j732HPX0HSPcYvKURAIIS5Ppvk1.jpg",
+        "title": "Charm City Kings",
+        "type": "movie"
+      },
+      {
+        "id": 537617,
+        "posterPath": "/zaj41iC7bRdouW2xnL9shBKR0kl.jpg",
+        "title": "The Padre",
+        "type": "movie"
+      },
+      {
+        "id": 14882,
+        "posterPath": "/gHu64aEbNpkKM8Hh2NFDu45y3B6.jpg",
+        "title": "Hounddog",
+        "type": "movie"
+      },
+      {
+        "id": 24186,
+        "posterPath": "/i7w5Q2HP3dI6UbN59l3ZL55weir.jpg",
+        "title": "The Safety of Objects",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Linda Olte"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -98,10 +191,39 @@
       "name": "Latvian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Agnese Budovska",
+      "Raimonds Celms",
+      "Gerda Rudzite"
+    ],
+    "country": "Latvia, Lithuania",
+    "director": "Linda Olte",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt49527359",
+    "plot": "Zane and Kaspars, a couple in their late 30s, seem to have it all—love, careers, a house and shared hobbies. But despite trying for several years, they have been unable to have a child. After exploring clinics, diets, churches and...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOGQyODM4YTAtM2M0YS00MjRmLWI0ZmMtYTMzOWZmNzMxZTczXkEyXkFqcGc@._V1_QL75_UY562_CR212,0,380,562_.jpg",
+    "released": "12 Oct 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Bērns",
   "overview": "Thirty-seven-year-old Zane and Kaspars seem to have it all – love, careers, a home, and shared hobbies. Still, for a decade, they have been unable to have a child. After trying fertility clinics, diets, churches, and healers, Kaspars is slowly coming to terms with the idea that life can be fulfilling even without children. Meanwhile, Zane cannot accept the thought of not becoming a mother and is ready to go to any lengths to make it happen.",
-  "popularity": 1.8805,
+  "popularity": 2.1514,
   "posterPath": "/4R4cCFQNZIf9liL4yJLF77xEnq5.jpg",
+  "primaryTrailer": {
+    "key": "sWu8qE9P9t8",
+    "language": "en",
+    "name": "The Child trailer | PÖFF30",
+    "official": false,
+    "publishedAt": "2026-10-13",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -131,7 +253,7 @@
     }
   },
   "runtime": 105,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -141,8 +263,11 @@
   "videos": [
     {
       "key": "sWu8qE9P9t8",
+      "language": "en",
       "name": "The Child trailer | PÖFF30",
       "official": false,
+      "publishedAt": "2026-10-13",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

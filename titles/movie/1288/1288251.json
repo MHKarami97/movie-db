@@ -57,7 +57,100 @@
     "imdbId": "tt9018874",
     "wikidataId": "Q134686784"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [
+      "/uXlN8CagxZ43pEQgg5j3nEQOFdE.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Ziad H. Hamzeh"
+    ],
+    "networks": [],
+    "posters": [
+      "/feWUSak0KrHxkl0C9PfO2LKlZsT.jpg",
+      "/1f7mF4krb4tGQdQbdWXaa6ZuST4.jpg",
+      "/iEM5c2FHSgkItZvvMHHEBpLYL1M.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 14882,
+        "posterPath": "/gHu64aEbNpkKM8Hh2NFDu45y3B6.jpg",
+        "title": "Hounddog",
+        "type": "movie"
+      },
+      {
+        "id": 24186,
+        "posterPath": "/i7w5Q2HP3dI6UbN59l3ZL55weir.jpg",
+        "title": "The Safety of Objects",
+        "type": "movie"
+      },
+      {
+        "id": 1731,
+        "posterPath": "/wEs97E6NlySjkMEWsDYs0BhQ9Mw.jpg",
+        "title": "Helen",
+        "type": "movie"
+      },
+      {
+        "id": 427393,
+        "posterPath": "/w17kvVwofYET0WLat29YeAwjn22.jpg",
+        "title": "Mum's List",
+        "type": "movie"
+      },
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 41240,
+        "posterPath": "/jYFwFOkHwWxaStR21UIgdb96Gzh.jpg",
+        "title": "Bastard Out of Carolina",
+        "type": "movie"
+      },
+      {
+        "id": 75170,
+        "posterPath": "/yNYtDMqT74sizQkpHtg1heyzFCl.jpg",
+        "title": "Third Star",
+        "type": "movie"
+      },
+      {
+        "id": 1435092,
+        "posterPath": "/ygsMOnttVCekvJZgvmnvaemxPHA.jpg",
+        "title": "Goodbye June",
+        "type": "movie"
+      },
+      {
+        "id": 364223,
+        "posterPath": "/vlw625tmRD1qFIy4JiOZzQKc98P.jpg",
+        "title": "Strange Weather",
+        "type": "movie"
+      },
+      {
+        "id": 586458,
+        "posterPath": "/chTc0F8B9YOiwZDea5LJ8h2q2Qx.jpg",
+        "title": "The Short History of the Long Road",
+        "type": "movie"
+      },
+      {
+        "id": 253257,
+        "posterPath": "/gxquUhh9IleBnWJFoNJQmfjXqgG.jpg",
+        "title": "I Believe in Unicorns",
+        "type": "movie"
+      },
+      {
+        "id": 54982,
+        "posterPath": "/4y5HWByhvOrxzPZpxvwahpeAGZA.jpg",
+        "title": "Introducing Dorothy Dandridge",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Ziad H. Hamzeh"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": null,
   "genres": [
     {
@@ -66,16 +159,52 @@
     }
   ],
   "id": 1288251,
-  "keywords": [],
+  "keywords": [
+    "supermodel",
+    "based on true story",
+    "breast cancer",
+    "family drama",
+    "inner beauty",
+    "instructive"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Sara Boustany",
+      "Tricia Helfer",
+      "Lisa Marcos"
+    ],
+    "awards": "10 wins & 3 nominations total",
+    "country": "United States",
+    "director": "Ziad H. Hamzeh",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt9018874",
+    "imdbRating": 8.6,
+    "imdbVotes": 1859,
+    "language": "English",
+    "plot": "Willow, a successful career woman, is diagnosed with breast cancer. She navigates the challenges, rediscovers self-worth, and finds inner strength, drawing from real-life experiences that explore human resilience amid adversity.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjFjODgzYTItNWNkYS00ODA3LWEwMzQtZDI1ODNlMDYxMzAxXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "released": "19 Jan 2027",
+    "runtimeMinutes": 98,
+    "writers": [
+      "Nina Cullen-Hamzeh",
+      "Ziad H. Hamzeh",
+      "Christine Handy"
+    ],
+    "year": "2027"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Hello Beautiful",
   "overview": "Hello Beautiful is a powerful and emotionally charged film that delves into the harrowing yet transformative journey of Willow, a successful model whose life is shattered by a devastating breast cancer diagnosis. Based on Christine Handy's bestselling novel Walk Beside Me, the film explores themes of identity, resilience, and the enduring strength of the human spirit in the face of unimaginable adversity.",
-  "popularity": 1.5428,
+  "popularity": 1.1579,
   "posterPath": "/feWUSak0KrHxkl0C9PfO2LKlZsT.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -107,7 +236,7 @@
     }
   },
   "runtime": 100,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,

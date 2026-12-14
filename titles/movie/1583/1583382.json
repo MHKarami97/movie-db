@@ -19,7 +19,102 @@
   "externalIds": {
     "imdbId": "tt39177948"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/qmUOo4HY49Fd8YwEKAUE4xlFygP.jpg",
+      "/u1dcZ58KsXQVvFgUXcXktitEndZ.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Martyna Wojciechowska",
+      "Jowita Baraniecka"
+    ],
+    "networks": [],
+    "posters": [
+      "/7KKBbZ3w2RcusDZtTYE87XKKjWP.jpg",
+      "/h5nPOz5MpeetldlrBH5Tbe9Bs31.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1400382,
+        "posterPath": "/jq9BGaBpGmlrJJsFEMAVlfpLkYh.jpg",
+        "title": "Predators",
+        "type": "movie"
+      },
+      {
+        "id": 776552,
+        "posterPath": "/1wjefBDTCMnrij8fB472op30CjO.jpg",
+        "title": "Misha and the Wolves",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 464593,
+        "posterPath": "/7uZdJrpFDrsUddy5mG17lDBNxGx.jpg",
+        "title": "Earth: One Amazing Day",
+        "type": "movie"
+      },
+      {
+        "id": 21925,
+        "posterPath": "/ljUamOgAyFoUcOAmVQdoYYwmqGh.jpg",
+        "title": "Naqoyqatsi",
+        "type": "movie"
+      },
+      {
+        "id": 468213,
+        "posterPath": "/tx01l9cmbYWk1NmwkLb0VfY80GG.jpg",
+        "title": "Human Flow",
+        "type": "movie"
+      },
+      {
+        "id": 147778,
+        "posterPath": "/kWEPPZKsF3OFNZgyEoFc56I3VOr.jpg",
+        "title": "Showrunners: The Art of Running a TV Show",
+        "type": "movie"
+      },
+      {
+        "id": 173210,
+        "posterPath": "/xxc7xbBOFqZEE57q375UZu0JsqZ.jpg",
+        "title": "Downloaded",
+        "type": "movie"
+      },
+      {
+        "id": 1392,
+        "posterPath": "/e7OWmWptBRCnUKj6MJ2qbxj5ZY5.jpg",
+        "title": "Born into Brothels: Calcutta's Red Light Kids",
+        "type": "movie"
+      },
+      {
+        "id": 848981,
+        "posterPath": "/t9otj0gqMwum9AzWslKNWhnQ5Mn.jpg",
+        "title": "9/11: Inside the President's War Room",
+        "type": "movie"
+      },
+      {
+        "id": 482408,
+        "posterPath": "/kkzDng2S8w2hT1gap7MdMdx7uUE.jpg",
+        "title": "Harry Potter: A History Of Magic",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Martyna Wojciechowska",
+      "Jowita Baraniecka"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -28,7 +123,11 @@
     }
   ],
   "id": 1583382,
-  "keywords": [],
+  "keywords": [
+    "human trafficking",
+    "disappearance",
+    "child kidnapping"
+  ],
   "languages": [
     {
       "code": "en",
@@ -41,8 +140,9 @@
   ],
   "originalTitle": "Stolen Children",
   "overview": "The film takes us to Georgia, where the shadows of the post-Soviet past still loom large. At its center is investigative reporter Tamuna Museridze, who sets out to unravel a profoundly personal mystery. As she follows the trail of a widespread 1990s scheme in which newborns were taken from Georgian maternity wards and trafficked across the world, she exposes networks, mechanisms, and long-buried secrets along with family tragedies that remain just as painful today. The scale of the practice is staggering: as many as 100,000 children were stolen from hospitals and sold. Among them were Amy and Ano, twin sisters separated at birth who finally found each other in 2024 through social media.",
-  "popularity": 0.9779,
+  "popularity": 0.9309,
   "posterPath": "/7KKBbZ3w2RcusDZtTYE87XKKjWP.jpg",
+  "primaryTrailer": null,
   "rating": 6.8,
   "regionGaps": {
     "AE": {
@@ -68,7 +168,7 @@
   },
   "releaseDates": {},
   "runtime": 97,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

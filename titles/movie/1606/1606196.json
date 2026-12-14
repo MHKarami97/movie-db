@@ -35,7 +35,7 @@
       "character": "Self",
       "id": 5905192,
       "name": "Narain Karthikeyan",
-      "profilePath": null
+      "profilePath": "/4RCp3gPk6OoFXD2d7aDLafF2x2L.jpg"
     },
     {
       "character": "Self",
@@ -59,6 +59,36 @@
       "character": "Self",
       "id": 6490201,
       "name": "Graham Goodwin",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 6490202,
+      "name": "Romain Vozniak",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 6490203,
+      "name": "Bert Redant",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 2203882,
+      "name": "John Hindhaugh",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 5906132,
+      "name": "Julien Gerbi",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 5906133,
+      "name": "Aditya Patel",
       "profilePath": null
     }
   ],
@@ -84,7 +114,100 @@
   "externalIds": {
     "imdbId": "tt39289007"
   },
-  "fetchedAt": 1793504874718,
+  "extra": {
+    "backdrops": [
+      "/kQSHzIU7hg2utflBOAtbSypgc3N.jpg",
+      "/oKN2GwLoc9Lg1NVTAeDuUuyoXWL.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "A. L. Vijay"
+    ],
+    "networks": [],
+    "posters": [
+      "/p1BZNU4reLqjecKIm89qjBfMmCL.jpg",
+      "/ikRzlhhiZZRa3QimdCRMZ65iM09.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 476275,
+        "posterPath": "/lkN67j8e6fszSuRL7XuNMTY0oeT.jpg",
+        "title": "Ferrari: Race to Immortality",
+        "type": "movie"
+      },
+      {
+        "id": 217316,
+        "posterPath": "/nIHvkb3M1B9TnaiaABsfTzmFMYP.jpg",
+        "title": "1",
+        "type": "movie"
+      },
+      {
+        "id": 1475666,
+        "posterPath": "/dvhMN5xl8ZdkTnvCJMQVUlwD5iv.jpg",
+        "title": "The Seat",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 1684240,
+        "posterPath": "/d0pODTh6FOwn87iOeXGb7nKOdNT.jpg",
+        "title": "Jamie Vardy",
+        "type": "movie"
+      },
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 58496,
+        "posterPath": "/nZbLCbRoP6iJq5sr8daHQzjnzFh.jpg",
+        "title": "Senna",
+        "type": "movie"
+      },
+      {
+        "id": 79628,
+        "posterPath": "/xTpacyxa9ly5UPfgogsmf83g2zt.jpg",
+        "title": "TT3D: Closer to the Edge",
+        "type": "movie"
+      },
+      {
+        "id": 450945,
+        "posterPath": "/96ScsrVx2tAlWuiZYgqwcuGYdYK.jpg",
+        "title": "I Am Heath Ledger",
+        "type": "movie"
+      },
+      {
+        "id": 465171,
+        "posterPath": "/5YaJCo9A4ZwWZXsmYKSHysjqts3.jpg",
+        "title": "Williams",
+        "type": "movie"
+      },
+      {
+        "id": 1461714,
+        "posterPath": "/6KpfMouMavYr1UwTz6612YhYjbs.jpg",
+        "title": "My Mom Jayne",
+        "type": "movie"
+      },
+      {
+        "id": 239459,
+        "posterPath": "/uI6dU5hbhskkgA7TQL0qq74ALjR.jpg",
+        "title": "No Half Measures: Creating the Final Season of Breaking Bad",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "A. L. Vijay"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -93,7 +216,11 @@
     }
   ],
   "id": 1606196,
-  "keywords": [],
+  "keywords": [
+    "sports car",
+    "motor sport",
+    "car racing"
+  ],
   "languages": [
     {
       "code": "en",
@@ -104,10 +231,19 @@
       "name": "Tamil"
     }
   ],
-  "originalTitle": "Gladiators",
+  "originalTitle": "கிளாடியேட்டர்ஸ்",
   "overview": "An inspiring journey of passion, perseverance, and the relentless pursuit of greatness.",
-  "popularity": 1.8832,
+  "popularity": 1.7068,
   "posterPath": "/p1BZNU4reLqjecKIm89qjBfMmCL.jpg",
+  "primaryTrailer": {
+    "key": "zeENRuECQiE",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": false,
+    "publishedAt": "2026-09-19",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -133,7 +269,7 @@
   },
   "releaseDates": {},
   "runtime": 105,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "In Pursuit of Challenges",
   "theatricalDate": null,
@@ -143,8 +279,11 @@
   "videos": [
     {
       "key": "zeENRuECQiE",
+      "language": "en",
       "name": "Official Trailer",
       "official": false,
+      "publishedAt": "2026-09-19",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

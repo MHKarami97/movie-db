@@ -77,7 +77,102 @@
     "twitterId": "SmayaykilaFilms",
     "wikidataId": "Q139665840"
   },
-  "fetchedAt": 1796307586570,
+  "extra": {
+    "backdrops": [
+      "/w5MHvydau1jpohKfFdpZkDmAqFh.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Banchi Hanuse"
+    ],
+    "homepage": "https://smayaykila.com/ceremony/",
+    "networks": [],
+    "posters": [
+      "/ufGoa0z1Hp8i3Wj5E19Y0Wh3KZK.jpg",
+      "/ycQ0dQFUj24KL9U0DAoihhWcIbO.jpg",
+      "/nnJMG7wT3pZkELjEg3A7tygbPJT.jpg",
+      "/1QHTkUL5N0uzLa0Mzno52IUbm7b.jpg",
+      "/rbwLxmPTAkuGF3HLr1lIIROeBWc.jpg",
+      "/h6rkURjVRVnfceGz6BZ3a0YKvIf.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 14002,
+        "posterPath": "/ldEuJQ4z7zEvL7iXraESWBUfQcz.jpg",
+        "title": "Baraka",
+        "type": "movie"
+      },
+      {
+        "id": 1853,
+        "posterPath": "/dqKfq2oZLk4tT7rbH8MKXyHyDNy.jpg",
+        "title": "In the Realms of the Unreal",
+        "type": "movie"
+      },
+      {
+        "id": 11314,
+        "posterPath": "/6zCNciRcob8lwuydVXgq0esla8L.jpg",
+        "title": "Koyaanisqatsi",
+        "type": "movie"
+      },
+      {
+        "id": 1723460,
+        "posterPath": "/bKrqQGLlIM8qjCjWhHTg6AhrlsY.jpg",
+        "title": "A Toxic Love Story",
+        "type": "movie"
+      },
+      {
+        "id": 507618,
+        "posterPath": "/3Af6B4RrmvkMrADxqvNy7DJTAxc.jpg",
+        "title": "Feminists: What Were They Thinking?",
+        "type": "movie"
+      },
+      {
+        "id": 24348,
+        "posterPath": "/xh8Pvtq4dYry9B4uRT3VbmSI4Wi.jpg",
+        "title": "Powaqqatsi",
+        "type": "movie"
+      },
+      {
+        "id": 811703,
+        "posterPath": "/cLwQRXfzPjmpU6I78TCkoHazO0A.jpg",
+        "title": "The Year Earth Changed",
+        "type": "movie"
+      },
+      {
+        "id": 1360610,
+        "posterPath": "/zQ32RXVzrNq93TgfKMP4Q3rkzDe.jpg",
+        "title": "The Menendez Brothers",
+        "type": "movie"
+      },
+      {
+        "id": 1015356,
+        "posterPath": "/qxzaYYRAH6gZoyJlnajCvYeL6Ms.jpg",
+        "title": "To Kill a Tiger",
+        "type": "movie"
+      },
+      {
+        "id": 501,
+        "posterPath": "/zuZWpcuye25rpsiZ4XzsAvmLDHG.jpg",
+        "title": "Grizzly Man",
+        "type": "movie"
+      },
+      {
+        "id": 737157,
+        "posterPath": "/a1fUwIQpJPOYNcDeFzX1o7Gd6J9.jpg",
+        "title": "Kiss the Ground",
+        "type": "movie"
+      },
+      {
+        "id": 1400780,
+        "posterPath": "/5AFbcDGT78cLZTyHTSDBohczjuO.jpg",
+        "title": "Come See Me in the Good Light",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -86,7 +181,30 @@
     }
   ],
   "id": 1572287,
-  "keywords": [],
+  "keywords": [
+    "fish",
+    "radio station",
+    "indigenous",
+    "native american",
+    "spirituality",
+    "genocide",
+    "human rights",
+    "environmental",
+    "environment",
+    "colonialism",
+    "radio broadcast",
+    "healing",
+    "community action",
+    "resilience",
+    "canadian politics",
+    "nuxalk",
+    "indigenous sovereignty",
+    "pacific northwest",
+    "land defense",
+    "land back",
+    "survivors",
+    "indigenous people"
+  ],
   "languages": [
     {
       "code": "en",
@@ -95,8 +213,9 @@
   ],
   "originalTitle": "Ceremony",
   "overview": "Take a breathtaking cinematic journey into British Columbia’s spectacular Bella Coola Valley, where the Nuxalk Nation is working to restore a vital connection to its ancestral lands, waters and traditions. At the heart of this remarkable story is the ooligan, a tiny fish with an extraordinary cultural significance whose disappearance has threatened generations of knowledge, ceremony and community life. Against a sweeping backdrop of towering mountains, ancient forests and wild coastal waters, the film follows the Nuxalk people’s determination to bring the ooligan home.",
-  "popularity": 0.6913,
+  "popularity": 1.0095,
   "posterPath": "/h6rkURjVRVnfceGz6BZ3a0YKvIf.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -126,7 +245,7 @@
     }
   },
   "runtime": 84,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

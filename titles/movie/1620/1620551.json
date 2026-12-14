@@ -60,6 +60,30 @@
       "id": 1880466,
       "name": "Mario Bois",
       "profilePath": null
+    },
+    {
+      "character": "Giacinto",
+      "id": 6119410,
+      "name": "Fulvio Fugalli",
+      "profilePath": null
+    },
+    {
+      "character": "Sindaco",
+      "id": 1431991,
+      "name": "Paolo Giangrasso",
+      "profilePath": null
+    },
+    {
+      "character": "Professore",
+      "id": 1931894,
+      "name": "Salvatore Nicosia",
+      "profilePath": null
+    },
+    {
+      "character": "Ginecologo",
+      "id": 1855797,
+      "name": "Gianpiero Perone",
+      "profilePath": "/7J7VD6SfSULJCnhQqpvYanCKsAS.jpg"
     }
   ],
   "companies": [
@@ -80,7 +104,110 @@
     "imdbId": "tt38589464",
     "wikidataId": "Q138807879"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/Ary1sG0AHn4V1DFrwV7g72Fomq0.jpg",
+      "/5rRTsNbddtzSqJABKLsktcmeFyz.jpg",
+      "/gApgb1BcxxZTaFd2nudgytaRUmw.jpg",
+      "/e3T0NaPyfj2N6MIGBnt35UWq6tP.jpg",
+      "/l0GdoE7JNifdDYaufbPL7U4K0T6.jpg",
+      "/r7EvndlUSeE4YNLntWyAZB1o9Rb.jpg",
+      "/uqWeAbVzE45FVf9cHnDREivsGNM.jpg",
+      "/r9XrMykYvJBVT6bANURPum2RCC5.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Luca Ribuoli"
+    ],
+    "homepage": "https://www.netflix.com/title/82070758",
+    "networks": [],
+    "posters": [
+      "/4Tf0qTA73XLhBnfP6YgvqtLZBnt.jpg",
+      "/8cdZjQxr3aHZL97baVZLCT9sAik.jpg",
+      "/9xn8505FVyyxv6DFwM5tcYyzEY8.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 58985,
+        "posterPath": "/fkgVjmbN9VdBxguNi6tz6lb3sDu.jpg",
+        "title": "Grace of My Heart",
+        "type": "movie"
+      },
+      {
+        "id": 271467,
+        "posterPath": "/nplQTnjWiE4mGP1eeaDmNqaF0oR.jpg",
+        "title": "School Dance",
+        "type": "movie"
+      },
+      {
+        "id": 29463,
+        "posterPath": "/83jp1uZp9405rkHKzDuX8qnJbhw.jpg",
+        "title": "Krush Groove",
+        "type": "movie"
+      },
+      {
+        "id": 109417,
+        "posterPath": "/dB4L9yt9eFbVhx8tSuDUHoMeN4x.jpg",
+        "title": "Battle of the Year",
+        "type": "movie"
+      },
+      {
+        "id": 515114,
+        "posterPath": "/gzxUNGk79dHk2mUb5HrhvooHScV.jpg",
+        "title": "Honey: Rise Up and Dance",
+        "type": "movie"
+      },
+      {
+        "id": 253406,
+        "posterPath": "/zZpQfrdXhNq5sqMMzDQkpqZQxXq.jpg",
+        "title": "10,000 Saints",
+        "type": "movie"
+      },
+      {
+        "id": 739993,
+        "posterPath": "/r97txZRmBb75SGsIAWqmplWJnO3.jpg",
+        "title": "Metal Lords",
+        "type": "movie"
+      },
+      {
+        "id": 1450257,
+        "posterPath": "/82Vh8PSzWtBi0CLWrnJdRhGYxEr.jpg",
+        "title": "Clika",
+        "type": "movie"
+      },
+      {
+        "id": 97683,
+        "posterPath": "/jG4zHt58EdEfU3roStWjzO9lK7Z.jpg",
+        "title": "Fat Kid Rules The World",
+        "type": "movie"
+      },
+      {
+        "id": 419459,
+        "posterPath": "/p7RVsyi67S95RyNJjX99E1MaOsA.jpg",
+        "title": "Landline",
+        "type": "movie"
+      },
+      {
+        "id": 95755,
+        "posterPath": "/z7j98OiCC6v0gOXJ9VF5t2kV169.jpg",
+        "title": "Small Apartments",
+        "type": "movie"
+      },
+      {
+        "id": 1220515,
+        "posterPath": "/uDMrdPAQHjvbSxFiYrWWVE3dYrD.jpg",
+        "title": "Treasure",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Luca Ribuoli",
+      "Cristiana Farina"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -97,7 +224,9 @@
     }
   ],
   "id": 1620551,
-  "keywords": [],
+  "keywords": [
+    "lighthearted"
+  ],
   "languages": [
     {
       "code": "it",
@@ -132,9 +261,18 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Non abbiam bisogno di parole",
   "overview": "A teenager, the only hearing member of a deaf family, finds her voice and learns to believe in herself through her passion for singing.",
-  "popularity": 2.2333,
+  "popularity": 2.2579,
   "posterPath": "/4Tf0qTA73XLhBnfP6YgvqtLZBnt.jpg",
-  "rating": 6.9,
+  "primaryTrailer": {
+    "key": "jcDax7jiSqM",
+    "language": "en",
+    "name": "Official Trailer [Subtitled]",
+    "official": true,
+    "publishedAt": "2026-03-05",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 6.8,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -166,7 +304,7 @@
     }
   },
   "runtime": 105,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -176,12 +314,15 @@
   "videos": [
     {
       "key": "jcDax7jiSqM",
+      "language": "en",
       "name": "Official Trailer [Subtitled]",
       "official": true,
+      "publishedAt": "2026-03-05",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 156,
+  "voteCount": 162,
   "watchProviders": {
     "AE": {
       "ads": [],

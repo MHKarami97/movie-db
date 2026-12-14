@@ -60,6 +60,12 @@
       "id": 146500,
       "name": "Miglen Mirtchev",
       "profilePath": "/jO5E9TeX1GNBD6mRB9FMgBLIXCm.jpg"
+    },
+    {
+      "character": "Altiste Opéra Garnier",
+      "id": 5930655,
+      "name": "Sarah Niblack",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -85,7 +91,107 @@
     "imdbId": "tt37740990",
     "wikidataId": "Q136434512"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/6YMVB2yP4aIjz2ieT0qk8dWJbUL.jpg",
+      "/5zDqy29V1nuwZiSq60hYaQQcOu1.jpg",
+      "/tNJ9WGg8shzp5Lh3QivckEbqGuS.jpg",
+      "/aRpT6RpB9b3YmRfwRQ9kcv1s5w2.jpg",
+      "/qZ1AdRwWaxWxx2h5ltt6fTlC5ZQ.jpg",
+      "/rKa2AiSHyJbqWnveb8ID99qhUmR.jpg",
+      "/17tCZ5JaST5SO87hUPURxUgfcSP.jpg",
+      "/ikhGhBQ4qtJpiwDPVbMmhgPL5UT.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Alexandre Castagnetti"
+    ],
+    "networks": [],
+    "posters": [
+      "/3SkvyXaRcdpdm6zkB7q3i841jHE.jpg",
+      "/3Fgu3qkNqiEJ2Q8xLxxQz44DXHE.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 809314,
+        "posterPath": "/qlXenN6jjgbsIyEJxBjkfkEU0q8.jpg",
+        "title": "Trigger Point",
+        "type": "movie"
+      },
+      {
+        "id": 1156255,
+        "posterPath": "/ozkZ8TeIRwzNH2zF5LFS39M3v5U.jpg",
+        "title": "The Engineer",
+        "type": "movie"
+      },
+      {
+        "id": 13483,
+        "posterPath": "/xqooV6lR1Kdx4Q52Sim0aGbDTYP.jpg",
+        "title": "Awake",
+        "type": "movie"
+      },
+      {
+        "id": 101852,
+        "posterPath": "/icUxRbzHAy4m6D5s3xu8OzWN6v2.jpg",
+        "title": "Shuffle",
+        "type": "movie"
+      },
+      {
+        "id": 118732,
+        "posterPath": "/2RXZnmk4acVaUl3YRDPAcBErnK6.jpg",
+        "title": "For a Cop's Hide",
+        "type": "movie"
+      },
+      {
+        "id": 916605,
+        "posterPath": "/bSqpOGzaKBdGkBLmcm1JJIVryYy.jpg",
+        "title": "The Infernal Machine",
+        "type": "movie"
+      },
+      {
+        "id": 860623,
+        "posterPath": "/4B7liCxNCZIZGONmAMkCnxVlZQV.jpg",
+        "title": "Last Man Down",
+        "type": "movie"
+      },
+      {
+        "id": 76644,
+        "posterPath": "/aPXZx1NLLRGFgb3xSZDI375mTxp.jpg",
+        "title": "The Night Affair",
+        "type": "movie"
+      },
+      {
+        "id": 1000475,
+        "posterPath": "/bAKCbByXeZ9UyFKIR04ry4fCQX3.jpg",
+        "title": "River Wild",
+        "type": "movie"
+      },
+      {
+        "id": 999205,
+        "posterPath": "/8ZfKo5349nEssW0n2wqNf4vPtbZ.jpg",
+        "title": "Stowaway",
+        "type": "movie"
+      },
+      {
+        "id": 13252,
+        "posterPath": "/8KhDbFg9STRlvrOLvaQ7PjOo7XT.jpg",
+        "title": "Cleaner",
+        "type": "movie"
+      },
+      {
+        "id": 73454,
+        "posterPath": "/nvU6uTwSpMpitM6mnuYXb1LgxxX.jpg",
+        "title": "X",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Alexandre Castagnetti",
+      "Camille Fontaine"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -122,7 +228,7 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Le fantôme de l'opéra",
   "overview": "Anastasia, an 18-year-old ballet dancer at the Opéra Garnier, becomes the obsession of a disfigured man living in the opera's underground labyrinth.",
-  "popularity": 2.3924,
+  "popularity": 2.0785,
   "posterPath": "/3SkvyXaRcdpdm6zkB7q3i841jHE.jpg",
   "primaryTrailer": null,
   "rating": 6.1,
@@ -150,7 +256,7 @@
   },
   "releaseDates": {},
   "runtime": 134,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Based on the cult classic by Gaston Leroux.",
   "theatricalDate": null,

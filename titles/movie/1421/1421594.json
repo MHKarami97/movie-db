@@ -56,7 +56,99 @@
     "imdbId": "tt5072334",
     "wikidataId": "Q130472946"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/gSC6TjQcc1aqqd7bqpUrhNjDsvX.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Karin af Klintberg"
+    ],
+    "homepage": "https://www.netflix.com/se/title/81657772",
+    "networks": [],
+    "posters": [
+      "/zTKzYt7N7BXlSajkfm8RE2sEsdN.jpg",
+      "/fxUQUbjqihbfTDMKGdUsVGbw01g.jpg",
+      "/498uFsZMYKRtbIKrrmOztjGfhGF.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1513598,
+        "posterPath": "/aqZOJkBd3DR6ioacm136lP7BGvi.jpg",
+        "title": "Stolen: Heist of the Century",
+        "type": "movie"
+      },
+      {
+        "id": 13364,
+        "posterPath": "/4FSBT712p6OwawSqLCkloNSqMaM.jpg",
+        "title": "Deliver Us from Evil",
+        "type": "movie"
+      },
+      {
+        "id": 575169,
+        "posterPath": "/ye4XXk8SZeQYhq1RsdMx3kyPHEA.jpg",
+        "title": "Dirty John: The Dirty Truth",
+        "type": "movie"
+      },
+      {
+        "id": 377462,
+        "posterPath": "/nFmg2G4IJ0x9mALXkYFN8Gw0Dw5.jpg",
+        "title": "O.J.: Made in America",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 603106,
+        "posterPath": "/dfxi1TZ5OwYMoz4OWjuQlcxI3VQ.jpg",
+        "title": "Capital in the Twenty-First Century",
+        "type": "movie"
+      },
+      {
+        "id": 50275,
+        "posterPath": "/tTgeYhe5V7tF3gV7ZPwgsTqVDfO.jpg",
+        "title": "TPB AFK: The Pirate Bay - Away from Keyboard",
+        "type": "movie"
+      },
+      {
+        "id": 1461714,
+        "posterPath": "/6KpfMouMavYr1UwTz6612YhYjbs.jpg",
+        "title": "My Mom Jayne",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 1155770,
+        "posterPath": "/xsDb7JlPS6QnI26bTP3sREz9n0K.jpg",
+        "title": "The Pigeon Tunnel",
+        "type": "movie"
+      },
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 1629369,
+        "posterPath": "/zoa2XatA43nKhF1kx8nVcVyH1M0.jpg",
+        "title": "The Truth and Tragedy of Moriah Wilson",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -69,16 +161,37 @@
     }
   ],
   "id": 1421594,
-  "keywords": [],
+  "keywords": [
+    "coup d'etat",
+    "heist",
+    "true crime",
+    "white collar criminal",
+    "1990s",
+    "crime documentary"
+  ],
   "languages": [
     {
       "code": "sv",
       "name": "Swedish"
     }
   ],
+  "omdb": {
+    "actors": [],
+    "country": "Sweden",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Thriller"
+    ],
+    "imdbId": "tt5072334",
+    "writers": [
+      "Peter Birro"
+    ],
+    "year": "2016"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Trustorhärvan",
   "overview": "For the first time since 1997, Joachim Posener finally emerges from hiding and allows himself to be interviewed about his life and the Trustor affair. Twenty-seven years ago, he disappeared without a trace, and ever since, he has been on the international most wanted list. Now, Karin af Klintberg searches for him to find out how he lives and where he's been hiding all these years. But perhaps above all, to uncover what everyone is wondering: Was he guilty? Through new and opposing testimonies from never-before-heard voices, Karin simultaneously continues the search for the truth about the coup. How could five people swindle 600 million kr and still go free? And where did the money actually go?",
-  "popularity": 1.1488,
+  "popularity": 1.5645,
   "posterPath": "/fxUQUbjqihbfTDMKGdUsVGbw01g.jpg",
   "primaryTrailer": null,
   "rating": 6.7,
@@ -110,7 +223,7 @@
     }
   },
   "runtime": 102,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

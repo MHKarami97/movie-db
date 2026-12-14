@@ -1,5 +1,5 @@
 {
-  "backdropPath": "/2U0LDQBI6r8YwI02Q4n9qU1TOcc.jpg",
+  "backdropPath": "/pJgg6iC041Q6fNFn0exktSAYQCr.jpg",
   "cast": [
     {
       "character": "",
@@ -15,6 +15,12 @@
     },
     {
       "character": "",
+      "id": 1593915,
+      "name": "Carl Martin Eggesbø",
+      "profilePath": "/frluTDDHvFfXFdGed5hYjSjmvUJ.jpg"
+    },
+    {
+      "character": "",
       "id": 2079854,
       "name": "Kristine Kujath Thorp",
       "profilePath": "/bEG4jhwZB2zrY5COMhkhAzDDQ50.jpg"
@@ -27,9 +33,27 @@
     },
     {
       "character": "",
-      "id": 1593915,
-      "name": "Carl Martin Eggesbø",
-      "profilePath": "/frluTDDHvFfXFdGed5hYjSjmvUJ.jpg"
+      "id": 7742,
+      "name": "Kristoffer Joner",
+      "profilePath": "/vufeSWAdY9653t5Vxu3HysCnIkY.jpg"
+    },
+    {
+      "character": "",
+      "id": 1668754,
+      "name": "Øystein Røger",
+      "profilePath": "/eT5vB7tFecsem4JZLRmrvHtZkGu.jpg"
+    },
+    {
+      "character": "",
+      "id": 63768,
+      "name": "Silje Storstein",
+      "profilePath": "/7fOKZUgJjVf2HhT2He1SmR0mVWT.jpg"
+    },
+    {
+      "character": "",
+      "id": 6310317,
+      "name": "Rørvik Stig",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -54,7 +78,102 @@
   "externalIds": {
     "imdbId": "tt37183529"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/pJgg6iC041Q6fNFn0exktSAYQCr.jpg",
+      "/2U0LDQBI6r8YwI02Q4n9qU1TOcc.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Arild Fröhlich"
+    ],
+    "networks": [],
+    "posters": [
+      "/kkRIRPeq5JV6joQyDR10kSCsiQW.jpg",
+      "/u0rmkQr32u1UkC8GdluAqnVd1de.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 916605,
+        "posterPath": "/bSqpOGzaKBdGkBLmcm1JJIVryYy.jpg",
+        "title": "The Infernal Machine",
+        "type": "movie"
+      },
+      {
+        "id": 1084409,
+        "posterPath": "/oKsS2mUf87ClNjrruq8s0aXrDSb.jpg",
+        "title": "A Talent for Murder",
+        "type": "movie"
+      },
+      {
+        "id": 13252,
+        "posterPath": "/8KhDbFg9STRlvrOLvaQ7PjOo7XT.jpg",
+        "title": "Cleaner",
+        "type": "movie"
+      },
+      {
+        "id": 32080,
+        "posterPath": "/xmpzuTWUEiVPsRz7kKXijNISUNq.jpg",
+        "title": "The Seven-Ups",
+        "type": "movie"
+      },
+      {
+        "id": 178146,
+        "posterPath": "/AuLuO1pEy8yAYTIROv0uH6cuXa9.jpg",
+        "title": "The Lady Vanishes",
+        "type": "movie"
+      },
+      {
+        "id": 37342,
+        "posterPath": "/ttiI7okdfXITHGLS2E9aijKGhOy.jpg",
+        "title": "Maniac",
+        "type": "movie"
+      },
+      {
+        "id": 1128377,
+        "posterPath": "/rnrrZfFiUIpL00wUh15OBKStnDD.jpg",
+        "title": "In Cold Light",
+        "type": "movie"
+      },
+      {
+        "id": 808023,
+        "posterPath": "/vXHzO26mJaOt4VO7ZFiM6No5ScT.jpg",
+        "title": "The Virtuoso",
+        "type": "movie"
+      },
+      {
+        "id": 899294,
+        "posterPath": "/5NpXoAi3nEQkEgLO09nmotPfyNa.jpg",
+        "title": "Frank and Penelope",
+        "type": "movie"
+      },
+      {
+        "id": 1659087,
+        "posterPath": "/9ISjrhA38HpSSGtfiCk8lpziC3K.jpg",
+        "title": "180",
+        "type": "movie"
+      },
+      {
+        "id": 854467,
+        "posterPath": "/8y1rfKHot8DF0cQhGvKXtYsMjNx.jpg",
+        "title": "Indemnity",
+        "type": "movie"
+      },
+      {
+        "id": 1530875,
+        "posterPath": "/4GJTUSjbCGynQo4PpTTNzzxYfBM.jpg",
+        "title": "All the Devils Are Here",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Arild Fröhlich",
+      "Aleksander Kirkwood Brown",
+      "Jørgen Færøy Flasnes"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -74,10 +193,35 @@
       "name": "Norwegian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Pål Sverre Hagen",
+      "Ane Dahl Torp",
+      "Carl Martin Eggesbø"
+    ],
+    "country": "Norway",
+    "director": "Arild Fröhlich",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Mystery",
+      "Thriller"
+    ],
+    "imdbId": "tt37183529",
+    "language": "Norwegian",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjRkNTY4YWUtNmEzMi00MTQyLWIyNGMtNzg0YTczZjM4ZmJmXkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "writers": [
+      "Aleksander Kirkwood Brown",
+      "Jørgen Færøy Flasnes",
+      "Arild Fröhlich"
+    ],
+    "year": "2027"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Vampyr",
   "overview": "A struggling author, obsessed with Edvard Munch, finds himself on the verge of madness when he's dragged into a dangerous murder mystery surrounding the world-famous painter.",
-  "popularity": 0.8128,
-  "posterPath": "/u0rmkQr32u1UkC8GdluAqnVd1de.jpg",
+  "popularity": 1.8005,
+  "posterPath": "/kkRIRPeq5JV6joQyDR10kSCsiQW.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -103,7 +247,7 @@
   },
   "releaseDates": {},
   "runtime": 100,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": null,

@@ -38,7 +38,97 @@
     "imdbId": "tt38355298",
     "wikidataId": "Q139665834"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/vAiJxJDd6qqq0mYJnhtElS3uSwV.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Sathish Javvaji"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 584288,
+        "posterPath": "/48P3lTdsg19OfmrD5av0VJYcjLM.jpg",
+        "title": "Sylvie's Love",
+        "type": "movie"
+      },
+      {
+        "id": 763148,
+        "posterPath": "/dxWHyMY4HoXH8LiEhYlga2OtK5B.jpg",
+        "title": "Time Is Up",
+        "type": "movie"
+      },
+      {
+        "id": 544795,
+        "posterPath": "/fDsN0xMM7OUJohZbCxjMB3JXu8h.jpg",
+        "title": "C/o Kancharapalem",
+        "type": "movie"
+      },
+      {
+        "id": 888479,
+        "posterPath": "/slLGOl6rTiMVySAYesYUFnJaaTf.jpg",
+        "title": "Game of Love",
+        "type": "movie"
+      },
+      {
+        "id": 610781,
+        "posterPath": "/nKOHCFfMsTSpLAIQKMwXotdEggs.jpg",
+        "title": "See You Soon",
+        "type": "movie"
+      },
+      {
+        "id": 540023,
+        "posterPath": "/96snLzPYifC4FyL2uOnzo4DPgCv.jpg",
+        "title": "Wander Darkly",
+        "type": "movie"
+      },
+      {
+        "id": 29946,
+        "posterPath": "/xgUcUWu7lirlZbMPz21qo8RhK57.jpg",
+        "title": "The Golden Bowl",
+        "type": "movie"
+      },
+      {
+        "id": 47837,
+        "posterPath": "/ta2ircBtQs8EZXe6QznCI5J6N3i.jpg",
+        "title": "The Fugitive Kind",
+        "type": "movie"
+      },
+      {
+        "id": 434203,
+        "posterPath": "/vySlYPqOrI5s8Nu6bzpGKQbotVy.jpg",
+        "title": "Newness",
+        "type": "movie"
+      },
+      {
+        "id": 85654,
+        "posterPath": "/1lCi4gHuQmnqn5laJFYZZfaEW9F.jpg",
+        "title": "Fire with Fire",
+        "type": "movie"
+      },
+      {
+        "id": 1281195,
+        "posterPath": "/y23B9EnC0LDw8zMKlpXJauyLH7k.jpg",
+        "title": "Truly Naked",
+        "type": "movie"
+      },
+      {
+        "id": 724089,
+        "posterPath": "/x5o8cLZfEXMoZczTYWLrUo1P7UJ.jpg",
+        "title": "Gabriel's Inferno: Part II",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Sathish Javvaji",
+      "Siva Mupparaju"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -60,8 +150,17 @@
   ],
   "originalTitle": "బ్యాండ్ మేళం",
   "overview": "Giri and Raaji grew up together in a small village; their love and bonding also grew, but changing fortunes and misunderstandings drove them and their families apart. While Raaji moves ahead with her studies, Giri searches for his path through music with his village band. Life takes them in completely different directions until circumstances bring them face to face again. What really unfolds between them forms the rest of the story.",
-  "popularity": 1.0646,
-  "posterPath": "/k1o6rfCMJgr5ibs7A6Mdoo9MVXK.jpg",
+  "popularity": 0.8268,
+  "posterPath": "/4hdgEE7GLj0JLP0q0GXwslG3s7C.jpg",
+  "primaryTrailer": {
+    "key": "DHu2ZHqBJek",
+    "language": "en",
+    "name": "Band Melam Official Trailer | Harsh Roshan | Sridevi | Sai Kumar | Kona Venkat | Sathish Javvaji",
+    "official": false,
+    "publishedAt": "2026-03-21",
+    "size": 2160,
+    "type": "Trailer"
+  },
   "rating": 5.6,
   "regionGaps": {
     "AE": {
@@ -91,7 +190,7 @@
     }
   },
   "runtime": 141,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Every Beat has an Emotion",
   "theatricalDate": "2026-03-26",
@@ -101,8 +200,11 @@
   "videos": [
     {
       "key": "DHu2ZHqBJek",
+      "language": "en",
       "name": "Band Melam Official Trailer | Harsh Roshan | Sridevi | Sai Kumar | Kona Venkat | Sathish Javvaji",
       "official": false,
+      "publishedAt": "2026-03-21",
+      "size": 2160,
       "type": "Trailer"
     }
   ],

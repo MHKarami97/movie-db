@@ -12,9 +12,57 @@
       "id": 1122535,
       "name": "Jiyoung",
       "profilePath": "/g2YR8OptFh60RAuuXJrM5HD7YE8.jpg"
+    },
+    {
+      "character": "Kenta Seki",
+      "id": 1762674,
+      "name": "Daichi Kaneko",
+      "profilePath": "/ksgGuqQRN2FGSdf1DECAxx06X9H.jpg"
+    },
+    {
+      "character": "Kazuki Miyamoto",
+      "id": 1781079,
+      "name": "Towa Araki",
+      "profilePath": "/m852DtyivE1jY8luUI4bYMRpFWy.jpg"
+    },
+    {
+      "character": "Sohei Miyamoto",
+      "id": 548611,
+      "name": "Takuji Suzuki",
+      "profilePath": "/fUOVWR3upxekGxSK533cLLsKGiZ.jpg"
+    },
+    {
+      "character": "Song Ka-eun",
+      "id": 4263,
+      "name": "Kim Jung-young",
+      "profilePath": "/sJVUh3dzF1dgItQDPbWsZAsnfzL.jpg"
+    },
+    {
+      "character": "Kang Minjun",
+      "id": 927755,
+      "name": "Kim Hak-sun",
+      "profilePath": "/4SKruoQKCk3k0umArclsDftwuTM.jpg"
+    },
+    {
+      "character": "Sanae Minase",
+      "id": 134829,
+      "name": "Maki Sakai",
+      "profilePath": "/pIUqUvagooKEg40MfiurOjPvCgY.jpg"
+    },
+    {
+      "character": "Mizuki Miyamoto",
+      "id": 226825,
+      "name": "Asuka Kurosawa",
+      "profilePath": "/oJHqQxOXkWyUAlidwcylMV26rPn.jpg"
     }
   ],
-  "companies": [],
+  "companies": [
+    {
+      "id": 280269,
+      "logoPath": "/97wh1Sck6QrdCY7Fidm9DvzxPCp.png",
+      "name": "Nakachika Pictures"
+    }
+  ],
   "countries": [
     {
       "code": "JP",
@@ -29,7 +77,99 @@
   "externalIds": {
     "imdbId": "tt48394363"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/zFphgYLC1beBF5YXPqMl7adhi6b.jpg",
+      "/dlsOodpwGjSI2Mvu8WjbY5nj4Tv.jpg",
+      "/8g2hOk6XRD4EMfsXTWn4ZfZz4k3.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Akira Yamamoto"
+    ],
+    "homepage": "https://nakachikapictures.com/katai",
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 27874,
+        "posterPath": "/mMES5XApmhBmc06RxsT1a0DmUHQ.jpg",
+        "title": "A Wrinkle in Time",
+        "type": "movie"
+      },
+      {
+        "id": 390930,
+        "posterPath": "/efi1s160pIiADWDEkx0eQCVcYyq.jpg",
+        "title": "If Cats Disappeared from the World",
+        "type": "movie"
+      },
+      {
+        "id": 829503,
+        "posterPath": "/xP1GXV1gms9b5BpHZP7S8qs8FO.jpg",
+        "title": "Gigi & Nate",
+        "type": "movie"
+      },
+      {
+        "id": 82631,
+        "posterPath": "/7Repugxu8BQXMYSGpzqRrBjFRna.jpg",
+        "title": "Won't Back Down",
+        "type": "movie"
+      },
+      {
+        "id": 357786,
+        "posterPath": "/vftYhVOdvMCmb0dQIRIKmUYG9TU.jpg",
+        "title": "Kizumonogatari Part 1: Tekketsu",
+        "type": "movie"
+      },
+      {
+        "id": 16056,
+        "posterPath": "/mkKSPO5CuYogooyUzRlNckoJTkd.jpg",
+        "title": "Winged Creatures",
+        "type": "movie"
+      },
+      {
+        "id": 295237,
+        "posterPath": "/2FiIO8LD1Nla75SBcO7psMdskOs.jpg",
+        "title": "The Assault",
+        "type": "movie"
+      },
+      {
+        "id": 1086591,
+        "posterPath": "/AuXbMRrtfFNVNSq5Dk0gBVXFGZy.jpg",
+        "title": "Rascal Does Not Dream of a Knapsack Kid",
+        "type": "movie"
+      },
+      {
+        "id": 42070,
+        "posterPath": "/tKy8pmvIw986oSvij2HYYode521.jpg",
+        "title": "A Wind Named Amnesia",
+        "type": "movie"
+      },
+      {
+        "id": 176124,
+        "posterPath": "/687pD1t23ptW7mxhA34ASLEaFrE.jpg",
+        "title": "Home Run",
+        "type": "movie"
+      },
+      {
+        "id": 54270,
+        "posterPath": "/rJjYlOpKuVYHLU53PkraTmYFS57.jpg",
+        "title": "Revival of Evangelion",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Akira Yamamoto"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -38,7 +178,11 @@
     }
   ],
   "id": 1765989,
-  "keywords": [],
+  "keywords": [
+    "based on novel or book",
+    "japanese",
+    "korean"
+  ],
   "languages": [
     {
       "code": "ja",
@@ -49,10 +193,32 @@
       "name": "Korean"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Jiyoung",
+      "Erika Karata"
+    ],
+    "country": "Japan",
+    "director": "Akira Yamamoto",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt48394363",
+    "language": "Japanese, Korean",
+    "plot": "The fates of two people were switched by an embryo mix-up. A shocking truth leads them to question who they are and begin to search for their own place in life.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDFhNzY3MDAtNDY0Mi00Y2JhLWJmNDgtMDIwZTk2YjBkYTliXkEyXkFqcGc@._V1_QL75_UX280_CR0,3,280,414_.jpg",
+    "released": "29 Oct 2026",
+    "runtimeMinutes": 131,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "過怠",
   "overview": "Two people whose fates were switched by an embryo mix-up meet by chance. A shocking truth leads them to question who they are and begin to search for their own place in life.",
-  "popularity": 1.4863,
+  "popularity": 1.7781,
   "posterPath": "/zWE9VQq8Y2K0G2Db8HuhKkO5f8b.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -78,7 +244,7 @@
   },
   "releaseDates": {},
   "runtime": 131,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

@@ -5,16 +5,123 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/jMAINaWBkrDS8GETw4tiXGj4iOo.jpg",
+      "/etGybs7VTR9L0aab4AN8GmxpYka.jpg",
+      "/oUxyb6F3aTbdrIcU4zxUAbK2UPx.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "networks": [],
+    "posters": [
+      "/w8Fil1pW4c1hgVF8PByaP010jR2.jpg",
+      "/8oqcZcumzlyhCuZpmPYcijtCtYY.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 256274,
+        "posterPath": "/oJZSajKLJkoTOzSZQN2ZwRnPwHZ.jpg",
+        "title": "As Above, So Below",
+        "type": "movie"
+      },
+      {
+        "id": 81895,
+        "posterPath": "/hcmocdC6Rp0w6C8M4i1yvewmgNL.jpg",
+        "title": "MacGyver: Lost Treasure of Atlantis",
+        "type": "movie"
+      },
+      {
+        "id": 1995,
+        "posterPath": "/sJpl1EfHGZhbKtZ3fWTlwrpM1tH.jpg",
+        "title": "Lara Croft: Tomb Raider",
+        "type": "movie"
+      },
+      {
+        "id": 14208,
+        "posterPath": "/4UxUdJUCLwirPdYzAsYg8ayKhGN.jpg",
+        "title": "The Librarian: Return to King Solomon's Mines",
+        "type": "movie"
+      },
+      {
+        "id": 564,
+        "posterPath": "/yhIsVvcUm7QxzLfT6HW2wLf5ajY.jpg",
+        "title": "The Mummy",
+        "type": "movie"
+      },
+      {
+        "id": 335787,
+        "posterPath": "/rJHC1RUORuUhtfNb4Npclx0xnOf.jpg",
+        "title": "Uncharted",
+        "type": "movie"
+      },
+      {
+        "id": 335977,
+        "posterPath": "/Af4bXE63pVsb2FtbW8uYIyPBadD.jpg",
+        "title": "Indiana Jones and the Dial of Destiny",
+        "type": "movie"
+      },
+      {
+        "id": 49494,
+        "posterPath": "/mbsdwO4lfIARqt35VVTM0UlYkhZ.jpg",
+        "title": "The Eagle",
+        "type": "movie"
+      },
+      {
+        "id": 11639,
+        "posterPath": "/fZPxRaa6gvCyGCh9Xk5kyPqz7fp.jpg",
+        "title": "The Dark Crystal",
+        "type": "movie"
+      },
+      {
+        "id": 2059,
+        "posterPath": "/pxL6E4GBOPUG6CdkO9cUQN5VMwI.jpg",
+        "title": "National Treasure",
+        "type": "movie"
+      },
+      {
+        "id": 87,
+        "posterPath": "/gpdVNUaa4LhRMLfJOPj1AZdhAZ3.jpg",
+        "title": "Indiana Jones and the Temple of Doom",
+        "type": "movie"
+      },
+      {
+        "id": 25848,
+        "posterPath": "/3SIcFeARS3BgyOkGRJarKuVtjP0.jpg",
+        "title": "Legend of the Lost",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Faize Bin Shahin"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [],
   "id": 1796125,
-  "keywords": [],
+  "keywords": [
+    "dark fantasy",
+    "ancient ruins",
+    "​cinematic suspense",
+    "​dark mystery",
+    "​forgotten secrets"
+  ],
   "languages": [],
   "originalTitle": "Elias and the last gate",
   "overview": "In the first installment of the epic journey, Elias ventures into forgotten realms to uncover the hidden truth behind ancient, mysterious ruins. As he deciphers ancient symbols and navigates dangerous trials, he discovers that these ruins hold the key to unlocking the legendary Last Gate—and awakening forces that have slept for centuries.",
-  "popularity": 0.1884,
+  "popularity": 0.0928,
   "posterPath": "/w8Fil1pW4c1hgVF8PByaP010jR2.jpg",
+  "primaryTrailer": {
+    "key": "7RtGuV33oDw",
+    "language": "en",
+    "name": "\"Something has awakened.​'𝐄𝐋𝐈𝐀𝐒 & 𝐓𝐇𝐄 𝐋𝐀𝐒𝐓 𝐆𝐀𝐓𝐄' — Official Trailer.​ Coming soon.",
+    "official": false,
+    "publishedAt": "2026-05-23",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -44,7 +151,7 @@
     }
   },
   "runtime": 65,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "Some gates were never meant to be opened.",
   "theatricalDate": "2028-10-31",
@@ -54,14 +161,20 @@
   "videos": [
     {
       "key": "eHddrWTesQk",
+      "language": "en",
       "name": "ELIAS: THE LAST GATE | Official Trailer 2",
       "official": false,
+      "publishedAt": "2026-10-30",
+      "size": 2160,
       "type": "Teaser"
     },
     {
       "key": "7RtGuV33oDw",
+      "language": "en",
       "name": "\"Something has awakened.​'𝐄𝐋𝐈𝐀𝐒 & 𝐓𝐇𝐄 𝐋𝐀𝐒𝐓 𝐆𝐀𝐓𝐄' — Official Trailer.​ Coming soon.",
       "official": false,
+      "publishedAt": "2026-05-23",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

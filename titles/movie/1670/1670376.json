@@ -61,7 +61,99 @@
   "externalIds": {
     "imdbId": "tt42575848"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/dRtgP0SUHcIQNZuzU4PzUlYmzOd.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Paul Nouhet"
+    ],
+    "networks": [],
+    "posters": [
+      "/kloo6BaY1BF5GxRqycmnnE3D9Fw.jpg",
+      "/azYGOnT0gP0GDjoZIIM3nK6PHmf.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 419459,
+        "posterPath": "/p7RVsyi67S95RyNJjX99E1MaOsA.jpg",
+        "title": "Landline",
+        "type": "movie"
+      },
+      {
+        "id": 37189,
+        "posterPath": "/rN3XHSal61JWXjuzhoPBZMxhy7e.jpg",
+        "title": "Four Adventures of Reinette and Mirabelle",
+        "type": "movie"
+      },
+      {
+        "id": 651881,
+        "posterPath": "/iEzAKYpwdfFprRV39B7GxJoz9LV.jpg",
+        "title": "Bye Bye Morons",
+        "type": "movie"
+      },
+      {
+        "id": 28059,
+        "posterPath": "/7PdRbG09K9JHYyOwwCSn3OdJb0N.jpg",
+        "title": "SubUrbia",
+        "type": "movie"
+      },
+      {
+        "id": 259956,
+        "posterPath": "/h2V85AL6bt5jQi7rLHKy9CSLlFd.jpg",
+        "title": "About Alex",
+        "type": "movie"
+      },
+      {
+        "id": 18499,
+        "posterPath": "/j5Bi5lr7Z2tr9fEJI0YuS0AS2iG.jpg",
+        "title": "The Decline of the American Empire",
+        "type": "movie"
+      },
+      {
+        "id": 1242426,
+        "posterPath": "/80XxGJZJNryIfffPF1g2iv6Vcgt.jpg",
+        "title": "See The Sea",
+        "type": "movie"
+      },
+      {
+        "id": 829774,
+        "posterPath": "/zXr6AziPii0NFpbTANNpLrOPxRP.jpg",
+        "title": "Somewhere in Queens",
+        "type": "movie"
+      },
+      {
+        "id": 525938,
+        "posterPath": "/qwK4PMUppMKlm2CwspO8EKuhj7y.jpg",
+        "title": "Break",
+        "type": "movie"
+      },
+      {
+        "id": 27834,
+        "posterPath": "/qembyZYP4BSGoh9djmh8ga2nVfG.jpg",
+        "title": "CQ",
+        "type": "movie"
+      },
+      {
+        "id": 1001736,
+        "posterPath": "/xGacUz5IkYrRtp6MEiiy3hKOte.jpg",
+        "title": "Meet the Barbarians",
+        "type": "movie"
+      },
+      {
+        "id": 43844,
+        "posterPath": "/a1GhF3nkGC3fb6Hnj9l6tyiKkl7.jpg",
+        "title": "The Baker's Wife",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Paul Nouhet"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -81,11 +173,33 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Gaspar Bellegarde",
+      "Billie Blain",
+      "Léo Cholet"
+    ],
+    "country": "France",
+    "director": "Paul Nouhet",
+    "fetchedAt": 1797565095603,
+    "genres": [],
+    "imdbId": "tt42575848",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzNmMjc1YjktYzk4NS00ZjI0LWE0OTMtYjdiNzQ2ZGJkNTE2XkEyXkFqcGc@._V1_QL75_UX280_CR0,0,280,280_.jpg",
+    "released": "17 May 2026",
+    "runtimeMinutes": 86,
+    "writers": [
+      "Paul Nouhet",
+      "Emile Pierre"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Barça Zou",
   "overview": "Hascoët, Émile, Léo, and Paul are a rowdy group of teenage skateboarders. They pile into Léo’s mom’s car and drive to Barcelona, the mecca of skateboarding, for their first trip away as almost-adults. They live on vacuum-sealed tortillas, drink warm cans of Lemon Damm, and spend their days and nights at MACBA. The beach might as well not exist, and the Sagrada Família is just something they pass on the way. All that matters is skating, drifting through the city, and burning through those first fragile days of freedom. Ten years later, they try to piece it back together over a few scattered phone calls. The memories are still there, but something has shifted. What once felt infinite now comes back in fragments.",
-  "popularity": 0.8009,
+  "popularity": 3.5494,
   "posterPath": "/azYGOnT0gP0GDjoZIIM3nK6PHmf.jpg",
-  "rating": 0,
+  "primaryTrailer": null,
+  "rating": 5.8,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -110,7 +224,7 @@
   },
   "releaseDates": {},
   "runtime": 86,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -118,6 +232,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 0,
+  "voteCount": 4,
   "watchProviders": {}
 }

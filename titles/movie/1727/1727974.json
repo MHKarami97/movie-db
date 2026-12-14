@@ -7,7 +7,95 @@
   "externalIds": {
     "imdbId": "tt43640539"
   },
-  "fetchedAt": 1795237826249,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Sopawan Boonnimitra",
+      "Peerachai Kerdsint"
+    ],
+    "networks": [],
+    "posters": [
+      "/tlosCZUb1F74hj1C0MrBlvsl2nq.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 21925,
+        "posterPath": "/ljUamOgAyFoUcOAmVQdoYYwmqGh.jpg",
+        "title": "Naqoyqatsi",
+        "type": "movie"
+      },
+      {
+        "id": 291868,
+        "posterPath": "/tH83eBJ10SrhJhOPnl4mv0ofp23.jpg",
+        "title": "My Life Directed by Nicolas Winding Refn",
+        "type": "movie"
+      },
+      {
+        "id": 627133,
+        "posterPath": "/drY7NV8NzgRdnFkCb8ettgrlc1d.jpg",
+        "title": "The Crystal Calls - Making The Dark Crystal: Age of Resistance",
+        "type": "movie"
+      },
+      {
+        "id": 173210,
+        "posterPath": "/xxc7xbBOFqZEE57q375UZu0JsqZ.jpg",
+        "title": "Downloaded",
+        "type": "movie"
+      },
+      {
+        "id": 24348,
+        "posterPath": "/xh8Pvtq4dYry9B4uRT3VbmSI4Wi.jpg",
+        "title": "Powaqqatsi",
+        "type": "movie"
+      },
+      {
+        "id": 14201,
+        "posterPath": "/rdzIiZmJ4lCSO48cNt3rViWk3CH.jpg",
+        "title": "The U.S. vs. John Lennon",
+        "type": "movie"
+      },
+      {
+        "id": 661289,
+        "posterPath": "/oXtw9zyoRtt1PiF6MSBNpSYSHRu.jpg",
+        "title": "The Summers of It - Chapter Two: It Ends",
+        "type": "movie"
+      },
+      {
+        "id": 450945,
+        "posterPath": "/96ScsrVx2tAlWuiZYgqwcuGYdYK.jpg",
+        "title": "I Am Heath Ledger",
+        "type": "movie"
+      },
+      {
+        "id": 1059301,
+        "posterPath": "/bgsYXaUmmKXNUePmxxgx99n2cPS.jpg",
+        "title": "Guillermo del Toro's Pinocchio: Handcarved Cinema",
+        "type": "movie"
+      },
+      {
+        "id": 23951,
+        "posterPath": "/zwzizbx09vLedeD2gcAaFbo9fes.jpg",
+        "title": "Objectified",
+        "type": "movie"
+      },
+      {
+        "id": 668800,
+        "posterPath": "/sHVeVCNhlY2asvoGsSMP5HOLbCI.jpg",
+        "title": "David Byrne's American Utopia",
+        "type": "movie"
+      },
+      {
+        "id": 597965,
+        "posterPath": "/b2L91hIyRSpM59ArCCJk0U02XWv.jpg",
+        "title": "The Show Must Go On: The Queen + Adam Lambert Story",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -23,10 +111,38 @@
       "name": "Thai"
     }
   ],
-  "originalTitle": "First Cuts are the Deepest",
+  "omdb": {
+    "actors": [],
+    "awards": "1 win total",
+    "country": "Thailand",
+    "director": "Sopawan Boonnimitra, Peerachai Kerdsint",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Documentary"
+    ],
+    "imdbId": "tt43640539",
+    "language": "Thai",
+    "plot": "Filmed over six years across different parts of Thailand, the documentary follows three children as they grow through friendship, loss, confusion, silence, and change during their childhood.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTgyZGExNDQtZDIxOS00ZDFkLTllMWMtM2M1MGFjNTk5ODMwXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "released": "05 Jul 2026",
+    "runtimeMinutes": 106,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
+  "originalTitle": "บาดเล็กเจ็บลึก",
   "overview": "Filmed over six years across different parts of Thailand, the documentary follows three children as they grow through friendship, loss, confusion, silence, and change during their childhood.",
-  "popularity": 1.8738,
+  "popularity": 1.1238,
   "posterPath": "/tlosCZUb1F74hj1C0MrBlvsl2nq.jpg",
+  "primaryTrailer": {
+    "key": "TalsRmcDS2Q",
+    "language": "en",
+    "name": "ภาพยนตร์สารคดี บาดเล็กเจ็บลึก | First Cuts Are the Deepest (Official Trailer)",
+    "official": false,
+    "publishedAt": "2026-11-18",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -52,14 +168,24 @@
   },
   "releaseDates": {},
   "runtime": 106,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Three Thai children, six years of becoming.",
   "theatricalDate": null,
   "title": "First Cuts are the Deepest",
   "translations": {},
   "type": "movie",
-  "videos": [],
+  "videos": [
+    {
+      "key": "TalsRmcDS2Q",
+      "language": "en",
+      "name": "ภาพยนตร์สารคดี บาดเล็กเจ็บลึก | First Cuts Are the Deepest (Official Trailer)",
+      "official": false,
+      "publishedAt": "2026-11-18",
+      "size": 1080,
+      "type": "Trailer"
+    }
+  ],
   "voteCount": 0,
   "watchProviders": {}
 }

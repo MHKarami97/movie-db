@@ -11,7 +11,107 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/5d3VHFTwzHEsKrmGyff7tu8PRN3.jpg",
+      "/yoAEbesbhDJ1yrGfkMBw8lBKxU.jpg",
+      "/fkrWmPWzHEYRThuGsYDNfNzE7mw.jpg",
+      "/5bHSTCsPzvRwxYy5GHTYp6IPCX6.jpg",
+      "/PBAx2A17otKNbA4VJoFzXRLjoY.jpg",
+      "/2onFpnbXMLmKG728WTcalUR2KVd.jpg",
+      "/xOW8rHGivFSb2gD7jhWUYPgLTjr.jpg",
+      "/5vTFRunnyz5NEPwJyLuvHL95pet.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "networks": [],
+    "posters": [
+      "/yaX9DGhSP2wUpPEGeww8nBMb8Iw.jpg",
+      "/kGBs4AuOV241hsHIe6fb1KgFH3O.jpg",
+      "/1y76gxoSlzNgGAJJFpA2JMcXFRW.jpg",
+      "/xFfYfM4ojPl8MJ0LRMtpqM2U81F.jpg",
+      "/qNfjgQmYYQ4VwIGFdGjjil8kvsf.jpg",
+      "/kniJirjYUbdhdGWeAGujYsnxDpl.jpg",
+      "/5SyD78oT1wUruYttSzxSUyzqiRH.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 951470,
+        "posterPath": "/5HruMN0vvl84AqD7sCDXFNO4RhP.jpg",
+        "title": "Silverton Siege",
+        "type": "movie"
+      },
+      {
+        "id": 1130818,
+        "posterPath": "/itUAkQmihFmRxMYTa3AkvIzMCV4.jpg",
+        "title": "Sheroes",
+        "type": "movie"
+      },
+      {
+        "id": 27590,
+        "posterPath": "/8qHvL1w0NYemVeppB1UKlAd1pS0.jpg",
+        "title": "Gotcha!",
+        "type": "movie"
+      },
+      {
+        "id": 846433,
+        "posterPath": "/pXC8JJbfnRWtbD8i2yKFqqWEO4X.jpg",
+        "title": "The Enforcer",
+        "type": "movie"
+      },
+      {
+        "id": 13534,
+        "posterPath": "/31pWUvnGn8ldxj4O95UuH1SOtLm.jpg",
+        "title": "How to Rob a Bank",
+        "type": "movie"
+      },
+      {
+        "id": 591237,
+        "posterPath": "/uGILkFnRrpdiNtDaHeekGZSn5o5.jpg",
+        "title": "Bulletproof 2",
+        "type": "movie"
+      },
+      {
+        "id": 79026,
+        "posterPath": "/10J7EQ8WvMYku8lcZrLewV2Ko4I.jpg",
+        "title": "El padrino: The Latin Godfather",
+        "type": "movie"
+      },
+      {
+        "id": 73499,
+        "posterPath": "/t4W10sjJSDAWRUDn2Kb8DQKxiZv.jpg",
+        "title": "The Double",
+        "type": "movie"
+      },
+      {
+        "id": 14041,
+        "posterPath": "/mmRTv1Ipg91Nxlvo7aj5dKt7UCA.jpg",
+        "title": "Civic Duty",
+        "type": "movie"
+      },
+      {
+        "id": 480823,
+        "posterPath": "/vaZgso4P0wW9IsXTzpOtfU0UxbD.jpg",
+        "title": "Dirt",
+        "type": "movie"
+      },
+      {
+        "id": 1636891,
+        "posterPath": "/kQbmqipH7YvmILnB0PF8faOEcUp.jpg",
+        "title": "Mexicali",
+        "type": "movie"
+      },
+      {
+        "id": 945937,
+        "posterPath": "/w0rYX6dDvcz1ASO4MAKPviaAj2x.jpg",
+        "title": "Fast Charlie",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -37,8 +137,17 @@
   ],
   "originalTitle": "WWE Clash in Italy Preshow",
   "overview": "",
-  "popularity": 0.5025,
+  "popularity": 0.5157,
   "posterPath": "/yaX9DGhSP2wUpPEGeww8nBMb8Iw.jpg",
+  "primaryTrailer": {
+    "key": "aCT3I9Ekzvs",
+    "language": "en",
+    "name": "WWE Clash in Italy Official Trailer (2026)",
+    "official": false,
+    "publishedAt": "2026-05-18",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.5,
   "regionGaps": {
     "AE": {
@@ -64,7 +173,7 @@
   },
   "releaseDates": {},
   "runtime": 60,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -74,8 +183,11 @@
   "videos": [
     {
       "key": "aCT3I9Ekzvs",
+      "language": "en",
       "name": "WWE Clash in Italy Official Trailer (2026)",
       "official": false,
+      "publishedAt": "2026-05-18",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

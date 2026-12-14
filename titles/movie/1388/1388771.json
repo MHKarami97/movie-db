@@ -60,6 +60,18 @@
       "id": 3651767,
       "name": "Connor Flynn",
       "profilePath": "/u1Zstv69bG3MaUrkEcsTwKh1R4H.jpg"
+    },
+    {
+      "character": "Influencer",
+      "id": 2979076,
+      "name": "Rudy Ledbetter",
+      "profilePath": "/17OhQsVkJ0ryY6dcUTQ367qY5E4.jpg"
+    },
+    {
+      "character": "Narrator",
+      "id": 6110960,
+      "name": "Krystal Rain",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -79,7 +91,99 @@
   "externalIds": {
     "imdbId": "tt32879420"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/s9k5t842Mpa6hkwLmF5dIzWyO25.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Joshua Brucker"
+    ],
+    "networks": [],
+    "posters": [
+      "/rgCVAdvyciFfOFdTHXuzpiPxTx5.jpg",
+      "/As5wmevjPfIL6XR6wvz1IfiTl7H.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 222461,
+        "posterPath": "/hWkkgAuYIyXxNDUs5zydwEr9xfg.jpg",
+        "title": "Wer",
+        "type": "movie"
+      },
+      {
+        "id": 1290418,
+        "posterPath": "/n5gSNf55KWfDc9hqP4H1KCCSutE.jpg",
+        "title": "The Cycle",
+        "type": "movie"
+      },
+      {
+        "id": 10725,
+        "posterPath": "/hb4TJBeElGyIa7tmF2466iwwItB.jpg",
+        "title": "Wolfen",
+        "type": "movie"
+      },
+      {
+        "id": 1232546,
+        "posterPath": "/bLY5yN4MKVynZ2HMZWElTOGBgBe.jpg",
+        "title": "Until Dawn",
+        "type": "movie"
+      },
+      {
+        "id": 443319,
+        "posterPath": "/q0BbjmTPSqF1QnZxHNc1GQ4JIHc.jpg",
+        "title": "Phoenix Forgotten",
+        "type": "movie"
+      },
+      {
+        "id": 1304313,
+        "posterPath": "/lTQoEczVEnkuxHFEGgWYfJB98tL.jpg",
+        "title": "Lee Cronin's The Mummy",
+        "type": "movie"
+      },
+      {
+        "id": 28910,
+        "posterPath": "/A6JN2kIEYwXEHHmqEa86aMKDJj8.jpg",
+        "title": "Mark of the Vampire",
+        "type": "movie"
+      },
+      {
+        "id": 1083381,
+        "posterPath": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
+        "title": "Backrooms",
+        "type": "movie"
+      },
+      {
+        "id": 516632,
+        "posterPath": "/upUqC8VT5eqNQi3jInHJ4J20Az3.jpg",
+        "title": "The Empty Man",
+        "type": "movie"
+      },
+      {
+        "id": 1330443,
+        "posterPath": "/fYe0FNJNy0EIb8q4JUMLbbSmCth.jpg",
+        "title": "Strange Harvest",
+        "type": "movie"
+      },
+      {
+        "id": 1078605,
+        "posterPath": "/cpf7vsRZ0MYRQcnLWteD5jK9ymT.jpg",
+        "title": "Weapons",
+        "type": "movie"
+      },
+      {
+        "id": 652004,
+        "posterPath": "/nXeTSXR5ryFwxrlpmD9hhXJTAuc.jpg",
+        "title": "The Wolf of Snow Hollow",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Joshua Brucker"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -96,7 +200,16 @@
     }
   ],
   "id": 1388771,
-  "keywords": [],
+  "keywords": [
+    "legend",
+    "mythical creature",
+    "werewolf",
+    "paranormal investigation",
+    "found footage",
+    "myth",
+    "local legend",
+    "cryptid"
+  ],
   "languages": [
     {
       "code": "en",
@@ -105,7 +218,7 @@
   ],
   "originalTitle": "The Fairfield County Four",
   "overview": "Four young adults disappear while investigating reports of a large, wolf-like creature. Though no trace of the four was found, their camera was eventually located. This would be the last known footage of The Fairfield County Four.",
-  "popularity": 0.8476,
+  "popularity": 0.5601,
   "posterPath": "/rgCVAdvyciFfOFdTHXuzpiPxTx5.jpg",
   "primaryTrailer": {
     "key": "XDIJ4ubZgGM",
@@ -145,7 +258,7 @@
     }
   },
   "runtime": 76,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

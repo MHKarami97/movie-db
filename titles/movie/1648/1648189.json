@@ -77,9 +77,101 @@
   ],
   "digitalDate": null,
   "externalIds": {
-    "imdbId": "tt41463014"
+    "imdbId": "tt41463014",
+    "wikidataId": "Q142463655"
   },
-  "fetchedAt": 1796691946649,
+  "extra": {
+    "backdrops": [
+      "/4CI4YfpDhjtt3BbujRIYHK2dbI.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Sathyasiva"
+    ],
+    "networks": [],
+    "posters": [
+      "/uTwLkB4tzKOn9PqBwxEdbYAK4MH.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 333367,
+        "posterPath": "/eCMOtpzERbm065R03t8XbD5oogn.jpg",
+        "title": "Sky",
+        "type": "movie"
+      },
+      {
+        "id": 1163,
+        "posterPath": "/A0PfwIMM7Mkit0ZoLzspgOWrmsQ.jpg",
+        "title": "The Miracle Worker",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 45806,
+        "posterPath": "/4GavXEdItxmP51soWRPPMVRQweV.jpg",
+        "title": "Nothing Personal",
+        "type": "movie"
+      },
+      {
+        "id": 24747,
+        "posterPath": "/wzbV4jsCWZqOEAmyjjGemLNZbK7.jpg",
+        "title": "Bobby Jones: Stroke of Genius",
+        "type": "movie"
+      },
+      {
+        "id": 187541,
+        "posterPath": "/kVcDZluWy2vBxi1rTfZ3OOxmXLg.jpg",
+        "title": "Call Me Crazy: A Five Film",
+        "type": "movie"
+      },
+      {
+        "id": 615466,
+        "posterPath": "/4QIpIHoYdlt9ekD6mSIxe0FylpR.jpg",
+        "title": "All Together Now",
+        "type": "movie"
+      },
+      {
+        "id": 29989,
+        "posterPath": "/lRKQ0CXJF1cIO1kc2XqdWptbaAX.jpg",
+        "title": "Skin",
+        "type": "movie"
+      },
+      {
+        "id": 430446,
+        "posterPath": "/oucoXiLsc07YryywgjddmU3YoDV.jpg",
+        "title": "Come Sunday",
+        "type": "movie"
+      },
+      {
+        "id": 860852,
+        "posterPath": "/n1YApVTO1gHudv7avTRSSvUqIDR.jpg",
+        "title": "Tyson's Run",
+        "type": "movie"
+      },
+      {
+        "id": 274007,
+        "posterPath": "/jPM4wc3KLVYYi9uOG0EowwwaWZ6.jpg",
+        "title": "The Color of Rain",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Sathyasiva"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -97,14 +189,15 @@
   ],
   "originalTitle": "அறிவு",
   "overview": "Against generations of oppression that denied Adivasi women the right to education, one teacher rises with an mission to empower them through learning.",
-  "popularity": 1.7491,
+  "popularity": 2.0805,
   "posterPath": "/uTwLkB4tzKOn9PqBwxEdbYAK4MH.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
       "gapDays": null,
-      "theatricalDate": null
+      "theatricalDate": "2026-12-11"
     },
     "CN": {
       "digitalDate": null,
@@ -122,12 +215,16 @@
       "theatricalDate": null
     }
   },
-  "releaseDates": {},
+  "releaseDates": {
+    "AE": {
+      "theatrical": "2026-12-11"
+    }
+  },
   "runtime": 132,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "A voice once silenced can ignite a revolution",
-  "theatricalDate": null,
+  "theatricalDate": "2026-12-11",
   "title": "Arivu",
   "translations": {},
   "type": "movie",

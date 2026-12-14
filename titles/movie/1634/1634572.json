@@ -59,7 +59,106 @@
   "externalIds": {
     "imdbId": "tt39050081"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/AelWRjxneRgBprJhrXpdAwMSbVe.jpg",
+      "/mqgLtp3fiztTzF4FtmlwSp02Srd.jpg",
+      "/f0OYxttkl1ayPesgbVdz9dIhOpz.jpg",
+      "/djj3LGqRVUj5f3qXelAQ2NuMCCe.jpg",
+      "/vzR8d8dfep5u4zj98Ax3E6MU06X.jpg",
+      "/fqSOHtrOgPgoEFw4DakhQxLNHTP.jpg",
+      "/jFDKYw4MI6rAlN7ytTE9Y2ZUs5i.jpg",
+      "/pHAqAYPF6p3WH9WiwaC3Mo6RXAp.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Ute von Münchow-Pohl"
+    ],
+    "networks": [],
+    "posters": [
+      "/662i1camaFGBTbhy1KbXE738d54.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 50359,
+        "posterPath": "/2FrDmwXWjRE1zpNP288YncRt5RF.jpg",
+        "title": "Hop",
+        "type": "movie"
+      },
+      {
+        "id": 16394,
+        "posterPath": "/yAgVcU1BdPqvnyYnOkb1QtVNd5V.jpg",
+        "title": "Winnie the Pooh: Springtime with Roo",
+        "type": "movie"
+      },
+      {
+        "id": 522478,
+        "posterPath": "/cycDz68DtTjJrDJ1fV8EBq2Xdpb.jpg",
+        "title": "Peter Rabbit 2: The Runaway",
+        "type": "movie"
+      },
+      {
+        "id": 381719,
+        "posterPath": "/lugOvdaNpbVGQK9TyMRDiUbLtY6.jpg",
+        "title": "Peter Rabbit",
+        "type": "movie"
+      },
+      {
+        "id": 60897,
+        "posterPath": "/yjRcn8painrtKiOy0zagyAwH4IH.jpg",
+        "title": "Happiness Is a Warm Blanket, Charlie Brown",
+        "type": "movie"
+      },
+      {
+        "id": 597316,
+        "posterPath": "/uvbj8puRj37Pc8FS4rIfVeReYFF.jpg",
+        "title": "My Little Pony: A New Generation",
+        "type": "movie"
+      },
+      {
+        "id": 1029119,
+        "posterPath": "/hjVIpMS8gOEaLB87kpgEOqdDCrk.jpg",
+        "title": "Minions & More Volume 1",
+        "type": "movie"
+      },
+      {
+        "id": 638134,
+        "posterPath": "/gtwqIYSOCRwEndZTg9s6iWjEZc1.jpg",
+        "title": "Pets United",
+        "type": "movie"
+      },
+      {
+        "id": 686941,
+        "posterPath": "/fD68JTgLp9Sa5tgdYIdvxWgj9I0.jpg",
+        "title": "Dragons: Rescue Riders: Hunt for the Golden Dragon",
+        "type": "movie"
+      },
+      {
+        "id": 89473,
+        "posterPath": "/aZH3zVisuVAg6Krx3V1i4JVo9rN.jpg",
+        "title": "Tweety's High Flying Adventure",
+        "type": "movie"
+      },
+      {
+        "id": 586954,
+        "posterPath": "/saxPKOrN6rNScTicLpBDZw58Cw.jpg",
+        "title": "Latte and the Magic Waterstone",
+        "type": "movie"
+      },
+      {
+        "id": 513736,
+        "posterPath": "/8BqoJXMhrV9KfKmodPtyi67VgBG.jpg",
+        "title": "LEGO DC Comics Super Heroes: Aquaman - Rage of Atlantis",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Nadine Gottmann",
+      "Claudio Winter"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -76,16 +175,47 @@
     }
   ],
   "id": 1634572,
-  "keywords": [],
+  "keywords": [
+    "rabbit",
+    "golden egg",
+    "woman director"
+  ],
   "languages": [
     {
       "code": "de",
       "name": "German"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Derya Akyol",
+      "Senta Berger",
+      "Friedrich von Thun"
+    ],
+    "country": "Germany, Austria",
+    "director": "Ute von Münchow-Pohl",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Animation"
+    ],
+    "imdbId": "tt39050081",
+    "imdbRating": 9.2,
+    "imdbVotes": 7,
+    "language": "German",
+    "plot": "Just as Emmi, a young rabbit pupil, is declared the guardian of the magical Golden Egg, a group of daring badgers led by the determined Linda breaks into the rabbit school and kicks the rabbits out. And all this just before Easter...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzdmZDQ0Y2ItY2UwNS00OTI2LTgzNTAtNzQ1ZDU3N2YwZjMzXkEyXkFqcGc@._V1_QL75_UY562_CR8,0,380,562_.jpg",
+    "released": "25 Feb 2027",
+    "runtimeMinutes": 72,
+    "writers": [
+      "Nadine Gottmann",
+      "Claudio Winter"
+    ],
+    "year": "2027"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Die Häschenschule - Geheimnis um das Goldene Ei",
   "overview": "Rabbit girl Emmy is chosen as the new Guardian of the Golden Egg — the magical source of Easter — but she doubts she can live up to the legacy. Her worries grow when a group of badgers takes over the Rabbit School and steals the Egg. On her rescue mission, she uncovers a hidden truth: the badgers are trying to save their dying ancient tree, the heart of their world. Faced with an impossible choice, Emmy unites rabbits, foxes and badgers, proving that the true magic of Easter is courage, unity and sharing its light with all.",
-  "popularity": 0.6879,
+  "popularity": 1.6917,
   "posterPath": "/662i1camaFGBTbhy1KbXE738d54.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -113,7 +243,7 @@
   },
   "releaseDates": {},
   "runtime": 76,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": null,

@@ -42,6 +42,12 @@
       "id": 1096458,
       "name": "Koo Kyo-hwan",
       "profilePath": "/aFwCpSKPGFqoiTStY6ljXnD5CwH.jpg"
+    },
+    {
+      "character": "Jang Soo-ryeon",
+      "id": 4606573,
+      "name": "Kim So-wan",
+      "profilePath": "/yTyX7lzpWS5qgN5hWqQIKdvKQ5w.jpg"
     }
   ],
   "companies": [
@@ -62,7 +68,110 @@
     "imdbId": "tt43658893",
     "wikidataId": "Q140936452"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/8Qybglcd5IqksU7rNRvpvodtrpQ.jpg",
+      "/rm5vE5AgW2ChKIIBSEk8YQYsnWi.jpg",
+      "/z4ihLYeclAQjT3ccTH8D1V2QRr.jpg",
+      "/kvoNI7hWHhbra7TcV5nF1Te9RSa.jpg",
+      "/kvBwzTZqEwdAzhlYVwD8oVGg6Vn.jpg",
+      "/wbW53yPva0QnKkI2Pwo1Elj1eBa.jpg",
+      "/syrh8dc04OsKpi008y1LguRVjQD.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Yeon Sang-ho"
+    ],
+    "networks": [],
+    "posters": [
+      "/6DLBaO4pKBuEXeoHZCCpEVAqyKz.jpg",
+      "/aF9jMGzdStvkYaOExEQxI7MtSvc.jpg",
+      "/80JBx1myqFuXpw9CCn56EIFKsiI.jpg",
+      "/6HmrtLMNidfuGRiyivROLdQgOWy.jpg",
+      "/bmIiT0W8YJNV8KB3pvCrNwtgGV3.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1090,
+        "posterPath": "/7oaie3ZBc9UuWZLF24crro1pone.jpg",
+        "title": "The Thirteenth Floor",
+        "type": "movie"
+      },
+      {
+        "id": 635996,
+        "posterPath": "/c63KcoUHfr4c0BeeUzG2zB5qhuy.jpg",
+        "title": "Wonderland",
+        "type": "movie"
+      },
+      {
+        "id": 1023915,
+        "posterPath": "/l67ir3kU53FYd6Vjwhqrkih1H1P.jpg",
+        "title": "2073",
+        "type": "movie"
+      },
+      {
+        "id": 46041,
+        "posterPath": "/hWC6UXgbQZ7HNWbsD95F8gIoll5.jpg",
+        "title": "The Quiller Memorandum",
+        "type": "movie"
+      },
+      {
+        "id": 195276,
+        "posterPath": "/vEgquyjTJXuhYpacJIivoOmDUcs.jpg",
+        "title": "Montage",
+        "type": "movie"
+      },
+      {
+        "id": 858035,
+        "posterPath": "/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+        "title": "Klara and the Sun",
+        "type": "movie"
+      },
+      {
+        "id": 488621,
+        "posterPath": "/uKKXrkxlLXGhS6OtSUESe8NXKV5.jpg",
+        "title": "The Chase",
+        "type": "movie"
+      },
+      {
+        "id": 422619,
+        "posterPath": "/nTd0PBJkA1HLM9yImDnRZDzGAwb.jpg",
+        "title": "Jonathan",
+        "type": "movie"
+      },
+      {
+        "id": 227156,
+        "posterPath": "/dul62Av4pgi5x8LP7ELHzNyka9Z.jpg",
+        "title": "The Giver",
+        "type": "movie"
+      },
+      {
+        "id": 453405,
+        "posterPath": "/49hNtMyJ9Fbapgi2nATtuBYvtBz.jpg",
+        "title": "Gemini Man",
+        "type": "movie"
+      },
+      {
+        "id": 198663,
+        "posterPath": "/ode14q7WtDugFDp78fo9lCsmay9.jpg",
+        "title": "The Maze Runner",
+        "type": "movie"
+      },
+      {
+        "id": 302528,
+        "posterPath": "/x496Ip0weJYfsEX23eNyzG4MjXV.jpg",
+        "title": "Remember",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Ryu Yong-jae",
+      "Yeon Sang-ho"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -79,7 +188,10 @@
     }
   ],
   "id": 1584855,
-  "keywords": [],
+  "keywords": [
+    "artificial intelligence (a.i.)",
+    "based on novel or book"
+  ],
   "languages": [
     {
       "code": "ko",
@@ -114,9 +226,18 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "실낙원",
   "overview": "A bus full of children mysteriously vanishes. When an altered version of a grieving mother's son returns years later, she must grapple with the technologically revised reality she has created.",
-  "popularity": 2.2858,
+  "popularity": 2.299,
   "posterPath": "/6DLBaO4pKBuEXeoHZCCpEVAqyKz.jpg",
-  "rating": 5.5,
+  "primaryTrailer": {
+    "key": "Yhdt5zJ1_Jc",
+    "language": "en",
+    "name": "Official Trailer [Subtitled]",
+    "official": true,
+    "publishedAt": "2026-10-22",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 5.4,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -146,7 +267,7 @@
     }
   },
   "runtime": 101,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-11-06",
@@ -155,18 +276,60 @@
   "type": "movie",
   "videos": [
     {
+      "key": "2lAAm1dnh3c",
+      "language": "en",
+      "name": "\"Suspect\" Clip",
+      "official": true,
+      "publishedAt": "2026-11-06",
+      "size": 1080,
+      "type": "Clip"
+    },
+    {
+      "key": "U5QKCp2OvZ4",
+      "language": "en",
+      "name": "What makes us human? Hear from Yeon Sang-ho and the stars of Paradise Lost.",
+      "official": true,
+      "publishedAt": "2026-11-04",
+      "size": 1080,
+      "type": "Featurette"
+    },
+    {
+      "key": "Ho3VfWQx4L4",
+      "language": "en",
+      "name": "\"Police Station\" Clip",
+      "official": true,
+      "publishedAt": "2026-11-02",
+      "size": 1080,
+      "type": "Clip"
+    },
+    {
+      "key": "NKA91d_v4TQ",
+      "language": "en",
+      "name": "From master filmmaker Yeon Sang-ho, Paradise Lost opens in select theaters November 6. [Subtitled]",
+      "official": true,
+      "publishedAt": "2026-10-29",
+      "size": 1080,
+      "type": "Teaser"
+    },
+    {
       "key": "Yhdt5zJ1_Jc",
+      "language": "en",
       "name": "Official Trailer [Subtitled]",
       "official": true,
+      "publishedAt": "2026-10-22",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "ZpM8YNGNaow",
+      "language": "en",
       "name": "Int'l Trailer [Subtitled]",
       "official": true,
+      "publishedAt": "2026-08-03",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 2,
+  "voteCount": 7,
   "watchProviders": {}
 }

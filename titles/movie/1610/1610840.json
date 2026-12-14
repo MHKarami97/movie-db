@@ -44,7 +44,107 @@
     "imdbId": "tt34545743",
     "wikidataId": "Q140263795"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/1KeaFgD2u9kEpsP2xs1kXS9cTPQ.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "subash chandra"
+    ],
+    "networks": [],
+    "posters": [
+      "/ijhuSRwHwocOfGEV9hiAnQCOdmw.jpg",
+      "/uTejv7BVIHUhTVPRtehdp9oPP9f.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 119738,
+        "posterPath": "/lR1ssqRzslQx9WtTOKnfgqbNB1y.jpg",
+        "title": "Thunderstruck",
+        "type": "movie"
+      },
+      {
+        "id": 1028935,
+        "posterPath": "/5lDOz2zlfiprRYKAWUJRkdSaWhl.jpg",
+        "title": "Holiday Harmony",
+        "type": "movie"
+      },
+      {
+        "id": 1022964,
+        "posterPath": "/of6Ds591FJTKoBHYjDFzH6jlTyK.jpg",
+        "title": "Candy Cane Lane",
+        "type": "movie"
+      },
+      {
+        "id": 1618945,
+        "posterPath": "/9wBzRaeWfELNOPmcvOVTmB3kDEl.jpg",
+        "title": "Yoh! Bestie",
+        "type": "movie"
+      },
+      {
+        "id": 627103,
+        "posterPath": "/5NyNfNop1gOLapYUdCA2VwCwbvk.jpg",
+        "title": "Love, Weddings & Other Disasters",
+        "type": "movie"
+      },
+      {
+        "id": 18974,
+        "posterPath": "/1Zdbxszx6CL1SyZJwlScPMQbEMm.jpg",
+        "title": "The 3 Worlds of Gulliver",
+        "type": "movie"
+      },
+      {
+        "id": 400190,
+        "posterPath": "/tJJfrB3oHWK3KjzUUfZKatUIvfF.jpg",
+        "title": "Secret Summer",
+        "type": "movie"
+      },
+      {
+        "id": 932430,
+        "posterPath": "/zVgRfuBvsFTU4mFvDt1Qlqo1CRo.jpg",
+        "title": "Prom Pact",
+        "type": "movie"
+      },
+      {
+        "id": 366018,
+        "posterPath": "/uetNOoUIwmeavHYnimc8B9tnDOq.jpg",
+        "title": "A Christmas Melody",
+        "type": "movie"
+      },
+      {
+        "id": 26014,
+        "posterPath": "/5RDn658gFZiz9iVD3QonTufuZh4.jpg",
+        "title": "Good Advice",
+        "type": "movie"
+      },
+      {
+        "id": 399218,
+        "posterPath": "/A15APXObFPol0J1YqHp1nbAe1A7.jpg",
+        "title": "Whisky Galore",
+        "type": "movie"
+      },
+      {
+        "id": 2611,
+        "posterPath": "/rfHLYKddffTEfPbnXNrp8Oc4Owj.jpg",
+        "title": "Only the Lonely",
+        "type": "movie"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Cipher Soul",
+        "content": "The film is just okay. It started off well, but I didn't expect the ending to be so poor. The way the girl's father upon learning about the young man's behavior and realizing his daughter wasn't happy suddenly has a change of heart and decides to let them marry for the sake of his daughter's well being, feels rather cliché and predictable.",
+        "url": "https://www.themoviedb.org/review/6ad51abc06822e9510033348"
+      }
+    ],
+    "writers": [
+      "subash chandra",
+      "Anurag Kautoori",
+      "Sairam Ijju"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -68,11 +168,37 @@
       "name": "Telugu"
     }
   ],
+  "omdb": {
+    "actors": [],
+    "country": "India",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Comedy",
+      "Family",
+      "Romance"
+    ],
+    "imdbId": "tt34545743",
+    "language": "Telugu",
+    "plot": "In the picturesque Godavari villages, a kind-hearted auto driver and a spirited college girl fall in love, but their bond is tested by her father's expectations and unforeseen challenges.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTcxNTRhMTItN2YzNS00ODhmLWIzODUtNTFiNmU1Yzg3Njc1XkEyXkFqcGc@._V1_SX300.jpg",
+    "writers": [],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Godari Gattupaina",
   "overview": "In the picturesque Godavari villages, a kind-hearted auto driver and a spirited college girl fall in love, but their bond is tested by her father's expectations and unforeseen challenges.",
-  "popularity": 1.3021,
+  "popularity": 2.2595,
   "posterPath": "/ijhuSRwHwocOfGEV9hiAnQCOdmw.jpg",
-  "rating": 5.7,
+  "primaryTrailer": {
+    "key": "fuwCjRfDUFI",
+    "language": "en",
+    "name": "Godari Gattupaina - Official Trailer | Sumanth Prabhas, Nidhi Pradeep | Subash Chandra",
+    "official": true,
+    "publishedAt": "2026-04-27",
+    "size": 2160,
+    "type": "Trailer"
+  },
+  "rating": 5.6,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -97,7 +223,7 @@
   },
   "releaseDates": {},
   "runtime": 148,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -107,17 +233,23 @@
   "videos": [
     {
       "key": "fuwCjRfDUFI",
+      "language": "en",
       "name": "Godari Gattupaina - Official Trailer | Sumanth Prabhas, Nidhi Pradeep | Subash Chandra",
       "official": true,
+      "publishedAt": "2026-04-27",
+      "size": 2160,
       "type": "Trailer"
     },
     {
       "key": "sV3JZn5Je8M",
+      "language": "en",
       "name": "Godari Gattupaina - Official Teaser | Sumanth Prabhas, Nidhi Pradeep | Naga Vamshi | Subash Chandra",
       "official": true,
+      "publishedAt": "2026-01-02",
+      "size": 2160,
       "type": "Teaser"
     }
   ],
-  "voteCount": 8,
+  "voteCount": 9,
   "watchProviders": {}
 }

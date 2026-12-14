@@ -60,6 +60,42 @@
       "id": 2340625,
       "name": "Saranya Pradeep",
       "profilePath": "/zGdjxXehk4Bashdfq4DpOqnVzc6.jpg"
+    },
+    {
+      "character": "Vasanth",
+      "id": 3205334,
+      "name": "Pramod Panju",
+      "profilePath": "/2URHh4gn72VYlgrrZrNaEyXjpPh.jpg"
+    },
+    {
+      "character": "",
+      "id": 2262422,
+      "name": "Ramesh Indira",
+      "profilePath": "/5Vq2jrYVPviTqe7s7DcLrrq57Rx.jpg"
+    },
+    {
+      "character": "Bharathi's father",
+      "id": 6069341,
+      "name": "Ramki",
+      "profilePath": null
+    },
+    {
+      "character": "Tulasi",
+      "id": 1838563,
+      "name": "Shatru",
+      "profilePath": "/9VJhUHAh66pPsMUAgZ3Ik49lcRW.jpg"
+    },
+    {
+      "character": "Lenin's friend",
+      "id": 1638475,
+      "name": "Praveen",
+      "profilePath": "/aBegVOvddJViXAPBL5k8MXnZCYA.jpg"
+    },
+    {
+      "character": "",
+      "id": 3325187,
+      "name": "Vadlamani Srinivas",
+      "profilePath": "/AxSe41CKf4JdcN7DzaAFc8ymhV.jpg"
     }
   ],
   "companies": [
@@ -90,7 +126,99 @@
     "imdbId": "tt5256640",
     "wikidataId": "Q140423139"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/5P6jYac8MjxyIh0m9JO4K7MUeUc.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Murali Kishor Abburu"
+    ],
+    "networks": [],
+    "posters": [
+      "/4XBPNUVYrKbxkJGn53uFSz8VHsW.jpg",
+      "/xDMbD4tquYWmoY7LHxCOk8l9ZfB.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1636891,
+        "posterPath": "/kQbmqipH7YvmILnB0PF8faOEcUp.jpg",
+        "title": "Mexicali",
+        "type": "movie"
+      },
+      {
+        "id": 592643,
+        "posterPath": "/Foi2Via2fIACRJMB4934D5MP3j.jpg",
+        "title": "Embattled",
+        "type": "movie"
+      },
+      {
+        "id": 17186,
+        "posterPath": "/82dbqeFOA2iPhwWuciZItw1ELew.jpg",
+        "title": "Supercross",
+        "type": "movie"
+      },
+      {
+        "id": 1404304,
+        "posterPath": "/gmmCh2BvTKp0YGT2FYG0eOQJELi.jpg",
+        "title": "The Isolate Thief",
+        "type": "movie"
+      },
+      {
+        "id": 1292415,
+        "posterPath": "/7NrvUI3vnW8H3rD7ExKcTL7KRcQ.jpg",
+        "title": "Beast",
+        "type": "movie"
+      },
+      {
+        "id": 741067,
+        "posterPath": "/elZ6JCzSEvFOq4gNjNeZsnRFsvj.jpg",
+        "title": "Welcome to Sudden Death",
+        "type": "movie"
+      },
+      {
+        "id": 47837,
+        "posterPath": "/ta2ircBtQs8EZXe6QznCI5J6N3i.jpg",
+        "title": "The Fugitive Kind",
+        "type": "movie"
+      },
+      {
+        "id": 14842,
+        "posterPath": "/zcL30rZ71NfoCQtTwPlJiLI40qr.jpg",
+        "title": "44 Minutes: The North Hollywood Shoot-Out",
+        "type": "movie"
+      },
+      {
+        "id": 18133,
+        "posterPath": "/1a2DKDIvz0JdV2wtGzlKWnCbGtb.jpg",
+        "title": "The Program",
+        "type": "movie"
+      },
+      {
+        "id": 480823,
+        "posterPath": "/vaZgso4P0wW9IsXTzpOtfU0UxbD.jpg",
+        "title": "Dirt",
+        "type": "movie"
+      },
+      {
+        "id": 1387382,
+        "posterPath": "/cbryTyaWdqrKpQCw6K7zm2jrB5v.jpg",
+        "title": "Hunting Season",
+        "type": "movie"
+      },
+      {
+        "id": 1319951,
+        "posterPath": "/uSi5qNogYZDjvqOk4TeVeUghCWD.jpg",
+        "title": "40 Acres",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Murali Kishor Abburu"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -107,7 +235,9 @@
     }
   ],
   "id": 1408170,
-  "keywords": [],
+  "keywords": [
+    "urban to rural transition"
+  ],
   "languages": [
     {
       "code": "te",
@@ -124,7 +254,7 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "లెనిన్",
   "overview": "In a village trapped by generations of bloodshed, a determined young man dares to challenge the traditions fueling an endless cycle of violence.",
-  "popularity": 2.5943,
+  "popularity": 2.4927,
   "posterPath": "/rAHQviBq8Fxi20hNtHPGLnr4L0f.jpg",
   "primaryTrailer": {
     "key": "_d8Gw4ZkEqs",
@@ -167,7 +297,7 @@
     }
   },
   "runtime": 156,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Manodu Vasthunnadu",
   "theatricalDate": "2026-07-10",

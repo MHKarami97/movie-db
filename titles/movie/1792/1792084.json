@@ -12,9 +12,21 @@
       "id": 6535974,
       "name": "Nour Lazzem",
       "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6693817,
+      "name": "Habib Sammar",
+      "profilePath": null
     }
   ],
-  "companies": [],
+  "companies": [
+    {
+      "id": 321169,
+      "logoPath": "/jeGh8SNTx7Xfe67ldYzcmL5x06u.png",
+      "name": "Cherflix"
+    }
+  ],
   "countries": [
     {
       "code": "TN",
@@ -22,8 +34,104 @@
     }
   ],
   "digitalDate": null,
-  "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "externalIds": {
+    "imdbId": "tt49984671",
+    "instagramId": "aranjthemovie"
+  },
+  "extra": {
+    "backdrops": [
+      "/nQUkhC92hAWlwhTFSH3ariyrsOc.jpg"
+    ],
+    "budget": 120,
+    "creators": [],
+    "directors": [
+      "Habib Galai"
+    ],
+    "networks": [],
+    "posters": [
+      "/72Z4FgGMAC2QMcaV5iGYLbVMH6u.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 763148,
+        "posterPath": "/dxWHyMY4HoXH8LiEhYlga2OtK5B.jpg",
+        "title": "Time Is Up",
+        "type": "movie"
+      },
+      {
+        "id": 761053,
+        "posterPath": "/fYtHxTxlhzD4QWfEbrC1rypysSD.jpg",
+        "title": "Gabriel's Inferno: Part III",
+        "type": "movie"
+      },
+      {
+        "id": 610781,
+        "posterPath": "/nKOHCFfMsTSpLAIQKMwXotdEggs.jpg",
+        "title": "See You Soon",
+        "type": "movie"
+      },
+      {
+        "id": 540023,
+        "posterPath": "/96snLzPYifC4FyL2uOnzo4DPgCv.jpg",
+        "title": "Wander Darkly",
+        "type": "movie"
+      },
+      {
+        "id": 665894,
+        "posterPath": "/hqqEHkLUdOyoDYcvXi0lUEeQ748.jpg",
+        "title": "Really Love",
+        "type": "movie"
+      },
+      {
+        "id": 745376,
+        "posterPath": "/xyGsnp4Ld5PmJYYWnfuYYoENhHt.jpg",
+        "title": "Hello, Goodbye, and Everything in Between",
+        "type": "movie"
+      },
+      {
+        "id": 364733,
+        "posterPath": "/cXyObe5aB63ueOndEXxXabgAvIi.jpg",
+        "title": "Blind",
+        "type": "movie"
+      },
+      {
+        "id": 31005,
+        "posterPath": "/2euV4acuuf7HulTNVwkMYSZ6IOp.jpg",
+        "title": "Moonlight Mile",
+        "type": "movie"
+      },
+      {
+        "id": 426203,
+        "posterPath": "/fQeaB97z2g0vdu0tvu0T9me1aJF.jpg",
+        "title": "Love Everlasting",
+        "type": "movie"
+      },
+      {
+        "id": 653665,
+        "posterPath": "/evH5FR3TGbRDWfftpdpQf5jIq5T.jpg",
+        "title": "Farewell Amor",
+        "type": "movie"
+      },
+      {
+        "id": 77985,
+        "posterPath": "/tWDuhuZaH6lsCnkBYXuWxJPJnkI.jpg",
+        "title": "Maria's Lovers",
+        "type": "movie"
+      },
+      {
+        "id": 1281195,
+        "posterPath": "/y23B9EnC0LDw8zMKlpXJauyLH7k.jpg",
+        "title": "Truly Naked",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Edem Touhemi",
+      "Habib Galai"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -45,8 +153,9 @@
   ],
   "originalTitle": "Aranj",
   "overview": "Adapted from the poetry collection Wild Oranges and White Flowers, ARANJ delves into the fractured psyche of Edem, an introspective writer grappling with the aftermath of a passionate yet devastating bond with Lina, an elusive violinist. As unspoken words, pride, and psychological decay unravel their intimacy against the raw, sun-drenched landscapes of northern Tunisia, Edem is confronted by a harrowing truth: he is neither her first artistic casualty nor her last. A visceral exploration of memory, toxic devotion, and the wreckage of the right people meeting in the wrong state of mind.",
-  "popularity": 0.0961,
+  "popularity": 0.0668,
   "posterPath": "/72Z4FgGMAC2QMcaV5iGYLbVMH6u.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -72,7 +181,7 @@
   },
   "releaseDates": {},
   "runtime": 50,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,
@@ -82,8 +191,11 @@
   "videos": [
     {
       "key": "-fOubHbjQuE",
+      "language": "en",
       "name": "الفلم التونسي \"أرنج\"- ARANJ TEASER",
       "official": false,
+      "publishedAt": "2026-08-29",
+      "size": 2160,
       "type": "Clip"
     }
   ],

@@ -60,6 +60,24 @@
       "id": 4648329,
       "name": "Andre Williams",
       "profilePath": "/s29eB7Jzw3H8IPHf7wp18cpT7GF.jpg"
+    },
+    {
+      "character": "Craig",
+      "id": 1485112,
+      "name": "Ryan Monolopolus",
+      "profilePath": "/uiOy9PsPJ0W3HJQlNdJ7xEaI26V.jpg"
+    },
+    {
+      "character": "Jade Keppler",
+      "id": 2872935,
+      "name": "Jessie Vaughn",
+      "profilePath": "/bIJIklEEfS5Rwz5eakzaXjLOV2V.jpg"
+    },
+    {
+      "character": "Officer Harris",
+      "id": 5387161,
+      "name": "Hasani Vibez Comer",
+      "profilePath": "/zZSOP3WrKF6Fv3b7Ylr9TsXSnEY.jpg"
     }
   ],
   "companies": [
@@ -72,24 +90,128 @@
       "id": 154812,
       "logoPath": null,
       "name": "Juniper Lane Productions"
+    },
+    {
+      "id": 3431,
+      "logoPath": "/bVTF0p5xlPfQhQIuBLr9BFtrKip.png",
+      "name": "Lifetime"
     }
   ],
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt38353630"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/o4e82ZB7XwZJvdLOUUgMzmevkvT.jpg",
+      "/kMRjXbZRBIRefJ30MA5yGH9rpUs.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Daniel Stine"
+    ],
+    "homepage": "https://www.mylifetime.com/movies/three-housewives-and-a-body",
+    "networks": [],
+    "posters": [
+      "/yOVwSvCm4jTeA8vzDVLJF4DlNA3.jpg",
+      "/zo6NjsW43vh0hdrrN92kKMwaWbn.jpg",
+      "/ifARJZuH9xBSuLQLTmbDlraGr9i.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 328480,
+        "posterPath": "/7FP3ot6HCmer086DGZNPDCCaJEj.jpg",
+        "title": "Kept Woman",
+        "type": "movie"
+      },
+      {
+        "id": 451156,
+        "posterPath": "/gKyvJ8u2US61pHR56C2DoVbwnu.jpg",
+        "title": "Infidelity in Suburbia",
+        "type": "movie"
+      },
+      {
+        "id": 673247,
+        "posterPath": "/mRCTWh1xd7BPorZmETnjzQVaj8W.jpg",
+        "title": "The Neighbor in the Window",
+        "type": "movie"
+      },
+      {
+        "id": 375846,
+        "posterPath": "/hlJSkTnCZsotjOJjAA5jrdckH0o.jpg",
+        "title": "Bad Sister",
+        "type": "movie"
+      },
+      {
+        "id": 665702,
+        "posterPath": "/xl2f13jqCdHdzVhL2d0Xn6L10WF.jpg",
+        "title": "Secrets at the Lake",
+        "type": "movie"
+      },
+      {
+        "id": 951368,
+        "posterPath": "/2OOYNZLKjdX8Z5KNyz7zZnHmodJ.jpg",
+        "title": "Your Boyfriend Is Mine",
+        "type": "movie"
+      },
+      {
+        "id": 1027497,
+        "posterPath": "/ra2UvHNvZ1oaneSa96I48G4sQ9N.jpg",
+        "title": "Hello",
+        "type": "movie"
+      },
+      {
+        "id": 15360,
+        "posterPath": "/dij60cVBL39B5t1SdGQr33APksC.jpg",
+        "title": "The Night Stalker",
+        "type": "movie"
+      },
+      {
+        "id": 966822,
+        "posterPath": "/8uolIihwip3a0OtQ5gLhjSh8URA.jpg",
+        "title": "Unit 234",
+        "type": "movie"
+      },
+      {
+        "id": 73336,
+        "posterPath": "/c8CJ02IoLDWeVoxnbpW3glB2rsi.jpg",
+        "title": "Buried Alive II",
+        "type": "movie"
+      },
+      {
+        "id": 540880,
+        "posterPath": "/dqxaCN9NFe0epEjZY4QIpxhU9yQ.jpg",
+        "title": "A Sister's Secret",
+        "type": "movie"
+      },
+      {
+        "id": 673228,
+        "posterPath": "/zk7fYRNr063kggg9Coy4zdHtaa0.jpg",
+        "title": "Is There a Killer in My Family?",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Lauren Greenwood"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
       "id": 53,
       "name": "Thriller"
+    },
+    {
+      "id": 10770,
+      "name": "TV Movie"
     }
   ],
   "id": 1744151,
@@ -100,11 +222,38 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Rachel Hendrix",
+      "Jessie Vaughn",
+      "Christie Osterhus"
+    ],
+    "country": "United States",
+    "director": "Daniel Stine",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Thriller"
+    ],
+    "imdbId": "tt38353630",
+    "imdbRating": 5.3,
+    "imdbVotes": 54,
+    "language": "English",
+    "plot": "Three suburban women-Lorelai, Ella, and Jackie-find their comfortable lives shattered when a masked intruder breaks into Jackie's house. In the chaos, Lorelai kills him while defending her friends. When the mask is removed, the in...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTI4MmIzODItNmM3MS00NWIxLWEzY2QtZGVhZmIwNzcyOWE2XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "rated": "TV-14",
+    "released": "01 Aug 2026",
+    "writers": [
+      "Lauren Greenwood"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Three Housewives and a Body",
   "overview": "Lorelai loves living in her neighborhood, right next to best friends Jackie and Ella. During girl's night at Jackie's house a home invasion goes terribly wrong when the three women accidentally kill a man.",
-  "popularity": 1.4142,
+  "popularity": 1.4598,
   "posterPath": "/zo6NjsW43vh0hdrrN92kKMwaWbn.jpg",
-  "rating": 5.7,
+  "primaryTrailer": null,
+  "rating": 6.3,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -133,7 +282,7 @@
     }
   },
   "runtime": 86,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -141,7 +290,7 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 6,
+  "voteCount": 7,
   "watchProviders": {
     "GB": {
       "ads": [],
@@ -188,9 +337,14 @@
       ],
       "flatrate": [
         {
-          "id": 157,
-          "logoPath": "/qZrPlzjZWFHSmvE3bQdRlFGy8iW.png",
-          "name": "Lifetime"
+          "id": 2055,
+          "logoPath": "/gaq44w5Jm2ilzLYylDPDRe03asZ.png",
+          "name": "Lifetime Movie Club Apple TV channel"
+        },
+        {
+          "id": 2089,
+          "logoPath": "/vqCS0xYK1KAZpbG8qoJ1kdnpXxR.png",
+          "name": "Lifetime Movie Club Amazon Channel"
         }
       ],
       "free": [

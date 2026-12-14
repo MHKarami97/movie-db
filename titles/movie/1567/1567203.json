@@ -14,16 +14,16 @@
       "profilePath": "/rcfTC3QneyjwgGZ9dpnJpu4ERyu.jpg"
     },
     {
-      "character": "Shinji Saruwatari",
-      "id": 566167,
-      "name": "Terunosuke Takezai",
-      "profilePath": "/jzYrnlwZ5eMSB9KF9UJsre32y1l.jpg"
-    },
-    {
       "character": "Kazuki Kondo",
       "id": 1650713,
       "name": "Shunsuke Tanaka",
       "profilePath": "/5W7vuBcB57lqQS2O7PuG5pRHF1X.jpg"
+    },
+    {
+      "character": "Shinji Saruwatari",
+      "id": 566167,
+      "name": "Terunosuke Takezai",
+      "profilePath": "/jzYrnlwZ5eMSB9KF9UJsre32y1l.jpg"
     },
     {
       "character": "Yukio Matsuura",
@@ -81,7 +81,106 @@
     "twitterId": "yakin_movie",
     "wikidataId": "Q138347959"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/mVTRBSzXOBBPZRZCD3Ax8bLXrcK.jpg",
+      "/fPRfRAPM26KUFE1IKM0d3cywNWN.jpg",
+      "/rID4t7wHp0IVqnVh2ZICO6Alwmz.jpg",
+      "/oDArYrRXG8QVlFyYIwtOolUKAOT.jpg",
+      "/dGolfd7eiUqu0qGEMWIsFKZ0tZg.jpg",
+      "/5pj5QXXbXOYxKNMvvhjUIeh9XVx.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Jirô Nagae"
+    ],
+    "homepage": "https://yakinjiken.com/",
+    "networks": [],
+    "posters": [
+      "/pPF3IMU5QZQ1DTyzDQhTDXIHaDR.jpg",
+      "/hpsZbno4qyEOieRFxocP9n1Cjnm.jpg",
+      "/2kitHnqtIKplMlfJDRsO8PhAJ3e.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 52408,
+        "posterPath": "/zJ16L8nW2ouQmV0DQ2yebICIPy6.jpg",
+        "title": "Tomie: Rebirth",
+        "type": "movie"
+      },
+      {
+        "id": 14217,
+        "posterPath": "/lFAnm6625uMUZ1Xkg1XxwlXBEE.jpg",
+        "title": "Reincarnation",
+        "type": "movie"
+      },
+      {
+        "id": 564176,
+        "posterPath": "/z1g9mqAoRtnNZTHvccgbNjwoba7.jpg",
+        "title": "Deadsight",
+        "type": "movie"
+      },
+      {
+        "id": 40387,
+        "posterPath": "/uuWf1nMHYkKegwJB0iOzbPuiKkO.jpg",
+        "title": "Night Watch",
+        "type": "movie"
+      },
+      {
+        "id": 1314829,
+        "posterPath": "/g1v1ogfa8PCvcYJ1JSmrqbcHMAP.jpg",
+        "title": "Monkey’s Magic Merry Go Round",
+        "type": "movie"
+      },
+      {
+        "id": 11366,
+        "posterPath": "/dS5ZG1qgjCIZWO1OvJOhbG46PaL.jpg",
+        "title": "Uzumaki",
+        "type": "movie"
+      },
+      {
+        "id": 340382,
+        "posterPath": "/l9cJ5PKEkVJb6YUCiURtcMbTQ5D.jpg",
+        "title": "Attack on Titan II: End of the World",
+        "type": "movie"
+      },
+      {
+        "id": 16221,
+        "posterPath": "/vEM9WY9ufaIeX8xHdHyJ8H2udNz.jpg",
+        "title": "Dororo",
+        "type": "movie"
+      },
+      {
+        "id": 1265800,
+        "posterPath": "/b3ZlT121rjvwtUfmyF83hZ5n6te.jpg",
+        "title": "House of Sayuri",
+        "type": "movie"
+      },
+      {
+        "id": 37618,
+        "posterPath": "/grAI6PofWfdW41bNUY5uKRiLn4z.jpg",
+        "title": "The Asphyx",
+        "type": "movie"
+      },
+      {
+        "id": 758724,
+        "posterPath": "/2DFkiExCtXcmpepQiLgkSQhxZu8.jpg",
+        "title": "The Cellar",
+        "type": "movie"
+      },
+      {
+        "id": 32051,
+        "posterPath": "/4ezD93ytLd8707j3Qvg53Mpz5ff.jpg",
+        "title": "Race with the Devil",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Yoshimasa Akamatsu"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -90,18 +189,51 @@
     }
   ],
   "id": 1567203,
-  "keywords": [],
+  "keywords": [
+    "based on video game"
+  ],
   "languages": [
     {
       "code": "ja",
       "name": "Japanese"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Takeo Gozu",
+      "Kotona Minami",
+      "Tetta Seki"
+    ],
+    "country": "Japan",
+    "director": "Jirô Nagae",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Horror"
+    ],
+    "imdbId": "tt38772539",
+    "language": "Japanese",
+    "plot": "A Japanese horror film about a college girl on a night shift, adapted from the game of the same name.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGJhZjZlNmQtYjRkNC00NmZiLThhZjktY2I5NGQ4NDI5NDMxXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "20 Feb 2026",
+    "runtimeMinutes": 99,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "夜勤事件",
   "overview": "Yukino, a part-time worker at a convenience store, and the strange experience she has when she encounters a mysterious customer in the middle of the night.",
-  "popularity": 2.0503,
+  "popularity": 2.415,
   "posterPath": "/pPF3IMU5QZQ1DTyzDQhTDXIHaDR.jpg",
-  "rating": 5,
+  "primaryTrailer": {
+    "key": "fcs8EM-PTYY",
+    "language": "en",
+    "name": "The Convenience Store | 夜勤事件 | In Theaters Feb 20th",
+    "official": false,
+    "publishedAt": "2025-10-23",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 5.1,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -130,7 +262,7 @@
     }
   },
   "runtime": 83,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -139,18 +271,15 @@
   "type": "movie",
   "videos": [
     {
-      "key": "lEe4MkN_ezE",
-      "name": "The Convenience Store (2026) 夜勤事件 - Movie Trailer - Far East Films",
-      "official": false,
-      "type": "Trailer"
-    },
-    {
       "key": "fcs8EM-PTYY",
+      "language": "en",
       "name": "The Convenience Store | 夜勤事件 | In Theaters Feb 20th",
       "official": false,
+      "publishedAt": "2025-10-23",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 14,
+  "voteCount": 16,
   "watchProviders": {}
 }

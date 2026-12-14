@@ -60,6 +60,18 @@
       "id": 1227780,
       "name": "Calum MacPherson",
       "profilePath": "/nscaj7kZ1csravzVZwkJxU33kcn.jpg"
+    },
+    {
+      "character": "Miss Valentine",
+      "id": 6381684,
+      "name": "Ailema De Sousa",
+      "profilePath": null
+    },
+    {
+      "character": "Patrick",
+      "id": 1375380,
+      "name": "Matt Brewer",
+      "profilePath": "/xs0lQhzqMMqpOK5JSf8BiBMDWYl.jpg"
     }
   ],
   "companies": [
@@ -99,7 +111,108 @@
     "imdbId": "tt20495188",
     "wikidataId": "Q136457045"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/9XmGoRkgf95I0yYjy1MvNSbO99G.jpg",
+      "/fBAj99OGL6UxuB0XEVxphwYr1Yl.jpg",
+      "/lcDAPSgGQLr4CZgwocjvwbs1RVh.jpg",
+      "/2wI7inf6SklA8hsCprYotkGzdkI.jpg",
+      "/21e8YYpzGWCl8Cv4CgG9efBJaTw.jpg",
+      "/4hA1o4QodLIuldHbR6gMzH90d2z.jpg",
+      "/hWhlXdvNW5sNjEDk35XTyeaGM9w.jpg",
+      "/xThdhmDS3IDnVsAL7AAXcfjm2II.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Petra Biondina Volpe"
+    ],
+    "networks": [],
+    "posters": [
+      "/mHgIMzNcRrGhhfrIyv7hi1gGzbT.jpg",
+      "/6fV4cDuSBR3nkkBm7yL4LCNa5RQ.jpg",
+      "/jkYlj27EjtY3pQgWvtVdEpnXC3G.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 530956,
+        "posterPath": "/8xiV8j18GhWnnrfMGaDR0E5oOif.jpg",
+        "title": "All Day and a Night",
+        "type": "movie"
+      },
+      {
+        "id": 506558,
+        "posterPath": "/ouf0Hq3dtyryraPAuEZAHSBwtLc.jpg",
+        "title": "O.G.",
+        "type": "movie"
+      },
+      {
+        "id": 692989,
+        "posterPath": "/lv8OxXYRQRfA08YJt6eatbPnzcT.jpg",
+        "title": "Lorelei",
+        "type": "movie"
+      },
+      {
+        "id": 645886,
+        "posterPath": "/1b3dNFDuE7i05TJlXrIC571yR01.jpg",
+        "title": "The Unforgivable",
+        "type": "movie"
+      },
+      {
+        "id": 645861,
+        "posterPath": "/tGOWLmvfmqqdkdHtK5PndZPAduQ.jpg",
+        "title": "South of Heaven",
+        "type": "movie"
+      },
+      {
+        "id": 28023,
+        "posterPath": "/7Odm3v1TZuH2JogmJhvQYvCD2Gl.jpg",
+        "title": "Riot in Cell Block 11",
+        "type": "movie"
+      },
+      {
+        "id": 565348,
+        "posterPath": "/y2nzyAsOufAhqEEhsr0ArTCQBPz.jpg",
+        "title": "Adopt a Highway",
+        "type": "movie"
+      },
+      {
+        "id": 20857,
+        "posterPath": "/9RMcwwnK8a9WCt8dVlwmtNsFCg3.jpg",
+        "title": "Hardball",
+        "type": "movie"
+      },
+      {
+        "id": 59569,
+        "posterPath": "/bGhq64TzH7i1jSmK0tYHbDmgzVQ.jpg",
+        "title": "Killer: A Journal of Murder",
+        "type": "movie"
+      },
+      {
+        "id": 18533,
+        "posterPath": "/6diyyGIbBNiANsdIaCGtyv4IofR.jpg",
+        "title": "Bronson",
+        "type": "movie"
+      },
+      {
+        "id": 28297,
+        "posterPath": "/xgmmXFbioGOXZTou2FS44yKa54r.jpg",
+        "title": "Brute Force",
+        "type": "movie"
+      },
+      {
+        "id": 1212271,
+        "posterPath": "/9XTM42IJST6lwPxtK2iUwNaFvCT.jpg",
+        "title": "Eleanor the Great",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Petra Biondina Volpe",
+      "Esther Bernstorff"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -117,8 +230,17 @@
   ],
   "originalTitle": "Frank & Louis",
   "overview": "Frank, serving a life sentence, takes a prison job caring for aging incarcerated men with Alzheimer’s and dementia. What begins as a self-interested bid for parole becomes a profound, transformative bond with fellow prisoner Louis, offering Frank a glimpse of redemption in an unforgiving place.",
-  "popularity": 1.1433,
+  "popularity": 1.2226,
   "posterPath": "/mHgIMzNcRrGhhfrIyv7hi1gGzbT.jpg",
+  "primaryTrailer": {
+    "key": "_n8o5rOmbvQ",
+    "language": "en",
+    "name": "FRANK & LOUIS Trailer | VIFF 2026",
+    "official": false,
+    "publishedAt": "2026-08-26",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -148,7 +270,7 @@
     }
   },
   "runtime": 95,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -158,14 +280,20 @@
   "videos": [
     {
       "key": "_n8o5rOmbvQ",
+      "language": "en",
       "name": "FRANK & LOUIS Trailer | VIFF 2026",
       "official": false,
+      "publishedAt": "2026-08-26",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "N9se7j-Wd30",
+      "language": "en",
       "name": "Meet the Artist 2026: Petra Biondina Volpe on “Frank & Louis”",
       "official": true,
+      "publishedAt": "2025-12-13",
+      "size": 1080,
       "type": "Featurette"
     }
   ],

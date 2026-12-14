@@ -60,6 +60,30 @@
       "id": 145776,
       "name": "Ingunn Beate Øyen",
       "profilePath": "/ncQTy3IDuff5SjWiqLLdKLRTdUC.jpg"
+    },
+    {
+      "character": "",
+      "id": 1144062,
+      "name": "Mattis Herman Nyquist",
+      "profilePath": "/rPS420CCVr2jRb2LLtttcDqzSn4.jpg"
+    },
+    {
+      "character": "",
+      "id": 563063,
+      "name": "Silje Breivik",
+      "profilePath": "/1YF8671oiTta70aOgAOZo0Qibcx.jpg"
+    },
+    {
+      "character": "",
+      "id": 1840930,
+      "name": "Synnøve Skarbø",
+      "profilePath": "/ceRjX6Al1sJTPYN6b4xW8veiVQZ.jpg"
+    },
+    {
+      "character": "",
+      "id": 6282785,
+      "name": "Lasse Gellein",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -79,12 +103,111 @@
       "name": "Truewest AS"
     }
   ],
-  "countries": [],
+  "countries": [
+    {
+      "code": "NO",
+      "name": "Norway"
+    }
+  ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt40598751"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/m4j4YTz3hQEWueAkNir9q1tqAWc.jpg",
+      "/1dRkH9RundiTFZrXMTOcv4rAUBc.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Petter Næss"
+    ],
+    "homepage": "https://www.nfi.no/filmer-og-serier/bygd-paa-kjaerlighet",
+    "networks": [],
+    "posters": [
+      "/zEe1oNjNu6P8q12xNxJZWB3CAgW.jpg",
+      "/sNSu0yidPiNq9MWYTTVdEur5A8q.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 829774,
+        "posterPath": "/zXr6AziPii0NFpbTANNpLrOPxRP.jpg",
+        "title": "Somewhere in Queens",
+        "type": "movie"
+      },
+      {
+        "id": 419459,
+        "posterPath": "/p7RVsyi67S95RyNJjX99E1MaOsA.jpg",
+        "title": "Landline",
+        "type": "movie"
+      },
+      {
+        "id": 27834,
+        "posterPath": "/qembyZYP4BSGoh9djmh8ga2nVfG.jpg",
+        "title": "CQ",
+        "type": "movie"
+      },
+      {
+        "id": 28059,
+        "posterPath": "/7PdRbG09K9JHYyOwwCSn3OdJb0N.jpg",
+        "title": "SubUrbia",
+        "type": "movie"
+      },
+      {
+        "id": 31459,
+        "posterPath": "/xmnZQwgNoTuzPr65QwLAEpFu9UP.jpg",
+        "title": "It Runs in the Family",
+        "type": "movie"
+      },
+      {
+        "id": 926008,
+        "posterPath": "/9YDW8dCrQyRpppK5985hKY1Mc8X.jpg",
+        "title": "The Beanie Bubble",
+        "type": "movie"
+      },
+      {
+        "id": 88057,
+        "posterPath": "/lRDn3rLSYPiLPurOOWYy3iCMFet.jpg",
+        "title": "A Beginner's Guide to Endings",
+        "type": "movie"
+      },
+      {
+        "id": 172631,
+        "posterPath": "/RiUNV96HPP14OfB7ILEOe2Vj26.jpg",
+        "title": "Family Weekend",
+        "type": "movie"
+      },
+      {
+        "id": 673159,
+        "posterPath": "/y5QXP7qdwtPRiZy6cQTjRoaTXuW.jpg",
+        "title": "Hooking Up",
+        "type": "movie"
+      },
+      {
+        "id": 356298,
+        "posterPath": "/f8PuoewhI3qeROdfXSw2Utjf1On.jpg",
+        "title": "Don't Think Twice",
+        "type": "movie"
+      },
+      {
+        "id": 30963,
+        "posterPath": "/bjXz1WkcaOMVZr70GIVqbQ2clWG.jpg",
+        "title": "Class Act",
+        "type": "movie"
+      },
+      {
+        "id": 261036,
+        "posterPath": "/4DpIWptBtqyeZD1mNS25N1XeZgI.jpg",
+        "title": "Match",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Susanne Skogstad"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -104,10 +227,41 @@
       "name": "Norwegian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Pål Sverre Hagen",
+      "Henrik Mestad",
+      "Vivild Falk Berg"
+    ],
+    "country": "Norway",
+    "director": "Petter Næss",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt40598751",
+    "language": "Norwegian",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTk4MjI2MTcyNV5BMl5BanBnXkFtZTgwNjMyNjMxMjE@._V1_QL75_UY280_CR70,0,280,280_.jpg",
+    "released": "29 Jan 2027",
+    "writers": [
+      "Susanne Skogstad"
+    ],
+    "year": "2027"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Bygd på kjærlighet",
   "overview": "\"Bygd på kjærlighet\" is based on the real events that led to the birth of Pizza Grandiosa. The film takes us back to the 80s, where a group of Westerners refuse to comply, and instead decide to stand together and take up the fight against the superior power in Oslo. With love, rage, creative inventions and a good dose of madness, they lay the foundation for what turned out to be one of Norway's most famous brands.  \"Bygd på kjærlighet\" is a humorous and heartwarming story about a group of people who can argue about most things, but stand together when it really matters.",
-  "popularity": 1.0847,
-  "posterPath": null,
+  "popularity": 2.6458,
+  "posterPath": "/zEe1oNjNu6P8q12xNxJZWB3CAgW.jpg",
+  "primaryTrailer": {
+    "key": "Ut2patZgj64",
+    "language": "en",
+    "name": "Bygd på kjærlighet | TEASER | På kino 29. januar",
+    "official": true,
+    "publishedAt": "2026-10-21",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -133,7 +287,7 @@
   },
   "releaseDates": {},
   "runtime": 105,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,
@@ -143,8 +297,11 @@
   "videos": [
     {
       "key": "Ut2patZgj64",
+      "language": "en",
       "name": "Bygd på kjærlighet | TEASER | På kino 29. januar",
       "official": true,
+      "publishedAt": "2026-10-21",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

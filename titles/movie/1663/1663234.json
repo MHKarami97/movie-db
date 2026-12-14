@@ -42,14 +42,104 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-03-17",
   "externalIds": {
     "imdbId": "tt40721456"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/b8l9BU1DUppYz9CqnbsKbyRai0z.jpg"
+    ],
+    "budget": 1200000,
+    "creators": [],
+    "directors": [
+      "Ashley Hays Wright"
+    ],
+    "networks": [],
+    "posters": [
+      "/faGb17pJnCPF7eA6RXqb2rIJH5S.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1698575,
+        "posterPath": "/YbC4SlzE030BgxWdKDdlatMh5W.jpg",
+        "title": "Snoopy Presents: There's No Place Like Home, Snoopy",
+        "type": "movie"
+      },
+      {
+        "id": 752455,
+        "posterPath": "/8ftutOnMM5JHl69mvkNbs8f1AUR.jpg",
+        "title": "Angela's Christmas Wish",
+        "type": "movie"
+      },
+      {
+        "id": 506596,
+        "posterPath": "/pQIKecVvsEEexALNuyPj9q4JmSN.jpg",
+        "title": "Ploey: You Never Fly Alone",
+        "type": "movie"
+      },
+      {
+        "id": 743439,
+        "posterPath": "/qHcn3PbjVHxBweDZxWpYH3JfugS.jpg",
+        "title": "PAW Patrol: Jet to the Rescue",
+        "type": "movie"
+      },
+      {
+        "id": 59777,
+        "posterPath": "/bU0F48vDuOf832V53NkzU6M74UU.jpg",
+        "title": "Popeye's Voyage: The Quest for Pappy",
+        "type": "movie"
+      },
+      {
+        "id": 882206,
+        "posterPath": "/vbc8H3SR3BM6TZkJw6UBN4ekdjK.jpg",
+        "title": "LOL Surprise: The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 991833,
+        "posterPath": "/dISGpQk5AdAbijIFoU9W90teMkU.jpg",
+        "title": "Cat Pack: A PAW Patrol Exclusive Event",
+        "type": "movie"
+      },
+      {
+        "id": 1093349,
+        "posterPath": "/dBeIdkiWzWhH5JynDvCDpwAqbY5.jpg",
+        "title": "Barbie: Skipper and the Big Babysitting Adventure",
+        "type": "movie"
+      },
+      {
+        "id": 81003,
+        "posterPath": "/xON7QZ6yHYt1S1Aji0wfGQ1a7ml.jpg",
+        "title": "Kung Fu Panda: Secrets of the Masters",
+        "type": "movie"
+      },
+      {
+        "id": 778855,
+        "posterPath": "/2v6f1EqTo4FUxVT9MDXpF6158AX.jpg",
+        "title": "Chickenhare and the Hamster of Darkness",
+        "type": "movie"
+      },
+      {
+        "id": 381693,
+        "posterPath": "/vwt9vCgiNiB9M9mASoRyPBpjJTK.jpg",
+        "title": "Kung Fu Panda: Secrets of the Scroll",
+        "type": "movie"
+      },
+      {
+        "id": 929563,
+        "posterPath": "/kU84ws397tokaTEWgHxw2bPDAMY.jpg",
+        "title": "Big City Greens the Movie: Spacecation",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -69,11 +159,40 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Ashley Hays Wright",
+      "Cadence Wright",
+      "David Owen Wright"
+    ],
+    "country": "United States",
+    "director": "Ashley Hays Wright",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Animation"
+    ],
+    "imdbId": "tt40721456",
+    "imdbRating": 4.1,
+    "imdbVotes": 865,
+    "language": "English",
+    "plot": "A story about love, overcoming fear, and learning not to judge others simply because they're different. Sometimes the things we're most afraid of turn out to be exactly what we needed all along.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjk5YzNhZmItNWU5ZS00NGFhLTk1NWYtYTcxZTljOTNmMTQxXkEyXkFqcGc@._V1_QL75_UY562_CR4,0,380,562_.jpg",
+    "released": "17 Mar 2026",
+    "runtimeMinutes": 67,
+    "writers": [
+      "Ashley Hays Wright",
+      "David Owen Wright",
+      "Scout Wright"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Pinecone",
   "overview": "Meet Pinecone in nineteenth century Ireland. A story is about love, overcoming fear and not judging others.",
-  "popularity": 0.5424,
+  "popularity": 1.2152,
   "posterPath": "/faGb17pJnCPF7eA6RXqb2rIJH5S.jpg",
-  "rating": 5.2,
+  "primaryTrailer": null,
+  "rating": 4.5,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -102,7 +221,7 @@
     }
   },
   "runtime": 67,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -110,6 +229,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 5,
+  "voteCount": 6,
   "watchProviders": {}
 }

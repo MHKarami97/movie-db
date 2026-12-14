@@ -68,7 +68,102 @@
     "imdbId": "tt44085358",
     "wikidataId": "Q141434997"
   },
-  "fetchedAt": 1796770576791,
+  "extra": {
+    "backdrops": [
+      "/Ac3AxAg9rhw4MO46bfKmO7QsJId.jpg",
+      "/jFG4BHWbkISWxK6zs3ionv06cgV.jpg",
+      "/6VO4CEt5Ni1DKDJukdwmKAZ4DZZ.jpg",
+      "/ySJb0xYROS4DmwG4PQ8ZBP5Y5kd.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Scot McFadyen",
+      "Sam Dunn"
+    ],
+    "networks": [],
+    "posters": [
+      "/rzwL0sYAn9DCwT17Ls2EIbbLU0w.jpg",
+      "/aN9GFinhoteFthrHGR5QPOg0GvP.jpg",
+      "/7FoNihuGcbhKsjLcCPalHZXq8Tf.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1447853,
+        "posterPath": "/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
+        "title": "Oasis: Don't Look Back in Anger",
+        "type": "movie"
+      },
+      {
+        "id": 127509,
+        "posterPath": "/NexnTuyXokEYori4efMBZRE1Cg.jpg",
+        "title": "Bad 25",
+        "type": "movie"
+      },
+      {
+        "id": 1022256,
+        "posterPath": "/oMpsswJv8x4vnOnIKqs4xJs2Kn3.jpg",
+        "title": "Selena Gomez: My Mind & Me",
+        "type": "movie"
+      },
+      {
+        "id": 1265066,
+        "posterPath": "/5Gw8IEDvKpi3PR39huGVhcW9oS9.jpg",
+        "title": "The Beach Boys",
+        "type": "movie"
+      },
+      {
+        "id": 574638,
+        "posterPath": "/ixxELBgYj9OH8hz0XCrcZOJpIx9.jpg",
+        "title": "Rolling Thunder Revue: A Bob Dylan Story by Martin Scorsese",
+        "type": "movie"
+      },
+      {
+        "id": 229296,
+        "posterPath": "/WxwzHNSumoYLP15QppvomGJJYr.jpg",
+        "title": "Justin Bieber's Believe",
+        "type": "movie"
+      },
+      {
+        "id": 79201,
+        "posterPath": "/vIIrzyd2RI5uXwVtvJm28gU34kK.jpg",
+        "title": "God Bless Ozzy Osbourne",
+        "type": "movie"
+      },
+      {
+        "id": 1171861,
+        "posterPath": "/DJ9wKCKIprMA3krenGOhNFqofU.jpg",
+        "title": "The Last Repair Shop",
+        "type": "movie"
+      },
+      {
+        "id": 1469239,
+        "posterPath": "/5aXoQYwaQ7JJVUWclHAEXJgiS2M.jpg",
+        "title": "Karol G: Tomorrow Was Beautiful",
+        "type": "movie"
+      },
+      {
+        "id": 32742,
+        "posterPath": "/u1x1J8O9mm7uMvFvbPQhaZerbSU.jpg",
+        "title": "Nirvana: Live! Tonight! Sold Out!!",
+        "type": "movie"
+      },
+      {
+        "id": 625561,
+        "posterPath": "/oNOXntnRY7dFrgu1x6bQQmWBVdu.jpg",
+        "title": "Travis Scott: Look Mom I Can Fly",
+        "type": "movie"
+      },
+      {
+        "id": 44848,
+        "posterPath": "/4ZFYFv4YOFZGzbAHUVJFBFI2AUa.jpg",
+        "title": "The Decline of Western Civilization Part III",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -88,11 +183,49 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Neil Peart",
+      "Geddy Lee",
+      "Alex Lifeson"
+    ],
+    "country": "Canada",
+    "director": "Sam Dunn, Scot McFadyen",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Documentary",
+      "Music"
+    ],
+    "imdbId": "tt44085358",
+    "imdbRating": 8.7,
+    "imdbVotes": 342,
+    "language": "English",
+    "plot": "Geddy Lee and Alex Lifeson team up with four revered drummers — Stewart Copeland, Danny Carey, Chad Smith, and Gavin Harrison — for an exhilarating and poignant tribute to late Rush legend Neil Peart.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTA3YzZkZWUtMWM4Zi00MmExLWI3MDctYzk1YjA3ZTk5ZDM0XkEyXkFqcGc@._V1_QL75_UY562_CR5,0,380,562_.jpg",
+    "released": "23 Sep 2026",
+    "runtimeMinutes": 106,
+    "writers": [
+      "Sam Dunn",
+      "Scot McFadyen",
+      "Mike Munn"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Neil Peart: No One's Disciple",
   "overview": "Geddy Lee and Alex Lifeson team up with four revered drummers — Stewart Copeland, Danny Carey, Chad Smith, and Gavin Harrison — for an exhilarating and poignant tribute to late Rush legend Neil Peart.",
-  "popularity": 1.2218,
+  "popularity": 1.5838,
   "posterPath": "/7FoNihuGcbhKsjLcCPalHZXq8Tf.jpg",
-  "rating": 7.2,
+  "primaryTrailer": {
+    "key": "3gkam227u_g",
+    "language": "en",
+    "name": "Neil Peart: No One's Disciple | Documentary Trailer",
+    "official": true,
+    "publishedAt": "2026-09-02",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 7.3,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -117,7 +250,7 @@
   },
   "releaseDates": {},
   "runtime": 108,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -127,11 +260,14 @@
   "videos": [
     {
       "key": "3gkam227u_g",
+      "language": "en",
       "name": "Neil Peart: No One's Disciple | Documentary Trailer",
       "official": true,
+      "publishedAt": "2026-09-02",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 5,
+  "voteCount": 6,
   "watchProviders": {}
 }

@@ -60,6 +60,48 @@
       "id": 1402786,
       "name": "Dan Nakagawa",
       "profilePath": null
+    },
+    {
+      "character": "Jurandir",
+      "id": 933728,
+      "name": "Jean Luís Amorim",
+      "profilePath": "/vQ4MhzvEKONwsEYX1WpHZ9HJum9.jpg"
+    },
+    {
+      "character": "Bigode",
+      "id": 2483820,
+      "name": "Carlos Gimenez",
+      "profilePath": null
+    },
+    {
+      "character": "Severina",
+      "id": 5966506,
+      "name": "Priscila Magella",
+      "profilePath": null
+    },
+    {
+      "character": "Tenente Sheila",
+      "id": 1731287,
+      "name": "Bárbara Salomé",
+      "profilePath": "/nCqFVReTJ0mw1DCIBYBtSbuHvsb.jpg"
+    },
+    {
+      "character": "Policial",
+      "id": 3017543,
+      "name": "Felipe Gomes",
+      "profilePath": null
+    },
+    {
+      "character": "Entregador",
+      "id": 5896331,
+      "name": "Lucas Rosário",
+      "profilePath": null
+    },
+    {
+      "character": "Segurança",
+      "id": 4451321,
+      "name": "Maurício Ramos",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -84,7 +126,97 @@
   "externalIds": {
     "imdbId": "tt39385358"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/c6gsplOYR1EPKmI8HBfbrlg7Laq.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Christian Duurvoort"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 159389,
+        "posterPath": "/3FF9YFuVvh5t393NxfME47wxqrZ.jpg",
+        "title": "TalhotBlond",
+        "type": "movie"
+      },
+      {
+        "id": 60573,
+        "posterPath": "/eOElJBqX7u8gz94oQ3UpzpbSPiG.jpg",
+        "title": "The Burning Bed",
+        "type": "movie"
+      },
+      {
+        "id": 463158,
+        "posterPath": "/sb7Pr5mS4l37gWOWcwVaFNclhZh.jpg",
+        "title": "My Dinner with Hervé",
+        "type": "movie"
+      },
+      {
+        "id": 67809,
+        "posterPath": "/jIVHUZYRGW7HHirQUTen4anfYZN.jpg",
+        "title": "Normal",
+        "type": "movie"
+      },
+      {
+        "id": 103648,
+        "posterPath": "/rgH4hyR25OE2AvuW55URkp8bmA.jpg",
+        "title": "Inherit the Wind",
+        "type": "movie"
+      },
+      {
+        "id": 33909,
+        "posterPath": "/gtonVdZZMWES6GyhasAX0xhUdrF.jpg",
+        "title": "Wall Street: Money Never Sleeps",
+        "type": "movie"
+      },
+      {
+        "id": 1128547,
+        "posterPath": "/mnNYETN1kxmf3DbUSDTGGaUBEHs.jpg",
+        "title": "Islands",
+        "type": "movie"
+      },
+      {
+        "id": 18684,
+        "posterPath": "/9iyvjDZgbbMTgoAbsVk7B4GvTjR.jpg",
+        "title": "Kid Galahad",
+        "type": "movie"
+      },
+      {
+        "id": 52615,
+        "posterPath": "/bsCYTME9KGpzPuH9uzGCzun9jta.jpg",
+        "title": "Meltdown: Days of Destruction",
+        "type": "movie"
+      },
+      {
+        "id": 348631,
+        "posterPath": "/6tNpD8NCMojed9X9bYyi4IrXpaI.jpg",
+        "title": "Gourmet Detective: A Healthy Place to Die",
+        "type": "movie"
+      },
+      {
+        "id": 492613,
+        "posterPath": "/9kX7Yew8IHsTtBsOcktA9BEjoNo.jpg",
+        "title": "The Parts You Lose",
+        "type": "movie"
+      },
+      {
+        "id": 590123,
+        "posterPath": "/wIJ9u8pL2Pi7bAfDto4mLTy9i9.jpg",
+        "title": "Aurora Teagarden Mysteries: A Very Foul Play",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Luis Cosme Pinto",
+      "Christian Duurvoort"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -101,17 +233,46 @@
     }
   ],
   "id": 1615319,
-  "keywords": [],
+  "keywords": [
+    "aggressive",
+    "anxious",
+    "absurd",
+    "critical",
+    "cliché",
+    "conceited"
+  ],
   "languages": [
     {
       "code": "pt",
       "name": "Portuguese"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Larissa Nunes",
+      "Daniel Rocha"
+    ],
+    "country": "Brazil",
+    "director": "Christian Duurvoort",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt39385358",
+    "imdbVotes": 8,
+    "language": "Portuguese",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTEzN2NmOWQtZGZmZC00ODNhLWJhMjctNjZmZWJjOGQ5NjljXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "26 Jan 2026",
+    "runtimeMinutes": 58,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Nossa Vizinhança",
   "overview": "",
-  "popularity": 0.7651,
+  "popularity": 3.0364,
   "posterPath": "/5ivxdAWTJf6YdQDBLmysTgJiqqh.jpg",
+  "primaryTrailer": null,
   "rating": 5.2,
   "regionGaps": {
     "AE": {
@@ -137,7 +298,7 @@
   },
   "releaseDates": {},
   "runtime": 58,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

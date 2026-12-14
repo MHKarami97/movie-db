@@ -21,7 +21,96 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Giovanni Dinatale"
+    ],
+    "networks": [],
+    "posters": [
+      "/tS0EgvmFJjmDPG5n6OHYbnH3Kx0.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 541660,
+        "posterPath": "/yAogxeovs5HpzhD4UbrDsSybtp7.jpg",
+        "title": "Loro",
+        "type": "movie"
+      },
+      {
+        "id": 1309584,
+        "posterPath": "/iRf1629G8Y5RiX10YuT29k8bpRA.jpg",
+        "title": "My Daughter",
+        "type": "movie"
+      },
+      {
+        "id": 41240,
+        "posterPath": "/jYFwFOkHwWxaStR21UIgdb96Gzh.jpg",
+        "title": "Bastard Out of Carolina",
+        "type": "movie"
+      },
+      {
+        "id": 14882,
+        "posterPath": "/gHu64aEbNpkKM8Hh2NFDu45y3B6.jpg",
+        "title": "Hounddog",
+        "type": "movie"
+      },
+      {
+        "id": 32075,
+        "posterPath": "/6Wx9oZ7WUoootNLv70EDq6nyDqW.jpg",
+        "title": "A Dry White Season",
+        "type": "movie"
+      },
+      {
+        "id": 530956,
+        "posterPath": "/8xiV8j18GhWnnrfMGaDR0E5oOif.jpg",
+        "title": "All Day and a Night",
+        "type": "movie"
+      },
+      {
+        "id": 283698,
+        "posterPath": "/pSLlzA8bJWaLjrm7F7IAhJiHNVi.jpg",
+        "title": "Hungry Hearts",
+        "type": "movie"
+      },
+      {
+        "id": 151138,
+        "posterPath": "/t3BdC8nEa8TlSg1EqXflhon1BHB.jpg",
+        "title": "The Visit",
+        "type": "movie"
+      },
+      {
+        "id": 20857,
+        "posterPath": "/9RMcwwnK8a9WCt8dVlwmtNsFCg3.jpg",
+        "title": "Hardball",
+        "type": "movie"
+      },
+      {
+        "id": 574436,
+        "posterPath": "/7fcIdggCiqoz3vddPhb9TkHlEYC.jpg",
+        "title": "Piranhas",
+        "type": "movie"
+      },
+      {
+        "id": 364223,
+        "posterPath": "/vlw625tmRD1qFIy4JiOZzQKc98P.jpg",
+        "title": "Strange Weather",
+        "type": "movie"
+      },
+      {
+        "id": 24186,
+        "posterPath": "/i7w5Q2HP3dI6UbN59l3ZL55weir.jpg",
+        "title": "The Safety of Objects",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Giovanni Dinatale"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -30,7 +119,9 @@
     }
   ],
   "id": 1711035,
-  "keywords": [],
+  "keywords": [
+    "luce dentro"
+  ],
   "languages": [
     {
       "code": "it",
@@ -39,8 +130,9 @@
   ],
   "originalTitle": "Luce Dentro",
   "overview": "",
-  "popularity": 0.2348,
+  "popularity": 0.4248,
   "posterPath": "/tS0EgvmFJjmDPG5n6OHYbnH3Kx0.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -66,7 +158,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,

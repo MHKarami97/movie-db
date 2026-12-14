@@ -62,16 +62,117 @@
   "externalIds": {
     "imdbId": "tt43386889"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Lucas Ferrugem"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1723460,
+        "posterPath": "/bKrqQGLlIM8qjCjWhHTg6AhrlsY.jpg",
+        "title": "A Toxic Love Story",
+        "type": "movie"
+      },
+      {
+        "id": 21710,
+        "posterPath": "/26KoTqt7297hMcyU98hzlENhZJc.jpg",
+        "title": "Fuck",
+        "type": "movie"
+      },
+      {
+        "id": 508003,
+        "posterPath": "/bc5kAqhNfLitH7zMlLvLRbxV0xD.jpg",
+        "title": "McQueen",
+        "type": "movie"
+      },
+      {
+        "id": 576017,
+        "posterPath": "/mDna51F8QfrJFZOgPGQUz3VKqsB.jpg",
+        "title": "For Sama",
+        "type": "movie"
+      },
+      {
+        "id": 1758536,
+        "posterPath": "/8MmN3JmgscGiAP3bUlrc2rLsGDq.jpg",
+        "title": "The Widower: 'Til Death Do Us Part",
+        "type": "movie"
+      },
+      {
+        "id": 72680,
+        "posterPath": "/gffJgLXQJUGAhIodvzormubuLHU.jpg",
+        "title": "The Curse of the Dragon",
+        "type": "movie"
+      },
+      {
+        "id": 1263766,
+        "posterPath": "/6XQ1WAbqhBMrEB1UAEiB8Hpy5Ge.jpg",
+        "title": "The Final: Attack on Wembley",
+        "type": "movie"
+      },
+      {
+        "id": 8940,
+        "posterPath": "/ektR7eqmndjaYlYPciy4tJfrgh7.jpg",
+        "title": "Tyson",
+        "type": "movie"
+      },
+      {
+        "id": 473415,
+        "posterPath": "/agHt57rWI2MvteLhuCXAJtWcKYL.jpg",
+        "title": "Voyeur",
+        "type": "movie"
+      },
+      {
+        "id": 1739206,
+        "posterPath": "/bUWHsZqPiYl8GwxhXA1nCdKRZbn.jpg",
+        "title": "Untold Mr. T: I Pity the Fool",
+        "type": "movie"
+      },
+      {
+        "id": 1684240,
+        "posterPath": "/d0pODTh6FOwn87iOeXGb7nKOdNT.jpg",
+        "title": "Jamie Vardy",
+        "type": "movie"
+      },
+      {
+        "id": 1015356,
+        "posterPath": "/qxzaYYRAH6gZoyJlnajCvYeL6Ms.jpg",
+        "title": "To Kill a Tiger",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Henrique B. Omegna",
+      "Renato Caruso"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
       "id": 99,
       "name": "Documentary"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
     }
   ],
   "id": 1699414,
-  "keywords": [],
+  "keywords": [
+    "el salvador",
+    "brasil paralelo",
+    "violência urbana",
+    "nayib bukele",
+    "segurança pública",
+    "crime organizado",
+    "combate ao crime",
+    "documentário investigativo"
+  ],
   "languages": [
     {
       "code": "es",
@@ -83,9 +184,10 @@
     }
   ],
   "originalTitle": "El Salvador: O Dia em que o Medo Mudou de Lado",
-  "overview": "",
-  "popularity": 0.3954,
+  "overview": "The documentary chronicles the social, political, and security transformation in El Salvador under the administration of President Nayib Bukele.",
+  "popularity": 0.6687,
   "posterPath": "/bg4KbU1M53QRFKGtoHOJPjFonbu.jpg",
+  "primaryTrailer": null,
   "rating": 8.3,
   "regionGaps": {
     "AE": {
@@ -110,15 +212,15 @@
     }
   },
   "releaseDates": {},
-  "runtime": null,
-  "schemaVersion": 2,
+  "runtime": 96,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
-  "title": "El Salvador: O Dia em que o Medo Mudou de Lado",
+  "title": "El Salvador: The Day Fear Changed Sides",
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 5,
+  "voteCount": 6,
   "watchProviders": {}
 }

@@ -67,7 +67,103 @@
     "imdbId": "tt35663059",
     "wikidataId": "Q140009921"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/9gBWv7nDp1oiB9GqNk14ajZ8IG7.jpg",
+      "/s5NIYJvgB7pSk2TzHOakjhUfmJ5.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Jared Cohn"
+    ],
+    "homepage": "https://www.vmiworldwide.com/index.php/films/detail?id=af81140d-b11c-f011-82a4-0e4a64f8a357",
+    "networks": [],
+    "posters": [
+      "/gkscqnZZrCT5lLsniw1KNL9iiJ0.jpg",
+      "/ilwhekC338Pj8xnTqDnO3HhVZGs.jpg",
+      "/eOXPFWFzMA3LKvfqrgHVJom7Bmb.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1482547,
+        "posterPath": "/cO7J0XSVKPlAjUCMWC7DVBn1Py2.jpg",
+        "title": "Zip Wire",
+        "type": "movie"
+      },
+      {
+        "id": 854467,
+        "posterPath": "/8y1rfKHot8DF0cQhGvKXtYsMjNx.jpg",
+        "title": "Indemnity",
+        "type": "movie"
+      },
+      {
+        "id": 1499984,
+        "posterPath": "/qLN16AeIjS5P5Kk5B6pBi1Mh1mi.jpg",
+        "title": "Gladiator Underground",
+        "type": "movie"
+      },
+      {
+        "id": 522016,
+        "posterPath": "/xef9Ht77B2igqZv754HNdW8qZCk.jpg",
+        "title": "The 355",
+        "type": "movie"
+      },
+      {
+        "id": 404733,
+        "posterPath": "/a0hTRjis1cxwmjOuBaS7WdDG3dj.jpg",
+        "title": "Overdrive",
+        "type": "movie"
+      },
+      {
+        "id": 25670,
+        "posterPath": "/n0WX6eIdIliKB66MI2MWZ3wHsoJ.jpg",
+        "title": "Foreign Correspondent",
+        "type": "movie"
+      },
+      {
+        "id": 1218628,
+        "posterPath": "/v3ETgv42JkchzAYK4ZDI5VvsY3w.jpg",
+        "title": "Trouble Man",
+        "type": "movie"
+      },
+      {
+        "id": 385687,
+        "posterPath": "/fiVW06jE7z9YnO4trhaMEdclSiC.jpg",
+        "title": "Fast X",
+        "type": "movie"
+      },
+      {
+        "id": 1294189,
+        "posterPath": "/eSS5mvSG84UUuvtbHel5Yu3Wik4.jpg",
+        "title": "The Mongoose",
+        "type": "movie"
+      },
+      {
+        "id": 981848,
+        "posterPath": "/5Z9KqbOA8WbInbmB0TsO62L7QIy.jpg",
+        "title": "Double Threat",
+        "type": "movie"
+      },
+      {
+        "id": 1236153,
+        "posterPath": "/pyok1kZJCfyuFapYXzHcy7BLlQa.jpg",
+        "title": "Mercy",
+        "type": "movie"
+      },
+      {
+        "id": 878183,
+        "posterPath": "/jhlc1nsD8nnnGymEFaZ0twMH6M6.jpg",
+        "title": "The Independent",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Chad Law",
+      "Josh Ridgway"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -80,16 +176,52 @@
     }
   ],
   "id": 1428857,
-  "keywords": [],
+  "keywords": [
+    "race against time",
+    "los angeles, california",
+    "criminal underworld",
+    "political corruption",
+    "missing daughter",
+    "ex special forces"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Jason Avalos",
+      "Adrian Avila",
+      "Cal Barnes"
+    ],
+    "country": "United States",
+    "director": "Jared Cohn",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "imdbId": "tt35663059",
+    "imdbRating": 2.9,
+    "imdbVotes": 248,
+    "language": "English",
+    "plot": "A former military woman takes on a ruthless criminal underworld in a race against time to find her missing daughter.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOGVmNzUzMzMtMDZjNS00OGM2LWEzODMtZmRhNzc5ZjM4NGRmXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "released": "28 May 2026",
+    "runtimeMinutes": 90,
+    "writers": [
+      "Chad Law",
+      "Jared Cohn",
+      "Josh Ridgway"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "On the Hunt",
   "overview": "A former military woman takes on a ruthless criminal underworld in a race against time to find her missing daughter.",
-  "popularity": 1.8139,
+  "popularity": 1.5726,
   "posterPath": "/gkscqnZZrCT5lLsniw1KNL9iiJ0.jpg",
   "primaryTrailer": {
     "key": "5okGj0_X8NM",
@@ -125,7 +257,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "When the hunter becomes hunted.",
   "theatricalDate": null,

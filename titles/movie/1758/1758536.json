@@ -16,14 +16,114 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-09-30",
   "externalIds": {
-    "imdbId": "tt44568097"
+    "imdbId": "tt44568097",
+    "wikidataId": "Q142446259"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/kejOti7YfpTr88Y4fWnd3UVDr8e.jpg",
+      "/nfPFXTxhkGj1Zy5QQFQPsz3DklA.jpg",
+      "/bZP7FkyRuhC8wb3qkDjTghOTHnU.jpg",
+      "/45Z8hQ48hhP5Rye775qGz1vdk8M.jpg",
+      "/qgNq8fazEQpsmNdp0RDr4kXsFio.jpg",
+      "/vIUvrYAuJTZP4HyegzlwXi2CBM7.jpg",
+      "/1q9fkQM2xO9eMeqvs9gdBApGTat.jpg",
+      "/dSmpSu1BE5N4gO0l8zR6kvgn7z7.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Chris Smith"
+    ],
+    "homepage": "https://www.netflix.com/title/81673050",
+    "networks": [],
+    "posters": [
+      "/8MmN3JmgscGiAP3bUlrc2rLsGDq.jpg",
+      "/8Su0FBxUP8ZwcrjtdCswpFlACis.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1723460,
+        "posterPath": "/bKrqQGLlIM8qjCjWhHTg6AhrlsY.jpg",
+        "title": "A Toxic Love Story",
+        "type": "movie"
+      },
+      {
+        "id": 473415,
+        "posterPath": "/agHt57rWI2MvteLhuCXAJtWcKYL.jpg",
+        "title": "Voyeur",
+        "type": "movie"
+      },
+      {
+        "id": 690596,
+        "posterPath": "/3td2LcbqYrQCSWjIhJjQfOsxrkJ.jpg",
+        "title": "Murder to Mercy: The Cyntoia Brown Story",
+        "type": "movie"
+      },
+      {
+        "id": 1461714,
+        "posterPath": "/6KpfMouMavYr1UwTz6612YhYjbs.jpg",
+        "title": "My Mom Jayne",
+        "type": "movie"
+      },
+      {
+        "id": 1400780,
+        "posterPath": "/5AFbcDGT78cLZTyHTSDBohczjuO.jpg",
+        "title": "Come See Me in the Good Light",
+        "type": "movie"
+      },
+      {
+        "id": 1662317,
+        "posterPath": "/veskdPx4YUTmkrFrTs6zRJ8VV4E.jpg",
+        "title": "The Crash",
+        "type": "movie"
+      },
+      {
+        "id": 1699155,
+        "posterPath": "/dOWWCLSwXS1MBtGEFeItbloiUEN.jpg",
+        "title": "Maternal Instinct",
+        "type": "movie"
+      },
+      {
+        "id": 810731,
+        "posterPath": "/7LDUzYcqmch380p725onQ5BhV9Y.jpg",
+        "title": "Why Did You Kill Me?",
+        "type": "movie"
+      },
+      {
+        "id": 477331,
+        "posterPath": "/8LDeHrG8RBluJ7IkPgBaOMkU3fl.jpg",
+        "title": "Long Shot",
+        "type": "movie"
+      },
+      {
+        "id": 1591516,
+        "posterPath": "/xCawp08whOaJS434IDlBytX7sSm.jpg",
+        "title": "Evil Influencer: The Jodi Hildebrandt Story",
+        "type": "movie"
+      },
+      {
+        "id": 1360610,
+        "posterPath": "/zQ32RXVzrNq93TgfKMP4Q3rkzDe.jpg",
+        "title": "The Menendez Brothers",
+        "type": "movie"
+      },
+      {
+        "id": 624372,
+        "posterPath": "/5d6QZNrZaccfc1fuIVoaLBAlTyK.jpg",
+        "title": "Ted Bundy: Mind of a Monster",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -32,7 +132,9 @@
     }
   ],
   "id": 1758536,
-  "keywords": [],
+  "keywords": [
+    "true crime"
+  ],
   "languages": [
     {
       "code": "en",
@@ -63,9 +165,18 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "The Widower: 'Til Death Do Us Part",
   "overview": "A journalist and a detective uncover the truth about a killer whose charm masked a trail of failed marriages and suspicious deaths.",
-  "popularity": 2.2868,
+  "popularity": 2.6786,
   "posterPath": "/8MmN3JmgscGiAP3bUlrc2rLsGDq.jpg",
-  "rating": 6.8,
+  "primaryTrailer": {
+    "key": "2Xn881UkR3s",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-09-02",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 6.6,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -94,7 +205,7 @@
     }
   },
   "runtime": 91,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -104,12 +215,15 @@
   "videos": [
     {
       "key": "2Xn881UkR3s",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-09-02",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 30,
+  "voteCount": 53,
   "watchProviders": {
     "AE": {
       "ads": [],

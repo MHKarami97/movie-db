@@ -60,6 +60,18 @@
       "id": 1655620,
       "name": "Fanny Carbonnel",
       "profilePath": null
+    },
+    {
+      "character": "Art Exhibition Guest",
+      "id": 3131597,
+      "name": "Toma Robinot",
+      "profilePath": null
+    },
+    {
+      "character": "Stagehand",
+      "id": 2661974,
+      "name": "Romain Lefebvre",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -119,7 +131,109 @@
     "imdbId": "tt37163509",
     "wikidataId": "Q138850159"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/hKV9IrDUAY8jGkvxDgcHyUxjSSW.jpg",
+      "/1xrQwkcF8HV0f3CfG0qOko9bRoy.jpg",
+      "/hheJnWl7ZRO43odiwU7T9yNfSqg.jpg",
+      "/xFpEEUugLY6An16s6IV9ySPpPet.jpg",
+      "/iBLfpvvpF7zd90UThvcJSGpQG8t.jpg",
+      "/mDq51miPyLE1P9bXwWopA27Dxv4.jpg",
+      "/k2542465cdF7BpcV5RdDWMrjboW.jpg",
+      "/tD57AJBVWgZEQpJkWIlPbRuYHNz.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Pierre Salvadori"
+    ],
+    "networks": [],
+    "posters": [
+      "/mWZGrkuSJyGfwIyuvgg8Wgm8GOX.jpg",
+      "/duUJuG7AGxmbuty2XoM7shr3KCO.jpg",
+      "/rDMOI9YnwxGBzES54ZA2S6XHuld.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 78206,
+        "posterPath": "/2wPrGdPG2Zn6vFSAMfWsrcTrQTr.jpg",
+        "title": "Chicken with Plums",
+        "type": "movie"
+      },
+      {
+        "id": 33665,
+        "posterPath": "/5i1331f4Q2sNHUp9X3BOwWPS2Gg.jpg",
+        "title": "Opening Night",
+        "type": "movie"
+      },
+      {
+        "id": 592480,
+        "posterPath": "/i6dlspGA6PS7eM2lOj4BMY65ndS.jpg",
+        "title": "Alice and the Mayor",
+        "type": "movie"
+      },
+      {
+        "id": 23210,
+        "posterPath": "/bROsFCnsHr0e09M7VA0aCcNF432.jpg",
+        "title": "Six Degrees of Separation",
+        "type": "movie"
+      },
+      {
+        "id": 599,
+        "posterPath": "/zt8aQ6ksqK6p1AopC5zVTDS9pKT.jpg",
+        "title": "Sunset Boulevard",
+        "type": "movie"
+      },
+      {
+        "id": 109,
+        "posterPath": "/fdIet3NSa27gobMbaUml66oCQNT.jpg",
+        "title": "Three Colors: White",
+        "type": "movie"
+      },
+      {
+        "id": 27019,
+        "posterPath": "/h62tGTMdVVUThFwl5b4EP18cBhb.jpg",
+        "title": "Céline and Julie Go Boating",
+        "type": "movie"
+      },
+      {
+        "id": 19597,
+        "posterPath": "/dGV6PP3m871ur8pUFWR3NUysTi2.jpg",
+        "title": "The Hedgehog",
+        "type": "movie"
+      },
+      {
+        "id": 72358,
+        "posterPath": "/hSxVSMHrW3epffELvi2CC5XdFXb.jpg",
+        "title": "A Thousand Words",
+        "type": "movie"
+      },
+      {
+        "id": 57157,
+        "posterPath": "/4tGMz5xUs9sk8X9B28G6UalHK1d.jpg",
+        "title": "Young Adult",
+        "type": "movie"
+      },
+      {
+        "id": 895659,
+        "posterPath": "/t5UGtAsH24q3t9GQpj0A7t9HXY9.jpg",
+        "title": "The Passengers of the Night",
+        "type": "movie"
+      },
+      {
+        "id": 1045842,
+        "posterPath": "/lmQCgF12UhvkZ8LCk6zDdNUCiRJ.jpg",
+        "title": "This is My Mother",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Pierre Salvadori",
+      "Benoît Graffin",
+      "Benjamin Charbit"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -132,7 +246,13 @@
     }
   ],
   "id": 1442669,
-  "keywords": [],
+  "keywords": [
+    "artist",
+    "clairvoyance",
+    "alcoholic",
+    "talking to one's dead wife",
+    "dead wife"
+  ],
   "languages": [
     {
       "code": "fr",
@@ -168,7 +288,7 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "La Vénus électrique",
   "overview": "A painter in 1928 Paris, unable to work since his wife’s death, unknowingly participates in fake spiritualist shows staged by a carnival worker. As he regains his inspiration, she falls in love with the man she is deceiving.",
-  "popularity": 2.5317,
+  "popularity": 2.4522,
   "posterPath": "/6mGCyYnuGpxGT3Wx4xuRMV20EEi.jpg",
   "primaryTrailer": {
     "key": "UduHymnELtA",
@@ -179,7 +299,7 @@
     "size": 1080,
     "type": "Trailer"
   },
-  "rating": 7.3,
+  "rating": 7.2,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -208,7 +328,7 @@
     }
   },
   "runtime": 122,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -226,6 +346,6 @@
       "type": "Trailer"
     }
   ],
-  "voteCount": 106,
+  "voteCount": 107,
   "watchProviders": {}
 }

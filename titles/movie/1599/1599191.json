@@ -47,7 +47,7 @@
       "character": "Zi Xin 紫芯-血祖妾室 (voice)",
       "id": 2721285,
       "name": "Zhixiao Liu",
-      "profilePath": "/lTQKoPykI3z9SkV9Jg2JlwruVPM.jpg"
+      "profilePath": null
     },
     {
       "character": "Lu Zhao 陆昭-玉剑门 (voice)",
@@ -60,6 +60,12 @@
       "id": 3434818,
       "name": "Qian Chen",
       "profilePath": "/yBEf8BrJC2ebm0KMp4FP2Ck2kYm.jpg"
+    },
+    {
+      "character": "Li Jiu 厉鸠-血星血卫(voice)",
+      "id": 5495713,
+      "name": "魏子童",
+      "profilePath": "/AsFXraChH90JWrQKhaq1amICST.jpg"
     }
   ],
   "companies": [
@@ -89,7 +95,100 @@
   "externalIds": {
     "imdbId": "tt47867242"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/rJT7ARv4G2sr1uTZnBEUSigg1hf.jpg",
+      "/mEbLMHjSCOsa9lABDpDcRrCtyiM.jpg",
+      "/9ko0GfyKQrV1sgTd33KxaVokkdC.jpg",
+      "/c4TkvRGVrghFY2qFKJ0SUwqtAiW.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "TouXiong Shi"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 795607,
+        "posterPath": "/g9SQCIGHDqol11QcymtDqMI7SCp.jpg",
+        "title": "Green Snake",
+        "type": "movie"
+      },
+      {
+        "id": 1144107,
+        "posterPath": "/dRCUBiTKtsmju3fmSS4MK0ywcqR.jpg",
+        "title": "The Legend of Hei 2",
+        "type": "movie"
+      },
+      {
+        "id": 74037,
+        "posterPath": "/jMThfUmAEsA0K1rZIjW3dqRXv2q.jpg",
+        "title": "Nezha Conquers the Dragon King",
+        "type": "movie"
+      },
+      {
+        "id": 663558,
+        "posterPath": "/np4ScPY04HESKBbpexwstKsipKe.jpg",
+        "title": "New Gods: Nezha Reborn",
+        "type": "movie"
+      },
+      {
+        "id": 635389,
+        "posterPath": "/eDq4dGgNHxPbT3Y5S6mfymsQ0rQ.jpg",
+        "title": "Jiang Ziya",
+        "type": "movie"
+      },
+      {
+        "id": 1155234,
+        "posterPath": "/wrJ3kO7iXgGGGH4aFJIJXpCJOZJ.jpg",
+        "title": "Endless Journey of Love",
+        "type": "movie"
+      },
+      {
+        "id": 980477,
+        "posterPath": "/fcs5AdCKliQaQgXsPS9kDejamIJ.jpg",
+        "title": "Ne Zha 2",
+        "type": "movie"
+      },
+      {
+        "id": 844075,
+        "posterPath": "/tW5dFOemV4d7hxTcVI2bu4u0C9z.jpg",
+        "title": "New Gods: Yang Jian",
+        "type": "movie"
+      },
+      {
+        "id": 21290,
+        "posterPath": "/lJJ5ePSlmx3BZ8jFPndboIA60iH.jpg",
+        "title": "Strings",
+        "type": "movie"
+      },
+      {
+        "id": 805051,
+        "posterPath": "/ArjU46Pq0TaPVhvjedZ0zfT82qM.jpg",
+        "title": "Welcome to Smelliville",
+        "type": "movie"
+      },
+      {
+        "id": 1304434,
+        "posterPath": "/mCa8Pb4L0X56gxV1sIQkLJ2RKz0.jpg",
+        "title": "Nobody",
+        "type": "movie"
+      },
+      {
+        "id": 1207123,
+        "posterPath": "/mTszIRmU7zKm4Nl03uEhlcQ5Dkz.jpg",
+        "title": "White Snake: Afloat",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Ma Hua",
+      "Ziyue Wang"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -110,11 +209,16 @@
     }
   ],
   "id": 1599191,
-  "keywords": [],
+  "keywords": [
+    "based on fairy tale",
+    "xianxia",
+    "based on tv series",
+    "oriental fantasy"
+  ],
   "languages": [
     {
       "code": "zh",
-      "name": "Mandarin"
+      "name": "Chinese"
     }
   ],
   "omdb": {
@@ -140,8 +244,9 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "仙逆剧场版：弑仙之战",
   "overview": "Trapped in a fatal pursuit within the Celestial Realm of Thunder, Wang Lin faces his ultimate crisis. Watch the underdog defy the odds, flip the script in a world-shaking counterattack, and achieve the ultimate, magnificent feat: SLAYING A CELESTIAL.",
-  "popularity": 3.4713,
+  "popularity": 3.13,
   "posterPath": "/cpgLuRAT8SW7YiZaBYUGZ43GiLL.jpg",
+  "primaryTrailer": null,
   "rating": 7.6,
   "regionGaps": {
     "AE": {
@@ -171,7 +276,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

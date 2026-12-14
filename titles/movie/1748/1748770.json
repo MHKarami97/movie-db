@@ -1,7 +1,13 @@
 {
   "backdropPath": "/yaSz3oTux37iNG0rQrY688sI1ZY.jpg",
   "cast": [],
-  "companies": [],
+  "companies": [
+    {
+      "id": 90409,
+      "logoPath": null,
+      "name": "Poulet-Malassis"
+    }
+  ],
   "countries": [
     {
       "code": "FR",
@@ -12,7 +18,100 @@
   "externalIds": {
     "imdbId": "tt44121911"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/yaSz3oTux37iNG0rQrY688sI1ZY.jpg",
+      "/plqrds2XtZ80ImXgFDil8ukMv6E.jpg",
+      "/yZSRUYcKtgntZK3QBbXp1KGWQGw.jpg",
+      "/fryOIs0Gemyg4MoRzlyYxyD0ea5.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Eric Baudelaire"
+    ],
+    "networks": [],
+    "posters": [
+      "/nnmaQXVUqd9glsE9xAAget5ut2f.jpg",
+      "/reG9dfrmQLtjzBuNUe05qEMzvTg.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 49650,
+        "posterPath": "/3XXWWVKbePGBu6Q7e0ngve5cwBB.jpg",
+        "title": "Daguerréotypes",
+        "type": "movie"
+      },
+      {
+        "id": 21925,
+        "posterPath": "/ljUamOgAyFoUcOAmVQdoYYwmqGh.jpg",
+        "title": "Naqoyqatsi",
+        "type": "movie"
+      },
+      {
+        "id": 130824,
+        "posterPath": "/tDaxB5juEGwXD7oZwh8IXsnisar.jpg",
+        "title": "As I Was Moving Ahead Occasionally I Saw Brief Glimpses of Beauty",
+        "type": "movie"
+      },
+      {
+        "id": 213831,
+        "posterPath": "/3hpSSMwwGYIAKqAJpxsbebd4cfZ.jpg",
+        "title": "Drew: The Man Behind the Poster",
+        "type": "movie"
+      },
+      {
+        "id": 1246596,
+        "posterPath": "/3clopfmZ8x6s1reWC6fxgXkysZz.jpg",
+        "title": "The Walking Dead: The Return",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 22521,
+        "posterPath": "/10HlzNT0pqblQKgfo8fe7vPNxvG.jpg",
+        "title": "Terror's Advocate",
+        "type": "movie"
+      },
+      {
+        "id": 51863,
+        "posterPath": "/pgxBgde0VpbbdpN6bL05gpMtlC9.jpg",
+        "title": "Seven Up!",
+        "type": "movie"
+      },
+      {
+        "id": 57656,
+        "posterPath": "/dAfdDSvP3teUKkEUfr0zMg0vRuT.jpg",
+        "title": "Dangerous Days: Making Blade Runner",
+        "type": "movie"
+      },
+      {
+        "id": 94623,
+        "posterPath": "/kv3tPDvWyGTQ2Nb66LTXwK18iXR.jpg",
+        "title": "Directed by John Ford",
+        "type": "movie"
+      },
+      {
+        "id": 1015606,
+        "posterPath": "/vQGgvXjoMZf8x1m3BHsMxVXPyck.jpg",
+        "title": "Obi-Wan Kenobi: A Jedi's Return",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -30,8 +129,9 @@
   ],
   "originalTitle": "Car la lune",
   "overview": "Éric Baudelaire teams up with students at the National Institute for Blind Youth in Paris, arming them with their own cameras and empowering them to find beauty and visual texture in the world around them. Performing music, making art, or bearing witness to the tiniest details of their surrounding environment, their expressions are woven together to create a complete, subjective cinematic universe unto itself, whether capturing the tactility of everyday objects or moments of gorgeous abstraction.",
-  "popularity": 0.3641,
-  "posterPath": "/reG9dfrmQLtjzBuNUe05qEMzvTg.jpg",
+  "popularity": 0.5184,
+  "posterPath": "/nnmaQXVUqd9glsE9xAAget5ut2f.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -61,7 +161,7 @@
     }
   },
   "runtime": 88,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

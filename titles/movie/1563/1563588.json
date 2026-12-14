@@ -120,7 +120,107 @@
     "imdbId": "tt37664358",
     "wikidataId": "Q138431022"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/7dvto6jc3R9w46uphDkupiLvqnv.jpg",
+      "/tiyqxH8FKSRnC9LHd0wBGPF2Fup.jpg",
+      "/7m9hKH0sYOgkmoetWSyQoouySVT.jpg",
+      "/3SNEP2bFRFe631divHjhVzT2MRB.jpg",
+      "/aW6sLdxOlSnpyQTBqrjPx5sz9Bz.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Juan Pablo Sallato"
+    ],
+    "networks": [],
+    "posters": [
+      "/9s3ZMPt7IpxN7CvfqegDK5EWsUa.jpg",
+      "/ew6wIffrirmWAu37Ae8CPeobt4.jpg",
+      "/q2kbu8S02g6UManbUgCTj806t3e.jpg",
+      "/gQZP9svHziNdd5w9sp3UMpwtiqj.jpg",
+      "/fQMrlwTEXxkoLhSIMfAKmlp363Q.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 595743,
+        "posterPath": "/6Y9fl8tD1xtyUrOHV2MkCYTpzgi.jpg",
+        "title": "SAS: Red Notice",
+        "type": "movie"
+      },
+      {
+        "id": 848439,
+        "posterPath": "/kXAc1LaxL64udWr9SOAHQwOBEG0.jpg",
+        "title": "Firebrand",
+        "type": "movie"
+      },
+      {
+        "id": 43549,
+        "posterPath": "/zy6hJYii2PJfMRoUBlULhfuLsgL.jpg",
+        "title": "The Experiment",
+        "type": "movie"
+      },
+      {
+        "id": 101056,
+        "posterPath": "/t7dKu2jxjkraa2LwrNrMaYB4TTD.jpg",
+        "title": "The Millionaire Tour",
+        "type": "movie"
+      },
+      {
+        "id": 321666,
+        "posterPath": "/u7fUBYTaRIg6fjWiBqiDGwzToYH.jpg",
+        "title": "600 Miles",
+        "type": "movie"
+      },
+      {
+        "id": 950063,
+        "posterPath": "/cd4n38adySpFP6ANJQBoNdgMJZ3.jpg",
+        "title": "The Devil You Know",
+        "type": "movie"
+      },
+      {
+        "id": 443072,
+        "posterPath": "/pOv76Cr5wHLUYyjHvk0C33GaWC8.jpg",
+        "title": "Fanny Lye Deliver'd",
+        "type": "movie"
+      },
+      {
+        "id": 1387382,
+        "posterPath": "/cbryTyaWdqrKpQCw6K7zm2jrB5v.jpg",
+        "title": "Hunting Season",
+        "type": "movie"
+      },
+      {
+        "id": 651589,
+        "posterPath": "/pUT5Fa1TskzkTmATpYGiW49PTEg.jpg",
+        "title": "Sky High",
+        "type": "movie"
+      },
+      {
+        "id": 615115,
+        "posterPath": "/nI9tlSTnSn3YWIQl8ir3I0CgNnz.jpg",
+        "title": "The Secrets We Keep",
+        "type": "movie"
+      },
+      {
+        "id": 1128546,
+        "posterPath": "/xle6jlJ7hldgVvfXvn6WfzyYOgl.jpg",
+        "title": "Barron's Cove",
+        "type": "movie"
+      },
+      {
+        "id": 190955,
+        "posterPath": "/7tMuywiZUoaAihEIkCu3BAL1xPC.jpg",
+        "title": "Blood Ties",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Luis Emilio Guzmán",
+      "Fernando Villagrán"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -144,11 +244,34 @@
       "name": "Spanish"
     }
   ],
+  "omdb": {
+    "actors": [],
+    "country": "Chile",
+    "director": "Juan Pablo Sallato",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt37664358",
+    "released": "01 Jan 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Hangar Rojo",
   "overview": "Chile, 1973. The military coup will force Jorge Silva, an Air Force captain, to face the unfolding horror. Inside a military base, he must choose between becoming part of the repression or helping those fighting to stay alive.",
-  "popularity": 1.5559,
+  "popularity": 2.1281,
   "posterPath": "/9s3ZMPt7IpxN7CvfqegDK5EWsUa.jpg",
-  "rating": 8.1,
+  "primaryTrailer": {
+    "key": "XT0Dd_ZUj9g",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": false,
+    "publishedAt": "2026-01-30",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 7.6,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -168,7 +291,7 @@
     "US": {
       "digitalDate": null,
       "gapDays": null,
-      "theatricalDate": null
+      "theatricalDate": "2027-01-15"
     }
   },
   "releaseDates": {
@@ -179,25 +302,29 @@
       "premiere": "2026-06-01"
     },
     "US": {
-      "premiere": "2026-04-12"
+      "premiere": "2026-04-12",
+      "theatrical": "2027-01-15"
     }
   },
   "runtime": 81,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
-  "theatricalDate": null,
+  "theatricalDate": "2027-01-15",
   "title": "The Red Hangar",
   "translations": {},
   "type": "movie",
   "videos": [
     {
       "key": "XT0Dd_ZUj9g",
+      "language": "en",
       "name": "Official Trailer",
       "official": false,
+      "publishedAt": "2026-01-30",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 17,
+  "voteCount": 25,
   "watchProviders": {}
 }

@@ -60,6 +60,18 @@
       "id": 5782716,
       "name": "Rafaël Krauze",
       "profilePath": null
+    },
+    {
+      "character": "Christian Morin",
+      "id": 146722,
+      "name": "Christian Morin",
+      "profilePath": "/7xDtdIE8N2G0RldWh4RoxtZZdeS.jpg"
+    },
+    {
+      "character": "Rudolph Keitel (Le Commandant)",
+      "id": 1258920,
+      "name": "Stefan Sattler",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -94,7 +106,100 @@
     "imdbId": "tt38566952",
     "wikidataId": "Q140914550"
   },
-  "fetchedAt": 1793504874718,
+  "extra": {
+    "backdrops": [
+      "/11jU44xHgFgPgvTnKFB0pMgd67Q.jpg",
+      "/aZF70EqY8qMfbL8MhT50rZjBqwU.jpg",
+      "/hS0nWqXa5Bcs0GvTUngvJTBQT6O.jpg",
+      "/fPNnsSuDwjZuTkegyv84phY5Lhc.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Alexandre Arcady"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 44164,
+        "posterPath": "/7iRACW1bYueLZJ7CpyWMJgB1Ta4.jpg",
+        "title": "Chaos",
+        "type": "movie"
+      },
+      {
+        "id": 895659,
+        "posterPath": "/t5UGtAsH24q3t9GQpj0A7t9HXY9.jpg",
+        "title": "The Passengers of the Night",
+        "type": "movie"
+      },
+      {
+        "id": 544415,
+        "posterPath": "/416Pzzz2xzkSEOdiGMz1EOrKcBm.jpg",
+        "title": "Tigertail",
+        "type": "movie"
+      },
+      {
+        "id": 113294,
+        "posterPath": "/wrsIUs4esWv3oncNpRI4ERon4bF.jpg",
+        "title": "Fast Girls",
+        "type": "movie"
+      },
+      {
+        "id": 669666,
+        "posterPath": "/jNhATWlOG7uUWzZOETLfEbXUkw4.jpg",
+        "title": "Home",
+        "type": "movie"
+      },
+      {
+        "id": 52717,
+        "posterPath": "/iOeAn1yxiBypmOVHBFimjnIeqx.jpg",
+        "title": "In Praise of Love",
+        "type": "movie"
+      },
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 95448,
+        "posterPath": "/asri7RwmdY5OMqlLED8CF92Hdc0.jpg",
+        "title": "The Minister",
+        "type": "movie"
+      },
+      {
+        "id": 78363,
+        "posterPath": "/uHBBHx7AXfk3tNhy3zYgF8DttYm.jpg",
+        "title": "My Little Princess",
+        "type": "movie"
+      },
+      {
+        "id": 1430820,
+        "posterPath": "/iqeF5Yr65hPlEJojJGESjVclf6h.jpg",
+        "title": "At Work",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 24747,
+        "posterPath": "/wzbV4jsCWZqOEAmyjjGemLNZbK7.jpg",
+        "title": "Bobby Jones: Stroke of Genius",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Alexandre Arcady",
+      "Martine Moriconi"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -112,9 +217,10 @@
   ],
   "originalTitle": "Fausse note",
   "overview": "In Paris, in 1990, an internationally renowned conductor gives his farewell concert at the Opéra-Comique. After the performance, an admirer manages to approach him. What seemed to be a chance encounter gradually transforms into a tense confrontation, revealing a long-buried shared past. As the night unfolds, memory, guilt, and the quest for justice resurface.",
-  "popularity": 0.4354,
+  "popularity": 0.3933,
   "posterPath": "/2xYwKUCmnO6Z7EJ6cS2oxTQzJfi.jpg",
-  "rating": 6.7,
+  "primaryTrailer": null,
+  "rating": 6.8,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -139,7 +245,7 @@
   },
   "releaseDates": {},
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

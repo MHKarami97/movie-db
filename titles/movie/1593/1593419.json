@@ -5,7 +5,7 @@
       "character": "Self - Director / Writer",
       "id": 5656,
       "name": "Noah Baumbach",
-      "profilePath": "/pNCt2m8jfiX3YOiCdnJT3OPxNvm.jpg"
+      "profilePath": "/jIeAFowGbCt5OSMI6to00QrIvXN.jpg"
     },
     {
       "character": "Self - Jay Kelly",
@@ -29,7 +29,7 @@
       "character": "Self - Producer",
       "id": 1425616,
       "name": "Amy Pascal",
-      "profilePath": "/cZ526e4oPN1i44Q0BxYW8nOtrzR.jpg"
+      "profilePath": "/texxoBV4naFHyuSii6jyxlfuEvK.jpg"
     },
     {
       "character": "Self - Production Designer",
@@ -60,6 +60,30 @@
       "id": 5669,
       "name": "Douglas Aibel",
       "profilePath": "/vpB6bSIQd4PODpr7mHRjDlXx2VF.jpg"
+    },
+    {
+      "character": "Self - Director of Photography",
+      "id": 969171,
+      "name": "Linus Sandgren",
+      "profilePath": "/ihiOYVxA7XwgSJva5C7HZuGopY5.jpg"
+    },
+    {
+      "character": "Self - Candy / Writer",
+      "id": 1246,
+      "name": "Emily Mortimer",
+      "profilePath": "/eEo8N3GW9L3woUH50Mn7mEAG0Z7.jpg"
+    },
+    {
+      "character": "Self - Liz",
+      "id": 4784,
+      "name": "Laura Dern",
+      "profilePath": "/gB9PnGEvxKg33OSlcqptQwTBwPE.jpg"
+    },
+    {
+      "character": "Self - Composer",
+      "id": 1533516,
+      "name": "Nicholas Britell",
+      "profilePath": "/AruRbW6IEk09KCFokffFecZIzZU.jpg"
     }
   ],
   "companies": [
@@ -72,7 +96,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2025-12-05",
@@ -80,7 +104,96 @@
     "imdbId": "tt39115217",
     "wikidataId": "Q137273828"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/tgjK8Uk6N8TzwjpkKAx1jcyrdit.jpg"
+    ],
+    "certification": "PG-13",
+    "creators": [],
+    "directors": [],
+    "homepage": "https://www.netflix.com/title/82128111",
+    "networks": [],
+    "posters": [
+      "/wdYWaCYcTmyAgTN2AHCrjYPi0cp.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 1214667,
+        "posterPath": "/78yTLvtsMntVN1cLfzBuZj870pe.jpg",
+        "title": "Making Squid Game: The Challenge",
+        "type": "movie"
+      },
+      {
+        "id": 1015606,
+        "posterPath": "/vQGgvXjoMZf8x1m3BHsMxVXPyck.jpg",
+        "title": "Obi-Wan Kenobi: A Jedi's Return",
+        "type": "movie"
+      },
+      {
+        "id": 939356,
+        "posterPath": "/fBJ5ZjFJ6IHQWz90SsW80PizVlF.jpg",
+        "title": "Marvel Studios Assembled: The Making of Eternals",
+        "type": "movie"
+      },
+      {
+        "id": 936643,
+        "posterPath": "/pQOLNPHe4rwXl3RpKNa0VWjYNLR.jpg",
+        "title": "Marvel Studios Assembled: The Making of Hawkeye",
+        "type": "movie"
+      },
+      {
+        "id": 869250,
+        "posterPath": "/kKG9gieki5wgEcVXLfnX1lbOcrO.jpg",
+        "title": "Being James Bond",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 14543,
+        "posterPath": "/fNG2JOskhQnttmAaj2knM5h59Io.jpg",
+        "title": "The Matrix Revisited",
+        "type": "movie"
+      },
+      {
+        "id": 1461714,
+        "posterPath": "/6KpfMouMavYr1UwTz6612YhYjbs.jpg",
+        "title": "My Mom Jayne",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 980017,
+        "posterPath": "/eIzPe62s12uHsIPhGWY1yp68DY9.jpg",
+        "title": "Marvel Studios Assembled: The Making of Doctor Strange in the Multiverse of Madness",
+        "type": "movie"
+      },
+      {
+        "id": 961722,
+        "posterPath": "/cVdkjqmIipF2DCvDwt16BRv7e9o.jpg",
+        "title": "Sidney",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -89,17 +202,43 @@
     }
   ],
   "id": 1593419,
-  "keywords": [],
+  "keywords": [
+    "making of"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "George Clooney",
+      "Laura Dern",
+      "Adam Sandler"
+    ],
+    "country": "United States",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Documentary"
+    ],
+    "imdbId": "tt39115217",
+    "imdbRating": 6.8,
+    "imdbVotes": 92,
+    "language": "English",
+    "plot": "Director Baumbach, Clooney, Sandler and others share behind-the-scenes insights from the first shot through the final line.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjlmOGRiYWQtMGViNy00MGEyLThjMzAtNTY0NjNlMzI5ZTVlXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "05 Dec 2025",
+    "runtimeMinutes": 51,
+    "writers": [],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "The Making of Jay Kelly",
   "overview": "From the immersive opening shot to the emotional final line, go behind the scenes with director Noah Baumbach, George Clooney, Adam Sandler and more.",
-  "popularity": 1.9019,
+  "popularity": 1.7727,
   "posterPath": "/wdYWaCYcTmyAgTN2AHCrjYPi0cp.jpg",
+  "primaryTrailer": null,
   "rating": 6.4,
   "regionGaps": {
     "AE": {
@@ -135,7 +274,7 @@
     }
   },
   "runtime": 51,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

@@ -47,7 +47,7 @@
       "character": "Concierge",
       "id": 1046550,
       "name": "Jürgen Heimüller",
-      "profilePath": null
+      "profilePath": "/1u3fckztM4049dmGFaBcz5ehbxA.jpg"
     },
     {
       "character": "",
@@ -60,12 +60,48 @@
       "id": 3134405,
       "name": "Thomas B. Hoffmann",
       "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 2219241,
+      "name": "Joshua Seelenbinder",
+      "profilePath": "/9Uqnfz5l9QPk76EVVjGSgOUT6IF.jpg"
+    },
+    {
+      "character": "",
+      "id": 5939027,
+      "name": "Pawel Morawiak",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 3077739,
+      "name": "Frederike Bohr",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 3721581,
+      "name": "Alexander Schuster",
+      "profilePath": "/hxmCRs3bFYc1foNPwWeY3bwKemC.jpg"
+    },
+    {
+      "character": "",
+      "id": 5939032,
+      "name": "Ulrich Wenzke",
+      "profilePath": null
+    },
+    {
+      "character": "Fyodor's Father",
+      "id": 943463,
+      "name": "Philip Lenkowsky",
+      "profilePath": "/1XXxBOgGrtRyUQahEb0CjTQBv0x.jpg"
     }
   ],
   "companies": [
     {
       "id": 221028,
-      "logoPath": null,
+      "logoPath": "/iPRHdrlJ9C9ZmPHgaQNy3bA0hJ3.png",
       "name": "Gold Rush Pictures"
     },
     {
@@ -98,7 +134,105 @@
     "imdbId": "tt18160728",
     "wikidataId": "Q135261831"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/gITd0SCmgSejNnHOTLxZOCnGPWa.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Małgorzata Szumowska",
+      "Michał Englert"
+    ],
+    "networks": [],
+    "posters": [
+      "/qAFXBq8i7GlT1GVLMuiFeytlhE6.jpg",
+      "/md8AzvXegcrZTfj8KIh2XwAfDmp.jpg",
+      "/bAB0ejAkBYLTVa33vdFqDu6KTtV.jpg",
+      "/dsx6tLeH2ePBEPijNpSoo2g9LqM.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 52679,
+        "posterPath": "/uKb5bFIwEzDtT3km99lqQBGNFCx.jpg",
+        "title": "The Last Command",
+        "type": "movie"
+      },
+      {
+        "id": 88875,
+        "posterPath": "/hFGpoV5hDewXyBvjd44ajO58Sxw.jpg",
+        "title": "The Effect of Gamma Rays on Man-in-the-Moon Marigolds",
+        "type": "movie"
+      },
+      {
+        "id": 1241983,
+        "posterPath": "/jnaOmD9PmAkNjgVtCn17o7clOYe.jpg",
+        "title": "Train Dreams",
+        "type": "movie"
+      },
+      {
+        "id": 267192,
+        "posterPath": "/f3KG63zvQGvakfwOTUb8ODgHEnP.jpg",
+        "title": "Genius",
+        "type": "movie"
+      },
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 975056,
+        "posterPath": "/uR7iQKPynetIxnbbWalF6OXbNcf.jpg",
+        "title": "Cabrini",
+        "type": "movie"
+      },
+      {
+        "id": 656968,
+        "posterPath": "/Aml2ZwT2Om8o0uLEx8w7jQF5Jzu.jpg",
+        "title": "FX's A Christmas Carol",
+        "type": "movie"
+      },
+      {
+        "id": 753336,
+        "posterPath": "/dY0m1fypdNPp61kcmLdsk7KIR7C.jpg",
+        "title": "Origin",
+        "type": "movie"
+      },
+      {
+        "id": 1233655,
+        "posterPath": "/s1SNVyTWWmvpWK439bOrRF9xywS.jpg",
+        "title": "Omaha",
+        "type": "movie"
+      },
+      {
+        "id": 423899,
+        "posterPath": "/uIzQ8zZ0rqjqqJUIpeeovtTryAa.jpg",
+        "title": "Victoria & Abdul",
+        "type": "movie"
+      },
+      {
+        "id": 589612,
+        "posterPath": "/cK5D0ss2LLSZtOZKvgOVTcCdXIE.jpg",
+        "title": "A Call to Spy",
+        "type": "movie"
+      },
+      {
+        "id": 430158,
+        "posterPath": "/v90nEr5JhLyOWnloKRlNWVrzhBp.jpg",
+        "title": "To Walk Invisible",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Kasper Bajon",
+      "Małgorzata Szumowska",
+      "Michał Englert",
+      "Bríd Arnstein"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -107,7 +241,15 @@
     }
   ],
   "id": 1478243,
-  "keywords": [],
+  "keywords": [
+    "based on novel or book",
+    "writer's block",
+    "woman director",
+    "19th century",
+    "russian literature",
+    "1860s",
+    "based on real person"
+  ],
   "languages": [
     {
       "code": "en",
@@ -122,9 +264,41 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Aimee Lou Wood",
+      "Johnny Flynn",
+      "Vicky Krieps"
+    ],
+    "awards": "1 nomination total",
+    "country": "United Kingdom, Poland, Germany",
+    "director": "Michal Englert, Malgorzata Szumowska",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Biography",
+      "Drama"
+    ],
+    "imdbId": "tt18160728",
+    "imdbRating": 6,
+    "imdbVotes": 58,
+    "language": "English, German, French",
+    "metascore": 62,
+    "plot": "The story of the courageous woman who saved the life of literary icon Fyodor Dostoevsky and, as the first woman to found her own publishing house, became a pioneer in the country's literary history.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDZlNDU0ZGMtMmVjMi00ZGIzLWExOTMtY2FmMWVhM2UzMzM2XkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "released": "04 Sep 2026",
+    "rtScore": 31,
+    "runtimeMinutes": 118,
+    "writers": [
+      "Brid Arnstein",
+      "Kasper Bajon",
+      "Michal Englert"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "The Idiot(s)",
   "overview": "Fyodor Dostoyevsky and his wife Anna travel to Europe for their honeymoon and end up staying in a health resort in Switzerland, only to return to Russia after four years. Fyedya can’t shake his roulette habit and keeps losing their money. His wife accepts this fate since he keeps assuring her that it’s all for inspiration and soon he shall write his to-be masterpiece, 'The Idiot'.",
-  "popularity": 0.8349,
+  "popularity": 1.5011,
   "posterPath": "/qAFXBq8i7GlT1GVLMuiFeytlhE6.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -160,7 +334,7 @@
     }
   },
   "runtime": 120,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2027-02-19",

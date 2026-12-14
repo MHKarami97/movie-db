@@ -29,7 +29,7 @@
       "character": "Janis",
       "id": 2670094,
       "name": "Anastasia Fauteck",
-      "profilePath": "/66SvKlhO4pp0gjHfEDxWsuLNySJ.jpg"
+      "profilePath": null
     },
     {
       "character": "Patti a los 25 años",
@@ -59,7 +59,61 @@
       "character": "Sofía",
       "id": 3205713,
       "name": "Carlota Callén",
-      "profilePath": "/fY7op5SAd194TizDmeutEFUgjEm.jpg"
+      "profilePath": null
+    },
+    {
+      "character": "Doctora Durán",
+      "id": 2169744,
+      "name": "María José Moreno",
+      "profilePath": "/bV3cE5wuoyBwzOzdDyQFREX9AEA.jpg"
+    },
+    {
+      "character": "Silvia",
+      "id": 144542,
+      "name": "Mayte Navales",
+      "profilePath": null
+    },
+    {
+      "character": "Dani (as Julio Bohigas)",
+      "id": 2020237,
+      "name": "Julio Bohigas-Couto",
+      "profilePath": "/f03QCJA1Cp12my7umZnDZMM1icI.jpg"
+    },
+    {
+      "character": "Ladrón",
+      "id": 2566949,
+      "name": "Samuel Miró",
+      "profilePath": null
+    },
+    {
+      "character": "Pepa",
+      "id": 6520746,
+      "name": "Sheila Niño",
+      "profilePath": null
+    },
+    {
+      "character": "Niño Poseído",
+      "id": 6520748,
+      "name": "Nathan Nkogo",
+      "profilePath": null
+    },
+    {
+      "character": "Mateo",
+      "id": 3575982,
+      "name": "Esteban Oliver",
+      "profilePath": null
+    },
+    {
+      "character": "Campos",
+      "id": 6520751,
+      "name": "José Luis Campos",
+      "profilePath": null
+    },
+    {
+      "character": "Doctor Martos",
+      "id": 6520752,
+      "name": "Roberto Reinoso",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -84,7 +138,98 @@
   "externalIds": {
     "imdbId": "tt36599947"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/9La8mRvH81YdUa6HwyQicVqIrUJ.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Miguel Ángel Lamata"
+    ],
+    "networks": [],
+    "posters": [
+      "/j5016vxLjYd5pmXezXNHYTbsjro.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 715123,
+        "posterPath": "/bXLVZGgLgd7OwbfP6fC5GCfrxuD.jpg",
+        "title": "Books of Blood",
+        "type": "movie"
+      },
+      {
+        "id": 772148,
+        "posterPath": "/aY450sO5nIlsB1I7NbJGCecNEkn.jpg",
+        "title": "The House of Snails",
+        "type": "movie"
+      },
+      {
+        "id": 467615,
+        "posterPath": "/jS47NI9UqtO17TvW6KTjiAT5Fd.jpg",
+        "title": "The Curse of Buckout Road",
+        "type": "movie"
+      },
+      {
+        "id": 709195,
+        "posterPath": "/9bpmojZqoclbXGcsG2VJq4GOWa3.jpg",
+        "title": "Legions",
+        "type": "movie"
+      },
+      {
+        "id": 1020696,
+        "posterPath": "/zeiwFQzyMNp6JBwCfSspG5ZcoLp.jpg",
+        "title": "Play Dead",
+        "type": "movie"
+      },
+      {
+        "id": 1356236,
+        "posterPath": "/hBJdzKPeDaC96AzlrtMWBomYSZV.jpg",
+        "title": "Saint Catherine",
+        "type": "movie"
+      },
+      {
+        "id": 1083858,
+        "posterPath": "/4c3rU9R5oYexKFWaAHAc195B0RN.jpg",
+        "title": "The Angry Black Girl and Her Monster",
+        "type": "movie"
+      },
+      {
+        "id": 681711,
+        "posterPath": "/xfv77EkP1CbOCi36LZWuWlvoL4o.jpg",
+        "title": "The Haunting of Alcatraz",
+        "type": "movie"
+      },
+      {
+        "id": 24740,
+        "posterPath": "/aUm4Jn9q55OhdHVzYWAUBXNY4G7.jpg",
+        "title": "The Entity",
+        "type": "movie"
+      },
+      {
+        "id": 70199,
+        "posterPath": "/t98G6rq7UpGGiFdURecUDCiBqaT.jpg",
+        "title": "Dead of Winter",
+        "type": "movie"
+      },
+      {
+        "id": 675024,
+        "posterPath": "/uoTPjx07dxTrC1g3dYeaS2WNVGL.jpg",
+        "title": "The Exorcism of Carmen Farias",
+        "type": "movie"
+      },
+      {
+        "id": 1299372,
+        "posterPath": "/wB5fVj1Se9TFt9q1CHAtoPiuMyZ.jpg",
+        "title": "The Wailing",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Mayte Navales"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -100,11 +245,46 @@
       "name": "Spanish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Amaia Salamanca",
+      "Eduardo Noriega",
+      "Cosette Silguero"
+    ],
+    "country": "Spain",
+    "director": "Miguel Ángel Lamata",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Horror"
+    ],
+    "imdbId": "tt36599947",
+    "imdbRating": 3.9,
+    "imdbVotes": 252,
+    "language": "Spanish",
+    "plot": "A singer's ghost haunts her former lover's mansion after she kills herself in his garden. Once treated as just a sexual object, her spirit now torments him and his family, seeking revenge.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjE5Mzc2MDAtNjg5OS00ZGZkLTk5ZWMtYzc0Yzg3ZjNiYTdmXkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+    "released": "22 Apr 2026",
+    "runtimeMinutes": 91,
+    "writers": [
+      "Mayte Navales"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "La ahorcada",
   "overview": "Rosa Martín, a singer-songwriter known as La Ahorcada, takes her own life in the garden of the man she loved, Fran, who treated her as nothing more than a sexual object. The ghost of La Ahorcada remains in Fran's mansion, refusing to be ignored and determined to teach him a lesson. Her obsession will end up turning the lives of Fran and his family into a living hell.",
-  "popularity": 1.263,
+  "popularity": 1.1543,
   "posterPath": "/j5016vxLjYd5pmXezXNHYTbsjro.jpg",
-  "rating": 5.6,
+  "primaryTrailer": {
+    "key": "bQOcBnTGpuk",
+    "language": "en",
+    "name": "LA AHORCADA. Tráiler oficial. 24 de abril en cines.",
+    "official": true,
+    "publishedAt": "2026-02-19",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 5.5,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -129,7 +309,7 @@
   },
   "releaseDates": {},
   "runtime": 91,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -139,11 +319,14 @@
   "videos": [
     {
       "key": "bQOcBnTGpuk",
+      "language": "en",
       "name": "LA AHORCADA. Tráiler oficial. 24 de abril en cines.",
       "official": true,
+      "publishedAt": "2026-02-19",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 67,
+  "voteCount": 69,
   "watchProviders": {}
 }

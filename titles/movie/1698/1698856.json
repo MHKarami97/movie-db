@@ -47,7 +47,7 @@
       "character": "Atrious",
       "id": 2873900,
       "name": "Bryan Barron",
-      "profilePath": "/pddlVRMQ7HbFzx476lc2xI7nqSI.jpg"
+      "profilePath": "/8lMC5A8ECRbC9IzkCFMhqyA6iQg.jpg"
     },
     {
       "character": "Wynne",
@@ -59,6 +59,12 @@
       "character": "Rik",
       "id": 1752240,
       "name": "Leo Christopher Sheridan",
+      "profilePath": null
+    },
+    {
+      "character": "Progenator",
+      "id": 2831424,
+      "name": "Martin Richard Chappell",
       "profilePath": null
     }
   ],
@@ -72,14 +78,115 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-05-22",
   "externalIds": {
     "imdbId": "tt41087705"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/m4wMut0xwEKuDNwhxg0GcqDBbJe.jpg",
+      "/3SHXFnKj69x7xJA2Q7FH3YQ9ki4.jpg",
+      "/uOQtyMV2G9yJvc0s14zmLoRC5H9.jpg",
+      "/hKYoCEmpfF3gd816FcFpLOu4Q85.jpg",
+      "/rDUCT64vvSUbSZWtvyOvZ6asfu9.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Marcel Walz"
+    ],
+    "homepage": "https://theasylum.cc/index.php/titles/detail?id=651",
+    "networks": [],
+    "posters": [
+      "/a77OcLmarwiBJakOPPC36m58t4L.jpg",
+      "/5BoP5TmqCnbjPGf7ROYm9LdxtKw.jpg",
+      "/7EkDTAiH6z2xNZFrkW1frYdG6j6.jpg",
+      "/7zEKXyiIfs4qMHO8SFMLu5TKo79.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 323027,
+        "posterPath": "/9EoqQuEZKmQIYjexoUbkxMcMCVr.jpg",
+        "title": "Justice League: Gods and Monsters",
+        "type": "movie"
+      },
+      {
+        "id": 618354,
+        "posterPath": "/n9GtiJiBETVFayQy7YnVdF9AucU.jpg",
+        "title": "Superman: Man of Tomorrow",
+        "type": "movie"
+      },
+      {
+        "id": 487186,
+        "posterPath": "/liLQ8EFzHN06eFZ9KQMDK6cmGaK.jpg",
+        "title": "Halo: Nightfall",
+        "type": "movie"
+      },
+      {
+        "id": 7450,
+        "posterPath": "/el2iHk3LTJWfEnwrvcRkvWY501G.jpg",
+        "title": "Titan A.E.",
+        "type": "movie"
+      },
+      {
+        "id": 9070,
+        "posterPath": "/pcLbHqs80dchv0byHivhdwHKEup.jpg",
+        "title": "Mighty Morphin Power Rangers: The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 422153,
+        "posterPath": "/udUnSnQKzYddDpU6WNdTMB5XVEE.jpg",
+        "title": "Hulk: Where Monsters Dwell",
+        "type": "movie"
+      },
+      {
+        "id": 270768,
+        "posterPath": "/mEtyZBbVl0sx0y1blYuVDgeNLkr.jpg",
+        "title": "Daredevil vs. Spider-Man",
+        "type": "movie"
+      },
+      {
+        "id": 16068,
+        "posterPath": "/bIhOn8xKsOQGjiNCQ8sKoQyYmNa.jpg",
+        "title": "Babylon 5: The Legend of the Rangers - To Live and Die in Starlight",
+        "type": "movie"
+      },
+      {
+        "id": 118340,
+        "posterPath": "/r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg",
+        "title": "Guardians of the Galaxy",
+        "type": "movie"
+      },
+      {
+        "id": 71016,
+        "posterPath": "/gTdItOSkEkNbWd2sWfIRPDMFYtE.jpg",
+        "title": "The Return of Captain Invincible",
+        "type": "movie"
+      },
+      {
+        "id": 91314,
+        "posterPath": "/jyzrfx2WaeY60kYZpPYepSjGz4S.jpg",
+        "title": "Transformers: Age of Extinction",
+        "type": "movie"
+      },
+      {
+        "id": 25642,
+        "posterPath": "/4emrSFOwIlx35OawRcqlwH66TZD.jpg",
+        "title": "Ben 10: Alien Swarm",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Marc Gottlieb",
+      "Jacob David Smith"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -96,7 +203,11 @@
     }
   ],
   "id": 1698856,
-  "keywords": [],
+  "keywords": [
+    "based on toy",
+    "mockbuster",
+    "bewildered"
+  ],
   "languages": [
     {
       "code": "en",
@@ -107,11 +218,51 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Matthew Gademske",
+      "Morgan Flanagan",
+      "Krymis J Fernando"
+    ],
+    "country": "United States",
+    "director": "Marcel Walz",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Sci-Fi"
+    ],
+    "imdbId": "tt41087705",
+    "imdbRating": 2.8,
+    "imdbVotes": 1631,
+    "language": "English",
+    "plot": "A young man must use his untapped powers to fight back against an evil alien and their army, who will stop at nothing to take over Earth and then the universe.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjE3ZWM3MjMtMTg3Yi00NTY2LTkwZDItNDdkNGM4OGNiMjU2XkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "rated": "PG-13",
+    "released": "22 May 2026",
+    "rtScore": 67,
+    "runtimeMinutes": 81,
+    "writers": [
+      "Marc Gottlieb",
+      "Jacob David Smith"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Master of the Universe",
   "overview": "A young man must use his untapped powers to fight back against an evil alien and their army, who will stop at nothing to take over Earth and then the universe.",
-  "popularity": 2.0832,
+  "popularity": 2.8917,
   "posterPath": "/a77OcLmarwiBJakOPPC36m58t4L.jpg",
-  "rating": 5,
+  "primaryTrailer": {
+    "key": "CmuEqjuzxWc",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-05-19",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 5.1,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -140,7 +291,7 @@
     }
   },
   "runtime": 140,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "He's the Man.",
   "theatricalDate": null,
@@ -150,12 +301,15 @@
   "videos": [
     {
       "key": "CmuEqjuzxWc",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-05-19",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 96,
+  "voteCount": 107,
   "watchProviders": {
     "GB": {
       "ads": [],
@@ -176,7 +330,18 @@
           "name": "Sky Store"
         }
       ],
-      "flatrate": [],
+      "flatrate": [
+        {
+          "id": 9,
+          "logoPath": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "id": 2100,
+          "logoPath": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
       "free": [],
       "link": "https://www.themoviedb.org/movie/1698856-master-of-the-universe/watch?locale=GB",
       "rent": [
@@ -198,7 +363,23 @@
       ]
     },
     "US": {
-      "ads": [],
+      "ads": [
+        {
+          "id": 538,
+          "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "name": "Plex"
+        },
+        {
+          "id": 613,
+          "logoPath": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png",
+          "name": "Amazon Prime Video Free with Ads"
+        },
+        {
+          "id": 1898,
+          "logoPath": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png",
+          "name": "Amazon MX Player"
+        }
+      ],
       "buy": [
         {
           "id": 2,

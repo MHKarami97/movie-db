@@ -26,16 +26,10 @@
       "profilePath": "/tAsWBIetFUWNYw3Z1fHQlCdWvNI.jpg"
     },
     {
-      "character": "Waitress",
-      "id": 108700,
-      "name": "Eileen Dietz",
-      "profilePath": "/o2G8NDUVVMkE6azdOoKtCrFHmO8.jpg"
-    },
-    {
       "character": "Jo Anne",
       "id": 210451,
       "name": "Danielle Vasinova",
-      "profilePath": "/yoOYrqno8GKinev4FtSNYnarcec.jpg"
+      "profilePath": null
     },
     {
       "character": "Lisa",
@@ -59,6 +53,48 @@
       "character": "Agent Carson",
       "id": 2387269,
       "name": "Joanna Kay",
+      "profilePath": null
+    },
+    {
+      "character": "Cal",
+      "id": 53969,
+      "name": "Luce Rains",
+      "profilePath": "/az7wB3HJNQ7T3TmDdZ3rIdZ6bxO.jpg"
+    },
+    {
+      "character": "Kate",
+      "id": 2063179,
+      "name": "Nika Balina",
+      "profilePath": "/ju6jyoNAGVX9wyQOmsMroEB6b.jpg"
+    },
+    {
+      "character": "Jeb",
+      "id": 1527969,
+      "name": "Clint Obenchain",
+      "profilePath": "/83xqwuGuh2g1kqLuOIrSefMdXHK.jpg"
+    },
+    {
+      "character": "FBI Director Betledder",
+      "id": 35475,
+      "name": "Sean S. Cunningham",
+      "profilePath": "/kPELY44haoAnj0D7dxAo3jDsCmU.jpg"
+    },
+    {
+      "character": "Waitress",
+      "id": 108700,
+      "name": "Eileen Dietz",
+      "profilePath": "/o2G8NDUVVMkE6azdOoKtCrFHmO8.jpg"
+    },
+    {
+      "character": "Brandon",
+      "id": 4238381,
+      "name": "Teddy Parker",
+      "profilePath": null
+    },
+    {
+      "character": "Stripper",
+      "id": 6594998,
+      "name": "Tabitha Lucero",
       "profilePath": null
     }
   ],
@@ -104,7 +140,112 @@
   "externalIds": {
     "imdbId": "tt14538056"
   },
-  "fetchedAt": 1796307586570,
+  "extra": {
+    "backdrops": [
+      "/cKlniV5CSZ5K25PSbyL6RStYGzH.jpg",
+      "/xgZ2CZkHgUyN8wfZYjjmXogsg50.jpg",
+      "/kZFOBxzFjiB8Y5nGftihZ4OHDYa.jpg",
+      "/rw09UFAnKWGsf7x1c6PBiYjFeq0.jpg",
+      "/nlPx0V9Sek8roL7M7fnuCk4tU2T.jpg",
+      "/pUv3HaTVY3GHEYgCs98oiiqdec9.jpg",
+      "/8375sBmcBduuNrv3Tkz2hZkHaIk.jpg",
+      "/qtNBXFl4jJLgzQE8uBmXLHdJ2OH.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Jeremy Weiss"
+    ],
+    "networks": [],
+    "posters": [
+      "/56zHwAljfyon2gQk2q1Ha3p8LsT.jpg",
+      "/zzhMgCPClwDfW6H81LwYQv7r28K.jpg",
+      "/wVnSiYL4MqN7utunt8ZdAcegje8.jpg",
+      "/5ku1Sh8T4lJZloKjhoqnLMJfZ1c.jpg",
+      "/runaCtENnmiizhsV6nn8K34bAHG.jpg",
+      "/nTX8AG4YbvQ086myBOeELpjj9ui.jpg",
+      "/b8ZxEwhjuhYdW86Z1MRk5fuUQkx.jpg",
+      "/glh88qC4VyLgNWE2Z0GsYkEJi79.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 32051,
+        "posterPath": "/4ezD93ytLd8707j3Qvg53Mpz5ff.jpg",
+        "title": "Race with the Devil",
+        "type": "movie"
+      },
+      {
+        "id": 1024127,
+        "posterPath": "/x5AreOAgkTBzUSL58o4jsYortw2.jpg",
+        "title": "King of Killers",
+        "type": "movie"
+      },
+      {
+        "id": 695282,
+        "posterPath": "/16JXKkATNiSKouOhxyg9lkHBag9.jpg",
+        "title": "Take Back",
+        "type": "movie"
+      },
+      {
+        "id": 1293167,
+        "posterPath": "/uk8pshFgFLbwRrGb7xxBKAh0qBA.jpg",
+        "title": "Exit Protocol",
+        "type": "movie"
+      },
+      {
+        "id": 1305717,
+        "posterPath": "/cgZjpqRQt9sk6XMCwZ3B1NPAaoy.jpg",
+        "title": "Hunting Grounds",
+        "type": "movie"
+      },
+      {
+        "id": 1007427,
+        "posterPath": "/gZFSc3BqUyAvuakHSs7qaWJZnGN.jpg",
+        "title": "Night Train",
+        "type": "movie"
+      },
+      {
+        "id": 1469354,
+        "posterPath": "/6TNFZnJ5CU0uFQxGaO9dbqriiI7.jpg",
+        "title": "Border Hunters",
+        "type": "movie"
+      },
+      {
+        "id": 899294,
+        "posterPath": "/5NpXoAi3nEQkEgLO09nmotPfyNa.jpg",
+        "title": "Frank and Penelope",
+        "type": "movie"
+      },
+      {
+        "id": 808023,
+        "posterPath": "/vXHzO26mJaOt4VO7ZFiM6No5ScT.jpg",
+        "title": "The Virtuoso",
+        "type": "movie"
+      },
+      {
+        "id": 969926,
+        "posterPath": "/lWd3qpJAVcDNQEpphqDzjTwRgH2.jpg",
+        "title": "Jericho Ridge",
+        "type": "movie"
+      },
+      {
+        "id": 572751,
+        "posterPath": "/5YtWsBAv3HvdeTXidyvAsiP4sVu.jpg",
+        "title": "Seized",
+        "type": "movie"
+      },
+      {
+        "id": 854467,
+        "posterPath": "/8y1rfKHot8DF0cQhGvKXtYsMjNx.jpg",
+        "title": "Indemnity",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "John Cork"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -154,10 +295,19 @@
   },
   "omdbCheckedAt": 1797133486846,
   "originalTitle": "The Night Driver",
-  "overview": "Traveling salesman is desperate to return home after surviving a run-in with a psychotic killer, only to be stalked relentlessly by him across the country and framed for several murders along the way. Kirk plays Max, a struggling single Mom bartender with a dark past who has a brief encounter with the salesman which changes her life forever.",
-  "popularity": 5.4615,
+  "overview": "Hurdis Matheson, a traveling pharmaceutical salesman, is desperate to return home to his wife Cheryl and family after surviving a run-in with a psychotic killer, only to be stalked relentlessly by him across the country.",
+  "popularity": 3.0922,
   "posterPath": "/56zHwAljfyon2gQk2q1Ha3p8LsT.jpg",
-  "rating": 8.4,
+  "primaryTrailer": {
+    "key": "pmlpw7ZCg10",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-10-16",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 7.5,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -187,7 +337,7 @@
     }
   },
   "runtime": 83,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -196,19 +346,16 @@
   "type": "movie",
   "videos": [
     {
-      "key": "JilTM6y2apw",
-      "name": "The Night Driver | Official Trailer | Horror Brains",
-      "official": false,
-      "type": "Trailer"
-    },
-    {
       "key": "pmlpw7ZCg10",
-      "name": "The Night Driver | Official Trailer (2026)",
+      "language": "en",
+      "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-10-16",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 10,
+  "voteCount": 29,
   "watchProviders": {
     "US": {
       "ads": [],
@@ -225,7 +372,13 @@
         }
       ],
       "flatrate": [],
-      "free": [],
+      "free": [
+        {
+          "id": 212,
+          "logoPath": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png",
+          "name": "Hoopla"
+        }
+      ],
       "link": "https://www.themoviedb.org/movie/1547905-the-night-driver/watch?locale=US",
       "rent": [
         {

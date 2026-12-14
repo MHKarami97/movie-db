@@ -60,7 +60,98 @@
     "imdbId": "tt34686125",
     "wikidataId": "Q142200607"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/8oPXSvsrVBm4JAj84UyCxpCeD9g.jpg",
+      "/hE2WVsKuds34qAwUBpYOyRwtO5t.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Frank Marshall"
+    ],
+    "homepage": "https://tv.apple.com/movie/umc.cmc.4959du0njph29kxoq2npvlrby",
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1447853,
+        "posterPath": "/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
+        "title": "Oasis: Don't Look Back in Anger",
+        "type": "movie"
+      },
+      {
+        "id": 1022256,
+        "posterPath": "/oMpsswJv8x4vnOnIKqs4xJs2Kn3.jpg",
+        "title": "Selena Gomez: My Mind & Me",
+        "type": "movie"
+      },
+      {
+        "id": 1265066,
+        "posterPath": "/jqrKimzSHgXRJlYgDw9LYqtTXbC.jpg",
+        "title": "The Beach Boys",
+        "type": "movie"
+      },
+      {
+        "id": 574638,
+        "posterPath": "/ixxELBgYj9OH8hz0XCrcZOJpIx9.jpg",
+        "title": "Rolling Thunder Revue: A Bob Dylan Story by Martin Scorsese",
+        "type": "movie"
+      },
+      {
+        "id": 79201,
+        "posterPath": "/vIIrzyd2RI5uXwVtvJm28gU34kK.jpg",
+        "title": "God Bless Ozzy Osbourne",
+        "type": "movie"
+      },
+      {
+        "id": 229296,
+        "posterPath": "/WxwzHNSumoYLP15QppvomGJJYr.jpg",
+        "title": "Justin Bieber's Believe",
+        "type": "movie"
+      },
+      {
+        "id": 610596,
+        "posterPath": "/jN4lG0lLre6wWECSmW0x1hHgZgt.jpg",
+        "title": "ZZ Top: That Little Ol' Band from Texas",
+        "type": "movie"
+      },
+      {
+        "id": 752939,
+        "posterPath": "/aSs7V3ryvxCSpcXcxf9NY8YBtGC.jpg",
+        "title": "Shawn Mendes: In Wonder",
+        "type": "movie"
+      },
+      {
+        "id": 127509,
+        "posterPath": "/NexnTuyXokEYori4efMBZRE1Cg.jpg",
+        "title": "Bad 25",
+        "type": "movie"
+      },
+      {
+        "id": 101267,
+        "posterPath": "/yPW5Lmptt7z8rCYtVYjkpyjI3SY.jpg",
+        "title": "Katy Perry: Part of Me",
+        "type": "movie"
+      },
+      {
+        "id": 1642859,
+        "posterPath": "/yZqhFJDenLfgF1VygOOCNmAdS1P.jpg",
+        "title": "Iron Maiden: Burning Ambition",
+        "type": "movie"
+      },
+      {
+        "id": 193524,
+        "posterPath": "/g6RMrCPKwBJpPnqqzfKjGnVxzQM.jpg",
+        "title": "The Stone Roses: Made of Stone",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Mark Monroe"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -73,17 +164,42 @@
     }
   ],
   "id": 1485292,
-  "keywords": [],
+  "keywords": [
+    "music documentary"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Stevie Nicks",
+      "Mick Fleetwood",
+      "Lindsey Buckingham"
+    ],
+    "country": "United States",
+    "director": "Frank Marshall",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Documentary",
+      "Music"
+    ],
+    "imdbId": "tt34686125",
+    "plot": "Explores the band's resilience, musical prowess, and the ingredients each member brought to their unique chemistry, which led to the creation of timeless masterpieces despite personal challenges over their 50-year career.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjgyMjgwOTM5MV5BMl5BanBnXkFtZTcwNTYyOTQwOQ@@._V1_QL75_UX280_CR0,12,280,280_.jpg",
+    "released": "29 Jan 2027",
+    "writers": [
+      "Mark Monroe"
+    ],
+    "year": "2027"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Fleetwood Mac: The Chain",
   "overview": "Fleetwood Mac reflects on their fortuitous meeting in 1974 and the uncompromising 50-plus-year history that’s followed, from their record-breaking recordings and tours — including never-before-seen footage, exclusive new interviews, and archival interviews — through to today. Explore how the band's trials and tribulations, personal resilience, and musical dexterity combined to create songs that have not only stood the test of time but are considered masterpieces.",
-  "popularity": 1.6891,
-  "posterPath": "/vLAoSoZMwTJ7Qm6UQo8QuykL3x5.jpg",
+  "popularity": 2.0834,
+  "posterPath": null,
   "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
@@ -114,7 +230,7 @@
     }
   },
   "runtime": 138,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": null,

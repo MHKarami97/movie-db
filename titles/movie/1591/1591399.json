@@ -60,6 +60,42 @@
       "id": 5602496,
       "name": "Joyeeta Dutta",
       "profilePath": null
+    },
+    {
+      "character": "Pallavi",
+      "id": 5851690,
+      "name": "Anushka Banerjee",
+      "profilePath": null
+    },
+    {
+      "character": "Sarfaraz",
+      "id": 5851701,
+      "name": "Rahul Misra",
+      "profilePath": null
+    },
+    {
+      "character": "Deepak Bhai",
+      "id": 1799183,
+      "name": "Rana Pratap Sengar",
+      "profilePath": null
+    },
+    {
+      "character": "Khushi",
+      "id": 5852721,
+      "name": "Manisha Gupta",
+      "profilePath": null
+    },
+    {
+      "character": "Patrick Vine",
+      "id": 5852722,
+      "name": "Jeff Goldberg",
+      "profilePath": null
+    },
+    {
+      "character": "Tousif",
+      "id": 1238203,
+      "name": "Anup Soni",
+      "profilePath": "/ublFtg8PKJ7k3L2Tn3mfdjD6Ic9.jpg"
     }
   ],
   "companies": [
@@ -90,7 +126,97 @@
     "imdbId": "tt7944312",
     "wikidataId": "Q137368494"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/u8SmPpQb6PVpDQ1rQlzFomAPql8.jpg",
+      "/t2jodYxgcOV0L4xT0nXBf1wWIsX.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Anusha Rizvi"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 13490,
+        "posterPath": "/1VzS2bkQHVcIxSeBJifOx65oxHK.jpg",
+        "title": "Welcome Home Roscoe Jenkins",
+        "type": "movie"
+      },
+      {
+        "id": 25445,
+        "posterPath": "/xPePeB56IdkQOwMz8niiFhePOsq.jpg",
+        "title": "The Happiest Millionaire",
+        "type": "movie"
+      },
+      {
+        "id": 119738,
+        "posterPath": "/lR1ssqRzslQx9WtTOKnfgqbNB1y.jpg",
+        "title": "Thunderstruck",
+        "type": "movie"
+      },
+      {
+        "id": 13579,
+        "posterPath": "/mrejNUR8giaAYIJkaLztELRrVXe.jpg",
+        "title": "The Longshots",
+        "type": "movie"
+      },
+      {
+        "id": 46925,
+        "posterPath": "/etxC3zXOFWPHBxDEhBMqiwMj4CM.jpg",
+        "title": "Six Pack",
+        "type": "movie"
+      },
+      {
+        "id": 88057,
+        "posterPath": "/lRDn3rLSYPiLPurOOWYy3iCMFet.jpg",
+        "title": "A Beginner's Guide to Endings",
+        "type": "movie"
+      },
+      {
+        "id": 44565,
+        "posterPath": "/rIM83O7WUcZIlg9pd6SgXgB0w2v.jpg",
+        "title": "Khatta Meetha",
+        "type": "movie"
+      },
+      {
+        "id": 300686,
+        "posterPath": "/fmjyKrH64UPndnUEkTWOOHcT5xU.jpg",
+        "title": "Chloe and Theo",
+        "type": "movie"
+      },
+      {
+        "id": 41496,
+        "posterPath": "/gHV1B2wNGahuMCH7ST3osXGs2Cf.jpg",
+        "title": "A Dog Year",
+        "type": "movie"
+      },
+      {
+        "id": 28059,
+        "posterPath": "/7PdRbG09K9JHYyOwwCSn3OdJb0N.jpg",
+        "title": "SubUrbia",
+        "type": "movie"
+      },
+      {
+        "id": 44549,
+        "posterPath": "/zJ1e7pmyJ8an6ZxhhjwVNvqHe7t.jpg",
+        "title": "Peepli Live",
+        "type": "movie"
+      },
+      {
+        "id": 173294,
+        "posterPath": "/att5nJlL49IoGMK1kW5cxQTyXfa.jpg",
+        "title": "Papadopoulos & Sons",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Anusha Rizvi"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -124,8 +250,9 @@
   ],
   "originalTitle": "द ग्रेट शम्सुद्दीन फ़ैमिली",
   "overview": "Set over one day in Delhi, Bani, a writer, is racing against a career-defining 12-hour deadline. Mothers, aunts, cousins and former romantic interests descend on her apartment, each bringing their own emergencies and Bani has to navigate interfaith complexities, generational conflicts and family expectations as she faces a dilemma, which could alter her life trajectory forever.",
-  "popularity": 0.595,
+  "popularity": 0.6077,
   "posterPath": "/oJk6bkAmd16FQN6QN2bWVBiuG75.jpg",
+  "primaryTrailer": null,
   "rating": 7.4,
   "regionGaps": {
     "AE": {
@@ -151,7 +278,7 @@
   },
   "releaseDates": {},
   "runtime": 97,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

@@ -114,7 +114,101 @@
     "imdbId": "tt35671745",
     "wikidataId": "Q139826342"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/14fP7wku6XCsvhEQhPONXFzMKH0.jpg",
+      "/t3yulDvNcBIKSTGgxNgSEa2xhCv.jpg",
+      "/wwuG4PpeqR2s1mqMdbqRSHKVyyq.jpg",
+      "/4LOpY8D9ypDYrHE3HNIPZBcjT1m.jpg",
+      "/1fTEjrP9vaPohkrucJ8zoI1y0n4.jpg",
+      "/qmrwVnPvrWIqpXKaSsjCr4sVDIS.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Rachel Lang"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 46041,
+        "posterPath": "/hWC6UXgbQZ7HNWbsD95F8gIoll5.jpg",
+        "title": "The Quiller Memorandum",
+        "type": "movie"
+      },
+      {
+        "id": 15468,
+        "posterPath": "/4EYQ72FmW86PDMU6oyoaVzgp2Cl.jpg",
+        "title": "Spy, Stand Up",
+        "type": "movie"
+      },
+      {
+        "id": 852427,
+        "posterPath": "/6OimOLolZ94sy0KVmimRxqfxy8.jpg",
+        "title": "Kompromat",
+        "type": "movie"
+      },
+      {
+        "id": 574207,
+        "posterPath": "/7fojgblOYLelv0yi9OczouCfR16.jpg",
+        "title": "The Operative",
+        "type": "movie"
+      },
+      {
+        "id": 44043,
+        "posterPath": "/zC0oUxvPPBhTHBVZcWNPuQZAtl7.jpg",
+        "title": "Cloak and Dagger",
+        "type": "movie"
+      },
+      {
+        "id": 848685,
+        "posterPath": "/ytWMRYLlusyzMFFjyuFRY1liteR.jpg",
+        "title": "The Beasts",
+        "type": "movie"
+      },
+      {
+        "id": 846956,
+        "posterPath": "/gMtIlf5hq9RwiUtq8dFdrX8aRGK.jpg",
+        "title": "Rogue Agent",
+        "type": "movie"
+      },
+      {
+        "id": 1093995,
+        "posterPath": "/gKNxccXBO8lAyLIxE9R6kmVI3C2.jpg",
+        "title": "Chief of Station",
+        "type": "movie"
+      },
+      {
+        "id": 32627,
+        "posterPath": "/qrdrQkgQoPYhE22ntyY8P3gzwLv.jpg",
+        "title": "The MacKintosh Man",
+        "type": "movie"
+      },
+      {
+        "id": 1659087,
+        "posterPath": "/9ISjrhA38HpSSGtfiCk8lpziC3K.jpg",
+        "title": "180",
+        "type": "movie"
+      },
+      {
+        "id": 190955,
+        "posterPath": "/7tMuywiZUoaAihEIkCu3BAL1xPC.jpg",
+        "title": "Blood Ties",
+        "type": "movie"
+      },
+      {
+        "id": 1616419,
+        "posterPath": "/rVkMvD7CpBueGmNIz2uVgluhTjS.jpg",
+        "title": "The Good Lawyer",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Rachel Lang"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -127,16 +221,42 @@
     }
   ],
   "id": 1376043,
-  "keywords": [],
+  "keywords": [
+    "spy"
+  ],
   "languages": [
     {
       "code": "fr",
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Eye Haïdara",
+      "Joséphine Japy",
+      "Raphaël Personnaz"
+    ],
+    "country": "France",
+    "director": "Rachel Lang",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Thriller"
+    ],
+    "imdbId": "tt35671745",
+    "language": "French",
+    "plot": "Wounded in Niger, agent Mata loses her partner Antoine. She takes an Alps mission, suspecting links to Africa. Believing superiors withhold info about Antoine's capture, she launches a risky unauthorized search.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzEzYjI5YmEtYWIxNy00MTA5LTlhMjctZTA3Y2UzNDg1Y2FhXkEyXkFqcGc@._V1_QL75_UY562_CR21,0,380,562_.jpg",
+    "released": "27 May 2026",
+    "runtimeMinutes": 98,
+    "writers": [
+      "Rachel Lang"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Mata",
   "overview": "Wounded while on a clandestine operation in Niger, French secret agent Mata loses track of her colleague Antoine, captured on the spot. Upon her return, she volunteers for a counter-espionage mission in the Alps, with the intuition that this new assignment might somehow be connected to her traumatic mission in Africa. Haunted by Antoine’s captivity and convinced that her managers are hiding information from her, Mata embarks on a race against time, outside any official framework... at the risk of losing everything.",
-  "popularity": 1.3082,
+  "popularity": 1.1039,
   "posterPath": "/aiFnVjZFZ9WCz97oBHZ5ps13PiM.jpg",
   "primaryTrailer": null,
   "rating": 6.2,
@@ -164,7 +284,7 @@
   },
   "releaseDates": {},
   "runtime": 98,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

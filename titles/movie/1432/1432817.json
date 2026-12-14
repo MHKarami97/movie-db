@@ -85,7 +85,107 @@
     "imdbId": "tt35675616",
     "wikidataId": "Q139578272"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/p2FOv6EdjbqmyxlbZLx7HZNhrpo.jpg",
+      "/jad0IIpcQm6bOPg1nosUxiPlOH5.jpg",
+      "/jfKt0H6ghTZy8hEwJUZtmvCkzur.jpg",
+      "/nwwdikmglMKYiuK1UxItVYVF5kd.jpg",
+      "/yGL2p0Cen4RhZPwr1FHiJKqt8lL.jpg",
+      "/aDKgTqbkrm0BaqrfRAzf4SqKIF.jpg",
+      "/7dDoybzeeAc8VWMDXPuGKzNYrPE.jpg",
+      "/wZirsg4xD1HKeXU0TpV48HmtPPM.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Guillaume Nicloux"
+    ],
+    "networks": [],
+    "posters": [
+      "/kMczcdSqyKmMSipdy4G3vAxdyNl.jpg",
+      "/kXSOJLCqzlV3GSYYTG4WKGi77uD.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 786977,
+        "posterPath": "/4gZBTU8atWdtF5vC3WDlXx8qQ67.jpg",
+        "title": "The Origin of Evil",
+        "type": "movie"
+      },
+      {
+        "id": 899294,
+        "posterPath": "/5NpXoAi3nEQkEgLO09nmotPfyNa.jpg",
+        "title": "Frank and Penelope",
+        "type": "movie"
+      },
+      {
+        "id": 1123278,
+        "posterPath": "/36o8ancoKDKW1sstzMi0YYkQkpU.jpg",
+        "title": "Lazareth",
+        "type": "movie"
+      },
+      {
+        "id": 808396,
+        "posterPath": "/5kiLS9nsSJxDdlYUyYGiSUt8Fi8.jpg",
+        "title": "God Is a Bullet",
+        "type": "movie"
+      },
+      {
+        "id": 1305717,
+        "posterPath": "/cgZjpqRQt9sk6XMCwZ3B1NPAaoy.jpg",
+        "title": "Hunting Grounds",
+        "type": "movie"
+      },
+      {
+        "id": 56669,
+        "posterPath": "/gHQCFroGpj3Tj4PIU5qFu3ZnVVu.jpg",
+        "title": "Hider in the House",
+        "type": "movie"
+      },
+      {
+        "id": 339849,
+        "posterPath": "/w5WJMJ6DWPFK0Gx0Ongh0FZBAlK.jpg",
+        "title": "Not Without Hope",
+        "type": "movie"
+      },
+      {
+        "id": 966822,
+        "posterPath": "/8uolIihwip3a0OtQ5gLhjSh8URA.jpg",
+        "title": "Unit 234",
+        "type": "movie"
+      },
+      {
+        "id": 846956,
+        "posterPath": "/gMtIlf5hq9RwiUtq8dFdrX8aRGK.jpg",
+        "title": "Rogue Agent",
+        "type": "movie"
+      },
+      {
+        "id": 84336,
+        "posterPath": "/ihkceEMJK4XtHXgw97ggsrE3ExP.jpg",
+        "title": "Shadow Dancer",
+        "type": "movie"
+      },
+      {
+        "id": 763788,
+        "posterPath": "/8RqdjlPjyN59FnMkw5nnpaRXJde.jpg",
+        "title": "Dangerous",
+        "type": "movie"
+      },
+      {
+        "id": 1037827,
+        "posterPath": "/kMfzNO3lpATB5mxc8D06PR9T2nO.jpg",
+        "title": "Breaking Point",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Guillaume Nicloux",
+      "Nathalie Leuthreau"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -103,7 +203,7 @@
   ],
   "originalTitle": "Mi Amor",
   "overview": "Romy is a French DJ touring the sun-bleached and club-lit Canary Islands, until her friend vanishes. Met with evasion from locals and the authorities, her search leads her to a magnetic stranger and the sinister proprietors of an exotic animal sanctuary.",
-  "popularity": 1.396,
+  "popularity": 0.8614,
   "posterPath": "/kMczcdSqyKmMSipdy4G3vAxdyNl.jpg",
   "primaryTrailer": {
     "key": "9ux7XiChxZo",
@@ -139,7 +239,7 @@
   },
   "releaseDates": {},
   "runtime": 113,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

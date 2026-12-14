@@ -60,6 +60,18 @@
       "id": 5357072,
       "name": "Houssam Adili",
       "profilePath": null
+    },
+    {
+      "character": "Marco",
+      "id": 3292361,
+      "name": "Cédrik Belabbas",
+      "profilePath": "/e8MjmTe4MRqJlTzL79Lyl22TfJ9.jpg"
+    },
+    {
+      "character": "Pablo",
+      "id": 5434068,
+      "name": "Malik Alili",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -79,7 +91,103 @@
   "externalIds": {
     "imdbId": "tt32519622"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/vTbjQERoHzi2imzCZBLh3lxgtQP.jpg",
+      "/yfWkdPaHGncjbYi7CvoxE2h8k29.jpg"
+    ],
+    "budget": 100000,
+    "creators": [],
+    "directors": [
+      "Alexandre Laugier",
+      "Thomas Habibes",
+      "Houssam Adili"
+    ],
+    "networks": [],
+    "posters": [
+      "/bPtLIVNSJCgq7HNzMtRqbJqH1BF.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1208561,
+        "posterPath": "/tZRypLd2SU3Eeqg5tD5cwkk5CdL.jpg",
+        "title": "Art of Eight Limbs",
+        "type": "movie"
+      },
+      {
+        "id": 20721,
+        "posterPath": "/yE1Xh7Q7M6uDrm28ib0MMcuhO4L.jpg",
+        "title": "Code of Silence",
+        "type": "movie"
+      },
+      {
+        "id": 1293167,
+        "posterPath": "/uk8pshFgFLbwRrGb7xxBKAh0qBA.jpg",
+        "title": "Exit Protocol",
+        "type": "movie"
+      },
+      {
+        "id": 1469354,
+        "posterPath": "/6TNFZnJ5CU0uFQxGaO9dbqriiI7.jpg",
+        "title": "Border Hunters",
+        "type": "movie"
+      },
+      {
+        "id": 248611,
+        "posterPath": "/sQMDe2GyxJsY8rePgySmVcawzc9.jpg",
+        "title": "Mea Culpa",
+        "type": "movie"
+      },
+      {
+        "id": 931642,
+        "posterPath": "/gCOSDDyN0qA8rGoVwsZc72v3RuZ.jpg",
+        "title": "Lights Out",
+        "type": "movie"
+      },
+      {
+        "id": 959092,
+        "posterPath": "/u9035lysUz3ccloQt0SeIp1Mu8a.jpg",
+        "title": "Mayhem!",
+        "type": "movie"
+      },
+      {
+        "id": 1093995,
+        "posterPath": "/gKNxccXBO8lAyLIxE9R6kmVI3C2.jpg",
+        "title": "Chief of Station",
+        "type": "movie"
+      },
+      {
+        "id": 949484,
+        "posterPath": "/tLdUPi2h6LGmF5foza0a5PXtQRr.jpg",
+        "title": "Hounds of War",
+        "type": "movie"
+      },
+      {
+        "id": 731738,
+        "posterPath": "/x54tAgLfS51fO5EcipNJJ9tfSRK.jpg",
+        "title": "The Paper Tigers",
+        "type": "movie"
+      },
+      {
+        "id": 1371151,
+        "posterPath": "/mMUVnkcx2VawTBJYnnnRN8fxJpb.jpg",
+        "title": "Off the Grid",
+        "type": "movie"
+      },
+      {
+        "id": 763788,
+        "posterPath": "/8RqdjlPjyN59FnMkw5nnpaRXJde.jpg",
+        "title": "Dangerous",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Thomas Habibes",
+      "Houssam Adili"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -92,16 +200,49 @@
     }
   ],
   "id": 1461294,
-  "keywords": [],
+  "keywords": [
+    "martial arts",
+    "police",
+    "knife fight",
+    "combat",
+    "thriller",
+    "action",
+    "independant",
+    "film d'auteur"
+  ],
   "languages": [
     {
       "code": "fr",
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Jean-Marie Paris",
+      "Sabry Jarod",
+      "Solenne Midena"
+    ],
+    "country": "France",
+    "director": "Alexandre Laugier, Houssam Adili, Thomas Habibes",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Action"
+    ],
+    "imdbId": "tt32519622",
+    "language": "French",
+    "plot": "Max seeking revenge for the mysterious death of his father, Alex, a police officer. Max and his friend Sam embark on a perilous mission to uncover the truth.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjBmYzNiMmEtMTgzZS00YjAxLWFlMGItZTBkMzk4YWZjYzIyXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "15 Oct 2025",
+    "writers": [
+      "Houssam Adili",
+      "Thomas Habibes"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Red Bird",
   "overview": "",
-  "popularity": 1.9248,
+  "popularity": 1.9945,
   "posterPath": "/xVfOeNePnomLqHWUZ7FqJGzCkLm.jpg",
   "primaryTrailer": null,
   "rating": 5.4,
@@ -129,7 +270,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

@@ -19,7 +19,92 @@
     "imdbId": "tt42980748",
     "wikidataId": "Q139793794"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Ricardo Morales"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1155058,
+        "posterPath": "/tE2vZ6HdlmKaBh0wpsvHCf7HJKo.jpg",
+        "title": "Watchmen: Chapter I",
+        "type": "movie"
+      },
+      {
+        "id": 50410,
+        "posterPath": "/vvYt1CDagCKMrolohME0o15GPZ3.jpg",
+        "title": "Spider-Man: The Venom Saga",
+        "type": "movie"
+      },
+      {
+        "id": 408648,
+        "posterPath": "/v3RP6pp6pfRdvch6QioeQvNdMJs.jpg",
+        "title": "Batman and Harley Quinn",
+        "type": "movie"
+      },
+      {
+        "id": 846867,
+        "posterPath": "/105stT9GkiENXiYqvWYKoAuHKQL.jpg",
+        "title": "Mad God",
+        "type": "movie"
+      },
+      {
+        "id": 24528,
+        "posterPath": "/qZTCweihd6H8IM2W1Bgk7M3HKrf.jpg",
+        "title": "Killer Bean Forever",
+        "type": "movie"
+      },
+      {
+        "id": 44510,
+        "posterPath": "/llhiY0rV6RWU1LOdy9Zljhf7cXm.jpg",
+        "title": "The Grandmother",
+        "type": "movie"
+      },
+      {
+        "id": 65215,
+        "posterPath": "/pgbMydwYuHlGcaASQMA963qpSH3.jpg",
+        "title": "Stewie Griffin: The Untold Story",
+        "type": "movie"
+      },
+      {
+        "id": 831405,
+        "posterPath": "/rzrSeqqpm1BwJ3tcTznztBtLLSD.jpg",
+        "title": "Injustice",
+        "type": "movie"
+      },
+      {
+        "id": 464882,
+        "posterPath": "/yTbj8Kcp4WFwMRdEejnn55KIsfH.jpg",
+        "title": "Batman vs. Two-Face",
+        "type": "movie"
+      },
+      {
+        "id": 345942,
+        "posterPath": "/ddbcOYQaDbxH5R42DlrK7txVbIG.jpg",
+        "title": "Henchmen",
+        "type": "movie"
+      },
+      {
+        "id": 411802,
+        "posterPath": "/3re2aBFRYk4KDcoAxoyr8ZTOXX8.jpg",
+        "title": "Batman Unlimited: Mechs vs. Mutants",
+        "type": "movie"
+      },
+      {
+        "id": 1299652,
+        "posterPath": "/4rBObJFpiWJOG7aIlRrOUniAkBs.jpg",
+        "title": "Watchmen: Chapter II",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -28,7 +113,11 @@
     }
   ],
   "id": 1690013,
-  "keywords": [],
+  "keywords": [
+    "killer",
+    "war",
+    "political conspiracy"
+  ],
   "languages": [
     {
       "code": "es",
@@ -37,8 +126,9 @@
   ],
   "originalTitle": "COPÁN: La leyenda",
   "overview": "In the heart of the Honduran jungle lies the ancient city of Copan, cradle of the Mayan civilization and the unexpected setting for the redemption of Roberto Papa Agurcia.",
-  "popularity": 0.4213,
+  "popularity": 0.2484,
   "posterPath": "/wElzyWfNJ8487ZFAd3BVgnXx1uO.jpg",
+  "primaryTrailer": null,
   "rating": 1,
   "regionGaps": {
     "AE": {
@@ -64,7 +154,7 @@
   },
   "releaseDates": {},
   "runtime": 74,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -72,6 +162,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 11,
+  "voteCount": 12,
   "watchProviders": {}
 }

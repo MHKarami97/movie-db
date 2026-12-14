@@ -60,6 +60,30 @@
       "id": 1754718,
       "name": "Carlye Tamaren",
       "profilePath": "/7rCbJJD2ENO5WUZi4SwfiZsJaFW.jpg"
+    },
+    {
+      "character": "",
+      "id": 1465562,
+      "name": "Jon Gabrus",
+      "profilePath": "/kEJ1tsmRlLI0cAUd5gZ9FuTZWZw.jpg"
+    },
+    {
+      "character": "",
+      "id": 1532313,
+      "name": "Georgia Mischak",
+      "profilePath": "/kuF5a0dfK10D12J11jhU0PwcthR.jpg"
+    },
+    {
+      "character": "",
+      "id": 3229715,
+      "name": "Sage Kim Gray",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 3939255,
+      "name": "Ontonio Kareem",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -100,7 +124,96 @@
     "imdbId": "tt38697961",
     "wikidataId": "Q138029710"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Chelsea Devantez"
+    ],
+    "networks": [],
+    "posters": [
+      "/jofbAQFvyBuMts0khiAIqV3r5Ul.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 493058,
+        "posterPath": "/dXMjMpSexW216kAo71qSSqo3kMW.jpg",
+        "title": "Banana Split",
+        "type": "movie"
+      },
+      {
+        "id": 671652,
+        "posterPath": "/k3dWZYGa0Tq1mdOUrUXTF7i2n3z.jpg",
+        "title": "Taylor Tomlinson: Quarter-Life Crisis",
+        "type": "movie"
+      },
+      {
+        "id": 1398050,
+        "posterPath": "/hHbzSzjJnmcq02l2razSScBEVBf.jpg",
+        "title": "Driver's Ed",
+        "type": "movie"
+      },
+      {
+        "id": 43708,
+        "posterPath": "/shWps7YrqBPujesJQrIoHnhGhZh.jpg",
+        "title": "Die, Mommie, Die!",
+        "type": "movie"
+      },
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 48755,
+        "posterPath": "/1q1NrmzWM0H6o1EYZsc0LvXDlSU.jpg",
+        "title": "Beau Hunks",
+        "type": "movie"
+      },
+      {
+        "id": 1151334,
+        "posterPath": "/12Va3oO3oYUdOd75zM57Nx1976a.jpg",
+        "title": "Eenie Meanie",
+        "type": "movie"
+      },
+      {
+        "id": 119738,
+        "posterPath": "/lR1ssqRzslQx9WtTOKnfgqbNB1y.jpg",
+        "title": "Thunderstruck",
+        "type": "movie"
+      },
+      {
+        "id": 521844,
+        "posterPath": "/pUeMpXt2iJIevr8qWq81tpacL2R.jpg",
+        "title": "The Wedding Year",
+        "type": "movie"
+      },
+      {
+        "id": 1312150,
+        "posterPath": "/u54OhdSaaLBh02Y4Nf5cETkh8Ku.jpg",
+        "title": "Ricky Gervais: Mortality",
+        "type": "movie"
+      },
+      {
+        "id": 17159,
+        "posterPath": "/irVU3PHIdg36Rh8tSKnKCdmHLEO.jpg",
+        "title": "Eddie Murphy Raw",
+        "type": "movie"
+      },
+      {
+        "id": 44756,
+        "posterPath": "/KCRALQVraaSSfK9STb7lrnbwmS.jpg",
+        "title": "Daria in 'Is It Fall Yet?'",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Chelsea Devantez"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -109,7 +222,10 @@
     }
   ],
   "id": 1563867,
-  "keywords": [],
+  "keywords": [
+    "breakup",
+    "based on short film"
+  ],
   "languages": [
     {
       "code": "en",
@@ -118,7 +234,7 @@
   ],
   "originalTitle": "Basic",
   "overview": "Gloria and Nick go through a painful breakup. Gloria then spirals through Nick’s past dating history, untangling his web of ex-girlfriends until she discovers the reason for all their issues: Kaylinn, the hottest, most basic ex-girlfriend to ever exist, who not only just took Gloria’s boyfriend, but is about to take her entire story from her, too. Based on Devantez's award-winning 2020 short of the same name.",
-  "popularity": 0.7454,
+  "popularity": 0.7951,
   "posterPath": "/jofbAQFvyBuMts0khiAIqV3r5Ul.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -151,7 +267,7 @@
     }
   },
   "runtime": 96,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2027-03-12",

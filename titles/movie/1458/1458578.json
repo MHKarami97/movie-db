@@ -73,7 +73,101 @@
   "externalIds": {
     "instagramId": "7productions._"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/3i4I4u98noK99DvWudWAH0IAHyH.jpg"
+    ],
+    "budget": 500,
+    "creators": [],
+    "directors": [
+      "Noor Ali"
+    ],
+    "networks": [],
+    "posters": [
+      "/7H0L4fBa0YowGZNxV4YULdLc2kw.jpg",
+      "/2Wc4f7ExHR3Kdnt8MXV6OQITOmC.jpg",
+      "/vi6nujZ19AtUw6yQk6vSDAoIDyt.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 976720,
+        "posterPath": "/etvK8ni1adjXU8obDpdUxTTQT6n.jpg",
+        "title": "Vesper",
+        "type": "movie"
+      },
+      {
+        "id": 422619,
+        "posterPath": "/nTd0PBJkA1HLM9yImDnRZDzGAwb.jpg",
+        "title": "Jonathan",
+        "type": "movie"
+      },
+      {
+        "id": 441183,
+        "posterPath": "/zbQQrOclR6G4r3T3EuOjp0f6VG9.jpg",
+        "title": "Light of My Life",
+        "type": "movie"
+      },
+      {
+        "id": 317182,
+        "posterPath": "/a5XHo7MQgX3V7nNlEnl5gwZURDL.jpg",
+        "title": "Doctor Who: Last Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 1023915,
+        "posterPath": "/l67ir3kU53FYd6Vjwhqrkih1H1P.jpg",
+        "title": "2073",
+        "type": "movie"
+      },
+      {
+        "id": 79989,
+        "posterPath": "/3apbGlabEmgR1jEgJgqg7FUMqCz.jpg",
+        "title": "Bride of the Incredible Hulk",
+        "type": "movie"
+      },
+      {
+        "id": 315620,
+        "posterPath": "/6dQv1PfE654y3uaA7jW2tIyEEUV.jpg",
+        "title": "Doctor Who: A Christmas Carol",
+        "type": "movie"
+      },
+      {
+        "id": 1143128,
+        "posterPath": "/aKrwq3HeyFcl5MXb7tcsileoF9I.jpg",
+        "title": "Omni Loop",
+        "type": "movie"
+      },
+      {
+        "id": 1319951,
+        "posterPath": "/uSi5qNogYZDjvqOk4TeVeUghCWD.jpg",
+        "title": "40 Acres",
+        "type": "movie"
+      },
+      {
+        "id": 13856,
+        "posterPath": "/5oGxZ9Itu8buWnB15p6sri3zh9n.jpg",
+        "title": "Special",
+        "type": "movie"
+      },
+      {
+        "id": 152795,
+        "posterPath": "/oeT9rwfCBayxgVoUn1yZGmkZlUq.jpg",
+        "title": "The Congress",
+        "type": "movie"
+      },
+      {
+        "id": 991,
+        "posterPath": "/gwmPVphE5DMFFGXGMhfEFyxOOYj.jpg",
+        "title": "The Man Who Fell to Earth",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Noor Ali"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -90,7 +184,10 @@
     }
   ],
   "id": 1458578,
-  "keywords": [],
+  "keywords": [
+    "nexus",
+    "3001"
+  ],
   "languages": [
     {
       "code": "en",
@@ -99,7 +196,7 @@
   ],
   "originalTitle": "Nexus: 3001",
   "overview": "After the fall of Earth at the hands of its own creators, the remnants of humanity seek refuge on Nexus, a red planet where hope once thrived. Now, it endures under the rule of Kovino, the God whose authority is absolute and unquestioned. As quiet whispers of an old prophecy begin to resurface among the people, speaking of their savior named Wadha. As a reluctant rebel named Eli finds himself drawn toward a decision that may disturb the fragile order and set something far greater into motion for their savior to return.",
-  "popularity": 0.1944,
+  "popularity": 0.6207,
   "posterPath": "/7H0L4fBa0YowGZNxV4YULdLc2kw.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -127,7 +224,7 @@
   },
   "releaseDates": {},
   "runtime": 55,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Planned",
   "tagline": "In the shadows of Nexus, hope is a dangerous spark.",
   "theatricalDate": null,

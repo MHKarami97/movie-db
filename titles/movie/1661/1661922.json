@@ -64,7 +64,98 @@
   "externalIds": {
     "imdbId": "tt36956610"
   },
-  "fetchedAt": 1795117855725,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Stefan Butzmühlen",
+      "Cristina Diz"
+    ],
+    "networks": [],
+    "posters": [
+      "/h1q4Mc5hoatgg8bbUX9eYupalaP.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1122932,
+        "posterPath": "/mEE73FsCLs800A9aUEbDs4qrQQg.jpg",
+        "title": "See You on Venus",
+        "type": "movie"
+      },
+      {
+        "id": 167073,
+        "posterPath": "/cs7W8j5lI7qzRW6tKSj9p1Q0Ze7.jpg",
+        "title": "Brooklyn",
+        "type": "movie"
+      },
+      {
+        "id": 1516698,
+        "posterPath": "/3PWJqDfygN0YNNjWsDUOXclCp3h.jpg",
+        "title": "The Last Sunrise",
+        "type": "movie"
+      },
+      {
+        "id": 1458099,
+        "posterPath": "/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
+        "title": "The Only Living Pickpocket in New York",
+        "type": "movie"
+      },
+      {
+        "id": 31587,
+        "posterPath": "/3sN7koMAYbqQgnd7OJY87v3fqCz.jpg",
+        "title": "Scarecrow",
+        "type": "movie"
+      },
+      {
+        "id": 1277,
+        "posterPath": "/7cjNxmJUmz3gaaN6LYRJuEYtaKe.jpg",
+        "title": "Gloomy Sunday",
+        "type": "movie"
+      },
+      {
+        "id": 913851,
+        "posterPath": "/qnAWBl1nQgNk3wvy0rcIWOiv9pU.jpg",
+        "title": "A Love Song",
+        "type": "movie"
+      },
+      {
+        "id": 49806,
+        "posterPath": "/bDmconT9Fj0dnXdV5LaGAxXrVFN.jpg",
+        "title": "The Daytrippers",
+        "type": "movie"
+      },
+      {
+        "id": 1381078,
+        "posterPath": "/dL3Tcv4FU2K85bgnGRBgLjFSrLr.jpg",
+        "title": "Love of Your Life",
+        "type": "movie"
+      },
+      {
+        "id": 472497,
+        "posterPath": "/8jtHRcsEq6MOK9DDb6K7dVOQhl6.jpg",
+        "title": "Sweetness in the Belly",
+        "type": "movie"
+      },
+      {
+        "id": 40985,
+        "posterPath": "/aKzNR6ZHexdUgwfaxgkqlYnAwwQ.jpg",
+        "title": "Arch of Triumph",
+        "type": "movie"
+      },
+      {
+        "id": 426618,
+        "posterPath": "/omKzydOrom9kpdfQUE0G9Y9sPl0.jpg",
+        "title": "Where Hands Touch",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Stefan Butzmühlen",
+      "Cristina Diz"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [],
   "id": 1661922,
@@ -87,10 +178,37 @@
       "name": "Galician"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Greta Fernández",
+      "Jan Bülow",
+      "Filipe Abalde"
+    ],
+    "awards": "1 nomination total",
+    "country": "Germany",
+    "director": "Stefan Butzmühlen, Cristina Diz",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama",
+      "History"
+    ],
+    "imdbId": "tt36956610",
+    "language": "German, Galician, French",
+    "plot": "A young couple. She is a Spanish guest worker. He is a German student. They have to bring her dying mother from Western Germany to Galicia. A road trip in 1973.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjE0NzNmZWYtMWZmNC00YWNkLWEyZTItNGU3MjMxMGMyNzhkXkEyXkFqcGc@._V1_CR821,1,1237,1856_QL75_UX280_CR0,24,280,280_.jpg",
+    "released": "30 Jun 2026",
+    "writers": [
+      "Stefan Butzmühlen",
+      "Cristina Diz"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "The Guests",
   "overview": "A young couple in 1973. Iria is a migrant worker from Spain; Hajo is a student from Germany. When Iria’s mother becomes terminally ill, they decide to leave Köln and take her back to Galicia. Their road trip leads them through a variety of social and political systems that existed in the 1970s, while their relationship comes to reflect the zeitgeist.",
-  "popularity": 0.6086,
-  "posterPath": "/h1q4Mc5hoatgg8bbUX9eYupalaP.jpg",
+  "popularity": 1.6864,
+  "posterPath": "/jDZmDERwmdl01imLDA2ECxyKxZc.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -116,7 +234,7 @@
   },
   "releaseDates": {},
   "runtime": 95,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

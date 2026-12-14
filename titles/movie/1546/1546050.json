@@ -94,14 +94,121 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2025-12-12",
   "externalIds": {
     "imdbId": "tt32244794"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/a3Q2QZ1QPYVXJEVO8mKoCC1VNzt.jpg",
+      "/ixz6roDxHfjXfHWgLuFXyHzhKOw.jpg",
+      "/v07kugBK3PFX0XD2CuPetGA5UfD.jpg",
+      "/pulNzhbe9jKMam2ar0KSSAg85Ik.jpg",
+      "/QP2KCQzqsR4UKqXIgzBCpl9p2V.jpg",
+      "/s5WwxOKcb5tdloFeygeHR6hfJBI.jpg",
+      "/epEXhG5a1Oa0Xa5wF2tJFSGsnxu.jpg",
+      "/j6PPhYRG0DRVVzRMrmsCp02VBgG.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Josh C. Waller"
+    ],
+    "homepage": "https://wellgousa.com/films/lone-samurai",
+    "networks": [],
+    "posters": [
+      "/lwKD20JbeZAX4BswSlWKpmB8Qke.jpg",
+      "/ljRkMh9WQ9PgRIlYprSuXLFUeN9.jpg",
+      "/is6bZeLUGisy28u9yPYbIZgEtLZ.jpg",
+      "/zajR7zjKrnPjSjfHZIedzXg2y4i.jpg",
+      "/yRpnKFdyKNSeRmPyq0xv9uK89lv.jpg",
+      "/dmdc2FtrN5QKUrfFkjrFkjsG3y6.jpg",
+      "/tCFjAEDnoAlcxH2kRv8JlrRdEhN.jpg",
+      "/cknwjBYA5IY7ghtpCBaiDGBcp0W.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 732459,
+        "posterPath": "/bIp7UbNKaBBxA9086jLCCRuXA6W.jpg",
+        "title": "Blade of the 47 Ronin",
+        "type": "movie"
+      },
+      {
+        "id": 1214140,
+        "posterPath": "/BCEYcclrfWWLcsTzhweSVFb8tO.jpg",
+        "title": "Monster Island",
+        "type": "movie"
+      },
+      {
+        "id": 1203329,
+        "posterPath": "/y0pR5aBVvPn5uncaZjl94ZEnuEF.jpg",
+        "title": "The Witcher: Sirens of the Deep",
+        "type": "movie"
+      },
+      {
+        "id": 171581,
+        "posterPath": "/9liEU1O0GZIZXYf9SekjH5kb8bb.jpg",
+        "title": "The Marine 3: Homefront",
+        "type": "movie"
+      },
+      {
+        "id": 270938,
+        "posterPath": "/4wnfTO8mvqcTU62YMkUeKq49VMT.jpg",
+        "title": "Falcon Rising",
+        "type": "movie"
+      },
+      {
+        "id": 9457,
+        "posterPath": "/A1nOnrAlG3EbOvzgZt2ya11OmjQ.jpg",
+        "title": "Deep Rising",
+        "type": "movie"
+      },
+      {
+        "id": 322484,
+        "posterPath": "/f2FAIM29opSocIEvNvT7Muinga0.jpg",
+        "title": "Game of Thrones The IMAX Experience",
+        "type": "movie"
+      },
+      {
+        "id": 1290821,
+        "posterPath": "/cv7DeQQ7TOozPoTCBdNJIvWKhU1.jpg",
+        "title": "Shelter",
+        "type": "movie"
+      },
+      {
+        "id": 1327690,
+        "posterPath": "/3sjc9qXXmQoUWKQ3qIjS1nZaUJy.jpg",
+        "title": "One Mile: Chapter Two",
+        "type": "movie"
+      },
+      {
+        "id": 12500,
+        "posterPath": "/oH8eKi4Bt50tyXQIsYaM2KJqXd3.jpg",
+        "title": "American Ninja",
+        "type": "movie"
+      },
+      {
+        "id": 299687,
+        "posterPath": "/4Dd79cz5qxKNoKWg1xsfrpOchEr.jpg",
+        "title": "The 5th Wave",
+        "type": "movie"
+      },
+      {
+        "id": 666243,
+        "posterPath": "/3sLz2yv6vBDWqBbd8rdnNeoJ2kJ.jpg",
+        "title": "The Witcher: Nightmare of the Wolf",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Josh C. Waller"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": 0,
   "genres": [
     {
@@ -114,7 +221,12 @@
     }
   ],
   "id": 1546050,
-  "keywords": [],
+  "keywords": [
+    "samurai",
+    "ronin",
+    "remote island",
+    "shipwrecked"
+  ],
   "languages": [
     {
       "code": "ja",
@@ -123,8 +235,17 @@
   ],
   "originalTitle": "Lone Samurai",
   "overview": "A violent and reckless samurai is shipwrecked on a remote island left without an avenue for his rage. After undertaking a spiritual journey to appease his aggressive thoughts, he finds himself abducted by external demons taking the form of cannibals, putting his sense of reality and deadly talents to the test.",
-  "popularity": 1.0924,
+  "popularity": 1.1794,
   "posterPath": "/lwKD20JbeZAX4BswSlWKpmB8Qke.jpg",
+  "primaryTrailer": {
+    "key": "yKO3f3JkOUo",
+    "language": "en",
+    "name": "Official Trailer [Subtitled]",
+    "official": true,
+    "publishedAt": "2025-11-06",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.4,
   "regionGaps": {
     "AE": {
@@ -156,7 +277,7 @@
     }
   },
   "runtime": 95,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Survive by the sword.",
   "theatricalDate": "2025-12-12",
@@ -166,36 +287,45 @@
   "videos": [
     {
       "key": "2_qNYPO9Ue0",
+      "language": "en",
       "name": "Official Black & White Trailer [Subtitled]",
       "official": true,
+      "publishedAt": "2026-03-17",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "AZQ2PsafbHc",
+      "language": "en",
       "name": "\"The Journey\"",
       "official": true,
+      "publishedAt": "2025-12-10",
+      "size": 1080,
       "type": "Clip"
     },
     {
       "key": "yKO3f3JkOUo",
+      "language": "en",
       "name": "Official Trailer [Subtitled]",
       "official": true,
+      "publishedAt": "2025-11-06",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 56,
+  "voteCount": 57,
   "watchProviders": {
     "US": {
       "ads": [
         {
+          "id": 207,
+          "logoPath": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png",
+          "name": "The Roku Channel"
+        },
+        {
           "id": 538,
           "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
           "name": "Plex"
-        },
-        {
-          "id": 2077,
-          "logoPath": "/1gC0K43JMyMtVpqczxvwBp0pkxn.png",
-          "name": "Plex Channel"
         },
         {
           "id": 73,

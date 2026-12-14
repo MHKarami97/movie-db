@@ -17,7 +17,95 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/cCyPeisTrGlcsFTjeRJE4XV03iM.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Mehdi El Yousfi",
+      "Yanis Ben Jelloun"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1262852,
+        "posterPath": "/5ntu2EZsk1HDaV7OjhZJT7OumSt.jpg",
+        "title": "Jimmy Carr: Natural Born Killer",
+        "type": "movie"
+      },
+      {
+        "id": 74510,
+        "posterPath": "/jk7C5sIDHSGiJjBQz6bmPNP1WOF.jpg",
+        "title": "Kevin Hart: Laugh at My Pain",
+        "type": "movie"
+      },
+      {
+        "id": 437018,
+        "posterPath": "/fyI6JwiT79rfI41ql7hfDmCD3uz.jpg",
+        "title": "Gad Gone Wild",
+        "type": "movie"
+      },
+      {
+        "id": 1244705,
+        "posterPath": "/qiLCOoJoMrheVzbgrurjp57upf8.jpg",
+        "title": "Adam Sandler: Love You",
+        "type": "movie"
+      },
+      {
+        "id": 699198,
+        "posterPath": "/xEgv1ZupccVoMQ2ZCEWuO4GdjI.jpg",
+        "title": "Jimmy O. Yang: Good Deal",
+        "type": "movie"
+      },
+      {
+        "id": 1215439,
+        "posterPath": "/AfRIwykHu9taHgq9DHktdwVLmWC.jpg",
+        "title": "Dave Chappelle: The Dreamer",
+        "type": "movie"
+      },
+      {
+        "id": 508933,
+        "posterPath": "/mTGuQL74RnxHvTUmBTIAR4h2xmL.jpg",
+        "title": "Ricky Gervais: Humanity",
+        "type": "movie"
+      },
+      {
+        "id": 1417677,
+        "posterPath": "/vBdVi94tI9AH3oNgNtVuHc6vYu7.jpg",
+        "title": "Bill Burr: Drop Dead Years",
+        "type": "movie"
+      },
+      {
+        "id": 108930,
+        "posterPath": "/wY49QXYWm6tnVNPItjPxtQThAxv.jpg",
+        "title": "Jim Gaffigan: Beyond the Pale",
+        "type": "movie"
+      },
+      {
+        "id": 101449,
+        "posterPath": "/weUy08h9xGNKutN608aqFWJDM9O.jpg",
+        "title": "Jim Gaffigan: Mr. Universe",
+        "type": "movie"
+      },
+      {
+        "id": 191489,
+        "posterPath": "/3bjakdfXXzQ1M82vpqyQXH85lz0.jpg",
+        "title": "Bill Burr: You People Are All The Same",
+        "type": "movie"
+      },
+      {
+        "id": 444705,
+        "posterPath": "/lFGP9COk4X3sBqrkUpbQ78GdnZm.jpg",
+        "title": "Dave Chappelle: The Age of Spin",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -26,13 +114,19 @@
     }
   ],
   "id": 1631346,
-  "keywords": [],
+  "keywords": [
+    "one-man show",
+    "stand-up comedy",
+    "comedy",
+    "humor"
+  ],
   "languages": [],
   "originalTitle": "Roman Frayssinet : Ô delà",
   "overview": "After venturing “Ô dedans”, the second installment of Roman Frayssinet’s trilogy of shows invites us to go “Ô delà” —to step back and observe life from a distance in order to make peace with it. It’s a new, funny, and surreal journey during which Roman Frayssinet casts his gaze upon the world in search of nuance, beauty, balance, and above all, laughter.",
-  "popularity": 0.372,
+  "popularity": 0.2952,
   "posterPath": "/jeFY9hrchhHwZ8cvenu2H0FIvUC.jpg",
-  "rating": 7.8,
+  "primaryTrailer": null,
+  "rating": 7.4,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -57,7 +151,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -65,6 +159,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 7,
+  "voteCount": 8,
   "watchProviders": {}
 }

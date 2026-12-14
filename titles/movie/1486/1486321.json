@@ -91,7 +91,95 @@
   "externalIds": {
     "imdbId": "tt53228290"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/zjblUluZQPjhypwHTixnIvVX2e0.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Danny Philippou",
+      "Michael Philippou"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 14271,
+        "posterPath": "/48AfKc79mpRcavpA5Hc7UW9Qqq6.jpg",
+        "title": "Beyond the Mat",
+        "type": "movie"
+      },
+      {
+        "id": 446663,
+        "posterPath": "/n4t2g7NbHGu0c51jlQ2qlOZEhvr.jpg",
+        "title": "Andre the Giant",
+        "type": "movie"
+      },
+      {
+        "id": 672035,
+        "posterPath": "/tdYm50Tfvyp4jmv96WdCFLSlEJL.jpg",
+        "title": "You Cannot Kill David Arquette",
+        "type": "movie"
+      },
+      {
+        "id": 34303,
+        "posterPath": "/4LtQ5dUdej5mqGvIi5ahbHXSnL8.jpg",
+        "title": "Hitman Hart: Wrestling with Shadows",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 430830,
+        "posterPath": "/beWrI8ykYq95C0VSWrBoz4dec23.jpg",
+        "title": "Nobody Speak: Trials of the Free Press",
+        "type": "movie"
+      },
+      {
+        "id": 262436,
+        "posterPath": "/tFN3IDKbPPyVOrEAkN4bLqBHb7W.jpg",
+        "title": "Champs",
+        "type": "movie"
+      },
+      {
+        "id": 1723460,
+        "posterPath": "/9CmyFXKqQRVbGGxyJE6kp7fhrHa.jpg",
+        "title": "A Toxic Love Story",
+        "type": "movie"
+      },
+      {
+        "id": 1400780,
+        "posterPath": "/5AFbcDGT78cLZTyHTSDBohczjuO.jpg",
+        "title": "Come See Me in the Good Light",
+        "type": "movie"
+      },
+      {
+        "id": 1517772,
+        "posterPath": "/nu3LtgefE2lsgYw1hxHZFoBXk9U.jpg",
+        "title": "Unknown Number: The High School Catfish",
+        "type": "movie"
+      },
+      {
+        "id": 1684240,
+        "posterPath": "/d0pODTh6FOwn87iOeXGb7nKOdNT.jpg",
+        "title": "Jamie Vardy",
+        "type": "movie"
+      },
+      {
+        "id": 293262,
+        "posterPath": "/tWUhh4v5NEMQwsXMtxlCUFtMfre.jpg",
+        "title": "I Am Ali",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -100,7 +188,13 @@
     }
   ],
   "id": 1486321,
-  "keywords": [],
+  "keywords": [
+    "wrestling",
+    "sports entertainment",
+    "wrestling match",
+    "documentary",
+    "sport"
+  ],
   "languages": [
     {
       "code": "en",
@@ -109,7 +203,7 @@
   ],
   "originalTitle": "DEATHMATCH",
   "overview": "A personal exploration into the brutal underground world of deathmatch wrestling.",
-  "popularity": 0.7142,
+  "popularity": 0.576,
   "posterPath": null,
   "primaryTrailer": null,
   "rating": 0,
@@ -137,11 +231,11 @@
   },
   "releaseDates": {
     "US": {
-      "premiere": "2027-01-21"
+      "premiere": "2027-01-22"
     }
   },
   "runtime": 105,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": null,

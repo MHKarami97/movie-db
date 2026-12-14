@@ -7,7 +7,96 @@
   "externalIds": {
     "imdbId": "tt43754565"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Ali Ray"
+    ],
+    "homepage": "https://seventh-art.com/product/renoir-and-love/",
+    "networks": [],
+    "posters": [
+      "/50h9zwCwzrTgnaHJ1GZwT5UyuMV.jpg",
+      "/bx3HUEuH738asEZdkQspG9quvkA.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 450945,
+        "posterPath": "/96ScsrVx2tAlWuiZYgqwcuGYdYK.jpg",
+        "title": "I Am Heath Ledger",
+        "type": "movie"
+      },
+      {
+        "id": 1400780,
+        "posterPath": "/5AFbcDGT78cLZTyHTSDBohczjuO.jpg",
+        "title": "Come See Me in the Good Light",
+        "type": "movie"
+      },
+      {
+        "id": 565255,
+        "posterPath": "/2kQTN26M1IfK1M3rh3PKgSQmUF3.jpg",
+        "title": "Struggle: The Life and Lost Art of Szukalski",
+        "type": "movie"
+      },
+      {
+        "id": 338544,
+        "posterPath": "/1pDgqNx9GdW82QJU4Rc6egT3YAG.jpg",
+        "title": "For the Love of Spock",
+        "type": "movie"
+      },
+      {
+        "id": 76142,
+        "posterPath": "/cE8tzoDLqRNmUkWevomebGcXi3m.jpg",
+        "title": "Cameraman: The Life and Work of Jack Cardiff",
+        "type": "movie"
+      },
+      {
+        "id": 41999,
+        "posterPath": "/1zK8dAd8cP92AMAHXoIvewwX7BI.jpg",
+        "title": "The Art of the Steal",
+        "type": "movie"
+      },
+      {
+        "id": 456508,
+        "posterPath": "/pZlujGBOc1eqARYYYZGqNdxEYd.jpg",
+        "title": "Chris Brown: Welcome to My Life",
+        "type": "movie"
+      },
+      {
+        "id": 169607,
+        "posterPath": "/yaj9mpHNpns5j4ODP4352PgDWJM.jpg",
+        "title": "Finding Vivian Maier",
+        "type": "movie"
+      },
+      {
+        "id": 130824,
+        "posterPath": "/tDaxB5juEGwXD7oZwh8IXsnisar.jpg",
+        "title": "As I Was Moving Ahead Occasionally I Saw Brief Glimpses of Beauty",
+        "type": "movie"
+      },
+      {
+        "id": 507256,
+        "posterPath": "/j1c6dTycYBMZs2T1wKA6bknLLa6.jpg",
+        "title": "Whitney",
+        "type": "movie"
+      },
+      {
+        "id": 42314,
+        "posterPath": "/2iEgEoMP1S2YWKkYkwm8cgg2bBN.jpg",
+        "title": "Looking for Richard",
+        "type": "movie"
+      },
+      {
+        "id": 53367,
+        "posterPath": "/71HnWfOoUwHAlBzPHG5HYxPSmsE.jpg",
+        "title": "Charlie: The Life and Art of Charles Chaplin",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -16,7 +105,11 @@
     }
   ],
   "id": 1747216,
-  "keywords": [],
+  "keywords": [
+    "artist",
+    "biography",
+    "art"
+  ],
   "languages": [
     {
       "code": "en",
@@ -25,8 +118,17 @@
   ],
   "originalTitle": "Renoir & Love",
   "overview": "Pierre-Auguste Renoir is one of the world’s favourite artists, a founding member of the Impressionist movement and a constantly evolving artist. With exclusive access to the National Gallery’s new exciting show of the same name (3 October 2026 – 31 January 2027), Exhibition on Screen will bring Renoir’s world class works to cinema audiences. Be transported back to a Parisian summer of love through the eyes of a true visionary. An unmissable opportunity to fall in love with Renoir this winter.",
-  "popularity": 0.3425,
+  "popularity": 0.445,
   "posterPath": "/50h9zwCwzrTgnaHJ1GZwT5UyuMV.jpg",
+  "primaryTrailer": {
+    "key": "eP653O5gvOU",
+    "language": "en",
+    "name": "RENOIR & LOVE | OFFICIAL TRAILER | EXHIBITION ON SCREEN",
+    "official": true,
+    "publishedAt": "2026-10-05",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -56,7 +158,7 @@
     }
   },
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": "2027-01-19",
@@ -66,8 +168,11 @@
   "videos": [
     {
       "key": "eP653O5gvOU",
+      "language": "en",
       "name": "RENOIR & LOVE | OFFICIAL TRAILER | EXHIBITION ON SCREEN",
       "official": true,
+      "publishedAt": "2026-10-05",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

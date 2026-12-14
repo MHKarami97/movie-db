@@ -60,6 +60,60 @@
       "id": 12073,
       "name": "Mike Myers",
       "profilePath": "/gjfDl52Kk02MPgUYFjs9bOy33OY.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 15565,
+      "name": "Jennifer Hudson",
+      "profilePath": "/kxVtkVJP3zHidnIzkf1jUV1yJxo.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 56903,
+      "name": "Tracy Morgan",
+      "profilePath": "/ec0OJVbs6NZKMbS1yiCAJKjeoJf.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 109708,
+      "name": "Bill Burr",
+      "profilePath": "/4U95TX23X97OK9csaKVwzqAjFUV.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 777,
+      "name": "Judge Reinhold",
+      "profilePath": "/6R0vCxzSx1CaDAM9y9ZgmejUdiL.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 77330,
+      "name": "Kenan Thompson",
+      "profilePath": "/vHPhDGc1om91TzoIQ4zMscpNmxF.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 68750,
+      "name": "Robert Townsend",
+      "profilePath": "/saXSXNW1G1Wt9kN4r4Chjxm3YcU.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 52605,
+      "name": "Eva Longoria",
+      "profilePath": "/1u26GLWK1DE7gBugyI9P3OMFq4A.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 1180099,
+      "name": "Da'Vine Joy Randolph",
+      "profilePath": "/7RuYeGxTwFRt2q8fkT8nuEz1nIC.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 3301024,
+      "name": "Belle Aykroyd",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -72,14 +126,104 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-05-31",
   "externalIds": {
     "imdbId": "tt41300402"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/bPPrsZWuQZm2cUKlnHLbqYUMJia.jpg",
+      "/tYGuI1GH0c2vEA15EgCN7LFw2eX.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "homepage": "https://www.netflix.com/title/82699461",
+    "networks": [],
+    "posters": [
+      "/5UUWmNGAyh0Cx4wVr72TtlT5rFu.jpg",
+      "/pxWhmE1NDCXsxDbLV1UYALVMlMk.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1426518,
+        "posterPath": "/8behxK3x7kiCupdrENmOCkOcs8N.jpg",
+        "title": "Being Eddie",
+        "type": "movie"
+      },
+      {
+        "id": 1400780,
+        "posterPath": "/5AFbcDGT78cLZTyHTSDBohczjuO.jpg",
+        "title": "Come See Me in the Good Light",
+        "type": "movie"
+      },
+      {
+        "id": 1461714,
+        "posterPath": "/6KpfMouMavYr1UwTz6612YhYjbs.jpg",
+        "title": "My Mom Jayne",
+        "type": "movie"
+      },
+      {
+        "id": 565276,
+        "posterPath": "/AntNP1sX7qKBT7hSYM4248RKMaL.jpg",
+        "title": "Love, Antosha",
+        "type": "movie"
+      },
+      {
+        "id": 1114590,
+        "posterPath": "/mybL2Hd3PvsY7Qyjf7W6BKsoECu.jpg",
+        "title": "Anna Nicole Smith: You Don't Know Me",
+        "type": "movie"
+      },
+      {
+        "id": 29047,
+        "posterPath": "/wQd4tf308KGwbUZeoDLPxgYqhiv.jpg",
+        "title": "The Kid Stays in the Picture",
+        "type": "movie"
+      },
+      {
+        "id": 130612,
+        "posterPath": "/xLH3mcp3OewTrJcTNALkT4jQVjW.jpg",
+        "title": "Harry Dean Stanton: Partly Fiction",
+        "type": "movie"
+      },
+      {
+        "id": 1739206,
+        "posterPath": "/bUWHsZqPiYl8GwxhXA1nCdKRZbn.jpg",
+        "title": "Untold Mr. T: I Pity the Fool",
+        "type": "movie"
+      },
+      {
+        "id": 38868,
+        "posterPath": "/uzt9AkMIxm84IStnjU1hB4o3bWG.jpg",
+        "title": "A Decade Under the Influence",
+        "type": "movie"
+      },
+      {
+        "id": 493106,
+        "posterPath": "/h0O3e35W0xnkEaL8iXYvqYkZrRB.jpg",
+        "title": "Matangi / Maya / M.I.A.",
+        "type": "movie"
+      },
+      {
+        "id": 345944,
+        "posterPath": "/kljSSGgT4bHsL3Ivou5akIcWSrr.jpg",
+        "title": "I Am Chris Farley",
+        "type": "movie"
+      },
+      {
+        "id": 1265066,
+        "posterPath": "/5Gw8IEDvKpi3PR39huGVhcW9oS9.jpg",
+        "title": "The Beach Boys",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -113,8 +257,9 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "AFI Life Achievement Award: A Tribute to Eddie Murphy",
   "overview": "Comedy trailblazer Eddie Murphy celebrates his legendary film career in this star-studded tribute filmed live in Los Angeles.",
-  "popularity": 2.3767,
+  "popularity": 2.5949,
   "posterPath": "/pxWhmE1NDCXsxDbLV1UYALVMlMk.jpg",
+  "primaryTrailer": null,
   "rating": 6.4,
   "regionGaps": {
     "AE": {
@@ -144,7 +289,7 @@
     }
   },
   "runtime": 83,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -154,8 +299,11 @@
   "videos": [
     {
       "key": "etaJr-Mf0ME",
+      "language": "en",
       "name": "Sneak Peek",
       "official": true,
+      "publishedAt": "2026-05-26",
+      "size": 1080,
       "type": "Clip"
     }
   ],
