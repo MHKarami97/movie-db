@@ -6,7 +6,7 @@ import { scheduleImageWarmup } from './services/ImageWarmup.js';
 import { warmUpcomingImages } from './services/ImageWarmupSources.js';
 import './style.css';
 
-const LEGACY_CACHES = ['tmdb-image-cache'];
+const LEGACY_CACHES = ['tmdb-image-cache', 'tmdb-image-cache-v2', 'yt-thumb-cache-v1'];
 
 async function removeLegacyCaches(): Promise<void> {
   if (!('caches' in window)) return;

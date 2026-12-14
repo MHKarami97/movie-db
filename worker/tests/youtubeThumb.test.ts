@@ -120,7 +120,7 @@ describe('YouTube thumbnail proxy route', () => {
         match: async () =>
           new Response(new Uint8Array([9]), {
             status: 200,
-            headers: { 'content-type': 'image/jpeg' }
+            headers: { 'content-type': 'image/jpeg', 'content-length': '1' }
           }),
         put: async () => {}
       }

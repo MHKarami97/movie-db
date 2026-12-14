@@ -4,17 +4,30 @@ import { Context } from 'hono';
  * Shared helpers for the worker's image proxies (TMDB posters and YouTube
  * thumbnails).
  *
- * Both proxies race a slow upstream against a hard deadline, keep the fetch
- * alive in the background so a slow answer still reaches the edge cache, and
- * answer with a deterministic ETag so reloads cost a cheap 304.
+ * Both proxies answer from the edge cache, race a slow upstream against a
+ * deadline, and answer with a deterministic ETag so reloads cost a cheap 304.
+ *
+ * Images are buffered in memory before they are sent (and before they are
+ * cached) instead of being streamed straight from `fetch`/Cache API. Streaming
+ * those bodies through the Worker reproducibly stalled large images after
+ * ~90 KB, so the browser kept waiting for bytes that never arrived and the
+ * poster simply never painted. A buffered response has a correct
+ * `Content-Length` and a single consumer, which removes that failure mode.
  */
 
 // A stalled upstream connection can hang far beyond the client's patience, so
-// the response is raced against a hard deadline and the work continues in the
-// background: the client gets a quick retry-able answer instead of a pending
-// image, and the retry finds the entry in the edge cache.
-const UPSTREAM_DEADLINE_MS = 4_000;
+// the response is raced against a deadline and the work continues in the
+// background: the client gets a retryable answer instead of a pending image,
+// and the retry finds the finished copy in the edge cache.
+const UPSTREAM_DEADLINE_MS = 8_000;
 const UPSTREAM_ABORT_MS = 30_000;
+// Reading a previously cached body should be instant; a slow read means the
+// entry is damaged (for example truncated by an older deployment), not slow.
+const CACHED_BODY_DEADLINE_MS = 3_000;
+// The app never requests anything close to this (largest is w780 at ~200 KB);
+// the cap only keeps a hostile or accidental huge file out of the isolate.
+const MAX_IMAGE_BYTES = 8 * 1024 * 1024;
+
 const UPSTREAM_REQUEST_HEADERS: Record<string, string> = {
   'User-Agent': 'Cloudflare-Worker-Image-Proxy',
   Accept: 'image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8'
@@ -50,83 +63,153 @@ export function etagMatches(ifNoneMatch: string, etag: string): boolean {
     .some((candidate) => candidate.trim() === '*' || normalize(candidate) === target);
 }
 
-function timeoutError(): Error {
-  const error = new Error('Upstream image request timed out');
+function timeoutError(message = 'Upstream image request timed out'): Error {
+  const error = new Error(message);
   error.name = 'AbortError';
   return error;
 }
 
 /**
- * Waits for the upstream response, but never longer than the deadline.
+ * Waits for `work`, but never longer than `ms`.
  *
- * Upstream image hosts can take 10 s or more from some Worker locations.
- * Blocking the client that long starves the browser's per-origin connection
- * pool, so the answer is returned early and the fetch is left running in the
- * background instead of being aborted.
+ * Upstream image hosts can be slow from some Worker locations. Blocking the
+ * client that long starves the browser's connection pool, so the answer is
+ * returned early while the work keeps running in the background.
  */
-export async function withDeadline(response: Promise<Response>): Promise<Response> {
+export async function withDeadline<T>(work: Promise<T>, ms = UPSTREAM_DEADLINE_MS): Promise<T> {
   let timeoutId: ReturnType<typeof setTimeout> | undefined;
 
   const deadline = new Promise<never>((_resolve, reject) => {
-    timeoutId = setTimeout(() => reject(timeoutError()), UPSTREAM_DEADLINE_MS);
+    timeoutId = setTimeout(() => reject(timeoutError()), ms);
   });
 
   try {
-    return await Promise.race([response, deadline]);
+    return await Promise.race([work, deadline]);
   } finally {
     if (timeoutId !== undefined) clearTimeout(timeoutId);
   }
 }
 
+type UpstreamOutcome =
+  | { kind: 'ok'; bytes: ArrayBuffer; contentType: string | null }
+  | { kind: 'not-found' }
+  | { kind: 'failed'; status: number; retryAfter: string | null };
+
 export interface UpstreamJob {
-  /** Settles when the upstream answers (or fails). */
-  response: Promise<Response>;
-  /** Kept alive with `waitUntil` so a slow response still reaches the cache. */
+  /** Settles when the upstream answered (or failed); never rejects. */
+  result: Promise<UpstreamOutcome>;
+  /** Kept alive with `waitUntil` so a slow answer still reaches the cache. */
   background: Promise<void>;
+}
+
+interface CacheWriteOptions {
+  cacheKey: Request;
+  cache: Cache;
+  cacheControl: string;
+  notFoundMessage: string;
+  notFoundCacheControl: string;
+}
+
+function imageHeaders(
+  cacheControl: string,
+  etag: string,
+  contentType: string | null,
+  byteLength: number
+): Headers {
+  const headers = new Headers(CORS_HEADERS);
+  headers.set('Cache-Control', cacheControl);
+  headers.set('ETag', etag);
+  headers.set('Content-Length', String(byteLength));
+  if (contentType) headers.set('Content-Type', contentType);
+  return headers;
 }
 
 /**
  * Starts the upstream fetch and wires its result into the edge cache.
  *
- * The cache write is intentionally detached from the client response: when the
- * upstream is slow, the client gets a fast 504/retry, while the in-flight fetch
- * still completes and stores the image, so the retry is a cache HIT.
+ * The whole body is read before anything is cached or returned: the clone that
+ * used to feed `cache.put` while the response streamed to the client was the
+ * source of the stalls described at the top of this file.
  */
 export function startUpstreamFetch(
   url: string,
-  cacheKey: Request,
-  cache: Cache,
+  etag: string,
   cacheControl: string,
-  etag: string
+  write: CacheWriteOptions
 ): UpstreamJob {
   const controller = new AbortController();
   const abortId = setTimeout(() => controller.abort(), UPSTREAM_ABORT_MS);
 
-  const response = fetch(url, {
-    method: 'GET',
-    headers: UPSTREAM_REQUEST_HEADERS,
-    signal: controller.signal
-  }).finally(() => clearTimeout(abortId));
+  const result = (async (): Promise<UpstreamOutcome> => {
+    try {
+      const upstream = await fetch(url, {
+        method: 'GET',
+        headers: UPSTREAM_REQUEST_HEADERS,
+        signal: controller.signal
+      });
 
-  const background = response
-    .then(async (upstream) => {
-      if (upstream.status !== 200) return;
+      if (upstream.status !== 200) {
+        await upstream.body?.cancel().catch(() => undefined);
+        if (upstream.status === 404) return { kind: 'not-found' };
+        return {
+          kind: 'failed',
+          status: upstream.status,
+          retryAfter: upstream.headers.get('retry-after')
+        };
+      }
 
-      const headers = new Headers(CORS_HEADERS);
-      headers.set('Cache-Control', cacheControl);
-      headers.set('ETag', etag);
+      const declared = Number(upstream.headers.get('content-length') ?? '0');
       const contentType = upstream.headers.get('content-type');
-      if (contentType) headers.set('Content-Type', contentType);
+      if (declared > MAX_IMAGE_BYTES) {
+        await upstream.body?.cancel().catch(() => undefined);
+        return { kind: 'failed', status: 502, retryAfter: null };
+      }
 
-      // Clone immediately: the original body streams to the client.
-      const body = upstream.clone().body;
-      await cache.put(cacheKey, new Response(body, { status: 200, headers }));
+      const bytes = await upstream.arrayBuffer();
+      if (bytes.byteLength === 0 || bytes.byteLength > MAX_IMAGE_BYTES) {
+        return { kind: 'failed', status: 502, retryAfter: null };
+      }
+
+      return { kind: 'ok', bytes, contentType };
+    } catch {
+      return { kind: 'failed', status: 502, retryAfter: null };
+    } finally {
+      clearTimeout(abortId);
+    }
+  })();
+
+  const background = result
+    .then(async (outcome) => {
+      if (outcome.kind === 'ok') {
+        await write.cache.put(
+          write.cacheKey,
+          new Response(outcome.bytes, {
+            status: 200,
+            headers: imageHeaders(cacheControl, etag, outcome.contentType, outcome.bytes.byteLength)
+          })
+        );
+        return;
+      }
+
+      if (outcome.kind === 'not-found') {
+        await write.cache.put(
+          write.cacheKey,
+          new Response(write.notFoundMessage, {
+            status: 404,
+            headers: {
+              ...CORS_HEADERS,
+              'Cache-Control': write.notFoundCacheControl,
+              'Content-Length': String(write.notFoundMessage.length)
+            }
+          })
+        );
+      }
     })
     .catch(() => {
       // Cache population is best-effort; the client already got an answer.
     });
 
-  return { response, background };
+  return { result, background };
 }
 
 export interface ProxyImageOptions {
@@ -135,6 +218,54 @@ export interface ProxyImageOptions {
   cacheControl: string;
   notFoundMessage: string;
   notFoundCacheControl: string;
+}
+
+/**
+ * Turns a stored cache entry into a response, or `null` when the entry cannot
+ * be trusted (unreadable, slow or truncated) and the caller should refetch.
+ */
+async function readCachedImage(
+  cached: Response,
+  notFoundMessage: string
+): Promise<Response | null> {
+  if (cached.status !== 200 && cached.status !== 404) return null;
+
+  let bytes: ArrayBuffer;
+  try {
+    bytes = await withDeadline(cached.arrayBuffer(), CACHED_BODY_DEADLINE_MS);
+  } catch {
+    return null;
+  }
+
+  // Every entry written by this worker carries the exact byte length. A missing
+  // or mismatching length means the entry was stored by an older deployment
+  // that streamed bodies (and could cut them off), so it is refetched instead
+  // of being handed to the browser as a broken image.
+  const declared = Number(cached.headers.get('content-length') ?? '');
+  if (!Number.isFinite(declared) || declared <= 0 || bytes.byteLength !== declared) {
+    return null;
+  }
+
+  if (cached.status === 404) {
+    return new Response(notFoundMessage, {
+      status: 404,
+      headers: {
+        ...CORS_HEADERS,
+        'Cache-Control': cached.headers.get('cache-control') ?? 'public, max-age=300',
+        'Content-Length': String(notFoundMessage.length),
+        'X-Cache-Status': 'HIT'
+      }
+    });
+  }
+
+  const headers = new Headers(cached.headers);
+  // Older cache entries may predate CORS/CORP headers; always re-assert them
+  // so <img crossorigin="anonymous"> (and Workbox) keep working.
+  applyCors(headers);
+  headers.set('Content-Length', String(bytes.byteLength));
+  headers.set('X-Cache-Status', 'HIT');
+
+  return new Response(bytes, { status: 200, headers });
 }
 
 /**
@@ -162,26 +293,30 @@ export async function proxyImage(c: Context, options: ProxyImageOptions): Promis
 
   const cached = await cache.match(cacheKey);
   if (cached) {
-    const hit = new Response(cached.body, {
-      status: cached.status,
-      statusText: cached.statusText,
-      headers: new Headers(cached.headers)
-    });
-    // Older cache entries may predate CORS/CORP headers; always re-assert them
-    // so <img crossorigin="anonymous"> (and Workbox) keep working.
-    applyCors(hit.headers);
-    hit.headers.set('X-Cache-Status', 'HIT');
-    return hit;
+    const hit = await readCachedImage(cached, notFoundMessage);
+    if (hit) return hit;
+
+    // A damaged entry would hang the image forever, so it is dropped and
+    // replaced by a fresh copy below.
+    if (typeof cache.delete === 'function') {
+      await cache.delete(cacheKey).catch(() => undefined);
+    }
   }
 
-  const job = startUpstreamFetch(upstreamUrl, cacheKey, cache, cacheControl, etag);
+  const job = startUpstreamFetch(upstreamUrl, etag, cacheControl, {
+    cacheKey,
+    cache,
+    cacheControl,
+    notFoundMessage,
+    notFoundCacheControl
+  });
   // Keep the isolate alive after the response is sent so a slow upstream answer
   // still populates the cache and the client's retry becomes a HIT.
   c.executionCtx.waitUntil(job.background);
 
-  let upstreamRes: Response;
+  let outcome: UpstreamOutcome;
   try {
-    upstreamRes = await withDeadline(job.response);
+    outcome = await withDeadline(job.result);
   } catch (error) {
     const timedOut = error instanceof Error && error.name === 'AbortError';
     return new Response(timedOut ? 'Upstream image is still loading' : 'Upstream image request failed', {
@@ -195,35 +330,35 @@ export async function proxyImage(c: Context, options: ProxyImageOptions): Promis
     });
   }
 
-  if (upstreamRes.status === 200) {
-    const headers = new Headers(CORS_HEADERS);
-    headers.set('Cache-Control', cacheControl);
-    headers.set('ETag', etag);
+  if (outcome.kind === 'ok') {
+    const headers = imageHeaders(
+      cacheControl,
+      etag,
+      outcome.contentType,
+      outcome.bytes.byteLength
+    );
     headers.set('X-Cache-Status', 'MISS');
-
-    const contentType = upstreamRes.headers.get('content-type');
-    if (contentType) headers.set('Content-Type', contentType);
-
-    const contentLength = upstreamRes.headers.get('content-length');
-    if (contentLength) headers.set('Content-Length', contentLength);
-
-    // The cache write already happens in `job.background`.
-    return new Response(upstreamRes.body, { status: 200, headers });
+    return new Response(outcome.bytes, { status: 200, headers });
   }
 
-  if (upstreamRes.status === 404) {
-    const headers = new Headers(CORS_HEADERS);
-    headers.set('Cache-Control', notFoundCacheControl);
-    headers.set('X-Cache-Status', 'MISS');
-    return new Response(notFoundMessage, { status: 404, headers });
+  if (outcome.kind === 'not-found') {
+    return new Response(notFoundMessage, {
+      status: 404,
+      headers: {
+        ...CORS_HEADERS,
+        'Cache-Control': notFoundCacheControl,
+        'Content-Length': String(notFoundMessage.length),
+        'X-Cache-Status': 'MISS'
+      }
+    });
   }
 
   const headers = new Headers(CORS_HEADERS);
   headers.set('Cache-Control', 'no-store');
-  headers.set('Retry-After', upstreamRes.headers.get('retry-after') ?? '2');
+  headers.set('Retry-After', outcome.retryAfter ?? '2');
   headers.set('X-Cache-Status', 'MISS');
-  return new Response(upstreamRes.body, {
-    status: upstreamRes.status === 429 ? 503 : 502,
+  return new Response('Upstream image request failed', {
+    status: outcome.status === 429 ? 503 : 502,
     headers
   });
 }

@@ -16,7 +16,7 @@
  */
 
 /** Cache names created by the Workbox runtimeCaching rules in vite.config.ts. */
-const IMAGE_CACHE_NAMES = ['tmdb-image-cache-v2', 'yt-thumb-cache-v1'] as const;
+const IMAGE_CACHE_NAMES = ['tmdb-image-cache-v3', 'yt-thumb-cache-v2'] as const;
 
 const DEFAULT_CONCURRENCY = 2;
 const DEFAULT_LIMIT = 180;

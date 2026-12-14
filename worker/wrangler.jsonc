@@ -4,10 +4,9 @@
   "main": "src/index.ts",
   "compatibility_date": "2025-02-01",
   "compatibility_flags": ["nodejs_compat"],
-  "cache": {
-    "enabled": true,
-    "cross_version_cache": true
-  },
+  // Workers Cache (the `cache` block) is deliberately left off: responses
+  // stored by it while streaming from the Worker were cut off for images over
+  // ~90 KB. The proxy now buffers bodies and uses the Cache API itself.
   "vars": {
     "ALLOWED_ORIGIN": "*"
   }

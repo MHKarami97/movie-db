@@ -138,7 +138,11 @@ describe('Worker Routes & Validation (Zero-D1)', () => {
         match: async () =>
           new Response(new Uint8Array([1]), {
             status: 200,
-            headers: { 'content-type': 'image/jpeg', 'cache-control': 'public, max-age=60' }
+            headers: {
+              'content-type': 'image/jpeg',
+              'content-length': '1',
+              'cache-control': 'public, max-age=60'
+            }
           }),
         put: async () => {}
       }
@@ -189,7 +193,7 @@ describe('Worker Routes & Validation (Zero-D1)', () => {
       createCtx(pending)
     );
 
-    await vi.advanceTimersByTimeAsync(5_000);
+    await vi.advanceTimersByTimeAsync(9_000);
     const res = await pendingRes;
 
     expect(res.status).toBe(504);
@@ -250,5 +254,96 @@ describe('Worker Routes & Validation (Zero-D1)', () => {
     expect(await second.text()).toBe('');
     expect(second.headers.get('ETag')).toBe(etag);
     expect(fetchMock).not.toHaveBeenCalled();
+  });
+
+  it('returns and caches the complete body of an image larger than the old stall point', async () => {
+    const byteCount = 300_000;
+    const cached: Response[] = [];
+
+    vi.stubGlobal('caches', {
+      default: {
+        match: async () => undefined,
+        put: async (_request: Request, response: Response) => {
+          await response.arrayBuffer();
+          cached.push(response);
+        }
+      }
+    });
+
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(
+        async () =>
+          new Response(new Uint8Array(byteCount).fill(7), {
+            status: 200,
+            headers: {
+              'content-type': 'image/webp',
+              'content-length': String(byteCount)
+            }
+          })
+      )
+    );
+
+    const pending: Promise<unknown>[] = [];
+    const res = await worker.fetch(
+      new Request('http://localhost/img/w780/large.jpg'),
+      dummyEnv,
+      createCtx(pending)
+    );
+
+    expect(res.status).toBe(200);
+    expect(res.headers.get('Content-Length')).toBe(String(byteCount));
+    expect((await res.arrayBuffer()).byteLength).toBe(byteCount);
+
+    await Promise.all(pending);
+    expect(cached).toHaveLength(1);
+    expect(cached[0].headers.get('Content-Length')).toBe(String(byteCount));
+  });
+
+  it('refetches and replaces a cached entry whose body does not match its length', async () => {
+    const deleted: string[] = [];
+    const stored: Response[] = [];
+    const fetchMock = vi.fn(
+      async () =>
+        new Response(new Uint8Array([1, 2, 3]), {
+          status: 200,
+          headers: { 'content-type': 'image/jpeg', 'content-length': '3' }
+        })
+    );
+
+    vi.stubGlobal('caches', {
+      default: {
+        // A damaged entry: 1 byte stored but 50 bytes claimed.
+        match: async () =>
+          new Response(new Uint8Array([1]), {
+            status: 200,
+            headers: { 'content-type': 'image/jpeg', 'content-length': '50' }
+          }),
+        delete: async (request: Request) => {
+          deleted.push(request.url);
+          return true;
+        },
+        put: async (_request: Request, response: Response) => {
+          await response.arrayBuffer();
+          stored.push(response);
+        }
+      }
+    });
+    vi.stubGlobal('fetch', fetchMock);
+
+    const pending: Promise<unknown>[] = [];
+    const res = await worker.fetch(
+      new Request('http://localhost/img/w185/damaged.jpg'),
+      dummyEnv,
+      createCtx(pending)
+    );
+
+    expect(res.status).toBe(200);
+    expect((await res.arrayBuffer()).byteLength).toBe(3);
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+
+    await Promise.all(pending);
+    expect(deleted).toEqual(['http://localhost/img/w185/damaged.jpg']);
+    expect(stored).toHaveLength(1);
   });
 });

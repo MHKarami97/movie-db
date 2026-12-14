@@ -26,7 +26,10 @@ const props = withDefaults(
  * start a fresh request instead of waiting on a dead one.
  */
 function timeoutFor(width: number): number {
-  return width <= 200 ? 8_000 : 12_000;
+  // The worker gives up on a slow upstream after 8 s and answers 504; the
+  // watchdog must stay above that so it never cancels a request that is about
+  // to get a real (non-error) answer.
+  return width <= 200 ? 12_000 : 18_000;
 }
 
 const loaded = ref(false);
@@ -152,7 +155,9 @@ function handleError(): void {
     return;
   }
 
-  const delay = RETRY_BASE_DELAY_MS * 2 ** attempt.value;
+  // Jitter keeps a grid of failing posters from retrying in lockstep, which
+  // would hit the Worker with the whole burst again at the same instant.
+  const delay = RETRY_BASE_DELAY_MS * 2 ** attempt.value * (0.7 + Math.random() * 0.6);
   retryTimer = setTimeout(() => {
     attempt.value += 1;
     loaded.value = false;
@@ -167,7 +172,7 @@ function handlePreviewError(): void {
 
   if (previewAttempt.value >= MAX_RETRIES) return;
 
-  const delay = RETRY_BASE_DELAY_MS * 2 ** previewAttempt.value;
+  const delay = RETRY_BASE_DELAY_MS * 2 ** previewAttempt.value * (0.7 + Math.random() * 0.6);
   previewRetryTimer = setTimeout(() => {
     previewAttempt.value += 1;
     previewNonce.value += 1;
