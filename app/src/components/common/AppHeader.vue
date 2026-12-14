@@ -24,6 +24,7 @@ const navItems = [
   { name: 'جستجو و فیلتر', path: '/search', icon: 'search' },
   { name: 'لیست‌ها', path: '/lists', icon: 'bookmark' },
   { name: 'نظرسنجی', path: '/poll', icon: 'star' },
+  { name: 'گزارش', path: '/report', icon: 'eye' },
   { name: 'تنظیمات', path: '/settings', icon: 'settings' }
 ];
 </script>
@@ -56,7 +57,7 @@ const navItems = [
           ]"
         >
           <SvgIcon :name="item.icon" size="18" />
-          <span>{{ item.name }}</span>
+          <span class="hidden lg:inline">{{ item.name }}</span>
         </router-link>
       </nav>
 

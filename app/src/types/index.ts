@@ -311,4 +311,6 @@ export interface PollEntry {
   rating: number | null;
   comment: string;
   updatedAt: number;
+  /** Epoch ms of the moment it was marked watched; absent on older entries. */
+  watchedAt?: number;
 }

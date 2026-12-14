@@ -1,0 +1,64 @@
+<script setup lang="ts">
+import { computed } from 'vue';
+import { PersianUtils } from '../../services/PersianUtils.js';
+import { Bucket } from '../../services/report/types.js';
+
+const props = defineProps<{ title: string; items: Bucket[]; type: 'bar' | 'donut' | 'column'; selected?: string }>();
+defineEmits<{ (e: 'select', label: string): void }>();
+
+const colors = ['#f59e0b', '#10b981', '#06b6d4', '#8b5cf6', '#f43f5e', '#84cc16', '#3b82f6', '#ec4899', '#14b8a6', '#94a3b8'];
+const max = computed(() => Math.max(1, ...props.items.map((i) => i.count)));
+const total = computed(() => props.items.reduce((sum, i) => sum + i.count, 0));
+const gradient = computed(() => {
+  let end = 0;
+  const stops = props.items.map((item, i) => {
+    const start = end;
+    end += (item.count / total.value) * 100;
+    return `${colors[i % colors.length]} ${start}% ${end}%`;
+  });
+  return `conic-gradient(${stops.join(',')})`;
+});
+const fa = (v: number | string) => PersianUtils.toPersianDigits(v);
+</script>
+
+<template>
+  <section class="min-w-0 rounded-2xl border border-slate-800 bg-slate-900/40 p-4">
+    <h3 class="mb-3 text-sm font-bold text-slate-200">{{ title }}</h3>
+
+    <div v-if="type === 'column'" class="flex h-40 items-end gap-1" dir="ltr">
+      <div v-for="item in items" :key="item.label" class="flex h-full min-w-0 flex-1 flex-col justify-end text-center">
+        <span class="text-[10px] text-slate-400">{{ item.count ? fa(item.count) : '' }}</span>
+        <div class="rounded-t bg-amber-500" :style="{ height: `${(item.count / max) * 70}%` }"></div>
+        <span class="truncate text-[9px] text-slate-500" :title="item.label">{{ item.label }}</span>
+      </div>
+    </div>
+
+    <template v-else>
+      <div v-if="type === 'donut'" class="relative mx-auto mb-3 h-32 w-32 rounded-full" :style="{ background: gradient }">
+        <div class="absolute inset-6 rounded-full bg-slate-900"></div>
+      </div>
+      <ul class="space-y-1.5">
+        <li v-for="(item, i) in items" :key="item.label">
+          <button
+            type="button"
+            class="w-full rounded-lg p-1 text-right"
+            :class="selected === item.label ? 'ring-1 ring-amber-500' : ''"
+            :aria-pressed="selected === item.label"
+            @click="$emit('select', item.label)"
+          >
+            <span class="flex justify-between gap-2 text-[11px]">
+              <span class="flex min-w-0 items-center gap-1.5 text-slate-300">
+                <i v-if="type === 'donut'" class="h-2 w-2 shrink-0 rounded-full" :style="{ background: colors[i % colors.length] }"></i>
+                <span class="truncate">{{ fa(item.label) }}</span>
+              </span>
+              <span class="text-slate-400">{{ fa(item.count) }}</span>
+            </span>
+            <span v-if="type === 'bar'" class="mt-1 block h-2 rounded-full bg-slate-800">
+              <span class="block h-full rounded-full bg-amber-500" :style="{ width: `${(item.count / max) * 100}%` }"></span>
+            </span>
+          </button>
+        </li>
+      </ul>
+    </template>
+  </section>
+</template>

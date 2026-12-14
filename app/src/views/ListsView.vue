@@ -1,5 +1,7 @@
 <script setup lang="ts">
 import { ref, onMounted } from 'vue';
+import { usePollStore } from '../stores/pollStore.js';
+import { ListItemRecord } from '../types/index.js';
 import { useListStore } from '../stores/listStore.js';
 import { useTitleResolver } from '../composables/useTitleResolver.js';
 import { WorkerClient } from '../services/WorkerClient.js';
@@ -12,6 +14,26 @@ import ShareButton from '../components/common/ShareButton.vue';
 import ReleaseCountdown from '../components/lists/ReleaseCountdown.vue';
 
 const listStore = useListStore();
+const pollStore = usePollStore();
+
+function isWatched(item: ListItemRecord): boolean {
+  return pollStore.getEntry(item.type, item.id)?.watched ?? Boolean(item.watched);
+}
+
+async function toggleWatched(item: ListItemRecord): Promise<void> {
+  const watched = !isWatched(item);
+  await pollStore.setWatched(
+    {
+      type: item.type,
+      id: item.id,
+      title: getTitle(item.type, item.id, item.title),
+      posterPath: getPosterPath(item.type, item.id, item.posterPath),
+      releaseDate: ''
+    },
+    watched
+  );
+  item.watched = watched;
+}
 const { getTitle, getPosterPath, getYear, loadIndexTitles } = useTitleResolver();
 const workerClient = new WorkerClient();
 
@@ -24,7 +46,7 @@ function getPoster(path: string | null | undefined): string {
 }
 
 onMounted(async () => {
-  await Promise.all([listStore.loadAll(), loadIndexTitles()]);
+  await Promise.all([listStore.loadAll(), pollStore.loadAll(), loadIndexTitles()]);
 });
 
 async function handleCreateList() {
@@ -102,13 +124,13 @@ async function handleCreateList() {
           <div class="flex items-center justify-between gap-2 border-t border-slate-800/70 pt-3">
             <button
               type="button"
-              @click="listStore.toggleWatched(item.type, item.id)"
+              @click="toggleWatched(item)"
               class="flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium border transition"
-              :class="item.watched ? 'bg-emerald-500/20 text-emerald-300 border-emerald-500/30' : 'bg-slate-950 text-slate-400 border-slate-800 hover:text-slate-200'"
+              :class="isWatched(item) ? 'bg-emerald-500/20 text-emerald-300 border-emerald-500/30' : 'bg-slate-950 text-slate-400 border-slate-800 hover:text-slate-200'"
               title="تغییر وضعیت مشاهده"
             >
               <SvgIcon name="check" size="12" />
-              <span>{{ item.watched ? 'دیده‌شده' : 'ندیده‌ام' }}</span>
+              <span>{{ isWatched(item) ? 'دیده‌شده' : 'ندیده‌ام' }}</span>
             </button>
 
             <div class="flex items-center gap-2">
@@ -158,7 +180,7 @@ async function handleCreateList() {
           <div class="flex items-center justify-between pb-3 border-b border-slate-800">
             <div>
               <h4 class="text-base font-bold text-slate-100">{{ list.name }}</h4>
-              <span class="text-xs text-slate-400">{{ PersianUtils.toPersianDigits(list.items.length) }} عنوان در این لیست</span>
+              <span class="text-xs text-slate-400">{{ PersianUtils.toPersianDigits(list.items.length) }} عنوان در این لیست · {{ PersianUtils.toPersianDigits(list.items.filter(isWatched).length) }} دیده‌شده</span>
             </div>
             <button
               type="button"
@@ -196,6 +218,9 @@ async function handleCreateList() {
               </router-link>
 
               <div class="flex shrink-0 items-center gap-1">
+                <button type="button" class="h-9 rounded-lg px-2 text-[10px] font-bold" :class="isWatched(item) ? 'text-emerald-400' : 'text-slate-400'" :aria-pressed="isWatched(item)" @click="toggleWatched(item)">
+                  {{ isWatched(item) ? '✓ دیدم' : 'ندیدم' }}
+                </button>
                 <ShareButton :type="item.type" :id="item.id" :title="getTitle(item.type, item.id, item.title)" compact />
                 <button
                   type="button"

@@ -28,7 +28,8 @@ function sanitizeEntry(raw: Partial<PollEntry>): PollEntry | null {
     watched: Boolean(raw.watched),
     rating,
     comment: typeof raw.comment === 'string' ? raw.comment.slice(0, 2000) : '',
-    updatedAt: typeof raw.updatedAt === 'number' ? raw.updatedAt : Date.now()
+    updatedAt: typeof raw.updatedAt === 'number' ? raw.updatedAt : Date.now(),
+    watchedAt: typeof raw.watchedAt === 'number' ? raw.watchedAt : undefined
   };
 }
 

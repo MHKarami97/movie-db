@@ -1,5 +1,6 @@
 import { defineStore } from 'pinia';
 import { computed, ref } from 'vue';
+import { ListRepository } from '../services/ListRepository.js';
 import { PollRepository } from '../services/PollRepository.js';
 import { MediaType, PollEntry } from '../types/index.js';
 
@@ -44,7 +45,10 @@ export const usePollStore = defineStore('poll', () => {
   }
 
   async function save(entry: PollEntry) {
-    const safe: PollEntry = { ...entry, updatedAt: Date.now() };
+    const previous = getEntry(entry.type, entry.id);
+    const now = Date.now();
+    const watchedAt = !entry.watched ? undefined : previous?.watched ? previous.watchedAt : now;
+    const safe: PollEntry = { ...entry, watchedAt, updatedAt: now };
     await repo.save(safe);
     const index = entries.value.findIndex(
       (item) => item.type === safe.type && item.id === safe.id
@@ -52,6 +56,40 @@ export const usePollStore = defineStore('poll', () => {
     if (index >= 0) entries.value.splice(index, 1, safe);
     else entries.value.push(safe);
     return safe;
+  }
+
+  let pending: Promise<void> | null = null;
+  let queue: Promise<unknown> = Promise.resolve();
+  const lists = new ListRepository();
+
+  function ensureLoaded(): Promise<void> {
+    return (pending ??= loadAll());
+  }
+
+  /** Writes are serialized so quick successive edits never overwrite each other. */
+  function patch(
+    target: Pick<PollEntry, 'type' | 'id' | 'title' | 'posterPath' | 'releaseDate'>,
+    changes: Partial<Pick<PollEntry, 'watched' | 'rating' | 'comment'>>
+  ) {
+    const task = queue.then(() => {
+      const current = getEntry(target.type, target.id) ?? {
+        ...target,
+        watched: false,
+        rating: null,
+        comment: '',
+        updatedAt: 0
+      };
+      return save({ ...current, ...changes });
+    });
+    queue = task.catch(() => undefined);
+    return task;
+  }
+
+  /** Keeps the legacy favorite flag in step with the poll entry. */
+  async function setWatched(target: Parameters<typeof patch>[0], watched: boolean) {
+    await patch(target, { watched });
+    const favorite = (await lists.getFavorites()).find((f) => f.type === target.type && f.id === target.id);
+    if (favorite && favorite.watched !== watched) await lists.toggleWatched(target.type, target.id);
   }
 
   async function remove(type: MediaType, id: number) {
@@ -68,6 +106,9 @@ export const usePollStore = defineStore('poll', () => {
     ratedCount,
     averageRating,
     loadAll,
+    ensureLoaded,
+    patch,
+    setWatched,
     getEntry,
     save,
     remove

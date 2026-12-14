@@ -9,6 +9,7 @@ import { usePollStore } from '../stores/pollStore.js';
 import { useSettingsStore } from '../stores/settingsStore.js';
 import { useInfiniteScroll } from '../composables/useInfiniteScroll.js';
 import PosterImage from '../components/common/PosterImage.vue';
+import ReviewEditor from '../components/review/ReviewEditor.vue';
 import SvgIcon from '../components/common/SvgIcon.vue';
 import EmptyState from '../components/common/EmptyState.vue';
 
@@ -30,8 +31,6 @@ const settingsStore = useSettingsStore();
 
 const loading = ref(true);
 const items = ref<CalendarItem[]>([]);
-const drafts = ref<Record<string, PollEntry>>({});
-const savingKey = ref<string | null>(null);
 const windowLabel = ref('');
 
 const activeTab = ref<PollTab>('all');
@@ -103,24 +102,31 @@ async function loadPollItems(): Promise<void> {
 
     items.value = Array.from(map.values()).sort((a, b) => b.date.localeCompare(a.date));
 
-    const nextDrafts: Record<string, PollEntry> = {};
-    for (const item of items.value) {
-      const existing = pollStore.getEntry(item.type, item.id);
-      nextDrafts[itemKey(item.type, item.id)] = existing
-        ? { ...existing }
-        : defaultDraft(item);
-    }
-    drafts.value = nextDrafts;
   } finally {
     loading.value = false;
   }
 }
 
-const rows = computed<PollRow[]>(() =>
-  items.value
-    .map((item) => ({ item, draft: drafts.value[itemKey(item.type, item.id)] }))
-    .filter((row): row is PollRow => Boolean(row.draft))
-);
+const sortBy = ref<'date' | 'rating' | 'name'>('date');
+
+/** Saved titles outside the three-month window are listed too. */
+const rows = computed<PollRow[]>(() => {
+  const inWindow = new Set(items.value.map((i) => itemKey(i.type, i.id)));
+  const older = pollStore.entries
+    .filter((e) => !inWindow.has(itemKey(e.type, e.id)))
+    .map((e) => ({ ...e, originalTitle: e.title, date: e.releaseDate }) as unknown as CalendarItem);
+
+  const result = [...items.value, ...older].map((item) => ({
+    item,
+    draft: pollStore.getEntry(item.type, item.id) ?? defaultDraft(item)
+  }));
+
+  return result.sort((a, b) => {
+    if (sortBy.value === 'rating') return (b.draft.rating ?? 0) - (a.draft.rating ?? 0);
+    if (sortBy.value === 'name') return a.draft.title.localeCompare(b.draft.title);
+    return b.item.date.localeCompare(a.item.date);
+  });
+});
 
 function hasOpinion(draft: PollEntry): boolean {
   return draft.rating !== null || draft.comment.trim() !== '';
@@ -172,7 +178,7 @@ const { visibleCount, reset: resetVisible } = useInfiniteScroll(
 const visibleRows = computed(() => filteredRows.value.slice(0, visibleCount.value));
 
 // A new tab, query, or changed filter restarts the list from its first page.
-watch([activeTab, searchQuery], () => {
+watch([activeTab, searchQuery, sortBy], () => {
   resetVisible();
 });
 
@@ -187,30 +193,12 @@ function clearFilters(): void {
   activeTab.value = 'all';
 }
 
-const scopeStats = computed(() => {
-  let watched = 0;
-  let rated = 0;
-  let reviewed = 0;
-  let total = 0;
-
-  for (const item of items.value) {
-    const draft = drafts.value[itemKey(item.type, item.id)];
-    if (!draft) continue;
-    if (draft.watched) watched++;
-    if (draft.rating !== null) {
-      rated++;
-      total += draft.rating;
-    }
-    if (hasOpinion(draft)) reviewed++;
-  }
-
-  return {
-    watched,
-    rated,
-    reviewed,
-    average: rated > 0 ? Math.round((total / rated) * 10) / 10 : null
-  };
-});
+const scopeStats = computed(() => ({
+  watched: pollStore.watchedCount,
+  rated: pollStore.ratedCount,
+  reviewed: rows.value.filter((r) => hasOpinion(r.draft)).length,
+  average: pollStore.averageRating
+}));
 
 onMounted(() => {
   loadPollItems();
@@ -224,41 +212,6 @@ function formatDate(iso: string): string {
   return dateService.formatJalali(iso);
 }
 
-async function saveDraft(row: PollRow): Promise<void> {
-  const key = itemKey(row.item.type, row.item.id);
-  savingKey.value = key;
-  try {
-    const saved = await pollStore.save({ ...row.draft });
-    drafts.value[key] = { ...saved };
-  } finally {
-    savingKey.value = null;
-  }
-}
-
-async function toggleWatched(row: PollRow): Promise<void> {
-  row.draft.watched = !row.draft.watched;
-  await saveDraft(row);
-}
-
-async function setRating(row: PollRow, rating: number): Promise<void> {
-  row.draft.rating = row.draft.rating === rating ? null : rating;
-  if (row.draft.rating !== null) row.draft.watched = true;
-  await saveDraft(row);
-}
-
-async function saveComment(row: PollRow): Promise<void> {
-  await saveDraft(row);
-}
-
-async function clearEntry(row: PollRow): Promise<void> {
-  const key = itemKey(row.item.type, row.item.id);
-  await pollStore.remove(row.item.type, row.item.id);
-  drafts.value[key] = defaultDraft(row.item);
-}
-
-function hasContent(draft: PollEntry): boolean {
-  return draft.watched || draft.rating !== null || draft.comment.trim() !== '';
-}
 </script>
 
 <template>
@@ -274,6 +227,9 @@ function hasContent(draft: PollEntry): boolean {
           فیلم‌هایی را که دیده‌اید علامت بزنید و امتیاز و نظر شخصی خودتان را ثبت کنید.
         </p>
       </div>
+      <router-link to="/report" class="shrink-0 rounded-xl bg-amber-500 px-4 py-2 text-center text-xs font-bold text-slate-950">
+        گزارش تماشای من
+      </router-link>
     </div>
 
     <div class="rounded-2xl border border-amber-500/25 bg-amber-500/5 p-4 text-xs leading-relaxed text-amber-200/90">
@@ -363,7 +319,12 @@ function hasContent(draft: PollEntry): boolean {
       </div>
 
       <div class="flex items-center justify-between gap-3">
-        <h3 class="text-sm font-bold text-slate-200">فیلم‌های ۳ ماه گذشته و ماه جاری</h3>
+        <h3 class="text-sm font-bold text-slate-200">فیلم‌های اخیر و ثبت‌شده‌های من</h3>
+        <select v-model="sortBy" aria-label="مرتب‌سازی" class="rounded-lg border border-slate-800 bg-slate-900 py-1 pr-2 text-xs">
+          <option value="date">تاریخ انتشار</option>
+          <option value="rating">امتیاز من</option>
+          <option value="name">نام</option>
+        </select>
         <span class="text-[10px] text-slate-500">{{ windowLabel }}</span>
       </div>
     </div>
@@ -416,91 +377,11 @@ function hasContent(draft: PollEntry): boolean {
           </router-link>
 
           <div class="min-w-0 flex-1 space-y-3">
-            <div class="flex flex-wrap items-start justify-between gap-2">
-              <div class="min-w-0">
-                <router-link
-                  :to="`/title/${row.item.type}/${row.item.id}`"
-                  class="block truncate text-sm font-bold text-slate-100 transition hover:text-amber-400"
-                  dir="ltr"
-                >
-                  {{ row.item.title || row.item.originalTitle }}
-                </router-link>
-                <span class="mt-0.5 block text-[11px] text-slate-500">{{ formatDate(row.item.date) }}</span>
-              </div>
-
-              <button
-                type="button"
-                role="switch"
-                :aria-checked="row.draft.watched"
-                @click="toggleWatched(row)"
-                class="inline-flex items-center gap-1.5 rounded-xl border px-3 py-1.5 text-[11px] font-bold transition"
-                :class="
-                  row.draft.watched
-                    ? 'border-emerald-500/40 bg-emerald-500/15 text-emerald-300'
-                    : 'border-slate-700 bg-slate-950/60 text-slate-300 hover:border-slate-600'
-                "
-              >
-                <SvgIcon :name="row.draft.watched ? 'check' : 'eye'" size="13" />
-                <span>{{ row.draft.watched ? 'دیدم' : 'ندیدم' }}</span>
-              </button>
-            </div>
-
-            <div class="flex flex-wrap items-center gap-2">
-              <span class="text-[11px] font-semibold text-slate-400">امتیاز من:</span>
-              <div class="flex items-center gap-0.5" role="group" aria-label="امتیاز از ۱ تا ۵">
-                <button
-                  v-for="star in 5"
-                  :key="star"
-                  type="button"
-                  @click="setRating(row, star)"
-                  class="rounded-md p-1 transition hover:bg-slate-800/70"
-                  :aria-label="`${star} ستاره`"
-                  :aria-pressed="row.draft.rating === star"
-                >
-                  <SvgIcon
-                    name="star"
-                    size="18"
-                    :className="
-                      star <= (row.draft.rating ?? 0)
-                        ? 'text-amber-400 fill-amber-400'
-                        : 'text-slate-600 fill-transparent'
-                    "
-                  />
-                </button>
-              </div>
-              <span v-if="row.draft.rating !== null" class="text-[11px] font-bold text-amber-300">
-                {{ PersianUtils.toPersianDigits(row.draft.rating) }} از ۵
-              </span>
-            </div>
-
-            <label class="block">
-              <span class="sr-only">نظر شخصی</span>
-              <textarea
-                v-model="row.draft.comment"
-                rows="2"
-                maxlength="2000"
-                placeholder="نظر شخصی شما (اختیاری)..."
-                class="w-full resize-y rounded-xl border border-slate-800 bg-slate-950/70 px-3 py-2 text-xs leading-relaxed text-slate-200 placeholder-slate-600 focus:border-amber-500 focus:outline-none"
-                @blur="saveComment(row)"
-              ></textarea>
-            </label>
-
-            <div class="flex items-center justify-between gap-2 text-[10px]">
-              <span class="text-slate-500">
-                <span v-if="savingKey === itemKey(row.item.type, row.item.id)" class="text-amber-400">در حال ذخیره...</span>
-                <span v-else-if="hasContent(row.draft)" class="text-emerald-400">ذخیره شد (تغییرات خودکار ذخیره می‌شوند)</span>
-                <span v-else>هنوز چیزی ثبت نشده است</span>
-              </span>
-              <button
-                v-if="hasContent(row.draft)"
-                type="button"
-                @click="clearEntry(row)"
-                class="inline-flex items-center gap-1 rounded-lg px-2 py-1 font-semibold text-rose-400 transition hover:bg-rose-500/10"
-              >
-                <SvgIcon name="trash" size="11" />
-                <span>پاک کردن</span>
-              </button>
-            </div>
+            <router-link :to="`/title/${row.item.type}/${row.item.id}`" class="block truncate text-sm font-bold text-slate-100" dir="ltr">
+              {{ row.item.title || row.item.originalTitle }}
+            </router-link>
+            <span v-if="row.item.date" class="block text-[11px] text-slate-500">{{ formatDate(row.item.date) }}</span>
+            <ReviewEditor :target="row.draft" />
           </div>
         </div>
       </article>

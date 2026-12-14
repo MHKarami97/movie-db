@@ -17,9 +17,12 @@ import ReleaseTimeline from '../components/title/ReleaseTimeline.vue';
 import WatchProviders from '../components/title/WatchProviders.vue';
 import CastList from '../components/title/CastList.vue';
 import SeasonList from '../components/title/SeasonList.vue';
+import BaseModal from '../components/common/BaseModal.vue';
+import ReviewEditor from '../components/review/ReviewEditor.vue';
 import AddToListModal from '../components/title/AddToListModal.vue';
 
 const route = useRoute();
+const showReview = ref(false);
 const dataRepo = new DataRepository();
 const workerClient = new WorkerClient();
 const listStore = useListStore();
@@ -263,6 +266,9 @@ function getPoster(path: string | null): string {
                 <span>افزودن به لیست...</span>
               </button>
 
+              <button type="button" class="rounded-xl bg-amber-500 px-4 py-2 text-xs font-bold text-slate-950" @click="showReview = true">
+                ثبت نظر
+              </button>
               <ShareButton :type="title.type" :id="title.id" :title="title.title || title.originalTitle" />
 
               <!-- Official YouTube Trailer Link -->
@@ -543,6 +549,13 @@ function getPoster(path: string | null): string {
     </div>
 
     <!-- Add to List Modal Dialog -->
+    <BaseModal v-if="title" :show="showReview" title="ثبت نظر" @close="showReview = false">
+      <ReviewEditor
+        v-if="showReview"
+        :key="`${title.type}_${title.id}`"
+        :target="{ type: title.type, id: title.id, title: title.title || title.originalTitle, posterPath: title.posterPath, releaseDate: title.theatricalDate ?? title.digitalDate ?? '' }"
+      />
+    </BaseModal>
     <AddToListModal
       v-if="title"
       :show="showAddModal"

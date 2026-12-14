@@ -9,13 +9,14 @@ const navItems = [
   { name: 'جستجو', path: '/search', icon: 'search' },
   { name: 'لیست‌ها', path: '/lists', icon: 'bookmark' },
   { name: 'نظرسنجی', path: '/poll', icon: 'star' },
+  { name: 'گزارش', path: '/report', icon: 'eye' },
   { name: 'تنظیمات', path: '/settings', icon: 'settings' }
 ];
 </script>
 
 <template>
   <nav class="fixed bottom-0 inset-x-0 z-40 border-t border-slate-800 bg-slate-950/95 backdrop-blur-lg pb-safe md:hidden">
-    <div class="grid grid-cols-5 h-16">
+    <div class="grid grid-cols-6 h-16">
       <router-link
         v-for="item in navItems"
         :key="item.path"
@@ -28,7 +29,7 @@ const navItems = [
         ]"
       >
         <SvgIcon :name="item.icon" size="20" />
-        <span class="text-[11px] leading-none">{{ item.name }}</span>
+        <span class="text-[10px] leading-none">{{ item.name }}</span>
       </router-link>
     </div>
   </nav>
