@@ -357,10 +357,6 @@ function getPoster(path: string | null): string {
                 </span>
               </div>
             </div>
-
-            <p v-if="trailerStats.name" class="text-[11px] leading-relaxed text-slate-400">
-              «{{ trailerStats.name }}»
-            </p>
           </div>
 
           <div
