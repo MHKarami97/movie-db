@@ -6,11 +6,9 @@ import { DataRepository } from '../services/DataRepository.js';
 import { WorkerClient } from '../services/WorkerClient.js';
 import { PersianUtils } from '../services/PersianUtils.js';
 import { useCountdown } from '../composables/useCountdown.js';
-import { useListStore } from '../stores/listStore.js';
 import { useSettingsStore } from '../stores/settingsStore.js';
 import SvgIcon from '../components/common/SvgIcon.vue';
 import PosterImage from '../components/common/PosterImage.vue';
-import ShareButton from '../components/common/ShareButton.vue';
 import SkeletonCard from '../components/common/SkeletonCard.vue';
 import GapBadge from '../components/title/GapBadge.vue';
 import ReleaseTimeline from '../components/title/ReleaseTimeline.vue';
@@ -19,13 +17,13 @@ import CastList from '../components/title/CastList.vue';
 import SeasonList from '../components/title/SeasonList.vue';
 import BaseModal from '../components/common/BaseModal.vue';
 import ReviewEditor from '../components/review/ReviewEditor.vue';
+import TitleActions from '../components/title/TitleActions.vue';
 import AddToListModal from '../components/title/AddToListModal.vue';
 
 const route = useRoute();
 const showReview = ref(false);
 const dataRepo = new DataRepository();
 const workerClient = new WorkerClient();
-const listStore = useListStore();
 const settingsStore = useSettingsStore();
 
 const title = ref<TitleDetail | null>(null);
@@ -235,55 +233,12 @@ function getPoster(path: string | null): string {
               «{{ title.tagline }}»
             </p>
 
-            <!-- Actions Row: Add to List, Favorites, Trailer Link -->
-            <div class="flex flex-wrap items-center justify-center md:justify-start gap-2 sm:gap-3 pt-2">
-              <!-- Add to Favorites Toggle -->
-              <button
-                type="button"
-                @click="listStore.toggleFavorite(title.type, title.id, title.title || title.originalTitle, title.posterPath)"
-                class="flex items-center gap-2 px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl text-xs font-bold transition border"
-                :class="[
-                  listStore.isFavorite(title.type, title.id)
-                    ? 'bg-rose-500/20 text-rose-300 border-rose-500/40'
-                    : 'bg-slate-900/80 text-slate-200 border-slate-700 hover:bg-slate-800'
-                ]"
-              >
-                <SvgIcon
-                  name="heart"
-                  size="16"
-                  :className="listStore.isFavorite(title.type, title.id) ? 'text-rose-400 fill-rose-400' : 'text-slate-400'"
-                />
-                <span>{{ listStore.isFavorite(title.type, title.id) ? 'در علاقه‌مندی‌ها' : 'افزودن به علاقه‌مندی' }}</span>
-              </button>
-
-              <!-- Add to Custom List Modal -->
-              <button
-                type="button"
-                @click="showAddModal = true"
-                class="flex items-center gap-2 px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl border border-slate-700 bg-slate-900/80 hover:bg-slate-800 text-slate-200 text-xs font-bold transition"
-              >
-                <SvgIcon name="bookmark" size="16" />
-                <span>افزودن به لیست...</span>
-              </button>
-
-              <button type="button" class="rounded-xl bg-amber-500 px-4 py-2 text-xs font-bold text-slate-950" @click="showReview = true">
-                ثبت نظر
-              </button>
-              <ShareButton :type="title.type" :id="title.id" :title="title.title || title.originalTitle" />
-
-              <!-- Official YouTube Trailer Link -->
-              <a
-                v-if="primaryTrailer"
-                :href="`https://www.youtube.com/watch?v=${primaryTrailer.key}`"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="flex items-center gap-2 px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-bold transition shadow-lg shadow-red-600/20"
-              >
-                <SvgIcon name="play" size="16" className="fill-white" />
-                <span>مشاهده تریلر</span>
-                <SvgIcon name="external-link" size="12" />
-              </a>
-            </div>
+            <TitleActions
+              :title="title"
+              :trailer-key="primaryTrailer?.key"
+              @add-to-list="showAddModal = true"
+              @review="showReview = true"
+            />
           </div>
         </div>
       </div>
