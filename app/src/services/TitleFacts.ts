@@ -56,7 +56,7 @@ export class TitleFacts {
   public static links(t: TitleDetail): Fact[] {
     const ids = t.externalIds;
     const rows: [string, string | undefined, string][] = [
-      ['وب‌سایت رسمی', t.extra?.homepage || t.omdb?.website, ''],
+      ['WebSite', t.extra?.homepage || t.omdb?.website, ''],
       ['IMDb', ids.imdbId, 'https://www.imdb.com/title/'],
       ['Wikidata', ids.wikidataId, 'https://www.wikidata.org/wiki/'],
       ['Instagram', ids.instagramId, 'https://www.instagram.com/'],
