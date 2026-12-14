@@ -2166,7 +2166,59 @@
     "twitterId": "BomDiaBrasil",
     "wikidataId": "Q2909568"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/mfllzU1Oii7Y0o3tQMd4L1ZuzR0.jpg",
+      "/5RqHBcbUqXGjxIPOZRu7PvKu7N9.jpg",
+      "/8oFXWDicLg47lVAYQvjqLzsAFpn.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 2188,
+    "homepage": "https://g1.globo.com/bom-dia-brasil/",
+    "lastAirDate": "2026-10-23",
+    "networks": [
+      "TV Globo",
+      "TV Globo Brasília"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 651,
+        "posterPath": "/d0wn9btLfygVREA4Fp6Y6HdzqYF.jpg",
+        "title": "60 Minutes",
+        "type": "tv"
+      },
+      {
+        "id": 4026,
+        "posterPath": "/gwZg0jXns5LNo8wUosZOThmOCRl.jpg",
+        "title": "CBS News Sunday Morning",
+        "type": "tv"
+      },
+      {
+        "id": 67584,
+        "posterPath": "/ll2mHKFz0EYcnpQf3Hs9q5rgbgS.jpg",
+        "title": "VICE News Tonight",
+        "type": "tv"
+      },
+      {
+        "id": 1738,
+        "posterPath": "/cRqVCZPAzaerPv4ysDrXdkyXZ8M.jpg",
+        "title": "60 Minutes Australia",
+        "type": "tv"
+      },
+      {
+        "id": 74042,
+        "posterPath": "/d7r1cdahsiWP8mQOlH4khddCv3m.jpg",
+        "title": "Tucker Carlson Tonight",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 44,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -2175,7 +2227,11 @@
     }
   ],
   "id": 227430,
-  "keywords": [],
+  "keywords": [
+    "journalist",
+    "news reporter",
+    "news broadcaster"
+  ],
   "languages": [
     {
       "code": "pt",
@@ -2183,18 +2239,18 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-30",
-    "episodeNumber": 217,
-    "id": 7741942,
-    "name": "Episode 217",
+    "airDate": "2026-12-22",
+    "episodeNumber": 254,
+    "id": 7741996,
+    "name": "Episode 254",
     "overview": "",
     "seasonNumber": 44
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-02",
-    "episodeNumber": 218,
-    "id": 7741944,
-    "name": "Episode 218",
+    "airDate": "2026-12-23",
+    "episodeNumber": 255,
+    "id": 7741998,
+    "name": "Episode 255",
     "overview": "",
     "seasonNumber": 44
   },
@@ -2218,8 +2274,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Bom Dia Brasil",
   "overview": "This show features the main news in Brazil and the world in a magazine format, with commentary on politics, economy, sports and gastronomy.",
-  "popularity": 28.5328,
+  "popularity": 24.9084,
   "posterPath": "/nC9NtlQa30yzvS0O8orAzdr9FUl.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -2258,7 +2315,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1983-01-03",

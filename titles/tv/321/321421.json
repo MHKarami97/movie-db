@@ -27,11 +27,122 @@
       "name": "United States"
     }
   ],
+  "crew": [
+    {
+      "id": 6345299,
+      "job": "Creator",
+      "name": "Robert Evans",
+      "profilePath": null
+    },
+    {
+      "id": 6345302,
+      "job": "Creator",
+      "name": "Sophie Lichterman",
+      "profilePath": null
+    }
+  ],
   "digitalDate": "2018-05-01",
   "externalIds": {
     "imdbId": "tt16124372"
   },
-  "fetchedAt": 1795726124140,
+  "extra": {
+    "backdrops": [
+      "/9BTe8tU3OSA29Gn5487bVEGK44b.jpg"
+    ],
+    "creators": [
+      "Robert Evans",
+      "Sophie Lichterman"
+    ],
+    "directors": [],
+    "episodesCount": 896,
+    "lastAirDate": "2026-12-28",
+    "networks": [
+      "Netflix",
+      "YouTube"
+    ],
+    "posters": [
+      "/k9bbO4oIl1xMFatWAbIDIcCGh6J.jpg",
+      "/9uP4IqgPhzHhACUW2FLp733JeZX.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 335981,
+        "posterPath": "/zrrRRvavkLQupkC6aEkdA8sX4E8.jpg",
+        "title": "Cunk on Cinema",
+        "type": "tv"
+      },
+      {
+        "id": 74851,
+        "posterPath": "/rHCFO8RJ3Hg6a8KjWAsvAsa38hp.jpg",
+        "title": "Beyond Stranger Things",
+        "type": "tv"
+      },
+      {
+        "id": 243,
+        "posterPath": "/b2jEQ2XhsUnCLSyGu6QT4bTtRCO.jpg",
+        "title": "Penn & Teller: Bull!",
+        "type": "tv"
+      },
+      {
+        "id": 64537,
+        "posterPath": "/1GafOvGp5QtzRRUMpJye2SrF1G5.jpg",
+        "title": "Adam Ruins Everything",
+        "type": "tv"
+      },
+      {
+        "id": 4384,
+        "posterPath": "/9hlfC6LHVRJ2ekIWYG8FTttIYmQ.jpg",
+        "title": "Frontline",
+        "type": "tv"
+      },
+      {
+        "id": 2035,
+        "posterPath": "/7PeIlDjm9KviwuXMmvc7w5RGGNm.jpg",
+        "title": "20/20",
+        "type": "tv"
+      },
+      {
+        "id": 4381,
+        "posterPath": "/pM6pRwACDFGej3utLXnTzRiipoR.jpg",
+        "title": "Good Eats",
+        "type": "tv"
+      },
+      {
+        "id": 34014,
+        "posterPath": "/4gTU5vFGhyxOoMrJGXvNJS1gRNM.jpg",
+        "title": "An Idiot Abroad",
+        "type": "tv"
+      },
+      {
+        "id": 64084,
+        "posterPath": "/ogROxSfFwFHN3L2K4c9dc9qbvOj.jpg",
+        "title": "WWE 24",
+        "type": "tv"
+      },
+      {
+        "id": 204284,
+        "posterPath": "/mIevNYxovnH4sR22qkUmAgS5vdv.jpg",
+        "title": "The Rehearsal",
+        "type": "tv"
+      },
+      {
+        "id": 58957,
+        "posterPath": "/nuyeyn2ZY5UOvklQinHsQnhs1QN.jpg",
+        "title": "Nathan for You",
+        "type": "tv"
+      },
+      {
+        "id": 14188,
+        "posterPath": "/h5s62a2ctgCWAcnPw8oOpks6PJE.jpg",
+        "title": "The Angry Video Game Nerd",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1798692160233,
   "gapDays": null,
   "genres": [
     {
@@ -52,7 +163,9 @@
     }
   ],
   "id": 321421,
-  "keywords": [],
+  "keywords": [
+    "video podcast"
+  ],
   "languages": [
     {
       "code": "en",
@@ -60,24 +173,45 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-11-24",
-    "episodeNumber": 885,
-    "id": 8111786,
-    "name": "CZM Rewind Part One: Curtis Yarvin: The Philosopher Behind J.D. Vance",
-    "overview": "Robert sits down with the great Ed Helms to discuss Curtis Yarvin, the American philosopher of dictatorship whose ideas inspired J.D. Vance.",
+    "airDate": "2026-12-28",
+    "episodeNumber": 895,
+    "id": 8180853,
+    "name": "CZM Rewind: How Heinrich Himmler Went From Nerdy Boy To Master of the SS (Part 1)",
+    "overview": "Robert sits down with Prop to discuss the early life of Heinrich Himmler, the man who built the SS into Hitler's engine of genocide.",
     "seasonNumber": 1
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-26",
-    "episodeNumber": 886,
-    "id": 8111787,
-    "name": "CZM Rewind Part Two: Curtis Yarvin: The Philosopher Behind J.D. Vance",
-    "overview": "Robert concludes the story of Curtis Yarvin, and explains to Ed Helms how he went from pseudonymous weirdo with a blog to part of the right-wing power structure.",
+    "airDate": "2026-12-31",
+    "episodeNumber": 896,
+    "id": 8349596,
+    "name": "Episode 896",
+    "overview": "",
     "seasonNumber": 1
   },
+  "omdb": {
+    "actors": [],
+    "awards": "5 nominations total",
+    "country": "United States",
+    "fetchedAt": 1798745088480,
+    "genres": [
+      "History"
+    ],
+    "imdbId": "tt16124372",
+    "imdbRating": 9.3,
+    "imdbVotes": 113,
+    "language": "English",
+    "plot": "Behind the Bastards dives in past the Cliffs Notes of the worst humans in history and exposes the bizarre realities of their lives.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTgyNDYyNDUtMmNmNy00N2I1LWI0MTAtMjViOGZhODRhNzk4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,380_.jpg",
+    "released": "24 Apr 2018",
+    "writers": [],
+    "year": "2018"
+  },
+  "omdbCheckedAt": 1798745088480,
   "originalTitle": "Behind the Bastards",
   "overview": "There’s a reason the History Channel has produced hundreds of documentaries about Hitler but only a few about Dwight D. Eisenhower. Bad guys (and gals) are eternally fascinating. Behind the Bastards dives in past the Cliffs Notes of the worst humans in history and exposes the bizarre realities of their lives. Listeners will learn about the young adult novels that helped Hitler form his monstrous ideology, the founder of Blackwater’s insane quest to build his own Air Force, the bizarre lives of the sons and daughters of dictators and Saddam Hussein’s side career as a trashy romance novelist.",
+  "popularity": 13.0165,
   "posterPath": "/k9bbO4oIl1xMFatWAbIDIcCGh6J.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -116,11 +250,11 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2018-05-01",
-      "episodeCount": 894,
+      "episodeCount": 896,
       "name": "Season 1",
       "overview": "Chronology of Episode Release",
       "posterPath": "/qz2bnnKLrLhB32FWEeBzOCJIeBb.jpg",
@@ -142,7 +276,7 @@
       "flatrate": [
         {
           "id": 8,
-          "logoPath": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logoPath": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -156,12 +290,12 @@
       "flatrate": [
         {
           "id": 8,
-          "logoPath": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logoPath": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         },
         {
           "id": 1796,
-          "logoPath": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+          "logoPath": "/5LI5vushNklC7TYvvKit2uLZP38.png",
           "name": "Netflix Standard with Ads"
         }
       ],
@@ -175,12 +309,12 @@
       "flatrate": [
         {
           "id": 8,
-          "logoPath": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logoPath": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         },
         {
           "id": 1796,
-          "logoPath": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+          "logoPath": "/5LI5vushNklC7TYvvKit2uLZP38.png",
           "name": "Netflix Standard with Ads"
         }
       ],

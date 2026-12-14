@@ -56,12 +56,117 @@
       "name": "Germany"
     }
   ],
+  "crew": [
+    {
+      "id": 41594,
+      "job": "Creator",
+      "name": "Krystian Martinek",
+      "profilePath": "/nf4MIZppBWcmhc2iAlgd8IeI1uq.jpg"
+    }
+  ],
   "digitalDate": "1994-03-28",
   "externalIds": {
     "imdbId": "tt0874686",
     "wikidataId": "Q173836"
   },
-  "fetchedAt": 1795475598522,
+  "extra": {
+    "backdrops": [
+      "/4AChEz1ohSgUHuLyhlw7oKTXURe.jpg",
+      "/s7DZwIcT8af8x6MwLvY23J1hthh.jpg",
+      "/etr5QBdqldNZk7U54VDZ9jt4xpW.jpg"
+    ],
+    "certification": "NR",
+    "creators": [
+      "Krystian Martinek"
+    ],
+    "directors": [],
+    "episodesCount": 105,
+    "lastAirDate": "2026-05-16",
+    "networks": [
+      "ZDF"
+    ],
+    "posters": [
+      "/wrLDjgOHk0MLQNSdAs1vzUOMuQc.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 37971,
+        "posterPath": "/mdgVarlF8LQgFFQMpUXTyb0EM9T.jpg",
+        "title": "The Old Fox",
+        "type": "tv"
+      },
+      {
+        "id": 3034,
+        "posterPath": "/yh43TKi9himQWhzrlWBxV8WjsFn.jpg",
+        "title": "Scene of the Crime",
+        "type": "tv"
+      },
+      {
+        "id": 3828,
+        "posterPath": "/elvCmYxmwVzv2va3rLKponOJOfm.jpg",
+        "title": "Hill Street Blues",
+        "type": "tv"
+      },
+      {
+        "id": 39249,
+        "posterPath": "/jJrTBO049FLoPhDNB0YZTetkX87.jpg",
+        "title": "Wilsberg",
+        "type": "tv"
+      },
+      {
+        "id": 925,
+        "posterPath": "/xfBM3mXae0OvaBt2i4yo47MLAtu.jpg",
+        "title": "77 Sunset Strip",
+        "type": "tv"
+      },
+      {
+        "id": 14210,
+        "posterPath": "/6ZZadTzWhvC6msfEm5G4F4IFgBY.jpg",
+        "title": "Polizeiruf 110",
+        "type": "tv"
+      },
+      {
+        "id": 1059,
+        "posterPath": "/zcHUwD20mqMD4g8LKdpKD12QRhE.jpg",
+        "title": "T. J. Hooker",
+        "type": "tv"
+      },
+      {
+        "id": 241549,
+        "posterPath": "/9oE2YKjY9mo7LVEUVm8NuaKFiEw.jpg",
+        "title": "Murder in a Small Town",
+        "type": "tv"
+      },
+      {
+        "id": 19758,
+        "posterPath": "/1fiWiLPZnFfIF6s6dcEblG7u749.jpg",
+        "title": "SOKO Leipzig",
+        "type": "tv"
+      },
+      {
+        "id": 9769,
+        "posterPath": "/myE2ubvyqnX8ToL0KmC6TTBT7c4.jpg",
+        "title": "Vega$",
+        "type": "tv"
+      },
+      {
+        "id": 3572,
+        "posterPath": "/7F1eH97Bpi8zQbc172drbJCsOsG.jpg",
+        "title": "Kojak",
+        "type": "tv"
+      },
+      {
+        "id": 3216,
+        "posterPath": "/xayGSRT2GbcFTwNIqt6l355v29F.jpg",
+        "title": "Baretta",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1798494833501,
   "gapDays": null,
   "genres": [
     {
@@ -74,7 +179,9 @@
     }
   ],
   "id": 41116,
-  "keywords": [],
+  "keywords": [
+    "crime investigation"
+  ],
   "languages": [
     {
       "code": "de",
@@ -112,8 +219,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Ein starkes Team",
   "overview": "The unlikely police pair Verena Berthold and Otto Garber are part of a special task force investigating organized crime in Berlin. He comes from the east, she from the west of Berlin. He's a redneck, she's from a better background. This causes conflict. Over time, things start to sizzle between the two. Their team includes the agile German-Turkish Yücsel and the sluggish Georg, who, like Verena and Otto, are constantly bickering. The department manager is Lothar Reddemann. Sputnik is a former colleague of Otto's from the People's Police and is constantly coming up with new business ideas for stores and pubs where the team meets.",
-  "popularity": 27.6788,
-  "posterPath": "/wrLDjgOHk0MLQNSdAs1vzUOMuQc.jpg",
+  "popularity": 25.1461,
+  "posterPath": "/51xlw0Bjb2k9kUwi1uUjoMvT254.jpg",
+  "primaryTrailer": null,
   "rating": 5,
   "regionGaps": {
     "AE": {
@@ -152,14 +260,14 @@
     }
   },
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1994-03-28",
       "episodeCount": 105,
       "name": "Season 1",
       "overview": "",
-      "posterPath": "/n7taKBHzTvVrNddvsE47xliVqoC.jpg",
+      "posterPath": "/51xlw0Bjb2k9kUwi1uUjoMvT254.jpg",
       "seasonNumber": 1
     }
   ],

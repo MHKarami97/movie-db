@@ -77,6 +77,32 @@
       "name": "South Korea"
     }
   ],
+  "crew": [
+    {
+      "id": 4697816,
+      "job": "Director",
+      "name": "Lee Seok-yong",
+      "profilePath": null
+    },
+    {
+      "id": 2631799,
+      "job": "Writer",
+      "name": "Jang Young-seon",
+      "profilePath": null
+    },
+    {
+      "id": 3666882,
+      "job": "Creator",
+      "name": "Kim Kyung-hwan",
+      "profilePath": null
+    },
+    {
+      "id": 2631799,
+      "job": "Creator",
+      "name": "Jang Young-seon",
+      "profilePath": null
+    }
+  ],
   "digitalDate": "2022-05-13",
   "episodes": {
     "3": [
@@ -215,7 +241,125 @@
     "instagramId": "drama_loveclass",
     "twitterId": "drama_loveclass"
   },
-  "fetchedAt": 1794158926475,
+  "extra": {
+    "backdrops": [
+      "/1tguVPWr3BAwc5YXMRzo2t6q5FF.jpg",
+      "/4NffLgfKgSyosvA2qGZxJh7aa1v.jpg",
+      "/wGBjZnQ5LtSSTkC3aA6ZALHZaUm.jpg",
+      "/nOwNbhADvOt0lqknK4baNyCX5lw.jpg",
+      "/wZAgQenwjXRUbRI3QZ3PrMCqWDc.jpg",
+      "/q9gZYlYRd33hOksdw0e3g4yDnWs.jpg",
+      "/cyTatq5vQi1uuPLcOetqnA8uVgU.jpg",
+      "/sdIhPpwSMyfX701bEPyAm3Eebfp.jpg"
+    ],
+    "certification": "TV-PG",
+    "creators": [
+      "Kim Kyung-hwan",
+      "Jang Young-seon"
+    ],
+    "directors": [
+      "Lee Seok-yong"
+    ],
+    "episodesCount": 32,
+    "homepage": "https://cinema.studiogenie.co.kr/search?keyword=%EC%88%98%EC%97%85%EC%A4%91%EC%9E%85%EB%8B%88%EB%8B%A4",
+    "lastAirDate": "2026-07-17",
+    "networks": [
+      "Viki",
+      "GagaOOLala",
+      "wavve",
+      "Cinema Heaven"
+    ],
+    "posters": [
+      "/mn8rFsWrodB7DdOkVzvN0dxkcMp.jpg",
+      "/yoUP5L763UM7iM7CHTzXAuQNXHh.jpg",
+      "/3Y9DTIGNgdxCZkhXIyoGJWjtSuu.jpg",
+      "/q8NBWbjN61An2hTjibGSaEu2riQ.jpg",
+      "/axeWgHeFGhFjL0YQDkI7snUO9QB.jpg",
+      "/5OiE7xR31AsiwKjoW5X3oFBIEXm.jpg",
+      "/1ffPuzElGl5saMz6G3fzqUPZWmZ.jpg",
+      "/I20Y8mEKHNMFBKlnAJMs3zMhfk.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 128002,
+        "posterPath": "/ApbGLPBDTtRkf3Dpaa19ngvY5vJ.jpg",
+        "title": "Light on Me",
+        "type": "tv"
+      },
+      {
+        "id": 2822,
+        "posterPath": "/i6gZ7fVpLBK3l5FkxCzMtEtT7Bz.jpg",
+        "title": "Felicity",
+        "type": "tv"
+      },
+      {
+        "id": 157208,
+        "posterPath": "/pe3w2PnXAdGyilHNuyLHNFVASnp.jpg",
+        "title": "Semantic Error",
+        "type": "tv"
+      },
+      {
+        "id": 101857,
+        "posterPath": "/48DNaTYhPGXd7baJoGNgOd17vZR.jpg",
+        "title": "Do You Like Brahms?",
+        "type": "tv"
+      },
+      {
+        "id": 37722,
+        "posterPath": "/vqlPVNTnYNoXTqyIaW2oN1qV2lZ.jpg",
+        "title": "Dream High",
+        "type": "tv"
+      },
+      {
+        "id": 124834,
+        "posterPath": "/wJJt1HG62h3WoGnLcRIbO2nNNkg.jpg",
+        "title": "Heartstopper",
+        "type": "tv"
+      },
+      {
+        "id": 42039,
+        "posterPath": "/xk41sTU0ZJzdSuKzECFszYnIBlB.jpg",
+        "title": "Love Rain",
+        "type": "tv"
+      },
+      {
+        "id": 276472,
+        "posterPath": "/tVOq3YkCTnbrycnXHmth9f6qYs7.jpg",
+        "title": "Still Shining",
+        "type": "tv"
+      },
+      {
+        "id": 62084,
+        "posterPath": "/fTJZHMzlIGSJVPSe7Xz4p5SRwYP.jpg",
+        "title": "Poldark",
+        "type": "tv"
+      },
+      {
+        "id": 215471,
+        "posterPath": "/m7xiLb8mLyHHgThJICIPCsSq1qR.jpg",
+        "title": "Call It Love",
+        "type": "tv"
+      },
+      {
+        "id": 81499,
+        "posterPath": "/Li7uDf1jUEOP4HJaKHX3iXxlad.jpg",
+        "title": "A Million Little Things",
+        "type": "tv"
+      },
+      {
+        "id": 2327,
+        "posterPath": "/arT93dBemanftfWTcf9I0JRIlxU.jpg",
+        "title": "Dawson's Creek",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 3,
+    "writers": [
+      "Jang Young-seon"
+    ]
+  },
+  "fetchedAt": 1798745029865,
   "gapDays": null,
   "genres": [
     {
@@ -224,7 +368,34 @@
     }
   ],
   "id": 201859,
-  "keywords": [],
+  "keywords": [
+    "love triangle",
+    "love at first sight",
+    "coming out",
+    "friendship",
+    "high school",
+    "unrequited love",
+    "stalking",
+    "sexual tension",
+    "university",
+    "heartbreak",
+    "lgbt",
+    "bisexual man",
+    "housemates",
+    "cohabitation",
+    "gay romance",
+    "friends to lovers",
+    "secret crush",
+    "hidden past",
+    "boys' love (bl)",
+    "wrongfully accused",
+    "best friends",
+    "lovers reunited",
+    "violence",
+    "love square",
+    "second chance romance",
+    "bisexual"
+  ],
   "languages": [
     {
       "code": "ko",
@@ -240,10 +411,43 @@
     "seasonNumber": 3
   },
   "nextEpisodeToAir": null,
+  "omdb": {
+    "actors": [
+      "J-Min",
+      "Park Hyo-won",
+      "Woo-Jae Jung"
+    ],
+    "country": "South Korea",
+    "fetchedAt": 1798745088480,
+    "genres": [
+      "Romance"
+    ],
+    "imdbId": "tt19800744",
+    "imdbRating": 7.1,
+    "imdbVotes": 500,
+    "language": "Korean",
+    "plot": "Depicts a youth drama about a first love that is full of excitement through the protagonist, who learns the meaning of family and community.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTIwMWNkMDMtNjg1Ni00OTEyLWIwOTYtMDA0MWE3YTAwZjdhXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "13 May 2022",
+    "totalSeasons": "2",
+    "writers": [],
+    "year": "2022–2023"
+  },
+  "omdbCheckedAt": 1798745088480,
   "originalTitle": "수업중입니다",
   "overview": "In a college class where students are paired up and sent on dates, a sophomore is partnered with an upperclassman whose gentle kindness steals his heart.",
+  "popularity": 18.2687,
   "posterPath": "/yoUP5L763UM7iM7CHTzXAuQNXHh.jpg",
-  "rating": 7.1,
+  "primaryTrailer": {
+    "key": "Ag5qHAuBRgY",
+    "language": "en",
+    "name": "New upcomming korean BL, Love Class - Official Teaser #loveclass #koreanblseries #수업중입니다 #lgbt #gay",
+    "official": false,
+    "publishedAt": "2022-04-27T05:43:37.000Z",
+    "size": 720,
+    "type": "Trailer"
+  },
+  "rating": 7,
   "regionGaps": {
     "AE": {
       "digitalDate": "2022-05-13",
@@ -280,8 +484,8 @@
       "tv": "2022-05-13"
     }
   },
-  "runtime": 20,
-  "schemaVersion": 2,
+  "runtime": null,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2022-05-13",
@@ -317,18 +521,21 @@
   "videos": [
     {
       "key": "Ag5qHAuBRgY",
+      "language": "en",
       "name": "New upcomming korean BL, Love Class - Official Teaser #loveclass #koreanblseries #수업중입니다 #lgbt #gay",
       "official": false,
+      "publishedAt": "2022-04-27T05:43:37.000Z",
+      "size": 720,
       "type": "Trailer"
     }
   ],
-  "voteCount": 28,
+  "voteCount": 29,
   "watchProviders": {
     "US": {
       "ads": [
         {
           "id": 344,
-          "logoPath": "/AoNsevRecTdVv4xQEf1oLRGO2yh.png",
+          "logoPath": "/udsddXSp2oJG21S2aFu7yYdJDca.png",
           "name": "Rakuten Viki"
         }
       ],
@@ -336,12 +543,12 @@
       "flatrate": [
         {
           "id": 344,
-          "logoPath": "/AoNsevRecTdVv4xQEf1oLRGO2yh.png",
+          "logoPath": "/udsddXSp2oJG21S2aFu7yYdJDca.png",
           "name": "Rakuten Viki"
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/201859/watch?locale=US",
+      "link": "https://www.themoviedb.org/tv/201859-sueobjungibnida/watch?locale=US",
       "rent": []
     }
   }

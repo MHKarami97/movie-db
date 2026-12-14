@@ -50,6 +50,32 @@
       "name": "Turkey"
     }
   ],
+  "crew": [
+    {
+      "id": 147621,
+      "job": "Director",
+      "name": "Alper Çağlar",
+      "profilePath": "/sJRWPgsLkTzZ9jv9Fb5mz9tdnX1.jpg"
+    },
+    {
+      "id": 147621,
+      "job": "Writer",
+      "name": "Alper Çağlar",
+      "profilePath": "/sJRWPgsLkTzZ9jv9Fb5mz9tdnX1.jpg"
+    },
+    {
+      "id": 147621,
+      "job": "Producer",
+      "name": "Alper Çağlar",
+      "profilePath": "/sJRWPgsLkTzZ9jv9Fb5mz9tdnX1.jpg"
+    },
+    {
+      "id": 147621,
+      "job": "Editor",
+      "name": "Alper Çağlar",
+      "profilePath": "/sJRWPgsLkTzZ9jv9Fb5mz9tdnX1.jpg"
+    }
+  ],
   "digitalDate": null,
   "externalIds": {
     "facebookId": "gokturkfilmi",
@@ -57,7 +83,95 @@
     "instagramId": "gokturkfilmi",
     "twitterId": "gokturkfilmi"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "collection": "Gokturk Collection",
+    "creators": [],
+    "directors": [
+      "Alper Çağlar"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 31623,
+        "posterPath": "/qSrcs7zmF61aRtzmOVPxeBBowap.jpg",
+        "title": "Battleground",
+        "type": "movie"
+      },
+      {
+        "id": 246871,
+        "posterPath": "/xxn0f60nKJndC27iFVTQ83EvuM8.jpg",
+        "title": "The Mountain",
+        "type": "movie"
+      },
+      {
+        "id": 44691,
+        "posterPath": "/f6nTRZC0RbdrUhauvhFjWlcbiTM.jpg",
+        "title": "The Scarlet and the Black",
+        "type": "movie"
+      },
+      {
+        "id": 480823,
+        "posterPath": "/vaZgso4P0wW9IsXTzpOtfU0UxbD.jpg",
+        "title": "Dirt",
+        "type": "movie"
+      },
+      {
+        "id": 25553,
+        "posterPath": "/kywLiY28MJulKRXOuePV8IELpT0.jpg",
+        "title": "Dark of the Sun",
+        "type": "movie"
+      },
+      {
+        "id": 11780,
+        "posterPath": "/kWI2rF6RAnRtEjfBlZgsXumgOm5.jpg",
+        "title": "Rob Roy",
+        "type": "movie"
+      },
+      {
+        "id": 33821,
+        "posterPath": "/gOiT5YjhS7nQGoPOhaEaaEwjBxS.jpg",
+        "title": "Pinocchio",
+        "type": "movie"
+      },
+      {
+        "id": 11422,
+        "posterPath": "/vCzGV28YFmWubUn1jh8ytagYocR.jpg",
+        "title": "Midway",
+        "type": "movie"
+      },
+      {
+        "id": 839033,
+        "posterPath": "/23WCoDo6wzBfzbX7BGTNwVUqZfi.jpg",
+        "title": "The Lord of the Rings: The War of the Rohirrim",
+        "type": "movie"
+      },
+      {
+        "id": 18229,
+        "posterPath": "/14s5iMOLt8EboZmnltXjB7g2sap.jpg",
+        "title": "Passage to Marseille",
+        "type": "movie"
+      },
+      {
+        "id": 62255,
+        "posterPath": "/lPPLs4SFP4Pk3SCJbQfhp9vtbL8.jpg",
+        "title": "Tracker",
+        "type": "movie"
+      },
+      {
+        "id": 900409,
+        "posterPath": "/1ms0zRAMtbVq5XoIfrlcSj84g6G.jpg",
+        "title": "On Fire",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Alper Çağlar"
+    ]
+  },
+  "fetchedAt": 1798393370260,
   "gapDays": null,
   "genres": [
     {
@@ -91,8 +205,17 @@
   ],
   "originalTitle": "İlk Göktürk: Önsöz",
   "overview": "This rebellion, which began with Bumin, Istemi, and his mentor Alagar, will write the epic of a people who broke their chains and re-emerged on the stage of history.",
-  "popularity": 0.6862,
+  "popularity": 1.0633,
   "posterPath": "/lTmYaTNDhuaIZuFEQZ2D492TZoi.jpg",
+  "primaryTrailer": {
+    "key": "u8H9scv6S1Y",
+    "language": "en",
+    "name": "İLK GÖKTÜRK: Önsöz | Teaser",
+    "official": false,
+    "publishedAt": "2025-11-12T08:05:06.000Z",
+    "size": 2160,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -118,8 +241,8 @@
   },
   "releaseDates": {},
   "runtime": 100,
-  "schemaVersion": 2,
-  "status": "In Production",
+  "schemaVersion": 5,
+  "status": "Post Production",
   "tagline": "Unite, or die.",
   "theatricalDate": null,
   "title": "The First Gokturk: Prologue",
@@ -128,8 +251,11 @@
   "videos": [
     {
       "key": "u8H9scv6S1Y",
+      "language": "en",
       "name": "İLK GÖKTÜRK: Önsöz | Teaser",
       "official": false,
+      "publishedAt": "2025-11-12T08:05:06.000Z",
+      "size": 2160,
       "type": "Trailer"
     }
   ],

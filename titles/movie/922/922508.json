@@ -45,11 +45,130 @@
       "name": "United Kingdom"
     }
   ],
+  "crew": [
+    {
+      "id": 3367510,
+      "job": "Director",
+      "name": "Callum Davies",
+      "profilePath": null
+    },
+    {
+      "id": 3367510,
+      "job": "Writer",
+      "name": "Callum Davies",
+      "profilePath": null
+    },
+    {
+      "id": 3367510,
+      "job": "Editor",
+      "name": "Callum Davies",
+      "profilePath": null
+    }
+  ],
   "digitalDate": "2026-12-12",
   "externalIds": {
     "imdbId": "tt16462978"
   },
-  "fetchedAt": 1793504874718,
+  "extra": {
+    "backdrops": [
+      "/79XkQmZWbMvPNLZfRcwwssXGwRj.jpg",
+      "/1OsV6Ytg1y44hW2Wi7pJJdulCbB.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Callum Davies"
+    ],
+    "networks": [],
+    "posters": [
+      "/n1TVnpjkThUC8lXCT2j1jTGFYV4.jpg",
+      "/yB1X6uM1PNAzIVgqvYOeaY3HO64.jpg",
+      "/aFA57rRlHcfDXBwUNEu3wAhUpTA.jpg",
+      "/bZGSJpZga0flgEYdmuQDOorjNWj.jpg",
+      "/rwTcZh2TYIOVh2ldgMZxCmWHWvV.jpg",
+      "/lDWofQToXJVrXqGIfKXiBKeepLJ.jpg",
+      "/vbu2asqEryOLTaYXPIj5jPtXzHp.jpg",
+      "/j8LdrEZMBRfWR16ZJk9N8VLvydN.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 16320,
+        "posterPath": "/4sqUOaPFoP2W81mq1UYqZqf5WzA.jpg",
+        "title": "Serenity",
+        "type": "movie"
+      },
+      {
+        "id": 225914,
+        "posterPath": "/jNxRHZ2cxVkNRtxgHuCtv7GY4JP.jpg",
+        "title": "Spider-Man",
+        "type": "movie"
+      },
+      {
+        "id": 976720,
+        "posterPath": "/etvK8ni1adjXU8obDpdUxTTQT6n.jpg",
+        "title": "Vesper",
+        "type": "movie"
+      },
+      {
+        "id": 7450,
+        "posterPath": "/el2iHk3LTJWfEnwrvcRkvWY501G.jpg",
+        "title": "Titan A.E.",
+        "type": "movie"
+      },
+      {
+        "id": 700391,
+        "posterPath": "/rzRb63TldOKdKydCvWJM8B6EkPM.jpg",
+        "title": "65",
+        "type": "movie"
+      },
+      {
+        "id": 13455,
+        "posterPath": "/fHStfRjQGstuqtUz4Q22lbFU58M.jpg",
+        "title": "Push",
+        "type": "movie"
+      },
+      {
+        "id": 324670,
+        "posterPath": "/5yprxs7ZyBr58RsTQJrKCVmqk8X.jpg",
+        "title": "Spectral",
+        "type": "movie"
+      },
+      {
+        "id": 1387382,
+        "posterPath": "/cbryTyaWdqrKpQCw6K7zm2jrB5v.jpg",
+        "title": "Hunting Season",
+        "type": "movie"
+      },
+      {
+        "id": 317182,
+        "posterPath": "/a5XHo7MQgX3V7nNlEnl5gwZURDL.jpg",
+        "title": "Doctor Who: Last Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 784993,
+        "posterPath": "/1snwRCkOwMiAjYxiDVMPX0qDwZL.jpg",
+        "title": "Stargate SG-1: Children of the Gods",
+        "type": "movie"
+      },
+      {
+        "id": 13856,
+        "posterPath": "/5oGxZ9Itu8buWnB15p6sri3zh9n.jpg",
+        "title": "Special",
+        "type": "movie"
+      },
+      {
+        "id": 118340,
+        "posterPath": "/r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg",
+        "title": "Guardians of the Galaxy",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Callum Davies"
+    ]
+  },
+  "fetchedAt": 1798779466892,
   "gapDays": null,
   "genres": [
     {
@@ -70,7 +189,12 @@
     }
   ],
   "id": 922508,
-  "keywords": [],
+  "keywords": [
+    "poacher",
+    "mysterious",
+    "traumatized man",
+    "multiverse"
+  ],
   "languages": [
     {
       "code": "en",
@@ -79,8 +203,18 @@
   ],
   "originalTitle": "Captain Callum: Fallen Universe",
   "overview": "Repressed trauma resurfaces, and Captain Callum realizes he has made a mistake that threatens his own universe and countless others. When poacher Nikolas tampers with a meteorite fragment, the balance between the universes is disrupted.",
-  "posterPath": "/lsFBctRpj7ge8lbOoISlxK7xyFO.jpg",
-  "rating": 0,
+  "popularity": 0.2785,
+  "posterPath": "/n1TVnpjkThUC8lXCT2j1jTGFYV4.jpg",
+  "primaryTrailer": {
+    "key": "cMMkvIU131c",
+    "language": "en",
+    "name": "Captain Callum: Fallen Universe | Official Trailer",
+    "official": false,
+    "publishedAt": "2026-11-06T18:00:31.000Z",
+    "size": 2160,
+    "type": "Trailer"
+  },
+  "rating": 9.8,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -105,18 +239,29 @@
   },
   "releaseDates": {
     "GB": {
-      "digital": "2026-12-12"
+      "digital": "2026-12-12",
+      "premiere": "2026-12-06"
     }
   },
   "runtime": 60,
-  "schemaVersion": 2,
-  "status": "Post Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "The Collapse Begins Within.",
   "theatricalDate": null,
   "title": "Captain Callum: Fallen Universe",
   "translations": {},
   "type": "movie",
-  "videos": [],
-  "voteCount": 0,
+  "videos": [
+    {
+      "key": "cMMkvIU131c",
+      "language": "en",
+      "name": "Captain Callum: Fallen Universe | Official Trailer",
+      "official": false,
+      "publishedAt": "2026-11-06T18:00:31.000Z",
+      "size": 2160,
+      "type": "Trailer"
+    }
+  ],
+  "voteCount": 5,
   "watchProviders": {}
 }

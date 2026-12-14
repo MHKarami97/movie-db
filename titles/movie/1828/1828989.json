@@ -47,6 +47,42 @@
       "character": "Momma",
       "id": 1729296,
       "name": "Nettie Kraft",
+      "profilePath": "/5s4t44JQa1YLbXqKyy99QLeBgdv.jpg"
+    },
+    {
+      "character": "Sheryl",
+      "id": 5874969,
+      "name": "Christina Mandrell",
+      "profilePath": null
+    },
+    {
+      "character": "Connor",
+      "id": 6688440,
+      "name": "Connor McMurry",
+      "profilePath": null
+    },
+    {
+      "character": "Danny",
+      "id": 1097967,
+      "name": "Sam Palladio",
+      "profilePath": "/cSnCEAbpEeLMnlpugqLuxZFMKri.jpg"
+    },
+    {
+      "character": "Alberto",
+      "id": 6688441,
+      "name": "Victor Urban Picazo",
+      "profilePath": null
+    },
+    {
+      "character": "Tommy",
+      "id": 5813684,
+      "name": "Walker Risser",
+      "profilePath": null
+    },
+    {
+      "character": "Rachelle",
+      "id": 5640106,
+      "name": "Kenzie Wynne",
       "profilePath": null
     }
   ],
@@ -58,11 +94,116 @@
     }
   ],
   "countries": [],
+  "crew": [
+    {
+      "id": 6688414,
+      "job": "Director",
+      "name": "Carson Charles Butcher",
+      "profilePath": null
+    },
+    {
+      "id": 6688414,
+      "job": "Writer",
+      "name": "Carson Charles Butcher",
+      "profilePath": null
+    }
+  ],
   "digitalDate": "2026-12-04",
   "externalIds": {
     "imdbId": "tt38041864"
   },
-  "fetchedAt": 1795286075847,
+  "extra": {
+    "backdrops": [
+      "/aAk2PDblt2SBbgwgJwgi92zIaAd.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Carson Charles Butcher"
+    ],
+    "networks": [],
+    "posters": [
+      "/sKyyW7mQJvZrsgbCcELyWwHl3xb.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1128377,
+        "posterPath": "/rnrrZfFiUIpL00wUh15OBKStnDD.jpg",
+        "title": "In Cold Light",
+        "type": "movie"
+      },
+      {
+        "id": 656940,
+        "posterPath": "/fNQUUrtlN79pDIMAPigX8NUvNW2.jpg",
+        "title": "Body Brokers",
+        "type": "movie"
+      },
+      {
+        "id": 1659087,
+        "posterPath": "/9ISjrhA38HpSSGtfiCk8lpziC3K.jpg",
+        "title": "180",
+        "type": "movie"
+      },
+      {
+        "id": 899294,
+        "posterPath": "/5NpXoAi3nEQkEgLO09nmotPfyNa.jpg",
+        "title": "Frank and Penelope",
+        "type": "movie"
+      },
+      {
+        "id": 309581,
+        "posterPath": "/zGY41KlplvdPcUT0OeTu04ZPHke.jpg",
+        "title": "Lila & Eve",
+        "type": "movie"
+      },
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 1029281,
+        "posterPath": "/kWNCRgt3ocv19bYO0sk7TRuZuFY.jpg",
+        "title": "Strange Darling",
+        "type": "movie"
+      },
+      {
+        "id": 916605,
+        "posterPath": "/bSqpOGzaKBdGkBLmcm1JJIVryYy.jpg",
+        "title": "The Infernal Machine",
+        "type": "movie"
+      },
+      {
+        "id": 19345,
+        "posterPath": "/iAlUN6XFuvSz1it58aH2cuEITrt.jpg",
+        "title": "Black Widow",
+        "type": "movie"
+      },
+      {
+        "id": 1285959,
+        "posterPath": "/eiVvE3ax5BRoTOihqc591e2IJT9.jpg",
+        "title": "The Passenger",
+        "type": "movie"
+      },
+      {
+        "id": 938150,
+        "posterPath": "/rBZA12Hf4yZZgud6iPuFU49L7zk.jpg",
+        "title": "Wardriver",
+        "type": "movie"
+      },
+      {
+        "id": 763788,
+        "posterPath": "/8RqdjlPjyN59FnMkw5nnpaRXJde.jpg",
+        "title": "Dangerous",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Carson Charles Butcher"
+    ]
+  },
+  "fetchedAt": 1798745029865,
   "gapDays": null,
   "genres": [
     {
@@ -80,8 +221,17 @@
   ],
   "originalTitle": "Midnight ‘96",
   "overview": "New Year's Eve 1996. A British drug dealer's high-fueled party turns deadly when unexpected guests arrive and the night spirals violently out of control.",
-  "popularity": 0.722,
+  "popularity": 1.7733,
   "posterPath": "/sKyyW7mQJvZrsgbCcELyWwHl3xb.jpg",
+  "primaryTrailer": {
+    "key": "tPiY_hTVdGY",
+    "language": "en",
+    "name": "Midnight '96 | Official Trailer | Chroma",
+    "official": true,
+    "publishedAt": "2026-11-18T17:24:19.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -111,14 +261,24 @@
     }
   },
   "runtime": 67,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "No time. No Cuts. No Mercy.",
   "theatricalDate": null,
   "title": "Midnight ‘96",
   "translations": {},
   "type": "movie",
-  "videos": [],
+  "videos": [
+    {
+      "key": "tPiY_hTVdGY",
+      "language": "en",
+      "name": "Midnight '96 | Official Trailer | Chroma",
+      "official": true,
+      "publishedAt": "2026-11-18T17:24:19.000Z",
+      "size": 1080,
+      "type": "Trailer"
+    }
+  ],
   "voteCount": 0,
   "watchProviders": {}
 }

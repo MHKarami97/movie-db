@@ -11,9 +11,10 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
+  "crew": [],
   "digitalDate": "2015-06-18",
   "episodes": {
     "13": [
@@ -127,7 +128,115 @@
     "imdbId": "tt4803766",
     "wikidataId": "Q25351803"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/wcX3J5juFUMXhivZ9rHB7NgwLYa.jpg",
+      "/rZai9ZuWznTuu1YpUlJ0dADCSFc.jpg",
+      "/2P1gOtWtnl447GS8DPeyCclWFd8.jpg",
+      "/zvgQ7YS1Zkhm2K2SgbjtwZlhA9k.jpg",
+      "/1hojgZaGYnq9SxgVslFameqyug7.jpg",
+      "/gOUPKR9UHReqliBOfcqHtwJLvCa.jpg",
+      "/p0BUpcBN0WmVRRYmpJ8fqffIZUl.jpg",
+      "/69tMHM7ivzLLOEdHKcA34Cmctg4.jpg"
+    ],
+    "certification": "TV-MA",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 144,
+    "homepage": "http://www.history.com/shows/alone",
+    "lastAirDate": "2026-09-09",
+    "networks": [
+      "History"
+    ],
+    "posters": [
+      "/vehFvL182WX4ZIUwMLXNGqMeFQL.jpg",
+      "/4IID1alIvoC30R6hUvQke6KzpF9.jpg",
+      "/a1r1KLEYFP1u0q5kH4mHDQaOOvF.jpg",
+      "/6hD0Z3ryoXrrjgqxrQfXaBECexA.jpg",
+      "/c2NlSxn82m6q2Z3NXjVuGmbzG2m.jpg",
+      "/9zBUCEkattkaIuMfV4R7dTYl18t.jpg",
+      "/5cUZqtC6fUd5c1eO6O900FKzp7z.jpg",
+      "/3lsXGvIsVdSKBqBPjoaImWlpwCO.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 58832,
+        "posterPath": "/nDXJn6wEIQ6AfaWbt1APNQmyswU.jpg",
+        "title": "Naked and Afraid",
+        "type": "tv"
+      },
+      {
+        "id": 220115,
+        "posterPath": "/xPvFth5XCdF7TfpPOFvMUXYOpsQ.jpg",
+        "title": "Outlast",
+        "type": "tv"
+      },
+      {
+        "id": 30957,
+        "posterPath": "/x1jq0atcQg6UkaZpco0kFL6QHuM.jpg",
+        "title": "The Amazing Race",
+        "type": "tv"
+      },
+      {
+        "id": 204082,
+        "posterPath": "/eAjXAgdjPMZH9Ugub7XYPowFoS1.jpg",
+        "title": "Squid Game: The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 32390,
+        "posterPath": "/8ktaCSlCgGDMFzgdYc1LYF6CiWq.jpg",
+        "title": "The Real Housewives of Beverly Hills",
+        "type": "tv"
+      },
+      {
+        "id": 517,
+        "posterPath": "/8dAOUHYn1R98IK6RiO243kLSwuV.jpg",
+        "title": "The Ultimate Fighter",
+        "type": "tv"
+      },
+      {
+        "id": 61581,
+        "posterPath": "/qovZ9pIWArGLTOguUFIWPccErqW.jpg",
+        "title": "Vanderpump Rules",
+        "type": "tv"
+      },
+      {
+        "id": 76300,
+        "posterPath": "/e3OgnW4ov16XueR5FxVzaFy7d4U.jpg",
+        "title": "Love After Lockup",
+        "type": "tv"
+      },
+      {
+        "id": 287366,
+        "posterPath": "/wuSaLjPrTagk892fEywXHA6i8Xu.jpg",
+        "title": "Battle Camp",
+        "type": "tv"
+      },
+      {
+        "id": 62705,
+        "posterPath": "/2F0ADv2beVB4tRG0qx7YlWMvnDN.jpg",
+        "title": "Married at First Sight",
+        "type": "tv"
+      },
+      {
+        "id": 210939,
+        "posterPath": "/dmZG1YVYLnRARzAZYFExJltQigy.jpg",
+        "title": "The Mole",
+        "type": "tv"
+      },
+      {
+        "id": 72095,
+        "posterPath": "/jJ7rgZSPSRKvZKITrC9moKZi72J.jpg",
+        "title": "Fear Factor",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 13,
+    "writers": []
+  },
+  "fetchedAt": 1798393370260,
   "gapDays": null,
   "genres": [
     {
@@ -136,7 +245,11 @@
     }
   ],
   "id": 63726,
-  "keywords": [],
+  "keywords": [
+    "wilderness",
+    "survival",
+    "thoughtful"
+  ],
   "languages": [
     {
       "code": "en",
@@ -177,8 +290,17 @@
   "omdbCheckedAt": 1797133486846,
   "originalTitle": "Alone",
   "overview": "Hardcore survivalists are put by themselves in the Vancouver Island wilderness, without camera crews, teams, or producers – on a single mission to stay alive for as long as possible.",
-  "popularity": 19.0741,
+  "popularity": 13.511,
   "posterPath": "/a1r1KLEYFP1u0q5kH4mHDQaOOvF.jpg",
+  "primaryTrailer": {
+    "key": "yopF89q3jV0",
+    "language": "en",
+    "name": "Alone: Dropped Into the Wilderness (Official Trailer) | History",
+    "official": true,
+    "publishedAt": "2015-06-22T14:51:25.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7.3,
   "regionGaps": {
     "AE": {
@@ -217,7 +339,7 @@
     }
   },
   "runtime": 42,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2015-08-05",
@@ -341,48 +463,59 @@
   "videos": [
     {
       "key": "-PwyO0PlZKA",
+      "language": "en",
       "name": "Alone Season 12 Sneak Peek | The HISTORY Channel",
       "official": true,
+      "publishedAt": "2025-04-30T14:59:45.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "yopF89q3jV0",
+      "language": "en",
       "name": "Alone: Dropped Into the Wilderness (Official Trailer) | History",
       "official": true,
+      "publishedAt": "2015-06-22T14:51:25.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 115,
+  "voteCount": 119,
   "watchProviders": {
     "GB": {
       "ads": [
         {
           "id": 103,
-          "logoPath": "/kMT8p43W3BsXBe9mqCIPDNepser.png",
+          "logoPath": "/tlAJajCYhC6vXXj7rpGAawVRoEc.png",
           "name": "Channel 4"
         }
       ],
       "buy": [
         {
           "id": 2,
-          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logoPath": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "name": "Apple TV Store"
         },
         {
           "id": 10,
-          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logoPath": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "name": "Amazon Video"
         }
       ],
       "flatrate": [
         {
           "id": 29,
-          "logoPath": "/1Yvl9eP3pmktqChitnFhHJHcBtX.png",
+          "logoPath": "/7L69AJEV6705lUXM3ZtJdkTlo3N.png",
           "name": "Sky Go"
         },
         {
+          "id": 39,
+          "logoPath": "/uAc0OladNSOVvnzB6KsHEWU7XOs.png",
+          "name": "Now TV"
+        },
+        {
           "id": 1710,
-          "logoPath": "/dNKOQAJPHqJs4t2SVq6WpVr5WHz.png",
+          "logoPath": "/unzE95bf4ElCi2IKsZIw6PYsgQT.png",
           "name": "HistoryPlay Amazon Channel"
         }
       ],
@@ -394,103 +527,103 @@
       "ads": [
         {
           "id": 207,
-          "logoPath": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png",
+          "logoPath": "/iS5etKRskm6MU7gZ5T4MEiler0g.png",
           "name": "The Roku Channel"
         },
         {
           "id": 300,
-          "logoPath": "/fN4czqaMQNLeF6sSSIjGbAWzvwK.png",
+          "logoPath": "/7tzScXyBQRd9wasxm7Qk3MRDZ6J.png",
           "name": "Pluto TV"
         },
         {
           "id": 155,
-          "logoPath": "/4cHhgsNAxu15DEut0ZBmc8lK0Zt.png",
+          "logoPath": "/s58P1gHyWQxtdaNS5KehBpv15f6.png",
           "name": "History"
         },
         {
           "id": 73,
-          "logoPath": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png",
+          "logoPath": "/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png",
           "name": "Tubi TV"
         }
       ],
       "buy": [
         {
           "id": 10,
-          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logoPath": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "name": "Amazon Video"
         },
         {
           "id": 2,
-          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logoPath": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "name": "Apple TV Store"
         },
         {
           "id": 3,
-          "logoPath": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logoPath": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "name": "Google Play Movies"
         },
         {
           "id": 7,
-          "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logoPath": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "name": "Fandango At Home"
         }
       ],
       "flatrate": [
         {
           "id": 8,
-          "logoPath": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logoPath": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         },
         {
           "id": 9,
-          "logoPath": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logoPath": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "name": "Amazon Prime Video"
         },
         {
           "id": 337,
-          "logoPath": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "logoPath": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
           "name": "Disney Plus"
         },
         {
           "id": 15,
-          "logoPath": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "logoPath": "/liS0wrb71JJQaA3aAx1CqdXl04v.png",
           "name": "Hulu"
         },
         {
           "id": 2383,
-          "logoPath": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "logoPath": "/ayl159JbbPi1VccsaNeLxkKTCgv.png",
           "name": "Philo"
         },
         {
+          "id": 268,
+          "logoPath": "/duizuTCr1cN6MpYPQTfZQzyPT9G.png",
+          "name": "History Vault"
+        },
+        {
           "id": 2057,
-          "logoPath": "/5BTLYTpmxk4esX7qkNstcjpczJO.png",
+          "logoPath": "/f6MCQr25BHh5MYAky26mDg6OBuN.png",
           "name": "HISTORY Vault Apple TV channel"
         },
         {
           "id": 2073,
-          "logoPath": "/3JjNZuoqjepX0LrRAIHXpuKTblR.png",
+          "logoPath": "/xvJCxLXQuUmcxLdYVxtK1KfXyUN.png",
           "name": "HISTORY Vault Amazon Channel"
         },
         {
           "id": 2100,
-          "logoPath": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "logoPath": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
           "name": "Amazon Prime Video with Ads"
-        },
-        {
-          "id": 155,
-          "logoPath": "/4cHhgsNAxu15DEut0ZBmc8lK0Zt.png",
-          "name": "History"
         }
       ],
       "free": [
         {
           "id": 212,
-          "logoPath": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png",
+          "logoPath": "/qlHxyyvtFt5M101P1ELnVUI6IGR.png",
           "name": "Hoopla"
         },
         {
           "id": 486,
-          "logoPath": "/6qPtM96UZkt3Bu4ZFPsDeHFWUZ2.png",
+          "logoPath": "/gpijFQEkC53P6LWgZNvSPi0jX2P.png",
           "name": "Spectrum On Demand"
         }
       ],

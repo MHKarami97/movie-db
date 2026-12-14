@@ -462,6 +462,80 @@
         "overview": "",
         "stillPath": null,
         "voteAverage": 0
+      },
+      {
+        "airDate": "2026-10-26",
+        "episodeNumber": 16,
+        "name": "Episode 16",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-10-27",
+        "episodeNumber": 17,
+        "name": "Episode 17",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-10-28",
+        "episodeNumber": 18,
+        "name": "Episode 18",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-10-29",
+        "episodeNumber": 19,
+        "name": "Episode 19",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-02",
+        "episodeNumber": 20,
+        "name": "Episode 20",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-03",
+        "episodeNumber": 21,
+        "name": "Episode 21",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-04",
+        "episodeNumber": 22,
+        "name": "Episode 22",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-05",
+        "episodeNumber": 23,
+        "name": "Episode 23",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      }
+    ],
+    "28": [
+      {
+        "airDate": "2027-01-04",
+        "episodeNumber": 1,
+        "name": "Episode 1",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
       }
     ]
   },
@@ -472,7 +546,97 @@
     "twitterId": "DeIdealeWereld",
     "wikidataId": "Q15906734"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 719,
+    "lastAirDate": "2026-11-05",
+    "networks": [
+      "VRT 1",
+      "VRT CANVAS",
+      "VRT MAX"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 17535,
+        "posterPath": "/hkDDxwhBKqrziSVHZknZFomTslq.jpg",
+        "title": "The Tonight Show with Conan O'Brien",
+        "type": "tv"
+      },
+      {
+        "id": 231,
+        "posterPath": "/kUCMWgkia4jnGUmbQkHpk9L95VK.jpg",
+        "title": "The Soup",
+        "type": "tv"
+      },
+      {
+        "id": 498,
+        "posterPath": "/fTBC5EpsgKmli9VQcJMtqQ08Qj4.jpg",
+        "title": "Late Show with David Letterman",
+        "type": "tv"
+      },
+      {
+        "id": 2798,
+        "posterPath": "/pxoYF6XKKRE6jY0U4xaVVhneIh0.jpg",
+        "title": "Space Ghost Coast to Coast",
+        "type": "tv"
+      },
+      {
+        "id": 4787,
+        "posterPath": "/223LsiI29uOQpdN32QdeMTfmB5R.jpg",
+        "title": "Comedy Central Presents",
+        "type": "tv"
+      },
+      {
+        "id": 72649,
+        "posterPath": "/4uudasFgKCVQFNGqfanD6wEGVS1.jpg",
+        "title": "Hot Ones",
+        "type": "tv"
+      },
+      {
+        "id": 76178,
+        "posterPath": "/5dObN91CjQPUhgQoEMbpmLTtxc8.jpg",
+        "title": "My Next Guest Needs No Introduction with David Letterman",
+        "type": "tv"
+      },
+      {
+        "id": 82193,
+        "posterPath": "/99RcaUmpgdXqbEXmhyPTWCFbm8K.jpg",
+        "title": "Norm Macdonald Has a Show",
+        "type": "tv"
+      },
+      {
+        "id": 1834,
+        "posterPath": "/dweqcAMlpidmoJcLu4omwuwsnef.jpg",
+        "title": "Friday Night with Jonathan Ross",
+        "type": "tv"
+      },
+      {
+        "id": 43323,
+        "posterPath": "/5undCFoglpvKYFmu404ve9mh6on.jpg",
+        "title": "Comedy Bang! Bang!",
+        "type": "tv"
+      },
+      {
+        "id": 4467,
+        "posterPath": "/kSraSPTeNoiR60ti9amNqLvM3Em.jpg",
+        "title": "Late Night with David Letterman",
+        "type": "tv"
+      },
+      {
+        "id": 82873,
+        "posterPath": "/sBix25bie9UQFzbarN51DpFO5ky.jpg",
+        "title": "The Kelly Clarkson Show",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 28,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -489,18 +653,25 @@
   "languages": [
     {
       "code": "nl",
-      "name": "Dutch"
+      "name": "Dutch; Flemish"
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-22",
-    "episodeNumber": 15,
-    "id": 7959507,
-    "name": "Episode 15",
+    "airDate": "2026-11-05",
+    "episodeNumber": 23,
+    "id": 8063625,
+    "name": "Episode 23",
     "overview": "",
     "seasonNumber": 27
   },
-  "nextEpisodeToAir": null,
+  "nextEpisodeToAir": {
+    "airDate": "2027-01-04",
+    "episodeNumber": 1,
+    "id": 8271004,
+    "name": "Episode 1",
+    "overview": "",
+    "seasonNumber": 28
+  },
   "omdb": {
     "actors": [
       "Otto-Jan Ham",
@@ -523,8 +694,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "De Ideale Wereld",
   "overview": "",
-  "popularity": 34.6615,
+  "popularity": 12.4867,
   "posterPath": "/lqVN5WSn7yDNKm1ZZ7aUQ15WKl.jpg",
+  "primaryTrailer": null,
   "rating": 8.4,
   "regionGaps": {
     "AE": {
@@ -563,11 +735,11 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2022-09-03",
-      "episodeCount": 76,
+      "episodeCount": 92,
       "name": "Specials",
       "overview": "",
       "posterPath": null,
@@ -783,11 +955,19 @@
     },
     {
       "airDate": "2026-09-28",
-      "episodeCount": 15,
+      "episodeCount": 23,
       "name": "Season 27",
       "overview": "",
       "posterPath": null,
       "seasonNumber": 27
+    },
+    {
+      "airDate": "2027-01-04",
+      "episodeCount": 1,
+      "name": "Season 28",
+      "overview": "",
+      "posterPath": null,
+      "seasonNumber": 28
     }
   ],
   "status": "Returning Series",

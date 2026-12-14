@@ -21,7 +21,21 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
+    }
+  ],
+  "crew": [
+    {
+      "id": 1216643,
+      "job": "Creator",
+      "name": "Julie Thacker",
+      "profilePath": null
+    },
+    {
+      "id": 165810,
+      "job": "Creator",
+      "name": "Mike Scully",
+      "profilePath": "/pW3fS1MHC3nNAMXIDTWsYSeTc8X.jpg"
     }
   ],
   "digitalDate": "2025-01-08",
@@ -41,7 +55,118 @@
     "imdbId": "tt31614348",
     "wikidataId": "Q130749227"
   },
-  "fetchedAt": 1795117855725,
+  "extra": {
+    "backdrops": [
+      "/lRNb8in15iHqtD7nNXqUd3B8im2.jpg",
+      "/bWRdR5Yzz3pf9sBvbMfaExnWn7e.jpg",
+      "/mDJgsLw4ZNkIRhXySfHr7hDyMXK.jpg",
+      "/x3dyx5hVfjTgfiRB24vf28Jagxr.jpg",
+      "/Ah6SuiQqGQ0ZZkjpaRYT80R9oBF.jpg",
+      "/30JoTNpyFl7nd6qmraPxUTYA6Km.jpg",
+      "/mcNGml9XP6HfulBHaPr3TObS5kK.jpg",
+      "/dg2K2gCEuGALGqfy9qGfEtkgLyg.jpg"
+    ],
+    "certification": "TV-PG",
+    "creators": [
+      "Julie Thacker",
+      "Mike Scully"
+    ],
+    "directors": [],
+    "episodesCount": 24,
+    "homepage": "https://abc.com/show/0b64a2a5-a111-450a-a3c3-b0f8e69a2124",
+    "lastAirDate": "2026-02-04",
+    "networks": [
+      "ABC"
+    ],
+    "posters": [
+      "/tZnI8fWCtmJ9doCYSJwoJBITBiV.jpg",
+      "/I6XYuiRTSQ7KQBaWmXEXkKGyQP.jpg",
+      "/vxx3jx53sL1NhMWIJpNrdWQOUiz.jpg",
+      "/qQeNdPJ6QDvKCBtGHbTT4DvtuZR.jpg",
+      "/msOlnUM1xvhRuVPTuWonw5NXxSw.jpg",
+      "/n5GoIQGtWTOXlwfptrc7AJjpeCo.jpg",
+      "/7IHMKly3CLUFOR14KBt9X1r2wEN.jpg",
+      "/a03BfokdrI6yIOJZ3ctD5Kp144d.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1849,
+        "posterPath": "/pXQIwDfMMDF6GVJdgLm68Exm5wo.jpg",
+        "title": "Benson",
+        "type": "tv"
+      },
+      {
+        "id": 89611,
+        "posterPath": "/464MyJvlG2Po8J1ObAwRljf2Exf.jpg",
+        "title": "The Unicorn",
+        "type": "tv"
+      },
+      {
+        "id": 31841,
+        "posterPath": "/yyaU6cayJQCr555VgYYETbDHu1E.jpg",
+        "title": "Episodes",
+        "type": "tv"
+      },
+      {
+        "id": 2016,
+        "posterPath": "/hRzbRLRJ8VgEJyTVyoVwDfGOfVr.jpg",
+        "title": "Mama's Family",
+        "type": "tv"
+      },
+      {
+        "id": 43082,
+        "posterPath": "/24csSdkE6gbYBCK6ngknvsJ1Zdj.jpg",
+        "title": "Key & Peele",
+        "type": "tv"
+      },
+      {
+        "id": 9895,
+        "posterPath": "/abMymAYr5R1yVeNl9NZs3x27RoY.jpg",
+        "title": "Rowan & Martin's Laugh-In",
+        "type": "tv"
+      },
+      {
+        "id": 67117,
+        "posterPath": "/uDXPOk3fx1kPM1tQdrTdE2f76p2.jpg",
+        "title": "American Housewife",
+        "type": "tv"
+      },
+      {
+        "id": 2299,
+        "posterPath": "/9I00u4M54u5tulUQT6qVFOZKMvt.jpg",
+        "title": "Nick Cannon Presents: Wild 'N Out",
+        "type": "tv"
+      },
+      {
+        "id": 2704,
+        "posterPath": "/mCQh5bOzSEsRS3zXaRLfZTfgawA.jpg",
+        "title": "2point4 Children",
+        "type": "tv"
+      },
+      {
+        "id": 3968,
+        "posterPath": "/nP698ZfQ9OqCXnxhEPapa8QOgdX.jpg",
+        "title": "NewsRadio",
+        "type": "tv"
+      },
+      {
+        "id": 2191,
+        "posterPath": "/zheJWmmDRUYuApz83ZVrrPUjL2F.jpg",
+        "title": "One Day at a Time",
+        "type": "tv"
+      },
+      {
+        "id": 95389,
+        "posterPath": "/5WLASrYvaZVRAzpsCmsU7lxPemY.jpg",
+        "title": "The Cockfields",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 3,
+    "writers": []
+  },
+  "fetchedAt": 1798572650023,
   "gapDays": null,
   "genres": [
     {
@@ -50,7 +175,10 @@
     }
   ],
   "id": 260471,
-  "keywords": [],
+  "keywords": [
+    "sitcom",
+    "witty"
+  ],
   "languages": [
     {
       "code": "en",
@@ -98,8 +226,17 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "Shifting Gears",
   "overview": "Matt is a stubborn, widowed owner of a classic car restoration shop. When Matt's estranged daughter Riley and her teenage kids move into his house, the real restoration begins.",
-  "popularity": 15.5292,
+  "popularity": 11.088,
   "posterPath": "/tZnI8fWCtmJ9doCYSJwoJBITBiV.jpg",
+  "primaryTrailer": {
+    "key": "jig01vfQ7gw",
+    "language": "en",
+    "name": "Shifting Gears (ABC) Trailer HD - Tim Allen, Kat Dennings comedy series",
+    "official": false,
+    "publishedAt": "2024-12-30T17:39:47.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.4,
   "regionGaps": {
     "AE": {
@@ -138,7 +275,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2025-01-08",
@@ -161,7 +298,7 @@
       "episodeCount": 1,
       "name": "Season 3",
       "overview": "",
-      "posterPath": null,
+      "posterPath": "/vEZgCD8UhAF1JJ484zfxoEePz8f.jpg",
       "seasonNumber": 3
     }
   ],
@@ -174,12 +311,15 @@
   "videos": [
     {
       "key": "jig01vfQ7gw",
+      "language": "en",
       "name": "Shifting Gears (ABC) Trailer HD - Tim Allen, Kat Dennings comedy series",
       "official": false,
+      "publishedAt": "2024-12-30T17:39:47.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 82,
+  "voteCount": 84,
   "watchProviders": {
     "GB": {
       "ads": [],
@@ -187,7 +327,7 @@
       "flatrate": [
         {
           "id": 337,
-          "logoPath": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "logoPath": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
           "name": "Disney Plus"
         }
       ],
@@ -200,40 +340,45 @@
       "buy": [
         {
           "id": 10,
-          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logoPath": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "name": "Amazon Video"
         },
         {
           "id": 2,
-          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logoPath": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "name": "Apple TV Store"
         },
         {
           "id": 7,
-          "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logoPath": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "name": "Fandango At Home"
         }
       ],
       "flatrate": [
         {
-          "id": 337,
-          "logoPath": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-          "name": "Disney Plus"
+          "id": 8,
+          "logoPath": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
+          "name": "Netflix"
         },
         {
           "id": 15,
-          "logoPath": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "logoPath": "/liS0wrb71JJQaA3aAx1CqdXl04v.png",
           "name": "Hulu"
         },
         {
           "id": 257,
-          "logoPath": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "logoPath": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png",
           "name": "fuboTV"
         },
         {
           "id": 2528,
-          "logoPath": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png",
+          "logoPath": "/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png",
           "name": "YouTube TV"
+        },
+        {
+          "id": 1796,
+          "logoPath": "/5LI5vushNklC7TYvvKit2uLZP38.png",
+          "name": "Netflix Standard with Ads"
         }
       ],
       "free": [],

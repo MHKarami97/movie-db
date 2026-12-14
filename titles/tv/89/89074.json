@@ -16,6 +16,14 @@
     }
   ],
   "countries": [],
+  "crew": [
+    {
+      "id": 1186423,
+      "job": "Creator",
+      "name": "Stéphane Bégoin",
+      "profilePath": null
+    }
+  ],
   "digitalDate": "2016-08-31",
   "episodes": {
     "11": [
@@ -72,7 +80,7 @@
         "episodeNumber": 7,
         "name": "Episode 7",
         "overview": "",
-        "stillPath": "/lobLagwYab8D3HSnBgCMN2dF1vB.jpg",
+        "stillPath": "/85Fu0UbP7mpGmeVrlQsGR0u1wQW.jpg",
         "voteAverage": 0
       },
       {
@@ -80,7 +88,23 @@
         "episodeNumber": 8,
         "name": "Episode 8",
         "overview": "",
-        "stillPath": "/naO8rH8yxpt8bblupHACuQxyqLB.jpg",
+        "stillPath": "/s6JepLMzCTknHID60In9VDgLt1E.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-03",
+        "episodeNumber": 9,
+        "name": "Episode 9",
+        "overview": "",
+        "stillPath": "/h9eXJOzjAVrUS3isz1cf9BCbgwZ.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-17",
+        "episodeNumber": 10,
+        "name": "Episode 10",
+        "overview": "",
+        "stillPath": "/jBJdjFWiCfmwW9dR4HinzC7Eqw2.jpg",
         "voteAverage": 0
       }
     ]
@@ -90,7 +114,105 @@
     "imdbId": "tt11470580",
     "twitterId": "France5tv"
   },
-  "fetchedAt": 1796586345136,
+  "extra": {
+    "backdrops": [
+      "/e6pZu9NLb1QLxGIKKsXb79E6hvO.jpg",
+      "/2O6bthIutfnlZ1HqaZbEWm8iEGG.jpg",
+      "/SP6oYNw7D8Si0QI5k9KEo0VSF1.jpg",
+      "/cog38k9OPuq0PiIuUhiTfroTrpe.jpg",
+      "/9d1d8cYnC3KrXs8MmflCAji1XlX.jpg"
+    ],
+    "creators": [
+      "Stéphane Bégoin"
+    ],
+    "directors": [],
+    "episodesCount": 353,
+    "homepage": "https://www.france.tv/france-5/science-grand-format/",
+    "lastAirDate": "2026-10-15",
+    "networks": [
+      "France 5",
+      "France.tv"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1292,
+        "posterPath": "/kH4NDOUagtj0J5hau95QGBcy4FQ.jpg",
+        "title": "How Do They Do It?",
+        "type": "tv"
+      },
+      {
+        "id": 15030,
+        "posterPath": "/9S7ht0dMhf5PulQWdWf7MXja3u6.jpg",
+        "title": "Secrets of the Dead",
+        "type": "tv"
+      },
+      {
+        "id": 19215,
+        "posterPath": "/A7ipomak3AXCgQuhJR8fUMLFfdV.jpg",
+        "title": "Baseball",
+        "type": "tv"
+      },
+      {
+        "id": 3562,
+        "posterPath": "/giUBXYnDAaJgNqA6iE3BMVE2EHp.jpg",
+        "title": "NOVA",
+        "type": "tv"
+      },
+      {
+        "id": 1966,
+        "posterPath": "/uX8pic7asQBdnwMB9QjPvTsn1Dw.jpg",
+        "title": "Horizon",
+        "type": "tv"
+      },
+      {
+        "id": 127700,
+        "posterPath": "/l9x6xh4KCgwMk9PYiosXXFGwI3a.jpg",
+        "title": "Welcome to Earth",
+        "type": "tv"
+      },
+      {
+        "id": 110818,
+        "posterPath": "/guk68CC6hiDKtHm8LUB9tnHXCHc.jpg",
+        "title": "Earth at Night in Colour",
+        "type": "tv"
+      },
+      {
+        "id": 45571,
+        "posterPath": "/ang1JQNxTXXpVG2sbftbkLys7FG.jpg",
+        "title": "The Story of Film: An Odyssey",
+        "type": "tv"
+      },
+      {
+        "id": 66185,
+        "posterPath": "/qPVGvTWLsPAPsN4e7U3Qd28HipY.jpg",
+        "title": "The Story of God with Morgan Freeman",
+        "type": "tv"
+      },
+      {
+        "id": 137735,
+        "posterPath": "/bcwuOg24gPxnOOpTAr6xw8epDZg.jpg",
+        "title": "The Reluctant Traveller with Eugene Levy",
+        "type": "tv"
+      },
+      {
+        "id": 61592,
+        "posterPath": "/nHzDkYBxluQmIlfD6G6kHBuzvr1.jpg",
+        "title": "Human Universe",
+        "type": "tv"
+      },
+      {
+        "id": 137646,
+        "posterPath": "/dTUzqX7Ude2JskIBQVgldRLEaaS.jpg",
+        "title": "Animal",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 11,
+    "writers": []
+  },
+  "fetchedAt": 1798393370260,
   "gapDays": null,
   "genres": [
     {
@@ -107,17 +229,49 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-11-26",
-    "episodeNumber": 8,
-    "id": 8193870,
-    "name": "Episode 8",
+    "airDate": "2026-12-17",
+    "episodeNumber": 10,
+    "id": 8226781,
+    "name": "Episode 10",
     "overview": "",
     "seasonNumber": 11
   },
   "nextEpisodeToAir": null,
+  "omdb": {
+    "actors": [
+      "Léa Limousin",
+      "Mathieu Vidard",
+      "Philippe Charlier"
+    ],
+    "country": "France",
+    "fetchedAt": 1798393424150,
+    "genres": [
+      "Documentary"
+    ],
+    "imdbId": "tt11470580",
+    "imdbVotes": 12,
+    "language": "French",
+    "plot": "A French television program presenting documentaries about the latest scientific discoveries.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDRhYWIyNWMtNjZmYy00ZTFlLWEzMTEtYzAwZTlhM2ZlN2QyXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "31 Aug 2016",
+    "totalSeasons": "8",
+    "writers": [],
+    "year": "2016–"
+  },
+  "omdbCheckedAt": 1798393424150,
   "originalTitle": "Science grand format",
   "overview": "A look at relevant scientific issues",
+  "popularity": 15.5715,
   "posterPath": "/l24eZstKNJXkemYEu8JHD5XQf5Z.jpg",
+  "primaryTrailer": {
+    "key": "dZyUOdHkrRM",
+    "language": "en",
+    "name": "Du soleil et des hommes   Science grand format",
+    "official": false,
+    "publishedAt": "2018-06-15T06:52:17.000Z",
+    "size": 1080,
+    "type": "Teaser"
+  },
   "rating": 7.2,
   "regionGaps": {
     "AE": {
@@ -156,7 +310,7 @@
     }
   },
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2016-08-31",
@@ -240,7 +394,7 @@
     },
     {
       "airDate": "2026-09-10",
-      "episodeCount": 8,
+      "episodeCount": 10,
       "name": "Season 11",
       "overview": "",
       "posterPath": null,
@@ -256,8 +410,11 @@
   "videos": [
     {
       "key": "dZyUOdHkrRM",
+      "language": "en",
       "name": "Du soleil et des hommes   Science grand format",
       "official": false,
+      "publishedAt": "2018-06-15T06:52:17.000Z",
+      "size": 1080,
       "type": "Teaser"
     }
   ],

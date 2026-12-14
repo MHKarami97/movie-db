@@ -134,10 +134,10 @@
       {
         "airDate": "2026-10-31",
         "episodeNumber": 10,
-        "name": "Episode 10",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
+        "name": "The Final",
+        "overview": "Emma Willis presents as the finalists take to the stage for the last time, performing solo and duetting with their coaches - Will.i.am, Tom Jones, Kelly Rowland and McFly singers Danny Jones and Tom Fletcher. Only then will the winner be crowned, and awarded a recording contract and £50,000.",
+        "stillPath": "/bQzhMiuwkP61yHgZJMoLp9vGhZL.jpg",
+        "voteAverage": 6
       }
     ]
   },
@@ -145,7 +145,115 @@
     "imdbId": "tt1971245",
     "wikidataId": "Q1823010"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/wpjPWl3t6H4M9gmSxNz91tichkU.jpg",
+      "/nQ5gvqSrYku6s6I8eTqhazYHXHe.jpg",
+      "/wAjmNKce5HMEkBHXt7oBH0rNanQ.jpg",
+      "/9Wi6lUqupqzuo4rXXEthkvb5VD.jpg",
+      "/vkpuL9HFrLRabcjQgstZF0EigRG.jpg",
+      "/tOLwVfk3m7O8cTTRa5yevzVigxu.jpg",
+      "/s4xnPkBCyTlLqAqJXoDV5vtF3QM.jpg",
+      "/rmU2ICD2APdQhu9YDlU8PtKyDua.jpg"
+    ],
+    "creators": [
+      "John de Mol",
+      "Roel van Velzen"
+    ],
+    "directors": [],
+    "episodesCount": 184,
+    "homepage": "http://itv.com/thevoice",
+    "lastAirDate": "2026-10-24",
+    "networks": [
+      "BBC One",
+      "ITV1"
+    ],
+    "posters": [
+      "/dLfTwqgw948vgD1NbBVeyonhKN4.jpg",
+      "/yKD4UgvZwn0MIAAwp5fEx5Z68J2.jpg",
+      "/qg4Qg4gILixdvqk62O0lKioNxRQ.jpg",
+      "/jKr6AwJdceyYjEOrGYfoCKrabeN.jpg",
+      "/wRF8rSC7wnHyplzBnI8TiMZHhMK.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 37678,
+        "posterPath": "/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
+        "title": "The Voice",
+        "type": "tv"
+      },
+      {
+        "id": 80079,
+        "posterPath": "/wGOxv5fCxdQ8pfyR2A2X7Vv0d4d.jpg",
+        "title": "American Idol",
+        "type": "tv"
+      },
+      {
+        "id": 84910,
+        "posterPath": "/sT0TpxenCsghbRZ7NiEJg2ubzZx.jpg",
+        "title": "The Masked Singer",
+        "type": "tv"
+      },
+      {
+        "id": 3976,
+        "posterPath": "/e4JAJ3UGBmAshXQG69uH9AgnZkp.jpg",
+        "title": "So You Think You Can Dance",
+        "type": "tv"
+      },
+      {
+        "id": 204082,
+        "posterPath": "/eAjXAgdjPMZH9Ugub7XYPowFoS1.jpg",
+        "title": "Squid Game: The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 35268,
+        "posterPath": "/cWMV3cY96ieuimjP7pdAnOUKDI7.jpg",
+        "title": "The Glee Project",
+        "type": "tv"
+      },
+      {
+        "id": 62,
+        "posterPath": "/A8pSOaknOrNCPRssEyRYsHCRLZ3.jpg",
+        "title": "The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 1508,
+        "posterPath": "/iisHVZ6we56PE4BcV1csB46SbiG.jpg",
+        "title": "Dancing with the Stars",
+        "type": "tv"
+      },
+      {
+        "id": 1711,
+        "posterPath": "/b9Ki18BAlZqtU28THIgUkSfnq8T.jpg",
+        "title": "Strictly Come Dancing",
+        "type": "tv"
+      },
+      {
+        "id": 71957,
+        "posterPath": "/syR1jnNWkCBKVjPXA2FmCcdXxJI.jpg",
+        "title": "World of Dance",
+        "type": "tv"
+      },
+      {
+        "id": 262469,
+        "posterPath": "/tWHl9QaUaz4sKEUk1qCaGqQDARq.jpg",
+        "title": "Dating Naked UK",
+        "type": "tv"
+      },
+      {
+        "id": 30810,
+        "posterPath": "/dZCnPXsQnRtK7meIDnHL9T4HkYo.jpg",
+        "title": "Pointless",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 14,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -154,7 +262,10 @@
     }
   ],
   "id": 39614,
-  "keywords": [],
+  "keywords": [
+    "music competition",
+    "singing competition"
+  ],
   "languages": [
     {
       "code": "en",
@@ -162,21 +273,14 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-24",
-    "episodeNumber": 9,
-    "id": 7981005,
-    "name": "Semi-Final",
-    "overview": "The competition reaches the Semi-Final, with just three artists remaining on each coach's team. Only one artist from each team can be chosen to progress to the Final.",
-    "seasonNumber": 14
-  },
-  "nextEpisodeToAir": {
     "airDate": "2026-10-31",
     "episodeNumber": 10,
     "id": 8024345,
-    "name": "Episode 10",
-    "overview": "",
+    "name": "The Final",
+    "overview": "Emma Willis presents as the finalists take to the stage for the last time, performing solo and duetting with their coaches - Will.i.am, Tom Jones, Kelly Rowland and McFly singers Danny Jones and Tom Fletcher. Only then will the winner be crowned, and awarded a recording contract and £50,000.",
     "seasonNumber": 14
   },
+  "nextEpisodeToAir": null,
   "omdb": {
     "actors": [
       "Will.i.am",
@@ -202,8 +306,17 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "The Voice UK",
   "overview": "A vocal contest reality series featuring people with real talent and great voices. Only the very best singers make it through the the blind auditions, the decisions from the four celebrity coaches are based solely on the voices they hear - and nothing else.",
-  "popularity": 23.4371,
+  "popularity": 13.1777,
   "posterPath": "/dLfTwqgw948vgD1NbBVeyonhKN4.jpg",
+  "primaryTrailer": {
+    "key": "58VULUivjcg",
+    "language": "en",
+    "name": "The Voice UK is back! | ITV",
+    "official": true,
+    "publishedAt": "2024-08-29T11:38:06.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.1,
   "regionGaps": {
     "AE": {
@@ -242,7 +355,7 @@
     }
   },
   "runtime": 120,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2012-03-24",
@@ -366,8 +479,11 @@
   "videos": [
     {
       "key": "58VULUivjcg",
+      "language": "en",
       "name": "The Voice UK is back! | ITV",
       "official": true,
+      "publishedAt": "2024-08-29T11:38:06.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
@@ -387,13 +503,7 @@
         }
       ],
       "buy": [],
-      "flatrate": [
-        {
-          "id": 29,
-          "logoPath": "/1Yvl9eP3pmktqChitnFhHJHcBtX.png",
-          "name": "Sky Go"
-        }
-      ],
+      "flatrate": [],
       "free": [],
       "link": "https://www.themoviedb.org/tv/39614-the-voice-uk/watch?locale=GB",
       "rent": []

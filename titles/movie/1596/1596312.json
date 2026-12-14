@@ -59,7 +59,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
@@ -70,7 +70,108 @@
     "twitterId": "janeelliottfilm",
     "wikidataId": "Q137440860"
   },
-  "fetchedAt": 1794979925213,
+  "extra": {
+    "backdrops": [
+      "/sVDMry8riwYfrToGcxaW7BdkEs0.jpg",
+      "/pfJD8HcjZxDvdfi96zCR8SRkl7W.jpg",
+      "/iE63KT4VyfsRBaipPVA9p7kd1cj.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Judd Ehrlich"
+    ],
+    "homepage": "https://www.janeelliottfilm.com/",
+    "networks": [],
+    "posters": [
+      "/c08mBqkNPZKtZ5H9Y5KH8UxDD9U.jpg",
+      "/AkyhXlGAlBR1t4NcyKxm6k1g98R.jpg",
+      "/vrz5hkRyznnAbKmLa9em8iQl0Mi.jpg",
+      "/37ExZAzHPxpcHd1qKsk0DMMAz0l.jpg",
+      "/xNgCR2H1DfvmXUWRSrchwPdrcDy.jpg",
+      "/pfnDSflhguj61XHbBZxiQ2lI0B5.jpg",
+      "/oFHKEQn6UaD7nwBRsyglXjJlspC.jpg",
+      "/vXdo9p7k31Hp2XwE0d7d0tfbXgJ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 411019,
+        "posterPath": "/zwd0Zti7BvY1mO0mTPzM0fRrtc6.jpg",
+        "title": "I Am Not Your Negro",
+        "type": "movie"
+      },
+      {
+        "id": 581012,
+        "posterPath": "/9JQmPWE8ZCGx6D3Z2ZIy1MU6ZSU.jpg",
+        "title": "The Green Book: Guide to Freedom",
+        "type": "movie"
+      },
+      {
+        "id": 1525091,
+        "posterPath": "/ajOXPpgh96rxxaHqqQCoxPP6dH5.jpg",
+        "title": "All the Empty Rooms",
+        "type": "movie"
+      },
+      {
+        "id": 39440,
+        "posterPath": "/l7mRlEi4VCEH7sfgaXX1b6LzsXn.jpg",
+        "title": "Waiting for \"Superman\"",
+        "type": "movie"
+      },
+      {
+        "id": 352197,
+        "posterPath": "/qAeaTynkC8WPgna0UTTnb0WGswq.jpg",
+        "title": "Heart of a Dog",
+        "type": "movie"
+      },
+      {
+        "id": 60315,
+        "posterPath": "/d3R2ELJJJtsdC722O63BVLmcxSe.jpg",
+        "title": "High School",
+        "type": "movie"
+      },
+      {
+        "id": 76142,
+        "posterPath": "/cE8tzoDLqRNmUkWevomebGcXi3m.jpg",
+        "title": "Cameraman: The Life and Work of Jack Cardiff",
+        "type": "movie"
+      },
+      {
+        "id": 84286,
+        "posterPath": "/azlN2LO5OtJVeSokkK408xMtt1n.jpg",
+        "title": "How to Survive a Plague",
+        "type": "movie"
+      },
+      {
+        "id": 493099,
+        "posterPath": "/vIenhDe9DuvxODJOIpMjBheYlcS.jpg",
+        "title": "RBG",
+        "type": "movie"
+      },
+      {
+        "id": 293310,
+        "posterPath": "/nOVhX69EAxtSKEEnr5UcSd5UVci.jpg",
+        "title": "Citizenfour",
+        "type": "movie"
+      },
+      {
+        "id": 1004663,
+        "posterPath": "/cvO51xxtIUHc5w5ZgFsigiFaUaO.jpg",
+        "title": "All the Beauty and the Bloodshed",
+        "type": "movie"
+      },
+      {
+        "id": 376534,
+        "posterPath": "/p1Od99QxnzCB9vKu9uxkZQlPZQ5.jpg",
+        "title": "Cameraperson",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Judd Ehrlich"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -79,18 +180,63 @@
     }
   ],
   "id": 1596312,
-  "keywords": [],
+  "keywords": [
+    "iowa",
+    "civil rights",
+    "education",
+    "racism",
+    "schoolteacher",
+    "1960s",
+    "activism",
+    "backlash",
+    "your eyes",
+    "martin luther king assassination"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Jane Elliott",
+      "Killer Mike",
+      "Ibram X. Kendi"
+    ],
+    "country": "United States",
+    "director": "Judd Ehrlich",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Documentary"
+    ],
+    "imdbId": "tt39150251",
+    "imdbRating": 8.7,
+    "imdbVotes": 30,
+    "language": "English",
+    "plot": "A rural Iowa teacher who taught her all-white class a 1968 lesson in discrimination becomes a national voice against racism and, after decades of speaking out, remains an unfiltered force in the fight over history and power in Ame...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzNjYzI5OTMtYWNhMS00MmIyLTk3ZWYtNTBiODkxM2YzOWQ4XkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "27 Jan 2026",
+    "rtScore": 100,
+    "runtimeMinutes": 99,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Jane Elliott Against the World",
   "overview": "A rural Iowa schoolteacher becomes a national voice against racism after leading a controversial 1968 lesson in discrimination with her all-white third-grade class. Now nearly 90, she refuses to hold back amid today’s fights about race, history, and power after a lifetime of speaking out.",
-  "popularity": 1.1434,
+  "popularity": 0.9626,
   "posterPath": "/c08mBqkNPZKtZ5H9Y5KH8UxDD9U.jpg",
-  "rating": 9,
+  "primaryTrailer": {
+    "key": "54shEK14kfY",
+    "language": "en",
+    "name": "JANE ELLIOTT AGAINST THE WORLD | Official Trailer (2026)",
+    "official": true,
+    "publishedAt": "2026-11-16",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 0,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -120,7 +266,7 @@
     }
   },
   "runtime": 94,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-12-04",
@@ -130,11 +276,14 @@
   "videos": [
     {
       "key": "54shEK14kfY",
+      "language": "en",
       "name": "JANE ELLIOTT AGAINST THE WORLD | Official Trailer (2026)",
       "official": true,
+      "publishedAt": "2026-11-16",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 2,
+  "voteCount": 0,
   "watchProviders": {}
 }

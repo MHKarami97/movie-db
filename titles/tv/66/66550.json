@@ -27,6 +27,7 @@
       "name": "Italy"
     }
   ],
+  "crew": [],
   "digitalDate": "1951-01-29",
   "episodes": {
     "76": [
@@ -70,7 +71,8 @@
         "stillPath": "/x8UUvyX8Ei5ceAjLxZAgrdPq45d.jpg",
         "voteAverage": 0
       }
-    ]
+    ],
+    "77": []
   },
   "externalIds": {
     "facebookId": "festivaldisanremo",
@@ -79,7 +81,107 @@
     "twitterId": "sanremorai",
     "wikidataId": "Q206959"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/dQrzIO0uJlcGKqdUiTJUWu2uibT.jpg",
+      "/ahZfdt8QtNK2ZUtmwEO7U6OiOgq.jpg",
+      "/v6z4XsZsaShQUYnhBFyFIuyELlg.jpg",
+      "/pFY0lxjXTHeLMWhB7J3EzcJnogG.jpg",
+      "/oUFl5tVYWJ7AW63Wm3paP6ssoIM.jpg",
+      "/tmz6AkWhWDywvbE93TQKupkqYh8.jpg",
+      "/aF1bk56S6TCyN3h4BsbWSoEXyxz.jpg",
+      "/h9pI6maqGCGuMmwbIPM82KFivZR.jpg"
+    ],
+    "certification": "TV-G",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 303,
+    "homepage": "http://www.sanremo.rai.it/",
+    "lastAirDate": "2026-02-28",
+    "networks": [
+      "Rai 1",
+      "Eurovision"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 80079,
+        "posterPath": "/wGOxv5fCxdQ8pfyR2A2X7Vv0d4d.jpg",
+        "title": "American Idol",
+        "type": "tv"
+      },
+      {
+        "id": 37678,
+        "posterPath": "/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
+        "title": "The Voice",
+        "type": "tv"
+      },
+      {
+        "id": 1508,
+        "posterPath": "/iisHVZ6we56PE4BcV1csB46SbiG.jpg",
+        "title": "Dancing with the Stars",
+        "type": "tv"
+      },
+      {
+        "id": 62,
+        "posterPath": "/A8pSOaknOrNCPRssEyRYsHCRLZ3.jpg",
+        "title": "The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 2778,
+        "posterPath": "/4S36URhKU4sBL1gC2B5UxmTlZMl.jpg",
+        "title": "Wheel of Fortune",
+        "type": "tv"
+      },
+      {
+        "id": 17404,
+        "posterPath": "/x7g390tj73dtlGX3ajZrlQRcRpO.jpg",
+        "title": "Chopped",
+        "type": "tv"
+      },
+      {
+        "id": 35268,
+        "posterPath": "/cWMV3cY96ieuimjP7pdAnOUKDI7.jpg",
+        "title": "The Glee Project",
+        "type": "tv"
+      },
+      {
+        "id": 84910,
+        "posterPath": "/sT0TpxenCsghbRZ7NiEJg2ubzZx.jpg",
+        "title": "The Masked Singer",
+        "type": "tv"
+      },
+      {
+        "id": 82108,
+        "posterPath": "/kTQ8w1eDL2VQ9SbSgAF6Ar8j1dm.jpg",
+        "title": "Celebrity Family Feud",
+        "type": "tv"
+      },
+      {
+        "id": 94064,
+        "posterPath": "/cuRaXy34MGIxKa8VzG5QQcQUXp6.jpg",
+        "title": "LEGO Masters",
+        "type": "tv"
+      },
+      {
+        "id": 71957,
+        "posterPath": "/syR1jnNWkCBKVjPXA2FmCcdXxJI.jpg",
+        "title": "World of Dance",
+        "type": "tv"
+      },
+      {
+        "id": 30957,
+        "posterPath": "/x1jq0atcQg6UkaZpco0kFL6QHuM.jpg",
+        "title": "The Amazing Race",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 77,
+    "writers": []
+  },
+  "fetchedAt": 1798494833501,
   "gapDays": null,
   "genres": [
     {
@@ -92,7 +194,14 @@
     }
   ],
   "id": 66550,
-  "keywords": [],
+  "keywords": [
+    "italy",
+    "concert",
+    "music festival",
+    "talent competition",
+    "eurovision song contest",
+    "national selection"
+  ],
   "languages": [
     {
       "code": "it",
@@ -130,8 +239,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Festival di Sanremo",
   "overview": "جشنواره موسیقی سان‌رمو، محبوب‌ترین مسابقه و مراسم اهدای جوایز موسیقی در ایتالیا است که هر ساله در شهر سان‌رمو برگزار می‌شود و شامل رقابتی میان ترانه‌هایی است که پیش از آن منتشر نشده‌اند. این جشنواره الهام‌بخش برگزاری «مسابقه آواز یوروویژن» بوده است.",
-  "popularity": 31.8981,
+  "popularity": 24.164,
   "posterPath": "/ohqDyr5Wx9jYx3jhsiPqOYAUo65.jpg",
+  "primaryTrailer": null,
   "rating": 7.9,
   "regionGaps": {
     "AE": {
@@ -170,7 +280,7 @@
     }
   },
   "runtime": 210,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1951-01-29",
@@ -779,6 +889,14 @@
       "overview": "",
       "posterPath": "/nLAGPIIiAiEE9rPHkrkxXP1Y8ow.jpg",
       "seasonNumber": 76
+    },
+    {
+      "airDate": null,
+      "episodeCount": 0,
+      "name": "Season 77",
+      "overview": "",
+      "posterPath": null,
+      "seasonNumber": 77
     }
   ],
   "status": "Returning Series",
@@ -791,6 +909,6 @@
   },
   "type": "tv",
   "videos": [],
-  "voteCount": 17,
+  "voteCount": 18,
   "watchProviders": {}
 }

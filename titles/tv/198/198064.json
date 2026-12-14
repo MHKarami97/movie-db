@@ -490,7 +490,112 @@
     "instagramId": "thewiggles",
     "twitterId": "thewiggles"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/i8sqBQnxfEqLpFr7CsG4WVNIWnr.jpg",
+      "/jsA7UNNDyTv4Hng2mT6v1pJxLEs.jpg",
+      "/zhKubniEvDDlCc3sI63VgOVCQO8.jpg",
+      "/n0bOzfLS6DKxwCvZVrOE7o3SG74.jpg",
+      "/eqRaGrutFsNR4mWkr33LKIemsEw.jpg",
+      "/diNkYH4bEvUAHHshbZqFLMRLqq2.jpg",
+      "/3oFOKH0mvq9BKcJouwkQSc19GCQ.jpg",
+      "/m37v0JNetTC9D2Dvc9XNvMCavzD.jpg"
+    ],
+    "certification": "TV-Y",
+    "creators": [
+      "Anthony Field"
+    ],
+    "directors": [],
+    "episodesCount": 273,
+    "homepage": "https://www.thewiggles.com/",
+    "lastAirDate": "2026-08-24",
+    "networks": [
+      "ABC TV"
+    ],
+    "posters": [
+      "/8oElQ17XJ4DwUDOrC144g7JHnB.jpg",
+      "/7JTHzCdfgxYgC7TXr7Sr2IvFmdT.jpg",
+      "/vPxI2XNGC9yGhqGT3Quw4IQ2BL5.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 34921,
+        "posterPath": "/e4O9IXM3ZmuDsrEICslrwqCl7MT.jpg",
+        "title": "The Wiggles",
+        "type": "tv"
+      },
+      {
+        "id": 61854,
+        "posterPath": "/nBkA2uXAaySBmlrinn5KroFZn94.jpg",
+        "title": "Nicky, Ricky, Dicky & Dawn",
+        "type": "tv"
+      },
+      {
+        "id": 543,
+        "posterPath": "/wcfbfActZ9VZ3anFqe3YYNWOHsG.jpg",
+        "title": "The Proud Family",
+        "type": "tv"
+      },
+      {
+        "id": 4429,
+        "posterPath": "/sn9PTOwI6ktLHZcysCrP8cqOw1b.jpg",
+        "title": "Timon and Pumbaa",
+        "type": "tv"
+      },
+      {
+        "id": 33213,
+        "posterPath": "/xeO5PVG0JzeqejavT6azY7QV82p.jpg",
+        "title": "Shake It Up",
+        "type": "tv"
+      },
+      {
+        "id": 552,
+        "posterPath": "/l33m47jc4oFmcHhHsNicTR6TBec.jpg",
+        "title": "Higglytown Heroes",
+        "type": "tv"
+      },
+      {
+        "id": 4575,
+        "posterPath": "/1ZOelP1XNP8eCwkhJvwRyVU9Ymd.jpg",
+        "title": "Lizzie McGuire",
+        "type": "tv"
+      },
+      {
+        "id": 7736,
+        "posterPath": "/vHL9EBFqyiT2d4oIxRxjwyg46dI.jpg",
+        "title": "Martha Speaks",
+        "type": "tv"
+      },
+      {
+        "id": 10118,
+        "posterPath": "/5uvDdhz7Fq2OceIbmmOVpk2cSwx.jpg",
+        "title": "Father Knows Best",
+        "type": "tv"
+      },
+      {
+        "id": 10649,
+        "posterPath": "/emKpcFHWRosNoQQGyOU0lSn8yAM.jpg",
+        "title": "The Donna Reed Show",
+        "type": "tv"
+      },
+      {
+        "id": 15641,
+        "posterPath": "/9LKMCLpxbCxp8ZZQDSIsOIMG4G4.jpg",
+        "title": "The Mighty B!",
+        "type": "tv"
+      },
+      {
+        "id": 2530,
+        "posterPath": "/1V2PSez4pNZ9a4Bbomm7KZiQJ44.jpg",
+        "title": "Mr. Bean: The Animated Series",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 8,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -503,7 +608,9 @@
     }
   ],
   "id": 198064,
-  "keywords": [],
+  "keywords": [
+    "the wiggles"
+  ],
   "languages": [
     {
       "code": "en",
@@ -546,8 +653,17 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "Ready, Steady, Wiggle!",
   "overview": "New and old friends join The Wiggles for their musical adventures in Wiggle Town, learning lessons and solving problems as they go.",
-  "popularity": 21.2949,
+  "popularity": 14.6342,
   "posterPath": "/8oElQ17XJ4DwUDOrC144g7JHnB.jpg",
+  "primaryTrailer": {
+    "key": "HHiFeB7LvGU",
+    "language": "en",
+    "name": "Ready, Steady, Wiggle! Series 6 Trailer",
+    "official": false,
+    "publishedAt": "2024-02-03T03:28:48.000Z",
+    "size": 720,
+    "type": "Trailer"
+  },
   "rating": 9.3,
   "regionGaps": {
     "AE": {
@@ -586,7 +702,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2013-09-11",
@@ -662,8 +778,11 @@
   "videos": [
     {
       "key": "HHiFeB7LvGU",
+      "language": "en",
       "name": "Ready, Steady, Wiggle! Series 6 Trailer",
       "official": false,
+      "publishedAt": "2024-02-03T03:28:48.000Z",
+      "size": 720,
       "type": "Trailer"
     }
   ],

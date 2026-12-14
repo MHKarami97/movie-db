@@ -60,6 +60,42 @@
       "id": 131563,
       "name": "Jun Fukuyama",
       "profilePath": "/eT9eloyIaIkTvTqMmpcsAleP2hM.jpg"
+    },
+    {
+      "character": "French (voice)",
+      "id": 110665,
+      "name": "Daisuke Namikawa",
+      "profilePath": "/iw0X8oDutxaBAri3Ifga8nhdUJK.jpg"
+    },
+    {
+      "character": "Marc (voice)",
+      "id": 1678,
+      "name": "Mitsuo Iwata",
+      "profilePath": "/xCAsuzc5OBQZWhG5WSZIyhBZ7xj.jpg"
+    },
+    {
+      "character": "Sebastian (voice)",
+      "id": 1681,
+      "name": "Tessyo Genda",
+      "profilePath": "/7eJeYv2OCHKAadeFVdabVkpWldo.jpg"
+    },
+    {
+      "character": "Joseph (voice)",
+      "id": 122726,
+      "name": "Hikaru Midorikawa",
+      "profilePath": "/pvzfUDE9UruEhRBrONVFk83o6Zh.jpg"
+    },
+    {
+      "character": "Kai (voice)",
+      "id": 1919881,
+      "name": "Gakuto Kajiwara",
+      "profilePath": "/kUer38jXf7vTD2TGGxJMZVYL5Te.jpg"
+    },
+    {
+      "character": "Maximilian (voice)",
+      "id": 115302,
+      "name": "Daisuke Kishio",
+      "profilePath": "/cH2JIa3Uc2k95yIuB462GwocPuT.jpg"
     }
   ],
   "companies": [
@@ -105,6 +141,26 @@
       "name": "Japan"
     }
   ],
+  "crew": [
+    {
+      "id": 3229359,
+      "job": "Director of Photography",
+      "name": "Yuko Shintani",
+      "profilePath": null
+    },
+    {
+      "id": 3090057,
+      "job": "Original Music Composer",
+      "name": "Kouji Fujimoto",
+      "profilePath": null
+    },
+    {
+      "id": 3553145,
+      "job": "Original Music Composer",
+      "name": "Osamu Sasaki",
+      "profilePath": null
+    }
+  ],
   "digitalDate": "2024-01-05",
   "episodes": {
     "2": [
@@ -143,65 +199,65 @@
       {
         "airDate": "2026-11-04",
         "episodeNumber": 5,
-        "name": "Episode 5",
-        "overview": "",
-        "stillPath": null,
+        "name": "Heroes and Feelings",
+        "overview": "The battle between Sasaki and the angels reaches its conclusion, with aftermath to come.",
+        "stillPath": "/kP5gSnFOzy7mRDgshchD22WGUlg.jpg",
         "voteAverage": 0
       },
       {
         "airDate": "2026-11-11",
         "episodeNumber": 6,
-        "name": "Episode 6",
-        "overview": "",
-        "stillPath": null,
+        "name": "Feast and Bonds",
+        "overview": "Sasaki and Peeps enjoy a banquet with Futari Shizuka and Elsa that quickly gets out of control.",
+        "stillPath": "/w1tvOuF7oYvKmB4bRYoaXeE0Kfp.jpg",
         "voteAverage": 0
       },
       {
         "airDate": "2026-11-18",
         "episodeNumber": 7,
-        "name": "Episode 7",
-        "overview": "",
-        "stillPath": null,
+        "name": "Cultural Exchanges and Female Leads",
+        "overview": "While Sasaki deals with fallout, a number of forces converge on Futari Shizuka's hotel room.",
+        "stillPath": "/N1TfRxJw6LXyUxH1VeiLwLgj4C.jpg",
         "voteAverage": 0
       },
       {
         "airDate": "2026-11-25",
         "episodeNumber": 8,
-        "name": "Episode 8",
-        "overview": "",
-        "stillPath": null,
+        "name": "Maritime SDF and Kaiju",
+        "overview": "Sasaki finds himself in an all new mess when a kraken appears in the South Pacific!",
+        "stillPath": "/mU6daezaLM0ZHPwdIAK4kpaArSQ.jpg",
         "voteAverage": 0
       },
       {
         "airDate": "2026-12-02",
         "episodeNumber": 9,
-        "name": "Episode 9",
-        "overview": "",
-        "stillPath": null,
+        "name": "Magical Girls and Kraken",
+        "overview": "The kraken investigation turns into a joint operation with Japan's allies... and a magical girl squad!",
+        "stillPath": "/nYmW7x8MWtPpODO4Utft4WBYdNB.jpg",
         "voteAverage": 0
       },
       {
         "airDate": "2026-12-09",
         "episodeNumber": 10,
-        "name": "Episode 10",
-        "overview": "",
-        "stillPath": null,
+        "name": "Welcome and Rejection",
+        "overview": "Akutsu courts Sasaki's aid in dealing with the kraken... by way of a lavish welcome party.",
+        "stillPath": "/1D9DT2H1SqBdzXgmEzujHhnkAlJ.jpg",
         "voteAverage": 0
       },
       {
         "airDate": "2026-12-16",
         "episodeNumber": 11,
-        "name": "Episode 11",
-        "overview": "",
-        "stillPath": null,
+        "name": "Keys to Slaying the Dragon",
+        "overview": "Sasaki comes up with a plan to destroy the kraken using the death game's participants.",
+        "stillPath": "/j9YrFcv8ZP9L53MwRX6Ioghq7dB.jpg",
         "voteAverage": 0
       },
       {
         "airDate": "2026-12-23",
         "episodeNumber": 12,
-        "name": "Episode 12",
-        "overview": "",
-        "stillPath": null,
+        "name": "Sasaki and Peeps and the Neighbor",
+        "overview": "Peeps fights the kraken while Sasaki and his other friends attempt to survive the battle.",
+        "stillPath": "/saBfAxNLcPKQpXg7c7M4YBpRwub.jpg",
         "voteAverage": 0
       }
     ]
@@ -211,7 +267,107 @@
     "twitterId": "sasaki_pichan",
     "wikidataId": "Q120825031"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/xljpEwFQF6Rl1rU1w7SEs1pk3YE.jpg",
+      "/vpFdzZc2agXq93zAwFENvsM8gmj.jpg",
+      "/as3LrszB498Uf6s67sG9oLxebMa.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 24,
+    "homepage": "https://sasapi-anime.com",
+    "lastAirDate": "2026-12-23",
+    "networks": [
+      "AT-X"
+    ],
+    "posters": [
+      "/ov7YJc13Vx8Z56lg0sY7NBfQ5Ta.jpg",
+      "/kVp4PsyB8V839mGQjkn6kevBwKV.jpg",
+      "/g4lfrOGjNOUK9FWD4gUiRsGxjqX.jpg",
+      "/2btEltAIwqrbQ3p6WZJJZ37QqZQ.jpg",
+      "/6AWvWymMoSPcdsbQRwD8ZXc8eDm.jpg",
+      "/y3Szb7uoVhnHVhZOhIOdoqk4AnY.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 196285,
+        "posterPath": "/n8rforZjHAB9uxqbwy7g6EdertA.jpg",
+        "title": "Farming Life in Another World",
+        "type": "tv"
+      },
+      {
+        "id": 288589,
+        "posterPath": "/2ctXv1LyyVad5VLToS1t2ZqSCQa.jpg",
+        "title": "Easygoing Territory Defense by the Optimistic Lord",
+        "type": "tv"
+      },
+      {
+        "id": 286434,
+        "posterPath": "/6lYZ29Y4lBpod50gBz1OndQFqx0.jpg",
+        "title": "Uglymug, Epicfighter",
+        "type": "tv"
+      },
+      {
+        "id": 35753,
+        "posterPath": "/edpG7IAoHtEfQ2XMMjcpBarlOF4.jpg",
+        "title": "The Familiar of Zero",
+        "type": "tv"
+      },
+      {
+        "id": 43018,
+        "posterPath": "/6jN5iROb8bwm8RSjeKw4OXh93Xo.jpg",
+        "title": "Maison Ikkoku",
+        "type": "tv"
+      },
+      {
+        "id": 261301,
+        "posterPath": "/7yYvOotNSvM8Q9le7uDfzX2h9fb.jpg",
+        "title": "I'm a Noble on the Brink of Ruin, So I Might as Well Try Mastering Magic",
+        "type": "tv"
+      },
+      {
+        "id": 88806,
+        "posterPath": "/jTzpBCrmWfqOdF3XoanFfpwKYZU.jpg",
+        "title": "The Demon Girl Next Door",
+        "type": "tv"
+      },
+      {
+        "id": 295366,
+        "posterPath": "/lUIuuvxthqaK4euFHTNIsRmdf3s.jpg",
+        "title": "There Was a Cute Girl in the Hero's Party, So I Tried Confessing to Her",
+        "type": "tv"
+      },
+      {
+        "id": 73223,
+        "posterPath": "/uZUtoVChBGhNj9OfrM2LYpwBm8E.jpg",
+        "title": "Black Clover",
+        "type": "tv"
+      },
+      {
+        "id": 220779,
+        "posterPath": "/zkzYTYdhaNqRaGyKsBunt3y5vs0.jpg",
+        "title": "The Great Cleric",
+        "type": "tv"
+      },
+      {
+        "id": 260822,
+        "posterPath": "/24I5cZwkVGG04FWoDnqLGaHw9In.jpg",
+        "title": "From Bureaucrat to Villainess: Dad's Been Reincarnated!",
+        "type": "tv"
+      },
+      {
+        "id": 229443,
+        "posterPath": "/xAC9rRQRVcW9bpv6bYZA5d5To0Y.jpg",
+        "title": "Tis Time for \"Torture,\" Princess",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 2,
+    "writers": []
+  },
+  "fetchedAt": 1798745029865,
   "gapDays": null,
   "genres": [
     {
@@ -228,7 +384,14 @@
     }
   ],
   "id": 206630,
-  "keywords": [],
+  "keywords": [
+    "magic",
+    "slice of life",
+    "anime",
+    "isekai",
+    "based on light novel",
+    "salaryman"
+  ],
   "languages": [
     {
       "code": "ja",
@@ -236,24 +399,53 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-28",
-    "episodeNumber": 4,
-    "id": 7895625,
-    "name": "Angel and Boy",
-    "overview": "Sasaki attempts to learn more about the strange \"psychic power\" he's been subjected to a second time.",
+    "airDate": "2026-12-23",
+    "episodeNumber": 12,
+    "id": 7895635,
+    "name": "Sasaki and Peeps and the Neighbor",
+    "overview": "Peeps fights the kraken while Sasaki and his other friends attempt to survive the battle.",
     "seasonNumber": 2
   },
-  "nextEpisodeToAir": {
-    "airDate": "2026-11-04",
-    "episodeNumber": 5,
-    "id": 7895626,
-    "name": "Episode 5",
-    "overview": "",
-    "seasonNumber": 2
+  "nextEpisodeToAir": null,
+  "omdb": {
+    "actors": [
+      "Tomokazu Sugita",
+      "Aoi Yûki",
+      "Tyson Rinehart"
+    ],
+    "country": "Japan",
+    "fetchedAt": 1798745088480,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "imdbId": "tt27524116",
+    "imdbRating": 6.5,
+    "imdbVotes": 753,
+    "language": "Japanese, English",
+    "plot": "Sasaki, an office worker, buys a bird that can actually give him supernatural powers to cross between worlds. Although he wants to use that power to live in peace, there are various characters who may get in the way of his wishes.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDM4YzllMDEtOTAwZS00M2I0LTgyNzMtMTU5YjNjNWFkMjY0XkEyXkFqcGc@._V1_QL75_UY562_CR10,0,380,562_.jpg",
+    "rated": "TV-14",
+    "released": "05 Jan 2024",
+    "totalSeasons": "2",
+    "writers": [],
+    "year": "2024–"
   },
+  "omdbCheckedAt": 1798745088480,
   "originalTitle": "佐々木とピーちゃん",
   "overview": "Sasaki is a middle-aged office worker living in Japan. Feeling drained by the vapid corporate world, he heads to the pet shop in search of a new companion. There he finds an adorable bird named Peeps and takes him home. But Sasaki quickly learns that Peeps isn’t your average bird…he’s a powerful mage from another world! Together, they embark on a magical adventure filled with swords and sorcery.",
+  "popularity": 21.1115,
   "posterPath": "/kVp4PsyB8V839mGQjkn6kevBwKV.jpg",
+  "primaryTrailer": {
+    "key": "7gCKnadRxwk",
+    "language": "en",
+    "name": "Official Trailer [Subtitled]",
+    "official": true,
+    "publishedAt": "2023-12-21T18:00:03.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7,
   "regionGaps": {
     "AE": {
@@ -292,7 +484,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2024-01-05",
@@ -311,7 +503,7 @@
       "seasonNumber": 2
     }
   ],
-  "status": "Returning Series",
+  "status": "Ended",
   "tagline": "",
   "theatricalDate": null,
   "title": "Sasaki and Peeps",
@@ -320,12 +512,15 @@
   "videos": [
     {
       "key": "7gCKnadRxwk",
+      "language": "en",
       "name": "Official Trailer [Subtitled]",
       "official": true,
+      "publishedAt": "2023-12-21T18:00:03.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 41,
+  "voteCount": 47,
   "watchProviders": {
     "AE": {
       "ads": [],
@@ -333,12 +528,12 @@
       "flatrate": [
         {
           "id": 283,
-          "logoPath": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
+          "logoPath": "/9TI3yfZq3DrTtLFKD7nNULgOLCf.png",
           "name": "Crunchyroll"
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/206630/watch?locale=AE",
+      "link": "https://www.themoviedb.org/tv/206630-zuo-mu-topichiyan/watch?locale=AE",
       "rent": []
     },
     "GB": {
@@ -346,24 +541,24 @@
       "buy": [
         {
           "id": 2,
-          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logoPath": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "name": "Apple TV Store"
         }
       ],
       "flatrate": [
         {
           "id": 283,
-          "logoPath": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
+          "logoPath": "/9TI3yfZq3DrTtLFKD7nNULgOLCf.png",
           "name": "Crunchyroll"
         },
         {
           "id": 1968,
-          "logoPath": "/qHLLmKo7udRgiSnIASVTwP2IxfJ.png",
+          "logoPath": "/gvP8rDAjZuScR8KGlsSMgax3uFJ.png",
           "name": "Crunchyroll Amazon Channel"
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/206630/watch?locale=GB",
+      "link": "https://www.themoviedb.org/tv/206630-zuo-mu-topichiyan/watch?locale=GB",
       "rent": []
     },
     "US": {
@@ -371,29 +566,29 @@
       "buy": [
         {
           "id": 10,
-          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logoPath": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "name": "Amazon Video"
         },
         {
           "id": 2,
-          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logoPath": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "name": "Apple TV Store"
         }
       ],
       "flatrate": [
         {
           "id": 283,
-          "logoPath": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
+          "logoPath": "/9TI3yfZq3DrTtLFKD7nNULgOLCf.png",
           "name": "Crunchyroll"
         },
         {
           "id": 1968,
-          "logoPath": "/qHLLmKo7udRgiSnIASVTwP2IxfJ.png",
+          "logoPath": "/gvP8rDAjZuScR8KGlsSMgax3uFJ.png",
           "name": "Crunchyroll Amazon Channel"
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/206630/watch?locale=US",
+      "link": "https://www.themoviedb.org/tv/206630-zuo-mu-topichiyan/watch?locale=US",
       "rent": []
     }
   }

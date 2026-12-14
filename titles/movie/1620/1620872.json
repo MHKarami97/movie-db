@@ -88,7 +88,104 @@
   "externalIds": {
     "imdbId": "tt39307494"
   },
-  "fetchedAt": 1795894022649,
+  "extra": {
+    "backdrops": [
+      "/3zIUE7lffMbo8qnxYrwvQWlF83W.jpg",
+      "/e9JEGjKaXVJUL9M4hbGOW8fTCuG.jpg",
+      "/umW4mCFHoEMs9cibEOF9Y0IIFh.jpg",
+      "/zQKVM3OctBQTrM8rZD8IyiLRF5v.jpg",
+      "/qL6tVx2o2racGkkpa8hIVAbclTa.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Marco Santi"
+    ],
+    "networks": [],
+    "posters": [
+      "/5j02OAuJAoiW3GWNN19vJuEikeh.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1473635,
+        "posterPath": "/1o0FTRrtcPFboam4pZRbkwPnDTX.jpg",
+        "title": "Things We Don't Say",
+        "type": "movie"
+      },
+      {
+        "id": 49133,
+        "posterPath": "/nnLpA4mqb3gvhNJQZ00cOyBmeq3.jpg",
+        "title": "Lamerica",
+        "type": "movie"
+      },
+      {
+        "id": 418533,
+        "posterPath": "/4FuSQ9klymXIppnfNUTBg9rOEPf.jpg",
+        "title": "Three Christs",
+        "type": "movie"
+      },
+      {
+        "id": 24653,
+        "posterPath": "/2ubdrvMHcRTFzkUdmSIuvupLqRS.jpg",
+        "title": "The Consequences of Love",
+        "type": "movie"
+      },
+      {
+        "id": 413452,
+        "posterPath": "/7PcdXBLsTaZKSO2aUONgPlZVriK.jpg",
+        "title": "Cardboard Boxer",
+        "type": "movie"
+      },
+      {
+        "id": 64943,
+        "posterPath": "/oTvu16YmggQc3oWTg7g3lgIi4LO.jpg",
+        "title": "Giordano Bruno",
+        "type": "movie"
+      },
+      {
+        "id": 45799,
+        "posterPath": "/zHCK2Czp4kx8TSaU7Hyh2UYFUOc.jpg",
+        "title": "Everybody's Fine",
+        "type": "movie"
+      },
+      {
+        "id": 60732,
+        "posterPath": "/eCdfHMyFRc5uDG2cdIOlc5rBGUd.jpg",
+        "title": "The Mass Is Ended",
+        "type": "movie"
+      },
+      {
+        "id": 42169,
+        "posterPath": "/gHcB9EFbBQfaJNPbMjcsfmNuLMt.jpg",
+        "title": "Christ Stopped at Eboli",
+        "type": "movie"
+      },
+      {
+        "id": 1013869,
+        "posterPath": "/kdk0lLZdvtG3QbKYHp1chcIEGEV.jpg",
+        "title": "Finally Dawn",
+        "type": "movie"
+      },
+      {
+        "id": 77334,
+        "posterPath": "/9VQpe6Olw355r0PmxmgBBs5BFSk.jpg",
+        "title": "The Terrace",
+        "type": "movie"
+      },
+      {
+        "id": 35030,
+        "posterPath": "/vgqmNCe9PKibdGpdWuhA6Ozuso.jpg",
+        "title": "The Young One",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Marco Santi",
+      "Lorenzo Bagnatori",
+      "Eva de Prosperis"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -106,8 +203,9 @@
   ],
   "originalTitle": "Il grande Giaffa",
   "overview": "Giacomo Falta is a man ignored by everyone, unable to find his place in the world. When he meets the charismatic Giason the Great, the man who embodies everything he has always wanted to be, he makes a dangerous decision, convinced that putting on a different face is all he needs to do to finally be seen. Thus begins a long night, in which the boundary between identity and illusion grows increasingly blurred, to the point where Giacomo's very existence is put at risk.",
-  "popularity": 1.1728,
+  "popularity": 0.9224,
   "posterPath": "/gT0bV8V9Ta9XF0rvno70Dx6mowe.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -133,7 +231,7 @@
   },
   "releaseDates": {},
   "runtime": 100,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

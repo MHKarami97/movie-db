@@ -65,7 +65,104 @@
     "instagramId": "earthsongfilm",
     "wikidataId": "Q137686379"
   },
-  "fetchedAt": 1796891820258,
+  "extra": {
+    "backdrops": [
+      "/1ynlJ7OQZaQu0M71EnzBovG7Zlr.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Erol Mintaş"
+    ],
+    "networks": [],
+    "posters": [
+      "/3myLEPWtlNzBzB8bIZxf7DDdMdo.jpg",
+      "/oEXPw33o0jC6NuSefSCPibMCjhi.jpg",
+      "/39bNtaX65qB1QUhj2mhqZH9RF41.jpg",
+      "/rvNTegppwKdQKYXEEaTbVNelCD6.jpg",
+      "/xoPOpy5yppwG1jRMqP2hxBbxShC.jpg",
+      "/d3bxJDUTPHEoUcJtj3A3Au4sbRo.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 114172,
+        "posterPath": "/pie7NVsNdjZlDxLCcyjwFlM13Bl.jpg",
+        "title": "Naked Harbour",
+        "type": "movie"
+      },
+      {
+        "id": 547590,
+        "posterPath": "/6LSJL2KHUAxSjDTWA5V5Cr7sNNd.jpg",
+        "title": "El Chicano",
+        "type": "movie"
+      },
+      {
+        "id": 69557,
+        "posterPath": "/5llEDfwte6SnAd2grP065N95yeo.jpg",
+        "title": "The Pumpkin Eater",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 40856,
+        "posterPath": "/m3QI2URUbrFfoUnNnORyCpY4y0g.jpg",
+        "title": "That Evening Sun",
+        "type": "movie"
+      },
+      {
+        "id": 151138,
+        "posterPath": "/t3BdC8nEa8TlSg1EqXflhon1BHB.jpg",
+        "title": "The Visit",
+        "type": "movie"
+      },
+      {
+        "id": 1319951,
+        "posterPath": "/uSi5qNogYZDjvqOk4TeVeUghCWD.jpg",
+        "title": "40 Acres",
+        "type": "movie"
+      },
+      {
+        "id": 14882,
+        "posterPath": "/gHu64aEbNpkKM8Hh2NFDu45y3B6.jpg",
+        "title": "Hounddog",
+        "type": "movie"
+      },
+      {
+        "id": 41240,
+        "posterPath": "/jYFwFOkHwWxaStR21UIgdb96Gzh.jpg",
+        "title": "Bastard Out of Carolina",
+        "type": "movie"
+      },
+      {
+        "id": 545237,
+        "posterPath": "/mSTrRgXGzu2t1jVhTexIqwSHlk7.jpg",
+        "title": "The Nest",
+        "type": "movie"
+      },
+      {
+        "id": 520390,
+        "posterPath": "/9E9CB9YdhBl2q9tMqqXfKgf9hyP.jpg",
+        "title": "The Kindness of Strangers",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Erol Mintaş",
+      "Mikko Viljanen"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": null,
   "genres": [
     {
@@ -97,9 +194,29 @@
       "name": "Turkish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Dilan Gwyn",
+      "Feyyaz Duman",
+      "Ali Seçkiner Alici"
+    ],
+    "director": "Erol Mintas",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt29003193",
+    "plot": "Rojin, a Kurdish-Finnish woman in Helsinki, faces upheaval when her father unexpectedly visits, forcing her to confront her past. Her family life with husband Ferhat and adopted daughter Azad unravels, revealing a complicated hist...",
+    "writers": [
+      "Erol Mintas",
+      "Mikko Viljanen"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Strana axê",
   "overview": "Rojin, a Kurdish-Finnish woman in Helsinki, faces upheaval when her father unexpectedly visits, forcing her to confront her past. Her family life with husband Ferhat and adopted daughter Azad unravels, revealing a complicated history.",
-  "popularity": 1.3807,
+  "popularity": 0.8924,
   "posterPath": "/3myLEPWtlNzBzB8bIZxf7DDdMdo.jpg",
   "primaryTrailer": {
     "key": "35lPEGowSGs",
@@ -135,7 +252,7 @@
   },
   "releaseDates": {},
   "runtime": 118,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

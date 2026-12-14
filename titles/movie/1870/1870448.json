@@ -3,18 +3,146 @@
   "cast": [],
   "companies": [],
   "countries": [],
+  "crew": [
+    {
+      "id": 2090950,
+      "job": "Director",
+      "name": "Simon Larochelle",
+      "profilePath": null
+    },
+    {
+      "id": 2090950,
+      "job": "Writer",
+      "name": "Simon Larochelle",
+      "profilePath": null
+    },
+    {
+      "id": 2090950,
+      "job": "Producer",
+      "name": "Simon Larochelle",
+      "profilePath": null
+    },
+    {
+      "id": 3263872,
+      "job": "Editor",
+      "name": "Sophie Guérin​",
+      "profilePath": null
+    }
+  ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1796770576791,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Simon Larochelle"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 79628,
+        "posterPath": "/xTpacyxa9ly5UPfgogsmf83g2zt.jpg",
+        "title": "TT3D: Closer to the Edge",
+        "type": "movie"
+      },
+      {
+        "id": 49650,
+        "posterPath": "/3XXWWVKbePGBu6Q7e0ngve5cwBB.jpg",
+        "title": "Daguerréotypes",
+        "type": "movie"
+      },
+      {
+        "id": 1128720,
+        "posterPath": "/irDu0rnlzTpl8RkOEl7XG2B88tJ.jpg",
+        "title": "Unknown: Cave of Bones",
+        "type": "movie"
+      },
+      {
+        "id": 85834,
+        "posterPath": "/niilxJfs02VMQXosSAphcZgwJkx.jpg",
+        "title": "Méditerranée",
+        "type": "movie"
+      },
+      {
+        "id": 44379,
+        "posterPath": "/6IdCTKi4Eu7i897jpe59wIDGCri.jpg",
+        "title": "The Gleaners and I",
+        "type": "movie"
+      },
+      {
+        "id": 115189,
+        "posterPath": "/n1piaZaulT4iV1YUouCox1Syzck.jpg",
+        "title": "Louis Theroux: Twilight of the Porn Stars",
+        "type": "movie"
+      },
+      {
+        "id": 217316,
+        "posterPath": "/nIHvkb3M1B9TnaiaABsfTzmFMYP.jpg",
+        "title": "1",
+        "type": "movie"
+      },
+      {
+        "id": 253292,
+        "posterPath": "/5HlxDzy3LZ26r5as5pLX7jYVcyC.jpg",
+        "title": "Harmontown",
+        "type": "movie"
+      },
+      {
+        "id": 277677,
+        "posterPath": "/ffZpsbJGuRoMKBQ1ZZ14v06NK7Y.jpg",
+        "title": "Uncle Yanco",
+        "type": "movie"
+      },
+      {
+        "id": 1684240,
+        "posterPath": "/d0pODTh6FOwn87iOeXGb7nKOdNT.jpg",
+        "title": "Jamie Vardy",
+        "type": "movie"
+      },
+      {
+        "id": 359871,
+        "posterPath": "/mTAZFb79cum6bfU41C96DwMCp6Y.jpg",
+        "title": "My Scientology Movie",
+        "type": "movie"
+      },
+      {
+        "id": 877181,
+        "posterPath": "/jhgC70TurqELEc7vuepAjVpKakH.jpg",
+        "title": "Under the Helmet: The Legacy of Boba Fett",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Simon Larochelle"
+    ]
+  },
+  "fetchedAt": 1798222375662,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 99,
+      "name": "Documentary"
+    }
+  ],
   "id": 1870448,
-  "keywords": [],
-  "languages": [],
+  "keywords": [
+    "truck racing",
+    "québec",
+    "saint-joseph-de-beauce"
+  ],
+  "languages": [
+    {
+      "code": "fr",
+      "name": "French"
+    }
+  ],
   "originalTitle": "L'odeur du diesel",
-  "overview": "",
-  "popularity": 0.185,
-  "posterPath": null,
+  "overview": "The Saint-Joseph-de-Beauce Truck Pull and Acceleration Competition is one of the most spectacular showcases of modified vehicles in North America, beloved by diesel engine enthusiasts who gather in a carnival-like atmosphere. Beyond the races themselves, the event features concerts, truck parades, fireworks, and more. The grassy banks of the Chaudière River are transformed into a sprawling RV campground to host the massive crowd during the final weekend of summer vacation. For a few days, the entire village pulses to the roar of pistons.",
+  "popularity": 0.4978,
+  "posterPath": "/z4BL6Rx0YFu85uqgxoB5sUDxjih.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -40,11 +168,11 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
-  "status": "Released",
+  "schemaVersion": 5,
+  "status": "In Production",
   "tagline": "",
   "theatricalDate": null,
-  "title": "L'odeur du diesel",
+  "title": "The Smell of Diesel",
   "translations": {},
   "type": "movie",
   "videos": [],

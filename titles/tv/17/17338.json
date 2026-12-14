@@ -135,6 +135,14 @@
         "overview": "",
         "stillPath": null,
         "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-17",
+        "episodeNumber": 15,
+        "name": "Dreamcast x Zombie \"Zombie Revenge\" (#431)",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
       }
     ]
   },
@@ -142,7 +150,102 @@
     "imdbId": "tt0969664",
     "wikidataId": "Q5519770"
   },
-  "fetchedAt": 1796868487305,
+  "extra": {
+    "backdrops": [
+      "/mf5p5lN4ln8ny40Ot4aPoGdIO5z.jpg",
+      "/qs0qbyMeFTYjsVlcn3oyjNyciFx.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 438,
+    "homepage": "https://otn.fujitv.co.jp/gamecenter/",
+    "lastAirDate": "2026-10-22",
+    "networks": [
+      "Fuji TV"
+    ],
+    "posters": [
+      "/swVOngGTcgn8LiQL8I0vQpEZwWy.jpg",
+      "/zxmh0E0jDbCEBnc8G4sDKfE4BVV.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 9895,
+        "posterPath": "/abMymAYr5R1yVeNl9NZs3x27RoY.jpg",
+        "title": "Rowan & Martin's Laugh-In",
+        "type": "tv"
+      },
+      {
+        "id": 2299,
+        "posterPath": "/9I00u4M54u5tulUQT6qVFOZKMvt.jpg",
+        "title": "Nick Cannon Presents: Wild 'N Out",
+        "type": "tv"
+      },
+      {
+        "id": 3968,
+        "posterPath": "/nP698ZfQ9OqCXnxhEPapa8QOgdX.jpg",
+        "title": "NewsRadio",
+        "type": "tv"
+      },
+      {
+        "id": 64264,
+        "posterPath": "/7TMp3RMf9DCZaaR9XeAQ1N6tby4.jpg",
+        "title": "Game Shakers",
+        "type": "tv"
+      },
+      {
+        "id": 1795,
+        "posterPath": "/q8O8ElquAya9SugLNH6N5TWNE4h.jpg",
+        "title": "Jackass",
+        "type": "tv"
+      },
+      {
+        "id": 1849,
+        "posterPath": "/pXQIwDfMMDF6GVJdgLm68Exm5wo.jpg",
+        "title": "Benson",
+        "type": "tv"
+      },
+      {
+        "id": 634,
+        "posterPath": "/g2DGlUraEwKxrsKtbtCYqUSz7zy.jpg",
+        "title": "Who's the Boss?",
+        "type": "tv"
+      },
+      {
+        "id": 1915,
+        "posterPath": "/uAYwC1jnIgwjaIAhy4SE9nnRgwN.jpg",
+        "title": "The Larry Sanders Show",
+        "type": "tv"
+      },
+      {
+        "id": 1568,
+        "posterPath": "/trOymv1SiVmMeWlCmV0EiOC6E6v.jpg",
+        "title": "'Til Death",
+        "type": "tv"
+      },
+      {
+        "id": 42382,
+        "posterPath": "/XhBWi3V3Hi0Mwu3ctXVXQgv2OX.jpg",
+        "title": "Mr. D",
+        "type": "tv"
+      },
+      {
+        "id": 1825,
+        "posterPath": "/vlih2QuZmKgKyIrnobz0RJwLLnL.jpg",
+        "title": "Love, American Style",
+        "type": "tv"
+      },
+      {
+        "id": 10649,
+        "posterPath": "/emKpcFHWRosNoQQGyOU0lSn8yAM.jpg",
+        "title": "The Donna Reed Show",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 30,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -159,10 +262,10 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-12-03",
-    "episodeNumber": 14,
-    "id": 8214339,
-    "name": "Dragon's spirit! \"Dragon Spirit\" (#430)",
+    "airDate": "2026-12-17",
+    "episodeNumber": 15,
+    "id": 8254668,
+    "name": "Dreamcast x Zombie \"Zombie Revenge\" (#431)",
     "overview": "",
     "seasonNumber": 30
   },
@@ -188,8 +291,9 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "ゲームセンターCX",
   "overview": "Shinya Arino, a member of comedy duo Yoiko, plays Japan's most popular video games and records his progress as he works through a time limit, usually lasting up to one day. He is supported by his Assistant Directors and Staff, both via moral support and actual gameplay. He also gets the chance to interview game designers and to play arcade games occasionally.",
-  "popularity": 17.7408,
+  "popularity": 13.8837,
   "posterPath": "/swVOngGTcgn8LiQL8I0vQpEZwWy.jpg",
+  "primaryTrailer": null,
   "rating": 9,
   "regionGaps": {
     "AE": {
@@ -228,7 +332,7 @@
     }
   },
   "runtime": 60,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2004-05-30",
@@ -472,7 +576,7 @@
     },
     {
       "airDate": "2026-04-23",
-      "episodeCount": 14,
+      "episodeCount": 15,
       "name": "Season 30",
       "overview": "",
       "posterPath": null,

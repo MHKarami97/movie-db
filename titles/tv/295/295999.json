@@ -60,6 +60,12 @@
       "id": 1452028,
       "name": "Reina Ueda",
       "profilePath": "/2WV61uVU7y6XGYqNHLMpP0sApdu.jpg"
+    },
+    {
+      "character": "",
+      "id": 216330,
+      "name": "Takashi Matsuyama",
+      "profilePath": "/fBufEEFKgnEirPWJoGOpnJsZUjn.jpg"
     }
   ],
   "companies": [
@@ -98,6 +104,26 @@
     {
       "code": "JP",
       "name": "Japan"
+    }
+  ],
+  "crew": [
+    {
+      "id": 1960605,
+      "job": "Director of Photography",
+      "name": "Akane Fushihara",
+      "profilePath": null
+    },
+    {
+      "id": 2545768,
+      "job": "Editor",
+      "name": "Kazuhiro Nii",
+      "profilePath": null
+    },
+    {
+      "id": 2230172,
+      "job": "Original Music Composer",
+      "name": "Shu Kanematsu",
+      "profilePath": "/fExMeFOf5YDetu2Z2X9lP278VZK.jpg"
     }
   ],
   "digitalDate": "2026-04-04",
@@ -318,7 +344,104 @@
     "twitterId": "MAOanimation",
     "wikidataId": "Q135312743"
   },
-  "fetchedAt": 1794071861044,
+  "extra": {
+    "backdrops": [
+      "/c72O2edMsD5QrbEGijBURiZIxk8.jpg",
+      "/vpE7KWY92cPWwvXhTFSoYgtwnZC.jpg",
+      "/pzNwqXOu6mwFeIpSc9wNb8TxysC.jpg",
+      "/pk8QkwzyLrmtm7bx6rcKAIuCIlq.jpg",
+      "/igq8QvXY7yVNOCO1noAJPm7qQC9.jpg",
+      "/1SnatXvqlNvBpdMV6Khf3Grpjma.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 26,
+    "homepage": "https://www.anime-mao.com",
+    "lastAirDate": "2026-09-26",
+    "networks": [
+      "NHK G"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 62430,
+        "posterPath": "/p6F6pGoNNtIViDxHkU4wDeseiyJ.jpg",
+        "title": "The Heroic Legend of Arslan",
+        "type": "tv"
+      },
+      {
+        "id": 26318,
+        "posterPath": "/qoKUaJVQBYtEXYJebksIA8dwGdD.jpg",
+        "title": "Slayers",
+        "type": "tv"
+      },
+      {
+        "id": 73223,
+        "posterPath": "/uZUtoVChBGhNj9OfrM2LYpwBm8E.jpg",
+        "title": "Black Clover",
+        "type": "tv"
+      },
+      {
+        "id": 62913,
+        "posterPath": "/hVetO3otqpgDlSPtxITKGON5k85.jpg",
+        "title": "3x3 Eyes",
+        "type": "tv"
+      },
+      {
+        "id": 282662,
+        "posterPath": "/uQb3NkDWEXQ9m1w49PzEy04uFn1.jpg",
+        "title": "With You, Our Love Will Make It Through",
+        "type": "tv"
+      },
+      {
+        "id": 78462,
+        "posterPath": "/2tz6rfssj7rGmveOaPshPLd20VS.jpg",
+        "title": "Devils' Line",
+        "type": "tv"
+      },
+      {
+        "id": 42828,
+        "posterPath": "/5FIVOkcXrhyxMm6dMrioCMkQy7R.jpg",
+        "title": "Rozen Maiden",
+        "type": "tv"
+      },
+      {
+        "id": 62798,
+        "posterPath": "/ql9YpFD8J1zeWzLMHHjp4nKKD4n.jpg",
+        "title": "Blade",
+        "type": "tv"
+      },
+      {
+        "id": 209604,
+        "posterPath": "/ukaAsrpMczWl2AP7l27uYwdunvB.jpg",
+        "title": "Tearmoon Empire",
+        "type": "tv"
+      },
+      {
+        "id": 283891,
+        "posterPath": "/1rwm3nle6jWdJSQbe2TX7NxwHFY.jpg",
+        "title": "The Holy Grail of Eris",
+        "type": "tv"
+      },
+      {
+        "id": 35610,
+        "posterPath": "/rQHTNaynedeKurm0sNOsbAZg2oe.jpg",
+        "title": "InuYasha",
+        "type": "tv"
+      },
+      {
+        "id": 48623,
+        "posterPath": "/3GAmJkTKd3ekMvhQ8p8ap9Paltk.jpg",
+        "title": "Hakkenden: Eight Dogs of the East",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1798657038425,
   "gapDays": null,
   "genres": [
     {
@@ -339,7 +462,16 @@
     }
   ],
   "id": 295999,
-  "keywords": [],
+  "keywords": [
+    "katana",
+    "supernatural",
+    "based on manga",
+    "dark fantasy",
+    "shounen",
+    "anime",
+    "taisho period",
+    "onmyōji"
+  ],
   "languages": [
     {
       "code": "ja",
@@ -355,10 +487,41 @@
     "seasonNumber": 1
   },
   "nextEpisodeToAir": null,
+  "omdb": {
+    "actors": [
+      "Yûki Kaji",
+      "Natsumi Kawaida",
+      "Hiro Shimono"
+    ],
+    "country": "Japan",
+    "fetchedAt": 1798657093859,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Fantasy"
+    ],
+    "imdbId": "tt37577523",
+    "language": "Japanese",
+    "plot": "A schoolgirl with supernatural powers has a mysterious connection to Mao, an exorcist from the previous century.",
+    "totalSeasons": "1",
+    "writers": [],
+    "year": "2026–"
+  },
+  "omdbCheckedAt": 1798657093859,
   "originalTitle": "MAO",
   "overview": "Eight years ago, Nanoka Kiba was saved from the wreckage of a fatal accident at Gogyō Town Shopping Center. Drawn to the abandoned passage of storefronts on her walk home from school in present day, she becomes inexplicably transported to Japan's Taishō period where she meets the mysterious Mao, a fellow traveler whose arrival at a ghost-inhabited village is simultaneous with hers. Together, they investigate the bizarre events that begin to occur around them, and Nanoka soon pieces together her broken memories of the accident and how she and Mao may have something more sinister in common.",
+  "popularity": 13.8723,
   "posterPath": "/kdti4Dm7XPV0Os2Jjzd188AWTQ3.jpg",
-  "rating": 8.6,
+  "primaryTrailer": {
+    "key": "vd6uTLm4xqs",
+    "language": "en",
+    "name": "Official Anime Trailer | Mao | VIZ",
+    "official": true,
+    "publishedAt": "2026-04-24T00:30:47.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 8.4,
   "regionGaps": {
     "AE": {
       "digitalDate": "2026-04-04",
@@ -396,7 +559,7 @@
     }
   },
   "runtime": 25,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2026-04-04",
@@ -416,12 +579,15 @@
   "videos": [
     {
       "key": "vd6uTLm4xqs",
+      "language": "en",
       "name": "Official Anime Trailer | Mao | VIZ",
       "official": true,
+      "publishedAt": "2026-04-24T00:30:47.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 29,
+  "voteCount": 31,
   "watchProviders": {
     "US": {
       "ads": [],
@@ -429,7 +595,7 @@
       "flatrate": [
         {
           "id": 15,
-          "logoPath": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "logoPath": "/liS0wrb71JJQaA3aAx1CqdXl04v.png",
           "name": "Hulu"
         }
       ],

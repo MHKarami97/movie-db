@@ -36,9 +36,132 @@
       "name": "Austria"
     }
   ],
+  "crew": [
+    {
+      "id": 3082106,
+      "job": "Director",
+      "name": "Stephan Heiniger",
+      "profilePath": null
+    },
+    {
+      "id": 3082106,
+      "job": "Writer",
+      "name": "Stephan Heiniger",
+      "profilePath": null
+    },
+    {
+      "id": 1629123,
+      "job": "Director of Photography",
+      "name": "Luzius Wespe",
+      "profilePath": null
+    },
+    {
+      "id": 3082106,
+      "job": "Editor",
+      "name": "Stephan Heiniger",
+      "profilePath": null
+    }
+  ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/iFyvKOROW1MWOIGljZvPHgYKj7P.jpg",
+      "/snf4l73rfUWAQnPBxxA2IvPnWfr.jpg",
+      "/jAjQ9btLYkzKCeCzbUHOnxIUru0.jpg",
+      "/uNGfEkpSrsMgyG7rvWm6RPJ1YZB.jpg",
+      "/AkJkAK0q4qLmSO1rXO2fUVkucZz.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Stephan Heiniger"
+    ],
+    "homepage": "https://www.voltafilm.ch/de/film/santas-last-christmas",
+    "networks": [],
+    "posters": [
+      "/2EH4neafotCEZZKE1PLT6wnCqNw.jpg",
+      "/oqA2l1Ea2YpaIiu0sfcO8yj2fHy.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1515899,
+        "posterPath": "/zfFvltKHntGBupFuubx3r61v48e.jpg",
+        "title": "Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D)",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 20561,
+        "posterPath": "/1MR6M5bX9r9HNf5SCWP9MRrEm8P.jpg",
+        "title": "28 Up",
+        "type": "movie"
+      },
+      {
+        "id": 24128,
+        "posterPath": "/mRa1g477WrlltUzuxh6t27OXtdX.jpg",
+        "title": "Stop Making Sense",
+        "type": "movie"
+      },
+      {
+        "id": 21710,
+        "posterPath": "/26KoTqt7297hMcyU98hzlENhZJc.jpg",
+        "title": "Fuck",
+        "type": "movie"
+      },
+      {
+        "id": 508003,
+        "posterPath": "/bc5kAqhNfLitH7zMlLvLRbxV0xD.jpg",
+        "title": "McQueen",
+        "type": "movie"
+      },
+      {
+        "id": 1171861,
+        "posterPath": "/DJ9wKCKIprMA3krenGOhNFqofU.jpg",
+        "title": "The Last Repair Shop",
+        "type": "movie"
+      },
+      {
+        "id": 1015606,
+        "posterPath": "/vQGgvXjoMZf8x1m3BHsMxVXPyck.jpg",
+        "title": "Obi-Wan Kenobi: A Jedi's Return",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 1723460,
+        "posterPath": "/9CmyFXKqQRVbGGxyJE6kp7fhrHa.jpg",
+        "title": "A Toxic Love Story",
+        "type": "movie"
+      },
+      {
+        "id": 1610413,
+        "posterPath": "/iX3ccl1TUNZgu4cNUm1pRLcevww.jpg",
+        "title": "One Last Adventure: The Making of Stranger Things 5",
+        "type": "movie"
+      },
+      {
+        "id": 637963,
+        "posterPath": "/9EUMIXSzqui1ugY16Wb3gTeLyQF.jpg",
+        "title": "Never Surrender: A Galaxy Quest Documentary",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Stephan Heiniger"
+    ]
+  },
+  "fetchedAt": 1798222375662,
   "gapDays": null,
   "genres": [
     {
@@ -47,7 +170,12 @@
     }
   ],
   "id": 1769277,
-  "keywords": [],
+  "keywords": [
+    "baltimore, usa",
+    "hitchhiking",
+    "queer cinema",
+    "adventure"
+  ],
   "languages": [
     {
       "code": "en",
@@ -60,7 +188,7 @@
   ],
   "originalTitle": "Santa's Last Christmas",
   "overview": "Gay Nazis, FBI informants, mysterious aliens – and Santa in the middle. When filmmaker Stephan Heiniger befriends a mysterious, stranded hitchhiker posing as Santa Claus in Vienna, he is drawn into a web of outrageous stories. Wavering between skepticism and fascination, Stephan sets out to uncover the truth behind the myth—while celebrating Santa’s tall tales in a magical world made of cardboard. As he tries both to preserve and dismantle the facade, an unexpected encounter ultimately confronts him with his own story.",
-  "popularity": 0.2728,
+  "popularity": 0.3401,
   "posterPath": "/2EH4neafotCEZZKE1PLT6wnCqNw.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -88,7 +216,7 @@
   },
   "releaseDates": {},
   "runtime": 87,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "What's the myth you choose to live by?",
   "theatricalDate": null,

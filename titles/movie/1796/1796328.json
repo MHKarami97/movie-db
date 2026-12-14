@@ -51,14 +51,131 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
+    }
+  ],
+  "crew": [
+    {
+      "id": 1004902,
+      "job": "Director",
+      "name": "John Real",
+      "profilePath": null
+    },
+    {
+      "id": 1374565,
+      "job": "Writer",
+      "name": "Adriana Marzagalli",
+      "profilePath": null
+    },
+    {
+      "id": 1004902,
+      "job": "Writer",
+      "name": "John Real",
+      "profilePath": null
     }
   ],
   "digitalDate": "2026-10-30",
   "externalIds": {
     "imdbId": "tt39773403"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "John Real"
+    ],
+    "networks": [],
+    "posters": [
+      "/93IYPILeLLbrs3BIQqG4tNJoPgF.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1400837,
+        "posterPath": "/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg",
+        "title": "Other Mommy",
+        "type": "movie"
+      },
+      {
+        "id": 709631,
+        "posterPath": "/cGXFosYUHYjjdKrOmA0bbjvzhKz.jpg",
+        "title": "Cobweb",
+        "type": "movie"
+      },
+      {
+        "id": 814889,
+        "posterPath": "/3EpZ2ksjijmdr8BhISP03PYzNFW.jpg",
+        "title": "Never Let Go",
+        "type": "movie"
+      },
+      {
+        "id": 429742,
+        "posterPath": "/kZ1BbnMArbnSISel8dK9mpRwWIB.jpg",
+        "title": "Still/Born",
+        "type": "movie"
+      },
+      {
+        "id": 24740,
+        "posterPath": "/aUm4Jn9q55OhdHVzYWAUBXNY4G7.jpg",
+        "title": "The Entity",
+        "type": "movie"
+      },
+      {
+        "id": 10665,
+        "posterPath": "/gwsg4qFmLOvlhwXj4OZuxfFUdP0.jpg",
+        "title": "The Strangers",
+        "type": "movie"
+      },
+      {
+        "id": 1104771,
+        "posterPath": "/u1JUhyzjrQzsC3aewLRPjRsry1y.jpg",
+        "title": "My House",
+        "type": "movie"
+      },
+      {
+        "id": 82315,
+        "posterPath": "/5syhJI9wAWjES01c6Dr3tn81eQV.jpg",
+        "title": "Retribution",
+        "type": "movie"
+      },
+      {
+        "id": 476299,
+        "posterPath": "/ma9gY6OikBev8MsMaeA6h2EIdGo.jpg",
+        "title": "Ghostland",
+        "type": "movie"
+      },
+      {
+        "id": 715123,
+        "posterPath": "/bXLVZGgLgd7OwbfP6fC5GCfrxuD.jpg",
+        "title": "Books of Blood",
+        "type": "movie"
+      },
+      {
+        "id": 628866,
+        "posterPath": "/rK2gW2kOIC5hG3JjVB81vU9v8gC.jpg",
+        "title": "The Return",
+        "type": "movie"
+      },
+      {
+        "id": 785759,
+        "posterPath": "/a6JHz23BOfbzWxL5JsrBWQHqMuh.jpg",
+        "title": "Two Witches",
+        "type": "movie"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Sierbahnn",
+        "content": "This is poorly produced schlock. You can spend your time better than this. The acting is poor, the effects are bad, the story largely incoherent. It simply does not warrant its runtime.",
+        "url": "https://www.themoviedb.org/review/6ae85c77b4a2374c06b8751a"
+      }
+    ],
+    "writers": [
+      "Adriana Marzagalli",
+      "John Real"
+    ]
+  },
+  "fetchedAt": 1798494833501,
   "gapDays": null,
   "genres": [
     {
@@ -74,10 +191,45 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Angus Macfadyen",
+      "John Real",
+      "Nicolette McKeown"
+    ],
+    "country": "United States, Italy",
+    "director": "John Real",
+    "fetchedAt": 1798494851388,
+    "genres": [
+      "Horror"
+    ],
+    "imdbId": "tt39773403",
+    "language": "English",
+    "plot": "The Canvas follows Robert and his son Daniel in an isolated house, where a disturbing painting seems alive.As nightmares bleed into reality, a dark presence tied to the canvas awakens, turning trauma,fear,and memory into a living ...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzQ0MTI0MmEtZTVmOS00NzBmLTlkNjEtNWRmOGQzZjE2ZGVhXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "released": "30 Oct 2026",
+    "runtimeMinutes": 80,
+    "writers": [
+      "Adriana Marzagalli",
+      "John Real"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1798494851388,
   "originalTitle": "The Canvas",
   "overview": "In an isolated house, a father and his son discover a painting that seems disturbingly alive. When their darkest nightmares begin bleeding into reality, a sinister presence emerges from the canvas, feeding on buried trauma and forgotten memories.",
+  "popularity": 4.4322,
   "posterPath": "/93IYPILeLLbrs3BIQqG4tNJoPgF.jpg",
-  "rating": 0,
+  "primaryTrailer": {
+    "key": "NaXlGNNPmu0",
+    "language": "en",
+    "name": "OFFICIAL TRAILER | THE CANVAS",
+    "official": true,
+    "publishedAt": "2026-10-27T18:09:16.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 3.8,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -106,7 +258,7 @@
     }
   },
   "runtime": 80,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Some art never dies.",
   "theatricalDate": null,
@@ -116,23 +268,43 @@
   "videos": [
     {
       "key": "NaXlGNNPmu0",
+      "language": "en",
       "name": "OFFICIAL TRAILER | THE CANVAS",
       "official": true,
+      "publishedAt": "2026-10-27T18:09:16.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 0,
+  "voteCount": 5,
   "watchProviders": {
     "GB": {
       "ads": [],
-      "buy": [],
-      "flatrate": [],
+      "buy": [
+        {
+          "id": 10,
+          "logoPath": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+          "name": "Amazon Video"
+        }
+      ],
+      "flatrate": [
+        {
+          "id": 9,
+          "logoPath": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "id": 2100,
+          "logoPath": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
       "free": [],
       "link": "https://www.themoviedb.org/movie/1796328-the-canvas/watch?locale=GB",
       "rent": [
         {
           "id": 10,
-          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logoPath": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "name": "Amazon Video"
         }
       ]
@@ -142,22 +314,27 @@
       "buy": [
         {
           "id": 10,
-          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logoPath": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "name": "Amazon Video"
         },
         {
           "id": 2,
-          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logoPath": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "name": "Apple TV Store"
         },
         {
           "id": 3,
-          "logoPath": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logoPath": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "name": "Google Play Movies"
         },
         {
+          "id": 192,
+          "logoPath": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
+          "name": "YouTube"
+        },
+        {
           "id": 7,
-          "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logoPath": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "name": "Fandango At Home"
         }
       ],
@@ -167,28 +344,28 @@
       "rent": [
         {
           "id": 10,
-          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logoPath": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "name": "Amazon Video"
         },
         {
           "id": 2,
-          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logoPath": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "name": "Apple TV Store"
         },
         {
           "id": 3,
-          "logoPath": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logoPath": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "name": "Google Play Movies"
         },
         {
-          "id": 7,
-          "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
-          "name": "Fandango At Home"
+          "id": 192,
+          "logoPath": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
+          "name": "YouTube"
         },
         {
-          "id": 538,
-          "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-          "name": "Plex"
+          "id": 7,
+          "logoPath": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
+          "name": "Fandango At Home"
         }
       ]
     }

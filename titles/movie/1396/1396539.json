@@ -51,11 +51,124 @@
       "name": "Australia"
     }
   ],
+  "crew": [
+    {
+      "id": 1961820,
+      "job": "Director",
+      "name": "Steven J. Mihaljevich",
+      "profilePath": "/a0Ajcc1V7mUBnLXnEC1rUphkDlR.jpg"
+    },
+    {
+      "id": 1961820,
+      "job": "Editor",
+      "name": "Steven J. Mihaljevich",
+      "profilePath": "/a0Ajcc1V7mUBnLXnEC1rUphkDlR.jpg"
+    },
+    {
+      "id": 1961820,
+      "job": "Writer",
+      "name": "Steven J. Mihaljevich",
+      "profilePath": "/a0Ajcc1V7mUBnLXnEC1rUphkDlR.jpg"
+    }
+  ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt32907610"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/jeVXH3TU7uChnT3w04Aj2Igr4dd.jpg"
+    ],
+    "budget": 900000,
+    "creators": [],
+    "directors": [
+      "Steven J. Mihaljevich"
+    ],
+    "networks": [],
+    "posters": [
+      "/45iHldLtUZjVQhoY85vHJjnfBnW.jpg",
+      "/lyCeffGQO8L0XMlCYDismGk0kqA.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 225285,
+        "posterPath": "/uqQT68BJ2Skiuk5S2elmvAijmfJ.jpg",
+        "title": "Blackwood",
+        "type": "movie"
+      },
+      {
+        "id": 1142414,
+        "posterPath": "/46Um9OTHNA390mMxwpSSc2m35Zp.jpg",
+        "title": "Cheat",
+        "type": "movie"
+      },
+      {
+        "id": 1251717,
+        "posterPath": "/shKGDGrwqmc9x2aTJcQszoXinq0.jpg",
+        "title": "Vicious",
+        "type": "movie"
+      },
+      {
+        "id": 347548,
+        "posterPath": "/lz6G41YdOK1CO2qOkoBe6cudofb.jpg",
+        "title": "Containment",
+        "type": "movie"
+      },
+      {
+        "id": 1482547,
+        "posterPath": "/cO7J0XSVKPlAjUCMWC7DVBn1Py2.jpg",
+        "title": "Zip Wire",
+        "type": "movie"
+      },
+      {
+        "id": 1000173,
+        "posterPath": "/wpaos88xaADUCA0KavKW7PhJQ3R.jpg",
+        "title": "Nightman",
+        "type": "movie"
+      },
+      {
+        "id": 70199,
+        "posterPath": "/t98G6rq7UpGGiFdURecUDCiBqaT.jpg",
+        "title": "Dead of Winter",
+        "type": "movie"
+      },
+      {
+        "id": 14397,
+        "posterPath": "/mxs3ox33B3IWs6jMAS3EZ0TckXm.jpg",
+        "title": "Whisper",
+        "type": "movie"
+      },
+      {
+        "id": 763788,
+        "posterPath": "/8RqdjlPjyN59FnMkw5nnpaRXJde.jpg",
+        "title": "Dangerous",
+        "type": "movie"
+      },
+      {
+        "id": 522016,
+        "posterPath": "/xef9Ht77B2igqZv754HNdW8qZCk.jpg",
+        "title": "The 355",
+        "type": "movie"
+      },
+      {
+        "id": 979806,
+        "posterPath": "/3E3TAy3fSksFDJ4TS6maL9xNEgU.jpg",
+        "title": "Shades of Desire",
+        "type": "movie"
+      },
+      {
+        "id": 287084,
+        "posterPath": "/dHXH9Gzk14am6KFFG7B3W60P5R4.jpg",
+        "title": "The Town That Dreaded Sundown",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Steven J. Mihaljevich"
+    ]
+  },
+  "fetchedAt": 1798572650023,
   "gapDays": null,
   "genres": [
     {
@@ -77,8 +190,18 @@
   ],
   "originalTitle": "Shed",
   "overview": "Mia, a courageous 10 year old girl who is locked in a shed, must survive inconceivable odds whilst trying to discover what happened to her family.",
+  "popularity": 1.0446,
   "posterPath": "/45iHldLtUZjVQhoY85vHJjnfBnW.jpg",
-  "rating": 6.6,
+  "primaryTrailer": {
+    "key": "pF4G0SPlDH4",
+    "language": "en",
+    "name": "SHED MOVIE - New Australian survival thriller TEASER",
+    "official": false,
+    "publishedAt": "2024-12-23T02:00:33.000Z",
+    "size": 2160,
+    "type": "Trailer"
+  },
+  "rating": 0,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -107,7 +230,7 @@
     }
   },
   "runtime": 83,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -117,11 +240,14 @@
   "videos": [
     {
       "key": "pF4G0SPlDH4",
+      "language": "en",
       "name": "SHED MOVIE - New Australian survival thriller TEASER",
       "official": false,
+      "publishedAt": "2024-12-23T02:00:33.000Z",
+      "size": 2160,
       "type": "Trailer"
     }
   ],
-  "voteCount": 5,
+  "voteCount": 0,
   "watchProviders": {}
 }

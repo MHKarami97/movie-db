@@ -32,7 +32,92 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/3b1zoXm4IXjbssqU4iA4o7yPIAO.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1417677,
+        "posterPath": "/vBdVi94tI9AH3oNgNtVuHc6vYu7.jpg",
+        "title": "Bill Burr: Drop Dead Years",
+        "type": "movie"
+      },
+      {
+        "id": 74510,
+        "posterPath": "/jk7C5sIDHSGiJjBQz6bmPNP1WOF.jpg",
+        "title": "Kevin Hart: Laugh at My Pain",
+        "type": "movie"
+      },
+      {
+        "id": 1244705,
+        "posterPath": "/qiLCOoJoMrheVzbgrurjp57upf8.jpg",
+        "title": "Adam Sandler: Love You",
+        "type": "movie"
+      },
+      {
+        "id": 1262852,
+        "posterPath": "/5ntu2EZsk1HDaV7OjhZJT7OumSt.jpg",
+        "title": "Jimmy Carr: Natural Born Killer",
+        "type": "movie"
+      },
+      {
+        "id": 108930,
+        "posterPath": "/wY49QXYWm6tnVNPItjPxtQThAxv.jpg",
+        "title": "Jim Gaffigan: Beyond the Pale",
+        "type": "movie"
+      },
+      {
+        "id": 191489,
+        "posterPath": "/3bjakdfXXzQ1M82vpqyQXH85lz0.jpg",
+        "title": "Bill Burr: You People Are All The Same",
+        "type": "movie"
+      },
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 530584,
+        "posterPath": "/bKpgemSb72TJTqheccjyWvlTrCv.jpg",
+        "title": "Jim Gaffigan: Noble Ape",
+        "type": "movie"
+      },
+      {
+        "id": 459295,
+        "posterPath": "/bvTyPBdS4tiJ4Nv2zPnT9kAjSoD.jpg",
+        "title": "Sarah Silverman: A Speck of Dust",
+        "type": "movie"
+      },
+      {
+        "id": 101449,
+        "posterPath": "/weUy08h9xGNKutN608aqFWJDM9O.jpg",
+        "title": "Jim Gaffigan: Mr. Universe",
+        "type": "movie"
+      },
+      {
+        "id": 17159,
+        "posterPath": "/irVU3PHIdg36Rh8tSKnKCdmHLEO.jpg",
+        "title": "Eddie Murphy Raw",
+        "type": "movie"
+      },
+      {
+        "id": 185574,
+        "posterPath": "/4roFbQgNik1M8oTN7anqihfNF2i.jpg",
+        "title": "Louis C.K.: Oh My God",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -41,7 +126,11 @@
     }
   ],
   "id": 1702045,
-  "keywords": [],
+  "keywords": [
+    "one-man show",
+    "comedy",
+    "humor"
+  ],
   "languages": [
     {
       "code": "fr",
@@ -50,8 +139,9 @@
   ],
   "originalTitle": "Damien Gillard - Rude",
   "overview": "",
-  "popularity": 0.2339,
+  "popularity": 0.2531,
   "posterPath": "/jgmzqdpuGPavmU4fDJX4d5JQTei.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -77,7 +167,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,

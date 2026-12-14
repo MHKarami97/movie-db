@@ -409,7 +409,103 @@
     ]
   },
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/cEwNRLINZ3rTtf2qZBbq2EZaLgG.jpg",
+      "/da9AhU35YOZnRqO2dQNQyAje5u9.jpg",
+      "/iH6hFkbQhtx3UKTwyYC5Agm4xY5.jpg",
+      "/shaDHOYbd4X37iVnBOIikr3ELrI.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 655,
+    "lastAirDate": "2026-12-04",
+    "networks": [
+      "ONE 31",
+      "GMM 25"
+    ],
+    "posters": [
+      "/zPrnYxh7uaUdPQ3EGMxgcTrcG59.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1530,
+        "posterPath": "/2BGjuEKFtq43P3HeYSPWcX9E5et.jpg",
+        "title": "My Three Sons",
+        "type": "tv"
+      },
+      {
+        "id": 4366,
+        "posterPath": "/kqSyefnBcymXCfQ51Kukd4xq4w8.jpg",
+        "title": "The Electric Company",
+        "type": "tv"
+      },
+      {
+        "id": 130372,
+        "posterPath": "/qS9NwCJDPnHWtJbgiFmpc8T90tP.jpg",
+        "title": "Doogie Kamealoha, M.D.",
+        "type": "tv"
+      },
+      {
+        "id": 917,
+        "posterPath": "/dZX5pGw0BZ9woVQqtmC6DlaP5e5.jpg",
+        "title": "Kate & Allie",
+        "type": "tv"
+      },
+      {
+        "id": 121509,
+        "posterPath": "/bgtpwAsKNfqJmgp3zBxuSHMBAaW.jpg",
+        "title": "The Upshaws",
+        "type": "tv"
+      },
+      {
+        "id": 2674,
+        "posterPath": "/bXY78bQsKCIiD17Sr6yO4wLIXqS.jpg",
+        "title": "Neighbours",
+        "type": "tv"
+      },
+      {
+        "id": 76818,
+        "posterPath": "/kr2VHCPjn4JHE5GDfdvep5iQzLF.jpg",
+        "title": "Chicken Girls",
+        "type": "tv"
+      },
+      {
+        "id": 95004,
+        "posterPath": "/l0u0L1ekz6VVBvbZDWM1XizNEes.jpg",
+        "title": "Tyler Perry's The Oval",
+        "type": "tv"
+      },
+      {
+        "id": 124010,
+        "posterPath": "/8psLGtFzTMYCXxUNMpMOCB6doPn.jpg",
+        "title": "How I Met Your Father",
+        "type": "tv"
+      },
+      {
+        "id": 275139,
+        "posterPath": "/iCyQc8cSSHkxUHbkvzbC77owALt.jpg",
+        "title": "Phony",
+        "type": "tv"
+      },
+      {
+        "id": 5133,
+        "posterPath": "/1Tl9FH0gFmaFDyW4J3eAowMwt8O.jpg",
+        "title": "Leave It to Beaver",
+        "type": "tv"
+      },
+      {
+        "id": 10860,
+        "posterPath": "/2392PwVEfsMOMgYD5q0KaRWbjhP.jpg",
+        "title": "Road to Avonlea",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 18,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -426,7 +522,18 @@
     }
   ],
   "id": 62245,
-  "keywords": [],
+  "keywords": [
+    "love triangle",
+    "friendship",
+    "thai",
+    "university",
+    "family conflict",
+    "family disapproval",
+    "lakorn",
+    "gay theme",
+    "jealous lover",
+    "slap and kiss"
+  ],
   "languages": [
     {
       "code": "th",
@@ -434,25 +541,19 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-30",
-    "episodeNumber": 45,
-    "id": 7996233,
-    "name": "Episode 45",
+    "airDate": "2026-12-04",
+    "episodeNumber": 50,
+    "id": 8001075,
+    "name": "Episode 50",
     "overview": "",
     "seasonNumber": 18
   },
-  "nextEpisodeToAir": {
-    "airDate": "2026-11-06",
-    "episodeNumber": 46,
-    "id": 8001069,
-    "name": "Episode 46",
-    "overview": "",
-    "seasonNumber": 18
-  },
+  "nextEpisodeToAir": null,
   "originalTitle": "Club Friday",
   "overview": "Based on a Thai radio show that gives love advice to callers, this series dramatizes stories of infidelity, love triangles, sexual identity and more.",
-  "popularity": 70.5754,
+  "popularity": 23.3661,
   "posterPath": "/zPrnYxh7uaUdPQ3EGMxgcTrcG59.jpg",
+  "primaryTrailer": null,
   "rating": 2.8,
   "regionGaps": {
     "AE": {
@@ -491,7 +592,7 @@
     }
   },
   "runtime": 50,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2012-10-06",

@@ -33,9 +33,17 @@
       {
         "airDate": "2026-05-24",
         "episodeNumber": 1,
-        "name": "Zac Oyama",
+        "name": "Featuring Zac Oyama",
         "overview": "Lou Wilson welcomes Zac Oyama for a live evening of surreal wish fulfilment, improv, music and audience interaction at Dynasty Typewriter in Los Angeles.",
-        "stillPath": null,
+        "stillPath": "/uFY8GNE4SLAE3zayfBgIW5UlRZl.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-06-21",
+        "episodeNumber": 2,
+        "name": "Featuring Ally Beardsley",
+        "overview": "Lou Wilson is here to make your wishes come true. And especially Ally’s wishes. This show is part reality show, part surreal magical experience, and all Lou Wilson’s classic style of ambitious, hilarious, delight. We’re putting some real effort into bringing joy to our friends—and you! So get your wishes ready and get ready for a night of improv, music, and whatever it is that Ally Beardsley wants most in the world.",
+        "stillPath": "/juvkyeKbaYfTUjEQrBLJB6ZVpEy.jpg",
         "voteAverage": 0
       }
     ],
@@ -45,7 +53,7 @@
         "episodeNumber": 1,
         "name": "Featuring Demi Adejuyigbe",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/rjoM8FobbteBrigFH374oR8epic.jpg",
         "voteAverage": 0
       },
       {
@@ -93,9 +101,106 @@
   "externalIds": {
     "imdbId": "tt47656926"
   },
-  "fetchedAt": 1795322180088,
+  "extra": {
+    "backdrops": [
+      "/mzNJRgOxfsTK0COwFscP1pPCVWp.jpg"
+    ],
+    "creators": [
+      "Lou Wilson"
+    ],
+    "directors": [],
+    "episodesCount": 8,
+    "lastAirDate": "2026-06-21",
+    "networks": [],
+    "posters": [
+      "/iPZxD1w4F03ggFM6qg5UIFyQYBf.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 2299,
+        "posterPath": "/9I00u4M54u5tulUQT6qVFOZKMvt.jpg",
+        "title": "Nick Cannon Presents: Wild 'N Out",
+        "type": "tv"
+      },
+      {
+        "id": 1915,
+        "posterPath": "/uAYwC1jnIgwjaIAhy4SE9nnRgwN.jpg",
+        "title": "The Larry Sanders Show",
+        "type": "tv"
+      },
+      {
+        "id": 9895,
+        "posterPath": "/abMymAYr5R1yVeNl9NZs3x27RoY.jpg",
+        "title": "Rowan & Martin's Laugh-In",
+        "type": "tv"
+      },
+      {
+        "id": 3814,
+        "posterPath": "/x0yb77hjP0W5bRPJFL0FNMsd5uK.jpg",
+        "title": "All That",
+        "type": "tv"
+      },
+      {
+        "id": 43082,
+        "posterPath": "/24csSdkE6gbYBCK6ngknvsJ1Zdj.jpg",
+        "title": "Key & Peele",
+        "type": "tv"
+      },
+      {
+        "id": 2548,
+        "posterPath": null,
+        "title": "Second City Television",
+        "type": "tv"
+      },
+      {
+        "id": 812,
+        "posterPath": "/oixTcPTjuI4lM11Mkok1KcWNZFp.jpg",
+        "title": "Harry Hill's TV Burp",
+        "type": "tv"
+      },
+      {
+        "id": 4415,
+        "posterPath": "/u5BZEJ9X6L24a1MUAun1SdkOFTn.jpg",
+        "title": "In Living Color",
+        "type": "tv"
+      },
+      {
+        "id": 33922,
+        "posterPath": "/pfaxCP6YqlFHCL3QytnTanwRTL5.jpg",
+        "title": "Portlandia",
+        "type": "tv"
+      },
+      {
+        "id": 1825,
+        "posterPath": "/vlih2QuZmKgKyIrnobz0RJwLLnL.jpg",
+        "title": "Love, American Style",
+        "type": "tv"
+      },
+      {
+        "id": 713,
+        "posterPath": "/aHpTmNU2wLHokoVpzcnh2VQBJOI.jpg",
+        "title": "Chappelle's Show",
+        "type": "tv"
+      },
+      {
+        "id": 1551,
+        "posterPath": "/2dNiB88EBv64V9rcicXwNGQosJW.jpg",
+        "title": "The Kids in the Hall",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 2,
+    "writers": []
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comedy"
+    }
+  ],
   "id": 335905,
   "keywords": [],
   "languages": [],
@@ -115,10 +220,31 @@
     "overview": "",
     "seasonNumber": 2
   },
+  "omdb": {
+    "actors": [
+      "Zac Oyama",
+      "Lou Wilson",
+      "Devin Field"
+    ],
+    "country": "United States",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt47656926",
+    "language": "English",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjk4MmQyZDYtNDBhMy00ODNkLTliY2MtNDk4OWU3NTNlMjU2XkEyXkFqcGc@._V1_QL75_UX280_CR0,0,280,280_.jpg",
+    "released": "23 May 2026",
+    "runtimeMinutes": 158,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Which Wish? With Lou Wilson",
   "overview": "Lou Wilson hosts a live comedy series where a special guest’s wishes fuel surreal challenges, improv, music and audience-driven spectacle.",
-  "popularity": 1.4345,
+  "popularity": 1.6615,
   "posterPath": "/iPZxD1w4F03ggFM6qg5UIFyQYBf.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -157,7 +283,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2026-05-24",

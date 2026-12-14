@@ -38,7 +38,103 @@
     "instagramId": "ameno_etranger",
     "twitterId": "ameno_etranger"
   },
-  "fetchedAt": 1796205503106,
+  "extra": {
+    "backdrops": [
+      "/3uSMNdECELsdfzpB6J569qufCcI.jpg",
+      "/q5HxrHd2WLe3xehGyk6pUhjqIUc.jpg",
+      "/5Fd90bOlhYBGuTmMc9yd68Bcn0l.jpg",
+      "/5GnSNdS6IxBomh2DAf7uo6nvORW.jpg",
+      "/zo9P1t34TkGgjPZGhIzVFj9yX3V.jpg",
+      "/zh0VJJhItKuRhjkeExR2t6K6P5p.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Hideo Jojo"
+    ],
+    "homepage": "http://nakachikapictures.com/ame-no-etranger",
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 121791,
+        "posterPath": "/gNJzPOnQ2RBr51PdULm89b4BlLx.jpg",
+        "title": "The Attack",
+        "type": "movie"
+      },
+      {
+        "id": 552532,
+        "posterPath": "/j732HPX0HSPcYvKURAIIS5Ppvk1.jpg",
+        "title": "Charm City Kings",
+        "type": "movie"
+      },
+      {
+        "id": 545237,
+        "posterPath": "/mSTrRgXGzu2t1jVhTexIqwSHlk7.jpg",
+        "title": "The Nest",
+        "type": "movie"
+      },
+      {
+        "id": 14882,
+        "posterPath": "/gHu64aEbNpkKM8Hh2NFDu45y3B6.jpg",
+        "title": "Hounddog",
+        "type": "movie"
+      },
+      {
+        "id": 70846,
+        "posterPath": "/t5TMd9ldthwyMAd6HDcrJcZIIDx.jpg",
+        "title": "Love & Pop",
+        "type": "movie"
+      },
+      {
+        "id": 41714,
+        "posterPath": "/cyPJuYz3c8kL7FcjfJDoB2o5yVt.jpg",
+        "title": "The Beautiful Country",
+        "type": "movie"
+      },
+      {
+        "id": 41240,
+        "posterPath": "/jYFwFOkHwWxaStR21UIgdb96Gzh.jpg",
+        "title": "Bastard Out of Carolina",
+        "type": "movie"
+      },
+      {
+        "id": 283698,
+        "posterPath": "/pSLlzA8bJWaLjrm7F7IAhJiHNVi.jpg",
+        "title": "Hungry Hearts",
+        "type": "movie"
+      },
+      {
+        "id": 32075,
+        "posterPath": "/6Wx9oZ7WUoootNLv70EDq6nyDqW.jpg",
+        "title": "A Dry White Season",
+        "type": "movie"
+      },
+      {
+        "id": 20506,
+        "posterPath": "/3TEzcwdF3DPeO8uSPmCfBBUhgNp.jpg",
+        "title": "The Eel",
+        "type": "movie"
+      },
+      {
+        "id": 35030,
+        "posterPath": "/vgqmNCe9PKibdGpdWuhA6Ozuso.jpg",
+        "title": "The Young One",
+        "type": "movie"
+      },
+      {
+        "id": 15568,
+        "posterPath": "/gPmRGO7iwVRWNd0n5ePWLfSHeuH.jpg",
+        "title": "Gracie",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Takashi Ishii",
+      "Hideo Jojo"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -56,8 +152,17 @@
   ],
   "originalTitle": "雨のエトランゼ",
   "overview": "On a rain-soaked night, a mysterious woman calling herself Nami Tsuchiya enters the lives of Muraki, an editor at a subculture magazine, and Kawashima, a freelance photographer. Both men are drawn to her, though in very different ways, and Nami’s presence unsettles their worlds. As old wounds and unspoken desires surface, the three become entangled in a volatile story of longing, obsession, and sorrow.",
-  "popularity": 1.1152,
+  "popularity": 1.0353,
   "posterPath": "/o9cQku52I1gC3cA81qlAba1b67k.jpg",
+  "primaryTrailer": {
+    "key": "8vyqq_lv_ss",
+    "language": "en",
+    "name": "映画『雨のエトランゼ』12/4全国公開｜城定秀夫×石井隆｜井筒しま×東出昌大×毎熊克哉",
+    "official": false,
+    "publishedAt": "2026-07-29",
+    "size": 1080,
+    "type": "Teaser"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -83,7 +188,7 @@
   },
   "releaseDates": {},
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -93,8 +198,11 @@
   "videos": [
     {
       "key": "8vyqq_lv_ss",
+      "language": "en",
       "name": "映画『雨のエトランゼ』12/4全国公開｜城定秀夫×石井隆｜井筒しま×東出昌大×毎熊克哉",
       "official": false,
+      "publishedAt": "2026-07-29",
+      "size": 1080,
       "type": "Teaser"
     }
   ],

@@ -163,7 +163,97 @@
     "imdbId": "tt43714022",
     "instagramId": "thechildishdoctor"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [
+      "Cooper Berryman"
+    ],
+    "directors": [],
+    "episodesCount": 17,
+    "lastAirDate": "2026-08-15",
+    "networks": [],
+    "posters": [
+      "/e8tc5AMG8xvmhoDMesL0Fx6t0sG.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 5656,
+        "posterPath": "/fFgcmn91k9zrlHm9WmQ1lCDD9Hs.jpg",
+        "title": "The Ray Bradbury Theater",
+        "type": "tv"
+      },
+      {
+        "id": 106159,
+        "posterPath": "/cILrZGHgsIEpZ6VKEB3VwC2CadB.jpg",
+        "title": "Debris",
+        "type": "tv"
+      },
+      {
+        "id": 239770,
+        "posterPath": "/2JP6NSmBwxg75uTcIHiv5R8PpPi.jpg",
+        "title": "Doctor Who",
+        "type": "tv"
+      },
+      {
+        "id": 9922,
+        "posterPath": "/x50gAb47tkzWtaWQnk7zMPlyjAn.jpg",
+        "title": "Psi Factor: Chronicles of the Paranormal",
+        "type": "tv"
+      },
+      {
+        "id": 3345,
+        "posterPath": "/ljbqDwgOoqYvQ6WRnuLr8QleEkH.jpg",
+        "title": "Land of the Giants",
+        "type": "tv"
+      },
+      {
+        "id": 57243,
+        "posterPath": "/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg",
+        "title": "Doctor Who",
+        "type": "tv"
+      },
+      {
+        "id": 501,
+        "posterPath": "/27jl4H9PauenZlmVBbOO1pr1lGf.jpg",
+        "title": "Battlestar Galactica",
+        "type": "tv"
+      },
+      {
+        "id": 121,
+        "posterPath": "/xinqAmYrZ1TEwowcQhgTkZVtVE0.jpg",
+        "title": "Doctor Who",
+        "type": "tv"
+      },
+      {
+        "id": 103,
+        "posterPath": "/6E3Ncd9iLWqi8m1GcdkU5bSwOnS.jpg",
+        "title": "The Time Tunnel",
+        "type": "tv"
+      },
+      {
+        "id": 43097,
+        "posterPath": "/1OGQisCT1T5ChkzZVdFqhX4O1G.jpg",
+        "title": "Saving Hope",
+        "type": "tv"
+      },
+      {
+        "id": 2275,
+        "posterPath": "/3V3XrXk1DSp1z0qsGOZRI1K2acd.jpg",
+        "title": "The Bionic Woman",
+        "type": "tv"
+      },
+      {
+        "id": 4562,
+        "posterPath": "/yhnSqxQc8QaeBC2ZuWqZDtECtHv.jpg",
+        "title": "Seven Days",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 2,
+    "writers": []
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [
     {
@@ -194,10 +284,27 @@
     "overview": "6 Years after the Loss of his Friend, Orion, The Doctor goes back in time to watch over the Execution of his Greatest Enemy, in an Attempt to Change the Future",
     "seasonNumber": 1
   },
+  "omdb": {
+    "actors": [],
+    "country": "United Kingdom",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Sci-Fi"
+    ],
+    "imdbId": "tt43714022",
+    "language": "English",
+    "plot": "The Doctor Travels in Time, Meeting New Friends and Old Foes",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMWFjMGZmZWQtNDkyNy00YWY2LWFhNzUtNWM5YWJlZjIzMzk4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,380_.jpg",
+    "released": "14 Jan 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Doctor Who: The Childish Doctor",
   "overview": "The Doctor Travels in Time, Meeting New Friends and Old Foes",
-  "popularity": 1.699,
+  "popularity": 0.7504,
   "posterPath": "/e8tc5AMG8xvmhoDMesL0Fx6t0sG.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -236,7 +343,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2025-04-30",

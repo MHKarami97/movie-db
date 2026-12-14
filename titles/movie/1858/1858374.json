@@ -6,16 +6,6 @@
       "id": 176162,
       "logoPath": "/6p5mbxa1dzikbnVlLc11uroG9GU.png",
       "name": "ABC"
-    },
-    {
-      "id": 322123,
-      "logoPath": null,
-      "name": "hulu"
-    },
-    {
-      "id": 322033,
-      "logoPath": null,
-      "name": "Disney+"
     }
   ],
   "countries": [],
@@ -23,7 +13,94 @@
   "externalIds": {
     "imdbId": "tt50760721"
   },
-  "fetchedAt": 1796449134621,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Alan Carter"
+    ],
+    "networks": [],
+    "posters": [
+      "/u4p0SK8QJcwt78bXVjKqcHjapvK.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1425122,
+        "posterPath": "/kGLgaDrYWmTAdRFzGP5pBquRnhO.jpg",
+        "title": "A Very Jonas Christmas Movie",
+        "type": "movie"
+      },
+      {
+        "id": 606117,
+        "posterPath": "/gDGRzIe8WFdxY5EcjGOSusPVkNR.jpg",
+        "title": "A Cinderella Story: Christmas Wish",
+        "type": "movie"
+      },
+      {
+        "id": 158675,
+        "posterPath": "/2Wc9zeRzkywSdRB1thtkVZGzGNn.jpg",
+        "title": "Les Misérables: 25th Anniversary in Concert",
+        "type": "movie"
+      },
+      {
+        "id": 568332,
+        "posterPath": "/niMx0WNoKd55HxohjVnYAL7ySfw.jpg",
+        "title": "Taylor Swift: Reputation Stadium Tour",
+        "type": "movie"
+      },
+      {
+        "id": 25979,
+        "posterPath": "/emoibbenilnCSdrEU0GCCuRVZGn.jpg",
+        "title": "Bee Gees: One Night Only",
+        "type": "movie"
+      },
+      {
+        "id": 20425,
+        "posterPath": "/q1W2wPvQswVhlxDovywkesRq3kV.jpg",
+        "title": "Red Hot Chili Peppers: Live at Slane Castle",
+        "type": "movie"
+      },
+      {
+        "id": 1693346,
+        "posterPath": "/5qJgfeZRcz6EOi6zUb9tpSlmDni.jpg",
+        "title": "Apple Music Live: Lady Gaga MAYHEM Requiem",
+        "type": "movie"
+      },
+      {
+        "id": 482981,
+        "posterPath": "/79THplH9WM7y3gRPYM4dcC0IRPw.jpg",
+        "title": "Wild Rose",
+        "type": "movie"
+      },
+      {
+        "id": 1041513,
+        "posterPath": "/sa3Ku5yNVjp8NloWxJoI9dQjvOi.jpg",
+        "title": "Encanto at the Hollywood Bowl",
+        "type": "movie"
+      },
+      {
+        "id": 45865,
+        "posterPath": "/dwFypaBerRmRV8plaZ7AU1JqROg.jpg",
+        "title": "Michael Jackson Video Greatest Hits: HIStory",
+        "type": "movie"
+      },
+      {
+        "id": 747349,
+        "posterPath": "/2fmnCR1UpojTl5FRBu7OzZTibA4.jpg",
+        "title": "Dolly Parton's Christmas on the Square",
+        "type": "movie"
+      },
+      {
+        "id": 15697,
+        "posterPath": "/iSlddodPAnPuRPr7Cc8AYvaNHSR.jpg",
+        "title": "Jailhouse Rock",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [
     {
@@ -36,9 +113,10 @@
   "languages": [],
   "originalTitle": "CMA Country Christmas",
   "overview": "Legendary acts and country music stars perform Christmas classics and festive collaborations.",
-  "popularity": 0.7652,
+  "popularity": 1.0736,
   "posterPath": "/u4p0SK8QJcwt78bXVjKqcHjapvK.jpg",
-  "rating": 0,
+  "primaryTrailer": null,
+  "rating": 7,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -63,11 +141,12 @@
   },
   "releaseDates": {
     "US": {
-      "theatrical": "2026-12-01"
+      "theatrical": "2026-12-01",
+      "tv": "2026-12-01"
     }
   },
   "runtime": 43,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-12-01",
@@ -75,6 +154,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 0,
+  "voteCount": 1,
   "watchProviders": {}
 }

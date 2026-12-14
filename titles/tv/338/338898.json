@@ -47,7 +47,7 @@
       "character": "",
       "id": 3988874,
       "name": "Saif Habib",
-      "profilePath": null
+      "profilePath": "/juEkoxcEicXq6LDkFhaKyltbE2K.jpg"
     },
     {
       "character": "",
@@ -60,6 +60,36 @@
       "id": 5033345,
       "name": "Mustaf Al Tawel",
       "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 3474843,
+      "name": "Mustafa dakhil",
+      "profilePath": "/6TlGEewxH4mRdqnAMidiOfQgArV.jpg"
+    },
+    {
+      "character": "",
+      "id": 3501750,
+      "name": "Ahmed Al Khafagi",
+      "profilePath": "/o3m9TUmqP4BEsrMJKKW15jGslc4.jpg"
+    },
+    {
+      "character": "",
+      "id": 3977919,
+      "name": "Hussein Ajaj",
+      "profilePath": "/oi3g3RsAZgHQ1NzwzyV3tHtnEo2.jpg"
+    },
+    {
+      "character": "",
+      "id": 6728370,
+      "name": "Zahraa Al Zubaidi",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6766611,
+      "name": "Adam Ahmed",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -69,7 +99,26 @@
       "name": "AWS Studios"
     }
   ],
-  "countries": [],
+  "countries": [
+    {
+      "code": "IQ",
+      "name": "Iraq"
+    }
+  ],
+  "crew": [
+    {
+      "id": 3528271,
+      "job": "Director",
+      "name": "Eyad Nahas",
+      "profilePath": "/a0G12iLPslQuJZG1bvmKGS7NIXb.jpg"
+    },
+    {
+      "id": 3528271,
+      "job": "Creator",
+      "name": "Eyad Nahas",
+      "profilePath": "/a0G12iLPslQuJZG1bvmKGS7NIXb.jpg"
+    }
+  ],
   "digitalDate": "2027-02-08",
   "episodes": {
     "1": [
@@ -84,7 +133,102 @@
     ]
   },
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [
+      "Eyad Nahas"
+    ],
+    "directors": [
+      "Eyad Nahas"
+    ],
+    "episodesCount": 1,
+    "networks": [
+      "MBC Shahid",
+      "MBC IRAQ"
+    ],
+    "posters": [
+      "/jK2ZVaR92p659kku0aevkrwFEHZ.jpg",
+      "/uuKbk40v8QHIR5yKsSdahiynP2l.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 224882,
+        "posterPath": "/qhnkrV58m9lLUL0BWX4MtKRqpKH.jpg",
+        "title": "The Assassins",
+        "type": "tv"
+      },
+      {
+        "id": 80335,
+        "posterPath": "/6GTzd7ZeivgBOrIn45720nsq0TU.jpg",
+        "title": "Homecoming",
+        "type": "tv"
+      },
+      {
+        "id": 21762,
+        "posterPath": "/9KjKLJrrUI1sU9bNsQaQ5H8kTyY.jpg",
+        "title": "Parenthood",
+        "type": "tv"
+      },
+      {
+        "id": 68780,
+        "posterPath": "/poQgqeiKzA50etdQoJxELMA6M4s.jpg",
+        "title": "Star",
+        "type": "tv"
+      },
+      {
+        "id": 90399,
+        "posterPath": "/yZR31jvMgGwG4i0Z6Jee2iRUHyI.jpg",
+        "title": "Ambitions",
+        "type": "tv"
+      },
+      {
+        "id": 3828,
+        "posterPath": "/elvCmYxmwVzv2va3rLKponOJOfm.jpg",
+        "title": "Hill Street Blues",
+        "type": "tv"
+      },
+      {
+        "id": 75379,
+        "posterPath": "/kl0TlLAvR6U23KQsFbW14iFkwOe.jpg",
+        "title": "Step Up",
+        "type": "tv"
+      },
+      {
+        "id": 94245,
+        "posterPath": "/nASkt8izgpR4toMYgiAnxfjWcE2.jpg",
+        "title": "Swagger",
+        "type": "tv"
+      },
+      {
+        "id": 5325,
+        "posterPath": "/vycEpFfopE9M6AjCEubMOnrYSKm.jpg",
+        "title": "Army Wives",
+        "type": "tv"
+      },
+      {
+        "id": 120835,
+        "posterPath": "/liE0KylYp5uzqONbDT07bVUUNUa.jpg",
+        "title": "Smother",
+        "type": "tv"
+      },
+      {
+        "id": 65227,
+        "posterPath": "/se3MZ1OVfIrZqFJkpm3kVnpkKpO.jpg",
+        "title": "The Path",
+        "type": "tv"
+      },
+      {
+        "id": 194741,
+        "posterPath": "/iV1YDLXuJHwhxF85zwaTxXyrzN6.jpg",
+        "title": "Parish",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1798745029865,
   "gapDays": null,
   "genres": [
     {
@@ -93,7 +237,9 @@
     }
   ],
   "id": 338898,
-  "keywords": [],
+  "keywords": [
+    "ramadan"
+  ],
   "languages": [
     {
       "code": "ar",
@@ -109,10 +255,11 @@
     "overview": "",
     "seasonNumber": 1
   },
-  "originalTitle": "انكسار",
+  "originalTitle": "أبن الشارع",
   "overview": "",
-  "popularity": 0.508,
-  "posterPath": "/uuKbk40v8QHIR5yKsSdahiynP2l.jpg",
+  "popularity": 4.2599,
+  "posterPath": "/jK2ZVaR92p659kku0aevkrwFEHZ.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -151,7 +298,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2027-02-08",
@@ -165,7 +312,7 @@
   "status": "Returning Series",
   "tagline": "",
   "theatricalDate": null,
-  "title": "انكسار",
+  "title": "أبن الشارع",
   "translations": {},
   "type": "tv",
   "videos": [],

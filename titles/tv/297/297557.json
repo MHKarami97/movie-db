@@ -69,6 +69,20 @@
       "name": "Japan"
     }
   ],
+  "crew": [
+    {
+      "id": 2385378,
+      "job": "Original Music Composer",
+      "name": "R・O・N",
+      "profilePath": "/exFiT2FOlrsAz5eWihuGWR7OI25.jpg"
+    },
+    {
+      "id": 2894566,
+      "job": "Director of Photography",
+      "name": "Yuki Murotsuka",
+      "profilePath": null
+    }
+  ],
   "digitalDate": "2026-04-12",
   "episodes": {
     "1": [
@@ -271,7 +285,106 @@
     "twitterId": "witch_classroom",
     "wikidataId": "Q135647140"
   },
-  "fetchedAt": 1794158926475,
+  "extra": {
+    "backdrops": [
+      "/n4fiVjU7F2Bfb4offhV8i8403hi.jpg",
+      "/tR8AoRgTCLS0y0iI1Eou8vZylfq.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 24,
+    "homepage": "https://witch-classroom.com",
+    "lastAirDate": "2026-09-20",
+    "networks": [
+      "TBS",
+      "CBC"
+    ],
+    "posters": [
+      "/og271wTh35G7fzXciNJIlen0rlC.jpg",
+      "/e850NPQg3a4ZJDWE2EmxmjGa6Ab.jpg",
+      "/pLmZIcC43kgoGvQAU99yrR33iNF.jpg",
+      "/y5kefkQt8va9iI1ARSplNUJaNpi.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 248817,
+        "posterPath": "/lTDWs3IjKwiBz00c8bzVmrgLa3A.jpg",
+        "title": "I'll Become a Villainess Who Goes Down in History",
+        "type": "tv"
+      },
+      {
+        "id": 73223,
+        "posterPath": "/uZUtoVChBGhNj9OfrM2LYpwBm8E.jpg",
+        "title": "Black Clover",
+        "type": "tv"
+      },
+      {
+        "id": 261868,
+        "posterPath": "/48KKO5QHkowaCVsEpKLdvrzir3a.jpg",
+        "title": "Witch Watch",
+        "type": "tv"
+      },
+      {
+        "id": 31678,
+        "posterPath": "/y9xKKHNCFH0zYa8HDX9mJqnw92l.jpg",
+        "title": "Kekkaishi",
+        "type": "tv"
+      },
+      {
+        "id": 35753,
+        "posterPath": "/edpG7IAoHtEfQ2XMMjcpBarlOF4.jpg",
+        "title": "The Familiar of Zero",
+        "type": "tv"
+      },
+      {
+        "id": 65614,
+        "posterPath": "/elt434eNLMhZQBM0tPu4mUkPqGo.jpg",
+        "title": "Witch Craft Works",
+        "type": "tv"
+      },
+      {
+        "id": 53347,
+        "posterPath": "/d2hw6HjWLosbNqs1chZhtcSt6MO.jpg",
+        "title": "The \"Hentai\" Prince and the Stony Cat",
+        "type": "tv"
+      },
+      {
+        "id": 26318,
+        "posterPath": "/qoKUaJVQBYtEXYJebksIA8dwGdD.jpg",
+        "title": "Slayers",
+        "type": "tv"
+      },
+      {
+        "id": 288589,
+        "posterPath": "/2ctXv1LyyVad5VLToS1t2ZqSCQa.jpg",
+        "title": "Easygoing Territory Defense by the Optimistic Lord",
+        "type": "tv"
+      },
+      {
+        "id": 61287,
+        "posterPath": "/wAzDvjpbFA29gIYlMibFUFqx4c3.jpg",
+        "title": "Blade Dance of Elementalers",
+        "type": "tv"
+      },
+      {
+        "id": 46184,
+        "posterPath": "/hAmRheNO1bsiyyIclvTRj6pMAvf.jpg",
+        "title": "Campione!",
+        "type": "tv"
+      },
+      {
+        "id": 248947,
+        "posterPath": "/wj5i6YgZj7LltRE3yE6VTgfdbK0.jpg",
+        "title": "FAIRY TAIL 100 YEARS QUEST",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1798572650023,
   "gapDays": null,
   "genres": [
     {
@@ -288,7 +401,14 @@
     }
   ],
   "id": 297557,
-  "keywords": [],
+  "keywords": [
+    "witch",
+    "magic",
+    "based on manga",
+    "anime",
+    "magic school",
+    "sympathetic"
+  ],
   "languages": [
     {
       "code": "ja",
@@ -304,10 +424,39 @@
     "seasonNumber": 1
   },
   "nextEpisodeToAir": null,
+  "omdb": {
+    "actors": [
+      "Ai Fairouz",
+      "Nobunaga Shimazaki",
+      "Haruka Shiraishi"
+    ],
+    "country": "Japan",
+    "fetchedAt": 1798572675423,
+    "genres": [
+      "Animation"
+    ],
+    "imdbId": "tt39123043",
+    "language": "Japanese",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDkzMjQ5OGItNjQ1Mi00MDU3LWE5NzQtM2FjNDc3ODZhMzMwXkEyXkFqcGc@._V1_SX300.jpg",
+    "totalSeasons": "1",
+    "writers": [],
+    "year": "2026–"
+  },
+  "omdbCheckedAt": 1798572675423,
   "originalTitle": "黒猫と魔女の教室",
   "overview": "Spica Virgo dreams of joining a magical academy, but there’s one problem: She can’t use magic! With no mentor or connections, her chances seem slim—until a mysterious talking black cat appears. A powerful mage cursed into feline form, he agrees to teach her in exchange for help breaking the spell. As their secret pact begins, Spica steps into a world of magic, mystery, and unexpected surprises.",
+  "popularity": 17.2071,
   "posterPath": "/e850NPQg3a4ZJDWE2EmxmjGa6Ab.jpg",
-  "rating": 7.6,
+  "primaryTrailer": {
+    "key": "97lYICAGNmE",
+    "language": "en",
+    "name": "Official Trailer [Subtitled]",
+    "official": true,
+    "publishedAt": "2026-04-01T16:00:00.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 7.3,
   "regionGaps": {
     "AE": {
       "digitalDate": "2026-04-12",
@@ -345,7 +494,7 @@
     }
   },
   "runtime": 24,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2026-04-12",
@@ -365,12 +514,15 @@
   "videos": [
     {
       "key": "97lYICAGNmE",
+      "language": "en",
       "name": "Official Trailer [Subtitled]",
       "official": true,
+      "publishedAt": "2026-04-01T16:00:00.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 21,
+  "voteCount": 23,
   "watchProviders": {
     "AE": {
       "ads": [],
@@ -378,12 +530,12 @@
       "flatrate": [
         {
           "id": 283,
-          "logoPath": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
+          "logoPath": "/9TI3yfZq3DrTtLFKD7nNULgOLCf.png",
           "name": "Crunchyroll"
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/297557/watch?locale=AE",
+      "link": "https://www.themoviedb.org/tv/297557-hei-mao-to-mo-nu-no-jiao-shi/watch?locale=AE",
       "rent": []
     },
     "GB": {
@@ -391,24 +543,24 @@
       "buy": [
         {
           "id": 2,
-          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logoPath": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "name": "Apple TV Store"
         }
       ],
       "flatrate": [
         {
           "id": 283,
-          "logoPath": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
+          "logoPath": "/9TI3yfZq3DrTtLFKD7nNULgOLCf.png",
           "name": "Crunchyroll"
         },
         {
           "id": 1968,
-          "logoPath": "/qHLLmKo7udRgiSnIASVTwP2IxfJ.png",
+          "logoPath": "/gvP8rDAjZuScR8KGlsSMgax3uFJ.png",
           "name": "Crunchyroll Amazon Channel"
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/297557/watch?locale=GB",
+      "link": "https://www.themoviedb.org/tv/297557-hei-mao-to-mo-nu-no-jiao-shi/watch?locale=GB",
       "rent": []
     },
     "US": {
@@ -416,29 +568,29 @@
       "buy": [
         {
           "id": 10,
-          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logoPath": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "name": "Amazon Video"
         },
         {
           "id": 2,
-          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logoPath": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "name": "Apple TV Store"
         }
       ],
       "flatrate": [
         {
           "id": 283,
-          "logoPath": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
+          "logoPath": "/9TI3yfZq3DrTtLFKD7nNULgOLCf.png",
           "name": "Crunchyroll"
         },
         {
           "id": 1968,
-          "logoPath": "/qHLLmKo7udRgiSnIASVTwP2IxfJ.png",
+          "logoPath": "/gvP8rDAjZuScR8KGlsSMgax3uFJ.png",
           "name": "Crunchyroll Amazon Channel"
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/297557/watch?locale=US",
+      "link": "https://www.themoviedb.org/tv/297557-hei-mao-to-mo-nu-no-jiao-shi/watch?locale=US",
       "rent": []
     }
   }

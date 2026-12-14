@@ -44,13 +44,134 @@
     }
   ],
   "countries": [],
+  "crew": [
+    {
+      "id": 2182386,
+      "job": "Director of Photography",
+      "name": "Jun Kubota",
+      "profilePath": null
+    },
+    {
+      "id": 1950469,
+      "job": "Original Music Composer",
+      "name": "Akiyuki Tateyama",
+      "profilePath": null
+    },
+    {
+      "id": 1972145,
+      "job": "Executive Producer",
+      "name": "Masashi Yagi",
+      "profilePath": null
+    },
+    {
+      "id": 1749022,
+      "job": "Executive Producer",
+      "name": "Yoshihiro Furusawa",
+      "profilePath": "/8cVWxK1hw3YEqzjpE8cxI1gR8W4.jpg"
+    },
+    {
+      "id": 6257360,
+      "job": "Producer",
+      "name": "Masataka Komine",
+      "profilePath": null
+    }
+  ],
   "digitalDate": "2025-04-06",
   "externalIds": {
     "imdbId": "tt36270045",
     "twitterId": "koupenchananime",
     "wikidataId": "Q131462487"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 90,
+    "homepage": "https://www.koupenchan-anime.jp",
+    "lastAirDate": "2026-11-15",
+    "networks": [
+      "tv asahi"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 39657,
+        "posterPath": "/srhPQY8T4sSvTbSC2ofVCy5XlhP.jpg",
+        "title": "Penguindrum",
+        "type": "tv"
+      },
+      {
+        "id": 9262,
+        "posterPath": "/nLE7NR3EsEbv2NfG0bLIaOEhGfY.jpg",
+        "title": "Pingu",
+        "type": "tv"
+      },
+      {
+        "id": 22254,
+        "posterPath": "/tkA2spPJbtaDvx2qz0rQC5af5HR.jpg",
+        "title": "Phantom: Requiem for the Phantom",
+        "type": "tv"
+      },
+      {
+        "id": 12225,
+        "posterPath": "/iwKVo3HlsyVNXCzFEkd0xHz3kGi.jpg",
+        "title": "Peppa Pig",
+        "type": "tv"
+      },
+      {
+        "id": 218843,
+        "posterPath": "/6SWVJvCIC9B16u6wASZ8FEaNssz.jpg",
+        "title": "The Seven Deadly Sins: Four Knights of the Apocalypse",
+        "type": "tv"
+      },
+      {
+        "id": 7869,
+        "posterPath": "/1fRG81M83HgwupmndtgZQOBHh8o.jpg",
+        "title": "The Penguins of Madagascar",
+        "type": "tv"
+      },
+      {
+        "id": 25722,
+        "posterPath": "/hMv1xkUW2Il4HierrlzNrs8fyqo.jpg",
+        "title": "Kodocha",
+        "type": "tv"
+      },
+      {
+        "id": 12144,
+        "posterPath": "/Ahw2UR7BOasYPbsWA55t07tnFoJ.jpg",
+        "title": "Magical Shopping Arcade Abenobashi",
+        "type": "tv"
+      },
+      {
+        "id": 65711,
+        "posterPath": "/uaAFhipjK5NTukVZdBEpynGXopn.jpg",
+        "title": "KanColle: Kantai Collection",
+        "type": "tv"
+      },
+      {
+        "id": 80867,
+        "posterPath": "/ljmg6AiM56PlV9aGLtIqfGOamUA.jpg",
+        "title": "I Want You to Make a Disgusted Face and Show Me Your Underwear",
+        "type": "tv"
+      },
+      {
+        "id": 29616,
+        "posterPath": "/mJ22FZbnULTrfohVbm0JEcYTTRo.jpg",
+        "title": "Desert Punk",
+        "type": "tv"
+      },
+      {
+        "id": 656,
+        "posterPath": "/1FsihcjjTrzkmD9i8hRPzE6GhZf.jpg",
+        "title": "Curious George",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1798572650023,
   "gapDays": null,
   "genres": [
     {
@@ -59,7 +180,11 @@
     }
   ],
   "id": 285797,
-  "keywords": [],
+  "keywords": [
+    "penguin",
+    "anime",
+    "short film"
+  ],
   "languages": [
     {
       "code": "ja",
@@ -67,24 +192,41 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-25",
-    "episodeNumber": 82,
-    "id": 7970177,
-    "name": "Episode 82",
+    "airDate": "2026-12-27",
+    "episodeNumber": 90,
+    "id": 7970189,
+    "name": "Episode 90",
     "overview": "",
     "seasonNumber": 1
   },
-  "nextEpisodeToAir": {
-    "airDate": "2026-11-01",
-    "episodeNumber": 83,
-    "id": 7970178,
-    "name": "Episode 83",
-    "overview": "",
-    "seasonNumber": 1
+  "nextEpisodeToAir": null,
+  "omdb": {
+    "actors": [
+      "Nao Toyama",
+      "Junji Majima",
+      "Sachi Kokuryu"
+    ],
+    "country": "Japan",
+    "fetchedAt": 1798572675423,
+    "genres": [
+      "Animation"
+    ],
+    "imdbId": "tt36270045",
+    "imdbRating": 7.3,
+    "imdbVotes": 19,
+    "language": "Japanese",
+    "plot": "A baby emperor penguin, Koupen-chan, always makes sure everyone feels included. As it meets its newest friend, Koupen-chan wishes to spend as much time as possible with them and brighten up their day.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjg3MjNhODctYjk3Mi00Y2M3LWFmOWQtNTU2M2FhMzk5ZjQwXkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "released": "06 Apr 2025",
+    "writers": [],
+    "year": "2025–"
   },
+  "omdbCheckedAt": 1798572675423,
   "originalTitle": "コウペンちゃん",
   "overview": "Koupen-chan is an adorable baby emperor penguin who spreads positivity and cheer.",
+  "popularity": 27.5689,
   "posterPath": "/3nm8laFJMcJ4QsGfqWmJtuVStLr.jpg",
+  "primaryTrailer": null,
   "rating": 8,
   "regionGaps": {
     "AE": {
@@ -123,7 +265,7 @@
     }
   },
   "runtime": 1,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2026-01-04",

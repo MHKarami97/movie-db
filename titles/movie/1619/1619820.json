@@ -46,7 +46,101 @@
     "imdbId": "tt39382829",
     "wikidataId": "Q137998111"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/uimWQlMmUEz7sjZLnJySDocvUSC.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Anna Fitch",
+      "Banker White"
+    ],
+    "networks": [],
+    "posters": [
+      "/cgOMG0geLkgDDtBY2LOq8bRPCy5.jpg",
+      "/a5SlRteLdxb3C4kZMEhtZU0c0IV.jpg",
+      "/rXCiP9l10Ht5FlDpX2ER5ugLBRb.jpg",
+      "/w9YOV5FCKAyhoWxxQ9haRLT326t.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1461714,
+        "posterPath": "/6KpfMouMavYr1UwTz6612YhYjbs.jpg",
+        "title": "My Mom Jayne",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 84309,
+        "posterPath": "/6CbjWJpB4TowXNXykRoUzqvyfVH.jpg",
+        "title": "Marina Abramović: The Artist Is Present",
+        "type": "movie"
+      },
+      {
+        "id": 936643,
+        "posterPath": "/pQOLNPHe4rwXl3RpKNa0VWjYNLR.jpg",
+        "title": "Marvel Studios Assembled: The Making of Hawkeye",
+        "type": "movie"
+      },
+      {
+        "id": 180314,
+        "posterPath": "/8CHW5pVab9qXKF0PJORepsndZf7.jpg",
+        "title": "Salinger",
+        "type": "movie"
+      },
+      {
+        "id": 23044,
+        "posterPath": "/gcsx9hJdVmfkrcC6a0qcxF01jqQ.jpg",
+        "title": "The September Issue",
+        "type": "movie"
+      },
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 119415,
+        "posterPath": "/xNuOybVO3fFrGenvhJxrpfslF2i.jpg",
+        "title": "Roman Polanski: A Film Memoir",
+        "type": "movie"
+      },
+      {
+        "id": 14201,
+        "posterPath": "/rdzIiZmJ4lCSO48cNt3rViWk3CH.jpg",
+        "title": "The U.S. vs. John Lennon",
+        "type": "movie"
+      },
+      {
+        "id": 468213,
+        "posterPath": "/tx01l9cmbYWk1NmwkLb0VfY80GG.jpg",
+        "title": "Human Flow",
+        "type": "movie"
+      },
+      {
+        "id": 603106,
+        "posterPath": "/dfxi1TZ5OwYMoz4OWjuQlcxI3VQ.jpg",
+        "title": "Capital in the Twenty-First Century",
+        "type": "movie"
+      }
+    ],
+    "revenue": 78,
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -66,9 +160,32 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Anna Fitch",
+      "Yolanda Shea",
+      "Dylan White"
+    ],
+    "awards": "1 win & 2 nominations total",
+    "country": "United States",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Documentary"
+    ],
+    "imdbId": "tt39382829",
+    "imdbVotes": 19,
+    "language": "English",
+    "plot": "Anna creates a small replica of her late friend Yo's house at 1/3 scale, just big enough to enter, with a puppet of Yo inside. They met when Yo was 73 and Anna was 24.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTZmMTk3NTYtMjEzMC00NzhlLWJiM2MtYTA5YTVmM2JjZDBmXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "20 Feb 2026",
+    "runtimeMinutes": 78,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Yo (Love Is a Rebellious Bird)",
   "overview": "After losing her friend Yo, Anna builds a detailed 1/3-scale version of her friend's house. It is just big enough for Anna to squeeze into, and inside lives a puppet of Yo. When the pair first met, Yo was 73 and Anna 24.",
-  "popularity": 1.0365,
+  "popularity": 1.1616,
   "posterPath": "/cgOMG0geLkgDDtBY2LOq8bRPCy5.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -100,7 +217,7 @@
     }
   },
   "runtime": 78,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

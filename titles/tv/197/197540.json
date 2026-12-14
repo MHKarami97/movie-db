@@ -478,7 +478,100 @@
     "imdbId": "tt35829135",
     "wikidataId": "Q122906681"
   },
-  "fetchedAt": 1796205503106,
+  "extra": {
+    "backdrops": [
+      "/nC3QxyJKOOGBvnOQRFTs17UHS4X.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 174,
+    "homepage": "https://www.vrt.be/vrtnu/a-z/de-dag-van-vandaag/",
+    "lastAirDate": "2026-03-26",
+    "networks": [
+      "VRT 1"
+    ],
+    "posters": [
+      "/yQt5csgq5Se457j87UlCchMS3Qn.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 651,
+        "posterPath": "/d0wn9btLfygVREA4Fp6Y6HdzqYF.jpg",
+        "title": "60 Minutes",
+        "type": "tv"
+      },
+      {
+        "id": 4026,
+        "posterPath": "/gwZg0jXns5LNo8wUosZOThmOCRl.jpg",
+        "title": "CBS News Sunday Morning",
+        "type": "tv"
+      },
+      {
+        "id": 2778,
+        "posterPath": "/4S36URhKU4sBL1gC2B5UxmTlZMl.jpg",
+        "title": "Wheel of Fortune",
+        "type": "tv"
+      },
+      {
+        "id": 2912,
+        "posterPath": "/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
+        "title": "Jeopardy!",
+        "type": "tv"
+      },
+      {
+        "id": 62,
+        "posterPath": "/A8pSOaknOrNCPRssEyRYsHCRLZ3.jpg",
+        "title": "The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 1636,
+        "posterPath": "/jjfTTjVYWyD6rGHVbnC44IrsJ7P.jpg",
+        "title": "Top of the Pops",
+        "type": "tv"
+      },
+      {
+        "id": 3863,
+        "posterPath": "/dMQxcOLpq0D6TEOZCotxZ3zZv81.jpg",
+        "title": "Countdown",
+        "type": "tv"
+      },
+      {
+        "id": 82450,
+        "posterPath": "/ex0M3ZSdq0BjZzRJQz9CGss4aBn.jpg",
+        "title": "The Circle",
+        "type": "tv"
+      },
+      {
+        "id": 67584,
+        "posterPath": "/ll2mHKFz0EYcnpQf3Hs9q5rgbgS.jpg",
+        "title": "VICE News Tonight",
+        "type": "tv"
+      },
+      {
+        "id": 21502,
+        "posterPath": "/rPg5T51DAHn7tANKgOVtMG5JQdN.jpg",
+        "title": "The Chase",
+        "type": "tv"
+      },
+      {
+        "id": 249522,
+        "posterPath": "/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
+        "title": "Beast Games",
+        "type": "tv"
+      },
+      {
+        "id": 5583,
+        "posterPath": "/7K1IU6sf0w7TYqL8ao8dnEreQOB.jpg",
+        "title": "Wipeout",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 6,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -491,7 +584,9 @@
     }
   ],
   "id": 197540,
-  "keywords": [],
+  "keywords": [
+    "quiz show"
+  ],
   "languages": [
     {
       "code": "nl",
@@ -534,8 +629,9 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "De dag van vandaag",
   "overview": "",
-  "popularity": 12.9568,
+  "popularity": 9.876,
   "posterPath": "/AsTNPTxP3xccHGzICTRs3GFJERA.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -574,7 +670,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2022-04-18",

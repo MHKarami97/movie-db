@@ -84,6 +84,38 @@
       "name": "Japan"
     }
   ],
+  "crew": [
+    {
+      "id": 2160644,
+      "job": "Original Music Composer",
+      "name": "Erika Fukasawa",
+      "profilePath": null
+    },
+    {
+      "id": 3713362,
+      "job": "Original Music Composer",
+      "name": "Misaki Umase",
+      "profilePath": null
+    },
+    {
+      "id": 3404490,
+      "job": "Producer",
+      "name": "Aki Murase",
+      "profilePath": null
+    },
+    {
+      "id": 5548007,
+      "job": "Producer",
+      "name": "Maine Nishimura",
+      "profilePath": null
+    },
+    {
+      "id": 2988099,
+      "job": "Director of Photography",
+      "name": "Yoshiyuki Anzai",
+      "profilePath": null
+    }
+  ],
   "digitalDate": "2025-02-02",
   "externalIds": {
     "imdbId": "tt34852961",
@@ -91,7 +123,111 @@
     "twitterId": "TVanime_precure",
     "wikidataId": "Q131352155"
   },
-  "fetchedAt": 1793654174010,
+  "extra": {
+    "backdrops": [
+      "/gI8mSIkYLHDphDBBulkaSCMFvPN.jpg",
+      "/pEQjPp2BCgfH22nINwHAn2PPPG3.jpg",
+      "/sjPhH6GzHPikfAgR75bhRjGRMSs.jpg",
+      "/iYHmleVSjLEvdofMzgiyGDIF6BG.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 49,
+    "homepage": "https://www.toei-anim.co.jp/tv/you-and-idol_precure/",
+    "lastAirDate": "2026-01-25",
+    "networks": [
+      "tv asahi",
+      "ABC TV"
+    ],
+    "posters": [
+      "/8BPaIdyEzfcbMUrW8QjlGgLg1ZC.jpg",
+      "/rzFTIeMAhQK3mHHSnkrgo4DdjoP.jpg",
+      "/ir1PZL59RLKXHQWPa3schAzvyCO.jpg",
+      "/bSpWoYYey80CqwUbUcaJ6vuIDaR.jpg",
+      "/cPnpaouOFNtOUyzmFMLEuF7vlwP.jpg",
+      "/f5fGKcbfLJJ5he93DVmF2xYV42t.jpg",
+      "/c2UeWW39SnNrigzehEkD79YspFg.jpg",
+      "/sBAmKgycIyy0FCSU45XMdvrNVIz.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 45801,
+        "posterPath": "/tahqw8y3BEjeBMLhwF516diK5Ch.jpg",
+        "title": "Glitter Force",
+        "type": "tv"
+      },
+      {
+        "id": 75086,
+        "posterPath": "/zr54XYhlqo5yE9Ue3LiBAu4zl4i.jpg",
+        "title": "Glitter Force Doki Doki",
+        "type": "tv"
+      },
+      {
+        "id": 37508,
+        "posterPath": "/f98O7QVHpOlB8ySyN1vVq1ttHHe.jpg",
+        "title": "Pretty Cure",
+        "type": "tv"
+      },
+      {
+        "id": 3570,
+        "posterPath": "/3cIE7XXtV9ADjvYNZNBBvWpsigR.jpg",
+        "title": "Sailor Moon",
+        "type": "tv"
+      },
+      {
+        "id": 61339,
+        "posterPath": "/mVXlsNJw4fxD2UWNzaUh2TFfI5c.jpg",
+        "title": "Sailor Moon Crystal",
+        "type": "tv"
+      },
+      {
+        "id": 61852,
+        "posterPath": "/f3TEP5SROTpL6e520ohhSNbUv1E.jpg",
+        "title": "Henry Danger",
+        "type": "tv"
+      },
+      {
+        "id": 46345,
+        "posterPath": "/vEBuze5ULPfMYfMX8BYuVa2moRs.jpg",
+        "title": "Tokyo Mew Mew",
+        "type": "tv"
+      },
+      {
+        "id": 12406,
+        "posterPath": "/AgssxHp5KrXzpAOCpyP32jkDpRy.jpg",
+        "title": "Powerpuff Girls Z",
+        "type": "tv"
+      },
+      {
+        "id": 69236,
+        "posterPath": "/odOfS98nLcWcgz4NaGkTwI8jgq3.jpg",
+        "title": "BanG Dream!",
+        "type": "tv"
+      },
+      {
+        "id": 31678,
+        "posterPath": "/y9xKKHNCFH0zYa8HDX9mJqnw92l.jpg",
+        "title": "Kekkaishi",
+        "type": "tv"
+      },
+      {
+        "id": 65614,
+        "posterPath": "/elt434eNLMhZQBM0tPu4mUkPqGo.jpg",
+        "title": "Witch Craft Works",
+        "type": "tv"
+      },
+      {
+        "id": 20353,
+        "posterPath": "/iCINo8JNXswWelsEycO1frahHS1.jpg",
+        "title": "Magical DoReMi",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1798494833501,
   "gapDays": null,
   "genres": [
     {
@@ -116,7 +252,24 @@
     }
   ],
   "id": 278378,
-  "keywords": [],
+  "keywords": [
+    "monster",
+    "hero",
+    "fairy",
+    "villain",
+    "superhero",
+    "singing",
+    "middle school",
+    "superhero team",
+    "heroine",
+    "supervillain",
+    "anime",
+    "female superhero",
+    "music",
+    "idol",
+    "henshin heroes",
+    "magical girl"
+  ],
   "languages": [
     {
       "code": "ja",
@@ -132,9 +285,44 @@
     "seasonNumber": 1
   },
   "nextEpisodeToAir": null,
+  "omdb": {
+    "actors": [
+      "Yoshino Nanjô",
+      "Misato Matsuoka",
+      "Minami Takahashi"
+    ],
+    "country": "Japan",
+    "fetchedAt": 1798494851388,
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "imdbId": "tt34852961",
+    "imdbVotes": 91,
+    "language": "Japanese",
+    "plot": "Uta Sakura, is a second-year middle school student who loves to sing. One day, she meets the fairy Purirun that has come to search for the Legendary Protectors \"Idol Pretty Cure!\" Purirun's hometown, KirakiLand has been plunged in...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTExOWUxOTMtMTYxYy00YmFjLTkwYjUtMjYwYzBlOThkYjY4XkEyXkFqcGc@._V1_SX300.jpg",
+    "rated": "TV-PG",
+    "released": "02 Feb 2025",
+    "totalSeasons": "1",
+    "writers": [],
+    "year": "2025–2026"
+  },
+  "omdbCheckedAt": 1798494851388,
   "originalTitle": "キミとアイドルプリキュア♪",
   "overview": "Middle school student Uta Sakura loves to sing any chance she gets. But music becomes more than a hobby when she meets Purirun, a fairy whose hometown has plunged into darkness. The Chokkiri Gang took over her land and began stealing her people's sparkle. Determined to help, Uta is transformed into the legendary protector Cure Idol and vows to return their sparkle through song.",
+  "popularity": 25.1249,
   "posterPath": "/rzFTIeMAhQK3mHHSnkrgo4DdjoP.jpg",
+  "primaryTrailer": {
+    "key": "oPWBEG4HXFg",
+    "language": "en",
+    "name": "Official Trailer [Subtitled]",
+    "official": true,
+    "publishedAt": "2025-01-31T17:30:06.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 5.3,
   "regionGaps": {
     "AE": {
@@ -173,7 +361,7 @@
     }
   },
   "runtime": 25,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2025-02-02",
@@ -193,8 +381,11 @@
   "videos": [
     {
       "key": "oPWBEG4HXFg",
+      "language": "en",
       "name": "Official Trailer [Subtitled]",
       "official": true,
+      "publishedAt": "2025-01-31T17:30:06.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
@@ -206,17 +397,17 @@
       "flatrate": [
         {
           "id": 283,
-          "logoPath": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
+          "logoPath": "/9TI3yfZq3DrTtLFKD7nNULgOLCf.png",
           "name": "Crunchyroll"
         },
         {
           "id": 1968,
-          "logoPath": "/qHLLmKo7udRgiSnIASVTwP2IxfJ.png",
+          "logoPath": "/gvP8rDAjZuScR8KGlsSMgax3uFJ.png",
           "name": "Crunchyroll Amazon Channel"
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/278378/watch?locale=US",
+      "link": "https://www.themoviedb.org/tv/278378-kimitoaidorupurikiyua/watch?locale=US",
       "rent": []
     }
   }

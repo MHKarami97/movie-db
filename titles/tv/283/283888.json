@@ -96,6 +96,26 @@
       "name": "Japan"
     }
   ],
+  "crew": [
+    {
+      "id": 5802238,
+      "job": "Original Music Composer",
+      "name": "Manami Kakudō",
+      "profilePath": null
+    },
+    {
+      "id": 2312558,
+      "job": "Director",
+      "name": "Noriyuki Nomata",
+      "profilePath": null
+    },
+    {
+      "id": 6436678,
+      "job": "Director of Photography",
+      "name": "Momoka Arakawa",
+      "profilePath": null
+    }
+  ],
   "digitalDate": "2026-04-09",
   "episodes": {
     "1": [
@@ -202,7 +222,103 @@
     "twitterId": "kujima_anime",
     "wikidataId": "Q125865064"
   },
-  "fetchedAt": 1794337910228,
+  "extra": {
+    "backdrops": [
+      "/kyOjRDlph64ObGEL1WRbY6G5dO9.jpg",
+      "/xXuog5n4JCsPvkfnsLOSgjBvXnE.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Noriyuki Nomata"
+    ],
+    "episodesCount": 12,
+    "homepage": "https://kujima-anime.com",
+    "lastAirDate": "2026-06-25",
+    "networks": [
+      "AT-X"
+    ],
+    "posters": [
+      "/am0zWCJlM322efltkGmPbGMtwHF.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 295999,
+        "posterPath": "/kdti4Dm7XPV0Os2Jjzd188AWTQ3.jpg",
+        "title": "MAO",
+        "type": "tv"
+      },
+      {
+        "id": 313068,
+        "posterPath": "/jBb1VBvfCdM6HXeMANGDkzu99Kx.jpg",
+        "title": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
+        "type": "tv"
+      },
+      {
+        "id": 42828,
+        "posterPath": "/5FIVOkcXrhyxMm6dMrioCMkQy7R.jpg",
+        "title": "Rozen Maiden",
+        "type": "tv"
+      },
+      {
+        "id": 300131,
+        "posterPath": "/lqly2Kha1aFu2lJ3e82ZxllEjBj.jpg",
+        "title": "KILL BLUE",
+        "type": "tv"
+      },
+      {
+        "id": 60842,
+        "posterPath": "/1NhdKUEjIzqtigxuNfczyoAiD8U.jpg",
+        "title": "Mekakucity Actors",
+        "type": "tv"
+      },
+      {
+        "id": 231357,
+        "posterPath": "/tyay9L58bSNIxVUXIGNxkjKMRuD.jpg",
+        "title": "The Foolish Angel Dances with the Devil",
+        "type": "tv"
+      },
+      {
+        "id": 62913,
+        "posterPath": "/hVetO3otqpgDlSPtxITKGON5k85.jpg",
+        "title": "3x3 Eyes",
+        "type": "tv"
+      },
+      {
+        "id": 283891,
+        "posterPath": "/1rwm3nle6jWdJSQbe2TX7NxwHFY.jpg",
+        "title": "The Holy Grail of Eris",
+        "type": "tv"
+      },
+      {
+        "id": 26318,
+        "posterPath": "/qoKUaJVQBYtEXYJebksIA8dwGdD.jpg",
+        "title": "Slayers",
+        "type": "tv"
+      },
+      {
+        "id": 62798,
+        "posterPath": "/ql9YpFD8J1zeWzLMHHjp4nKKD4n.jpg",
+        "title": "Blade",
+        "type": "tv"
+      },
+      {
+        "id": 65956,
+        "posterPath": "/spX0QB8smjL2P7CDcVamnsIj5CD.jpg",
+        "title": "The Morose Mononokean",
+        "type": "tv"
+      },
+      {
+        "id": 63164,
+        "posterPath": "/moJbMMEEBHFxqAfPVCnomnLiW23.jpg",
+        "title": "Sgt. Frog",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1798745029865,
   "gapDays": null,
   "genres": [
     {
@@ -219,7 +335,12 @@
     }
   ],
   "id": 283888,
-  "keywords": [],
+  "keywords": [
+    "supernatural",
+    "based on manga",
+    "shounen",
+    "anime"
+  ],
   "languages": [
     {
       "code": "ja",
@@ -235,10 +356,38 @@
     "seasonNumber": 1
   },
   "nextEpisodeToAir": null,
+  "omdb": {
+    "actors": [
+      "Ayumu Murase",
+      "Yuria Nara"
+    ],
+    "country": "Japan",
+    "fetchedAt": 1798745088480,
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "imdbId": "tt39122722",
+    "language": "Japanese",
+    "totalSeasons": "1",
+    "writers": [],
+    "year": "2026–"
+  },
+  "omdbCheckedAt": 1798745088480,
   "originalTitle": "クジマ歌えば家ほろろ",
   "overview": "In the fall of his first year of middle school, Arata Kouda meets Kujima, a strange, talkative creature that’s neither bird nor human. What begins as a small act of kindness turns into an unexpected stay at the Kouda household. Meant to be only until spring, Kujima’s clumsy warmth, soft cries, and gentle mystery quietly become part of the family’s days, weaving tender, fleeting bonds.",
+  "popularity": 18.9302,
   "posterPath": "/am0zWCJlM322efltkGmPbGMtwHF.jpg",
-  "rating": 6.5,
+  "primaryTrailer": {
+    "key": "rc17AA0hVI8",
+    "language": "en",
+    "name": "Official Teaser [Subtitled]",
+    "official": true,
+    "publishedAt": "2025-12-06T16:01:25.000Z",
+    "size": 1080,
+    "type": "Teaser"
+  },
+  "rating": 5.9,
   "regionGaps": {
     "AE": {
       "digitalDate": "2026-04-09",
@@ -276,7 +425,7 @@
     }
   },
   "runtime": 24,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2026-04-09",
@@ -296,12 +445,15 @@
   "videos": [
     {
       "key": "rc17AA0hVI8",
+      "language": "en",
       "name": "Official Teaser [Subtitled]",
       "official": true,
+      "publishedAt": "2025-12-06T16:01:25.000Z",
+      "size": 1080,
       "type": "Teaser"
     }
   ],
-  "voteCount": 8,
+  "voteCount": 10,
   "watchProviders": {
     "AE": {
       "ads": [],
@@ -309,12 +461,12 @@
       "flatrate": [
         {
           "id": 283,
-          "logoPath": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
+          "logoPath": "/9TI3yfZq3DrTtLFKD7nNULgOLCf.png",
           "name": "Crunchyroll"
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/283888/watch?locale=AE",
+      "link": "https://www.themoviedb.org/tv/283888-kujima-ge-eba-jia-hororo/watch?locale=AE",
       "rent": []
     },
     "GB": {
@@ -323,17 +475,17 @@
       "flatrate": [
         {
           "id": 283,
-          "logoPath": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
+          "logoPath": "/9TI3yfZq3DrTtLFKD7nNULgOLCf.png",
           "name": "Crunchyroll"
         },
         {
           "id": 1968,
-          "logoPath": "/qHLLmKo7udRgiSnIASVTwP2IxfJ.png",
+          "logoPath": "/gvP8rDAjZuScR8KGlsSMgax3uFJ.png",
           "name": "Crunchyroll Amazon Channel"
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/283888/watch?locale=GB",
+      "link": "https://www.themoviedb.org/tv/283888-kujima-ge-eba-jia-hororo/watch?locale=GB",
       "rent": []
     },
     "US": {
@@ -342,17 +494,17 @@
       "flatrate": [
         {
           "id": 283,
-          "logoPath": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
+          "logoPath": "/9TI3yfZq3DrTtLFKD7nNULgOLCf.png",
           "name": "Crunchyroll"
         },
         {
           "id": 1968,
-          "logoPath": "/qHLLmKo7udRgiSnIASVTwP2IxfJ.png",
+          "logoPath": "/gvP8rDAjZuScR8KGlsSMgax3uFJ.png",
           "name": "Crunchyroll Amazon Channel"
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/283888/watch?locale=US",
+      "link": "https://www.themoviedb.org/tv/283888-kujima-ge-eba-jia-hororo/watch?locale=US",
       "rent": []
     }
   }

@@ -1,7 +1,13 @@
 {
   "backdropPath": "/uXS61AIMtuVGZBy175ztNhcr8Pi.jpg",
   "cast": [],
-  "companies": [],
+  "companies": [
+    {
+      "id": 233638,
+      "logoPath": null,
+      "name": "Jacket Weather"
+    }
+  ],
   "countries": [
     {
       "code": "US",
@@ -9,10 +15,110 @@
     }
   ],
   "digitalDate": null,
-  "externalIds": {},
-  "fetchedAt": 1796965654073,
+  "externalIds": {
+    "imdbId": "tt53393402"
+  },
+  "extra": {
+    "backdrops": [
+      "/uXS61AIMtuVGZBy175ztNhcr8Pi.jpg",
+      "/hH1Wgxnfo6OHRDJnR8MmjlFvReO.jpg"
+    ],
+    "budget": 50000,
+    "creators": [],
+    "directors": [
+      "Courtney Stephens"
+    ],
+    "networks": [],
+    "posters": [
+      "/fScsuM78ip217ISdgqCoow2ERc.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 508003,
+        "posterPath": "/bc5kAqhNfLitH7zMlLvLRbxV0xD.jpg",
+        "title": "McQueen",
+        "type": "movie"
+      },
+      {
+        "id": 738005,
+        "posterPath": "/3TKR326AjEOtizPqfiKdEeb6IrR.jpg",
+        "title": "Chadwick Boseman: A Tribute for a King",
+        "type": "movie"
+      },
+      {
+        "id": 1400780,
+        "posterPath": "/5AFbcDGT78cLZTyHTSDBohczjuO.jpg",
+        "title": "Come See Me in the Good Light",
+        "type": "movie"
+      },
+      {
+        "id": 574638,
+        "posterPath": "/ixxELBgYj9OH8hz0XCrcZOJpIx9.jpg",
+        "title": "Rolling Thunder Revue: A Bob Dylan Story by Martin Scorsese",
+        "type": "movie"
+      },
+      {
+        "id": 213831,
+        "posterPath": "/3hpSSMwwGYIAKqAJpxsbebd4cfZ.jpg",
+        "title": "Drew: The Man Behind the Poster",
+        "type": "movie"
+      },
+      {
+        "id": 130824,
+        "posterPath": "/tDaxB5juEGwXD7oZwh8IXsnisar.jpg",
+        "title": "As I Was Moving Ahead Occasionally I Saw Brief Glimpses of Beauty",
+        "type": "movie"
+      },
+      {
+        "id": 1739206,
+        "posterPath": "/bUWHsZqPiYl8GwxhXA1nCdKRZbn.jpg",
+        "title": "Untold Mr. T: I Pity the Fool",
+        "type": "movie"
+      },
+      {
+        "id": 1477565,
+        "posterPath": "/y9Cj69SURNbq5PpDw5u6OyAy2l.jpg",
+        "title": "Trainwreck: The Real Project X",
+        "type": "movie"
+      },
+      {
+        "id": 1723460,
+        "posterPath": "/bKrqQGLlIM8qjCjWhHTg6AhrlsY.jpg",
+        "title": "A Toxic Love Story",
+        "type": "movie"
+      },
+      {
+        "id": 565255,
+        "posterPath": "/2kQTN26M1IfK1M3rh3PKgSQmUF3.jpg",
+        "title": "Struggle: The Life and Lost Art of Szukalski",
+        "type": "movie"
+      },
+      {
+        "id": 173210,
+        "posterPath": "/xxc7xbBOFqZEE57q375UZu0JsqZ.jpg",
+        "title": "Downloaded",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Courtney Stephens"
+    ]
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 99,
+      "name": "Documentary"
+    }
+  ],
   "id": 1874667,
   "keywords": [],
   "languages": [
@@ -23,8 +129,8 @@
   ],
   "originalTitle": "Cash Value of Dreams",
   "overview": "The town of Liberal, Kansas claims to be the home of Dorothy from The Wizard of Oz. There, teenage girls dressed as Dorothy sell tourists on the American Dream, even as their own futures become harder to imagine.",
-  "popularity": 0.1198,
-  "posterPath": null,
+  "popularity": 0.2423,
+  "posterPath": "/fScsuM78ip217ISdgqCoow2ERc.jpg",
   "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
@@ -51,7 +157,7 @@
   },
   "releaseDates": {},
   "runtime": 80,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": null,

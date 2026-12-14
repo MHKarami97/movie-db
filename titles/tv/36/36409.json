@@ -60,6 +60,36 @@
       "id": 1254819,
       "name": "Ryo Tajima",
       "profilePath": "/yHQ8gsUTxZiAXB5KUlaNwDAVLZi.jpg"
+    },
+    {
+      "character": "",
+      "id": 4913739,
+      "name": "Shoki Nakayama",
+      "profilePath": "/xbiYZQk7dSikTXMccQzrQt7OtRE.jpg"
+    },
+    {
+      "character": "",
+      "id": 1412422,
+      "name": "Kyoka Shibata",
+      "profilePath": "/5rwR4LNHyuC5xwGpd3zWaRKhOlu.jpg"
+    },
+    {
+      "character": "",
+      "id": 2720367,
+      "name": "Satoshi Kanada",
+      "profilePath": "/jxxJ6CXn7kZIEz38mX7Nu7LWoFr.jpg"
+    },
+    {
+      "character": "",
+      "id": 2062205,
+      "name": "Mijika Nagai",
+      "profilePath": "/ho2MMvpFyPyhvFJDGcWBQkTKQAF.jpg"
+    },
+    {
+      "character": "",
+      "id": 3090851,
+      "name": "Tani Kyosuke",
+      "profilePath": "/hntUbt1bH3nj3f5ZdcubR7aouz3.jpg"
     }
   ],
   "companies": [
@@ -73,6 +103,20 @@
     {
       "code": "JP",
       "name": "Japan"
+    }
+  ],
+  "crew": [
+    {
+      "id": 2379713,
+      "job": "Producer",
+      "name": "Tsugi Shikanai",
+      "profilePath": null
+    },
+    {
+      "id": 6059657,
+      "job": "Producer",
+      "name": "Hanae Ose",
+      "profilePath": null
     }
   ],
   "digitalDate": "1999-01-05",
@@ -149,6 +193,22 @@
         "overview": "",
         "stillPath": "/62hFPhNZQFCJDffAmpVy8xEpK93.jpg",
         "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-14",
+        "episodeNumber": 10,
+        "name": "Episode 10",
+        "overview": "",
+        "stillPath": "/oo8QisXHob8YngLC0CMalkuBnTq.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-21",
+        "episodeNumber": 11,
+        "name": "Episode 11",
+        "overview": "",
+        "stillPath": "/dClAAEdSdCvcKLniy91dUn9fNb2.jpg",
+        "voteAverage": 0
       }
     ]
   },
@@ -157,7 +217,99 @@
     "twitterId": "kyumei24_fujitv",
     "wikidataId": "Q5363563"
   },
-  "fetchedAt": 1796205503106,
+  "extra": {
+    "backdrops": [
+      "/2tUbAHofT2jy4IjeF4rGPA280KR.jpg",
+      "/sSZy5ah23M9UymogLNqYM1ST4kY.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 64,
+    "homepage": "https://www.fujitv.co.jp/kyumei24_6th/",
+    "lastAirDate": "2026-12-21",
+    "networks": [
+      "Fuji TV"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 133908,
+        "posterPath": "/tOKUKERvfaOf7Dy2IAKT5HYYXJJ.jpg",
+        "title": "SkyMed",
+        "type": "tv"
+      },
+      {
+        "id": 74016,
+        "posterPath": "/2IkYQJlT26yXef2iot7dhRtavSC.jpg",
+        "title": "The Resident",
+        "type": "tv"
+      },
+      {
+        "id": 1021,
+        "posterPath": "/ahqMUNIUeGIBQSkShEV32085IFZ.jpg",
+        "title": "Casualty",
+        "type": "tv"
+      },
+      {
+        "id": 18856,
+        "posterPath": "/bZuFnSA7RtgEQJUBdHqbhtlbpmp.jpg",
+        "title": "Hawthorne",
+        "type": "tv"
+      },
+      {
+        "id": 223389,
+        "posterPath": "/hJezVawlievVnDFwGP6FzZUVX10.jpg",
+        "title": "Malpractice",
+        "type": "tv"
+      },
+      {
+        "id": 211564,
+        "posterPath": "/nYRnuQNR13nEYaXkOZaY0qIWl2K.jpg",
+        "title": "Sullivan's Crossing",
+        "type": "tv"
+      },
+      {
+        "id": 33155,
+        "posterPath": "/m0lZo55EY4Mxf5MdkYoVoIkOR8W.jpg",
+        "title": "Offspring",
+        "type": "tv"
+      },
+      {
+        "id": 65938,
+        "posterPath": "/wC2haqeBgfwdgL71QJkEzHelenl.jpg",
+        "title": "Heartbeat",
+        "type": "tv"
+      },
+      {
+        "id": 21762,
+        "posterPath": "/9KjKLJrrUI1sU9bNsQaQ5H8kTyY.jpg",
+        "title": "Parenthood",
+        "type": "tv"
+      },
+      {
+        "id": 5325,
+        "posterPath": "/vycEpFfopE9M6AjCEubMOnrYSKm.jpg",
+        "title": "Army Wives",
+        "type": "tv"
+      },
+      {
+        "id": 95004,
+        "posterPath": "/l0u0L1ekz6VVBvbZDWM1XizNEes.jpg",
+        "title": "Tyler Perry's The Oval",
+        "type": "tv"
+      },
+      {
+        "id": 10860,
+        "posterPath": "/2392PwVEfsMOMgYD5q0KaRWbjhP.jpg",
+        "title": "Road to Avonlea",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 6,
+    "writers": []
+  },
+  "fetchedAt": 1798572650023,
   "gapDays": null,
   "genres": [
     {
@@ -166,7 +318,24 @@
     }
   ],
   "id": 36409,
-  "keywords": [],
+  "keywords": [
+    "nurse",
+    "surgeon",
+    "workplace",
+    "hospital",
+    "doctor",
+    "human relationship",
+    "surgery",
+    "doctor patient relationship",
+    "emergency room",
+    "personal growth",
+    "medical drama",
+    "emergency medicine",
+    "medical",
+    "medical ethics",
+    "medical intern",
+    "professional rivalry"
+  ],
   "languages": [
     {
       "code": "ja",
@@ -174,21 +343,14 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-11-30",
-    "episodeNumber": 8,
-    "id": 8167090,
-    "name": "Episode 8",
+    "airDate": "2026-12-21",
+    "episodeNumber": 11,
+    "id": 8265144,
+    "name": "Episode 11",
     "overview": "",
     "seasonNumber": 6
   },
-  "nextEpisodeToAir": {
-    "airDate": "2026-12-07",
-    "episodeNumber": 9,
-    "id": 8199382,
-    "name": "Episode 9",
-    "overview": "",
-    "seasonNumber": 6
-  },
+  "nextEpisodeToAir": null,
   "omdb": {
     "actors": [
       "Kazuyuki Aijima",
@@ -208,8 +370,9 @@
   "omdbCheckedAt": 1797133486846,
   "originalTitle": "救命病棟24時",
   "overview": "Dr. Shindo seems cold, but is a competent surgeon. He is also an ER doctor capable of accurate decisions and treatment, who always tries to see things from the patient’s side. Although once retired from his profession, he one day discovers someone in need of help, who he treats and rushes to the Kohoku Medical University Emergency Center. This incident encourages him to once again work as an ER doctor. Confrontation erupts between female doctor Tamaki, and Shindo, now a just-arrived ER doctor.\n\nWhile this human drama depicts the relationships among doctors and nurses, it appeals emotionally to viewers on the subject of life.",
-  "popularity": 34.1964,
+  "popularity": 29.4251,
   "posterPath": "/ndJNopwRr3YAswtSUpcBk2inHhy.jpg",
+  "primaryTrailer": null,
   "rating": 7.4,
   "regionGaps": {
     "AE": {
@@ -248,7 +411,7 @@
     }
   },
   "runtime": 54,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2002-01-01",
@@ -300,7 +463,7 @@
     },
     {
       "airDate": "2026-10-12",
-      "episodeCount": 9,
+      "episodeCount": 11,
       "name": "Season 6",
       "overview": "",
       "posterPath": "/zlvPQOHRuThkVMgrEDrbKbxZqpU.jpg",
@@ -315,5 +478,39 @@
   "type": "tv",
   "videos": [],
   "voteCount": 7,
-  "watchProviders": {}
+  "watchProviders": {
+    "GB": {
+      "ads": [],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 337,
+          "logoPath": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
+          "name": "Disney Plus"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/tv/36409-jiu-ming-bing-dong-24-shi/watch?locale=GB",
+      "rent": []
+    },
+    "US": {
+      "ads": [],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 337,
+          "logoPath": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
+          "name": "Disney Plus"
+        },
+        {
+          "id": 15,
+          "logoPath": "/liS0wrb71JJQaA3aAx1CqdXl04v.png",
+          "name": "Hulu"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/tv/36409-jiu-ming-bing-dong-24-shi/watch?locale=US",
+      "rent": []
+    }
+  }
 }

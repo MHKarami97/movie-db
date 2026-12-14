@@ -1,5 +1,5 @@
 {
-  "backdropPath": "/6D7xmI8NJJMJKCsN1wH5oQdP64w.jpg",
+  "backdropPath": "/xlTMX5GMqe2LIPbUwKJ5dHFhVyv.jpg",
   "cast": [
     {
       "character": "Dr Gemma Foster",
@@ -12,6 +12,12 @@
       "id": 216425,
       "name": "Bertie Carvel",
       "profilePath": "/mubZZIs58TGlEeOG9foMPQAPxOa.jpg"
+    },
+    {
+      "character": "Tom Foster",
+      "id": 1696753,
+      "name": "Tom Taylor",
+      "profilePath": "/pEDSmASONpB9FKLgb354fVpHBm3.jpg"
     }
   ],
   "companies": [
@@ -27,6 +33,14 @@
       "name": "United Kingdom"
     }
   ],
+  "crew": [
+    {
+      "id": 1257471,
+      "job": "Creator",
+      "name": "Mike Bartlett",
+      "profilePath": null
+    }
+  ],
   "digitalDate": "2015-09-09",
   "episodes": {
     "3": [
@@ -34,23 +48,23 @@
         "airDate": "2027-01-01",
         "episodeNumber": 1,
         "name": "Episode 1",
-        "overview": "",
-        "stillPath": null,
+        "overview": "Over ten years have passed since Dr Gemma Foster’s 'perfect marriage' shattered into pieces. As her wedding day fast approaches, a fresh start is on the horizon.",
+        "stillPath": "/opRVFNAr9jJSHaDrcVMM4JnO4fo.jpg",
         "voteAverage": 0
       },
       {
-        "airDate": null,
+        "airDate": "2027-01-03",
         "episodeNumber": 2,
         "name": "Episode 2",
-        "overview": "",
+        "overview": "Reeling from the fallout of her wedding, Gemma’s nearest and dearest rush to her side. But she knows she’s been betrayed. Are they all what they seem?",
         "stillPath": null,
         "voteAverage": 0
       },
       {
-        "airDate": null,
+        "airDate": "2027-01-10",
         "episodeNumber": 3,
         "name": "Episode 3",
-        "overview": "",
+        "overview": "Determined to get her life back on track, Gemma searches for answers. But an unexpected discovery forces her to confront just how deep the betrayal really goes.",
         "stillPath": null,
         "voteAverage": 0
       },
@@ -76,7 +90,111 @@
     "imdbId": "tt4602768",
     "wikidataId": "Q16988855"
   },
-  "fetchedAt": 1796086182626,
+  "extra": {
+    "backdrops": [
+      "/xlTMX5GMqe2LIPbUwKJ5dHFhVyv.jpg",
+      "/hz3gNDpsoeRnMf5maTXQ7ufQv3L.jpg",
+      "/d4riJ53B37ZSKNAFeZqqFI1gj5q.jpg",
+      "/6D7xmI8NJJMJKCsN1wH5oQdP64w.jpg",
+      "/5xzuuhRm8EQv8xo2pX6CwtlFaGE.jpg",
+      "/s0VKN7BPsaU5nwTR21OgHFCTklV.jpg",
+      "/eZ4q5vkfWdTbM4yfZO3qgQmn3d.jpg"
+    ],
+    "creators": [
+      "Mike Bartlett"
+    ],
+    "directors": [],
+    "episodesCount": 15,
+    "homepage": "http://www.bbc.co.uk/programmes/b094m5t9",
+    "lastAirDate": "2017-10-03",
+    "networks": [
+      "BBC One"
+    ],
+    "posters": [
+      "/7xJvnUXjyIodNphAdZeqj3sYG3Q.jpg",
+      "/gJiaterDM3tZ2yioR24RzJpLhzD.jpg",
+      "/rgrIxPycREadCJCtyf2B94xBjQ7.jpg",
+      "/pT5dMdnDLRvcl5w2rTMWdtA8W7L.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 61463,
+        "posterPath": "/8scKJeu6GoxMqpt7UO5aMeU0TOn.jpg",
+        "title": "The Affair",
+        "type": "tv"
+      },
+      {
+        "id": 138455,
+        "posterPath": "/gXxY9JQOXFBmedggz2fu5YKjIm.jpg",
+        "title": "Fatal Attraction",
+        "type": "tv"
+      },
+      {
+        "id": 79053,
+        "posterPath": "/vOxXjqBNGXTjZeYCsEebljiDkLj.jpg",
+        "title": "The Split",
+        "type": "tv"
+      },
+      {
+        "id": 126280,
+        "posterPath": "/kfcJl5e8CRWDU7e4vX6uNABPRbS.jpg",
+        "title": "Sex/Life",
+        "type": "tv"
+      },
+      {
+        "id": 112077,
+        "posterPath": "/wlsivaJuU6HScCFKcgv1cgtdmQt.jpg",
+        "title": "Scenes from a Marriage",
+        "type": "tv"
+      },
+      {
+        "id": 90399,
+        "posterPath": "/yZR31jvMgGwG4i0Z6Jee2iRUHyI.jpg",
+        "title": "Ambitions",
+        "type": "tv"
+      },
+      {
+        "id": 156401,
+        "posterPath": "/hxDaeEiH3JeACOTQdiZys8tse7.jpg",
+        "title": "Fleishman Is in Trouble",
+        "type": "tv"
+      },
+      {
+        "id": 241372,
+        "posterPath": "/sdJLbucggwGj8NdX0UN2zt1Vwmn.jpg",
+        "title": "56 Days",
+        "type": "tv"
+      },
+      {
+        "id": 67384,
+        "posterPath": "/b7ygC3GRaq4xc0nkWdGnydtMfvD.jpg",
+        "title": "Goliath",
+        "type": "tv"
+      },
+      {
+        "id": 58937,
+        "posterPath": "/bC42ksckQpjfck2BZ5McaEDN4pk.jpg",
+        "title": "Masters of Sex",
+        "type": "tv"
+      },
+      {
+        "id": 205272,
+        "posterPath": "/v9p9VbljJdJ9GjLqp3l5YpWJ8HO.jpg",
+        "title": "Reasonable Doubt",
+        "type": "tv"
+      },
+      {
+        "id": 71715,
+        "posterPath": "/wpgg6G3UHXepH2Zgpt4W60d6gxR.jpg",
+        "title": "Good Girls",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 3,
+    "writers": []
+  },
+  "fetchedAt": 1798864194628,
   "gapDays": null,
   "genres": [
     {
@@ -85,7 +203,12 @@
     }
   ],
   "id": 63913,
-  "keywords": [],
+  "keywords": [
+    "infidelity",
+    "divorce",
+    "extramarital affair",
+    "abortion"
+  ],
   "languages": [
     {
       "code": "en",
@@ -105,7 +228,7 @@
     "episodeNumber": 1,
     "id": 7701684,
     "name": "Episode 1",
-    "overview": "",
+    "overview": "Over ten years have passed since Dr Gemma Foster’s 'perfect marriage' shattered into pieces. As her wedding day fast approaches, a fresh start is on the horizon.",
     "seasonNumber": 3
   },
   "omdb": {
@@ -135,8 +258,9 @@
   "omdbCheckedAt": 1797133486846,
   "originalTitle": "Doctor Foster",
   "overview": "داستان سریال در مورد دکتر “جما فاستر” می باشد که به شوهر خود مشکوک می شود و در پی یافتن حقیقت است …",
-  "popularity": 6.6661,
-  "posterPath": "/gJiaterDM3tZ2yioR24RzJpLhzD.jpg",
+  "popularity": 7.6958,
+  "posterPath": "/7xJvnUXjyIodNphAdZeqj3sYG3Q.jpg",
+  "primaryTrailer": null,
   "rating": 7,
   "regionGaps": {
     "AE": {
@@ -175,13 +299,13 @@
     }
   },
   "runtime": 54,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2015-09-09",
       "episodeCount": 5,
       "name": "Series 1",
-      "overview": "",
+      "overview": "A trusted GP sees her charmed life explode when she suspects her husband of an affair.",
       "posterPath": "/yrZ6m96MuD6yOQb7jjAMALdyWgM.jpg",
       "seasonNumber": 1
     },
@@ -196,8 +320,8 @@
     {
       "airDate": "2027-01-01",
       "episodeCount": 5,
-      "name": "Season 3",
-      "overview": "Ten years ago, on discovering her husband Simon was having an affair, Gemma Foster enacted a masterful revenge. But the fallout was devastating when her 15-year-old son Tom disappeared. Now, in series three, Gemma is still a GP, still in the same house, but on the brink of a fresh start: she has met someone new and is getting married. But as the wedding day draws closer, and friends and family gather, shadows from the past begin to re-emerge threatening both her happiness and her reputation. As Gemma fights to protect those she loves and expose whoever’s intent on hurting her, will she be able to put the past to bed, dispense justice, and claim the future she deserves, before it is too late?",
+      "name": "Series 3",
+      "overview": "Ten years on, can Dr Gemma Foster finally lay her demons to rest?",
       "posterPath": null,
       "seasonNumber": 3
     }
@@ -212,38 +336,43 @@
   },
   "type": "tv",
   "videos": [],
-  "voteCount": 173,
+  "voteCount": 177,
   "watchProviders": {
     "GB": {
       "ads": [],
       "buy": [
         {
           "id": 2,
-          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logoPath": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "name": "Apple TV Store"
         },
         {
           "id": 10,
-          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logoPath": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "name": "Amazon Video"
         },
         {
           "id": 130,
-          "logoPath": "/nNkZ1JKe6vNhzti14KiKEUWHE6H.png",
+          "logoPath": "/uF182ClYT4AyO1BsaEQFzzwVOMp.png",
           "name": "Sky Store"
         }
       ],
       "flatrate": [
         {
           "id": 29,
-          "logoPath": "/1Yvl9eP3pmktqChitnFhHJHcBtX.png",
+          "logoPath": "/7L69AJEV6705lUXM3ZtJdkTlo3N.png",
           "name": "Sky Go"
+        },
+        {
+          "id": 38,
+          "logoPath": "/s01ixaHuRH3Cga8QhlgGkPF8ZjZ.png",
+          "name": "BBC iPlayer"
         }
       ],
       "free": [
         {
           "id": 38,
-          "logoPath": "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png",
+          "logoPath": "/s01ixaHuRH3Cga8QhlgGkPF8ZjZ.png",
           "name": "BBC iPlayer"
         }
       ],
@@ -255,56 +384,46 @@
       "buy": [
         {
           "id": 10,
-          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logoPath": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "name": "Amazon Video"
         },
         {
           "id": 2,
-          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logoPath": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "name": "Apple TV Store"
         },
         {
           "id": 3,
-          "logoPath": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logoPath": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "name": "Google Play Movies"
         },
         {
           "id": 7,
-          "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logoPath": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "name": "Fandango At Home"
         }
       ],
       "flatrate": [
         {
-          "id": 1825,
-          "logoPath": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
-          "name": "HBO Max Amazon Channel"
-        },
-        {
           "id": 1852,
-          "logoPath": "/r5LXOt96llVEmgwAQeheJuxUaMR.png",
+          "logoPath": "/5BAKAIBQc3vcQ1Omz0W8PAoEEIS.png",
           "name": "Britbox Apple TV channel"
         },
         {
           "id": 151,
-          "logoPath": "/eZeWGG6DDIi4Kmu1z9RfTeZtqZX.png",
+          "logoPath": "/nOQY4OdpY4S19XqX3z4jm3FrjM7.png",
           "name": "BritBox"
         },
         {
           "id": 197,
-          "logoPath": "/dneArfNvYnCY0LQwDs6n0wVLpPh.png",
+          "logoPath": "/m6yqD0bxwIkxiJhJSS9jOb1p0dY.png",
           "name": "BritBox Amazon Channel"
-        },
-        {
-          "id": 1899,
-          "logoPath": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
-          "name": "HBO Max"
         }
       ],
       "free": [
         {
           "id": 212,
-          "logoPath": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png",
+          "logoPath": "/qlHxyyvtFt5M101P1ELnVUI6IGR.png",
           "name": "Hoopla"
         }
       ],

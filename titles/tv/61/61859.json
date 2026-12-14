@@ -26,6 +26,12 @@
       "profilePath": "/vA6E9d9BZVvp7su4W77fpv5vmC3.jpg"
     },
     {
+      "character": "Jed Marshall",
+      "id": 1133349,
+      "name": "Elizabeth Debicki",
+      "profilePath": "/rQfaJSFkOWDrANc1G6liK9O4wy3.jpg"
+    },
+    {
       "character": "Basil Karapetian",
       "id": 75074,
       "name": "Paul Chahidi",
@@ -60,6 +66,24 @@
       "id": 1470511,
       "name": "Slavko Sobin",
       "profilePath": "/rynYUXrsjQ8fjVo7H82VP49qrGt.jpg"
+    },
+    {
+      "character": "",
+      "id": 19116,
+      "name": "Aure Atika",
+      "profilePath": "/1jK3B2T1FTHmM2DPmQt6EzZgAYL.jpg"
+    },
+    {
+      "character": "",
+      "id": 1590759,
+      "name": "Noah Jupe",
+      "profilePath": "/xbswZN0SHgeCbyo5GQ0xfZKH3vs.jpg"
+    },
+    {
+      "character": "",
+      "id": 2441,
+      "name": "Tom Hollander",
+      "profilePath": "/cqZiJsImFZ6TaeShRRg49AZ9TyT.jpg"
     }
   ],
   "companies": [
@@ -75,7 +99,7 @@
     },
     {
       "id": 13241,
-      "logoPath": null,
+      "logoPath": "/vqYDR5NcZmAg8hzxDGB8748Cnan.png",
       "name": "Demarest Films"
     },
     {
@@ -111,11 +135,133 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     },
     {
       "code": "ES",
       "name": "Spain"
+    }
+  ],
+  "crew": [
+    {
+      "id": 972989,
+      "job": "Executive Producer",
+      "name": "Michele Wolkoff",
+      "profilePath": null
+    },
+    {
+      "id": 2354301,
+      "job": "Executive Producer",
+      "name": "Tessa Inkelaar",
+      "profilePath": null
+    },
+    {
+      "id": 1973564,
+      "job": "Executive Producer",
+      "name": "Joe Tsai",
+      "profilePath": null
+    },
+    {
+      "id": 1973565,
+      "job": "Executive Producer",
+      "name": "Arthur Wang",
+      "profilePath": null
+    },
+    {
+      "id": 1054301,
+      "job": "Executive Producer",
+      "name": "Adrián Guerra",
+      "profilePath": "/4ZfybKJ722RJh8lnEY24TKgsCtt.jpg"
+    },
+    {
+      "id": 1978459,
+      "job": "Executive Producer",
+      "name": "Georgi Banks-Davies",
+      "profilePath": null
+    },
+    {
+      "id": 4805312,
+      "job": "Executive Producer",
+      "name": "Chris Rice",
+      "profilePath": null
+    },
+    {
+      "id": 3086901,
+      "job": "Executive Producer",
+      "name": "Gaynor Holmes",
+      "profilePath": null
+    },
+    {
+      "id": 1789956,
+      "job": "Producer",
+      "name": "Matthew Patnick",
+      "profilePath": null
+    },
+    {
+      "id": 5913516,
+      "job": "Executive Producer",
+      "name": "Clare Cornwell",
+      "profilePath": null
+    },
+    {
+      "id": 45546,
+      "job": "Original Music Composer",
+      "name": "Federico Jusid",
+      "profilePath": "/gK4EkeVqDvxuIMlNZB1SZSaGIFS.jpg"
+    },
+    {
+      "id": 1011,
+      "job": "Executive Producer",
+      "name": "Susanne Bier",
+      "profilePath": "/tVp2J7hMAgJnaXtQojFN3VTVYaY.jpg"
+    },
+    {
+      "id": 41419,
+      "job": "Executive Producer",
+      "name": "Hugh Laurie",
+      "profilePath": "/akArncggHnusP5jxzMBKmJDRrMo.jpg"
+    },
+    {
+      "id": 43558,
+      "job": "Executive Producer",
+      "name": "Stephen Garrett",
+      "profilePath": null
+    },
+    {
+      "id": 132350,
+      "job": "Executive Producer",
+      "name": "Stephen Cornwell",
+      "profilePath": null
+    },
+    {
+      "id": 1281632,
+      "job": "Executive Producer",
+      "name": "Simon Cornwell",
+      "profilePath": null
+    },
+    {
+      "id": 91606,
+      "job": "Executive Producer",
+      "name": "Tom Hiddleston",
+      "profilePath": "/mclHxMm8aPlCPKptP67257F5GPo.jpg"
+    },
+    {
+      "id": 1209168,
+      "job": "Executive Producer",
+      "name": "William D. Johnson",
+      "profilePath": null
+    },
+    {
+      "id": 79886,
+      "job": "Executive Producer",
+      "name": "David Farr",
+      "profilePath": "/gIovbZGYf45bX40ZISa6zVcTIGg.jpg"
+    },
+    {
+      "id": 79886,
+      "job": "Creator",
+      "name": "David Farr",
+      "profilePath": "/gIovbZGYf45bX40ZISa6zVcTIGg.jpg"
     }
   ],
   "digitalDate": "2016-02-21",
@@ -127,7 +273,7 @@
         "name": "Episode 1",
         "overview": "Pine's past resurfaces after a chance sighting. He's pulled into a deadly conspiracy reaching from Colombia's jungles to the heart of MI6.",
         "stillPath": "/cSlQHQ8oah5yrMrgzl93FuYhppi.jpg",
-        "voteAverage": 7.3
+        "voteAverage": 7.4
       },
       {
         "airDate": "2026-01-04",
@@ -135,7 +281,7 @@
         "name": "Episode 2",
         "overview": "Pine is on the run and using a new identity. Under the name Matthew Ellis, he travels to Colombia to get inside Teddy dos Santos's operation and uncover the mystery of the Cartagena shipment.",
         "stillPath": "/qLi8AHz6CD0uhd8FZ74aClHATqc.jpg",
-        "voteAverage": 7.2
+        "voteAverage": 7.3
       },
       {
         "airDate": "2026-01-11",
@@ -151,7 +297,7 @@
         "name": "Episode 4",
         "overview": "Pine has the proof he needs to expose the British-backed overthrow of the Colombian government. But Teddy no longer trusts Matthew Ellis, and Gilberto Hanson is on his tail.",
         "stillPath": "/4ne2Z5JZCv8CPQPIHtfDOZcFYER.jpg",
-        "voteAverage": 7.5
+        "voteAverage": 7.6
       },
       {
         "airDate": "2026-01-25",
@@ -177,7 +323,128 @@
     "twitterId": "NightManagerAMC",
     "wikidataId": "Q19865538"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/2vAOdruqvx9GojXxKi3xVsZZvKU.jpg",
+      "/aXWcM42J2Uo7GclEUS1PAsTYYH0.jpg",
+      "/s5KCFgIthv8op0kwamCLrge5V9x.jpg",
+      "/lJoaiZcYMc8RkmPLROcdS2WQxn9.jpg",
+      "/b3tSrlWmEZYb0nzTwZLgisccc6X.jpg",
+      "/1xfNJ0DE8MrLagLWHc3fYGfdgTU.jpg",
+      "/86Lac0EmcXyKM40MC9yjRHI62hk.jpg",
+      "/2MpdDVzvVvGvyQUFawoGnVp2WZd.jpg"
+    ],
+    "certification": "TV-MA",
+    "creators": [
+      "David Farr"
+    ],
+    "directors": [],
+    "episodesCount": 12,
+    "homepage": "https://www.bbc.co.uk/programmes/p0fty7vj",
+    "lastAirDate": "2026-02-01",
+    "networks": [
+      "BBC One"
+    ],
+    "posters": [
+      "/1MccRnw41qQjREuZkovqP2UX1i3.jpg",
+      "/f99GnEDXsfF3sicqZzSqjzQutAB.jpg",
+      "/2jQekIDFgxEvCruj5o5aVLZAaPY.jpg",
+      "/iUTzJeO6IzieSG7RD2z0CUo3DDw.jpg",
+      "/nGzq5ksTqhoiuERLsNbPiwxPp8m.jpg",
+      "/6v88Gh8k0F6wLPpv28XQQcpeOrK.jpg",
+      "/kgCegkICjNFlBssTo1TAjwrYfjD.jpg",
+      "/44rWa1J3AbUyj031Yi2UbB65aIl.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 213306,
+        "posterPath": "/6hhKdavCEZi8d584ZtIrQIrBvZI.jpg",
+        "title": "Cross",
+        "type": "tv"
+      },
+      {
+        "id": 95480,
+        "posterPath": "/AdYr4DjOgXvDUMwu6vEhZy1Rnxk.jpg",
+        "title": "Slow Horses",
+        "type": "tv"
+      },
+      {
+        "id": 129552,
+        "posterPath": "/4c5yUNcaff4W4aPrkXE6zr7papX.jpg",
+        "title": "The Night Agent",
+        "type": "tv"
+      },
+      {
+        "id": 72748,
+        "posterPath": "/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
+        "title": "Strike",
+        "type": "tv"
+      },
+      {
+        "id": 71146,
+        "posterPath": "/xgmkmT4Uik4QpvRipYUxcqNx5yR.jpg",
+        "title": "Condor",
+        "type": "tv"
+      },
+      {
+        "id": 114922,
+        "posterPath": "/AcrDB32TqpAGwvQFbICALGxSzn3.jpg",
+        "title": "Citadel",
+        "type": "tv"
+      },
+      {
+        "id": 294607,
+        "posterPath": "/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+        "title": "Trinity",
+        "type": "tv"
+      },
+      {
+        "id": 225385,
+        "posterPath": "/srlsyEfIBz2MNWBndVc3opOaNGS.jpg",
+        "title": "Black Doves",
+        "type": "tv"
+      },
+      {
+        "id": 220801,
+        "posterPath": "/Ertv4WLEyHgi8zN4ldOKgPcGAZ.jpg",
+        "title": "Fool Me Once",
+        "type": "tv"
+      },
+      {
+        "id": 156819,
+        "posterPath": "/zb5MArsrMxK4mSSLzUmbfcXAc60.jpg",
+        "title": "Rabbit Hole",
+        "type": "tv"
+      },
+      {
+        "id": 292741,
+        "posterPath": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+        "title": "Nocturne",
+        "type": "tv"
+      },
+      {
+        "id": 4046,
+        "posterPath": "/5kODxCYihuM49oQWke6GfHdsRT6.jpg",
+        "title": "Spooks",
+        "type": "tv"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Reno",
+        "content": "**Get in and get him. It's not that simple!**\r\n\r\nSEASON 01:\r\n\r\nThe British television series has a special status in me. Usually they won't disappoint me, particularly one under the banner of the BBC. I was expecting it, and also it took time for me to give it a try. After so many months delay, I finally saw and liked it. One of the best secret intelligence-thriller. When it comes to the basic narrative, there's nothing new. You know it's a man was sent to get close to the international criminal and pass all the details to the security agency. Yeah, it's that simple, yet a bit differently done in here.\r\n\r\nIt is a mini-series with six episodes and each one was like an individual film in a spy film franchise. Yeah, that would have not been a bad idea. Surely it would have been one of the best films of its kind. Anyway, the narration shifts its locations all over the world in each episode. There's no preserved secret in the tale, everything was told in a straightforward narration. But comes to the point whenever it needed. Then what makes it so powerful is the performances, especially all the lead ones, including, Tom Hiddleton, Hugh Laurie, Elizabeth Debicki, Olivian Colman and a few others.\r\n\r\nThe night manager in one of the leading hotels in Cairo unexpectedly gets into an international criminal affair. But he escapes unhurt, except hurt in the heart. Following that, a few years later on the different part of the world, again he meets the same gang and this time he tries to d",
+        "url": "https://www.themoviedb.org/review/598ca948c3a3686b6e000d7d"
+      },
+      {
+        "author": "MovieGuys",
+        "content": "In spite of the fact this series falls under the auspices of BBC, an organisation I have little regard for these days, \"The Night Manager\" is a winner.\r\n\r\nDerived from the novel by John le Carré, the first season was simply excellent. A great espionage thriller, with a reserved, sophisticated performance from Tom Hiddleston in the lead role. All backed by a supporting cast of capable actors and top-notch production values. \r\n\r\nThere's really very little to dislike here, save perhaps the message, that British three letter intelligence agencies, are somehow a benign presence, on the world stage. \r\n\r\nSeason two is shaping up promisingly too. I just hope it doesn't end up being a reiteration, of the first season with new faces, in a new setting.\r\n\r\nIn summary, \"The Night Manager\" is the BBC the way I wish it was all the time. Quality storytelling, an excellent cast and stellar production values. A must watch, if you like espionage thrillers.",
+        "url": "https://www.themoviedb.org/review/6964884c325a8ea32bdc48b8"
+      }
+    ],
+    "seasonsCount": 2,
+    "writers": []
+  },
+  "fetchedAt": 1798393370260,
   "gapDays": null,
   "genres": [
     {
@@ -194,7 +461,15 @@
     }
   ],
   "id": 61859,
-  "keywords": [],
+  "keywords": [
+    "spy",
+    "based on novel or book",
+    "undercover",
+    "espionage",
+    "arms dealer",
+    "neo-noir",
+    "spy thriller"
+  ],
   "languages": [
     {
       "code": "en",
@@ -214,9 +489,49 @@
     "seasonNumber": 2
   },
   "nextEpisodeToAir": null,
+  "omdb": {
+    "actors": [
+      "Tom Hiddleston",
+      "Hugh Laurie",
+      "Olivia Colman"
+    ],
+    "awards": "Won 2 Primetime Emmys. 27 wins & 55 nominations total",
+    "country": "United Kingdom, United States",
+    "fetchedAt": 1798393424150,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "imdbId": "tt1399664",
+    "imdbRating": 8,
+    "imdbVotes": 143329,
+    "language": "English, French, Arabic, Spanish, Turkish, Latvian",
+    "plot": "The night manager of a Cairo hotel is recruited to infiltrate an arms dealer's inner circle.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODA1NDA1ODUtNGM0Ny00NWZkLTlhZmYtMzQ3NDk2OWZjNjMzXkEyXkFqcGc@._V1_QL75_UX380_CR0,57,380,562_.jpg",
+    "rated": "TV-14",
+    "released": "19 Apr 2016",
+    "runtimeMinutes": 358,
+    "totalSeasons": "2",
+    "writers": [
+      "David Farr"
+    ],
+    "year": "2016–"
+  },
+  "omdbCheckedAt": 1798393424150,
   "originalTitle": "The Night Manager",
   "overview": "داستان این سریال در مورد شخصیت جاناتان پاین (با بازی هیدلستون) که یک سرباز سابق بریتانیایی و مسئول پذیرش شیفت شب در یک هتل مجلل است، ساخته شده. پاین با زنی فرانسوی-عرب به نام سوفی آشنا میشود که او اطلاعاتی از ریچارد آنسلو روپر که یک دلال بازار سیاه با تخصص در زمینه ی اسلحه است، به او می دهد تا او این اسناد مجرمانه را به سازمان اطلاعات مخفی بریتانیا منتقل کند. سوفی به دلیل خیانت به روپر کشته میشود و پاین به صورت جاسوس با همکاری با سازمان اطلاعات مخفی بریتانیا در صدد نفوذ به دار و دسته ی روپر و گرفتن انتقام سوفی بر می آید …",
+  "popularity": 26.5801,
   "posterPath": "/1MccRnw41qQjREuZkovqP2UX1i3.jpg",
+  "primaryTrailer": {
+    "key": "g-ZcaKdvML8",
+    "language": "en",
+    "name": "The Night Manager: Trailer - BBC",
+    "official": true,
+    "publishedAt": "2016-01-22T18:18:52.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7.7,
   "regionGaps": {
     "AE": {
@@ -255,7 +570,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2016-02-21",
@@ -286,78 +601,75 @@
   "videos": [
     {
       "key": "g-ZcaKdvML8",
+      "language": "en",
       "name": "The Night Manager: Trailer - BBC",
       "official": true,
+      "publishedAt": "2016-01-22T18:18:52.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "ZoJ3lu03jug",
+      "language": "en",
       "name": "AMC Global Official Trailer",
       "official": false,
+      "publishedAt": "2016-01-20T00:45:52.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 1422,
+  "voteCount": 1466,
   "watchProviders": {
-    "AE": {
-      "ads": [],
-      "buy": [],
-      "flatrate": [
-        {
-          "id": 119,
-          "logoPath": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
-          "name": "Amazon Prime Video"
-        }
-      ],
-      "free": [],
-      "link": "https://www.themoviedb.org/tv/61859-the-night-manager/watch?locale=AE",
-      "rent": []
-    },
     "GB": {
       "ads": [],
       "buy": [
         {
           "id": 2,
-          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logoPath": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "name": "Apple TV Store"
         },
         {
           "id": 10,
-          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logoPath": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "name": "Amazon Video"
         },
         {
           "id": 130,
-          "logoPath": "/nNkZ1JKe6vNhzti14KiKEUWHE6H.png",
+          "logoPath": "/uF182ClYT4AyO1BsaEQFzzwVOMp.png",
           "name": "Sky Store"
         }
       ],
       "flatrate": [
         {
           "id": 9,
-          "logoPath": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logoPath": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "name": "Amazon Prime Video"
         },
         {
           "id": 337,
-          "logoPath": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "logoPath": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
           "name": "Disney Plus"
         },
         {
           "id": 29,
-          "logoPath": "/1Yvl9eP3pmktqChitnFhHJHcBtX.png",
+          "logoPath": "/7L69AJEV6705lUXM3ZtJdkTlo3N.png",
           "name": "Sky Go"
         },
         {
+          "id": 38,
+          "logoPath": "/s01ixaHuRH3Cga8QhlgGkPF8ZjZ.png",
+          "name": "BBC iPlayer"
+        },
+        {
           "id": 2100,
-          "logoPath": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "logoPath": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
           "name": "Amazon Prime Video with Ads"
         }
       ],
       "free": [
         {
           "id": 38,
-          "logoPath": "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png",
+          "logoPath": "/s01ixaHuRH3Cga8QhlgGkPF8ZjZ.png",
           "name": "BBC iPlayer"
         }
       ],
@@ -369,41 +681,41 @@
       "buy": [
         {
           "id": 10,
-          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logoPath": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "name": "Amazon Video"
         },
         {
           "id": 2,
-          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logoPath": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "name": "Apple TV Store"
         },
         {
           "id": 3,
-          "logoPath": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logoPath": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "name": "Google Play Movies"
         },
         {
           "id": 7,
-          "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logoPath": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "name": "Fandango At Home"
         }
       ],
       "flatrate": [
         {
           "id": 9,
-          "logoPath": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logoPath": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "name": "Amazon Prime Video"
         },
         {
           "id": 2100,
-          "logoPath": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "logoPath": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
           "name": "Amazon Prime Video with Ads"
         }
       ],
       "free": [
         {
           "id": 191,
-          "logoPath": "/cltb8XKan9ierp23ItPmCOcVLRa.png",
+          "logoPath": "/tz5X8LglTKvLbpnCYU15b3IybRY.png",
           "name": "Kanopy"
         }
       ],

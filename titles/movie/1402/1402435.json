@@ -68,7 +68,106 @@
   "externalIds": {
     "imdbId": "tt33398476"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/gMmgg0MfLw1pGCZ2BbTNoaE75yq.jpg",
+      "/rQ3NASNAvIDvJXUE1Be2VVhGMKs.jpg",
+      "/oEIM02egZBEECcRkcTwqW0468Kh.jpg",
+      "/wG8zZHU6vWMwwuoTwHJG5q19sbt.jpg",
+      "/uXJVscNRWMJsFYAZymL6Py4ASnP.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Nick Funess"
+    ],
+    "homepage": "http://silience.us",
+    "networks": [],
+    "posters": [
+      "/j2t1BzgqKszVREDAwrp4CbR7t0g.jpg",
+      "/wt4oMvOsTNUfNR28qd1bifJr4Po.jpg",
+      "/vkKxs6TkILSDXai8UxnsxKbv3vI.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 24109,
+        "posterPath": "/obBXkCU29eRzbVX5erjrAxugOpN.jpg",
+        "title": "Fun with Dick and Jane",
+        "type": "movie"
+      },
+      {
+        "id": 28333,
+        "posterPath": "/c15TotHYrXPZSzjZCBfbup3fz4V.jpg",
+        "title": "The Ladies Man",
+        "type": "movie"
+      },
+      {
+        "id": 30982,
+        "posterPath": "/t0pypZoo4cofVb9gnupegzju59V.jpg",
+        "title": "The Tramp",
+        "type": "movie"
+      },
+      {
+        "id": 42305,
+        "posterPath": "/9YAdqb4ZJEdmNRFOMV2Gt50DDkn.jpg",
+        "title": "Who's Minding the Store?",
+        "type": "movie"
+      },
+      {
+        "id": 74510,
+        "posterPath": "/jk7C5sIDHSGiJjBQz6bmPNP1WOF.jpg",
+        "title": "Kevin Hart: Laugh at My Pain",
+        "type": "movie"
+      },
+      {
+        "id": 45523,
+        "posterPath": "/8mJMrrT4tkfZLMFvKQ0Hq6jlXbp.jpg",
+        "title": "Louis C.K.: Hilarious",
+        "type": "movie"
+      },
+      {
+        "id": 590872,
+        "posterPath": "/cGGBMp1VD2LhfKsoQbFAoz4hFmv.jpg",
+        "title": "Nate Bargatze: The Tennessee Kid",
+        "type": "movie"
+      },
+      {
+        "id": 320996,
+        "posterPath": "/gXuT1R89O9Z07dI9dnEHm2lhODr.jpg",
+        "title": "Iliza Shlesinger: Freezing Hot",
+        "type": "movie"
+      },
+      {
+        "id": 57873,
+        "posterPath": "/1cgCUrEvonEhVenrSdj9laOa5zU.jpg",
+        "title": "The Girl Most Likely To...",
+        "type": "movie"
+      },
+      {
+        "id": 471515,
+        "posterPath": "/m7prbaNnkmPlW3u87Yf8QYeJeNf.jpg",
+        "title": "Adventures in Public School",
+        "type": "movie"
+      },
+      {
+        "id": 6393,
+        "posterPath": "/q3yEyOqJ5e3vAjK70qTnBMnmgYy.jpg",
+        "title": "Taking Care of Business",
+        "type": "movie"
+      },
+      {
+        "id": 289339,
+        "posterPath": "/ijpc2gcdK5xrBX8uMYefh2S5378.jpg",
+        "title": "Chelsea Peretti: One of the Greats",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Nick Funess"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -77,7 +176,13 @@
     }
   ],
   "id": 1402435,
-  "keywords": [],
+  "keywords": [
+    "dark comedy",
+    "hijinks",
+    "sex comedy",
+    "dramedy",
+    "hang out"
+  ],
   "languages": [
     {
       "code": "en",
@@ -129,7 +234,7 @@
     }
   },
   "runtime": 78,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "It might feel like pure bliss.",
   "theatricalDate": "2026-12-03",

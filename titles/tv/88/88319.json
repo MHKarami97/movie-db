@@ -30,6 +30,12 @@
       "id": 1907243,
       "name": "Zhen Wang",
       "profilePath": "/oX0JkT8skvJTELCYvpZCwRz4EZA.jpg"
+    },
+    {
+      "character": "Heixiu (voice)",
+      "id": 6691741,
+      "name": "Ai Suo",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -50,6 +56,26 @@
       "name": "China"
     }
   ],
+  "crew": [
+    {
+      "id": 2377386,
+      "job": "Writer",
+      "name": "MTJJ",
+      "profilePath": "/efpX3wZCpQ24uzUpKrWHxQXhc2m.jpg"
+    },
+    {
+      "id": 2377386,
+      "job": "Director",
+      "name": "MTJJ",
+      "profilePath": "/efpX3wZCpQ24uzUpKrWHxQXhc2m.jpg"
+    },
+    {
+      "id": 2377386,
+      "job": "Creator",
+      "name": "MTJJ",
+      "profilePath": "/efpX3wZCpQ24uzUpKrWHxQXhc2m.jpg"
+    }
+  ],
   "digitalDate": "2011-03-17",
   "episodes": {
     "2": [
@@ -67,7 +93,7 @@
         "name": "Episode 2",
         "overview": "",
         "stillPath": null,
-        "voteAverage": 0
+        "voteAverage": 9
       },
       {
         "airDate": "2026-11-13",
@@ -75,7 +101,7 @@
         "name": "Episode 3",
         "overview": "",
         "stillPath": null,
-        "voteAverage": 0
+        "voteAverage": 8
       },
       {
         "airDate": "2026-11-20",
@@ -83,7 +109,7 @@
         "name": "Episode 4",
         "overview": "",
         "stillPath": null,
-        "voteAverage": 0
+        "voteAverage": 9
       },
       {
         "airDate": "2026-11-27",
@@ -91,7 +117,7 @@
         "name": "Episode 5",
         "overview": "",
         "stillPath": null,
-        "voteAverage": 0
+        "voteAverage": 9
       },
       {
         "airDate": "2026-12-04",
@@ -99,7 +125,7 @@
         "name": "Episode 6",
         "overview": "",
         "stillPath": null,
-        "voteAverage": 0
+        "voteAverage": 9
       }
     ]
   },
@@ -109,7 +135,104 @@
     "twitterId": "lxhcat",
     "wikidataId": "Q15915049"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/zAozwV3l9bvcGzDUsDYvbOryBKY.jpg"
+    ],
+    "creators": [
+      "MTJJ"
+    ],
+    "directors": [
+      "MTJJ"
+    ],
+    "episodesCount": 52,
+    "homepage": "https://www.bilibili.com/bangumi/media/md1733",
+    "lastAirDate": "2026-12-04",
+    "networks": [
+      "bilibili"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 107371,
+        "posterPath": "/1ZUiYywoHiNTgzIN8vBOxxcxzj0.jpg",
+        "title": "A Will Eternal",
+        "type": "tv"
+      },
+      {
+        "id": 280078,
+        "posterPath": "/kJD5I0pvRCNhMvLTfI1rZHciCEf.jpg",
+        "title": "The All-Devouring Whale: Homecoming",
+        "type": "tv"
+      },
+      {
+        "id": 67063,
+        "posterPath": "/i3Vg5SKaWWNjMvK3CsuK5itIrzG.jpg",
+        "title": "Hitori No Shita - The Outcast",
+        "type": "tv"
+      },
+      {
+        "id": 37606,
+        "posterPath": "/VYnnyA2hyxi3VUPgCA71mMtt69.jpg",
+        "title": "The Amazing World of Gumball",
+        "type": "tv"
+      },
+      {
+        "id": 101172,
+        "posterPath": "/dShQsQFLSivwCIRjC7crsnznPXY.jpg",
+        "title": "Swallowed Star",
+        "type": "tv"
+      },
+      {
+        "id": 139162,
+        "posterPath": "/xEs5BtxbbMw9hFonWS6dxctaexw.jpg",
+        "title": "Yao-Chinese Folktales",
+        "type": "tv"
+      },
+      {
+        "id": 102788,
+        "posterPath": "/txl5QH4S5ZfwteAVBY4nteYxzxD.jpg",
+        "title": "Fog Hill of Five Elements",
+        "type": "tv"
+      },
+      {
+        "id": 236534,
+        "posterPath": "/dVLIVEyXxDwPG8geMMdySWBx31q.jpg",
+        "title": "Tales of Herding Gods",
+        "type": "tv"
+      },
+      {
+        "id": 100363,
+        "posterPath": "/wZUio8U3OwiNOAE33naAFmeHRUQ.jpg",
+        "title": "The Three-Body Problem in Minecraft",
+        "type": "tv"
+      },
+      {
+        "id": 79141,
+        "posterPath": "/mSLSrOndwNoompAARPHBaxF2E6E.jpg",
+        "title": "Scissor Seven",
+        "type": "tv"
+      },
+      {
+        "id": 106402,
+        "posterPath": "/1BaTP3cWQdnla6IhFWCuFEw7svo.jpg",
+        "title": "All Saints Street",
+        "type": "tv"
+      },
+      {
+        "id": 232230,
+        "posterPath": "/c8fHePq3yTn3WvZd4hupkHwsjm5.jpg",
+        "title": "Lord of Mysteries",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 2,
+    "writers": [
+      "MTJJ"
+    ]
+  },
+  "fetchedAt": 1798745029865,
   "gapDays": null,
   "genres": [
     {
@@ -122,33 +245,60 @@
     }
   ],
   "id": 88319,
-  "keywords": [],
+  "keywords": [
+    "cat",
+    "black cat",
+    "fantasy",
+    "passionate",
+    "donghua",
+    "催泪"
+  ],
   "languages": [
     {
       "code": "zh",
-      "name": "Mandarin"
+      "name": "Chinese"
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-30",
-    "episodeNumber": 41,
-    "id": 6803610,
-    "name": "Episode 41",
+    "airDate": "2026-12-04",
+    "episodeNumber": 46,
+    "id": 8169035,
+    "name": "Episode 46",
     "overview": "",
     "seasonNumber": 1
   },
-  "nextEpisodeToAir": {
-    "airDate": "2026-11-06",
-    "episodeNumber": 2,
-    "id": 7976425,
-    "name": "Episode 2",
-    "overview": "",
-    "seasonNumber": 2
+  "nextEpisodeToAir": null,
+  "omdb": {
+    "actors": [
+      "Jiayi Li",
+      "Yuntu Cao",
+      "Xin Shan"
+    ],
+    "country": "China",
+    "fetchedAt": 1798745088480,
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "imdbId": "tt10912430",
+    "imdbRating": 8,
+    "imdbVotes": 182,
+    "language": "Chinese, Mandarin",
+    "plot": "A cat spirit, while stealing the framed Heavenly Bright Pearl, was injured heavily by Diting and turned back into a cat. While wandering the streets, he was adopted by Luo Xiaobai and became Luo Xiaohei. Their story begins now.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BM2Q2NzcxYjktNTU1Yi00MThiLTljYWEtZWEyNzE5YjYyNDkyXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "17 Mar 2011",
+    "totalSeasons": "1",
+    "writers": [],
+    "year": "2011–2021"
   },
+  "omdbCheckedAt": 1798745088480,
   "originalTitle": "罗小黑战记",
   "overview": "The story begins on a rainy night, when a homeless little black cat is brought home by a young girl Luo Xiaobai. She names the cat Luo Xiao Hei. However, Luo Xiao Hei is no ordinary cat: he is a supernatural entity that hosts several small creatures called Heixiu. As Luo Xiao Hei new life soon threatened by the mysterious Diting, who commands three winged wolves.",
+  "popularity": 21.1984,
   "posterPath": "/1BfuESuEwnahwRwIXQeLLv87lB.jpg",
-  "rating": 9.2,
+  "primaryTrailer": null,
+  "rating": 9.1,
   "regionGaps": {
     "AE": {
       "digitalDate": "2011-03-17",
@@ -186,7 +336,7 @@
     }
   },
   "runtime": 7,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2011-07-10",
@@ -198,7 +348,7 @@
     },
     {
       "airDate": "2011-03-17",
-      "episodeCount": 45,
+      "episodeCount": 46,
       "name": "Season 1",
       "overview": "",
       "posterPath": "/1BfuESuEwnahwRwIXQeLLv87lB.jpg",
@@ -220,6 +370,6 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 24,
+  "voteCount": 26,
   "watchProviders": {}
 }

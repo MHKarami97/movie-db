@@ -58,11 +58,61 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     },
     {
       "code": "ZA",
       "name": "South Africa"
+    }
+  ],
+  "crew": [
+    {
+      "id": 56891,
+      "job": "Executive Producer",
+      "name": "Rachel Talalay",
+      "profilePath": "/zPK5SDFQO9BFOp5I9knh1pCQlEs.jpg"
+    },
+    {
+      "id": 165433,
+      "job": "Executive Producer",
+      "name": "Josh Cole",
+      "profilePath": null
+    },
+    {
+      "id": 3071788,
+      "job": "Producer",
+      "name": "Sarah-Kate Fenelon",
+      "profilePath": null
+    },
+    {
+      "id": 6489,
+      "job": "Original Music Composer",
+      "name": "David Arnold",
+      "profilePath": "/uMpcUexKclVxIex8aXXXOfmzVbO.jpg"
+    },
+    {
+      "id": 68333,
+      "job": "Director of Photography",
+      "name": "Gavin Finney",
+      "profilePath": null
+    },
+    {
+      "id": 3007662,
+      "job": "Executive Producer",
+      "name": "Rob Wilkins",
+      "profilePath": null
+    },
+    {
+      "id": 152111,
+      "job": "Executive Producer",
+      "name": "Douglas Mackinnon",
+      "profilePath": "/kR6osUTjwCJeGnEKYpdZfIDjHpU.jpg"
+    },
+    {
+      "id": 23446,
+      "job": "Creator",
+      "name": "Neil Gaiman",
+      "profilePath": "/wXPREg2zhD9gsycde7AoMebVyfA.jpg"
     }
   ],
   "digitalDate": "2019-05-31",
@@ -74,7 +124,7 @@
         "name": "The Finale",
         "overview": "Aziraphale, now Supreme Archangel, seeks Crowley's help as plans for the Second Coming take a surprising yet dangerous turn. Can the angel and demon reconcile their differences before it's too late?",
         "stillPath": "/23dwKY9Xr5Easpp6gbkixpY25xA.jpg",
-        "voteAverage": 7.9
+        "voteAverage": 7.7
       }
     ]
   },
@@ -85,7 +135,133 @@
     "twitterId": "GoodOmensPrime",
     "wikidataId": "Q43377320"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/dQCKc5NKeKOGAQusk2FdctGB9k5.jpg",
+      "/rrXjD8joNCqRTJxhuzCuREZcv0U.jpg",
+      "/27NT9eFrupXbMaXok0eRKIEpSKR.jpg",
+      "/2B6sJHCgsEwt8bmyHB5q0tgE95O.jpg",
+      "/niD0fmbFfUe0iwwbDC9x4MTMLIR.jpg",
+      "/kRHjPXG3TQzN2m6jZgVu7bl0zFh.jpg",
+      "/n1azE1GHPpUrJOMkCahx3P7HGye.jpg",
+      "/859kwPm0ok14bchfJIJKsTarbQj.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [
+      "Neil Gaiman"
+    ],
+    "directors": [],
+    "episodesCount": 13,
+    "homepage": "https://www.amazon.com/dp/B0H3KLZ761",
+    "lastAirDate": "2026-05-13",
+    "networks": [
+      "Prime Video"
+    ],
+    "posters": [
+      "/nO68XVx5of8hlBwEOGOkPC8Mveu.jpg",
+      "/omgCpyBV5sUT8AkeIcEwdPPgKZC.jpg",
+      "/1ibIjP6puA4y2SfCn9icSehHrBu.jpg",
+      "/oTnKosXBFQLOnF6w41P1xXQIhhy.jpg",
+      "/kR3vMfHvoiYArNSQSpsm2byeys2.jpg",
+      "/hzEzugrfagYisxQXemGEuI4zcQA.jpg",
+      "/vaqZsoIu9lqz2PVAkeTlLRB2OK2.jpg",
+      "/7qly08VPX4R2gY79GApVk5Q0ew0.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 60685,
+        "posterPath": "/2rBiS2m5hZbTSxorXQmUcbt2cTU.jpg",
+        "title": "Dominion",
+        "type": "tv"
+      },
+      {
+        "id": 1622,
+        "posterPath": "/8iixmfGx5EIFPdpNvB2JvI3VIqX.jpg",
+        "title": "Supernatural",
+        "type": "tv"
+      },
+      {
+        "id": 93740,
+        "posterPath": "/tg9I5pOY4M9CKj8U0cxVBTsm5eh.jpg",
+        "title": "Foundation",
+        "type": "tv"
+      },
+      {
+        "id": 90802,
+        "posterPath": "/q54qEgagGOYCq5D1903eBVMNkbo.jpg",
+        "title": "The Sandman",
+        "type": "tv"
+      },
+      {
+        "id": 103768,
+        "posterPath": "/rgMfhcrVZjuy5b7Pn0KzCRCEnMX.jpg",
+        "title": "Sweet Tooth",
+        "type": "tv"
+      },
+      {
+        "id": 64394,
+        "posterPath": "/x6ZCpAPDTAHuNxBGq5nU4nqpfYA.jpg",
+        "title": "Outcast",
+        "type": "tv"
+      },
+      {
+        "id": 67861,
+        "posterPath": "/jsBaMDKtE7BikyFI8v59YlwwhIu.jpg",
+        "title": "Midnight, Texas",
+        "type": "tv"
+      },
+      {
+        "id": 60743,
+        "posterPath": "/gQ3bA1DBKyZwkDCHJFEAT0MkKpu.jpg",
+        "title": "Constantine",
+        "type": "tv"
+      },
+      {
+        "id": 71914,
+        "posterPath": "/ihBi24EIr5kwAeY2PqmsgAcCj4n.jpg",
+        "title": "The Wheel of Time",
+        "type": "tv"
+      },
+      {
+        "id": 62264,
+        "posterPath": "/9tNtSk46s3f1ePr59p0JG6uacc8.jpg",
+        "title": "Ash vs Evil Dead",
+        "type": "tv"
+      },
+      {
+        "id": 86550,
+        "posterPath": "/xJvTO2fLOQWwJlQ4MAt7rP8Yno0.jpg",
+        "title": "Y: The Last Man",
+        "type": "tv"
+      },
+      {
+        "id": 64230,
+        "posterPath": "/ey1WQajA25E5sFGHSApcqSWUSEc.jpg",
+        "title": "Preacher",
+        "type": "tv"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "r96sk",
+        "content": "**SEASON ONE REVIEW:**\r\n<i>!only watched two episodes!</i>\r\n\r\nNot for me. I'm evidently in the minority, but I found this a disappointing watch; even after only two episodes.\r\n\r\nFirst off, it's nothing to do with the (amusing) religion outcry about <em>'Good Omens'</em>. If anything, I applaud them for having fun with it. However, I found everything about it from a television show perspective a chore to sit through. I like Michael Sheen and David Tennant as actors, especially the former, but neither of them fit their roles here in my opinion. Sheen feels like he's holding back, while Tennant's performance comes across as a Bill Nighy impersonation at times - a partly tongue-in-cheek comment, but kinda not. I didn't sense any chemistry between the two, either.\r\n\r\nThe special effects are average, some of the enhanced (?) backgrounds look weak. The humour is alright, if forced. I also found the show remains on scenes for too long. For example, there's one involving three babies which they build as some sort of quick, smart, sleight of hand thing but choose to play it out in such a drawn out and obvious manner - it needed to be much more snappier, which sums up my overall feelings for this show.\r\n\r\nAs noted at the top, I am evidently in a small crowd in terms of my thoughts for this. Each to their own, I respect everyone's opinions, but I honestly didn't connect to it unfortunately. Who knows, perhaps I'll give it another chance later in life but I doubt it.",
+        "url": "https://www.themoviedb.org/review/5fc3deef63536a003f26a33a"
+      },
+      {
+        "author": "GenerationofSwine",
+        "content": "I loved the book, so much so that in college I was the dork that knew what classical composers the demon attributed to which rock songs. I thought it was one of the most hilarious books I ever read.\r\n\r\nAnd it has been a while since I picked it up again, but I don't remember the book being pretentious.\r\n\r\nYet the show feels pretentious, the humor isn't really fun, it isn't a hysterical satire that works on multiple levels...it's kind of just snooty.\r\n\r\nThe book felt like it was made for everyone, but the show feels a bit elitist\r\n\r\nAnd honestly that's a shame, I was really excited about it",
+        "url": "https://www.themoviedb.org/review/63bf8330e16e5a0092b34e48"
+      },
+      {
+        "author": "MovieGuys",
+        "content": "The Omens are not good for the second season of this series.\r\n\r\nWhilst the first season was funny, satirical, wryly insightful and witty, season two falls from grace. Predictably, \"the message\" is shoved in your face in episode one and doesn't go away. Alternative lifestyles/sexuality, feminism, diversity, blah blah blah.\r\n\r\nWhen it gets round to the actual story its a timid and muted affair, that's at times hysterical in a bad way and in my view, wholly unfunny. Not even the talents of David Tennant and co can lift this out of the pit of mediocrity and lecturing pettiness, its hurled itself into.\r\n\r\nI managed two episodes before calling it a day.\r\n\r\nIn summary, its beyond me how materiel with so much promise can be made so uninspiring and dull but there you have it. In short, I found it oscillated between being lecturing, hysterical, tedious, timid and above all, thoroughly unfunny.",
+        "url": "https://www.themoviedb.org/review/64c6f80563e6fb0138da3591"
+      }
+    ],
+    "seasonsCount": 3,
+    "writers": []
+  },
+  "fetchedAt": 1798657038425,
   "gapDays": null,
   "genres": [
     {
@@ -102,7 +278,19 @@
     }
   ],
   "id": 71915,
-  "keywords": [],
+  "keywords": [
+    "angel",
+    "prophecy",
+    "based on novel or book",
+    "anti-christ",
+    "end of the world",
+    "armageddon",
+    "demon",
+    "lgbt",
+    "witch hunt",
+    "end of times",
+    "four horsemen of the apocalypse"
+  ],
   "languages": [
     {
       "code": "en",
@@ -145,8 +333,17 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Good Omens",
   "overview": "در داستان هولناک آرماگدون، یک فرشته، یک دیو، یک دجال یازده ساله و یک جادوگر عذاب آور وجود دارد. در این مینی سریال کراولی و ازیرافیل که به شیوه‌ی زندگی روی زمین علاقه‌مند شده‌اند ، نمی‌خواهند که دنیا به پایان برسد و به همین منظور تصمیم می‌گیرند تا جلوی پایان دنیا را بگیرند. اما....",
-  "popularity": 29.3223,
+  "popularity": 18.5344,
   "posterPath": "/nO68XVx5of8hlBwEOGOkPC8Mveu.jpg",
+  "primaryTrailer": {
+    "key": "On0RbFjh8tI",
+    "language": "en",
+    "name": "Good Omens | Official Trailer | Amazon Original",
+    "official": true,
+    "publishedAt": "2019-05-30T11:33:48.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 8,
   "regionGaps": {
     "AE": {
@@ -185,7 +382,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2019-05-31",
@@ -224,24 +421,33 @@
   "videos": [
     {
       "key": "On0RbFjh8tI",
+      "language": "en",
       "name": "Good Omens | Official Trailer | Amazon Original",
       "official": true,
+      "publishedAt": "2019-05-30T11:33:48.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "BsrPO8qslBE",
+      "language": "en",
       "name": "Opening Title Sequence",
       "official": true,
+      "publishedAt": "2019-02-13T22:25:06.000Z",
+      "size": 1080,
       "type": "Opening Credits"
     },
     {
       "key": "zgSZzkFM-Yc",
+      "language": "en",
       "name": "An Inside Look at “Good Omens”",
       "official": true,
+      "publishedAt": "2018-07-21T00:59:51.000Z",
+      "size": 1080,
       "type": "Featurette"
     }
   ],
-  "voteCount": 2462,
+  "voteCount": 2511,
   "watchProviders": {
     "AE": {
       "ads": [],
@@ -249,7 +455,7 @@
       "flatrate": [
         {
           "id": 119,
-          "logoPath": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logoPath": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "name": "Amazon Prime Video"
         }
       ],
@@ -263,12 +469,12 @@
       "flatrate": [
         {
           "id": 9,
-          "logoPath": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logoPath": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "name": "Amazon Prime Video"
         },
         {
           "id": 2100,
-          "logoPath": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "logoPath": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
           "name": "Amazon Prime Video with Ads"
         }
       ],
@@ -282,12 +488,12 @@
       "flatrate": [
         {
           "id": 9,
-          "logoPath": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logoPath": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "name": "Amazon Prime Video"
         },
         {
           "id": 2100,
-          "logoPath": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "logoPath": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
           "name": "Amazon Prime Video with Ads"
         }
       ],

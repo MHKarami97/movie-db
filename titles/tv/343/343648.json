@@ -1,6 +1,43 @@
 {
   "backdropPath": null,
-  "cast": [],
+  "cast": [
+    {
+      "character": "Lilly Morgan",
+      "id": 6489758,
+      "name": "Mia Sterling",
+      "profilePath": null
+    },
+    {
+      "character": "Luka Morgan",
+      "id": 6489757,
+      "name": "Ethan Cole Hayes",
+      "profilePath": null
+    },
+    {
+      "character": "Leo Morgan",
+      "id": 6461903,
+      "name": "Brandon Cherubin Worthington",
+      "profilePath": null
+    },
+    {
+      "character": "Maya Weir",
+      "id": 6489770,
+      "name": "Evelyn Park",
+      "profilePath": null
+    },
+    {
+      "character": "Damien Jones",
+      "id": 6697459,
+      "name": "Lucus Taylor Brown",
+      "profilePath": null
+    },
+    {
+      "character": "Sabrina Jones",
+      "id": 6697464,
+      "name": "Kaylee Neveah Bonquite",
+      "profilePath": null
+    }
+  ],
   "companies": [],
   "countries": [],
   "digitalDate": "2027-10-28",
@@ -113,7 +150,94 @@
     ]
   },
   "externalIds": {},
-  "fetchedAt": 1795640243421,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 13,
+    "networks": [
+      "DailyMotion"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 288673,
+        "posterPath": "/6mUMquPQBFJGqTACS3Azkwwrx8d.jpg",
+        "title": "Carrie",
+        "type": "tv"
+      },
+      {
+        "id": 65988,
+        "posterPath": "/qnIaDelA81dmFaXrhpz6M6dpGSD.jpg",
+        "title": "Wynonna Earp",
+        "type": "tv"
+      },
+      {
+        "id": 3471,
+        "posterPath": "/vc6kIm1FUNIgF85um9GUh94cdOv.jpg",
+        "title": "Big Wolf on Campus",
+        "type": "tv"
+      },
+      {
+        "id": 253372,
+        "posterPath": "/4MwXkOAMd9ObxdacasPFM32n9dZ.jpg",
+        "title": "The Institute",
+        "type": "tv"
+      },
+      {
+        "id": 89572,
+        "posterPath": "/cBXeSqUE4reXkGvs3lUls8M9J72.jpg",
+        "title": "Nancy Drew",
+        "type": "tv"
+      },
+      {
+        "id": 69629,
+        "posterPath": "/nshCqszjTNuqhrB53vrSqWO18sE.jpg",
+        "title": "The Gifted",
+        "type": "tv"
+      },
+      {
+        "id": 63174,
+        "posterPath": "/ekZobS8isE6mA53RAiGDG93hBxL.jpg",
+        "title": "Lucifer",
+        "type": "tv"
+      },
+      {
+        "id": 63210,
+        "posterPath": "/66YHvvVduC21xcMXPpBBF0ywyVZ.jpg",
+        "title": "Shadowhunters",
+        "type": "tv"
+      },
+      {
+        "id": 71912,
+        "posterPath": "/AoGsDM02UVt0npBA8OvpDcZbaMi.jpg",
+        "title": "The Witcher",
+        "type": "tv"
+      },
+      {
+        "id": 66190,
+        "posterPath": "/pYnRJuBPEqZO1o4fcxBTgmKNHfy.jpg",
+        "title": "Marvel's Cloak & Dagger",
+        "type": "tv"
+      },
+      {
+        "id": 254653,
+        "posterPath": "/zeynuCJTLvZBpNYtAzi5clXfBiq.jpg",
+        "title": "The Thundermans: Undercover",
+        "type": "tv"
+      },
+      {
+        "id": 84647,
+        "posterPath": "/mxOlnFEQMpxjIltr9Ox06iyjjvK.jpg",
+        "title": "The Society",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [],
   "id": 343648,
@@ -130,8 +254,9 @@
   },
   "originalTitle": "My Babysitter's a Vampire: The New Blood",
   "overview": "Fifteen years after the original supernatural showdown in Whitechapel, the town’s ancient protective seals begin to fracture. When a new wave of paranormal threats emerges from the Westdale tunnels, three teenagers—carrying the secret supernatural legacies of Whitechapel’s original protectors—must band together to master their inherited powers, survive high school, and keep the town from falling into darkness.",
-  "popularity": 0.1909,
+  "popularity": 0.541,
   "posterPath": null,
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -170,7 +295,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2027-10-28",

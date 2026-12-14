@@ -55,6 +55,26 @@
       "name": "China"
     }
   ],
+  "crew": [
+    {
+      "id": 1553652,
+      "job": "Screenplay",
+      "name": "Dong Zhe",
+      "profilePath": "/58NDpeNIEAygjZeYj3zc8he2Zsr.jpg"
+    },
+    {
+      "id": 1855783,
+      "job": "Director",
+      "name": "Yang Lei",
+      "profilePath": "/gkUD5ttKWZhfJPfea0WIOlHmwQD.jpg"
+    },
+    {
+      "id": 2161928,
+      "job": "Original Music Composer",
+      "name": "Chen Xueran",
+      "profilePath": null
+    }
+  ],
   "digitalDate": "2026-01-23",
   "episodes": {
     "1": [
@@ -64,7 +84,7 @@
         "name": "Episode 1",
         "overview": "As war fractures the realm, young Qian Hongchu stumbles into a web of corruption and maritime intrigue. In the north, Zhao Kuangyin begins questioning a brutal political order that will shape both their fates.",
         "stillPath": "/eQH3G5oBThu2XgoD9TV2kj2jr2D.jpg",
-        "voteAverage": 6
+        "voteAverage": 6.5
       },
       {
         "airDate": "2026-01-23",
@@ -72,7 +92,7 @@
         "name": "Episode 2",
         "overview": "After a palace fire exposes rot within Wuyue’s treasury, succession tensions erupt. As King Qian Yuanguan dies, factions move quickly — and Qian Hongchu finds himself caught between family loyalty and rising ambition.",
         "stillPath": "/wJI1BNlJmCAuBVjINM2h4t6YgLW.jpg",
-        "voteAverage": 6
+        "voteAverage": 6.5
       },
       {
         "airDate": "2026-01-23",
@@ -80,7 +100,7 @@
         "name": "Episode 3",
         "overview": "With the throne newly claimed by Qian Hongzuo, blood is spilled to silence rivals. When Qian Hongchu secretly calls on Huanglong Island for aid, Wuyue faces a naval standoff that tests the limits of royal authority.",
         "stillPath": "/mA6oWYjUuyP5KBqyytsjQzoQDF4.jpg",
-        "voteAverage": 6
+        "voteAverage": 6.5
       },
       {
         "airDate": "2026-01-23",
@@ -440,7 +460,7 @@
         "name": "Episode 48",
         "overview": "In the twilight of an era, history reckons with the choices of Zhao Kuangyin and Qian Hongchu. Their decisions — forged in war and tempered by restraint — define the foundation of a dynasty.",
         "stillPath": "/nIGYzPBYoMJehXkpiDzahSwVZCy.jpg",
-        "voteAverage": 0
+        "voteAverage": 9
       }
     ]
   },
@@ -448,7 +468,113 @@
     "imdbId": "tt32561981",
     "wikidataId": "Q138314565"
   },
-  "fetchedAt": 1793554197690,
+  "extra": {
+    "backdrops": [
+      "/c5mwcq4lvp96cHPgAWE1uxdwxkR.jpg",
+      "/uXV6cJ8uR2KS8DKPcntq8DZlbCj.jpg",
+      "/wVoiIzAG7AAMbtZS9TaaerAeOU5.jpg",
+      "/ob0iermtJZMQtQQchHQnv7Uhrut.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Yang Lei"
+    ],
+    "episodesCount": 48,
+    "homepage": "https://www.iqiyi.com/v_16rpoa9tnuk.html",
+    "lastAirDate": "2026-02-12",
+    "networks": [
+      "iQiyi",
+      "CCTV-1",
+      "Mango TV",
+      "Tencent Video"
+    ],
+    "posters": [
+      "/quh6T0dBamRxifyetbFWjnHri0j.jpg",
+      "/iyNX24M6MEimY8lsZOLlnsoq7zr.jpg",
+      "/eXxUEedwMQVQ2XimUK1MyBtDyla.jpg",
+      "/wMsALOjWmrGDeQVeWzBWifly6oc.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 300146,
+        "posterPath": "/lneFeeibBiJu7NpPlD3XUUb1pgI.jpg",
+        "title": "Where the Mask Ends",
+        "type": "tv"
+      },
+      {
+        "id": 63333,
+        "posterPath": "/8eJf0hxgIhE6QSxbtuNCekTddy1.jpg",
+        "title": "The Last Kingdom",
+        "type": "tv"
+      },
+      {
+        "id": 254482,
+        "posterPath": "/vMwB4BNicfWJl0JhU7YQApcoiHE.jpg",
+        "title": "The Vendetta of An",
+        "type": "tv"
+      },
+      {
+        "id": 272484,
+        "posterPath": "/8F97uO5i7mZ29n447TK2cj24B4L.jpg",
+        "title": "Fated Hearts",
+        "type": "tv"
+      },
+      {
+        "id": 226186,
+        "posterPath": "/mkhWfnBNf6oVEmiLzccZTvafWA6.jpg",
+        "title": "My Journey to You",
+        "type": "tv"
+      },
+      {
+        "id": 202876,
+        "posterPath": "/liT1qsjEoVjZRZbigDH72xIhA4C.jpg",
+        "title": "A Dream of Splendor",
+        "type": "tv"
+      },
+      {
+        "id": 211180,
+        "posterPath": "/aWXqzX8ZJ7KDLn2FjYAiem8DRy9.jpg",
+        "title": "Belgravia: The Next Chapter",
+        "type": "tv"
+      },
+      {
+        "id": 73117,
+        "posterPath": "/5T3VJOF4ti3ep6JXqSgyzSGdv0h.jpg",
+        "title": "Knightfall",
+        "type": "tv"
+      },
+      {
+        "id": 250988,
+        "posterPath": "/cDjJBbJcOj7PsWAveLFdSa4J8zJ.jpg",
+        "title": "House of Guinness",
+        "type": "tv"
+      },
+      {
+        "id": 71391,
+        "posterPath": "/7heJBp8sjGEt8wFwpo2c1w4LLhi.jpg",
+        "title": "Jamestown",
+        "type": "tv"
+      },
+      {
+        "id": 130147,
+        "posterPath": "/guScvEfq9QpnRwCjzYwQFbSSIr7.jpg",
+        "title": "Immortal Samsara",
+        "type": "tv"
+      },
+      {
+        "id": 240445,
+        "posterPath": "/unalYN9lT9h9b5UgTxGo1CoS7fj.jpg",
+        "title": "Coroner's Diary",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": [
+      "Dong Zhe"
+    ]
+  },
+  "fetchedAt": 1798657038425,
   "gapDays": null,
   "genres": [
     {
@@ -457,11 +583,17 @@
     }
   ],
   "id": 279446,
-  "keywords": [],
+  "keywords": [
+    "historical fiction",
+    "historical drama",
+    "costume drama",
+    "10th century",
+    "five dynasties and ten kingdoms period"
+  ],
   "languages": [
     {
       "code": "zh",
-      "name": "Mandarin"
+      "name": "Chinese"
     }
   ],
   "lastEpisodeToAir": {
@@ -473,10 +605,45 @@
     "seasonNumber": 1
   },
   "nextEpisodeToAir": null,
+  "omdb": {
+    "actors": [
+      "Bai Yu",
+      "Yawen Zhu",
+      "Haoming Yu"
+    ],
+    "awards": "1 win total",
+    "country": "China",
+    "fetchedAt": 1798657093859,
+    "genres": [
+      "Drama",
+      "History"
+    ],
+    "imdbId": "tt32561981",
+    "imdbRating": 7.7,
+    "imdbVotes": 88,
+    "language": "Chinese",
+    "plot": "The series follows Qian Hongchu of the Wuyue Kingdom, charting his youth and his accomplishment of \"Na Tu Gui Song.\" Through a young monarch's eyes, it shows how the chaotic Five Dynasties shifted from fragmentation to unification.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTVlMzFiNTEtNzkyMi00YTJjLWE2NjgtNWJjZGQ5NGE5N2JmXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "23 Jan 2026",
+    "totalSeasons": "1",
+    "writers": [],
+    "year": "2026–"
+  },
+  "omdbCheckedAt": 1798657093859,
   "originalTitle": "太平年",
   "overview": "During the tumultuous period of the Five Dynasties and Ten Kingdoms, three determined youths—Qian Hongshu, Zhao Kuangyin, and Guo Rong—navigate the chaos of political upheaval and war as they strive to overcome the suffering caused by endless conflict.",
+  "popularity": 19.8142,
   "posterPath": "/eXxUEedwMQVQ2XimUK1MyBtDyla.jpg",
-  "rating": 8.8,
+  "primaryTrailer": {
+    "key": "HJdCDtygr2A",
+    "language": "en",
+    "name": "【太平年】定档预告：纳土归宋四海归一！白宇、周雨彤、朱亚文主演历史剧 | Swords into Plowshares - Trailer",
+    "official": false,
+    "publishedAt": "2026-01-22T06:15:43.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 8.6,
   "regionGaps": {
     "AE": {
       "digitalDate": "2026-01-23",
@@ -514,7 +681,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2026-01-23",
@@ -534,25 +701,28 @@
   "videos": [
     {
       "key": "HJdCDtygr2A",
+      "language": "en",
       "name": "【太平年】定档预告：纳土归宋四海归一！白宇、周雨彤、朱亚文主演历史剧 | Swords into Plowshares - Trailer",
       "official": false,
+      "publishedAt": "2026-01-22T06:15:43.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 17,
+  "voteCount": 19,
   "watchProviders": {
     "US": {
       "ads": [
         {
           "id": 344,
-          "logoPath": "/AoNsevRecTdVv4xQEf1oLRGO2yh.png",
+          "logoPath": "/udsddXSp2oJG21S2aFu7yYdJDca.png",
           "name": "Rakuten Viki"
         }
       ],
       "buy": [],
       "flatrate": [],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/279446/watch?locale=US",
+      "link": "https://www.themoviedb.org/tv/279446-tai-ping-nian/watch?locale=US",
       "rent": []
     }
   }

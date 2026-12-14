@@ -1,5 +1,5 @@
 {
-  "backdropPath": null,
+  "backdropPath": "/cGuVX2MiTGu6rRJQ2U8Ag8YENAC.jpg",
   "cast": [],
   "companies": [],
   "countries": [
@@ -494,12 +494,110 @@
     ]
   },
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/cGuVX2MiTGu6rRJQ2U8Ag8YENAC.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 60,
+    "lastAirDate": "2026-12-02",
+    "networks": [
+      "Tencent Video"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 198182,
+        "posterPath": "/ehRRWs1EfeYiX4ysLLapWeKG4Pq.jpg",
+        "title": "Throne of Seal",
+        "type": "tv"
+      },
+      {
+        "id": 46974,
+        "posterPath": "/fuLkBrqnA5hzGkRoSN4lbVbXK0x.jpg",
+        "title": "Max Steel",
+        "type": "tv"
+      },
+      {
+        "id": 1708,
+        "posterPath": "/eKx1OhfVf1Z8CsI1FB1qU4R56Ti.jpg",
+        "title": "Mighty Max",
+        "type": "tv"
+      },
+      {
+        "id": 478,
+        "posterPath": "/dYHburcl1LKnUQrmB7BOUpOiHx.jpg",
+        "title": "Captain Planet and the Planeteers",
+        "type": "tv"
+      },
+      {
+        "id": 225320,
+        "posterPath": "/3wYCKJ5LPq083oyGiL8hYW8SmW8.jpg",
+        "title": "LEGO DREAMZzz",
+        "type": "tv"
+      },
+      {
+        "id": 256695,
+        "posterPath": "/jqY3dj70ffSqKpM8XVUEToOEeLG.jpg",
+        "title": "Regular Show: The Lost Tapes",
+        "type": "tv"
+      },
+      {
+        "id": 2164,
+        "posterPath": "/nkY0h3WxWWKIxrcpUJdziMV3IN3.jpg",
+        "title": "The Marvel Super Heroes",
+        "type": "tv"
+      },
+      {
+        "id": 3303,
+        "posterPath": "/hD2ciSqTHxnvF0MQbJdMBmi6XM4.jpg",
+        "title": "Space Ghost and Dino Boy",
+        "type": "tv"
+      },
+      {
+        "id": 10610,
+        "posterPath": "/8Hfl8qcSw0m4Lh3NMJd3McFB9mC.jpg",
+        "title": "Challenge of the Super Friends",
+        "type": "tv"
+      },
+      {
+        "id": 2129,
+        "posterPath": "/iSPhSejcTf0uLNtltk7Thx8w75Z.jpg",
+        "title": "The Adventures of Jimmy Neutron: Boy Genius",
+        "type": "tv"
+      },
+      {
+        "id": 46848,
+        "posterPath": "/8lN3RNXtCdFMMb6kbpdrmdsuRr2.jpg",
+        "title": "Angry Birds Toons",
+        "type": "tv"
+      },
+      {
+        "id": 261579,
+        "posterPath": "/856MRq23grNxpeVl1PdFgmmLiT0.jpg",
+        "title": "Secret Level",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [
     {
       "id": 16,
       "name": "Animation"
+    },
+    {
+      "id": 10759,
+      "name": "Action & Adventure"
+    },
+    {
+      "id": 10765,
+      "name": "Sci-Fi & Fantasy"
     }
   ],
   "id": 330250,
@@ -507,29 +605,30 @@
   "languages": [
     {
       "code": "zh",
-      "name": "Mandarin"
+      "name": "Chinese"
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-28",
-    "episodeNumber": 33,
-    "id": 7616351,
-    "name": "Episode 33",
+    "airDate": "2026-12-16",
+    "episodeNumber": 47,
+    "id": 7616365,
+    "name": "Episode 47",
     "overview": "",
     "seasonNumber": 1
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-04",
-    "episodeNumber": 34,
-    "id": 7616352,
-    "name": "Episode 34",
+    "airDate": "2026-12-23",
+    "episodeNumber": 48,
+    "id": 7616366,
+    "name": "Episode 48",
     "overview": "",
     "seasonNumber": 1
   },
   "originalTitle": "顾长歌：我！天命大反派",
   "overview": "",
-  "popularity": 0.5602,
+  "popularity": 1.4645,
   "posterPath": "/dMe2EH1GhPCwgovyAKO2G6oDYbr.jpg",
+  "primaryTrailer": null,
   "rating": 6,
   "regionGaps": {
     "AE": {
@@ -568,14 +667,14 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2026-07-15",
       "episodeCount": 60,
       "name": "Season 1",
       "overview": "",
-      "posterPath": null,
+      "posterPath": "/3L0V5DQpzZ95pXK4SBGpnd07KgF.jpg",
       "seasonNumber": 1
     }
   ],

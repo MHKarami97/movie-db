@@ -14,6 +14,7 @@
       "name": "Netherlands"
     }
   ],
+  "crew": [],
   "digitalDate": "2026-02-04",
   "episodes": {
     "1": [
@@ -88,8 +89,8 @@
         "episodeNumber": 1,
         "name": "Episode 1",
         "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
+        "stillPath": "/bqv7zLNyPHac5hx5IBr2aHS6nE3.jpg",
+        "voteAverage": 7
       },
       {
         "airDate": "2027-01-11",
@@ -146,12 +147,121 @@
         "overview": "",
         "stillPath": null,
         "voteAverage": 0
+      },
+      {
+        "airDate": "2027-03-01",
+        "episodeNumber": 9,
+        "name": "Episode 9",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2027-03-08",
+        "episodeNumber": 10,
+        "name": "Episode 10",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
       }
     ],
     "3": []
   },
   "externalIds": {},
-  "fetchedAt": 1795640243421,
+  "extra": {
+    "backdrops": [
+      "/lRSsFB7aRTCunPH2d8WtkY9WYWp.jpg",
+      "/7gwppTY1iwPW8s98ycMiDntAEmH.jpg",
+      "/xPfSI1PHcIS6xhmjgzULGcE9qIt.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 16,
+    "homepage": "https://www.kijk.nl/programmas/de-bogaartjes",
+    "lastAirDate": "2026-03-25",
+    "networks": [
+      "SBS6"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 330,
+        "posterPath": "/WE35ee67i9pzb0yqVIGxz0nSrp.jpg",
+        "title": "Little People, Big World",
+        "type": "tv"
+      },
+      {
+        "id": 62481,
+        "posterPath": "/vY8Bep9K9oFSz0C9gnTVipfBciU.jpg",
+        "title": "Beat Bobby Flay",
+        "type": "tv"
+      },
+      {
+        "id": 11294,
+        "posterPath": "/10XpD4aEOExWcOg9bxCA28NNsMQ.jpg",
+        "title": "Kitchen Nightmares",
+        "type": "tv"
+      },
+      {
+        "id": 61789,
+        "posterPath": "/uUrQfZHcnaSwmW7ZtkLEQ1lmpYl.jpg",
+        "title": "Alaskan Bush People",
+        "type": "tv"
+      },
+      {
+        "id": 18664,
+        "posterPath": "/9OkrZDHC23Q8xc2dKX0yVJDjnLt.jpg",
+        "title": "Cake Boss",
+        "type": "tv"
+      },
+      {
+        "id": 3670,
+        "posterPath": "/xtEQVy408xsVw5ZX6Yu35pwJ1Ja.jpg",
+        "title": "Cops",
+        "type": "tv"
+      },
+      {
+        "id": 29173,
+        "posterPath": "/uzPQ3FvOtmMrvGsNnKPoIJuMJON.jpg",
+        "title": "House Hunters International",
+        "type": "tv"
+      },
+      {
+        "id": 21755,
+        "posterPath": "/3YxmQmoSbv9bXHYWIEDztstZguC.jpg",
+        "title": "Pawn Stars",
+        "type": "tv"
+      },
+      {
+        "id": 90046,
+        "posterPath": "/jw4KDjNmpBnMd7fEjbz9qTUmKJS.jpg",
+        "title": "90 Day Fiancé: The Other Way",
+        "type": "tv"
+      },
+      {
+        "id": 8519,
+        "posterPath": "/bIozzC2YvZPJMe7yTbyFr9Kbz74.jpg",
+        "title": "Man v. Food",
+        "type": "tv"
+      },
+      {
+        "id": 2778,
+        "posterPath": "/4S36URhKU4sBL1gC2B5UxmTlZMl.jpg",
+        "title": "Wheel of Fortune",
+        "type": "tv"
+      },
+      {
+        "id": 133723,
+        "posterPath": "/tEHHfzqHnfNJUp4L30wQeYl2xRo.jpg",
+        "title": "Harry Potter: Hogwarts Tournament of Houses",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 3,
+    "writers": []
+  },
+  "fetchedAt": 1798494833501,
   "gapDays": null,
   "genres": [
     {
@@ -160,7 +270,15 @@
     }
   ],
   "id": 305943,
-  "keywords": [],
+  "keywords": [
+    "restaurant",
+    "den haag",
+    "familie bedrijf",
+    "horeca familie",
+    "organisatie",
+    "kinder boerderij",
+    "klein kinderen"
+  ],
   "languages": [
     {
       "code": "nl",
@@ -185,8 +303,9 @@
   },
   "originalTitle": "De Bogaartjes",
   "overview": "They run seventeen restaurants, have six adult children, four grandchildren, a full-fledged petting zoo, and sixteen dogs: meet the flamboyant Bogaart family. This successful hospitality family, known from the NPO program \"Where Do They Live From?\", opens its doors and takes viewers into their turbulent lives every week, where entrepreneurship, chaos, love, and alpacas alternate at breakneck speed.",
-  "popularity": 0.7812,
+  "popularity": 2.5106,
   "posterPath": "/sshps2hYFEdx9oxoNE1q0mFPuzU.jpg",
+  "primaryTrailer": null,
   "rating": 8.3,
   "regionGaps": {
     "AE": {
@@ -225,7 +344,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2026-02-04",
@@ -237,10 +356,10 @@
     },
     {
       "airDate": "2027-01-04",
-      "episodeCount": 8,
+      "episodeCount": 10,
       "name": "Season 2",
       "overview": "",
-      "posterPath": null,
+      "posterPath": "/lQwXRQJD9SEUnD6jKKzuQ5Ly5cK.jpg",
       "seasonNumber": 2
     },
     {

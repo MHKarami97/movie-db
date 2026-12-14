@@ -18,7 +18,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2019-07-19",
@@ -174,7 +174,115 @@
     "imdbId": "tt10098498",
     "wikidataId": "Q85808694"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/ythTNCIk4jUegUol8nfiXtkDJrG.jpg",
+      "/c4N5qV2cHHKyr8Q8EJy5pzBBDS7.jpg",
+      "/aOsP7F566bCQCrETG97A29sPihf.jpg",
+      "/xKK8iDyt3QrzLQoU6yO3Pf8IZuA.jpg",
+      "/iFSCEiAqV9aklUxMu9zmYIGMKou.jpg",
+      "/aOmkfAWpGHwxBLj5aO41w2ABNTe.jpg",
+      "/6G5mNl1gWHGiDPIXcJGhHDy3R0L.jpg",
+      "/8YC1XRAxXy9Xqqv4rWFLs7PhlS2.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 119,
+    "homepage": "https://www.history.com/shows/the-unxplained",
+    "lastAirDate": "2026-08-28",
+    "networks": [
+      "History"
+    ],
+    "posters": [
+      "/k4jKrJ03pJPyDJgHGQU6au8gpRL.jpg",
+      "/bOUxmaeFFVA5DH5D3VEnTj4Ok5l.jpg",
+      "/eP3eV0J0u5n0ES2k9uRfFBTfa62.jpg",
+      "/reBcoKCf3Nv7KzGd3hDAz4x17p8.jpg",
+      "/vK0Lkl8V0VC6EUlcxdsrWBfIo9Q.jpg",
+      "/jFkLwIWiGqBOWi75DPvLlE6oa5V.jpg",
+      "/xe3OAyNOKF5aRToOd4QRUQKjGWt.jpg",
+      "/kDmX82SUKmR2YPQtxUAKT6bfWMR.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 113085,
+        "posterPath": "/lo2RNy38zs422CaOCUcuaqMmZdc.jpg",
+        "title": "History's Greatest Mysteries",
+        "type": "tv"
+      },
+      {
+        "id": 12258,
+        "posterPath": "/sMVyuelqutkIntNBqjzZSCqS12k.jpg",
+        "title": "Cold Case Files",
+        "type": "tv"
+      },
+      {
+        "id": 76458,
+        "posterPath": "/3CyMU8V6ZdArabPUMHo2K9kjqKn.jpg",
+        "title": "People Magazine Investigates",
+        "type": "tv"
+      },
+      {
+        "id": 11105,
+        "posterPath": "/k7zrsnodHEe3UUdwHG207rjdbrB.jpg",
+        "title": "Forensic Files",
+        "type": "tv"
+      },
+      {
+        "id": 38122,
+        "posterPath": "/iJsBQRZoEehX8biph7XkkFjtoM2.jpg",
+        "title": "Mysteries at the Museum",
+        "type": "tv"
+      },
+      {
+        "id": 15069,
+        "posterPath": "/orhckEZ9DR4uqsMwHDwKFtQ2jNw.jpg",
+        "title": "American Masters",
+        "type": "tv"
+      },
+      {
+        "id": 40919,
+        "posterPath": "/NKIoLkRkP8uygZrUJeglYEKyIV.jpg",
+        "title": "Paranormal Witness",
+        "type": "tv"
+      },
+      {
+        "id": 68901,
+        "posterPath": "/uMLztzfmIFAmmD2BHXVwWGxwfO2.jpg",
+        "title": "Leah Remini: Scientology and the Aftermath",
+        "type": "tv"
+      },
+      {
+        "id": 66185,
+        "posterPath": "/qPVGvTWLsPAPsN4e7U3Qd28HipY.jpg",
+        "title": "The Story of God with Morgan Freeman",
+        "type": "tv"
+      },
+      {
+        "id": 43221,
+        "posterPath": "/25RJm3FmH8to42K5ZT9cGs6KUhY.jpg",
+        "title": "Finding Your Roots",
+        "type": "tv"
+      },
+      {
+        "id": 10184,
+        "posterPath": "/46YGiC5kJhX6ArAwOR8ONwCTgck.jpg",
+        "title": "Snapped",
+        "type": "tv"
+      },
+      {
+        "id": 73320,
+        "posterPath": "/h2aFb4tm7ygeiDC7MUCPNeYDSLy.jpg",
+        "title": "American Monster",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 8,
+    "writers": []
+  },
+  "fetchedAt": 1798086794082,
   "gapDays": null,
   "genres": [
     {
@@ -183,7 +291,17 @@
     }
   ],
   "id": 91371,
-  "keywords": [],
+  "keywords": [
+    "unsolved mystery",
+    "unexplained",
+    "mysterious past",
+    "unsolved",
+    "mysterious messages",
+    "mysterious events",
+    "mysterious object",
+    "unexplainable events",
+    "mysteries"
+  ],
   "languages": [
     {
       "code": "en",
@@ -203,9 +321,35 @@
     "seasonNumber": 8
   },
   "nextEpisodeToAir": null,
+  "omdb": {
+    "actors": [
+      "William Shatner",
+      "Tok Thompson",
+      "Andrew Collins"
+    ],
+    "country": "United States",
+    "fetchedAt": 1797784812358,
+    "genres": [
+      "Documentary"
+    ],
+    "imdbId": "tt10098498",
+    "imdbRating": 7.3,
+    "imdbVotes": 2476,
+    "language": "English",
+    "plot": "The show will explore the facts behind the world's most fascinating, strange and inexplicable mysteries.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjdjNjM0OTItMTlkYS00MjE1LTlmZGYtODllNTZlZTEwMDlkXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "rated": "TV-14",
+    "released": "19 Jul 2019",
+    "totalSeasons": "8",
+    "writers": [],
+    "year": "2019–"
+  },
+  "omdbCheckedAt": 1797784812358,
   "originalTitle": "The UnXplained",
   "overview": "Explore the world’s most fascinating, strange and inexplicable mysteries. Each episode features compelling contributions from scientists, historians, witnesses and experiencers—each seeking to shed light on how the seemingly impossible actually can happen.",
+  "popularity": 13.3827,
   "posterPath": "/k4jKrJ03pJPyDJgHGQU6au8gpRL.jpg",
+  "primaryTrailer": null,
   "rating": 6.7,
   "regionGaps": {
     "AE": {
@@ -244,7 +388,7 @@
     }
   },
   "runtime": 43,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2019-07-19",
@@ -318,22 +462,8 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 36,
+  "voteCount": 37,
   "watchProviders": {
-    "AE": {
-      "ads": [],
-      "buy": [],
-      "flatrate": [
-        {
-          "id": 629,
-          "logoPath": "/3Gfphgh5Uvcvb3IgbwUn79CT8Un.png",
-          "name": "OSN+"
-        }
-      ],
-      "free": [],
-      "link": "https://www.themoviedb.org/tv/91371-the-unxplained/watch?locale=AE",
-      "rent": []
-    },
     "GB": {
       "ads": [],
       "buy": [
@@ -353,6 +483,11 @@
           "id": 29,
           "logoPath": "/1Yvl9eP3pmktqChitnFhHJHcBtX.png",
           "name": "Sky Go"
+        },
+        {
+          "id": 39,
+          "logoPath": "/oFAnvlaEW2KT6J7XM0DXjlWqKu9.png",
+          "name": "Now TV"
         },
         {
           "id": 1710,
@@ -429,6 +564,11 @@
           "id": 2383,
           "logoPath": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
           "name": "Philo"
+        },
+        {
+          "id": 268,
+          "logoPath": "/5VGoQun874KipwsAgtc8eagtIkc.png",
+          "name": "History Vault"
         },
         {
           "id": 1796,

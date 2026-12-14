@@ -11,7 +11,7 @@
   "companies": [
     {
       "id": 2963,
-      "logoPath": null,
+      "logoPath": "/63aCWYQ8L4HLRwEoROy8lfMMDZ3.png",
       "name": "Open Mike Productions"
     },
     {
@@ -106,6 +106,14 @@
         "overview": "The fabulous Maisie Adam introduces comedians Pierre Novellie and Li Jin Hao to the stage.",
         "stillPath": null,
         "voteAverage": 0
+      },
+      {
+        "airDate": "2027-01-12",
+        "episodeNumber": 3,
+        "name": "Episode 3",
+        "overview": "The fabulous Phil Wang introduces comedians Paddy Young and Amy Gledhill to the stage.",
+        "stillPath": null,
+        "voteAverage": 0
       }
     ]
   },
@@ -113,7 +121,112 @@
     "imdbId": "tt0429378",
     "wikidataId": "Q2243214"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/gAJcVD0lweNKpW1xwniL1Xldr3I.jpg",
+      "/fypbAJA8rzSpVw2jExaZcdWFJiA.jpg",
+      "/4c4y9sZNXWQuYxSWhGMvoxgFxC0.jpg",
+      "/S8LQa8NKrdnooKhE8qUDGpeYXg.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [
+      "Jack Dee"
+    ],
+    "directors": [
+      "Paul Wheeler"
+    ],
+    "episodesCount": 133,
+    "homepage": "http://www.bbc.co.uk/programmes/b008cnxn",
+    "lastAirDate": "2026-02-03",
+    "networks": [
+      "BBC One",
+      "BBC Two"
+    ],
+    "posters": [
+      "/wtzcn4E3O7M3ZBlcrNkmgC7p8Ir.jpg",
+      "/appxadtQPcp1lDda7LFAJKQU8PP.jpg",
+      "/v3IDTwQbZtMPzxfpj2KSoOMGsvx.jpg",
+      "/wjSfIXtu4s4tyDrPDFzcgk6ROMe.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1915,
+        "posterPath": "/uAYwC1jnIgwjaIAhy4SE9nnRgwN.jpg",
+        "title": "The Larry Sanders Show",
+        "type": "tv"
+      },
+      {
+        "id": 1551,
+        "posterPath": "/2dNiB88EBv64V9rcicXwNGQosJW.jpg",
+        "title": "The Kids in the Hall",
+        "type": "tv"
+      },
+      {
+        "id": 90877,
+        "posterPath": "/sf1BjG7dZGqJCSwEt25v2lzjqVr.jpg",
+        "title": "A Black Lady Sketch Show",
+        "type": "tv"
+      },
+      {
+        "id": 33922,
+        "posterPath": "/pfaxCP6YqlFHCL3QytnTanwRTL5.jpg",
+        "title": "Portlandia",
+        "type": "tv"
+      },
+      {
+        "id": 1229,
+        "posterPath": "/1dzPN5M6BbT44CTMaXqqkIdhOWK.jpg",
+        "title": "Tim and Eric Awesome Show, Great Job!",
+        "type": "tv"
+      },
+      {
+        "id": 10420,
+        "posterPath": "/7nBZbpqjImz5azIM91ZUaFjTdVR.jpg",
+        "title": "The Whitest Kids U' Know",
+        "type": "tv"
+      },
+      {
+        "id": 1459,
+        "posterPath": "/vEubk3DuGLNdlLi3xmlSOMwdPrm.jpg",
+        "title": "Wonder Showzen",
+        "type": "tv"
+      },
+      {
+        "id": 713,
+        "posterPath": "/aHpTmNU2wLHokoVpzcnh2VQBJOI.jpg",
+        "title": "Chappelle's Show",
+        "type": "tv"
+      },
+      {
+        "id": 380,
+        "posterPath": "/d8ss1109kLq2Z4K1eO9575CCKBe.jpg",
+        "title": "Little Britain",
+        "type": "tv"
+      },
+      {
+        "id": 1795,
+        "posterPath": "/q8O8ElquAya9SugLNH6N5TWNE4h.jpg",
+        "title": "Jackass",
+        "type": "tv"
+      },
+      {
+        "id": 4415,
+        "posterPath": "/u5BZEJ9X6L24a1MUAun1SdkOFTn.jpg",
+        "title": "In Living Color",
+        "type": "tv"
+      },
+      {
+        "id": 76345,
+        "posterPath": "/4TDQEYCS8HmvY7d8udmeS2ILqFl.jpg",
+        "title": "On Cinema",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 21,
+    "writers": []
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -122,7 +235,12 @@
     }
   ],
   "id": 819,
-  "keywords": [],
+  "keywords": [
+    "comedian",
+    "stand-up comedy",
+    "stand-up comedian",
+    "comedy"
+  ],
   "languages": [
     {
       "code": "en",
@@ -167,7 +285,7 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "Live at the Apollo",
   "overview": "A British stand-up comedy programme performed from the Hammersmith Apollo Theatre in west London.",
-  "popularity": 13.0877,
+  "popularity": 9.7761,
   "posterPath": "/wtzcn4E3O7M3ZBlcrNkmgC7p8Ir.jpg",
   "primaryTrailer": null,
   "rating": 6.9,
@@ -208,7 +326,7 @@
     }
   },
   "runtime": 30,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2018-06-02",
@@ -380,7 +498,7 @@
     },
     {
       "airDate": "2026-12-23",
-      "episodeCount": 2,
+      "episodeCount": 3,
       "name": "Series 21",
       "overview": "",
       "posterPath": null,
@@ -399,7 +517,13 @@
     "GB": {
       "ads": [],
       "buy": [],
-      "flatrate": [],
+      "flatrate": [
+        {
+          "id": 38,
+          "logoPath": "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png",
+          "name": "BBC iPlayer"
+        }
+      ],
       "free": [
         {
           "id": 38,

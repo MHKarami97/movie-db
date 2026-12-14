@@ -15,7 +15,7 @@
     {
       "id": 247509,
       "logoPath": "/b4XwP87VHyBWmgzB9iLJ0wo2nUH.png",
-      "name": "Sony Pictures Television – Kids"
+      "name": "Sony Pictures Television - Kids"
     },
     {
       "id": 62976,
@@ -26,11 +26,19 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     },
     {
       "code": "IT",
       "name": "Italy"
+    }
+  ],
+  "crew": [
+    {
+      "id": 3539947,
+      "job": "Creator",
+      "name": "Paula Rosenthal",
+      "profilePath": null
     }
   ],
   "digitalDate": "2023-01-11",
@@ -38,7 +46,114 @@
     "imdbId": "tt19872934",
     "wikidataId": "Q116170880"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/69ZmzcyVbq55iC8ZHTxw2VDeQtc.jpg",
+      "/2ceGWOtYFrh0XQKd3eJxvsnOeeR.jpg",
+      "/w1XIPKEjmZFZA2z4eDRZSAMkNz9.jpg",
+      "/s1P6W7iO7o0CHUSiQWLWUHShNF3.jpg",
+      "/gP5Md4YUTOB4YB9TgDn4vm9dj3K.jpg",
+      "/3WStLiuL3uTDUB1PBdrOtKcUT9y.jpg",
+      "/1ckCneTc2LX2tinz8YxmontdENC.jpg",
+      "/hmVgWoCwqY5bcf189VJURcFnke0.jpg"
+    ],
+    "certification": "TV-Y",
+    "creators": [
+      "Paula Rosenthal"
+    ],
+    "directors": [],
+    "episodesCount": 142,
+    "homepage": "https://disneynow.com/show/ad86a2b8-5122-41e4-8423-bf39b74c6f6d",
+    "lastAirDate": "2026-09-28",
+    "networks": [
+      "Disney Junior"
+    ],
+    "posters": [
+      "/wpKg2vChRf3AR7xjk6Ae8tmSoKU.jpg",
+      "/kulz4TES1VQQadvW7Fhug5NV09q.jpg",
+      "/7lgkBE4KewCogfGpF2K2kzq7oIy.jpg",
+      "/dMUSs7zFTMvCJpjouaZ5VgXwsb8.jpg",
+      "/qRPrhQnSUAJnQzVr9TJR4aulQQ4.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 44931,
+        "posterPath": "/4gxPU54vvA5ZGaICzwDXAQY5SvR.jpg",
+        "title": "Superbook",
+        "type": "tv"
+      },
+      {
+        "id": 256953,
+        "posterPath": "/xqHt3vc3iKnnp2yuMP2Y4RAZF1Q.jpg",
+        "title": "Bluey Minisodes",
+        "type": "tv"
+      },
+      {
+        "id": 63893,
+        "posterPath": "/36MwBWUBwWa61ndbSXGqz7dHYqF.jpg",
+        "title": "Peter Rabbit",
+        "type": "tv"
+      },
+      {
+        "id": 109930,
+        "posterPath": "/b0f6YBKSm4CUuU52Awct79SYUjo.jpg",
+        "title": "The Wonderful World of Mickey Mouse",
+        "type": "tv"
+      },
+      {
+        "id": 2530,
+        "posterPath": "/1V2PSez4pNZ9a4Bbomm7KZiQJ44.jpg",
+        "title": "Mr. Bean: The Animated Series",
+        "type": "tv"
+      },
+      {
+        "id": 74739,
+        "posterPath": "/tPpWpCmd7gx3ksYWQR7qRW86lvO.jpg",
+        "title": "Unikitty!",
+        "type": "tv"
+      },
+      {
+        "id": 64572,
+        "posterPath": "/9s8yTj7UzE45qMFr3BLHGDq7nwG.jpg",
+        "title": "Alvinnn!!! and The Chipmunks",
+        "type": "tv"
+      },
+      {
+        "id": 543,
+        "posterPath": "/wcfbfActZ9VZ3anFqe3YYNWOHsG.jpg",
+        "title": "The Proud Family",
+        "type": "tv"
+      },
+      {
+        "id": 1453,
+        "posterPath": "/xEs98CDgA6xKeUct9Z1ZPrdWsVg.jpg",
+        "title": "Krypto the Superdog",
+        "type": "tv"
+      },
+      {
+        "id": 3022,
+        "posterPath": "/wmsINbZuEBLNP2Z26Xffx5NHJpW.jpg",
+        "title": "Rugrats",
+        "type": "tv"
+      },
+      {
+        "id": 32605,
+        "posterPath": "/bZWdejWhkgJmXjdQ70DjiJS7v7O.jpg",
+        "title": "The Looney Tunes Show",
+        "type": "tv"
+      },
+      {
+        "id": 63157,
+        "posterPath": "/c3SFrFRYNS0VIH0Cmb4onGAz5dd.jpg",
+        "title": "Turbo FAST",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 3,
+    "writers": []
+  },
+  "fetchedAt": 1798393370260,
   "gapDays": null,
   "genres": [
     {
@@ -55,7 +170,9 @@
     }
   ],
   "id": 201478,
-  "keywords": [],
+  "keywords": [
+    "3d animation"
+  ],
   "languages": [
     {
       "code": "en",
@@ -71,9 +188,40 @@
     "seasonNumber": 3
   },
   "nextEpisodeToAir": null,
+  "omdb": {
+    "actors": [
+      "Emma Berman",
+      "Pyper Braun",
+      "Cruz Flateau"
+    ],
+    "awards": "3 wins & 3 nominations total",
+    "country": "United States, Canada, Italy",
+    "fetchedAt": 1798393424150,
+    "genres": [
+      "Animation",
+      "Short",
+      "Action"
+    ],
+    "imdbId": "tt19872934",
+    "imdbRating": 5.8,
+    "imdbVotes": 543,
+    "language": "English",
+    "plot": "Four fierce and furry superhero kittens protect the pets and people of Kittydale.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYmZjNWMwMjQtMGQzYS00OWViLTg5NDItMzlkODQ2NTdlNjU5XkEyXkFqcGc@._V1_QL75_UY562_CR31,0,380,562_.jpg",
+    "rated": "TV-Y",
+    "released": "11 Jan 2023",
+    "totalSeasons": "3",
+    "writers": [
+      "Paula Rosenthal"
+    ],
+    "year": "2023–"
+  },
+  "omdbCheckedAt": 1798393424150,
   "originalTitle": "SuperKitties",
   "overview": "An adorable and action-packed new series about four fierce and furry superhero kittens — Ginny, Sparks, Buddy and Bitsy — who are on a mission to make Kittydale a more caring and ”pawesome” place.",
+  "popularity": 23.1336,
   "posterPath": "/wpKg2vChRf3AR7xjk6Ae8tmSoKU.jpg",
+  "primaryTrailer": null,
   "rating": 5.4,
   "regionGaps": {
     "AE": {
@@ -112,7 +260,7 @@
     }
   },
   "runtime": 11,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2023-01-11",
@@ -148,8 +296,11 @@
   "videos": [
     {
       "key": "qo9s5rj6Mqk",
+      "language": "en",
       "name": "🐱 SuperKitties Theme Song | ⭐️ NEW SHOW ⭐️  | @disneyjunior",
       "official": true,
+      "publishedAt": "2022-12-14T19:59:49.000Z",
+      "size": 1080,
       "type": "Clip"
     }
   ],
@@ -161,7 +312,7 @@
       "flatrate": [
         {
           "id": 1750,
-          "logoPath": "/a97LDSIw6uH6e9f3q27pzjvqAJS.png",
+          "logoPath": "/uqzgph4uHbUWch4sfNe7e0JyjsV.png",
           "name": "TOD"
         }
       ],
@@ -175,12 +326,12 @@
       "flatrate": [
         {
           "id": 337,
-          "logoPath": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "logoPath": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
           "name": "Disney Plus"
         },
         {
           "id": 29,
-          "logoPath": "/1Yvl9eP3pmktqChitnFhHJHcBtX.png",
+          "logoPath": "/7L69AJEV6705lUXM3ZtJdkTlo3N.png",
           "name": "Sky Go"
         }
       ],
@@ -193,51 +344,51 @@
       "buy": [
         {
           "id": 10,
-          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logoPath": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "name": "Amazon Video"
         },
         {
           "id": 2,
-          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logoPath": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "name": "Apple TV Store"
         },
         {
           "id": 3,
-          "logoPath": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logoPath": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "name": "Google Play Movies"
         }
       ],
       "flatrate": [
         {
           "id": 337,
-          "logoPath": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "logoPath": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
           "name": "Disney Plus"
         },
         {
           "id": 15,
-          "logoPath": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "logoPath": "/liS0wrb71JJQaA3aAx1CqdXl04v.png",
           "name": "Hulu"
         },
         {
           "id": 257,
-          "logoPath": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "logoPath": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png",
           "name": "fuboTV"
         },
         {
           "id": 2528,
-          "logoPath": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png",
+          "logoPath": "/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png",
           "name": "YouTube TV"
         },
         {
           "id": 508,
-          "logoPath": "/3Zp05yizjTStDH4AhEBPzEsf9jv.png",
+          "logoPath": "/AgSkk2Kop8qxrIFgda3u0M9726Y.png",
           "name": "DisneyNOW"
         }
       ],
       "free": [
         {
           "id": 486,
-          "logoPath": "/6qPtM96UZkt3Bu4ZFPsDeHFWUZ2.png",
+          "logoPath": "/gpijFQEkC53P6LWgZNvSPi0jX2P.png",
           "name": "Spectrum On Demand"
         }
       ],

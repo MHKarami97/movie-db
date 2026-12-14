@@ -2,14 +2,118 @@
   "backdropPath": null,
   "cast": [],
   "companies": [],
-  "countries": [],
+  "countries": [
+    {
+      "code": "IN",
+      "name": "India"
+    }
+  ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1795117855725,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Manju Borah"
+    ],
+    "networks": [],
+    "posters": [
+      "/2qrUgnH8Z3NMyWvvsGL8iphKdlF.jpg",
+      "/6RChNUBbgxbEtGCBEGRxnnV5Rav.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 292011,
+        "posterPath": "/5Lgkm8jt4roAFPZQ52fKMhVmDaZ.jpg",
+        "title": "Richard Jewell",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 82631,
+        "posterPath": "/7Repugxu8BQXMYSGpzqRrBjFRna.jpg",
+        "title": "Won't Back Down",
+        "type": "movie"
+      },
+      {
+        "id": 589612,
+        "posterPath": "/cK5D0ss2LLSZtOZKvgOVTcCdXIE.jpg",
+        "title": "A Call to Spy",
+        "type": "movie"
+      },
+      {
+        "id": 829503,
+        "posterPath": "/xP1GXV1gms9b5BpHZP7S8qs8FO.jpg",
+        "title": "Gigi & Nate",
+        "type": "movie"
+      },
+      {
+        "id": 519056,
+        "posterPath": "/bItFQ4QahfILGj9mA5uyJvAimeD.jpg",
+        "title": "The Glorias",
+        "type": "movie"
+      },
+      {
+        "id": 317557,
+        "posterPath": "/m8V2ud6uhV7qH6wEDoQ4Ujw99ji.jpg",
+        "title": "Queen of Katwe",
+        "type": "movie"
+      },
+      {
+        "id": 401743,
+        "posterPath": "/nRDu3SBQ1hFp2YeLhKa6WONKi3W.jpg",
+        "title": "The Most Hated Woman in America",
+        "type": "movie"
+      },
+      {
+        "id": 16056,
+        "posterPath": "/mkKSPO5CuYogooyUzRlNckoJTkd.jpg",
+        "title": "Winged Creatures",
+        "type": "movie"
+      },
+      {
+        "id": 303616,
+        "posterPath": "/czfLJDH44TRs7TZU19pOyt2UYtf.jpg",
+        "title": "Aaliyah: The Princess of R&B",
+        "type": "movie"
+      },
+      {
+        "id": 114155,
+        "posterPath": "/eEeuxFscc6NLdyhpvqBGsHgpqV3.jpg",
+        "title": "Effie Gray",
+        "type": "movie"
+      },
+      {
+        "id": 295237,
+        "posterPath": "/2FiIO8LD1Nla75SBcO7psMdskOs.jpg",
+        "title": "The Assault",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Manju Borah"
+    ]
+  },
+  "fetchedAt": 1798135887399,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
   "id": 1830838,
-  "keywords": [],
+  "keywords": [
+    "based on novel or book",
+    "biography",
+    "based on real person"
+  ],
   "languages": [
     {
       "code": "as",
@@ -18,8 +122,9 @@
   ],
   "originalTitle": "ৰূপতীৰ্থৰ যাত্ৰী",
   "overview": "inspired by Syed Abdul Malik’s acclaimed bio-fiction novel, the film traces the life and legacy of Assam's first filmmaker - Jyoti Prasad Agarwala. Returning from Germany after studying filmmaking, Jyotiprasad aspires to make his debut film 'Joymoti' despite Assam’s lack of filmmaking infrastructure and his family’s opposition. The film also explores the women who shape his personal and creative life, including Miranda, Sili, Rachana, and his wife Devajani, while examining the personal sacrifices demanded by his unwavering devotion to art. As the freedom movement grows,  Jyoti Prasad turns to resistance, composing songs and living underground. His life ends early, but his vision endures through his art, ideals, and legacy.",
-  "popularity": 0.8928,
-  "posterPath": null,
+  "popularity": 1.2019,
+  "posterPath": "/2qrUgnH8Z3NMyWvvsGL8iphKdlF.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -45,7 +150,7 @@
   },
   "releaseDates": {},
   "runtime": 168,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

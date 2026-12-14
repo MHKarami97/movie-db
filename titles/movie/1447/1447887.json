@@ -60,6 +60,12 @@
       "id": 5302377,
       "name": "Ikra Arslan'o",
       "profilePath": null
+    },
+    {
+      "character": "(Self)",
+      "id": 5302379,
+      "name": "Kemal Göksen",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -90,7 +96,101 @@
     "imdbId": "tt30135006",
     "wikidataId": "Q141603650"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/2WDbCp7N7HENEsG1OLRx47fliQY.jpg",
+      "/8pzdiOXtbj1ab8muEXNCCccBMyV.jpg",
+      "/h7Ek94W4BRxKj0yLQpBUtfGmAMQ.jpg",
+      "/5p7ekYdWUOgkCaeo9JnSaTNafkw.jpg",
+      "/A4uE6fqbKmyXGcPu0gFr4XYWExu.jpg",
+      "/jXCkkji05vAWnBYbz4RRgcp69Zm.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Volkan Üce"
+    ],
+    "networks": [],
+    "posters": [
+      "/eKXI4KbZU5VpvTYRAEZYY3pgmgd.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 173210,
+        "posterPath": "/xxc7xbBOFqZEE57q375UZu0JsqZ.jpg",
+        "title": "Downloaded",
+        "type": "movie"
+      },
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 961722,
+        "posterPath": "/cVdkjqmIipF2DCvDwt16BRv7e9o.jpg",
+        "title": "Sidney",
+        "type": "movie"
+      },
+      {
+        "id": 26763,
+        "posterPath": "/cAld4WLIUOP2rxt79UlDqhS9HlM.jpg",
+        "title": "Burma VJ: Reporting from a Closed Country",
+        "type": "movie"
+      },
+      {
+        "id": 21925,
+        "posterPath": "/ljUamOgAyFoUcOAmVQdoYYwmqGh.jpg",
+        "title": "Naqoyqatsi",
+        "type": "movie"
+      },
+      {
+        "id": 1620034,
+        "posterPath": "/5u8r3iMUVeVejv8G2PrRvlTbogC.jpg",
+        "title": "Marty, Life Is Short",
+        "type": "movie"
+      },
+      {
+        "id": 42314,
+        "posterPath": "/2iEgEoMP1S2YWKkYkwm8cgg2bBN.jpg",
+        "title": "Looking for Richard",
+        "type": "movie"
+      },
+      {
+        "id": 338544,
+        "posterPath": "/1pDgqNx9GdW82QJU4Rc6egT3YAG.jpg",
+        "title": "For the Love of Spock",
+        "type": "movie"
+      },
+      {
+        "id": 159138,
+        "posterPath": "/k2TCICq6OMmvbxLZ9Wm55ky73H8.jpg",
+        "title": "The Crash Reel",
+        "type": "movie"
+      },
+      {
+        "id": 450945,
+        "posterPath": "/96ScsrVx2tAlWuiZYgqwcuGYdYK.jpg",
+        "title": "I Am Heath Ledger",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -110,9 +210,24 @@
       "name": "Turkish"
     }
   ],
+  "omdb": {
+    "actors": [],
+    "country": "Belgium",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Documentary"
+    ],
+    "imdbId": "tt30135006",
+    "language": "Turkish, Dutch",
+    "plot": "In 2m², director Volkan Üce follows the balancing act between religion and commerce of a Turkish funeral undertaker in Belgium and his counterpart in Turkey. Every death raises the fundamental question after a life between two cou...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDdlZjVhNmYtOTNiMC00ZDVmLTg3NmMtNDZmZDI2NDg3MDkxXkEyXkFqcGc@._V1_SX300.jpg",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "2m²",
   "overview": "Tayfun, an undertaker for the Belgian-Turkish community, must help families decide where their loved ones should be buried.",
-  "popularity": 1.2209,
+  "popularity": 1.0101,
   "posterPath": "/eKXI4KbZU5VpvTYRAEZYY3pgmgd.jpg",
   "primaryTrailer": null,
   "rating": 2,
@@ -144,7 +259,7 @@
     }
   },
   "runtime": 83,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

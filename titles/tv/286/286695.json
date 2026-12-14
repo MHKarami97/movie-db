@@ -60,6 +60,24 @@
       "id": 2400071,
       "name": "Ricardo Vergara",
       "profilePath": null
+    },
+    {
+      "character": "Omar Walker Vial",
+      "id": 1050110,
+      "name": "César Sepúlveda",
+      "profilePath": "/5O4ye1NuwjfTM63v7LeMzNLOwHn.jpg"
+    },
+    {
+      "character": "Joaquín Undurraga",
+      "id": 4836294,
+      "name": "Francisco Dañobeitia",
+      "profilePath": "/2cdlrZomYaL5Pa9PYeFU4Dh8aP7.jpg"
+    },
+    {
+      "character": "Karina Mendoza",
+      "id": 4066246,
+      "name": "Jacinta Rodríguez",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -80,7 +98,101 @@
     "imdbId": "tt36556053",
     "wikidataId": "Q131990705"
   },
-  "fetchedAt": 1793554197690,
+  "extra": {
+    "backdrops": [
+      "/9CBhXVC4RYg5pJJsAKm0AeYXSWu.jpg",
+      "/wDR0eF6z6azXSreXFA184bwbUy7.jpg",
+      "/cwAVi1mWZhNCah0zKOZnjTmD3LH.jpg",
+      "/MKRcY1JB25KHHDiUrSfgXdyWah.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 358,
+    "homepage": "https://www.mega.cl/teleseries/el-jardin-de-olivia/",
+    "lastAirDate": "2026-08-17",
+    "networks": [
+      "Mega"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 63764,
+        "posterPath": "/vXhBxsvpW2mGuXRbIK5Yazdp8Zg.jpg",
+        "title": "Senora Acero",
+        "type": "tv"
+      },
+      {
+        "id": 99310,
+        "posterPath": "/obYae85E176ODqVVZDAPxUQ741f.jpg",
+        "title": "Operación Pacífico",
+        "type": "tv"
+      },
+      {
+        "id": 58565,
+        "posterPath": "/n5cKXFBnzdMnVdBrwpNhtn0TISM.jpg",
+        "title": "Amy, la niña de la mochila azul",
+        "type": "tv"
+      },
+      {
+        "id": 275139,
+        "posterPath": "/iCyQc8cSSHkxUHbkvzbC77owALt.jpg",
+        "title": "Phony",
+        "type": "tv"
+      },
+      {
+        "id": 16135,
+        "posterPath": "/cMMiFdM9KZqJAjHTisSRYSR3YlN.jpg",
+        "title": "Wild Angel",
+        "type": "tv"
+      },
+      {
+        "id": 89763,
+        "posterPath": "/5HA8IEofJfxGsCoE9gMSPBNZW9E.jpg",
+        "title": "Dangerous Moms",
+        "type": "tv"
+      },
+      {
+        "id": 46441,
+        "posterPath": "/6BkYldJ3QWe9huaRaqvcM3EzdH3.jpg",
+        "title": "Tyler Perry's The Haves and the Have Nots",
+        "type": "tv"
+      },
+      {
+        "id": 121509,
+        "posterPath": "/bgtpwAsKNfqJmgp3zBxuSHMBAaW.jpg",
+        "title": "The Upshaws",
+        "type": "tv"
+      },
+      {
+        "id": 248833,
+        "posterPath": "/653V492dSynzQcSDPubzZLJAjkf.jpg",
+        "title": "The Runarounds",
+        "type": "tv"
+      },
+      {
+        "id": 230424,
+        "posterPath": "/huEeQQBmZsZ5qDXkWl0pS5vPWIU.jpg",
+        "title": "Betty La Fea: The Story Continues",
+        "type": "tv"
+      },
+      {
+        "id": 19515,
+        "posterPath": "/x8h8QDOQZw2GE54fwM180ebcgWd.jpg",
+        "title": "Juana the Virgin",
+        "type": "tv"
+      },
+      {
+        "id": 242874,
+        "posterPath": "/qB356qujmLpMZrY4TobXE9Wtalm.jpg",
+        "title": "Valle salvaje",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [
     {
@@ -138,8 +250,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "El Jardín de Olivia",
   "overview": "",
-  "popularity": 26.9325,
+  "popularity": 13.1038,
   "posterPath": "/Pempu16RCzScKbXf7GH9BKMGwQ.jpg",
+  "primaryTrailer": null,
   "rating": 8.4,
   "regionGaps": {
     "AE": {
@@ -178,7 +291,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2025-03-17",

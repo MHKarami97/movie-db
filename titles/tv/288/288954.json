@@ -20,60 +20,60 @@
   "episodes": {
     "1": [
       {
-        "airDate": "2025-04-12",
+        "airDate": null,
         "episodeNumber": 1,
         "name": "Episode 1",
         "overview": "",
         "stillPath": "/ePTwUCV8LjXeXp9bnpATYZZxJEw.jpg",
-        "voteAverage": 9
+        "voteAverage": 0
       },
       {
-        "airDate": "2025-04-19",
+        "airDate": null,
         "episodeNumber": 2,
         "name": "Episode 2",
         "overview": "",
         "stillPath": "/vGXgvM57sJyWDMI9kogcFTet4DP.jpg",
-        "voteAverage": 9
+        "voteAverage": 0
       },
       {
-        "airDate": "2025-04-26",
+        "airDate": null,
         "episodeNumber": 3,
         "name": "Episode 3",
         "overview": "",
         "stillPath": "/otkEYvh0HqHWa8wrlRMlCHFqNcI.jpg",
-        "voteAverage": 9
+        "voteAverage": 0
       },
       {
-        "airDate": "2025-05-03",
+        "airDate": null,
         "episodeNumber": 4,
         "name": "Episode 4",
         "overview": "",
         "stillPath": "/lRojf3GCWTsNaC8WEBZlE0mOY9u.jpg",
-        "voteAverage": 9
+        "voteAverage": 0
       },
       {
-        "airDate": "2025-05-10",
+        "airDate": null,
         "episodeNumber": 5,
         "name": "Episode 5",
         "overview": "",
         "stillPath": "/4HXINE6WfqjdEtHeAbi2XlWEG6O.jpg",
-        "voteAverage": 9
+        "voteAverage": 0
       },
       {
-        "airDate": "2025-05-17",
+        "airDate": null,
         "episodeNumber": 6,
         "name": "Episode 6",
         "overview": "",
         "stillPath": "/vpDK6z8Elbf4AWPGVpsycOmvM9j.jpg",
-        "voteAverage": 9
+        "voteAverage": 0
       },
       {
-        "airDate": "2025-05-24",
+        "airDate": null,
         "episodeNumber": 7,
         "name": "Episode 7",
         "overview": "",
         "stillPath": "/k9g7nlQHIfJb6oQr0vM7ItUEh67.jpg",
-        "voteAverage": 8
+        "voteAverage": 0
       }
     ],
     "2": [
@@ -367,7 +367,97 @@
     ]
   },
   "externalIds": {},
-  "fetchedAt": 1795981756507,
+  "extra": {
+    "backdrops": [
+      "/k4xXgllncARmESK5p7EDjLb1MDZ.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 48,
+    "lastAirDate": "2025-05-24",
+    "networks": [],
+    "posters": [
+      "/4Y8xe6Rw8AjEm0ECzySLCU00Cpw.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 29173,
+        "posterPath": "/uzPQ3FvOtmMrvGsNnKPoIJuMJON.jpg",
+        "title": "House Hunters International",
+        "type": "tv"
+      },
+      {
+        "id": 62481,
+        "posterPath": "/vY8Bep9K9oFSz0C9gnTVipfBciU.jpg",
+        "title": "Beat Bobby Flay",
+        "type": "tv"
+      },
+      {
+        "id": 4535,
+        "posterPath": "/y4HP3SGLHeYi2TBhnXcoRRyhhJA.jpg",
+        "title": "American Chopper",
+        "type": "tv"
+      },
+      {
+        "id": 31306,
+        "posterPath": "/8mP8C5czmUnTdVQDokmSUNj95tP.jpg",
+        "title": "Say Yes to the Dress",
+        "type": "tv"
+      },
+      {
+        "id": 61575,
+        "posterPath": "/wJVDf4ZysdxhoREQIHlOM4phRNp.jpg",
+        "title": "90 Day Fiancé",
+        "type": "tv"
+      },
+      {
+        "id": 62,
+        "posterPath": "/A8pSOaknOrNCPRssEyRYsHCRLZ3.jpg",
+        "title": "The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 3670,
+        "posterPath": "/xtEQVy408xsVw5ZX6Yu35pwJ1Ja.jpg",
+        "title": "Cops",
+        "type": "tv"
+      },
+      {
+        "id": 76300,
+        "posterPath": "/e3OgnW4ov16XueR5FxVzaFy7d4U.jpg",
+        "title": "Love After Lockup",
+        "type": "tv"
+      },
+      {
+        "id": 45669,
+        "posterPath": "/hHVAwZVjTFqJQDo8n6pEVdqGMWX.jpg",
+        "title": "Counting Cars",
+        "type": "tv"
+      },
+      {
+        "id": 62618,
+        "posterPath": "/hgbymM0HJrXZVFHPCSXD6XmKkUo.jpg",
+        "title": "Flip or Flop",
+        "type": "tv"
+      },
+      {
+        "id": 34996,
+        "posterPath": "/jkyDmoX6FK4JvoAeZ1Tg4X4nLTl.jpg",
+        "title": "Teen Mom 2",
+        "type": "tv"
+      },
+      {
+        "id": 33927,
+        "posterPath": "/itU2jGOa5ZxidqZEsHyKgI95Mvd.jpg",
+        "title": "Love It or List It",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 15,
+    "writers": []
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [
     {
@@ -376,7 +466,10 @@
     }
   ],
   "id": 288954,
-  "keywords": [],
+  "keywords": [
+    "love",
+    "familie"
+  ],
   "languages": [
     {
       "code": "nl",
@@ -401,8 +494,9 @@
   },
   "originalTitle": "All You Need Is Love Australia",
   "overview": "",
-  "popularity": 2.2664,
+  "popularity": 1.2092,
   "posterPath": "/4Y8xe6Rw8AjEm0ECzySLCU00Cpw.jpg",
+  "primaryTrailer": null,
   "rating": 8,
   "regionGaps": {
     "AE": {
@@ -428,7 +522,7 @@
   },
   "releaseDates": {},
   "runtime": 51,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": null,

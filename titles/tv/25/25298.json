@@ -11,7 +11,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "1959-11-29",
@@ -20,14 +20,6 @@
       {
         "airDate": "2026-02-01",
         "episodeNumber": 1,
-        "name": "68th Grammy Awards Premiere Ceremony",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
-      },
-      {
-        "airDate": "2026-02-01",
-        "episodeNumber": 2,
         "name": "The 68th Annual Grammy Awards",
         "overview": "The 68th Annual Grammy Awards honored the best recordings, compositions, and artists of 2025, as chosen by the members of the Recording Academy.",
         "stillPath": "/pJw6iyTA9pDXs3m9juUe8s9Sku6.jpg",
@@ -49,7 +41,119 @@
     "facebookId": "GRAMMYawards",
     "wikidataId": "Q41254"
   },
-  "fetchedAt": 1794071861044,
+  "extra": {
+    "backdrops": [
+      "/6p03FsOggkZxhJi3nIpY3vdf3OI.jpg",
+      "/11QwqK3hUCWkLJclPUPzd6tgtxL.jpg",
+      "/edSEXMz2c8DkDZc1Z4FRP2q5MJw.jpg",
+      "/uZvax0ougXohpgXrQUe8rKk75Ge.jpg",
+      "/glQBOYdh4KGTi5wGh7esJnjtfx6.jpg",
+      "/3pxLA6D6QT7nTne1iezKF7rBfeZ.jpg",
+      "/cNIxKnsszrWhX0j4iBbqk4DDhIT.jpg",
+      "/mAaPBDp66RaLblsJzZGTLOTt11B.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 66,
+    "homepage": "https://www.grammy.com/",
+    "lastAirDate": "2026-02-01",
+    "networks": [
+      "ABC",
+      "NBC",
+      "CBS",
+      "Hulu",
+      "Disney+"
+    ],
+    "posters": [
+      "/2itSpL4aBPoJXQ4QVtBFxQyz0j0.jpg",
+      "/8MbQcq7FRBZltJs9qoGdLZliEq4.jpg",
+      "/rlXQ4sCpWJgkauKct6TNc8xkeQW.jpg",
+      "/xBzPNPlNhpm5krmCAMFie2i75mU.jpg",
+      "/pF8Xbe7K4LyA0Q4crxKkNk2fq2d.jpg",
+      "/akpHnm8s6PokLdpqhV6IlYjGz.jpg",
+      "/sHJADehOBat6czSMEq013lWut6G.jpg",
+      "/rXDQgjUA52v86oXO7gO27FRkZ4m.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 71494,
+        "posterPath": "/kwPQHGHTTgJ8x5KTQDB8F2T4dzC.jpg",
+        "title": "Golden Globe Awards",
+        "type": "tv"
+      },
+      {
+        "id": 42021,
+        "posterPath": "/wEsDfVvYNsAgmJeynSQGuLKyhcJ.jpg",
+        "title": "Talking Dead",
+        "type": "tv"
+      },
+      {
+        "id": 5583,
+        "posterPath": "/7K1IU6sf0w7TYqL8ao8dnEreQOB.jpg",
+        "title": "Wipeout",
+        "type": "tv"
+      },
+      {
+        "id": 14544,
+        "posterPath": "/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+        "title": "Koffee with Karan",
+        "type": "tv"
+      },
+      {
+        "id": 65300,
+        "posterPath": "/sOmmcqfsEQqmDWMvgJCKZJOFECr.jpg",
+        "title": "The Real Housewives of Potomac",
+        "type": "tv"
+      },
+      {
+        "id": 218521,
+        "posterPath": "/pDMEWbEnWXkaVZ1IcNAqmAwSNtg.jpg",
+        "title": "Perfect Match",
+        "type": "tv"
+      },
+      {
+        "id": 233816,
+        "posterPath": "/1ACzNV3c4alBW7rUyo51n8uGoJw.jpg",
+        "title": "Love Island Games",
+        "type": "tv"
+      },
+      {
+        "id": 262469,
+        "posterPath": "/tWHl9QaUaz4sKEUk1qCaGqQDARq.jpg",
+        "title": "Dating Naked UK",
+        "type": "tv"
+      },
+      {
+        "id": 87387,
+        "posterPath": "/tzGWOT9h3p1Km38rUTndS4B1Lii.jpg",
+        "title": "Glow Up: Britain's Next Make-Up Star",
+        "type": "tv"
+      },
+      {
+        "id": 99353,
+        "posterPath": "/8XhV6ke8ltRYoG4SYmibF2bGwrC.jpg",
+        "title": "Love Is Blind",
+        "type": "tv"
+      },
+      {
+        "id": 62113,
+        "posterPath": "/imocZNiNbsFua19Z0hidmTbOWv1.jpg",
+        "title": "Shahs of Sunset",
+        "type": "tv"
+      },
+      {
+        "id": 67385,
+        "posterPath": "/rqrgb2CvBcaUD9UsTGynOBHmwqh.jpg",
+        "title": "Naked Attraction",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 65,
+    "writers": []
+  },
+  "fetchedAt": 1797885701552,
   "gapDays": null,
   "genres": [
     {
@@ -62,7 +166,11 @@
     }
   ],
   "id": 25298,
-  "keywords": [],
+  "keywords": [
+    "celebrity",
+    "awards show",
+    "music"
+  ],
   "languages": [
     {
       "code": "en",
@@ -71,7 +179,7 @@
   ],
   "lastEpisodeToAir": {
     "airDate": "2026-02-01",
-    "episodeNumber": 2,
+    "episodeNumber": 1,
     "id": 6437413,
     "name": "The 68th Annual Grammy Awards",
     "overview": "The 68th Annual Grammy Awards honored the best recordings, compositions, and artists of 2025, as chosen by the members of the Recording Academy.",
@@ -87,8 +195,9 @@
   },
   "originalTitle": "The Grammys",
   "overview": "An awards show honoring the achievements of the members of the professional music recording industry. The members of the Recording Academy vote on who they think is most deserving of an award in 108 categories as specified by the academy.",
-  "popularity": 1.6335,
+  "popularity": 1.0471,
   "posterPath": "/2itSpL4aBPoJXQ4QVtBFxQyz0j0.jpg",
+  "primaryTrailer": null,
   "rating": 8.6,
   "regionGaps": {
     "AE": {
@@ -127,7 +236,7 @@
     }
   },
   "runtime": 180,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2014-02-09",
@@ -626,7 +735,7 @@
       "seasonNumber": 61
     },
     {
-      "airDate": "2024-02-03",
+      "airDate": "2024-02-04",
       "episodeCount": 1,
       "name": "Season 62",
       "overview": "",
@@ -643,10 +752,10 @@
     },
     {
       "airDate": "2026-02-01",
-      "episodeCount": 2,
+      "episodeCount": 1,
       "name": "Season 64",
       "overview": "",
-      "posterPath": "/axDeCqxlVwqZXCrhWxicNtus9nF.jpg",
+      "posterPath": "/nlRZDjRC4S0hCyNTlhcnqanYYvA.jpg",
       "seasonNumber": 64
     },
     {

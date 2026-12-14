@@ -2,50 +2,220 @@
   "backdropPath": null,
   "cast": [
     {
-      "character": "",
+      "character": "Võ Nghĩa",
       "id": 3001984,
       "name": "Steven Nguyễn",
       "profilePath": "/hKfwoqZXLQ91TJ3dNVoHqDkTs99.jpg"
     },
     {
-      "character": "",
+      "character": "Phương",
       "id": 1043250,
       "name": "Vân Trang",
       "profilePath": "/6siqvEGEPJruHZXOG2MN2CYM6ZD.jpg"
     },
     {
-      "character": "",
+      "character": "Bà nội võ nghĩa",
       "id": 1259233,
       "name": "Kim Xuân",
       "profilePath": "/cFZ9utZC32ZqqdcLO9uSMwDWKoc.jpg"
     },
     {
-      "character": "",
+      "character": "Ông già Noel",
       "id": 2902850,
       "name": "Peter Pham",
       "profilePath": "/9YMKE9f15t2zifqOd1zgbLIgGsn.jpg"
     },
     {
-      "character": "",
+      "character": "Minh",
       "id": 4350375,
       "name": "Đình Khang",
       "profilePath": "/1yXcUw1bRQ21DvSeIyq6VYRbpFz.jpg"
+    },
+    {
+      "character": "Ông nội võ nghĩa",
+      "id": 3001979,
+      "name": "Tùng Yuki",
+      "profilePath": "/vGfL4yGvtzoniIoo4Lxs3YFyUVB.jpg"
+    },
+    {
+      "character": "Mẹ võ nghĩa",
+      "id": 3954402,
+      "name": "Ngọc Nga",
+      "profilePath": "/zJQJxDiZLgGZ75bSiixdnck2SHO.jpg"
+    },
+    {
+      "character": "Diễm",
+      "id": 6699997,
+      "name": "Hoàng Kim Chi",
+      "profilePath": "/60kSnUWa0sqziDHzdh3PAra2GcD.jpg"
+    },
+    {
+      "character": "Yêu Tinh Tí Hon",
+      "id": 5932209,
+      "name": "Xuân Tiến",
+      "profilePath": "/5oOfk2c1mY2YyqpE3snSzb2TCwY.jpg"
+    },
+    {
+      "character": "",
+      "id": 2691232,
+      "name": "Hoàng Nhân",
+      "profilePath": null
     }
   ],
-  "companies": [],
-  "countries": [],
+  "companies": [
+    {
+      "id": 321479,
+      "logoPath": null,
+      "name": "JK Film (VN)"
+    },
+    {
+      "id": 321480,
+      "logoPath": null,
+      "name": "DKL Productions (VN)"
+    },
+    {
+      "id": 321481,
+      "logoPath": null,
+      "name": "Sara Luu Entertainment"
+    },
+    {
+      "id": 291404,
+      "logoPath": null,
+      "name": "CGV"
+    }
+  ],
+  "countries": [
+    {
+      "code": "VN",
+      "name": "Vietnam"
+    }
+  ],
   "digitalDate": null,
-  "externalIds": {},
-  "fetchedAt": 1795726124140,
+  "externalIds": {
+    "facebookId": "PhivuBongTuyetVangMovie"
+  },
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Dương Khắc Linh"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 50327,
+        "posterPath": "/muzQuNYEQfZEPIN7G5shtKKT3fP.jpg",
+        "title": "To Grandmother's House We Go",
+        "type": "movie"
+      },
+      {
+        "id": 39180,
+        "posterPath": "/29iKqRGRcNqhrT710ohxVq5WwcE.jpg",
+        "title": "See Spot Run",
+        "type": "movie"
+      },
+      {
+        "id": 178682,
+        "posterPath": "/iWL88DymJrzO6hYI1ykUeUohqef.jpg",
+        "title": "The Wizards Return: Alex vs. Alex",
+        "type": "movie"
+      },
+      {
+        "id": 638134,
+        "posterPath": "/gtwqIYSOCRwEndZTg9s6iWjEZc1.jpg",
+        "title": "Pets United",
+        "type": "movie"
+      },
+      {
+        "id": 592834,
+        "posterPath": "/n2C6jRK9PtPIs99RQhKtqGlsnsO.jpg",
+        "title": "My Spy",
+        "type": "movie"
+      },
+      {
+        "id": 54540,
+        "posterPath": "/k3IHj3utp8m0X1KpNHyfOIsypE1.jpg",
+        "title": "Beverly Hills Chihuahua 2",
+        "type": "movie"
+      },
+      {
+        "id": 592689,
+        "posterPath": "/lelNkBnjIi4N1uQBV2TnODgS9UT.jpg",
+        "title": "Marvel Rising: Playing with Fire",
+        "type": "movie"
+      },
+      {
+        "id": 39345,
+        "posterPath": "/35bR7hYwUNzNF0HNFxM3rv5OxtS.jpg",
+        "title": "Casper Meets Wendy",
+        "type": "movie"
+      },
+      {
+        "id": 43960,
+        "posterPath": "/iU1jCuzySjhgMYqT86NIVI6fSaX.jpg",
+        "title": "Drake & Josh Go Hollywood",
+        "type": "movie"
+      },
+      {
+        "id": 25132,
+        "posterPath": "/mgVuriiCXK1cGoXzZD7kO9w28DF.jpg",
+        "title": "Shorts",
+        "type": "movie"
+      },
+      {
+        "id": 21779,
+        "posterPath": "/eLxVPMCV3IWiOKwxRKoSZqpT8lY.jpg",
+        "title": "The Silencers",
+        "type": "movie"
+      },
+      {
+        "id": 77982,
+        "posterPath": "/bdc2L2xnH55chbam8bOvxuSDYst.jpg",
+        "title": "Wizards of Waverly Place: Wizard School",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comedy"
+    },
+    {
+      "id": 28,
+      "name": "Action"
+    },
+    {
+      "id": 10751,
+      "name": "Family"
+    }
+  ],
   "id": 1830881,
   "keywords": [],
-  "languages": [],
+  "languages": [
+    {
+      "code": "vi",
+      "name": "Vietnamese"
+    }
+  ],
   "originalTitle": "Phi Vụ Bông Tuyết Vàng",
-  "overview": "",
-  "popularity": 0.7478,
-  "posterPath": "/dMR1oh8J5hXSBmpJvhC90Iy5Rs4.jpg",
+  "overview": "On Christmas Eve, a powerful jewelry tycoon and his family attend an exclusive auction aboard a luxurious yacht, hoping to reclaim the Golden Snowflake, a priceless family heirloom that has been lost for years.  However, the glamorous evening takes a dangerous turn when a gang of robbers storms the yacht, seizes control, and seals off every escape route. What was meant to be a perfect festive celebration quickly descends into a high-stakes fight for survival.  Will the precious heirloom find its way back to its rightful owners?",
+  "popularity": 1.0156,
+  "posterPath": "/6tEA1SZKkAv55RRPqut5IR4yZu3.jpg",
+  "primaryTrailer": {
+    "key": "NmTPCfCEOBg",
+    "language": "en",
+    "name": "PHI VỤ BÔNG TUYẾT VÀNG | TEASER TRAILER | DỰ KIẾN KHỞI CHIẾU: 11.12.2026",
+    "official": false,
+    "publishedAt": "2026-11-20",
+    "size": 1080,
+    "type": "Teaser"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -70,15 +240,25 @@
     }
   },
   "releaseDates": {},
-  "runtime": null,
-  "schemaVersion": 2,
-  "status": "In Production",
+  "runtime": 85,
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
-  "title": "Phi Vụ Bông Tuyết Vàng",
+  "title": "The Golden Snowflake Heist",
   "translations": {},
   "type": "movie",
-  "videos": [],
+  "videos": [
+    {
+      "key": "NmTPCfCEOBg",
+      "language": "en",
+      "name": "PHI VỤ BÔNG TUYẾT VÀNG | TEASER TRAILER | DỰ KIẾN KHỞI CHIẾU: 11.12.2026",
+      "official": false,
+      "publishedAt": "2026-11-20",
+      "size": 1080,
+      "type": "Teaser"
+    }
+  ],
   "voteCount": 0,
   "watchProviders": {}
 }

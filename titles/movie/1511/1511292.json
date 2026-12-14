@@ -74,7 +74,105 @@
     "imdbId": "tt38518448",
     "wikidataId": "Q136391123"
   },
-  "fetchedAt": 1795726124140,
+  "extra": {
+    "backdrops": [
+      "/nOLWlAuKJH0pSvazqJxlIjTepna.jpg",
+      "/hEvaRhGEGzJnyTjWCmFzvk1IZu4.jpg",
+      "/yMB8eOxCkPrJM1QVozJOAwzZpnX.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Yoo Jae-in"
+    ],
+    "networks": [],
+    "posters": [
+      "/v6JNkTMf6zsn1B2Qcb8posbtKsF.jpg",
+      "/15LBtQogqzGnxDuMUYYQqjU1o0r.jpg",
+      "/4dTV6BKEJLRnaJIhyrj537gD4dq.jpg",
+      "/td9zSsufVUwRO6PIhaDRIHUgLE3.jpg",
+      "/rfDHaNtk5IFiru6JwRapkclOF5I.jpg",
+      "/7ZJ54xeSwbaYn4KRanynWKXAb8t.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 615466,
+        "posterPath": "/4QIpIHoYdlt9ekD6mSIxe0FylpR.jpg",
+        "title": "All Together Now",
+        "type": "movie"
+      },
+      {
+        "id": 113294,
+        "posterPath": "/wrsIUs4esWv3oncNpRI4ERon4bF.jpg",
+        "title": "Fast Girls",
+        "type": "movie"
+      },
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 40452,
+        "posterPath": "/h94psE0hXhSRUoysT8gQ0Uk1TCr.jpg",
+        "title": "Crying Fist",
+        "type": "movie"
+      },
+      {
+        "id": 397837,
+        "posterPath": "/eowzonDJMCuNXoJGVkP9Z7oCmiM.jpg",
+        "title": "Before I Fall",
+        "type": "movie"
+      },
+      {
+        "id": 333367,
+        "posterPath": "/eCMOtpzERbm065R03t8XbD5oogn.jpg",
+        "title": "Sky",
+        "type": "movie"
+      },
+      {
+        "id": 28932,
+        "posterPath": "/yiqQHB0vZg9O6z7VvAefV3fSPqX.jpg",
+        "title": "F.I.S.T.",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 1212271,
+        "posterPath": "/9XTM42IJST6lwPxtK2iUwNaFvCT.jpg",
+        "title": "Eleanor the Great",
+        "type": "movie"
+      },
+      {
+        "id": 88875,
+        "posterPath": "/hFGpoV5hDewXyBvjd44ajO58Sxw.jpg",
+        "title": "The Effect of Gamma Rays on Man-in-the-Moon Marigolds",
+        "type": "movie"
+      },
+      {
+        "id": 29989,
+        "posterPath": "/lRKQ0CXJF1cIO1kc2XqdWptbaAX.jpg",
+        "title": "Skin",
+        "type": "movie"
+      },
+      {
+        "id": 49283,
+        "posterPath": "/qgxZrB4r4OimjYMUZlt6ZmaUm81.jpg",
+        "title": "Sunflower",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Yoo Jae-in"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -92,8 +190,9 @@
   ],
   "originalTitle": "지우러 가는 길",
   "overview": "High school student Yun-ji harbors a secret romance with her homeroom teacher, which results in a pregnancy. When the teacher abruptly disappears, Yun-ji decides to end the pregnancy. To buy illegal abortion pils, she leaves school early. Meanwhile, Kyung-sun discovers that her savings have vanished and sets out to track her down.",
-  "popularity": 0.9419,
+  "popularity": 0.8433,
   "posterPath": "/v6JNkTMf6zsn1B2Qcb8posbtKsF.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -126,7 +225,7 @@
     }
   },
   "runtime": 106,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

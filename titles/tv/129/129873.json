@@ -1,6 +1,19 @@
 {
   "backdropPath": "/vqvUbRnWAT3WmJ45CmHSFSgwcEY.jpg",
-  "cast": [],
+  "cast": [
+    {
+      "character": "Latouche (voice)",
+      "id": 47829,
+      "name": "Élie Semoun",
+      "profilePath": "/gjJpIq92ubeKgAAvK6yexZycIlv.jpg"
+    },
+    {
+      "character": "(voice)",
+      "id": 112769,
+      "name": "Dorothée Pousséo",
+      "profilePath": "/5gNETJU4Nfb0f3XQ37B8Pi953n7.jpg"
+    }
+  ],
   "companies": [
     {
       "id": 158025,
@@ -125,11 +138,114 @@
     ]
   },
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/vqvUbRnWAT3WmJ45CmHSFSgwcEY.jpg",
+      "/7x0ScQWU7UB5ZCLqo1jLfAabMug.jpg"
+    ],
+    "creators": [
+      "Benoît Drousie",
+      "Bernard Godisiabois"
+    ],
+    "directors": [
+      "Aleksandar Dzoni"
+    ],
+    "episodesCount": 10,
+    "homepage": "https://www.waooh.be/fr/our_projects/la-bande-a-ducobu/",
+    "networks": [
+      "Canal+ Family"
+    ],
+    "posters": [
+      "/vyI5lOD82FL4N7NanxITdxR0VTv.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 59427,
+        "posterPath": "/aVYPq7FSvsdNQOXVIFnndXJPCXn.jpg",
+        "title": "Marvel's Avengers",
+        "type": "tv"
+      },
+      {
+        "id": 7407,
+        "posterPath": "/gEPEeOFoYofVjVbfQcJHSw2S4Bc.jpg",
+        "title": "Dennis the Menace and Gnasher",
+        "type": "tv"
+      },
+      {
+        "id": 71663,
+        "posterPath": "/h1xbvvO6oqchfLe6xh0yLNnQxeM.jpg",
+        "title": "Black Lightning",
+        "type": "tv"
+      },
+      {
+        "id": 15804,
+        "posterPath": "/tv2mOIRcPP4H0DhOH84xPgqui7d.jpg",
+        "title": "Batman: The Brave and the Bold",
+        "type": "tv"
+      },
+      {
+        "id": 211684,
+        "posterPath": "/sP5QdW9FN18XWcA4ROz3MPAQBTx.jpg",
+        "title": "The Walking Dead: Daryl Dixon",
+        "type": "tv"
+      },
+      {
+        "id": 42004,
+        "posterPath": "/z9F78WN0li22U5G2unZ7eJ2jmIK.jpg",
+        "title": "Comic Book Men",
+        "type": "tv"
+      },
+      {
+        "id": 45658,
+        "posterPath": "/m5GXXqXemWtinkIllv23Uia1VTM.jpg",
+        "title": "Metal Hurlant Chronicles",
+        "type": "tv"
+      },
+      {
+        "id": 91602,
+        "posterPath": "/cP9CJ9nvPT3cnnBSlGFgwq7odIR.jpg",
+        "title": "Modern Love",
+        "type": "tv"
+      },
+      {
+        "id": 219760,
+        "posterPath": "/9mYeRoWguq5etbwJRdF8BXFKiF.jpg",
+        "title": "The Terminal List: Dark Wolf",
+        "type": "tv"
+      },
+      {
+        "id": 256711,
+        "posterPath": "/tXN1uatHjXMHS3y3phXS5DDG0dd.jpg",
+        "title": "The Rainmaker",
+        "type": "tv"
+      },
+      {
+        "id": 78950,
+        "posterPath": "/uF1xaklzom7wmnmUsR1ORU5NmEL.jpg",
+        "title": "Miracle Workers",
+        "type": "tv"
+      },
+      {
+        "id": 1130,
+        "posterPath": "/18rhdRDXAAHUTsbWtIQn2ZkjRL9.jpg",
+        "title": "Silver Surfer",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": [
+      "Benjamin Le Bars"
+    ]
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [],
   "id": 129873,
-  "keywords": [],
+  "keywords": [
+    "based on comic",
+    "european comic"
+  ],
   "languages": [
     {
       "code": "fr",
@@ -147,8 +263,9 @@
   },
   "originalTitle": "La Bande à Ducobu",
   "overview": "",
-  "popularity": 1.9587,
+  "popularity": 1.296,
   "posterPath": "/vyI5lOD82FL4N7NanxITdxR0VTv.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -187,7 +304,7 @@
     }
   },
   "runtime": 11,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2020-02-03",

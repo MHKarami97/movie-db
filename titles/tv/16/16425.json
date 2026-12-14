@@ -218,9 +218,35 @@
         "voteAverage": 0
       },
       {
-        "airDate": "2026-11-27",
+        "airDate": "2026-11-20",
         "episodeNumber": 26,
-        "name": "Episode 26",
+        "name": "Saudi Arabia and the UAE: Similarities and Differences",
+        "overview": "This episode explores two Gulf monarchies, examining their shared characteristics, political and economic differences, and growing geopolitical and economic rivalries. Using maps, it puts their regional roles and global connections into perspective.",
+        "stillPath": "/A0b0NLzyJVyp6LsiwxZaG9NvmHS.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-27",
+        "episodeNumber": 27,
+        "name": "The Rise of the Far Right in Europe",
+        "overview": "Giorgia Meloni in Italy, Marine Le Pen in France and Alice Weidel in Germany have become prominent figures of Europe's far right. This episode traces the historical roots of their parties, explores their political legacies and examines what distinguishes their movements.",
+        "stillPath": "/ykobitQHbs6RtTrgoJv3XDIzyjS.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-04",
+        "episodeNumber": 28,
+        "name": "Pakistan: An Emerging Power",
+        "overview": "Pakistan, the world's fifth most populous country, has the sixth-largest military and is the only Muslim-majority nuclear-armed state. Increasingly influential in the Middle East, it occupies a strategic position in a region marked by conflict and shifting alliances. As confidence in US protection wanes, countries such as Saudi Arabia are looking towards Pakistan for security partnerships.",
+        "stillPath": "/719endWr1XQW5FDPWWAA00pJi35.jpg",
+        "voteAverage": 0
+      }
+    ],
+    "38": [
+      {
+        "airDate": "2027-01-08",
+        "episodeNumber": 1,
+        "name": "Episode 1",
         "overview": "",
         "stillPath": null,
         "voteAverage": 0
@@ -231,7 +257,106 @@
     "imdbId": "tt0395050",
     "wikidataId": "Q454619"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/ic40WHqTQE09Vm5iVw93TlyPBYY.jpg",
+      "/91JAREKEXz9RSHzP6Hr0jU1QyS3.jpg",
+      "/ypE9ytJ7srW3xFrJtRamYeWU5Ga.jpg"
+    ],
+    "creators": [
+      "Jean-Christophe Victor"
+    ],
+    "directors": [],
+    "episodesCount": 1210,
+    "homepage": "https://www.arte.tv/fr/videos/RC-023176/le-dessous-des-images/",
+    "lastAirDate": "2026-11-27",
+    "networks": [
+      "ARTE",
+      "ARTE",
+      "La Sept"
+    ],
+    "posters": [
+      "/8mg2t2bsFy4734zpUOsHeLWnh6p.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 102905,
+        "posterPath": "/3wY1EwinwrtpNZCwFmpDHZ5ISaK.jpg",
+        "title": "History 101",
+        "type": "tv"
+      },
+      {
+        "id": 4498,
+        "posterPath": "/7P7vi7RIn5qthQAZrOBIu8zA3pg.jpg",
+        "title": "Top Gear",
+        "type": "tv"
+      },
+      {
+        "id": 316992,
+        "posterPath": "/MPN0glmZV3JnZfmXtKF32SRhDD.jpg",
+        "title": "World War II with Tom Hanks",
+        "type": "tv"
+      },
+      {
+        "id": 1292,
+        "posterPath": "/kH4NDOUagtj0J5hau95QGBcy4FQ.jpg",
+        "title": "How Do They Do It?",
+        "type": "tv"
+      },
+      {
+        "id": 4994,
+        "posterPath": "/8R9gswhn3Cpul7dmjMpLv4aPYrK.jpg",
+        "title": "Biography",
+        "type": "tv"
+      },
+      {
+        "id": 105288,
+        "posterPath": "/eGGHsfDkZXek0qGJ1wsuoVzHEOh.jpg",
+        "title": "Down to Earth with Zac Efron",
+        "type": "tv"
+      },
+      {
+        "id": 137735,
+        "posterPath": "/bcwuOg24gPxnOOpTAr6xw8epDZg.jpg",
+        "title": "The Reluctant Traveller with Eugene Levy",
+        "type": "tv"
+      },
+      {
+        "id": 69763,
+        "posterPath": "/zkKBSwq8ViK88rNT1QSzQaaA4vu.jpg",
+        "title": "Mind Field",
+        "type": "tv"
+      },
+      {
+        "id": 105763,
+        "posterPath": "/rNLd1pJZiDMWtuy09Agy1Aggurz.jpg",
+        "title": "The New York Times Presents",
+        "type": "tv"
+      },
+      {
+        "id": 65339,
+        "posterPath": "/vnufA6IaOEgmnk28CSTIH9Umk4S.jpg",
+        "title": "The Circus",
+        "type": "tv"
+      },
+      {
+        "id": 15948,
+        "posterPath": "/ne1Juoh8EBRELP5TnhasNRFxovJ.jpg",
+        "title": "Deadly Women",
+        "type": "tv"
+      },
+      {
+        "id": 83181,
+        "posterPath": "/15ZXGHIk3nFBqCRCEKVHMO7oINI.jpg",
+        "title": "Eli Roth's History of Horror",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 38,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -248,20 +373,20 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-30",
-    "episodeNumber": 23,
-    "id": 7834607,
-    "name": "The Baltic States - Lithuania",
-    "overview": "Since Russia’s invasion of Ukraine, the Baltic states have faced growing security concerns. In this special report, Émilie Aubry visits Lithuania, a NATO and EU member, where heavily fortified borders and rising tensions have prompted authorities to prepare the population for a possible military conflict.",
+    "airDate": "2026-12-04",
+    "episodeNumber": 28,
+    "id": 8135737,
+    "name": "Pakistan: An Emerging Power",
+    "overview": "Pakistan, the world's fifth most populous country, has the sixth-largest military and is the only Muslim-majority nuclear-armed state. Increasingly influential in the Middle East, it occupies a strategic position in a region marked by conflict and shifting alliances. As confidence in US protection wanes, countries such as Saudi Arabia are looking towards Pakistan for security partnerships.",
     "seasonNumber": 37
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-06",
-    "episodeNumber": 24,
-    "id": 7925926,
-    "name": "The Baltic States - Latvia",
-    "overview": "Bordering Estonia and Lithuania, as well as Russia and Belarus, Latvia faces geopolitical tensions. Around a third of its population is Russian-speaking, a community Vladimir Putin seeks to influence through social media, aiming to deepen divisions within Latvian society.",
-    "seasonNumber": 37
+    "airDate": "2027-01-08",
+    "episodeNumber": 1,
+    "id": 8198750,
+    "name": "Episode 1",
+    "overview": "",
+    "seasonNumber": 38
   },
   "omdb": {
     "actors": [
@@ -287,8 +412,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Le Dessous des cartes",
   "overview": "Then complex world of geopolitics broken down into ten minute, bite-sized chunks. You'll never sound uninformed at the dinner table ever again.",
-  "popularity": 28.34,
+  "popularity": 11.8452,
   "posterPath": "/8mg2t2bsFy4734zpUOsHeLWnh6p.jpg",
+  "primaryTrailer": null,
   "rating": 8.6,
   "regionGaps": {
     "AE": {
@@ -327,7 +453,7 @@
     }
   },
   "runtime": 12,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2017-01-07",
@@ -627,11 +753,19 @@
     },
     {
       "airDate": "2026-01-09",
-      "episodeCount": 26,
+      "episodeCount": 28,
       "name": "2026",
       "overview": "",
       "posterPath": null,
       "seasonNumber": 37
+    },
+    {
+      "airDate": "2027-01-08",
+      "episodeCount": 1,
+      "name": "2027",
+      "overview": "",
+      "posterPath": null,
+      "seasonNumber": 38
     }
   ],
   "status": "Returning Series",

@@ -64,14 +64,108 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt38709666"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Awsim Amin",
+      "Teranee Fransha"
+    ],
+    "homepage": "http://ghostedmovie2026.com",
+    "networks": [],
+    "posters": [
+      "/xzMjSRC0DzPStS244WlDNZF1LT8.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1067714,
+        "posterPath": "/qPxONIm4sWHVMZd4nqgqlz5EwGK.jpg",
+        "title": "Unseen",
+        "type": "movie"
+      },
+      {
+        "id": 32051,
+        "posterPath": "/4ezD93ytLd8707j3Qvg53Mpz5ff.jpg",
+        "title": "Race with the Devil",
+        "type": "movie"
+      },
+      {
+        "id": 29778,
+        "posterPath": "/yo7FPlWRAevH0Pz60MHwGodg1NG.jpg",
+        "title": "Dracula Has Risen from the Grave",
+        "type": "movie"
+      },
+      {
+        "id": 355506,
+        "posterPath": "/dAEodQQODOtOlhiQQTW7n1eS9ft.jpg",
+        "title": "Siren",
+        "type": "movie"
+      },
+      {
+        "id": 551994,
+        "posterPath": "/aV9n5MyLZQsoXNfbZG5OOf16IkP.jpg",
+        "title": "The Shed",
+        "type": "movie"
+      },
+      {
+        "id": 292523,
+        "posterPath": "/4xEEqlG2vLQvd9s8ljUBHD1OPaK.jpg",
+        "title": "Whistle and I'll Come to You",
+        "type": "movie"
+      },
+      {
+        "id": 406052,
+        "posterPath": "/4FuJBCigOtMDd5NsvcjYkaDKEWa.jpg",
+        "title": "Mostly Ghostly 3: One Night in Doom House",
+        "type": "movie"
+      },
+      {
+        "id": 39890,
+        "posterPath": "/xdM3QYjzzjuMy0cqlDNfet1BQhL.jpg",
+        "title": "The City of the Dead",
+        "type": "movie"
+      },
+      {
+        "id": 16372,
+        "posterPath": "/idqvLBmlEHUITMnQ0EJ6Yb5TpVw.jpg",
+        "title": "The Innocents",
+        "type": "movie"
+      },
+      {
+        "id": 13581,
+        "posterPath": "/6bpPtLRMbfSkH0k6sLdJRIcEeq3.jpg",
+        "title": "Dead of Night",
+        "type": "movie"
+      },
+      {
+        "id": 623520,
+        "posterPath": "/r7U6HTvhFV6z9bvIyPydJeVI3Ao.jpg",
+        "title": "Z",
+        "type": "movie"
+      },
+      {
+        "id": 1314829,
+        "posterPath": "/g1v1ogfa8PCvcYJ1JSmrqbcHMAP.jpg",
+        "title": "Monkey’s Magic Merry Go Round",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Awsim Amin",
+      "Eijah Kelley",
+      "Teranee Fransha"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -84,17 +178,54 @@
     }
   ],
   "id": 1804306,
-  "keywords": [],
+  "keywords": [
+    "love",
+    "revenge",
+    "spirit",
+    "ghost",
+    "player",
+    "ghosted",
+    "horror",
+    "castrate"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Eric Chaney",
+      "Nelson J. Davis",
+      "Dave Fairbanks"
+    ],
+    "country": "United States",
+    "director": "Awsim Amin",
+    "fetchedAt": 1798494851388,
+    "genres": [
+      "Comedy",
+      "Horror",
+      "Romance"
+    ],
+    "imdbId": "tt38709666",
+    "language": "English",
+    "plot": "Ghosted follows Councilman Jamie Blake - a man who seems to have mastered the art of making unwanted hookups \"disappear.\" But when Jamie's latest escapade takes a turn and an unexpected attraction refuses to die, what begins as a ...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzI1ZTIzOTMtMTI2My00MmM4LThlZDMtNzA0NGI1ZTFlMzIxXkEyXkFqcGc@._V1_QL75_UY562_CR481,0,380,562_.jpg",
+    "rated": "Not Rated",
+    "released": "12 Feb 2027",
+    "runtimeMinutes": 144,
+    "writers": [
+      "Awsim Amin"
+    ],
+    "year": "2027"
+  },
+  "omdbCheckedAt": 1798494851388,
   "originalTitle": "Ghosted",
   "overview": "Councilman Jamie Blake is used to leaving women in the dust—charming on the first few dates, then gone without a trace. But when he “ghosts” Arnelle, he finds himself haunted in the most literal sense.",
-  "popularity": 0.6218,
+  "popularity": 2.1338,
   "posterPath": "/xzMjSRC0DzPStS244WlDNZF1LT8.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -124,7 +255,7 @@
     }
   },
   "runtime": 84,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": "2027-02-12",

@@ -31,6 +31,21 @@
       "id": 56374,
       "logoPath": null,
       "name": "Baltmedia"
+    },
+    {
+      "id": 17377,
+      "logoPath": "/iLn5jpZDdsp3PGK74mMV8xRpLcM.png",
+      "name": "ATM Grupa"
+    },
+    {
+      "id": 264599,
+      "logoPath": null,
+      "name": "Agencja Filmowa Profilm"
+    },
+    {
+      "id": 6480,
+      "logoPath": "/qJUUNzFYXNUDaisssBTV3Zdki9R.png",
+      "name": "Telewizja Polska"
     }
   ],
   "countries": [
@@ -41,112 +56,6 @@
   ],
   "digitalDate": "2008-12-07",
   "episodes": {
-    "34": [
-      {
-        "airDate": "2025-11-06",
-        "episodeNumber": 1,
-        "name": "Episode 1",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
-      },
-      {
-        "airDate": "2025-11-13",
-        "episodeNumber": 2,
-        "name": "Episode 2",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
-      },
-      {
-        "airDate": "2025-11-20",
-        "episodeNumber": 3,
-        "name": "Episode 3",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
-      },
-      {
-        "airDate": "2025-11-27",
-        "episodeNumber": 4,
-        "name": "Episode 4",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
-      },
-      {
-        "airDate": "2025-12-04",
-        "episodeNumber": 5,
-        "name": "Episode 5",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
-      },
-      {
-        "airDate": "2025-12-11",
-        "episodeNumber": 6,
-        "name": "Episode 6",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
-      },
-      {
-        "airDate": "2026-03-05",
-        "episodeNumber": 7,
-        "name": "Episode 7",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
-      },
-      {
-        "airDate": "2026-03-12",
-        "episodeNumber": 8,
-        "name": "Episode 8",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
-      },
-      {
-        "airDate": "2026-03-19",
-        "episodeNumber": 9,
-        "name": "Episode 9",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
-      },
-      {
-        "airDate": "2026-04-02",
-        "episodeNumber": 10,
-        "name": "Episode 10",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
-      },
-      {
-        "airDate": "2026-04-09",
-        "episodeNumber": 11,
-        "name": "Episode 11",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
-      },
-      {
-        "airDate": "2026-04-16",
-        "episodeNumber": 12,
-        "name": "Episode 12",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
-      },
-      {
-        "airDate": "2026-04-23",
-        "episodeNumber": 13,
-        "name": "Episode 13",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
-      }
-    ],
     "35": [
       {
         "airDate": "2026-04-30",
@@ -252,13 +161,152 @@
         "stillPath": null,
         "voteAverage": 0
       }
+    ],
+    "36": [
+      {
+        "airDate": "2026-11-12",
+        "episodeNumber": 1,
+        "name": "Episode 1",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-19",
+        "episodeNumber": 2,
+        "name": "Episode 2",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-26",
+        "episodeNumber": 3,
+        "name": "Episode 3",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-03",
+        "episodeNumber": 4,
+        "name": "Episode 4",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-10",
+        "episodeNumber": 5,
+        "name": "Episode 5",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-17",
+        "episodeNumber": 6,
+        "name": "Episode 6",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      }
     ]
   },
   "externalIds": {
     "imdbId": "tt1271995",
     "wikidataId": "Q963109"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 463,
+    "homepage": "https://vod.tvp.pl/seriale,18/ojciec-mateusz-odcinki,273907",
+    "lastAirDate": "2026-11-19",
+    "networks": [
+      "TVP1"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 6127,
+        "posterPath": "/nVswrZQpqQND9TgwgbWgz18KgAo.jpg",
+        "title": "Agatha Christie's Marple",
+        "type": "tv"
+      },
+      {
+        "id": 587,
+        "posterPath": "/wn1kkCGHJcUQ7C8umfQH9LL2zXR.jpg",
+        "title": "Barnaby Jones",
+        "type": "tv"
+      },
+      {
+        "id": 61565,
+        "posterPath": "/eWrrFMrBjZXtpXJzAtDz7MfoEQB.jpg",
+        "title": "The Brokenwood Mysteries",
+        "type": "tv"
+      },
+      {
+        "id": 130273,
+        "posterPath": "/8jRoGLyOnTMyLhWajG0ye6KKw0h.jpg",
+        "title": "Annika",
+        "type": "tv"
+      },
+      {
+        "id": 75944,
+        "posterPath": "/kTmUn0TS1TW1hFB7IGwZDpwFWaS.jpg",
+        "title": "Mosaic",
+        "type": "tv"
+      },
+      {
+        "id": 3216,
+        "posterPath": "/xayGSRT2GbcFTwNIqt6l355v29F.jpg",
+        "title": "Baretta",
+        "type": "tv"
+      },
+      {
+        "id": 6554,
+        "posterPath": "/vr71Fj5nNtLXlWhS0LDocefUuZu.jpg",
+        "title": "Murder in Suburbia",
+        "type": "tv"
+      },
+      {
+        "id": 126660,
+        "posterPath": "/jJ9SjrX7tEAwHigRq20TeANhH1Q.jpg",
+        "title": "Professor T",
+        "type": "tv"
+      },
+      {
+        "id": 62823,
+        "posterPath": "/cb2WD75HjajBmFtPzfU5ukGqfeo.jpg",
+        "title": "Scream: The TV Series",
+        "type": "tv"
+      },
+      {
+        "id": 157409,
+        "posterPath": "/wEhY7XzejGMPc4vWpJwfwhRAg3N.jpg",
+        "title": "Signora Volpe",
+        "type": "tv"
+      },
+      {
+        "id": 5273,
+        "posterPath": "/lmbBSG3jRVjxdovpdhOf2LF1voZ.jpg",
+        "title": "Alfred Hitchcock Presents",
+        "type": "tv"
+      },
+      {
+        "id": 85586,
+        "posterPath": "/7zEVxcNEDxVtRf29zvjjy6cazm4.jpg",
+        "title": "Coroner",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 36,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -283,21 +331,14 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-29",
-    "episodeNumber": 12,
-    "id": 7222387,
-    "name": "Episode 12",
+    "airDate": "2026-12-17",
+    "episodeNumber": 6,
+    "id": 8210388,
+    "name": "Episode 6",
     "overview": "",
-    "seasonNumber": 35
+    "seasonNumber": 36
   },
-  "nextEpisodeToAir": {
-    "airDate": "2026-11-05",
-    "episodeNumber": 13,
-    "id": 7222388,
-    "name": "Episode 13",
-    "overview": "",
-    "seasonNumber": 35
-  },
+  "nextEpisodeToAir": null,
   "omdb": {
     "actors": [
       "Artur Zmijewski",
@@ -322,8 +363,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Ojciec Mateusz",
   "overview": "Father Matthew is about the adventures of a Roman Catholic priest who, after returning from a mission to Belarus, is sent to work in a small parish. As a pastor, together with a friendly policeman, he solves mysteries and gives help to his parishioners, as well as all those who are in need.",
-  "popularity": 40.668,
-  "posterPath": "/9hlBvni8jf6mMv04PSz8vW7LdRN.jpg",
+  "popularity": 17.7556,
+  "posterPath": "/leUaUGUOcGSyzgQuNA95uLxwlyv.jpg",
+  "primaryTrailer": null,
   "rating": 5.3,
   "regionGaps": {
     "AE": {
@@ -362,7 +404,7 @@
     }
   },
   "runtime": 45,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2008-12-07",
@@ -643,6 +685,14 @@
       "overview": "",
       "posterPath": null,
       "seasonNumber": 35
+    },
+    {
+      "airDate": "2026-11-12",
+      "episodeCount": 6,
+      "name": "Season 36",
+      "overview": "",
+      "posterPath": null,
+      "seasonNumber": 36
     }
   ],
   "status": "Returning Series",
