@@ -24,8 +24,7 @@ const EMBED_PROBE_TIMEOUT_MS = 5000;
 const EMBED_LOAD_TIMEOUT_MS = 8000;
 
 const sources: ReadonlyArray<{ key: PlayerSource; label: string }> = [
-  { key: 'youtube', label: 'یوتیوب' },
-  { key: 'invidious', label: 'اینویدیوس' }
+  { key: 'youtube', label: 'یوتیوب' }
 ];
 
 const embedUrl = computed(() =>
