@@ -19,7 +19,7 @@ const heading = 'mb-3 text-sm font-bold text-slate-100';
   <div class="space-y-4 text-xs text-slate-300">
     <section :class="box">
       <h3 :class="heading">مشخصات اثر</h3>
-      <dl class="grid gap-2 sm:grid-cols-2">
+      <dl class="grid gap-5 sm:grid-cols-2">
         <div v-for="f in facts" :key="f.label" class="min-w-0">
           <dt class="text-slate-400">{{ f.label }}</dt>
           <dd class="break-words text-slate-200" dir="auto">{{ f.value }}</dd>
