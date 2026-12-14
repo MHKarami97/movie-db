@@ -14,8 +14,19 @@ process.env.TMPDIR = projectTmp;
 process.env.TEMP = projectTmp;
 process.env.TMP = projectTmp;
 
+// The CI workflow resolves a readable semver (v1.0.0, v1.0.1, ...) and passes
+// it as APP_VERSION. Local builds fall back to the app package version so the
+// settings screen always shows something meaningful.
+const appPackage = JSON.parse(
+  fs.readFileSync(path.resolve(__dirname, 'package.json'), 'utf-8')
+) as { version?: string };
+const appVersion = (process.env.APP_VERSION || appPackage.version || '0.0.0').trim();
+
 export default defineConfig({
   base: process.env.VITE_BASE || '/',
+  define: {
+    __APP_VERSION__: JSON.stringify(appVersion)
+  },
   plugins: [
     vue(),
     tailwindcss(),

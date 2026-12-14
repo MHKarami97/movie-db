@@ -13,6 +13,11 @@ const settingsStore = useSettingsStore();
 const dateService = new JalaliDateService();
 const cacheMessage = ref<{ ok: boolean; text: string } | null>(null);
 
+// Baked into the bundle at build time by vite.config.ts, so it always matches
+// the exact build the user is running (even when the PWA is offline).
+const appVersion = __APP_VERSION__;
+const appVersionLabel = PersianUtils.toPersianDigits(appVersion);
+
 onMounted(() => {
   settingsStore.loadMeta();
 
@@ -266,6 +271,26 @@ async function handleFileSelected(e: Event): Promise<void> {
       aria-labelledby="settings-tab-data"
       class="space-y-6"
     >
+      <!-- App version -->
+      <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-5 space-y-3">
+        <h3 class="text-sm font-bold text-slate-100 flex items-center gap-2">
+          <SvgIcon name="info" size="16" className="text-cyan-400" />
+          <span>نسخه برنامه</span>
+        </h3>
+        <div class="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-slate-800 bg-slate-950/60 px-4 py-3">
+          <span class="text-xs text-slate-400">نسخه‌ای که روی این دستگاه اجرا می‌شود</span>
+          <span
+            class="rounded-lg border border-amber-500/30 bg-amber-500/10 px-2.5 py-1 text-xs font-black text-amber-300"
+            dir="ltr"
+          >
+            v{{ appVersion }}
+          </span>
+        </div>
+        <p class="text-[11px] leading-6 text-slate-500">
+          نسخه نمایش‌داده‌شده {{ appVersionLabel }} است و با هر انتشار جدید در GitHub به‌صورت خودکار یک شماره بالاتر می‌رود.
+        </p>
+      </div>
+
       <!-- Backup & Restore -->
       <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-5 space-y-3">
         <h3 class="text-sm font-bold text-slate-100 flex items-center gap-2">

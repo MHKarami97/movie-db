@@ -10,7 +10,7 @@ on:
   workflow_call: {}
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -27,6 +27,36 @@ jobs:
         with:
           fetch-depth: 1
 
+      - name: Resolve app version
+        id: version
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git fetch --tags --force origin '+refs/tags/v*:refs/tags/v*' >/dev/null 2>&1 || true
+
+          # Reuse the tag of this exact commit. Workflow reruns and data-only
+          # deploys must not burn a new version number.
+          CURRENT=$(git tag --points-at HEAD --list 'v[0-9]*.[0-9]*.[0-9]*' --sort=-v:refname | head -n1)
+
+          if [ -n "$CURRENT" ]; then
+            NEXT="${CURRENT#v}"
+          else
+            LATEST=$(git tag --list 'v[0-9]*.[0-9]*.[0-9]*' --sort=-v:refname | head -n1)
+            if [ -z "$LATEST" ]; then
+              NEXT="1.0.0"
+            else
+              BASE="${LATEST#v}"
+              MAJOR="${BASE%%.*}"
+              REST="${BASE#*.}"
+              MINOR="${REST%%.*}"
+              PATCH="${REST#*.}"
+              NEXT="${MAJOR}.${MINOR}.$((PATCH + 1))"
+            fi
+          fi
+
+          echo "version=$NEXT" >> "$GITHUB_OUTPUT"
+          echo "App version: $NEXT"
+
       - name: Setup Node.js LTS
         uses: actions/setup-node@v4
         with:
@@ -40,7 +70,25 @@ jobs:
         env:
           VITE_BASE: ${{ vars.VITE_BASE || '/' }}
           VITE_WORKER_URL: ${{ vars.VITE_WORKER_URL || '' }}
+          APP_VERSION: ${{ steps.version.outputs.version }}
         run: npm run build:app
+
+      - name: Tag app release
+        # Only a real publish creates a new readable semver tag. Data-only
+        # deploys (workflow_call) keep the latest tag, and reruns of the same
+        # commit reuse it instead of burning another version number.
+        if: github.event_name != 'workflow_call'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          NEXT="${{ steps.version.outputs.version }}"
+          if git rev-parse -q --verify "refs/tags/v$NEXT" >/dev/null; then
+            echo "Tag v$NEXT already exists; nothing to do."
+          else
+            git tag "v$NEXT"
+            git push origin "v$NEXT"
+            echo "Tagged release v$NEXT"
+          fi
 
       - name: Clone Data Branch into Distribution Output
         env:

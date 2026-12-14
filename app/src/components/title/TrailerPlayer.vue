@@ -1,9 +1,8 @@
 <script setup lang="ts">
 import { computed, onUnmounted, ref, watch } from 'vue';
-import { invidiousEmbedUrl, youtubeEmbedUrl } from '../../services/TrailerCatalog.js';
+import { youtubeEmbedUrl } from '../../services/TrailerCatalog.js';
 import SvgIcon from '../common/SvgIcon.vue';
 
-type PlayerSource = 'youtube' | 'invidious';
 type EmbedStatus = 'probe' | 'loading' | 'loaded' | 'failed';
 
 const props = defineProps<{
@@ -12,9 +11,8 @@ const props = defineProps<{
   thumbnailUrl: string;
 }>();
 
-// YouTube is the default, but it is filtered in Iran. When the probe fails the
-// player falls back to the Invidious mirror automatically.
-const source = ref<PlayerSource>('youtube');
+// Only the official YouTube embed is previewed in-app. Invidious is offered
+// as a plain external link on the page, never embedded.
 const open = ref(true);
 const status = ref<EmbedStatus>('probe');
 const thumbnailFailed = ref(false);
@@ -23,13 +21,7 @@ let probeToken = 0;
 const EMBED_PROBE_TIMEOUT_MS = 5000;
 const EMBED_LOAD_TIMEOUT_MS = 8000;
 
-const sources: ReadonlyArray<{ key: PlayerSource; label: string }> = [
-  { key: 'youtube', label: 'یوتیوب' }
-];
-
-const embedUrl = computed(() =>
-  source.value === 'youtube' ? youtubeEmbedUrl(props.videoKey) : invidiousEmbedUrl(props.videoKey)
-);
+const embedUrl = computed(() => youtubeEmbedUrl(props.videoKey));
 
 async function probeReachable(url: string): Promise<boolean> {
   if (!url) return false;
@@ -58,15 +50,10 @@ async function start(): Promise<void> {
   status.value = 'probe';
   if (!open.value || !props.videoKey) return;
 
-  const probeSource = source.value;
   const reachable = await probeReachable(embedUrl.value);
-  if (token !== probeToken || !open.value || probeSource !== source.value) return;
+  if (token !== probeToken || !open.value) return;
 
   if (!reachable) {
-    if (probeSource === 'youtube') {
-      source.value = 'invidious';
-      return;
-    }
     status.value = 'failed';
     return;
   }
@@ -87,7 +74,7 @@ function retry(): void {
   void start();
 }
 
-watch([() => props.videoKey, source, open], () => void start(), { immediate: true });
+watch([() => props.videoKey, open], () => void start(), { immediate: true });
 onUnmounted(() => {
   probeToken++;
   clearLoadTimer();
@@ -97,27 +84,10 @@ onUnmounted(() => {
 <template>
   <section class="overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/40">
     <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 p-3">
-      <div
-        class="flex items-center gap-1 rounded-xl border border-slate-800 bg-slate-950 p-1"
-        role="group"
-        aria-label="منبع پخش ویدیو"
-      >
-        <button
-          v-for="item in sources"
-          :key="item.key"
-          type="button"
-          class="rounded-lg px-3 py-1.5 text-[11px] font-bold transition"
-          :class="
-            source === item.key
-              ? 'bg-amber-500 text-slate-950 shadow-sm'
-              : 'text-slate-400 hover:text-slate-200'
-          "
-          :aria-pressed="source === item.key"
-          @click="source = item.key"
-        >
-          {{ item.label }}
-        </button>
-      </div>
+      <span class="flex items-center gap-1.5 text-[11px] font-bold text-slate-400">
+        <SvgIcon name="play" size="13" class-name="text-red-500" />
+        <span>پخش‌کننده یوتیوب</span>
+      </span>
 
       <button
         type="button"
@@ -159,8 +129,8 @@ onUnmounted(() => {
             <SvgIcon name="play" size="34" class-name="text-slate-500" />
             <p class="text-xs font-bold text-slate-200">پخش‌کننده در دسترس نیست</p>
             <p class="max-w-xs text-[11px] leading-5 text-slate-400">
-              هر دو منبع یوتیوب و اینویدیوس پاسخ ندادند. اگر VPN روشن است دوباره تلاش کنید یا از دکمه‌های
-              پایین صفحه برای تماشای مستقیم استفاده کنید.
+              پخش‌کننده یوتیوب پاسخ نداد. اگر VPN روشن است دوباره تلاش کنید یا از دکمه‌های پایین صفحه
+              برای تماشای مستقیم استفاده کنید.
             </p>
             <button
               type="button"

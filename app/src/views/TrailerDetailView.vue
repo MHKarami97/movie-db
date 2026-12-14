@@ -227,7 +227,7 @@ function formatCompact(value: number): string {
         </h1>
       </div>
 
-      <!-- In-app player with YouTube / Invidious source switch -->
+      <!-- In-app YouTube player (Invidious is only an external link below) -->
       <TrailerPlayer
         :key="currentVideo.key"
         :video-key="currentVideo.key"
@@ -405,7 +405,7 @@ function formatCompact(value: number): string {
                 :href="invidiousWatchUrl(video.key)"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="shrink-0 rounded-lg border border-violet-500/30 bg-violet-500/10 p-1.5 text-violet-300 transition hover:bg-violet-500/20"
+                class="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-violet-500/30 bg-violet-500/10 text-violet-300 transition hover:bg-violet-500/20"
                 :aria-label="`تماشای ${video.name} در اینویدیوس`"
                 title="تماشا در اینویدیوس"
               >
