@@ -17,6 +17,8 @@ import CastList from '../components/title/CastList.vue';
 import SeasonList from '../components/title/SeasonList.vue';
 import BaseModal from '../components/common/BaseModal.vue';
 import ReviewEditor from '../components/review/ReviewEditor.vue';
+import { TitleFacts } from '../services/TitleFacts.js';
+import TitleExtras from '../components/title/TitleExtras.vue';
 import TitleActions from '../components/title/TitleActions.vue';
 import AddToListModal from '../components/title/AddToListModal.vue';
 
@@ -228,6 +230,10 @@ function getPoster(path: string | null): string {
               </h1>
             </div>
 
+            <p v-if="title.translations.faTitle && title.translations.faTitle !== title.title" class="text-sm text-slate-300">
+              {{ title.translations.faTitle }}
+            </p>
+
             <!-- Tagline -->
             <p v-if="title.tagline" class="text-xs sm:text-sm text-amber-400/90 italic font-medium">
               «{{ title.tagline }}»
@@ -285,7 +291,7 @@ function getPoster(path: string | null): string {
               <span>خلاصه داستان</span>
             </h3>
             <p class="text-sm text-slate-300 leading-relaxed font-normal">
-              {{ title.overview || 'خلاصه داستانی برای این اثر به زبان فارسی ثبت نشده است.' }}
+              {{ TitleFacts.overview(title) || 'خلاصه داستانی برای این اثر به زبان فارسی ثبت نشده است.'  }}
             </p>
           </div>
 
@@ -401,29 +407,9 @@ function getPoster(path: string | null): string {
             </div>
 
             <div class="space-y-2 border-t border-slate-800 pt-3">
-              <div v-if="omdb.rated" class="flex items-center justify-between gap-3">
-                <span class="shrink-0 text-slate-400">رده سنی:</span>
-                <span class="font-semibold text-slate-200" dir="ltr">{{ omdb.rated }}</span>
-              </div>
               <div v-if="omdb.awards" class="space-y-1">
                 <span class="block text-slate-400">جوایز:</span>
                 <span class="block leading-relaxed text-slate-200" dir="ltr">{{ omdb.awards }}</span>
-              </div>
-              <div v-if="omdb.boxOffice" class="flex items-center justify-between gap-3">
-                <span class="shrink-0 text-slate-400">فروش گیشه:</span>
-                <span class="font-semibold text-emerald-300" dir="ltr">{{ omdb.boxOffice }}</span>
-              </div>
-              <div v-if="omdb.director" class="space-y-1">
-                <span class="block text-slate-400">کارگردان:</span>
-                <span class="block text-slate-200" dir="ltr">{{ omdb.director }}</span>
-              </div>
-              <div v-if="omdb.writers.length > 0" class="space-y-1">
-                <span class="block text-slate-400">نویسندگان:</span>
-                <span class="block leading-relaxed text-slate-200" dir="ltr">{{ omdb.writers.join(', ') }}</span>
-              </div>
-              <div v-if="omdb.production" class="space-y-1">
-                <span class="block text-slate-400">شرکت تولید:</span>
-                <span class="block text-slate-200" dir="ltr">{{ omdb.production }}</span>
               </div>
               <div v-if="omdb.imdbVotes" class="flex items-center justify-between gap-3">
                 <span class="shrink-0 text-slate-400">تعداد رأی IMDb:</span>
@@ -436,71 +422,10 @@ function getPoster(path: string | null): string {
             </p>
           </div>
 
-          <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-4 sm:p-5 space-y-4 text-xs overflow-hidden">
-            <h3 class="text-sm font-bold text-slate-100 pb-3 border-b border-slate-800">
-              مشخصات اثر
-            </h3>
-
-            <!-- Genres -->
-            <div class="space-y-1.5">
-              <span class="text-slate-400 font-semibold block">ژانرها:</span>
-              <div class="flex flex-wrap gap-1.5">
-                <span
-                  v-for="g in title.genres"
-                  :key="g.id"
-                  class="px-2 py-0.5 rounded-md bg-slate-800 text-slate-300 border border-slate-700"
-                >
-                  {{ g.name }}
-                </span>
-              </div>
-            </div>
-
-            <!-- Countries -->
-            <div class="space-y-1">
-              <span class="text-slate-400 font-semibold block">کشور سازنده:</span>
-              <span class="text-slate-200">
-                {{ title.countries.map((c) => c.name).join('، ') || 'نامشخص' }}
-              </span>
-            </div>
-
-            <!-- Languages -->
-            <div class="space-y-1">
-              <span class="text-slate-400 font-semibold block">زبان‌های اصلی:</span>
-              <span class="text-slate-200">
-                {{ title.languages.map((l) => l.name).join('، ') || 'نامشخص' }}
-              </span>
-            </div>
-
-            <!-- Companies -->
-            <div class="space-y-1.5">
-              <span class="text-slate-400 font-semibold block">استودیوهای تولید:</span>
-              <div class="flex flex-wrap gap-1.5">
-                <span
-                  v-for="comp in title.companies"
-                  :key="comp.id"
-                  class="text-slate-300"
-                >
-                  {{ comp.name }}
-                </span>
-              </div>
-            </div>
-
-            <!-- External IDs -->
-            <div v-if="title.externalIds?.imdbId" class="pt-2 border-t border-slate-800 flex items-center justify-between">
-              <span class="text-slate-400">صفحه در IMDb:</span>
-              <a
-                :href="`https://www.imdb.com/title/${title.externalIds.imdbId}`"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="text-amber-400 font-semibold hover:underline inline-flex items-center gap-1"
-              >
-                <span>مشاهده</span>
-                <SvgIcon name="external-link" size="12" />
-              </a>
-            </div>
-          </div>
         </div>
       </div>
+
+      <TitleExtras :title="title" />
     </div>
 
     <!-- Add to List Modal Dialog -->

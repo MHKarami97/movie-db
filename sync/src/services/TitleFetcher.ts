@@ -1,3 +1,4 @@
+import { ExtrasExtractor } from './ExtrasExtractor.js';
 import { ITmdbClient } from '../client/TmdbClient.js';
 import { TitleDetail } from '../types.js';
 import { Normalizer } from './Normalizer.js';
@@ -15,7 +16,8 @@ export class TitleFetcher {
   public async fetchMovie(id: number, fetchedAt = Date.now()): Promise<TitleDetail> {
     const raw = await this.client.get<any>(`/movie/${id}`, {
       language: 'en-US',
-      append_to_response: 'videos,credits,release_dates,watch/providers,external_ids,translations'
+      append_to_response: ExtrasExtractor.appends('movie'),
+      include_image_language: 'en,null'
     });
     return { ...Normalizer.normalizeMovie(raw, fetchedAt), schemaVersion: CONFIG.titleSchemaVersion };
   }
@@ -27,7 +29,8 @@ export class TitleFetcher {
   ): Promise<TitleDetail> {
     const raw = await this.client.get<any>(`/tv/${id}`, {
       language: 'en-US',
-      append_to_response: 'videos,credits,watch/providers,external_ids,translations'
+      append_to_response: ExtrasExtractor.appends('tv'),
+      include_image_language: 'en,null'
     });
 
     const seasonEpisodesMap: Record<number, any[]> = {};

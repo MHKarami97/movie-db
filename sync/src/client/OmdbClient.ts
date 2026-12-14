@@ -31,6 +31,7 @@ export interface OmdbRawResponse {
   DVD?: string;
   BoxOffice?: string;
   Production?: string;
+  totalSeasons?: string;
   Website?: string;
 }
 

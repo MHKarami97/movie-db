@@ -1,4 +1,5 @@
 import { WORKER_CONFIG } from './config.js';
+import { ExtrasExtractor } from './extrasExtractor.js';
 import { TitleLocalizer } from './titleLocalizer.js';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
@@ -17,6 +18,7 @@ export class WorkerNormalizer {
     return {
       id: raw.id,
       type: 'movie',
+      extra: ExtrasExtractor.extract(raw, 'movie'),
       title,
       originalTitle: raw.original_title || raw.title || '',
       overview,
@@ -131,6 +133,7 @@ export class WorkerNormalizer {
     return {
       id: raw.id,
       type: 'tv',
+      extra: ExtrasExtractor.extract(raw, 'tv'),
       title,
       originalTitle: raw.original_name || raw.name || '',
       overview,

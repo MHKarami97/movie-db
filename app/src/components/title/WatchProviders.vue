@@ -131,5 +131,10 @@ function getLogo(path: string): string {
     <div v-else class="text-xs text-slate-400 py-3 text-center">
       پلتفرم پخشی برای منطقه {{ RegionPolicy.labelOf(activeRegion) }} ثبت نشده است.
     </div>
+
+    <p class="text-[10px] text-slate-400">
+      منبع داده پلتفرم‌ها: JustWatch
+      <a v-if="activeProviderData?.link" :href="activeProviderData.link" target="_blank" rel="noopener noreferrer" class="mr-2 text-cyan-400">مشاهده لینک‌ها</a>
+    </p>
   </div>
 </template>

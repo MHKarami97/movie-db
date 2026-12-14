@@ -71,6 +71,13 @@ export class OmdbEnricher {
       metascore: parseNumber(raw.Metascore),
       boxOffice: clean(raw.BoxOffice),
       production: clean(raw.Production),
+      year: clean(raw.Year),
+      language: clean(raw.Language),
+      country: clean(raw.Country),
+      poster: clean(raw.Poster),
+      website: clean(raw.Website),
+      dvd: clean(raw.DVD),
+      totalSeasons: clean(raw.totalSeasons),
       fetchedAt
     };
   }

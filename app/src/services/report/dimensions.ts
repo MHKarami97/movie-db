@@ -51,8 +51,8 @@ export const DIMENSIONS: Dimension[] = [
   },
   { key: 'country', label: 'کشور', chart: 'bar', values: fromDetail((d) => d.countries.map((c) => c.name)) },
   { key: 'language', label: 'زبان', chart: 'donut', values: fromDetail((d) => d.languages.map((l) => l.name)) },
-  { key: 'director', label: 'کارگردان', chart: 'bar', values: fromDetail((d) => d.omdb?.director?.split(', ') ?? []) },
-  { key: 'writer', label: 'نویسنده', chart: 'bar', values: fromDetail((d) => d.omdb?.writers ?? []) },
+  { key: 'director', label: 'کارگردان', chart: 'bar', values: fromDetail((d) => (d.extra?.directors.length ? d.extra.directors : d.omdb?.director?.split(', ')) ?? []) },
+  { key: 'writer', label: 'نویسنده', chart: 'bar', values: fromDetail((d) => (d.extra?.writers.length ? d.extra.writers : d.omdb?.writers) ?? []) },
   { key: 'cast', label: 'بازیگر', chart: 'bar', values: fromDetail((d) => d.cast.slice(0, 10).map((c) => c.name)) },
   { key: 'company', label: 'شرکت سازنده', chart: 'bar', values: fromDetail((d) => d.companies.map((c) => c.name)) },
   { key: 'keyword', label: 'کلیدواژه', chart: 'bar', values: fromDetail((d) => d.keywords) },
@@ -74,7 +74,9 @@ export const DIMENSIONS: Dimension[] = [
       Object.values(d.releaseDates).flatMap((r) => Object.keys(r).map((k) => releaseLabels[k]))
     )
   },
-  { key: 'rated', label: 'رده سنی', chart: 'donut', values: fromDetail((d) => [d.omdb?.rated]) },
+  { key: 'rated', label: 'رده سنی', chart: 'donut', values: fromDetail((d) => [d.extra?.certification ?? d.omdb?.rated]) },
+  { key: 'network', label: 'شبکه پخش', chart: 'bar', values: fromDetail((d) => d.extra?.networks ?? []) },
+  { key: 'collection', label: 'مجموعه فیلم', chart: 'bar', values: fromDetail((d) => [d.extra?.collection]) },
   { key: 'status', label: 'وضعیت', chart: 'donut', values: fromDetail((d) => [d.status]) },
   { key: 'list', label: 'لیست‌های من', chart: 'bar', values: (t) => (t.favorite ? ['علاقه‌مندی‌ها', ...t.lists] : t.lists) }
 ];

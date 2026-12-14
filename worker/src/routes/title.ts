@@ -1,3 +1,4 @@
+import { ExtrasExtractor } from '../extrasExtractor.js';
 import { Hono } from 'hono';
 import { WorkerBindings, WORKER_CONFIG } from '../config.js';
 import { WorkerNormalizer } from '../normalizer.js';
@@ -24,13 +25,10 @@ titleRoute.get('/api/title/:type/:id', async (c) => {
   }
 
   const endpoint = `${WORKER_CONFIG.tmdbApiBaseUrl}/${type}/${id}`;
-  const appends =
-    type === 'movie'
-      ? 'videos,credits,release_dates,watch/providers,external_ids,translations'
-      : 'videos,credits,watch/providers,external_ids,translations';
+  const appends = ExtrasExtractor.appends(type === 'movie' ? 'movie' : 'tv');
 
   try {
-    const res = await fetch(`${endpoint}?language=en-US&append_to_response=${appends}`, {
+    const res = await fetch(`${endpoint}?language=en-US&append_to_response=${appends}&include_image_language=en,null`, {
       method: 'GET',
       headers: {
         Authorization: `Bearer ${token.trim()}`,

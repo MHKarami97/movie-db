@@ -33,6 +33,25 @@ export interface CalendarItem {
  * Compact subset of the OMDb response. OMDb is used for scores and facts that
  * TMDB does not expose (RT, Metacritic, IMDb votes, awards, box office...).
  */
+export interface TitleExtras {
+  directors: string[];
+  writers: string[];
+  creators: string[];
+  networks: string[];
+  budget?: number;
+  revenue?: number;
+  homepage?: string;
+  collection?: string;
+  certification?: string;
+  seasonsCount?: number;
+  episodesCount?: number;
+  lastAirDate?: string;
+  backdrops: string[];
+  posters: string[];
+  reviews: { author: string; content: string; url: string }[];
+  recommendations: { id: number; type: MediaType; title: string; posterPath: string | null }[];
+}
+
 export interface OmdbData {
   imdbId: string;
   rated?: string;
@@ -50,6 +69,13 @@ export interface OmdbData {
   metascore?: number;
   boxOffice?: string;
   production?: string;
+  year?: string;
+  language?: string;
+  country?: string;
+  poster?: string;
+  website?: string;
+  dvd?: string;
+  totalSeasons?: string;
   fetchedAt: number;
 }
 
@@ -213,6 +239,7 @@ export interface TitleDetail {
   primaryTrailer?: PrimaryTrailer | null;
   /** OMDb enrichment; `null` means "asked, but no data was found". */
   omdb?: OmdbData | null;
+  extra?: TitleExtras;
   /** Epoch ms of the last OMDb lookup (successful or not found). */
   omdbCheckedAt?: number;
 

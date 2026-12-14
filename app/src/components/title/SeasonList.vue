@@ -3,6 +3,7 @@ import { ref } from 'vue';
 import { TvEpisodeSummary, TvSeasonSummary, SeasonEpisodeDetail } from '../../types/index.js';
 import { PersianUtils } from '../../services/PersianUtils.js';
 import { JalaliDateService } from '../../services/JalaliDateService.js';
+import { WorkerClient } from '../../services/WorkerClient.js';
 import SvgIcon from '../common/SvgIcon.vue';
 
 const props = defineProps<{
@@ -13,6 +14,8 @@ const props = defineProps<{
 }>();
 
 const dateService = new JalaliDateService();
+const images = new WorkerClient();
+const image = (size: string, path: string) => images.getImageUrl(size, path);
 const expandedSeason = ref<number | null>(
   props.nextEpisode?.seasonNumber || (props.seasons.length > 0 ? props.seasons[props.seasons.length - 1].seasonNumber : null)
 );
@@ -44,6 +47,12 @@ function toggleSeason(seasonNumber: number) {
       <div class="text-xs font-semibold bg-slate-900/80 border border-cyan-500/20 px-3 py-1.5 rounded-xl self-end sm:self-auto">
         تاریخ پخش: {{ dateService.formatJalali(nextEpisode.airDate) }}
       </div>
+    </div>
+
+    <p v-if="nextEpisode?.overview" class="text-xs text-slate-300" dir="auto">{{ nextEpisode.overview }}</p>
+    <div v-if="lastEpisode" class="rounded-xl border border-slate-800 p-3 text-xs text-slate-300">
+      <strong>آخرین قسمت: فصل {{ PersianUtils.toPersianDigits(lastEpisode.seasonNumber) }}، قسمت {{ PersianUtils.toPersianDigits(lastEpisode.episodeNumber) }} — {{ lastEpisode.name }}</strong>
+      <p dir="auto">{{ lastEpisode.overview }}</p>
     </div>
 
     <!-- Seasons Accordion -->
@@ -86,6 +95,10 @@ function toggleSeason(seasonNumber: number) {
             v-if="expandedSeason === season.seasonNumber && episodes?.[season.seasonNumber]"
             class="border-t border-slate-800/80 p-3 space-y-2 bg-slate-950/40"
           >
+            <div v-if="season.overview || season.posterPath" class="flex gap-3 text-xs text-slate-300">
+              <img v-if="season.posterPath" :src="image('w92', season.posterPath)" :alt="season.name" loading="lazy" crossorigin="anonymous" class="h-24 rounded-lg" />
+              <p dir="auto">{{ season.overview }}</p>
+            </div>
             <div
               v-for="ep in episodes[season.seasonNumber]"
               :key="ep.episodeNumber"
@@ -95,8 +108,9 @@ function toggleSeason(seasonNumber: number) {
                 <span class="font-bold text-amber-400 mt-0.5">
                   {{ PersianUtils.toPersianDigits(ep.episodeNumber) }}.
                 </span>
+                <img v-if="ep.stillPath" :src="image('w185', ep.stillPath)" alt="" loading="lazy" crossorigin="anonymous" class="h-12 w-20 shrink-0 rounded-md object-cover" />
                 <div>
-                  <h5 class="font-bold text-slate-200">{{ ep.name }}</h5>
+                  <h5 class="font-bold text-slate-200">{{ ep.name }}<span v-if="ep.voteAverage" class="mr-2 text-amber-400">★ {{ PersianUtils.toPersianDigits(ep.voteAverage) }}</span></h5>
                   <p v-if="ep.overview" class="text-slate-400 text-[11px] mt-0.5 line-clamp-2">
                     {{ ep.overview }}
                   </p>

@@ -11,6 +11,7 @@ import {
 } from '../types.js';
 import { CONFIG } from '../config.js';
 import { TitleLocalizer } from './TitleLocalizer.js';
+import { ExtrasExtractor } from './ExtrasExtractor.js';
 import { TrailerSelector } from './TrailerSelector.js';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
@@ -74,7 +75,8 @@ export class Normalizer {
       rating: Math.round(((raw.vote_average || 0) + Number.EPSILON) * 10) / 10,
       voteCount: raw.vote_count || 0,
       popularity: typeof raw.popularity === 'number' ? raw.popularity : 0,
-      fetchedAt
+      fetchedAt,
+      extra: ExtrasExtractor.extract(raw, 'movie')
     };
   }
 
@@ -197,6 +199,7 @@ export class Normalizer {
       voteCount: raw.vote_count || 0,
       popularity: typeof raw.popularity === 'number' ? raw.popularity : 0,
       fetchedAt,
+      extra: ExtrasExtractor.extract(raw, 'tv'),
       seasons,
       nextEpisodeToAir,
       lastEpisodeToAir,
