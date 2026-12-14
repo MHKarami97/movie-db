@@ -261,17 +261,7 @@ function formatCompact(value: number): string {
           </a>
         </div>
         <p class="px-1 text-[11px] leading-6 text-slate-500">
-          اینویدیوس جایگزین یوتیوب است و از طریق سرور
-          <a
-            :href="INVIDIOUS_BASE_URL"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="font-semibold text-violet-300 hover:underline"
-            dir="ltr"
-          >
-            invidious.nerdvpn.de
-          </a>
-          در دسترس قرار می‌گیرد. اگر پخش‌کننده داخلی باز نشد، از همین دکمه‌ها استفاده کنید.
+          اینویدیوس جایگزین یوتیوب است. اگر پخش‌کننده داخلی باز نشد، از همین دکمه‌ها استفاده کنید.
         </p>
       </div>
 
