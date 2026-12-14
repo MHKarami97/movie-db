@@ -287,7 +287,7 @@ async function handleFileSelected(e: Event): Promise<void> {
           </span>
         </div>
         <p class="text-[11px] leading-6 text-slate-500">
-          نسخه نمایش‌داده‌شده {{ appVersionLabel }} است و با هر انتشار جدید در GitHub به‌صورت خودکار یک شماره بالاتر می‌رود.
+          نسخه نمایش‌داده‌شده {{ appVersionLabel }} است.
         </p>
       </div>
 
