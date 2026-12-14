@@ -60,6 +60,36 @@
       "id": 234492,
       "name": "Christelle Cornil",
       "profilePath": "/7ODULTCV76VVzPtsFuW499sh2Nb.jpg"
+    },
+    {
+      "character": "Betty",
+      "id": 1172628,
+      "name": "Anne-Lise Heimburger",
+      "profilePath": "/tiACLgeJ0omEWIbk6aiR4ScF7la.jpg"
+    },
+    {
+      "character": "Jean-Michel",
+      "id": 144955,
+      "name": "Luc Palun",
+      "profilePath": "/2UaAwUn7hAyEtM7AL6avZ0WXXr0.jpg"
+    },
+    {
+      "character": "Punk",
+      "id": 6072018,
+      "name": "Clément Cassiede",
+      "profilePath": null
+    },
+    {
+      "character": "Maire",
+      "id": 1160743,
+      "name": "Pascal Durozier",
+      "profilePath": null
+    },
+    {
+      "character": "Psychiatre",
+      "id": 73828,
+      "name": "Marilyne Canto",
+      "profilePath": "/i7QyFcQALRzG0gdzbqVw0X10kZb.jpg"
     }
   ],
   "companies": [
@@ -80,7 +110,97 @@
     "imdbId": "tt38225189",
     "wikidataId": "Q138835691"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/r9rNZr1mPegtJwQ431NsbIsiEfK.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Camille Ponsin"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 32853,
+        "posterPath": "/pdDxrDGQXqOgzhED11qCA0IhzlB.jpg",
+        "title": "Thank You, Life",
+        "type": "movie"
+      },
+      {
+        "id": 848685,
+        "posterPath": "/ytWMRYLlusyzMFFjyuFRY1liteR.jpg",
+        "title": "The Beasts",
+        "type": "movie"
+      },
+      {
+        "id": 591629,
+        "posterPath": "/uGLbtsn1yzRMe8rTVN8jGo4naYf.jpg",
+        "title": "Lady Driver",
+        "type": "movie"
+      },
+      {
+        "id": 895659,
+        "posterPath": "/t5UGtAsH24q3t9GQpj0A7t9HXY9.jpg",
+        "title": "The Passengers of the Night",
+        "type": "movie"
+      },
+      {
+        "id": 582906,
+        "posterPath": "/hn106rcEHkO5IuWylzB9ccT4bLz.jpg",
+        "title": "The Dazzled",
+        "type": "movie"
+      },
+      {
+        "id": 44164,
+        "posterPath": "/7iRACW1bYueLZJ7CpyWMJgB1Ta4.jpg",
+        "title": "Chaos",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 32636,
+        "posterPath": "/sYkkHsqXyUcFoLbXt4WNwnRRpT1.jpg",
+        "title": "Vanya on 42nd Street",
+        "type": "movie"
+      },
+      {
+        "id": 1242015,
+        "posterPath": "/okfaa71H1P0WC1uzYliOgYS2gte.jpg",
+        "title": "Young Mothers",
+        "type": "movie"
+      },
+      {
+        "id": 1108336,
+        "posterPath": "/eEF2q2e3vntpKsHa4hQfaF0CVR8.jpg",
+        "title": "Wild Diamond",
+        "type": "movie"
+      },
+      {
+        "id": 151826,
+        "posterPath": "/fyZ6OW6750keTIftUWwFuPa4uCN.jpg",
+        "title": "The Man Who Laughs",
+        "type": "movie"
+      },
+      {
+        "id": 999142,
+        "posterPath": "/h05EsRVWWrmLDlEsXhRIUWUSogH.jpg",
+        "title": "Rabia",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jean-Baptiste Delafon",
+      "Camille Ponsin"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -98,7 +218,7 @@
   ],
   "originalTitle": "Sauvage",
   "overview": "Like the hippies of yesteryear, several couples set up their own community in the heart of the Cévennes. Despite the total freedom of this lifestyle, teenager Anya becomes increasingly withdrawn and ultimately goes to live deep in the woods, much to the consternation of her family and the concern of the local population.",
-  "popularity": 0.6536,
+  "popularity": 0.6224,
   "posterPath": "/9rEDOg3YkUpzyQclJycL9yrPsSF.jpg",
   "primaryTrailer": null,
   "rating": 5.3,
@@ -126,7 +246,7 @@
   },
   "releaseDates": {},
   "runtime": 101,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

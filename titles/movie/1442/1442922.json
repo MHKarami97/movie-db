@@ -60,6 +60,36 @@
       "id": 5676289,
       "name": "Luna Isabel Perosa Perez",
       "profilePath": null
+    },
+    {
+      "character": "Irene",
+      "id": 5676291,
+      "name": "Aurora Fabris",
+      "profilePath": null
+    },
+    {
+      "character": "Prof. Chiti",
+      "id": 5676292,
+      "name": "Stefano Attruia",
+      "profilePath": null
+    },
+    {
+      "character": "Giada",
+      "id": 5676294,
+      "name": "Giorgia Gregori",
+      "profilePath": null
+    },
+    {
+      "character": "Infermiera",
+      "id": 5676295,
+      "name": "Paola Bonesi",
+      "profilePath": null
+    },
+    {
+      "character": "Festeggiata",
+      "id": 5676296,
+      "name": "Cristina Rolli",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -99,7 +129,98 @@
     "imdbId": "tt31778123",
     "wikidataId": "Q136238988"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Laura Samani"
+    ],
+    "networks": [],
+    "posters": [
+      "/6Oha80OEhmtnDwlRYrdvLXP0mmo.jpg",
+      "/vxj9nLhq66CsWcolw5TFXTIZLXQ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 544415,
+        "posterPath": "/416Pzzz2xzkSEOdiGMz1EOrKcBm.jpg",
+        "title": "Tigertail",
+        "type": "movie"
+      },
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 1212271,
+        "posterPath": "/9XTM42IJST6lwPxtK2iUwNaFvCT.jpg",
+        "title": "Eleanor the Great",
+        "type": "movie"
+      },
+      {
+        "id": 187541,
+        "posterPath": "/kVcDZluWy2vBxi1rTfZ3OOxmXLg.jpg",
+        "title": "Call Me Crazy: A Five Film",
+        "type": "movie"
+      },
+      {
+        "id": 807986,
+        "posterPath": "/1lgbElaJ0oOia0C4U8QdqPrNeWR.jpg",
+        "title": "The Hummingbird",
+        "type": "movie"
+      },
+      {
+        "id": 1243800,
+        "posterPath": "/zCqNZrnNLEqL09rNweUvIpvlcAa.jpg",
+        "title": "Paternal Leave",
+        "type": "movie"
+      },
+      {
+        "id": 1013869,
+        "posterPath": "/kdk0lLZdvtG3QbKYHp1chcIEGEV.jpg",
+        "title": "Finally Dawn",
+        "type": "movie"
+      },
+      {
+        "id": 1233655,
+        "posterPath": "/s1SNVyTWWmvpWK439bOrRF9xywS.jpg",
+        "title": "Omaha",
+        "type": "movie"
+      },
+      {
+        "id": 860852,
+        "posterPath": "/n1YApVTO1gHudv7avTRSSvUqIDR.jpg",
+        "title": "Tyson's Run",
+        "type": "movie"
+      },
+      {
+        "id": 440918,
+        "posterPath": "/8FF6jFKFbwrWWDEVVkGIZGL5mBU.jpg",
+        "title": "Teen Spirit",
+        "type": "movie"
+      },
+      {
+        "id": 40205,
+        "posterPath": "/tO8TZvH83uHtrLnec6f684xfzOB.jpg",
+        "title": "16 Wishes",
+        "type": "movie"
+      },
+      {
+        "id": 425373,
+        "posterPath": "/cIVYjwi8QcZ9AQk4WRYgW4iUmXb.jpg",
+        "title": "The Miracle Season",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Elisa Dondi",
+      "Laura Samani"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -108,7 +229,13 @@
     }
   ],
   "id": 1442922,
-  "keywords": [],
+  "keywords": [
+    "high school",
+    "nostalgia",
+    "coming of age",
+    "growing up",
+    "man and woman"
+  ],
   "languages": [
     {
       "code": "en",
@@ -123,9 +250,33 @@
       "name": "Italian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Stella Wendick",
+      "Giacomo Covi",
+      "Pietro Giustolisi"
+    ],
+    "awards": "1 nomination total",
+    "country": "Italy, France",
+    "director": "Laura Samani",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt31778123",
+    "language": "Italian",
+    "runtimeMinutes": 102,
+    "writers": [
+      "Giani Stuparich",
+      "Laura Samani",
+      "Elisa Dondi"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Un anno di scuola",
   "overview": "2007. Fred, a 17-year-old girl who just moved from Sweden to Northeast Italy, enrolls for her high school senior year—finding herself the only female student in an all-male class. Lively and good-looking, she quickly becomes the center of attention, especially for three classmates: Antero, charming and reserved; Pasini, a cocky womanizer; Mitis, gruff and sagacious. The three have been best friends for as long as they can remember, but Fred's arrival puts their longstanding bond to the test. As each of the guys secretly desires Fred for himself, she yearns to be accepted into the group and be considered 'one of them', but is asked to sacrifice more and more in order to belong.",
-  "popularity": 0.8486,
+  "popularity": 1.1418,
   "posterPath": "/6Oha80OEhmtnDwlRYrdvLXP0mmo.jpg",
   "primaryTrailer": null,
   "rating": 6.9,
@@ -157,7 +308,7 @@
     }
   },
   "runtime": 102,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

@@ -60,6 +60,36 @@
       "id": 5905570,
       "name": "Maksim Yakhin",
       "profilePath": "/ylF5BKcbJZTdOtnKLZq1QJMUTXs.jpg"
+    },
+    {
+      "character": "",
+      "id": 2030192,
+      "name": "Arthur Ivanov",
+      "profilePath": "/za9N3VrwULmnMdYZbbccGPHegWc.jpg"
+    },
+    {
+      "character": "",
+      "id": 5696173,
+      "name": "Ksenia Bormina",
+      "profilePath": "/jOkgNj3m8oWTaAarZ3ZsGKa6Ibj.jpg"
+    },
+    {
+      "character": "",
+      "id": 6209918,
+      "name": "Darya Ostashevskaya",
+      "profilePath": "/9QpQbas8Yoi9wx1IOHd5OYyMM8h.jpg"
+    },
+    {
+      "character": "",
+      "id": 6561316,
+      "name": "Oleg Sushkov",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6536786,
+      "name": "Lana Drim",
+      "profilePath": null
     }
   ],
   "companies": [],
@@ -71,7 +101,96 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "collection": "Queen of Spades Collection",
+    "creators": [],
+    "directors": [
+      "Svyatoslav Podgayevsky"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 829358,
+        "posterPath": "/4IKBzVBPLXu9p5cfEfdJjHdlafV.jpg",
+        "title": "Queen of Spades",
+        "type": "movie"
+      },
+      {
+        "id": 1356236,
+        "posterPath": "/hBJdzKPeDaC96AzlrtMWBomYSZV.jpg",
+        "title": "Saint Catherine",
+        "type": "movie"
+      },
+      {
+        "id": 575088,
+        "posterPath": "/n1YmyStsCiEyDqPuNhvPQemJBK5.jpg",
+        "title": "Baba Yaga: Terror of the Dark Forest",
+        "type": "movie"
+      },
+      {
+        "id": 1083858,
+        "posterPath": "/4c3rU9R5oYexKFWaAHAc195B0RN.jpg",
+        "title": "The Angry Black Girl and Her Monster",
+        "type": "movie"
+      },
+      {
+        "id": 1029235,
+        "posterPath": "/qpdFKDvJS7oLKTcBLXOaMwUESbs.jpg",
+        "title": "Azrael",
+        "type": "movie"
+      },
+      {
+        "id": 899294,
+        "posterPath": "/5NpXoAi3nEQkEgLO09nmotPfyNa.jpg",
+        "title": "Frank and Penelope",
+        "type": "movie"
+      },
+      {
+        "id": 1312833,
+        "posterPath": "/janjdSMrTRGtPrI1p9uOX66jv7x.jpg",
+        "title": "A Knight's War",
+        "type": "movie"
+      },
+      {
+        "id": 687340,
+        "posterPath": "/ve3xYpDIUTLSvwcUErd82T4JSJq.jpg",
+        "title": "Abigail Haunting",
+        "type": "movie"
+      },
+      {
+        "id": 808396,
+        "posterPath": "/5kiLS9nsSJxDdlYUyYGiSUt8Fi8.jpg",
+        "title": "God Is a Bullet",
+        "type": "movie"
+      },
+      {
+        "id": 739901,
+        "posterPath": "/tDmWqD80zzxQZhgSzDEOW2llS0L.jpg",
+        "title": "The Possessed",
+        "type": "movie"
+      },
+      {
+        "id": 1020696,
+        "posterPath": "/zeiwFQzyMNp6JBwCfSspG5ZcoLp.jpg",
+        "title": "Play Dead",
+        "type": "movie"
+      },
+      {
+        "id": 863924,
+        "posterPath": "/d7gHC2PzBbOqIQsZDkOVfJohKDE.jpg",
+        "title": "The Syndrome",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Svyatoslav Podgayevsky",
+      "Ivan Kapitonov"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -89,8 +208,9 @@
   ],
   "originalTitle": "Пиковая дама: Последнее желание",
   "overview": "Igor’s solitary routine is unexpectedly disrupted by the arrival of his ex-wife and their two children. While jokingly attempting to summon a spirit from a mirror, the teenagers inadvertently awaken an evil linked to Igor—one he had long since forgotten. Now, his only chance to protect his loved ones from the vengeful Queen of Spades is to recall the price he once paid to secure his own salvation.",
-  "popularity": 0.9449,
+  "popularity": 1.264,
   "posterPath": null,
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -116,7 +236,7 @@
   },
   "releaseDates": {},
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,

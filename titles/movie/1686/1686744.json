@@ -8,7 +8,7 @@
       "profilePath": "/d7rfzM7mmsHNKor8dXJ2f81I9qR.jpg"
     },
     {
-      "character": "",
+      "character": "Nee",
       "id": 96012,
       "name": "Siraphan Wattanajinda",
       "profilePath": "/fGKvpNulLd2JEmk1RLGzZkp0s3y.jpg"
@@ -18,6 +18,12 @@
       "id": 2517750,
       "name": "Sutthirak Subvijitra",
       "profilePath": "/zplPrWMewHuJAggIJZw2TTbDJkR.jpg"
+    },
+    {
+      "character": "James Miller",
+      "id": 1394409,
+      "name": "Julian Seager",
+      "profilePath": "/lIv4g7FcmJWErnuBdpfnFF2N3tF.jpg"
     }
   ],
   "companies": [
@@ -25,6 +31,21 @@
       "id": 7924,
       "logoPath": "/1KG5lcXO8GZ2F6SshuMYw1Yf4vX.png",
       "name": "M Studio"
+    },
+    {
+      "id": 322323,
+      "logoPath": null,
+      "name": "1% Film"
+    },
+    {
+      "id": 322321,
+      "logoPath": null,
+      "name": "Plan B Media"
+    },
+    {
+      "id": 322325,
+      "logoPath": null,
+      "name": "The Ghost Radio"
     }
   ],
   "countries": [
@@ -34,17 +55,106 @@
     }
   ],
   "digitalDate": null,
-  "externalIds": {},
-  "fetchedAt": 1795031469102,
+  "externalIds": {
+    "imdbId": "tt52221561"
+  },
+  "extra": {
+    "backdrops": [
+      "/goVDSwIoSBCv1dPEkFQb4VU2liX.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Chatchai Hongsirikul"
+    ],
+    "networks": [],
+    "posters": [
+      "/mQ33IGk68eQf1qX3oZ17OcG6281.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 758724,
+        "posterPath": "/2DFkiExCtXcmpepQiLgkSQhxZu8.jpg",
+        "title": "The Cellar",
+        "type": "movie"
+      },
+      {
+        "id": 739901,
+        "posterPath": "/tDmWqD80zzxQZhgSzDEOW2llS0L.jpg",
+        "title": "The Possessed",
+        "type": "movie"
+      },
+      {
+        "id": 797815,
+        "posterPath": "/2p9ATFUEiXT75LmMsSCBicnpX8e.jpg",
+        "title": "Martyrs Lane",
+        "type": "movie"
+      },
+      {
+        "id": 31596,
+        "posterPath": "/cdV3CGZ88oglZWRdCRYoNY69izZ.jpg",
+        "title": "Lemora: A Child's Tale of the Supernatural",
+        "type": "movie"
+      },
+      {
+        "id": 37618,
+        "posterPath": "/grAI6PofWfdW41bNUY5uKRiLn4z.jpg",
+        "title": "The Asphyx",
+        "type": "movie"
+      },
+      {
+        "id": 40387,
+        "posterPath": "/uuWf1nMHYkKegwJB0iOzbPuiKkO.jpg",
+        "title": "Night Watch",
+        "type": "movie"
+      },
+      {
+        "id": 56092,
+        "posterPath": "/7U2pwwzvCb0XPIjDcM5Gn9dfrCu.jpg",
+        "title": "Twisted Nerve",
+        "type": "movie"
+      },
+      {
+        "id": 47553,
+        "posterPath": "/aLhx6RsJOYocRR6kJE1094utwWS.jpg",
+        "title": "Twice-Told Tales",
+        "type": "movie"
+      },
+      {
+        "id": 11167,
+        "posterPath": "/kM4AfLIlbcuRZ621vYjyeBFkuba.jpg",
+        "title": "Peeping Tom",
+        "type": "movie"
+      },
+      {
+        "id": 83579,
+        "posterPath": "/knEO4TxWPv9M2WwydYU9k0rXua5.jpg",
+        "title": "The Hound of the Baskervilles",
+        "type": "movie"
+      },
+      {
+        "id": 3575,
+        "posterPath": "/4ZoZ5iyiBx0DDmNs3C7nCvUvbES.jpg",
+        "title": "The Return of Doctor X",
+        "type": "movie"
+      },
+      {
+        "id": 42530,
+        "posterPath": "/9u8Jn04HR4n2u6IQB9otYoYKAxY.jpg",
+        "title": "What's the Matter with Helen?",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Chatchai Hongsirikul"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
       "id": 27,
       "name": "Horror"
-    },
-    {
-      "id": 9648,
-      "name": "Mystery"
     }
   ],
   "id": 1686744,
@@ -53,13 +163,53 @@
     {
       "code": "th",
       "name": "Thai"
+    },
+    {
+      "code": "en",
+      "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Jelilcha Kapaun",
+      "Noon Siraphan Wattanajinda",
+      "Angello Moric"
+    ],
+    "country": "Thailand",
+    "director": "Chatchai Hongsirikun",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Horror",
+      "Mystery"
+    ],
+    "imdbId": "tt52221561",
+    "imdbRating": 6.5,
+    "imdbVotes": 13,
+    "language": "Thai",
+    "plot": "A mother is seeking her 18-year-old exchange student daughter, who is missing in Canada, with clues about a mysterious situation involving the host family.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTQ0MTEwM2MtZjEzZS00NGZjLWE4ZjktNjJhY2E0ZmIyYWJjXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "released": "03 Dec 2026",
+    "runtimeMinutes": 105,
+    "writers": [
+      "Chatchai Hongsirikun"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "เรียน แลก ผี",
   "overview": "A mother searching for her missing 18-year-old exchange student daughter in Canada. As she investigates, she discovers an eerie mystery surrounding the host family and is forced to confront forces that may have taken over her child's body.",
-  "popularity": 1.5675,
+  "popularity": 1.6913,
   "posterPath": "/mQ33IGk68eQf1qX3oZ17OcG6281.jpg",
-  "rating": 0,
+  "primaryTrailer": {
+    "key": "Gi219DFfFdo",
+    "language": "en",
+    "name": "EXCHANGE: Learn, Swap, Ghost | OFFICIAL TRAILER",
+    "official": true,
+    "publishedAt": "2026-11-09",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 5,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -84,8 +234,8 @@
   },
   "releaseDates": {},
   "runtime": 105,
-  "schemaVersion": 2,
-  "status": "Post Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "Some exchange will change everything.",
   "theatricalDate": null,
   "title": "Exchange",
@@ -93,18 +243,33 @@
   "type": "movie",
   "videos": [
     {
+      "key": "Gi219DFfFdo",
+      "language": "en",
+      "name": "EXCHANGE: Learn, Swap, Ghost | OFFICIAL TRAILER",
+      "official": true,
+      "publishedAt": "2026-11-09",
+      "size": 1080,
+      "type": "Trailer"
+    },
+    {
       "key": "pjsesFUBBNE",
+      "language": "en",
       "name": "Exchange: Study, Swap, Ghost | OFFICIAL TEASER",
       "official": true,
+      "publishedAt": "2026-10-19",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "L1Oz2cIxxhs",
+      "language": "en",
       "name": "Exchange เรียน แลก ผี | OFFICIAL HINT TEASER",
       "official": true,
+      "publishedAt": "2026-09-22",
+      "size": 1080,
       "type": "Teaser"
     }
   ],
-  "voteCount": 0,
+  "voteCount": 1,
   "watchProviders": {}
 }

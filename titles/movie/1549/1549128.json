@@ -60,6 +60,30 @@
       "id": 1534154,
       "name": "Fabrizio Colica",
       "profilePath": "/oxjLk211bGbNNAJNRfPezlvVDyF.jpg"
+    },
+    {
+      "character": "",
+      "id": 2189162,
+      "name": "Emanuela Fresi",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6193757,
+      "name": "Laura Mandolesi Ferrini",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 120182,
+      "name": "Maria Chiara Augenti",
+      "profilePath": "/pNeSalc1Ki8Qd8u46czm4DiGhgo.jpg"
+    },
+    {
+      "character": "",
+      "id": 5108557,
+      "name": "Vittorio Edet",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -85,7 +109,100 @@
     "imdbId": "tt36283801",
     "wikidataId": "Q139816881"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/ojD3wayQzUkzzjAadfuIOzo8Dwo.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Luca Lucini"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 9072,
+        "posterPath": "/9KzPw1VN0pMBnq1KIqBaLI8LAB7.jpg",
+        "title": "Little Man",
+        "type": "movie"
+      },
+      {
+        "id": 378,
+        "posterPath": "/niKyjOqiB4XVl0BqgKTHIlHOCeF.jpg",
+        "title": "Raising Arizona",
+        "type": "movie"
+      },
+      {
+        "id": 876825,
+        "posterPath": "/fTP28OF0SlRRyng0QX3ekzCPFgW.jpg",
+        "title": "I Love My Dad",
+        "type": "movie"
+      },
+      {
+        "id": 44741,
+        "posterPath": "/s1ioOR6IZ6pRN59wEIYCPcY6vW8.jpg",
+        "title": "Malicious",
+        "type": "movie"
+      },
+      {
+        "id": 12710,
+        "posterPath": "/dxbXbR1P44caMUKtBdq7sX6aSgw.jpg",
+        "title": "Big Business",
+        "type": "movie"
+      },
+      {
+        "id": 640923,
+        "posterPath": "/6wHRqWQsOdvfrPab02p3IGDM96J.jpg",
+        "title": "Kidz",
+        "type": "movie"
+      },
+      {
+        "id": 445793,
+        "posterPath": "/4DOI8zRChA2x7tBQowLfintVQ9s.jpg",
+        "title": "Husband & Wife",
+        "type": "movie"
+      },
+      {
+        "id": 505159,
+        "posterPath": "/AdL5Vu9GcBlyC9T9bowojEOFs8X.jpg",
+        "title": "Chris Rock: Tamborine",
+        "type": "movie"
+      },
+      {
+        "id": 606562,
+        "posterPath": "/iDMEwUG80avoWoQ85ge6VoVyCrv.jpg",
+        "title": "The Most Beautiful Day in the World",
+        "type": "movie"
+      },
+      {
+        "id": 431530,
+        "posterPath": "/gPNHolu7AGnrB7r5kvJRRTfwMFR.jpg",
+        "title": "A Bad Moms Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 58185,
+        "posterPath": "/vx2nec1p4lXIW6sF1VLUkH0U9Eq.jpg",
+        "title": "The Last Judgment",
+        "type": "movie"
+      },
+      {
+        "id": 208134,
+        "posterPath": "/dDSMzBEaM0LYSy9Muo0zsCo77Vh.jpg",
+        "title": "Jackass Presents: Bad Grandpa",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Davide Lisino",
+      "Luca Lucini",
+      "Greta Scicchitano",
+      "Ilaria Storti",
+      "Marta Storti"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -94,17 +211,47 @@
     }
   ],
   "id": 1549128,
-  "keywords": [],
+  "keywords": [
+    "cheating",
+    "twins",
+    "babies",
+    "cheating wife"
+  ],
   "languages": [
     {
       "code": "it",
       "name": "Italian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Martina Gatti",
+      "Margherita Buy",
+      "Francesca Della Ragione"
+    ],
+    "country": "Italy",
+    "director": "Luca Lucini",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt36283801",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTg2NzAyMTQyMF5BMl5BanBnXkFtZTcwMDg2OTUyNQ@@._V1_QL75_UX280_CR0,25,280,280_.jpg",
+    "released": "21 Oct 2025",
+    "runtimeMinutes": 109,
+    "writers": [
+      "Davide Lisino",
+      "Luca Lucini",
+      "Greta Scicchitano"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Stella gemella",
   "overview": "The story, set in a rural place, tells in a comic way the difference between the slow pace of the province and the frenetic pace of the capital.",
-  "popularity": 0.736,
+  "popularity": 1.1453,
   "posterPath": "/bplj5wOuhfXrilWV8VCKstVubNG.jpg",
+  "primaryTrailer": null,
   "rating": 5.6,
   "regionGaps": {
     "AE": {
@@ -130,7 +277,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -138,6 +285,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 26,
+  "voteCount": 29,
   "watchProviders": {}
 }

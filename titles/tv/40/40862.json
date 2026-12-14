@@ -63,6 +63,46 @@
         "overview": "",
         "stillPath": null,
         "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-24",
+        "episodeNumber": 6,
+        "name": "Episode 6",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-01",
+        "episodeNumber": 7,
+        "name": "Episode 7",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-08",
+        "episodeNumber": 8,
+        "name": "Episode 8",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-15",
+        "episodeNumber": 9,
+        "name": "Episode 9",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-22",
+        "episodeNumber": 10,
+        "name": "Episode 10",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
       }
     ]
   },
@@ -70,7 +110,106 @@
     "imdbId": "tt0339702",
     "wikidataId": "Q881072"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/cyGlsIBtDAsaiGBTyrJgGPD2kMz.jpg",
+      "/kPyZKtWQCtGxW7lnKduAC40Sli.jpg",
+      "/3OLlzIQTtM3w4lvMjzdATQWllle.jpg",
+      "/xdmtYmMfVZBB1Mvrbk2QmgXa1a7.jpg",
+      "/ixSlTJCN2CEZhiNNtzLmJQcjiFn.jpg",
+      "/g2wbOKwYYPBk0RDGQkQcvd1mZHp.jpg",
+      "/baY8u670hQRKQh5xQeNAHLoLCjy.jpg",
+      "/mNHFVuu395CSd442Wvkra6z5lHV.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 540,
+    "homepage": "https://zdf.de/serien/soko-koeln",
+    "lastAirDate": "2026-10-20",
+    "networks": [
+      "ZDF"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 19758,
+        "posterPath": "/1fiWiLPZnFfIF6s6dcEblG7u749.jpg",
+        "title": "SOKO Leipzig",
+        "type": "tv"
+      },
+      {
+        "id": 99121,
+        "posterPath": "/9uW1W9q0zKPzPdRwIcL3eCDJsfw.jpg",
+        "title": "Walker",
+        "type": "tv"
+      },
+      {
+        "id": 9855,
+        "posterPath": "/wfhiGakYfjk8XeDKRpya9P4tNu9.jpg",
+        "title": "Police Story",
+        "type": "tv"
+      },
+      {
+        "id": 37971,
+        "posterPath": "/mdgVarlF8LQgFFQMpUXTyb0EM9T.jpg",
+        "title": "The Old Fox",
+        "type": "tv"
+      },
+      {
+        "id": 41149,
+        "posterPath": "/kAhi0xY6gIEMvHtmChC44pBwOWG.jpg",
+        "title": "Die Rosenheim-Cops",
+        "type": "tv"
+      },
+      {
+        "id": 3828,
+        "posterPath": "/elvCmYxmwVzv2va3rLKponOJOfm.jpg",
+        "title": "Hill Street Blues",
+        "type": "tv"
+      },
+      {
+        "id": 14210,
+        "posterPath": "/6ZZadTzWhvC6msfEm5G4F4IFgBY.jpg",
+        "title": "Polizeiruf 110",
+        "type": "tv"
+      },
+      {
+        "id": 134375,
+        "posterPath": "/qH0BuRkZmP6sdi8R6tvlvwdBxmo.jpg",
+        "title": "The Endgame",
+        "type": "tv"
+      },
+      {
+        "id": 226285,
+        "posterPath": "/7lnNSbT90qwtrn1h9TvEkVFMz2P.jpg",
+        "title": "Elsbeth",
+        "type": "tv"
+      },
+      {
+        "id": 66599,
+        "posterPath": "/yPt9IuY2D8g6Lpwh8O8wCDixzt9.jpg",
+        "title": "Private Eyes",
+        "type": "tv"
+      },
+      {
+        "id": 4333,
+        "posterPath": "/zwNVpAJkE4Gu1jv922IH7GOQlen.jpg",
+        "title": "The Saint",
+        "type": "tv"
+      },
+      {
+        "id": 21728,
+        "posterPath": "/6bnJU1YmobWBNokjLruUsZ6cykC.jpg",
+        "title": "The Alfred Hitchcock Hour",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 25,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -87,18 +226,18 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-27",
-    "episodeNumber": 2,
-    "id": 7945194,
-    "name": "Episode 2",
+    "airDate": "2026-12-15",
+    "episodeNumber": 9,
+    "id": 8146112,
+    "name": "Episode 9",
     "overview": "",
     "seasonNumber": 25
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-03",
-    "episodeNumber": 3,
-    "id": 7945196,
-    "name": "Episode 3",
+    "airDate": "2026-12-22",
+    "episodeNumber": 10,
+    "id": 8146114,
+    "name": "Episode 10",
     "overview": "",
     "seasonNumber": 25
   },
@@ -124,8 +263,9 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "SOKO Köln",
   "overview": "The SOKO Köln investigates the cathedral city with humor and often with hard work. Their cases take them into a variety of environments, from the Cologne clique to the terraced housing estates on the outskirts of the city.",
-  "popularity": 72.6657,
+  "popularity": 45.1139,
   "posterPath": "/jLwoCyFg0vFze0JIQIhItsAE4yR.jpg",
+  "primaryTrailer": null,
   "rating": 6.4,
   "regionGaps": {
     "AE": {
@@ -164,7 +304,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2007-01-26",
@@ -368,7 +508,7 @@
     },
     {
       "airDate": "2026-10-20",
-      "episodeCount": 5,
+      "episodeCount": 10,
       "name": "Season 25",
       "overview": "",
       "posterPath": null,

@@ -13,6 +13,11 @@
       "id": 195384,
       "logoPath": "/wpmjGGXFZo10T8lA1CRFElqYkzP.png",
       "name": "Caolha Filmes"
+    },
+    {
+      "id": 118872,
+      "logoPath": null,
+      "name": "Dogzilla Studio"
     }
   ],
   "countries": [
@@ -23,7 +28,98 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793906464749,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Carol Sakura",
+      "Iuri Moreno"
+    ],
+    "networks": [],
+    "posters": [
+      "/QhO07Xgu5YwCcwHkbFNpwr5qWU.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 926899,
+        "posterPath": "/xhE1EYcD6U7m5R8AT7yf29CCxia.jpg",
+        "title": "The House",
+        "type": "movie"
+      },
+      {
+        "id": 40706,
+        "posterPath": "/oJTKUJqa9vh2ZnYpq3dlYaZn73E.jpg",
+        "title": "Jimmy Timmy Power Hour",
+        "type": "movie"
+      },
+      {
+        "id": 81003,
+        "posterPath": "/xON7QZ6yHYt1S1Aji0wfGQ1a7ml.jpg",
+        "title": "Kung Fu Panda: Secrets of the Masters",
+        "type": "movie"
+      },
+      {
+        "id": 283161,
+        "posterPath": "/rkg2thsR4r4H02FVVW1M1FyqhpL.jpg",
+        "title": "Kahlil Gibran's The Prophet",
+        "type": "movie"
+      },
+      {
+        "id": 40707,
+        "posterPath": "/f131UejUYxrRmZ1LeitAYihNdvW.jpg",
+        "title": "Jimmy Timmy Power Hour 2: When Nerds Collide",
+        "type": "movie"
+      },
+      {
+        "id": 1029119,
+        "posterPath": "/hjVIpMS8gOEaLB87kpgEOqdDCrk.jpg",
+        "title": "Minions & More Volume 1",
+        "type": "movie"
+      },
+      {
+        "id": 48868,
+        "posterPath": "/jXq0Czihr0zxSH8VrswgR4YTdgU.jpg",
+        "title": "The World of Stainboy",
+        "type": "movie"
+      },
+      {
+        "id": 430162,
+        "posterPath": "/cAbP9VEq0JlIngr9DzKIPBz0HY7.jpg",
+        "title": "Revolting Rhymes",
+        "type": "movie"
+      },
+      {
+        "id": 221300,
+        "posterPath": "/l0iTe7ywV42dTirHUM4qY9Q8qAG.jpg",
+        "title": "Dexter's Laboratory",
+        "type": "movie"
+      },
+      {
+        "id": 326396,
+        "posterPath": "/AoFxkze5c3JBkWm9zuAvulto2kv.jpg",
+        "title": "Despicable Me 2: 3 Mini-Movie Collection",
+        "type": "movie"
+      },
+      {
+        "id": 858064,
+        "posterPath": "/mluarGbxZjgvhe5bteR7P24HHAw.jpg",
+        "title": "Night of the Animated Dead",
+        "type": "movie"
+      },
+      {
+        "id": 446370,
+        "posterPath": "/lXMydNXO2IeZlkkolqNfmwJDRVH.jpg",
+        "title": "Hi Stranger",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Débora Resendes",
+      "Milena Ribeiro"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -36,8 +132,9 @@
   "languages": [],
   "originalTitle": "Malu Tatu",
   "overview": "",
-  "popularity": 0.8653,
-  "posterPath": null,
+  "popularity": 1.0185,
+  "posterPath": "/QhO07Xgu5YwCcwHkbFNpwr5qWU.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -63,7 +160,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

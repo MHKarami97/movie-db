@@ -107,7 +107,114 @@
     "imdbId": "tt33837526",
     "wikidataId": "Q132491956"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [
+      "/jnYmYoRUruZBU9aNxAbAhYtqDnE.jpg",
+      "/weV3S70nVpOITEPwaMT3YQmKpqk.jpg",
+      "/AjRKTtv5Q6Da6cIYL1QURJ1Ym2g.jpg",
+      "/20rubAmW32YNSbis11o3G0Fq25r.jpg",
+      "/gDgw8rVPwM0KR4zelBYwX44wDXI.jpg",
+      "/qvwbW9DANwpPGclzQtUCtQro2mi.jpg",
+      "/sEgx4y6cTPexgPtRJXkv0IljqHA.jpg",
+      "/oVmiBTTJDmHIeQ12Yb3W1AFBQ7E.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Claire Denis"
+    ],
+    "homepage": "https://www.amcplus.com/movies/the-fence--1075506",
+    "networks": [],
+    "posters": [
+      "/bV0HUg3xU0APddmja298tVOQNy1.jpg",
+      "/uTzo21Ma55HBeZPMoE1idVbLfKV.jpg",
+      "/7Okj086zKkj94mLExfSEsLrzexU.jpg",
+      "/b3bcrjA22yYecaPmy6JopthFzKy.jpg",
+      "/7G24sBfsoFYBOXWMGhXAPsNUjpB.jpg",
+      "/kGEh53bmT6FFtyOYYndSIc3pWDv.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 10264,
+        "posterPath": "/cB5HbaiFoQLLmGeN2eeJjBGrp8U.jpg",
+        "title": "Hamlet",
+        "type": "movie"
+      },
+      {
+        "id": 45515,
+        "posterPath": "/rqwy4AUMEHCdeJRz4GCMT4c3Pea.jpg",
+        "title": "The Color of Lies",
+        "type": "movie"
+      },
+      {
+        "id": 44052,
+        "posterPath": "/6u1ynJxGhqhKpFMvDmPk1OWQ5FW.jpg",
+        "title": "Black Widow",
+        "type": "movie"
+      },
+      {
+        "id": 10056,
+        "posterPath": "/tS5jUpIGmvJV7BSHMjYN62TsXNs.jpg",
+        "title": "Killer's Kiss",
+        "type": "movie"
+      },
+      {
+        "id": 32636,
+        "posterPath": "/sYkkHsqXyUcFoLbXt4WNwnRRpT1.jpg",
+        "title": "Vanya on 42nd Street",
+        "type": "movie"
+      },
+      {
+        "id": 1580,
+        "posterPath": "/9ar6rxLDB8kagAnXZKn6h9smscr.jpg",
+        "title": "Rope",
+        "type": "movie"
+      },
+      {
+        "id": 27053,
+        "posterPath": "/cjbHvOHbZ2sMgHJM8P7L1Pt5wAV.jpg",
+        "title": "Daybreak",
+        "type": "movie"
+      },
+      {
+        "id": 38695,
+        "posterPath": "/kMsBEphWESeTs4uUAuPpjkIFSKg.jpg",
+        "title": "Monsieur Hire",
+        "type": "movie"
+      },
+      {
+        "id": 1233655,
+        "posterPath": "/s1SNVyTWWmvpWK439bOrRF9xywS.jpg",
+        "title": "Omaha",
+        "type": "movie"
+      },
+      {
+        "id": 2527,
+        "posterPath": "/4QEL8tsDBZkBq54AzpTyFE4yY50.jpg",
+        "title": "This Man Must Die",
+        "type": "movie"
+      },
+      {
+        "id": 5511,
+        "posterPath": "/5Fa6o5nfUPEatQ9b3OwEvdEdR7T.jpg",
+        "title": "Le Samouraï",
+        "type": "movie"
+      },
+      {
+        "id": 4191,
+        "posterPath": "/iP7kuo3tMyR2hJfqBsssiPnEoik.jpg",
+        "title": "The Bride Wore Black",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Claire Denis",
+      "Suzanne Lindon",
+      "Andrew Litvack"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": 14,
   "genres": [
     {
@@ -116,7 +223,14 @@
     }
   ],
   "id": 1254800,
-  "keywords": [],
+  "keywords": [
+    "champagne",
+    "based on play or musical",
+    "murder",
+    "construction site",
+    "death of brother",
+    "woman director"
+  ],
   "languages": [
     {
       "code": "en",
@@ -156,7 +270,7 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Le Cri des gardes",
   "overview": "Horn is welcoming his partner Léone into the hut he shares with Cal, when a man called Alboury appears. He stays there until they return the body of his brother, who was killed on the site.",
-  "popularity": 2.8187,
+  "popularity": 2.1397,
   "posterPath": "/bV0HUg3xU0APddmja298tVOQNy1.jpg",
   "primaryTrailer": {
     "key": "MLA088_Ideo",
@@ -201,7 +315,7 @@
     }
   },
   "runtime": 107,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-08-07",

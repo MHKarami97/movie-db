@@ -1,50 +1,50 @@
 {
-  "backdropPath": "/inlKGld3fvA8cN5KSKUOhMLpZD0.jpg",
+  "backdropPath": "/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg",
   "cast": [
     {
-      "character": "Dasher",
+      "character": "Dasher (voice)",
       "id": 6543450,
       "name": "Vera Deodato",
-      "profilePath": null
+      "profilePath": "/q2VWtkDtgzWZfeVb7TzSbtiPfCR.jpg"
     },
     {
-      "character": "Silverbell",
+      "character": "Silverbell (voice)",
       "id": 5900,
       "name": "Maurice Dean Wint",
       "profilePath": "/aTCGk2zc9z4xurgAtLrVSFk5HkU.jpg"
     },
     {
-      "character": "JP Finnegan",
+      "character": "JP Finnegan (voice)",
       "id": 108892,
       "name": "Geoffrey Pounsett",
       "profilePath": "/nUpwNmsh9Xm7SE4pa2hxcA927ac.jpg"
     },
     {
-      "character": "Eli Finnegan",
+      "character": "Eli Finnegan (voice)",
       "id": 3844696,
       "name": "Matthew Harmantas",
       "profilePath": null
     },
     {
-      "character": "Papa Reindeer",
+      "character": "Papa Reindeer (voice)",
       "id": 2910366,
       "name": "Jonathan Tan",
       "profilePath": "/mEW2AivqkGnDrziLJPODN4HLYoG.jpg"
     },
     {
-      "character": "Rollo",
+      "character": "Rollo (voice)",
       "id": 2632082,
       "name": "Adam Sanders",
       "profilePath": null
     },
     {
-      "character": "Santa",
+      "character": "Santa (voice)",
       "id": 4228206,
       "name": "Peter Fernandes",
       "profilePath": null
     },
     {
-      "character": "Cupid",
+      "character": "Cupid (voice)",
       "id": 3889761,
       "name": "Athan Giazitzidis",
       "profilePath": "/m8dsHAgVSC2RpobpyWbGmH7vUZH.jpg"
@@ -77,12 +77,123 @@
       "name": "Trustbridge Entertainment"
     }
   ],
-  "countries": [],
-  "digitalDate": null,
+  "countries": [
+    {
+      "code": "US",
+      "name": "United States"
+    },
+    {
+      "code": "CA",
+      "name": "Canada"
+    },
+    {
+      "code": "IE",
+      "name": "Ireland"
+    }
+  ],
+  "digitalDate": "2026-11-28",
   "externalIds": {
     "imdbId": "tt37232950"
   },
-  "fetchedAt": 1795117855725,
+  "extra": {
+    "backdrops": [
+      "/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg",
+      "/inlKGld3fvA8cN5KSKUOhMLpZD0.jpg",
+      "/adUmiSLdq1mF6RjXM3Q3MtO05rf.jpg",
+      "/9bBprhbJoMobNqNhTf4fQAqJHjc.jpg",
+      "/dXSOZvJP8RIVkQRXGzrlopYGh9F.jpg",
+      "/mZYQlQoBarbMvp2PTigUkIB4bRg.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Damien O'Connor"
+    ],
+    "networks": [],
+    "posters": [
+      "/c2Pr9BIfRkzAbjeTJlkCMJvqhfK.jpg",
+      "/yM5sWex6rZZDRCXkWZEpqx7uYug.jpg",
+      "/29E6eGdsCxjzvWmM7dTOh6iYOUm.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 778855,
+        "posterPath": "/2v6f1EqTo4FUxVT9MDXpF6158AX.jpg",
+        "title": "Chickenhare and the Hamster of Darkness",
+        "type": "movie"
+      },
+      {
+        "id": 560044,
+        "posterPath": "/9WrMmjdZvpxLQh1tCQ9tOd1asOb.jpg",
+        "title": "The Willoughbys",
+        "type": "movie"
+      },
+      {
+        "id": 20378,
+        "posterPath": "/zCJEMzVnxQC6fdxY9W3eDf3EFfl.jpg",
+        "title": "The Brave Little Toaster to the Rescue",
+        "type": "movie"
+      },
+      {
+        "id": 72972,
+        "posterPath": "/yGMytVwulyLuYuTTfuNxC7UKYm1.jpg",
+        "title": "Tom and Jerry & The Wizard of Oz",
+        "type": "movie"
+      },
+      {
+        "id": 1117857,
+        "posterPath": "/ug0TqgmByPCEYzR9lQWQmyAa7sw.jpg",
+        "title": "In Your Dreams",
+        "type": "movie"
+      },
+      {
+        "id": 927254,
+        "posterPath": "/zNP1nMRFqa9qAkpCkLeHa1V7kDR.jpg",
+        "title": "The Twits",
+        "type": "movie"
+      },
+      {
+        "id": 355547,
+        "posterPath": "/tEbDvivUfsCupngKIfMJJ725eAD.jpg",
+        "title": "The Star",
+        "type": "movie"
+      },
+      {
+        "id": 504997,
+        "posterPath": "/zxz7Qo3GhiHkkFl26tWJ3uIwXiJ.jpg",
+        "title": "LEGO DC Comics Super Heroes: The Flash",
+        "type": "movie"
+      },
+      {
+        "id": 400160,
+        "posterPath": "/jlJ8nDhMhCYJuzOw3f52CP1W8MW.jpg",
+        "title": "The SpongeBob Movie: Sponge on the Run",
+        "type": "movie"
+      },
+      {
+        "id": 430162,
+        "posterPath": "/cAbP9VEq0JlIngr9DzKIPBz0HY7.jpg",
+        "title": "Revolting Rhymes",
+        "type": "movie"
+      },
+      {
+        "id": 57718,
+        "posterPath": "/xHWPPDPvtUtLtzEPAKAut7QACxo.jpg",
+        "title": "Megamind: The Button of Doom",
+        "type": "movie"
+      },
+      {
+        "id": 354279,
+        "posterPath": "/jBkQjdlA1EMD2zSX4WLHDbxs6vX.jpg",
+        "title": "Charming",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Damien O'Connor"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -100,6 +211,10 @@
     {
       "id": 10751,
       "name": "Family"
+    },
+    {
+      "id": 14,
+      "name": "Fantasy"
     }
   ],
   "id": 1817736,
@@ -136,9 +251,18 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "Dasher",
   "overview": "Dasher is a 2026 Disney Jr. holiday special that tells the origin story of Santa's reindeer, focusing on a brave little doe named Dasher who escapes a traveling circus, helps Santa's sleigh, and eventually joins his team of reindeer.",
-  "popularity": 8.4044,
+  "popularity": 6.5345,
   "posterPath": "/c2Pr9BIfRkzAbjeTJlkCMJvqhfK.jpg",
-  "rating": 0,
+  "primaryTrailer": {
+    "key": "duuHU_5hJkw",
+    "language": "en",
+    "name": "Dasher - Trailer",
+    "official": false,
+    "publishedAt": "2026-11-17",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 6.8,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -156,15 +280,20 @@
       "theatricalDate": null
     },
     "US": {
-      "digitalDate": null,
+      "digitalDate": "2026-11-28",
       "gapDays": null,
       "theatricalDate": null
     }
   },
-  "releaseDates": {},
+  "releaseDates": {
+    "US": {
+      "digital": "2026-11-28",
+      "tv": "2026-11-27"
+    }
+  },
   "runtime": 44,
-  "schemaVersion": 2,
-  "status": "Post Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "Dasher",
@@ -173,11 +302,60 @@
   "videos": [
     {
       "key": "duuHU_5hJkw",
+      "language": "en",
       "name": "Dasher - Trailer",
       "official": false,
+      "publishedAt": "2026-11-17",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 0,
-  "watchProviders": {}
+  "voteCount": 10,
+  "watchProviders": {
+    "GB": {
+      "ads": [],
+      "buy": [
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        }
+      ],
+      "flatrate": [
+        {
+          "id": 337,
+          "logoPath": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "name": "Disney Plus"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1817736-dasher/watch?locale=GB",
+      "rent": []
+    },
+    "US": {
+      "ads": [],
+      "buy": [
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        }
+      ],
+      "flatrate": [
+        {
+          "id": 337,
+          "logoPath": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "name": "Disney Plus"
+        },
+        {
+          "id": 257,
+          "logoPath": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name": "fuboTV"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1817736-dasher/watch?locale=US",
+      "rent": []
+    }
+  }
 }

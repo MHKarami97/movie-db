@@ -18,7 +18,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2019-10-08",
@@ -28,7 +28,110 @@
     "twitterId": "AEWonTV",
     "wikidataId": "Q70176886"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/zhihynIi856HxqkZCVTZ94aXeY5.jpg",
+      "/1CmMM41B9S3856FVA0uFJNIvRAw.jpg",
+      "/rJNG5Fp9uhH6reDh1m3RxkcwXOX.jpg",
+      "/bY2QMUSvlraEeKHGY9f54OV1mY0.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [
+      "Tony Khan"
+    ],
+    "directors": [],
+    "episodesCount": 194,
+    "homepage": "https://www.youtube.com/playlist?list=PLILTWWX_AIJQWi63ehKrNGZjXm4cnhtJu",
+    "lastAirDate": "2023-04-25",
+    "networks": [
+      "YouTube"
+    ],
+    "posters": [
+      "/ir0wYEhfGkpjHtrZ1ULUc1gx7AI.jpg",
+      "/kwg1eIJpF0qVt9uh4wImHaX4Yzk.jpg",
+      "/5gPPyteQBlmCEVfbuoOfE5qjdEp.jpg",
+      "/xb9rAUtDM13PvPO3iUWtmkiHnrG.jpg",
+      "/4lDGjEZAXWkZpKdePLGIRgV1MvC.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 91555,
+        "posterPath": "/uXst536FXtszhbUJzFikifRKvrK.jpg",
+        "title": "All Elite Wrestling: Dynamite",
+        "type": "tv"
+      },
+      {
+        "id": 3894,
+        "posterPath": "/h3qIiG22Uy62ZgLLtXkh5PdfiSL.jpg",
+        "title": "WWE ECW",
+        "type": "tv"
+      },
+      {
+        "id": 1837,
+        "posterPath": "/8P8t7aSlX8C1Oe3vHGRFSMQfADs.jpg",
+        "title": "WCW Monday Nitro",
+        "type": "tv"
+      },
+      {
+        "id": 114165,
+        "posterPath": "/qDbaafRfWkOuQAhOOeI4kcFJl3a.jpg",
+        "title": "Kung Fu",
+        "type": "tv"
+      },
+      {
+        "id": 67384,
+        "posterPath": "/b7ygC3GRaq4xc0nkWdGnydtMfvD.jpg",
+        "title": "Goliath",
+        "type": "tv"
+      },
+      {
+        "id": 262352,
+        "posterPath": "/3O2UgEszp1CVbL8p9XnKkFDkbk3.jpg",
+        "title": "The Assassin",
+        "type": "tv"
+      },
+      {
+        "id": 2321,
+        "posterPath": "/ftwhXqizcVRo4pgqFnTysR9tAIM.jpg",
+        "title": "The Unit",
+        "type": "tv"
+      },
+      {
+        "id": 133903,
+        "posterPath": "/y3ee57YPBhP8RHadX920UjURAWu.jpg",
+        "title": "Marvel's Hit-Monkey",
+        "type": "tv"
+      },
+      {
+        "id": 226174,
+        "posterPath": "/6kEAVyhalzv4HCAfnLfXUcF3nQZ.jpg",
+        "title": "Matlock",
+        "type": "tv"
+      },
+      {
+        "id": 81358,
+        "posterPath": "/1FkONly4j7hxi6Pz5CmuhRN1Ops.jpg",
+        "title": "Mr Inbetween",
+        "type": "tv"
+      },
+      {
+        "id": 292742,
+        "posterPath": "/pPiEujhVa2MBSowmvnNWqEzxH0x.jpg",
+        "title": "S.W.A.T. Exiles",
+        "type": "tv"
+      },
+      {
+        "id": 119845,
+        "posterPath": "/cR0ursLXoT0zfX9XDGAzQRAnK0W.jpg",
+        "title": "Power Book IV: Force",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 5,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -41,7 +144,11 @@
     }
   ],
   "id": 108847,
-  "keywords": [],
+  "keywords": [
+    "sports entertainment",
+    "pro wrestling",
+    "all elite wrestling (aew)"
+  ],
   "languages": [
     {
       "code": "en",
@@ -79,9 +186,10 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "AEW Dark",
   "overview": "AEW Dark is a weekly web series featuring untelevised matches from the TNT series AEW Dynamite. Former WCW announcer Tony Schiavone hosts the program.",
-  "popularity": 73.2547,
+  "popularity": 23.8063,
   "posterPath": "/ir0wYEhfGkpjHtrZ1ULUc1gx7AI.jpg",
-  "rating": 6,
+  "primaryTrailer": null,
+  "rating": 6.2,
   "regionGaps": {
     "AE": {
       "digitalDate": "2019-10-08",
@@ -119,7 +227,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2021-10-23",
@@ -177,6 +285,6 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 18,
+  "voteCount": 19,
   "watchProviders": {}
 }

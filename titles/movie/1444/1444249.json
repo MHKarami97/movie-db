@@ -60,6 +60,48 @@
       "id": 1739101,
       "name": "Nathan Cooper",
       "profilePath": "/rjkq191kx9xQF8D5zdPG95QEkcv.jpg"
+    },
+    {
+      "character": "Milton / Lomax",
+      "id": 4672267,
+      "name": "Joe Carmichael",
+      "profilePath": null
+    },
+    {
+      "character": "Detective Mazel",
+      "id": 6152357,
+      "name": "Steve Saw",
+      "profilePath": "/bUUpacGgmttlF8hsNHbs9uZFVZF.jpg"
+    },
+    {
+      "character": "Mrs. Kovalenko",
+      "id": 1856221,
+      "name": "Iren Krivoshieva",
+      "profilePath": "/ekW4i96KZNGWCanedDH6s87BdmG.jpg"
+    },
+    {
+      "character": "Mr. Kovalenko",
+      "id": 22018,
+      "name": "Velizar Binev",
+      "profilePath": "/rPzsSUK5vRAwYpIVQjZM2NtVC63.jpg"
+    },
+    {
+      "character": "Young Celeste",
+      "id": 5189432,
+      "name": "Anaya Yalamov",
+      "profilePath": null
+    },
+    {
+      "character": "Suspect",
+      "id": 2719110,
+      "name": "Donald McNair",
+      "profilePath": null
+    },
+    {
+      "character": "Maid of Honour",
+      "id": 6010020,
+      "name": "Christiana Robinson",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -80,7 +122,108 @@
     "imdbId": "tt36052167",
     "wikidataId": "Q138737018"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/r6pDlw34R6gm66f4EP7CUPlB9nd.jpg",
+      "/qLRjwmJ4qfZ8og6zThJm7NTGdf7.jpg",
+      "/4N0hqxOf2LFCFxUUHxNNKlwj7DH.jpg",
+      "/jLTo4aU3LjujsJ2NGONHgrhemF7.jpg",
+      "/5LtmMcuhoQZmKJ7X0VgCWSwhxxP.jpg",
+      "/74YOS0rlqzR22euPl9BicbOYPF.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Tony Dean Smith"
+    ],
+    "networks": [],
+    "posters": [
+      "/41BvXOzzLDZSpJ9zekmzWi8imKZ.jpg",
+      "/e1pPTcmaQdYPUZjAEMNPxwKCatd.jpg",
+      "/zOKX6RQci0USvoWvxlWXDldtZC1.jpg",
+      "/czSyJVVQy5uvJQyDnv6XIbSJPmI.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 979806,
+        "posterPath": "/3E3TAy3fSksFDJ4TS6maL9xNEgU.jpg",
+        "title": "Shades of Desire",
+        "type": "movie"
+      },
+      {
+        "id": 56669,
+        "posterPath": "/gHQCFroGpj3Tj4PIU5qFu3ZnVVu.jpg",
+        "title": "Hider in the House",
+        "type": "movie"
+      },
+      {
+        "id": 808396,
+        "posterPath": "/5kiLS9nsSJxDdlYUyYGiSUt8Fi8.jpg",
+        "title": "God Is a Bullet",
+        "type": "movie"
+      },
+      {
+        "id": 257117,
+        "posterPath": "/sbLeLo1cfJW2ySXslEA6G7y0vb0.jpg",
+        "title": "Blood Punch",
+        "type": "movie"
+      },
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 31583,
+        "posterPath": "/vuYSteL8OqGLXhXfnnBVtxjxyuN.jpg",
+        "title": "Kill Me Again",
+        "type": "movie"
+      },
+      {
+        "id": 899294,
+        "posterPath": "/5NpXoAi3nEQkEgLO09nmotPfyNa.jpg",
+        "title": "Frank and Penelope",
+        "type": "movie"
+      },
+      {
+        "id": 1142414,
+        "posterPath": "/46Um9OTHNA390mMxwpSSc2m35Zp.jpg",
+        "title": "Cheat",
+        "type": "movie"
+      },
+      {
+        "id": 916605,
+        "posterPath": "/bSqpOGzaKBdGkBLmcm1JJIVryYy.jpg",
+        "title": "The Infernal Machine",
+        "type": "movie"
+      },
+      {
+        "id": 28339,
+        "posterPath": "/sQPdz28o3LmEaknwwnKB8zqqIYF.jpg",
+        "title": "Hard to Die",
+        "type": "movie"
+      },
+      {
+        "id": 27342,
+        "posterPath": "/uA32G48OnKutmWdifMSi9hp2jed.jpg",
+        "title": "Malone",
+        "type": "movie"
+      },
+      {
+        "id": 132137,
+        "posterPath": "/9VHFRTE8TWSL2ivZaVcUEu6ACc1.jpg",
+        "title": "Werewolf: The Beast Among Us",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Gary Preisler",
+      "Steven Paul"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -96,9 +239,37 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Seth Green",
+      "Kevin Dillon",
+      "Charlie Weber"
+    ],
+    "country": "United States",
+    "director": "Tony Dean Smith",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Thriller"
+    ],
+    "imdbId": "tt36052167",
+    "imdbRating": 4.3,
+    "imdbVotes": 403,
+    "language": "English",
+    "plot": "Five strangers are invited to a high-stakes poker game, but as the night unfolds and buried secrets come to light, they discover the game isn't about winning - it's about survival.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMGFjMTQzYjYtZmY3My00ODIyLTljZjEtOWQxMTg0ZjkzZGQ4XkEyXkFqcGc@._V1_QL75_UY562_CR60,0,380,562_.jpg",
+    "rated": "R",
+    "released": "14 Apr 2026",
+    "runtimeMinutes": 105,
+    "writers": [
+      "Steven Paul",
+      "Gary Preisler"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "The Highest Stakes",
   "overview": "Five strangers are invited to a luxurious hotel for a high-stakes poker game. What begins as a contest for fortune quickly spirals into something far more dangerous. As tensions rise and secrets surface, the players realize the stakes aren’t just about money—they’re about survival. In a night of escalating peril, trust becomes a weapon, and every choice could seal their fate.",
-  "popularity": 1.788,
+  "popularity": 1.0095,
   "posterPath": "/41BvXOzzLDZSpJ9zekmzWi8imKZ.jpg",
   "primaryTrailer": {
     "key": "lhqX_FZmbhI",
@@ -141,7 +312,7 @@
     }
   },
   "runtime": 105,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

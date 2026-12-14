@@ -1,20 +1,176 @@
 {
   "backdropPath": null,
-  "cast": [],
-  "companies": [],
-  "countries": [],
+  "cast": [
+    {
+      "character": "Self",
+      "id": 6600568,
+      "name": "Navid Ghazanfari",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 6600570,
+      "name": "Lawrence Venuti",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 6600571,
+      "name": "Daniel Riccuito",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 6600572,
+      "name": "Willard Bohn",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 6600576,
+      "name": "Stephen Volk",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 6600578,
+      "name": "Pasquale Iannone",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 6600579,
+      "name": "Federica Fioroni",
+      "profilePath": null
+    }
+  ],
+  "companies": [
+    {
+      "id": 107894,
+      "logoPath": "/sihQgP4jHKFHKADw5ClYvpjdhU4.png",
+      "name": "Radiance Films"
+    }
+  ],
+  "countries": [
+    {
+      "code": "GB",
+      "name": "United Kingdom"
+    }
+  ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793853689151,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "David Cairns"
+    ],
+    "networks": [],
+    "posters": [
+      "/hJfuE1DG5Sedcu0l7GVFOOHvLyu.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 94623,
+        "posterPath": "/kv3tPDvWyGTQ2Nb66LTXwK18iXR.jpg",
+        "title": "Directed by John Ford",
+        "type": "movie"
+      },
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 213831,
+        "posterPath": "/3hpSSMwwGYIAKqAJpxsbebd4cfZ.jpg",
+        "title": "Drew: The Man Behind the Poster",
+        "type": "movie"
+      },
+      {
+        "id": 1462146,
+        "posterPath": "/sQB50PgwLfftaRdNB36eJxtH3AZ.jpg",
+        "title": "S4: The Bob Lazar Story",
+        "type": "movie"
+      },
+      {
+        "id": 171795,
+        "posterPath": "/9c8MuQI49HRssx4Ok4ywZinhbxi.jpg",
+        "title": "Birth of the Living Dead",
+        "type": "movie"
+      },
+      {
+        "id": 130824,
+        "posterPath": "/tDaxB5juEGwXD7oZwh8IXsnisar.jpg",
+        "title": "As I Was Moving Ahead Occasionally I Saw Brief Glimpses of Beauty",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 603106,
+        "posterPath": "/dfxi1TZ5OwYMoz4OWjuQlcxI3VQ.jpg",
+        "title": "Capital in the Twenty-First Century",
+        "type": "movie"
+      },
+      {
+        "id": 1723460,
+        "posterPath": "/bKrqQGLlIM8qjCjWhHTg6AhrlsY.jpg",
+        "title": "A Toxic Love Story",
+        "type": "movie"
+      },
+      {
+        "id": 508003,
+        "posterPath": "/bc5kAqhNfLitH7zMlLvLRbxV0xD.jpg",
+        "title": "McQueen",
+        "type": "movie"
+      },
+      {
+        "id": 21925,
+        "posterPath": "/ljUamOgAyFoUcOAmVQdoYYwmqGh.jpg",
+        "title": "Naqoyqatsi",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 99,
+      "name": "Documentary"
+    }
+  ],
   "id": 1817526,
   "keywords": [],
-  "languages": [],
+  "languages": [
+    {
+      "code": "en",
+      "name": "English"
+    },
+    {
+      "code": "it",
+      "name": "Italian"
+    }
+  ],
   "originalTitle": "Deserts of Vast Eternity",
-  "overview": "This documentary feature chronicles filmmaker Valerio Zurlini’s career and influences, leading up to the making of his final film and magnum opus; The Desert of the Tartars",
-  "popularity": 0.339,
-  "posterPath": null,
+  "overview": "A documentary feature-film chronicling auteur director Valerio Zurlini’s career and influences, leading up to the making of his final film and magnum opus; The Desert of the Tartars",
+  "popularity": 0.4158,
+  "posterPath": "/hJfuE1DG5Sedcu0l7GVFOOHvLyu.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -30,7 +186,7 @@
     "GB": {
       "digitalDate": null,
       "gapDays": null,
-      "theatricalDate": null
+      "theatricalDate": "2027-02-22"
     },
     "US": {
       "digitalDate": null,
@@ -38,12 +194,16 @@
       "theatricalDate": null
     }
   },
-  "releaseDates": {},
+  "releaseDates": {
+    "GB": {
+      "theatrical": "2027-02-22"
+    }
+  },
   "runtime": 68,
-  "schemaVersion": 2,
-  "status": "Released",
+  "schemaVersion": 5,
+  "status": "In Production",
   "tagline": "",
-  "theatricalDate": null,
+  "theatricalDate": "2027-02-22",
   "title": "Deserts of Vast Eternity",
   "translations": {},
   "type": "movie",

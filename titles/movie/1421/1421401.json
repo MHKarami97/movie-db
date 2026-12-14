@@ -60,6 +60,54 @@
       "id": 1122960,
       "name": "Nicolas Wanczycki",
       "profilePath": "/xksvgEBrpOB26BCga8JDqHZRRqZ.jpg"
+    },
+    {
+      "character": "Dragan Mitrovic",
+      "id": 1076809,
+      "name": "Luka Peroš",
+      "profilePath": "/lfh7959EpR9gAvrjObNGXaUg2qF.jpg"
+    },
+    {
+      "character": "Nora MacArthur",
+      "id": 1137972,
+      "name": "Hayley-Marie Axe",
+      "profilePath": "/7P7LSTBkvrh0MFTQVmfHfIYcfuV.jpg"
+    },
+    {
+      "character": "",
+      "id": 572083,
+      "name": "Vincent Lecuyer",
+      "profilePath": "/ubL6715RV01kv7KBWSlYvW1n7oS.jpg"
+    },
+    {
+      "character": "",
+      "id": 2857402,
+      "name": "Caroline Donnelly",
+      "profilePath": null
+    },
+    {
+      "character": "Lucia",
+      "id": 5466720,
+      "name": "Steffi Dietz",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 3242141,
+      "name": "Charly Magonza",
+      "profilePath": null
+    },
+    {
+      "character": "Mr. Akumura",
+      "id": 4087826,
+      "name": "Hiroshi Wakamatsu",
+      "profilePath": "/bzvQYrQnRL7poDVlHrBxihkv2bW.jpg"
+    },
+    {
+      "character": "Isabelle Parfait",
+      "id": 5854605,
+      "name": "Gaëlle Wulleman",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -94,7 +142,100 @@
     "imdbId": "tt36313230",
     "wikidataId": "Q140237125"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/ihuMtJqRd7Nkcfu2BEmlTDCx9BV.jpg",
+      "/pKGC96vhtspY3LBzQVcvfYZoGnH.jpg",
+      "/auvHNFkamm1reoBPdK2v96ZqwLk.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Ludovic Bernard"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 14646,
+        "posterPath": "/eKGcispYwnZdC4FPctDAtFXLkyu.jpg",
+        "title": "Family Resemblances",
+        "type": "movie"
+      },
+      {
+        "id": 521092,
+        "posterPath": "/lLWj2jXRghK6mGQmeUHI7pwWzI2.jpg",
+        "title": "Demi-sœurs",
+        "type": "movie"
+      },
+      {
+        "id": 38090,
+        "posterPath": "/z9fUXQ9GswK2uFUD7aaTda0tHUy.jpg",
+        "title": "The Wild Goose Chase",
+        "type": "movie"
+      },
+      {
+        "id": 399896,
+        "posterPath": "/24X7BJzbgjYWKZBIsajJuR5ec5G.jpg",
+        "title": "Class Rank",
+        "type": "movie"
+      },
+      {
+        "id": 1266791,
+        "posterPath": "/sYOPEWwPz31cXNVPy4Q4SvdU8Kc.jpg",
+        "title": "Alter Ego",
+        "type": "movie"
+      },
+      {
+        "id": 57243,
+        "posterPath": "/88875SqNHpwslXXa5WtDA3VnOvn.jpg",
+        "title": "The Women on the 6th Floor",
+        "type": "movie"
+      },
+      {
+        "id": 119738,
+        "posterPath": "/lR1ssqRzslQx9WtTOKnfgqbNB1y.jpg",
+        "title": "Thunderstruck",
+        "type": "movie"
+      },
+      {
+        "id": 1496491,
+        "posterPath": "/1RYOtCOlAV2Xeztv7nUnbFSYGpr.jpg",
+        "title": "Comédie-Française",
+        "type": "movie"
+      },
+      {
+        "id": 712150,
+        "posterPath": "/i2G0QrM10xCkrJmzgky53DlNjn2.jpg",
+        "title": "The Speech",
+        "type": "movie"
+      },
+      {
+        "id": 962309,
+        "posterPath": "/yEBis0K1hISWyUxtl6aZs3Yc2jc.jpg",
+        "title": "Second Tour",
+        "type": "movie"
+      },
+      {
+        "id": 14244,
+        "posterPath": "/cIuIOVRl558GziBkX3GbpsVGaik.jpg",
+        "title": "Chris Rock: Kill the Messenger",
+        "type": "movie"
+      },
+      {
+        "id": 32450,
+        "posterPath": "/r928uiKrN1mvPrqyHy2djLUBlAe.jpg",
+        "title": "Brain Donors",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Ludovic Bernard",
+      "Laurent Turner",
+      "William Reymond"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -110,9 +251,37 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Audrey Fleurot",
+      "Ramzy Bedia",
+      "Alan Cumming"
+    ],
+    "country": "France, Belgium",
+    "director": "Ludovic Bernard",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt36313230",
+    "imdbRating": 5.6,
+    "imdbVotes": 44,
+    "language": "French, English, Japanese",
+    "plot": "The Toussaint family are expert con artists, but when they're pursued, they steal the identity of the wholesome Parfait family and flee to Scotland. Their cover gets complicated when they face the heist of a lifetime.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BY2QwODgwYTYtMGE5Yy00ZTJhLWIzNTUtNWExNGQ5OGI1ZTdkXkEyXkFqcGc@._V1_QL75_UY562_CR21,0,380,562_.jpg",
+    "released": "24 Jun 2026",
+    "runtimeMinutes": 94,
+    "writers": [
+      "Ludovic Bernard",
+      "William Reymond",
+      "Laurent Turner"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Les Parfait(s) : arnaques en famille",
   "overview": "The Toussaint family are expert hustlers on the run who adopt the unassuming identities of the “Perfects” and settle in Scotland. As they juggle new jobs, nosy colleagues and a mysterious neighbor, their elaborate disguises, gadgets and insane schemes threaten to expose their double life.",
-  "popularity": 1.1245,
+  "popularity": 1.5307,
   "posterPath": "/Ahx58Vwyxa581W3ZGRqoOHBGOkK.jpg",
   "primaryTrailer": null,
   "rating": 6.4,
@@ -140,7 +309,7 @@
   },
   "releaseDates": {},
   "runtime": 93,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

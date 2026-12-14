@@ -217,7 +217,16 @@
         "voteAverage": 9.5
       }
     ],
-    "13": []
+    "13": [
+      {
+        "airDate": "2027-01-11",
+        "episodeNumber": 1,
+        "name": "Episode 1",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      }
+    ]
   },
   "externalIds": {
     "facebookId": "SurvivorAU",
@@ -226,7 +235,118 @@
     "twitterId": "Survivor_au",
     "wikidataId": "Q4824734"
   },
-  "fetchedAt": 1793654174010,
+  "extra": {
+    "backdrops": [
+      "/wmiJU8xZ2KBdayNlcjDsiQMENx0.jpg",
+      "/oBGkVev7SWc5hwkxn72ViSI99Nr.jpg",
+      "/cXpziJ3vnIjP00m4VI62eVlbUSm.jpg",
+      "/fvWRgyqgIXeh81uxu7RizYYE5TV.jpg",
+      "/mLq3bKjpIa5L2X6oYmyq7JmMejC.jpg",
+      "/mANUqgYChwZl5CoiZMNS7Yn0Tv5.jpg",
+      "/pNcoFKCkZvyAPpAlBnJR4NH1C5K.jpg",
+      "/ww7uP15Q22NZPpkWKMxGTmiAWb0.jpg"
+    ],
+    "creators": [
+      "Charlie Parsons"
+    ],
+    "directors": [],
+    "episodesCount": 282,
+    "homepage": "http://tenplay.com.au/channel-ten/australian-survivor",
+    "lastAirDate": "2026-04-14",
+    "networks": [
+      "10"
+    ],
+    "posters": [
+      "/m80RILgjpxE4q2Iea0ZYMfe26AJ.jpg",
+      "/q5G3LGwqsK4lkiGLmjXyb9TDqfU.jpg",
+      "/ulldUEaQ3ntInsI7omFYVqd3Zp2.jpg",
+      "/AjvTs4Jtqxr2oLpLrJHocwr2bKh.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 14658,
+        "posterPath": "/Ap0qf8VxF9DW4NXLYvMmpg3WkdF.jpg",
+        "title": "Survivor",
+        "type": "tv"
+      },
+      {
+        "id": 63726,
+        "posterPath": "/a1r1KLEYFP1u0q5kH4mHDQaOOvF.jpg",
+        "title": "Alone",
+        "type": "tv"
+      },
+      {
+        "id": 32997,
+        "posterPath": "/pvf6edYWlpsStyqfr8pExLdfn97.jpg",
+        "title": "Dual Survival",
+        "type": "tv"
+      },
+      {
+        "id": 63451,
+        "posterPath": "/6vQ5dHyFPq3rfJnVC45fQO0JhPb.jpg",
+        "title": "Naked and Afraid XL",
+        "type": "tv"
+      },
+      {
+        "id": 62,
+        "posterPath": "/A8pSOaknOrNCPRssEyRYsHCRLZ3.jpg",
+        "title": "The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 30957,
+        "posterPath": "/x1jq0atcQg6UkaZpco0kFL6QHuM.jpg",
+        "title": "The Amazing Race",
+        "type": "tv"
+      },
+      {
+        "id": 204082,
+        "posterPath": "/eAjXAgdjPMZH9Ugub7XYPowFoS1.jpg",
+        "title": "Squid Game: The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 322803,
+        "posterPath": "/mkhpV2EgA3S4xFyl7KPOpxORa04.jpg",
+        "title": "Outlast: The Jungle",
+        "type": "tv"
+      },
+      {
+        "id": 363,
+        "posterPath": "/7P72UBzxHyjLoI1NMMj9O1Fl6mr.jpg",
+        "title": "Legends of the Hidden Temple",
+        "type": "tv"
+      },
+      {
+        "id": 61120,
+        "posterPath": "/Au3cmwMLwmlvqe8a611Z0KYZ0Ho.jpg",
+        "title": "Running Wild with Bear Grylls",
+        "type": "tv"
+      },
+      {
+        "id": 4360,
+        "posterPath": "/qHTuJ9LvGlLImr7n8Rg0KaTxG9L.jpg",
+        "title": "Iron Chef America",
+        "type": "tv"
+      },
+      {
+        "id": 6582,
+        "posterPath": "/xFWYHXAXrVl1AD9WLOcl7ip3r3Y.jpg",
+        "title": "American Gladiators",
+        "type": "tv"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Dasha K",
+        "content": "I love this version of Survivor so much. I'm American and I think this beats the heck out of the OG Survivor. The casting is fantastic, there are people I can actually relate to on this show. On the American version it's just all very Weird, very dramatic crybabies. Plus the American version is like 29 days now. Aussie Survivor is like 45 days or something. \r\n\r\nOh also I really love Jonathan LaPaglia. He isn't fake and plastic like Jeff. Find a way to watch this show - I promise you won't regret it!",
+        "url": "https://www.themoviedb.org/review/68170176475a65e10bf483ba"
+      }
+    ],
+    "seasonsCount": 13,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -235,7 +355,18 @@
     }
   ],
   "id": 10957,
-  "keywords": [],
+  "keywords": [
+    "competition",
+    "island",
+    "tribe",
+    "survival",
+    "voting",
+    "strategy",
+    "reality competition",
+    "survival skills",
+    "alliance",
+    "physical competition"
+  ],
   "languages": [
     {
       "code": "en",
@@ -250,7 +381,14 @@
     "overview": "The final two deliver their pitch to the jury before the votes are cast. One player will claim the title of Sole Survivor and take home $500,000.",
     "seasonNumber": 12
   },
-  "nextEpisodeToAir": null,
+  "nextEpisodeToAir": {
+    "airDate": "2027-01-11",
+    "episodeNumber": 1,
+    "id": 8054274,
+    "name": "Episode 1",
+    "overview": "",
+    "seasonNumber": 13
+  },
   "omdb": {
     "actors": [
       "Jonathan LaPaglia",
@@ -277,8 +415,9 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "Australian Survivor",
   "overview": "Tough and tenacious people are marooned on a tropical island with little more than the clothes on their backs and the drive to be the sole survivor.",
-  "popularity": 26.3796,
+  "popularity": 25.258,
   "posterPath": "/m80RILgjpxE4q2Iea0ZYMfe26AJ.jpg",
+  "primaryTrailer": null,
   "rating": 8.2,
   "regionGaps": {
     "AE": {
@@ -317,7 +456,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2018-09-10",
@@ -424,10 +563,10 @@
       "seasonNumber": 12
     },
     {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 13",
-      "overview": "",
+      "airDate": "2027-01-11",
+      "episodeCount": 1,
+      "name": "Rivals",
+      "overview": "Each contestant this season has a 'rival', including people with similar occupations, lifestyles or iconic Australian rivalries such as sporting clubs and codes. Pairs of rivals were placed on separate tribes.",
       "posterPath": null,
       "seasonNumber": 13
     }

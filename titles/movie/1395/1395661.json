@@ -60,6 +60,54 @@
       "id": 5727767,
       "name": "Szalay-Dimitrov Máté",
       "profilePath": null
+    },
+    {
+      "character": "Shopkeeper",
+      "id": 5271488,
+      "name": "Gáspár Leó Kozma",
+      "profilePath": null
+    },
+    {
+      "character": "Young Mother",
+      "id": 5727768,
+      "name": "Járosi Alina",
+      "profilePath": null
+    },
+    {
+      "character": "Young Girl",
+      "id": 5727769,
+      "name": "Huszár Panna",
+      "profilePath": null
+    },
+    {
+      "character": "Store Manager",
+      "id": 1711709,
+      "name": "András Tóth",
+      "profilePath": null
+    },
+    {
+      "character": "Man on the phone",
+      "id": 3469445,
+      "name": "Ádám Farkas",
+      "profilePath": "/oCLHBaDVIdA6xKlQy40lpn9NpmK.jpg"
+    },
+    {
+      "character": "Man rushing by",
+      "id": 5991745,
+      "name": "Rábai Márk",
+      "profilePath": null
+    },
+    {
+      "character": "Laughing homeless man",
+      "id": 2146394,
+      "name": "Attila Veres",
+      "profilePath": null
+    },
+    {
+      "character": "Photographer",
+      "id": 6056754,
+      "name": "Bálint Kovács",
+      "profilePath": "/vQG0cQlZ5Bo8W2Ad2xWk8LIjSVu.jpg"
     }
   ],
   "companies": [
@@ -85,7 +133,103 @@
     "imdbId": "tt35303515",
     "wikidataId": "Q138632985"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/bJv3cwqJvurMZmO3Km42In4lHyv.jpg",
+      "/wIX9NEoLDOt95JFYFqQCtUwVdaF.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Gábor Holtai"
+    ],
+    "networks": [],
+    "posters": [
+      "/ckVdzd0E9mVQWqaZrfJo4OKaMzi.jpg",
+      "/vznqIq5ol5kSsoahY9aB7oWCLJL.jpg",
+      "/jxBtsFmRJPqpdL8hCbjWn7OrPd3.jpg",
+      "/c3JjeNe9fD35kYkoeULhtEOdTF6.jpg",
+      "/3rEGvtlcM3rjMlVhtMUBnKITiQQ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 19052,
+        "posterPath": "/sHbII8OHz2uoyOpPAVYe0LIJcdN.jpg",
+        "title": "Light It Up",
+        "type": "movie"
+      },
+      {
+        "id": 339849,
+        "posterPath": "/w5WJMJ6DWPFK0Gx0Ongh0FZBAlK.jpg",
+        "title": "Not Without Hope",
+        "type": "movie"
+      },
+      {
+        "id": 309581,
+        "posterPath": "/zGY41KlplvdPcUT0OeTu04ZPHke.jpg",
+        "title": "Lila & Eve",
+        "type": "movie"
+      },
+      {
+        "id": 1175351,
+        "posterPath": "/dXjSeS3w97setnrNv4m6tlqqXzn.jpg",
+        "title": "Bosco",
+        "type": "movie"
+      },
+      {
+        "id": 893086,
+        "posterPath": "/mXJ2xI7B0Z9WxDjyv18anPsOxeE.jpg",
+        "title": "The Good Neighbor",
+        "type": "movie"
+      },
+      {
+        "id": 574207,
+        "posterPath": "/7fojgblOYLelv0yi9OczouCfR16.jpg",
+        "title": "The Operative",
+        "type": "movie"
+      },
+      {
+        "id": 1145725,
+        "posterPath": "/pYrmTaOnMgvS59OKSxkCSrhISoL.jpg",
+        "title": "Tyler Perry's Duplicity",
+        "type": "movie"
+      },
+      {
+        "id": 67530,
+        "posterPath": "/27iADagjEjBvO3Lg10QGmzVSpLf.jpg",
+        "title": "The Lords of Discipline",
+        "type": "movie"
+      },
+      {
+        "id": 32075,
+        "posterPath": "/6Wx9oZ7WUoootNLv70EDq6nyDqW.jpg",
+        "title": "A Dry White Season",
+        "type": "movie"
+      },
+      {
+        "id": 595743,
+        "posterPath": "/6Y9fl8tD1xtyUrOHV2MkCYTpzgi.jpg",
+        "title": "SAS: Red Notice",
+        "type": "movie"
+      },
+      {
+        "id": 1019404,
+        "posterPath": "/qgsjF2QmnCUi3GGsoAUyoOrvOgn.jpg",
+        "title": "The Wasp",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Attila Veres"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -105,9 +249,32 @@
       "name": "Hungarian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Dorka Gryllus",
+      "Bettina Józsa",
+      "Rozi Lovas"
+    ],
+    "country": "Hungary",
+    "director": "Gábor Holtai",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Thriller"
+    ],
+    "imdbId": "tt35303515",
+    "language": "Hungarian",
+    "plot": "Trapped by a delusional family convinced she's their lost daughter, a woman plays along with their dangerous fantasy while desperately seeking escape.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMzRlZDFlZmUtYWY4MS00ZTRhLWFkNjMtZTRhYmZkZjlmY2NmXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "09 Oct 2025",
+    "writers": [
+      "Attila Veres"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Itt érzem magam otthon",
   "overview": "Rita, an ordinary, but lonely woman is kidnapped. Her captors are the Árpáds; they claim she is not called Rita but Szilvi, a runaway from their family. Rita eventually understands that the only way out is in - to escape she must impersonate Szilvi. The more she becomes the lost girl the more she finds out about the family - and understands that her life is on the line.",
-  "popularity": 1.9523,
+  "popularity": 1.4295,
   "posterPath": "/ckVdzd0E9mVQWqaZrfJo4OKaMzi.jpg",
   "primaryTrailer": {
     "key": "nrYsw1_JNyY",
@@ -143,7 +310,7 @@
   },
   "releaseDates": {},
   "runtime": 124,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Family is safety. Family is joy. Family is prison.",
   "theatricalDate": null,

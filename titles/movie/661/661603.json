@@ -47,7 +47,7 @@
     {
       "id": 247676,
       "logoPath": "/nZF5aZqmKpys4LgyUaIi88k7H4I.png",
-      "name": "L.E.A.F. Entertainment"
+      "name": "LEAF Entertainment"
     },
     {
       "id": 134166,
@@ -80,7 +80,7 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     },
     {
       "code": "NL",
@@ -104,7 +104,114 @@
     "imdbId": "tt9859510",
     "wikidataId": "Q111474512"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/nZ55S4xzO4y9BztFCfQmBKO5ESD.jpg",
+      "/t4PVpbHAmJ6pA8Ff5JWSHFSBebX.jpg",
+      "/8w5ebDQywZZNzYLF9rOnE2U16eH.jpg",
+      "/5cFcnM5gHxfv9szP8M6l2sGXPTV.jpg",
+      "/71fS8w31KWT0pYUaV3MbrjOqtwc.jpg",
+      "/fqZhwE7ilxWIDbFSyY1RC3ev5KR.jpg",
+      "/wnEY75LAz0zgPEXR5DZcXdAem3f.jpg",
+      "/vcnHi8Hvo3xOuWU0xEWpWCOo9Ds.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Lucrecia Martel"
+    ],
+    "homepage": "https://www.louverturefilms.com/films-chocobar",
+    "networks": [],
+    "posters": [
+      "/7wjGDsUDmUDNIf8lMV7cIxeIiqy.jpg",
+      "/yO2IqoYCp5sKT3HCgUq0N7Znl1W.jpg",
+      "/fx5snqrj0RIDrdlVLQx84PvBkQa.jpg",
+      "/tIC47SE4NUjeTOw4dk2MnlUry3I.jpg",
+      "/rga1t40GMYtaG78hIELSpesyffJ.jpg",
+      "/1gXQmNpaKvjskAxfHWwdpK4IeHN.jpg",
+      "/izm27tf5JfIiagXnW2VcuQcpaSx.jpg",
+      "/qOwzbL9FruC77HTEq0YnKOJFQBS.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 21925,
+        "posterPath": "/ljUamOgAyFoUcOAmVQdoYYwmqGh.jpg",
+        "title": "Naqoyqatsi",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 1000194,
+        "posterPath": "/1qkIyRyXsrXaear1OdJd0QWaAkC.jpg",
+        "title": "Bank Robbers: The Last Great Heist",
+        "type": "movie"
+      },
+      {
+        "id": 173210,
+        "posterPath": "/xxc7xbBOFqZEE57q375UZu0JsqZ.jpg",
+        "title": "Downloaded",
+        "type": "movie"
+      },
+      {
+        "id": 28900,
+        "posterPath": "/vmayq2Waak7cqmDLNYnB1lzxEiu.jpg",
+        "title": "Halloween: 25 Years of Terror",
+        "type": "movie"
+      },
+      {
+        "id": 939790,
+        "posterPath": "/v8tVvNTIDL2KP7a5iLDtqF2NhNL.jpg",
+        "title": "OLIVIA RODRIGO: driving home 2 u (a SOUR film)",
+        "type": "movie"
+      },
+      {
+        "id": 961722,
+        "posterPath": "/cVdkjqmIipF2DCvDwt16BRv7e9o.jpg",
+        "title": "Sidney",
+        "type": "movie"
+      },
+      {
+        "id": 1192578,
+        "posterPath": "/2Sx0Xz8cvnCRNLZjIQWgKWLIaks.jpg",
+        "title": "I Choose to Believe",
+        "type": "movie"
+      },
+      {
+        "id": 450945,
+        "posterPath": "/96ScsrVx2tAlWuiZYgqwcuGYdYK.jpg",
+        "title": "I Am Heath Ledger",
+        "type": "movie"
+      },
+      {
+        "id": 597965,
+        "posterPath": "/b2L91hIyRSpM59ArCCJk0U02XWv.jpg",
+        "title": "The Show Must Go On: The Queen + Adam Lambert Story",
+        "type": "movie"
+      },
+      {
+        "id": 26763,
+        "posterPath": "/cAld4WLIUOP2rxt79UlDqhS9HlM.jpg",
+        "title": "Burma VJ: Reporting from a Closed Country",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Lucrecia Martel",
+      "María Alché"
+    ]
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -120,11 +227,40 @@
       "name": "Spanish"
     }
   ],
+  "omdb": {
+    "actors": [],
+    "awards": "1 win",
+    "country": "Argentina, United States, Mexico",
+    "director": "Lucrecia Martel",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Documentary"
+    ],
+    "imdbId": "tt9859510",
+    "language": "Spanish",
+    "plot": "The murder of indigenous activist Javier Chocobar and the removal of his community from their ancestral land in Argentina.",
+    "released": "01 Sep 2021",
+    "writers": [
+      "María Alche",
+      "Lucrecia Martel"
+    ],
+    "year": "2022"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Nuestra Tierra",
   "overview": "In 2009, a man and two accomplices try to evict members of the Indigenous community of Chuschagasta in northern Argentina. Claiming ownership of the land and armed with guns, they kill the community’s leader, Javier Chocobar. The murder is caught on video. It takes nine years of protests before court proceedings are finally opened in 2018. During all this time, the killers remain free. The film combines the voices and photographs of the community with courtroom footage to explore the long history of colonialism and land dispossession that led to this crime.",
-  "popularity": 0.9608,
+  "popularity": 0.9395,
   "posterPath": "/7wjGDsUDmUDNIf8lMV7cIxeIiqy.jpg",
-  "rating": 7.3,
+  "primaryTrailer": {
+    "key": "yPQRXpzx55o",
+    "language": "en",
+    "name": "Trailer [Subtitled]",
+    "official": true,
+    "publishedAt": "2025-09-06T09:33:37.000Z",
+    "size": 2160,
+    "type": "Trailer"
+  },
+  "rating": 7.1,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -156,7 +292,7 @@
     }
   },
   "runtime": 119,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-05-01",
@@ -166,18 +302,24 @@
   "videos": [
     {
       "key": "S01X08ndwgs",
+      "language": "en",
       "name": "Lucrecia Martel on Nuestra Tierra (Landmarks)",
       "official": true,
+      "publishedAt": "2025-10-10T18:10:46.000Z",
+      "size": 2160,
       "type": "Featurette"
     },
     {
       "key": "yPQRXpzx55o",
+      "language": "en",
       "name": "Trailer [Subtitled]",
       "official": true,
+      "publishedAt": "2025-09-06T09:33:37.000Z",
+      "size": 2160,
       "type": "Trailer"
     }
   ],
-  "voteCount": 8,
+  "voteCount": 11,
   "watchProviders": {
     "US": {
       "ads": [],

@@ -34,7 +34,101 @@
     "imdbId": "tt39383595",
     "wikidataId": "Q137919790"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/jnOblKTzoElIAQpHNxPLzRQMTpW.jpg",
+      "/vRblP0opHoUDYLYKr3CtyASbEcL.jpg",
+      "/5bnAX5aukZixO4jmXnDxUBxpBJZ.jpg",
+      "/cDSo8fpfurke6yY7DBibaIw9LWT.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Marie Wilke"
+    ],
+    "networks": [],
+    "posters": [
+      "/eoIo2NxmVLzSmkDmcKLloi0VM8Q.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 14201,
+        "posterPath": "/rdzIiZmJ4lCSO48cNt3rViWk3CH.jpg",
+        "title": "The U.S. vs. John Lennon",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 352197,
+        "posterPath": "/qAeaTynkC8WPgna0UTTnb0WGswq.jpg",
+        "title": "Heart of a Dog",
+        "type": "movie"
+      },
+      {
+        "id": 1461714,
+        "posterPath": "/6KpfMouMavYr1UwTz6612YhYjbs.jpg",
+        "title": "My Mom Jayne",
+        "type": "movie"
+      },
+      {
+        "id": 603106,
+        "posterPath": "/dfxi1TZ5OwYMoz4OWjuQlcxI3VQ.jpg",
+        "title": "Capital in the Twenty-First Century",
+        "type": "movie"
+      },
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 936643,
+        "posterPath": "/pQOLNPHe4rwXl3RpKNa0VWjYNLR.jpg",
+        "title": "Marvel Studios Assembled: The Making of Hawkeye",
+        "type": "movie"
+      },
+      {
+        "id": 787923,
+        "posterPath": "/p71YgDQk5sFHTqF3FBygLPmZEX5.jpg",
+        "title": "Marvel's Behind the Mask",
+        "type": "movie"
+      },
+      {
+        "id": 13364,
+        "posterPath": "/4FSBT712p6OwawSqLCkloNSqMaM.jpg",
+        "title": "Deliver Us from Evil",
+        "type": "movie"
+      },
+      {
+        "id": 361931,
+        "posterPath": "/qdr6Jx39KErvSeQFVREjxeEK4lk.jpg",
+        "title": "Ronaldo",
+        "type": "movie"
+      },
+      {
+        "id": 869250,
+        "posterPath": "/kKG9gieki5wgEcVXLfnX1lbOcrO.jpg",
+        "title": "Being James Bond",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Marie Wilke"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -50,9 +144,26 @@
       "name": "German"
     }
   ],
+  "omdb": {
+    "actors": [],
+    "country": "Germany",
+    "director": "Marie Wilke",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Documentary"
+    ],
+    "imdbId": "tt39383595",
+    "language": "German",
+    "plot": "In Europe's largest military training town, war is not only rehearsed, but also taught directly. A sober and focused observation shows how the German armed forces are dealing with their past and adapting to the future.",
+    "released": "14 Feb 2026",
+    "runtimeMinutes": 91,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Szenario",
   "overview": "Altmark is located in the northern part of the German region of Saxony-Anhalt. This area of the country is sparsely populated and rural, and is mostly defined by agriculture and a rather frugal architecture reminiscent of that of the Hanseatic cities. It's here that an extensive military site was built in the 1930s. It is used as a training area for the German army and also includes a garrison town, in which parts of the military corps reside. The site covers a surface area of 323 square kilometres. It is the third-biggest military area in Germany and the most modern in Europe.",
-  "popularity": 1.4033,
+  "popularity": 1.1104,
   "posterPath": "/6YGwYIi80TyrYmq7YxikUTjPJZ9.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -80,7 +191,7 @@
   },
   "releaseDates": {},
   "runtime": 91,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

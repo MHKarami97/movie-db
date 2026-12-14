@@ -20,109 +20,11 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2023-09-30",
   "episodes": {
-    "3": [
-      {
-        "airDate": "2025-11-15",
-        "episodeNumber": 1,
-        "name": "Episode 1",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
-      },
-      {
-        "airDate": "2025-11-22",
-        "episodeNumber": 2,
-        "name": "Episode 2",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
-      },
-      {
-        "airDate": "2025-11-29",
-        "episodeNumber": 3,
-        "name": "Episode 3",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
-      },
-      {
-        "airDate": "2025-12-05",
-        "episodeNumber": 4,
-        "name": "Episode 4",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
-      },
-      {
-        "airDate": "2025-12-13",
-        "episodeNumber": 5,
-        "name": "Episode 5",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
-      },
-      {
-        "airDate": "2025-12-20",
-        "episodeNumber": 6,
-        "name": "Episode 6",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
-      },
-      {
-        "airDate": "2026-01-10",
-        "episodeNumber": 7,
-        "name": "Episode 7",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
-      },
-      {
-        "airDate": "2026-01-17",
-        "episodeNumber": 8,
-        "name": "Episode 8",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
-      },
-      {
-        "airDate": "2026-01-24",
-        "episodeNumber": 9,
-        "name": "Episode 9",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
-      },
-      {
-        "airDate": "2026-01-31",
-        "episodeNumber": 10,
-        "name": "Episode 10",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
-      },
-      {
-        "airDate": "2026-02-07",
-        "episodeNumber": 11,
-        "name": "Episode 11",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
-      },
-      {
-        "airDate": "2026-02-14",
-        "episodeNumber": 12,
-        "name": "Episode 12",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
-      }
-    ],
     "4": [
       {
         "airDate": "2026-11-14",
@@ -137,7 +39,7 @@
         "episodeNumber": 2,
         "name": "Episode 2",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/7X71nEKmx408VxNyBCn9h12dxgS.jpg",
         "voteAverage": 0
       },
       {
@@ -145,7 +47,7 @@
         "episodeNumber": 3,
         "name": "Episode 3",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/5sNuY8nGKPddoTYEbFHJW06qkrR.jpg",
         "voteAverage": 0
       },
       {
@@ -226,7 +128,102 @@
     "imdbId": "tt29352288",
     "wikidataId": "Q118314044"
   },
-  "fetchedAt": 1794716402201,
+  "extra": {
+    "backdrops": [
+      "/wNEdsJGGKyhJNGM6C90ZLBa3lCV.jpg"
+    ],
+    "creators": [
+      "Bertram van Munster",
+      "Elise Doganieri"
+    ],
+    "directors": [],
+    "episodesCount": 36,
+    "homepage": "https://www.nelonen.fi/ohjelmat/amazing-race-suomi",
+    "lastAirDate": "2026-02-14",
+    "networks": [
+      "Nelonen",
+      "Ruutu"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 62,
+        "posterPath": "/A8pSOaknOrNCPRssEyRYsHCRLZ3.jpg",
+        "title": "The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 62705,
+        "posterPath": "/2F0ADv2beVB4tRG0qx7YlWMvnDN.jpg",
+        "title": "Married at First Sight",
+        "type": "tv"
+      },
+      {
+        "id": 30957,
+        "posterPath": "/x1jq0atcQg6UkaZpco0kFL6QHuM.jpg",
+        "title": "The Amazing Race",
+        "type": "tv"
+      },
+      {
+        "id": 61575,
+        "posterPath": "/wJVDf4ZysdxhoREQIHlOM4phRNp.jpg",
+        "title": "90 Day Fiancé",
+        "type": "tv"
+      },
+      {
+        "id": 1636,
+        "posterPath": "/jjfTTjVYWyD6rGHVbnC44IrsJ7P.jpg",
+        "title": "Top of the Pops",
+        "type": "tv"
+      },
+      {
+        "id": 85904,
+        "posterPath": "/7ABC84sjxDZ5qCmemulT7ItzXhi.jpg",
+        "title": "Temptation Island",
+        "type": "tv"
+      },
+      {
+        "id": 33665,
+        "posterPath": "/pOCKDH03m10eIjliYb9Q8KpRZZk.jpg",
+        "title": "The Great Food Truck Race",
+        "type": "tv"
+      },
+      {
+        "id": 5583,
+        "posterPath": "/7K1IU6sf0w7TYqL8ao8dnEreQOB.jpg",
+        "title": "Wipeout",
+        "type": "tv"
+      },
+      {
+        "id": 204082,
+        "posterPath": "/eAjXAgdjPMZH9Ugub7XYPowFoS1.jpg",
+        "title": "Squid Game: The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 87340,
+        "posterPath": "/mprxUhhR9tnqLTW451HckEwhLZ2.jpg",
+        "title": "Race Across the World",
+        "type": "tv"
+      },
+      {
+        "id": 62481,
+        "posterPath": "/vY8Bep9K9oFSz0C9gnTVipfBciU.jpg",
+        "title": "Beat Bobby Flay",
+        "type": "tv"
+      },
+      {
+        "id": 2778,
+        "posterPath": "/4S36URhKU4sBL1gC2B5UxmTlZMl.jpg",
+        "title": "Wheel of Fortune",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 4,
+    "writers": []
+  },
+  "fetchedAt": 1797885701552,
   "gapDays": null,
   "genres": [
     {
@@ -235,7 +232,10 @@
     }
   ],
   "id": 236182,
-  "keywords": [],
+  "keywords": [
+    "travel",
+    "reality competition"
+  ],
   "languages": [
     {
       "code": "fi",
@@ -243,25 +243,54 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-02-14",
-    "episodeNumber": 12,
-    "id": 6635206,
-    "name": "Episode 12",
-    "overview": "",
-    "seasonNumber": 3
-  },
-  "nextEpisodeToAir": {
-    "airDate": "2026-11-14",
-    "episodeNumber": 1,
-    "id": 8129266,
-    "name": "Episode 1",
+    "airDate": "2026-12-19",
+    "episodeNumber": 6,
+    "id": 8129293,
+    "name": "Episode 6",
     "overview": "",
     "seasonNumber": 4
   },
+  "nextEpisodeToAir": {
+    "airDate": "2027-01-09",
+    "episodeNumber": 7,
+    "id": 8129295,
+    "name": "Episode 7",
+    "overview": "",
+    "seasonNumber": 4
+  },
+  "omdb": {
+    "actors": [
+      "Kaisa Mäkäräinen",
+      "Mari Eder",
+      "Bakari Diarra"
+    ],
+    "awards": "1 win & 1 nomination",
+    "country": "Finland",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Game-Show",
+      "Reality-TV"
+    ],
+    "imdbId": "tt29352288",
+    "imdbRating": 7.4,
+    "imdbVotes": 38,
+    "language": "Finnish",
+    "plot": "The legendary entertainment show finally comes to Finland. Amazing Race Suomi takes 12 teams of two well-known and unlikely Finnish celebrities on an adventure of a lifetime.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzJiNTZhNzItMDdiYy00M2NkLTk5NTgtZWIwNzliYTIxZDcxXkEyXkFqcGdeQXVyOTExOTQ5MzM@._V1_SX300.jpg",
+    "released": "30 Sep 2023",
+    "totalSeasons": "2",
+    "writers": [
+      "Elise Doganieri",
+      "Bertram van Munster"
+    ],
+    "year": "2023–"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Amazing Race Suomi",
   "overview": "The legendary entertainment show finally comes to Finland. Amazing Race Suomi takes 12 teams of two well-known and unlikely Finnish celebrities on an adventure of a lifetime.",
-  "popularity": 1.4204,
+  "popularity": 2.3942,
   "posterPath": "/u17FjBbauOJailVQC1siM9yGfDw.jpg",
+  "primaryTrailer": null,
   "rating": 10,
   "regionGaps": {
     "AE": {
@@ -300,7 +329,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2023-09-30",
@@ -330,7 +359,7 @@
       "airDate": "2026-11-14",
       "episodeCount": 12,
       "name": "Season 4",
-      "overview": "",
+      "overview": "Season 4",
       "posterPath": null,
       "seasonNumber": 4
     }

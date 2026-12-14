@@ -5,7 +5,7 @@
       "character": "Self - Host",
       "id": 15565,
       "name": "Jennifer Hudson",
-      "profilePath": "/4wpTUqEjHYjDMj0Fv6BvfjeIS1H.jpg"
+      "profilePath": "/kxVtkVJP3zHidnIzkf1jUV1yJxo.jpg"
     }
   ],
   "companies": [
@@ -18,7 +18,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2022-09-12",
@@ -311,7 +311,69 @@
     "twitterId": "JHudShow",
     "wikidataId": "Q112838685"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/oLA6LxLKexh3zBdci3SVntsa8Dk.jpg",
+      "/xpv70S3BIrW0FHEpoWET4T6JxNJ.jpg",
+      "/gS2fFsUiTWjOSy2mi6V2qEFXRV4.jpg",
+      "/mpcrV6RKlXxTsOCt7K70pJzNzNI.jpg",
+      "/ztCSlFl6fTzZX7226iM1uC30854.jpg",
+      "/wjAgAkcojc7uaQ1gdQTgATDr4cv.jpg",
+      "/xktWzdfJaSuNJWOPKNSMof0KlEg.jpg",
+      "/dp1M8TPrlA6H6KWW6rhVapjOHvd.jpg"
+    ],
+    "certification": "TV-PG",
+    "creators": [
+      "Jennifer Hudson"
+    ],
+    "directors": [],
+    "episodesCount": 682,
+    "homepage": "https://jenniferhudsonshow.com/",
+    "lastAirDate": "2026-10-30",
+    "networks": [
+      "Syndication"
+    ],
+    "posters": [
+      "/jrltEzZjCDUZThdr6F872OAZSYJ.jpg",
+      "/teDTavUpqEm2SCyBDvPbLqlW2wB.jpg",
+      "/6VBNeo8XG90sNKWYQ0yTEmVBXHJ.jpg",
+      "/jduTnm0etdka9tjFobaV2mepBzg.jpg",
+      "/itMjVGw4abhhCDZFppmb7yGLrRa.jpg",
+      "/xxTGQXhU7G6b2TKH0klLtPD8UkO.jpg",
+      "/2w5fbAZ8bllSYNjxW2ronOwJiyJ.jpg",
+      "/ejKdfcbJdg6hemLuvIwFMw1nU1I.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 2261,
+        "posterPath": "/uSvET5YUvHNDIeoCpErrbSmasFb.jpg",
+        "title": "The Tonight Show Starring Johnny Carson",
+        "type": "tv"
+      },
+      {
+        "id": 9890,
+        "posterPath": "/uDkndfnwbEGeSY4YmZbTRg4U5RQ.jpg",
+        "title": "The Dick Cavett Show",
+        "type": "tv"
+      },
+      {
+        "id": 4020,
+        "posterPath": "/1v9PXvumKXZT9AKzNjqdAADNPKS.jpg",
+        "title": "8 Out of 10 Cats",
+        "type": "tv"
+      },
+      {
+        "id": 98069,
+        "posterPath": "/kaCjmS5tyAcfCrcdKuqxQ1CwvZ9.jpg",
+        "title": "Crisis Aftermath",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 5,
+    "writers": []
+  },
+  "fetchedAt": 1797885701552,
   "gapDays": null,
   "genres": [
     {
@@ -320,7 +382,9 @@
     }
   ],
   "id": 204746,
-  "keywords": [],
+  "keywords": [
+    "talk show"
+  ],
   "languages": [
     {
       "code": "en",
@@ -359,8 +423,17 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "The Jennifer Hudson Show",
   "overview": "جنیفر هادسون هنرپیشه بااستعداد و چهره جدید جایزه اگوت (گرمی، امی، اسکار و تونی) قصد دارد به عرصه برنامه‌های گفتگوی روزانه تلویزیونی نیز ورود کند.",
-  "popularity": 156.9032,
+  "popularity": 76.2939,
   "posterPath": "/teDTavUpqEm2SCyBDvPbLqlW2wB.jpg",
+  "primaryTrailer": {
+    "key": "ZMPpLofgSTM",
+    "language": "en",
+    "name": "First Promo",
+    "official": true,
+    "publishedAt": "2022-06-23T16:49:15.000Z",
+    "size": 1080,
+    "type": "Teaser"
+  },
   "rating": 5.6,
   "regionGaps": {
     "AE": {
@@ -399,7 +472,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2022-09-12",
@@ -454,12 +527,15 @@
   "videos": [
     {
       "key": "ZMPpLofgSTM",
+      "language": "en",
       "name": "First Promo",
       "official": true,
+      "publishedAt": "2022-06-23T16:49:15.000Z",
+      "size": 1080,
       "type": "Teaser"
     }
   ],
-  "voteCount": 32,
+  "voteCount": 34,
   "watchProviders": {
     "US": {
       "ads": [
@@ -475,13 +551,7 @@
         }
       ],
       "buy": [],
-      "flatrate": [
-        {
-          "id": 257,
-          "logoPath": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
-          "name": "fuboTV"
-        }
-      ],
+      "flatrate": [],
       "free": [],
       "link": "https://www.themoviedb.org/tv/204746-the-jennifer-hudson-show/watch?locale=US",
       "rent": []

@@ -60,6 +60,36 @@
       "id": 1257025,
       "name": "Aslan Bizhoyev",
       "profilePath": "/r3VdYAKhuuZnoWPtANzpMrhR9v7.jpg"
+    },
+    {
+      "character": "",
+      "id": 236750,
+      "name": "Pyotr Logachyov",
+      "profilePath": "/dznNgaKCwgxv2DCXshSG4VYtF57.jpg"
+    },
+    {
+      "character": "",
+      "id": 6398820,
+      "name": "Erdem Shagdurov",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 5348106,
+      "name": "Dmitry Berger",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 4055339,
+      "name": "Rustam Shakov",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 3782908,
+      "name": "Denis Zainyllin",
+      "profilePath": "/5El82KGmC8AVCXaZES8Ndckpb07.jpg"
     }
   ],
   "companies": [
@@ -87,7 +117,97 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Leonid Plyaskin"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 61370,
+        "posterPath": "/jfhF7arZn3VAJhrbjpDLLI9MDOC.jpg",
+        "title": "Men in War",
+        "type": "movie"
+      },
+      {
+        "id": 1032742,
+        "posterPath": "/4FLiHIgkuAKHkqtNwx8UlW1fIMf.jpg",
+        "title": "The Best in Hell",
+        "type": "movie"
+      },
+      {
+        "id": 635744,
+        "posterPath": "/6LlqyjAik3Kh68QQ9AchSJEF0Z5.jpg",
+        "title": "Jarhead: Law of Return",
+        "type": "movie"
+      },
+      {
+        "id": 64745,
+        "posterPath": "/dUX5I24hILFV0jZfFIHS0Qr3UBi.jpg",
+        "title": "In August of 1944",
+        "type": "movie"
+      },
+      {
+        "id": 256476,
+        "posterPath": "/csYgiUFoZ82OO9CfeqJd8g7e56K.jpg",
+        "title": "Walking with the Enemy",
+        "type": "movie"
+      },
+      {
+        "id": 10142,
+        "posterPath": "/3SerZUDoU9TMCXMsQqiXvSWm0uL.jpg",
+        "title": "Casualties of War",
+        "type": "movie"
+      },
+      {
+        "id": 877013,
+        "posterPath": "/wltdRZfeKDux9yKThlGKwjWhUil.jpg",
+        "title": "Hell Hath No Fury",
+        "type": "movie"
+      },
+      {
+        "id": 31065,
+        "posterPath": "/a094KlACWR9GMYTdSfCt1HUQHoX.jpg",
+        "title": "Ike: Countdown to D-Day",
+        "type": "movie"
+      },
+      {
+        "id": 82737,
+        "posterPath": "/uj1vANvuVgWGUwbuNwaTP215dHm.jpg",
+        "title": "War",
+        "type": "movie"
+      },
+      {
+        "id": 30858,
+        "posterPath": "/5YopFtvwt2hJ8h3pwbl3XzXX3iE.jpg",
+        "title": "Terra Nova",
+        "type": "movie"
+      },
+      {
+        "id": 20762,
+        "posterPath": "/7vfzvhPMNauUXrVxVOPEfpOsful.jpg",
+        "title": "The Substitute",
+        "type": "movie"
+      },
+      {
+        "id": 283698,
+        "posterPath": "/pSLlzA8bJWaLjrm7F7IAhJiHNVi.jpg",
+        "title": "Hungry Hearts",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Shaban Muslimov",
+      "Andrey Galanov",
+      "Leonid Plyaskin",
+      "Ruslan Barabanov"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -109,8 +229,9 @@
   ],
   "originalTitle": "1999-й",
   "overview": "1999, Novolakskoye village. A small detachment of militia and OMON forces with their own efforts for almost a day to hold back large-scale attacks of international gangs that invaded the territory of Dagestan.",
-  "popularity": 2.084,
+  "popularity": 0.9213,
   "posterPath": null,
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -136,7 +257,7 @@
   },
   "releaseDates": {},
   "runtime": 120,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": null,

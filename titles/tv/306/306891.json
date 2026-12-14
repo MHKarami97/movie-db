@@ -60,6 +60,30 @@
       "id": 1437625,
       "name": "Marie Soleil Dion",
       "profilePath": "/iocl11qOBCZJ6kYZvmsPbIBI69o.jpg"
+    },
+    {
+      "character": "",
+      "id": 2460074,
+      "name": "Marylène Gendron",
+      "profilePath": "/cTwEgvtpuCQgeHzWiDTAcZjxD4g.jpg"
+    },
+    {
+      "character": "",
+      "id": 1671383,
+      "name": "Mehdi Bousaidan",
+      "profilePath": "/fCcWJOzg6l3MOMs3EUeL26jXdH0.jpg"
+    },
+    {
+      "character": "",
+      "id": 2183986,
+      "name": "Roxane Bruneau",
+      "profilePath": "/l5Hy1NrGROSOJOFGKbb4oCli8Zq.jpg"
+    },
+    {
+      "character": "",
+      "id": 2228567,
+      "name": "William Cloutier",
+      "profilePath": "/lsnIn9apXuNPj3m23NIZw9brbqi.jpg"
     }
   ],
   "companies": [
@@ -245,7 +269,105 @@
   "externalIds": {
     "imdbId": "tt39367499"
   },
-  "fetchedAt": 1796387313629,
+  "extra": {
+    "backdrops": [
+      "/tDSdoWzhNaFtaLOUsIqWO9wiwBp.jpg",
+      "/piEPnJ4oVKgK5zKZri6Ql9XDWn4.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Jean-François Fontaine"
+    ],
+    "episodesCount": 20,
+    "homepage": "https://www.noovo.ca/emissions/nuls-en-chef",
+    "lastAirDate": "2026-03-11",
+    "networks": [
+      "Crave",
+      "Noovo"
+    ],
+    "posters": [
+      "/3LyC1OT0BdVjgAER9c1o9IX0zsv.jpg",
+      "/uVTQByCirV3k5QlWKs9mYhQzBns.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 2584,
+        "posterPath": "/mVWrO9JANfiemg6u7tQmob55tsM.jpg",
+        "title": "Dirty Jobs",
+        "type": "tv"
+      },
+      {
+        "id": 62481,
+        "posterPath": "/vY8Bep9K9oFSz0C9gnTVipfBciU.jpg",
+        "title": "Beat Bobby Flay",
+        "type": "tv"
+      },
+      {
+        "id": 2299,
+        "posterPath": "/9I00u4M54u5tulUQT6qVFOZKMvt.jpg",
+        "title": "Nick Cannon Presents: Wild 'N Out",
+        "type": "tv"
+      },
+      {
+        "id": 41822,
+        "posterPath": "/z61ri5TRlMCdFLlcdOnyQt4OzAd.jpg",
+        "title": "Top Chef",
+        "type": "tv"
+      },
+      {
+        "id": 31783,
+        "posterPath": "/vE3uKy2AGHQAyDLJ3nR08zpkRJ0.jpg",
+        "title": "Worst Cooks in America",
+        "type": "tv"
+      },
+      {
+        "id": 1006,
+        "posterPath": "/t8xmkAPqC1KbGTXT219dKpsGMRP.jpg",
+        "title": "Man About the House",
+        "type": "tv"
+      },
+      {
+        "id": 17404,
+        "posterPath": "/x7g390tj73dtlGX3ajZrlQRcRpO.jpg",
+        "title": "Chopped",
+        "type": "tv"
+      },
+      {
+        "id": 61018,
+        "posterPath": "/iAIiJFlGCnmNO1fLtXxsM0IKo8H.jpg",
+        "title": "Whose Line Is It Anyway?",
+        "type": "tv"
+      },
+      {
+        "id": 40290,
+        "posterPath": "/42gO1qCC6GPtHKNXvOdhunhzyS3.jpg",
+        "title": "MasterChef",
+        "type": "tv"
+      },
+      {
+        "id": 53007,
+        "posterPath": "/oiT0r9RW98aDvELLkpG2QG0uU4e.jpg",
+        "title": "Burger Quiz",
+        "type": "tv"
+      },
+      {
+        "id": 64978,
+        "posterPath": "/4ZHAjDQQu3tly31K2sdAXKHqf7C.jpg",
+        "title": "Whose Line Is It Anyway?",
+        "type": "tv"
+      },
+      {
+        "id": 3346,
+        "posterPath": "/lLsan6D6IluDpbaTqZmVPnR5v7g.jpg",
+        "title": "Petticoat Junction",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 2,
+    "writers": []
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [
     {
@@ -258,7 +380,9 @@
     }
   ],
   "id": 306891,
-  "keywords": [],
+  "keywords": [
+    "cooking show"
+  ],
   "languages": [
     {
       "code": "fr",
@@ -281,10 +405,28 @@
     "overview": "",
     "seasonNumber": 2
   },
+  "omdb": {
+    "actors": [
+      "Arnaud Soly",
+      "Mathieu Dufour"
+    ],
+    "country": "Canada",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Reality-TV"
+    ],
+    "imdbId": "tt39367499",
+    "language": "French",
+    "released": "07 Jan 2026",
+    "writers": [],
+    "year": "2026–"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Nuls en chef",
   "overview": "12 celebrities with no cooking skills tackle recipes they’re trying for the first time under Arnaud Soly’s watch. Guided by chef John Mike, they learn kitchen basics and have their dishes evaluated to help them improve.",
-  "popularity": 1.7261,
+  "popularity": 2.3982,
   "posterPath": "/3LyC1OT0BdVjgAER9c1o9IX0zsv.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -323,7 +465,7 @@
     }
   },
   "runtime": 45,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2026-01-07",

@@ -1,5 +1,5 @@
 {
-  "backdropPath": null,
+  "backdropPath": "/xpSdaDkDojN1SnFqJACTo0Q0cA4.jpg",
   "cast": [
     {
       "character": "Alice Montgomery",
@@ -68,14 +68,112 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-12-03",
   "externalIds": {
     "imdbId": "tt44127243"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/xpSdaDkDojN1SnFqJACTo0Q0cA4.jpg",
+      "/vphUNUxXiBzx2aO9PNvR4ZwGYxD.jpg",
+      "/yn1K4021I95W58ryBhVsVetlt10.jpg",
+      "/jQuNNA2K55Zm2FnctyiRFhAYRLz.jpg"
+    ],
+    "certification": "G",
+    "creators": [],
+    "directors": [
+      "Mars Horodyski"
+    ],
+    "networks": [],
+    "posters": [
+      "/n47ZghMcV2ZbKFt7LRNEMJuyJ5I.jpg",
+      "/7wy6MxMYgNGxjN49HspB2tVjG3S.jpg",
+      "/rV4hse5k4if7QmRYitQWHZKsq33.jpg",
+      "/ruin1rKV3QWzXpmB9a29DeCfC80.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 881853,
+        "posterPath": "/rKaJoJlrrxn1lTVoukWtysjyIjn.jpg",
+        "title": "The Enchanted Christmas Cake",
+        "type": "movie"
+      },
+      {
+        "id": 971503,
+        "posterPath": "/d6ncfmoJksPy7ApH587XOmHcN5x.jpg",
+        "title": "A Merry Christmas Wish",
+        "type": "movie"
+      },
+      {
+        "id": 961769,
+        "posterPath": "/mmVZsiEYIN4AtRUCSJSIAZ8idjM.jpg",
+        "title": "Catering Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 795980,
+        "posterPath": "/50dVUPdEI1qWhiTnIWN3NIZqftn.jpg",
+        "title": "As Luck Would Have It",
+        "type": "movie"
+      },
+      {
+        "id": 1026941,
+        "posterPath": "/oxA95knlryWfwtR52kb7sKGNSsy.jpg",
+        "title": "Christmas at the Drive-In",
+        "type": "movie"
+      },
+      {
+        "id": 1142767,
+        "posterPath": "/uXjZ75x4hoR3FaSnGfot1PKQasV.jpg",
+        "title": "Bringing Christmas Home",
+        "type": "movie"
+      },
+      {
+        "id": 878424,
+        "posterPath": "/rNvfIcaYjQjczvW6o3qdB7W4vz.jpg",
+        "title": "A Kindhearted Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 525452,
+        "posterPath": "/wQvrNB7XnC8rHP8tbHyiPCjEYqK.jpg",
+        "title": "Marrying Mr. Darcy",
+        "type": "movie"
+      },
+      {
+        "id": 149032,
+        "posterPath": "/hBrnbTriZlPpWdWCC3rjlBUbVG7.jpg",
+        "title": "The Mistle-Tones",
+        "type": "movie"
+      },
+      {
+        "id": 1175674,
+        "posterPath": "/p3uZr6keOKa3P5iRdIHeozactwi.jpg",
+        "title": "Coupled Up for Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 1154268,
+        "posterPath": "/wDkGpq2lSd988vOdbcnfQU74lZS.jpg",
+        "title": "Haul Out the Holly: Lit Up",
+        "type": "movie"
+      },
+      {
+        "id": 1145635,
+        "posterPath": "/joJJfcxIO106BS4iy1kAdbgJxeQ.jpg",
+        "title": "A Merry Scottish Christmas",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Ansley Gordon"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -93,7 +191,12 @@
   ],
   "id": 1768108,
   "keywords": [],
-  "languages": [],
+  "languages": [
+    {
+      "code": "en",
+      "name": "English"
+    }
+  ],
   "omdb": {
     "actors": [
       "Lexie Cypurda",
@@ -113,10 +216,19 @@
   },
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "The Christmas Ornament Library",
-  "overview": "The meticulous librarian Alice Montgomery and newspaper reporter Noah Conrad discover a forgotten room hidden beneath their town's historic library, filled with hundreds of Christmas ornaments containing handwritten memories from generations past. As they set out to reunite each treasured keepsake with its rightful family, the pair rekindles a cherished Christmas tradition, strengthen an entire community, and discover that the greatest gifts of the season are the stories – and people – we carry in our hearts.",
-  "popularity": 2.6565,
-  "posterPath": null,
-  "rating": 0,
+  "overview": "A librarian and a reporter discover forgotten Christmas ornaments beneath a historic library and set out to reunite them with their original families.",
+  "popularity": 1.7971,
+  "posterPath": "/n47ZghMcV2ZbKFt7LRNEMJuyJ5I.jpg",
+  "primaryTrailer": {
+    "key": "gdyNQbzzFnk",
+    "language": "en",
+    "name": "The Christmas Ornament Library | Trailer | Premieres Sat. December 5 on Great American Family",
+    "official": true,
+    "publishedAt": "2026-11-28",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 7,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -146,14 +258,49 @@
     }
   },
   "runtime": 84,
-  "schemaVersion": 2,
-  "status": "In Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "The Christmas Ornament Library",
   "translations": {},
   "type": "movie",
-  "videos": [],
-  "voteCount": 0,
-  "watchProviders": {}
+  "videos": [
+    {
+      "key": "gdyNQbzzFnk",
+      "language": "en",
+      "name": "The Christmas Ornament Library | Trailer | Premieres Sat. December 5 on Great American Family",
+      "official": true,
+      "publishedAt": "2026-11-28",
+      "size": 1080,
+      "type": "Trailer"
+    }
+  ],
+  "voteCount": 1,
+  "watchProviders": {
+    "US": {
+      "ads": [],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 257,
+          "logoPath": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name": "fuboTV"
+        },
+        {
+          "id": 278,
+          "logoPath": "/qAccuffS0YOegynkbRchQeBrw7W.png",
+          "name": "Pure Flix"
+        },
+        {
+          "id": 2433,
+          "logoPath": "/jQJseCPOtpMj1f5WWhXSSMOEdwG.png",
+          "name": "Great American Pure Flix Amazon Channel"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1768108-the-christmas-ornament-library/watch?locale=US",
+      "rent": []
+    }
+  }
 }

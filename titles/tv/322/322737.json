@@ -102,7 +102,98 @@
   "externalIds": {
     "imdbId": "tt41574992"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/vK2x73GsJFsNGgGeZODyO6EEnRf.jpg",
+      "/kWkKX8JuGLgacZpfd6t5r41WKgM.jpg"
+    ],
+    "creators": [
+      "Marcos Iván Vilchez Ruiz"
+    ],
+    "directors": [],
+    "episodesCount": 10,
+    "homepage": "https://nicanima.code.blog/",
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 15804,
+        "posterPath": "/tv2mOIRcPP4H0DhOH84xPgqui7d.jpg",
+        "title": "Batman: The Brave and the Bold",
+        "type": "tv"
+      },
+      {
+        "id": 219543,
+        "posterPath": "/bB3G6Ug1jfsOUptb0RJsqrgMVta.jpg",
+        "title": "Creature Commandos",
+        "type": "tv"
+      },
+      {
+        "id": 888,
+        "posterPath": "/1BX1HZZqDoLDx9Ry4oET6dA9293.jpg",
+        "title": "Spider-Man",
+        "type": "tv"
+      },
+      {
+        "id": 1719,
+        "posterPath": "/yDTZYbiRUapeWRJL6EU3ZtLUAYA.jpg",
+        "title": "Gargoyles",
+        "type": "tv"
+      },
+      {
+        "id": 32351,
+        "posterPath": "/lGwH9KWYhU16ZYyNX7mz30M0J1U.jpg",
+        "title": "Ugly Americans",
+        "type": "tv"
+      },
+      {
+        "id": 1839,
+        "posterPath": "/pVP8YDNWEV3JUVGJRySbgVJLVZU.jpg",
+        "title": "The Critic",
+        "type": "tv"
+      },
+      {
+        "id": 9834,
+        "posterPath": "/bLm7pkUAoi2AGsnPXrPnZ3ErlKs.jpg",
+        "title": "Little Bear",
+        "type": "tv"
+      },
+      {
+        "id": 936,
+        "posterPath": "/3AvUm2Lf7YnEb7yHIJmC87mh0kK.jpg",
+        "title": "Super Friends",
+        "type": "tv"
+      },
+      {
+        "id": 63181,
+        "posterPath": "/oXwe3wVhdvvxiixL9UJf6PgBybZ.jpg",
+        "title": "Marvel's Guardians of the Galaxy",
+        "type": "tv"
+      },
+      {
+        "id": 44593,
+        "posterPath": "/uMkNSbwPfit7QUOddLuQ5bBYfEv.jpg",
+        "title": "Pac-Man and the Ghostly Adventures",
+        "type": "tv"
+      },
+      {
+        "id": 41676,
+        "posterPath": "/4BoJaShIuo6Mwpz6yrwc0ffBdwz.jpg",
+        "title": "Beware the Batman",
+        "type": "tv"
+      },
+      {
+        "id": 50137,
+        "posterPath": "/pTLBkalS00rc9FSxgdt4bcwWdvH.jpg",
+        "title": "RWBY",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [
     {
@@ -111,7 +202,14 @@
     }
   ],
   "id": 322737,
-  "keywords": [],
+  "keywords": [
+    "nicaragua",
+    "agüizotes",
+    "nicánima estudios",
+    "daz zuvr",
+    "theveilers",
+    "marcos iván vilchez ruiz"
+  ],
   "languages": [],
   "lastEpisodeToAir": null,
   "nextEpisodeToAir": {
@@ -122,10 +220,26 @@
     "overview": "",
     "seasonNumber": 1
   },
+  "omdb": {
+    "actors": [],
+    "country": "Nicaragua",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Animation"
+    ],
+    "imdbId": "tt41574992",
+    "language": "Spanish",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYTBmZDQxMjEtNjRmYi00NDUwLTk1OTAtMGVmYWNmYzhmOTcwXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "released": "01 Jan 2027",
+    "writers": [],
+    "year": "2027"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Agüizotes",
   "overview": "Here by the water, a region of the New World is being affected by a wave of supernatural attacks. Faced with the silence of the gods, a shaman awakens the Agüizotes, binding together the destinies of Nacü, Catalina, Yahuar and Güegüe. Together, they form a resistance that knows and confronts diverse entities of the region, such as the Clanics, the Ancestrals, pagan gods, the Celestials, and other Agüizotes, while also dealing with oppressive tyrants, guardian witches, hordes of goblins, spectral guides, and territorial guardians. In this fight for survival, the four protagonists experience betrayals, turbulent journeys through portals, devastating losses that confront them with their own guilt, and epic battles in an unstable environment marked by the most destructive states of water.",
-  "popularity": 1.3227,
+  "popularity": 1.8317,
   "posterPath": "/xTZJEUTyf2yygjMLQ7uOVhqMhDQ.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -164,7 +278,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2027-01-01",

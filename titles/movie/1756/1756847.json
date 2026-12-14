@@ -44,7 +44,50 @@
   "externalIds": {
     "imdbId": "tt37751287"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/c3b2hURf6bPX25kUwEpzguVgPed.jpg",
+      "/acBN0pZF4P0EchLl4JqFRtdXtyl.jpg",
+      "/5BeQRBM221ZFnPLQ1fjOjrs3TmA.jpg",
+      "/sfqWRrZopMDJpAOtTrddnPvbOPU.jpg",
+      "/a0lLZUdv0VeY3hPZ3Fs1jceDHW9.jpg"
+    ],
+    "budget": 750000,
+    "certification": "PG-13",
+    "creators": [],
+    "directors": [
+      "Jamal Ademola"
+    ],
+    "networks": [],
+    "posters": [
+      "/e2zyaAtVDBZY9oGiXzItFQbmV1N.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 378107,
+        "posterPath": "/eK2VU8VJokGOv1K698eDKRHuzgw.jpg",
+        "title": "Another Day of Life",
+        "type": "movie"
+      },
+      {
+        "id": 1234397,
+        "posterPath": "/61pws82KZEssg883HG3kwN16cRw.jpg",
+        "title": "Grand Theft Hamlet",
+        "type": "movie"
+      },
+      {
+        "id": 450594,
+        "posterPath": "/nITSflhrQB5YCqIi1Lc4D0uJdx.jpg",
+        "title": "Unacknowledged",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jamal Ademola"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -70,8 +113,9 @@
   ],
   "originalTitle": "Ellas Vinieron de Las Nubes",
   "overview": "In the mythical landscapes of Oaxaca, three young Afro-Mexicans, José David, Fanni, and Marlen, search for meaning in a place that has made Blackness invisible. José David lives with the mystery of a brother who vanished into the Pacific. Fanni yearns for the mother who crossed the border when she was a child. Marlen puts together the pieces of her family's past. As they come of age, the familial ghosts of migration converge with ancestral visions, magic, and ritual, blurring the boundaries between what was lost, what remains, and where they belong.",
-  "popularity": 0.3454,
+  "popularity": 0.3713,
   "posterPath": "/e2zyaAtVDBZY9oGiXzItFQbmV1N.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -101,7 +145,7 @@
     }
   },
   "runtime": 72,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "What was forgotten still remembers you.",
   "theatricalDate": null,

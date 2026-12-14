@@ -60,6 +60,18 @@
       "id": 3698429,
       "name": "Guillaume Gaudfrin",
       "profilePath": null
+    },
+    {
+      "character": "Le maire Guérin",
+      "id": 5388047,
+      "name": "Andrian Maker",
+      "profilePath": null
+    },
+    {
+      "character": "Éric",
+      "id": 1877000,
+      "name": "Hervé Babadi",
+      "profilePath": "/5O9YiVnq3tQTv5wbDP9a2z1dmZ6.jpg"
     }
   ],
   "companies": [
@@ -80,7 +92,98 @@
     "imdbId": "tt42898884",
     "wikidataId": "Q140169908"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/85sDwuKIqyRGQeG6E4OK0WKzMse.jpg",
+      "/wSQ44qfadhRd5f4J4MYau37EyIe.jpg",
+      "/mLHrU38D8ChjPqtSsdqWhNusJwe.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Wil Aime"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 846956,
+        "posterPath": "/gMtIlf5hq9RwiUtq8dFdrX8aRGK.jpg",
+        "title": "Rogue Agent",
+        "type": "movie"
+      },
+      {
+        "id": 1409853,
+        "posterPath": "/A0gqKFmJ7OArcFob49PErNvzN66.jpg",
+        "title": "Neglected",
+        "type": "movie"
+      },
+      {
+        "id": 19345,
+        "posterPath": "/iAlUN6XFuvSz1it58aH2cuEITrt.jpg",
+        "title": "Black Widow",
+        "type": "movie"
+      },
+      {
+        "id": 1371151,
+        "posterPath": "/mMUVnkcx2VawTBJYnnnRN8fxJpb.jpg",
+        "title": "Off the Grid",
+        "type": "movie"
+      },
+      {
+        "id": 1093995,
+        "posterPath": "/gKNxccXBO8lAyLIxE9R6kmVI3C2.jpg",
+        "title": "Chief of Station",
+        "type": "movie"
+      },
+      {
+        "id": 1027385,
+        "posterPath": "/xkRhMw0tBpDtg28bytxN2hrhyri.jpg",
+        "title": "Dangerous Game: The Legacy Murders",
+        "type": "movie"
+      },
+      {
+        "id": 1469354,
+        "posterPath": "/6TNFZnJ5CU0uFQxGaO9dbqriiI7.jpg",
+        "title": "Border Hunters",
+        "type": "movie"
+      },
+      {
+        "id": 1659087,
+        "posterPath": "/9ISjrhA38HpSSGtfiCk8lpziC3K.jpg",
+        "title": "180",
+        "type": "movie"
+      },
+      {
+        "id": 1251717,
+        "posterPath": "/shKGDGrwqmc9x2aTJcQszoXinq0.jpg",
+        "title": "Vicious",
+        "type": "movie"
+      },
+      {
+        "id": 1616419,
+        "posterPath": "/rVkMvD7CpBueGmNIz2uVgluhTjS.jpg",
+        "title": "The Good Lawyer",
+        "type": "movie"
+      },
+      {
+        "id": 1024127,
+        "posterPath": "/x5AreOAgkTBzUSL58o4jsYortw2.jpg",
+        "title": "King of Killers",
+        "type": "movie"
+      },
+      {
+        "id": 514847,
+        "posterPath": "/wxPhn4ef1EAo5njxwBkAEVrlJJG.jpg",
+        "title": "The Hunt",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Wil Aime"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -89,7 +192,9 @@
     }
   ],
   "id": 1680516,
-  "keywords": [],
+  "keywords": [
+    "awestruck"
+  ],
   "languages": [
     {
       "code": "fr",
@@ -98,8 +203,17 @@
   ],
   "originalTitle": "WHO",
   "overview": "In a high-stakes world where time is scarce and every choice matters, diverse characters face a merciless system where one wrong move means death. Amid intense pressure, they confront moral quandaries and seek truth while testing limits.",
-  "popularity": 0.8663,
+  "popularity": 1.5878,
   "posterPath": "/rO9L4pXE0ykAKGHOTPNGXcvh450.jpg",
+  "primaryTrailer": {
+    "key": "QvlEiwa4Z60",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": false,
+    "publishedAt": "2026-05-01",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 4.8,
   "regionGaps": {
     "AE": {
@@ -125,15 +239,25 @@
   },
   "releaseDates": {},
   "runtime": 130,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "WHO",
   "translations": {},
   "type": "movie",
-  "videos": [],
-  "voteCount": 23,
+  "videos": [
+    {
+      "key": "QvlEiwa4Z60",
+      "language": "en",
+      "name": "Official Trailer",
+      "official": false,
+      "publishedAt": "2026-05-01",
+      "size": 1080,
+      "type": "Trailer"
+    }
+  ],
+  "voteCount": 24,
   "watchProviders": {
     "GB": {
       "ads": [],

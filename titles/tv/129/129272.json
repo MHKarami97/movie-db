@@ -35,7 +35,101 @@
   "externalIds": {
     "imdbId": "tt15816496"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/iXIqmNNCk1QheQQBiWJULYq0y5L.jpg",
+      "/lGydIO92PCMP9Q9pNe3FWhfMWP5.jpg"
+    ],
+    "creators": [
+      "Ku Ya Yu Mu"
+    ],
+    "directors": [],
+    "episodesCount": 580,
+    "homepage": "https://v.qq.com/detail/t/mzc00200azkttu2.html",
+    "lastAirDate": "2026-10-23",
+    "networks": [
+      "Tencent Video"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 259537,
+        "posterPath": "/2pT4uBFKymVPLktor6dbeOZzDcJ.jpg",
+        "title": "Sword of Coming",
+        "type": "tv"
+      },
+      {
+        "id": 101172,
+        "posterPath": "/dShQsQFLSivwCIRjC7crsnznPXY.jpg",
+        "title": "Swallowed Star",
+        "type": "tv"
+      },
+      {
+        "id": 236534,
+        "posterPath": "/dVLIVEyXxDwPG8geMMdySWBx31q.jpg",
+        "title": "Tales of Herding Gods",
+        "type": "tv"
+      },
+      {
+        "id": 223911,
+        "posterPath": "/wbZVuX5wbliibnuzphp2EsEhqF5.jpg",
+        "title": "Renegade Immortal",
+        "type": "tv"
+      },
+      {
+        "id": 259231,
+        "posterPath": "/n4lEQkgCDuOP3TNvIjkzn5QjRp.jpg",
+        "title": "Slay the Gods",
+        "type": "tv"
+      },
+      {
+        "id": 106449,
+        "posterPath": "/rXX12X3Lx7jmlvfUc3glIwJVLCH.jpg",
+        "title": "A Record of a Mortal's Journey to Immortality",
+        "type": "tv"
+      },
+      {
+        "id": 229192,
+        "posterPath": "/vbbWp3NKWQ02djYWLE0KBmbNUch.jpg",
+        "title": "The Demon Hunter",
+        "type": "tv"
+      },
+      {
+        "id": 107371,
+        "posterPath": "/1ZUiYywoHiNTgzIN8vBOxxcxzj0.jpg",
+        "title": "A Will Eternal",
+        "type": "tv"
+      },
+      {
+        "id": 100363,
+        "posterPath": "/wZUio8U3OwiNOAE33naAFmeHRUQ.jpg",
+        "title": "The Three-Body Problem in Minecraft",
+        "type": "tv"
+      },
+      {
+        "id": 124003,
+        "posterPath": "/qy60bm9admmgpkmcPeW4BvRjjVm.jpg",
+        "title": "Perfect World",
+        "type": "tv"
+      },
+      {
+        "id": 198182,
+        "posterPath": "/ehRRWs1EfeYiX4ysLLapWeKG4Pq.jpg",
+        "title": "Throne of Seal",
+        "type": "tv"
+      },
+      {
+        "id": 50137,
+        "posterPath": "/pTLBkalS00rc9FSxgdt4bcwWdvH.jpg",
+        "title": "RWBY",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -52,26 +146,30 @@
     }
   ],
   "id": 129272,
-  "keywords": [],
+  "keywords": [
+    "based on novel or book",
+    "3d animation",
+    "donghua"
+  ],
   "languages": [
     {
       "code": "zh",
-      "name": "Mandarin"
+      "name": "Chinese"
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-30",
-    "episodeNumber": 562,
-    "id": 7367241,
-    "name": "Episode 562",
+    "airDate": "2026-12-18",
+    "episodeNumber": 576,
+    "id": 7367255,
+    "name": "Episode 576",
     "overview": "",
     "seasonNumber": 1
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-02",
-    "episodeNumber": 563,
-    "id": 7367242,
-    "name": "Episode 563",
+    "airDate": "2026-12-21",
+    "episodeNumber": 577,
+    "id": 7367256,
+    "name": "Episode 577",
     "overview": "",
     "seasonNumber": 1
   },
@@ -93,8 +191,9 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "逆天至尊",
   "overview": "The entire universe is divided into the inner universe and the outer universe. The two universes are enemies of each other. The outer universe is ruled by demons, and the inner universe is divided into The Realm of gods, the Eternal Realm, and the Mortal Realm. In the universe, there are countless mortal worlds like the Tianfa Continent, and they are collectively referred to as the Jiutian Xin Region. In the field of Jiutian Xin, nine immortal emperors commanded all star fields in nine layers. Above the nine heavens is the realm of purification of immortal gods.",
-  "popularity": 18.3613,
+  "popularity": 18.0317,
   "posterPath": "/6QnS1gfGaaLGkamcmngBc3sIIkH.jpg",
+  "primaryTrailer": null,
   "rating": 8.8,
   "regionGaps": {
     "AE": {
@@ -133,7 +232,7 @@
     }
   },
   "runtime": 10,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2021-07-16",
@@ -159,12 +258,12 @@
       "flatrate": [
         {
           "id": 623,
-          "logoPath": "/wonfCSSdI55EfVFlWJyyQZIlYx7.png",
-          "name": "WeTV"
+          "logoPath": "/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png",
+          "name": "Tencent Video"
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/129272/watch?locale=AE",
+      "link": "https://www.themoviedb.org/tv/129272-ni-tian-zhi-zun/watch?locale=AE",
       "rent": []
     },
     "US": {
@@ -173,12 +272,12 @@
       "flatrate": [
         {
           "id": 623,
-          "logoPath": "/wonfCSSdI55EfVFlWJyyQZIlYx7.png",
-          "name": "WeTV"
+          "logoPath": "/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png",
+          "name": "Tencent Video"
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/129272/watch?locale=US",
+      "link": "https://www.themoviedb.org/tv/129272-ni-tian-zhi-zun/watch?locale=US",
       "rent": []
     }
   }

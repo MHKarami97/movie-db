@@ -90,14 +90,112 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt39101156"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/k3TMJGWn4nNkTbp4VEx6IEjvFPe.jpg",
+      "/g9Oz7S8EolNoVhnbM8i7JUWoM0L.jpg",
+      "/7GxInFSsxaO1sUm716h2VB4qJzF.jpg",
+      "/h3vWaLmKCiEnL5VEPqHRvZHmgIb.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Colin Theys"
+    ],
+    "homepage": "https://www.hallmarkchannel.com/love-on-the-amazon",
+    "networks": [],
+    "posters": [
+      "/htrU3ly6waXgL74qbP2890BT8YL.jpg",
+      "/xzXGCHBepfJD9CJPl1dURY3j7RT.jpg",
+      "/cYOz3pv9gLolAEkfetv6VF68DTK.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 594696,
+        "posterPath": "/3yhWjjtpmGOLwjn3XTiFDM8Kxq0.jpg",
+        "title": "Sailing Into Love",
+        "type": "movie"
+      },
+      {
+        "id": 497411,
+        "posterPath": "/aYo2NBTFKySIRjT96fmIGSVmeWU.jpg",
+        "title": "Secret Millionaire",
+        "type": "movie"
+      },
+      {
+        "id": 775209,
+        "posterPath": "/wperP8EmDlClErBF8zEdmMGNqKm.jpg",
+        "title": "Taking a Shot at Love",
+        "type": "movie"
+      },
+      {
+        "id": 661332,
+        "posterPath": "/zvQGosiD0rF7bWaI5W39O8s3n5U.jpg",
+        "title": "Matching Hearts",
+        "type": "movie"
+      },
+      {
+        "id": 594694,
+        "posterPath": "/8Zeeuo6MANQanNiiKEk91OQpuzn.jpg",
+        "title": "Paris, Wine & Romance",
+        "type": "movie"
+      },
+      {
+        "id": 612313,
+        "posterPath": "/vKNq4Q9o6TeQ2gpsDBMQ0pZLDV7.jpg",
+        "title": "Love and Sunshine",
+        "type": "movie"
+      },
+      {
+        "id": 153133,
+        "posterPath": "/wGtJYQZiXI9gP06BeeapvOsK4y4.jpg",
+        "title": "Undercover Bridesmaid",
+        "type": "movie"
+      },
+      {
+        "id": 630924,
+        "posterPath": "/o8XDtQQbplfbVLEa0RlQlbuXVBI.jpg",
+        "title": "Holiday Date",
+        "type": "movie"
+      },
+      {
+        "id": 610909,
+        "posterPath": "/21YDfI1S5GPMRTJa70aHJt9Tzdc.jpg",
+        "title": "Eat, Drink and Be Married",
+        "type": "movie"
+      },
+      {
+        "id": 129120,
+        "posterPath": "/rgh93XxCdrX0dduLkJtf1FoV8Nn.jpg",
+        "title": "Smooch",
+        "type": "movie"
+      },
+      {
+        "id": 652776,
+        "posterPath": "/b52etPu2QqvuG042paidvYdJjpG.jpg",
+        "title": "A Christmas Princess",
+        "type": "movie"
+      },
+      {
+        "id": 737779,
+        "posterPath": "/6ZgaL0HewMSMlvV6FHXG7VwtTMe.jpg",
+        "title": "Chateau Christmas",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Juliana Wimbles",
+      "Sam Lee"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -117,10 +215,49 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Jaicy Elliot",
+      "Rafael de la Fuente",
+      "Raissa Xavier"
+    ],
+    "country": "Canada",
+    "director": "Colin Theys",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Romance"
+    ],
+    "imdbId": "tt39101156",
+    "imdbRating": 5.9,
+    "imdbVotes": 647,
+    "language": "English",
+    "plot": "Claire travels to Brazil and hires Danny, a riverboat captain, to help her deliver an important message for her sister Amelia, a marine biologist studying pink dolphins on the Amazon River.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTIxYjg4ODEtNmFkZC00OTI0LTljY2YtZmE3ODJiZjlmNDAzXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "rated": "TV-G",
+    "released": "17 Jan 2026",
+    "runtimeMinutes": 84,
+    "writers": [
+      "Sam Lee",
+      "Juliana Wimbles"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Love on the Amazon",
   "overview": "Claire travels to Brazil and hires Danny, a riverboat captain, to help her deliver an important message for her sister Amelia, a marine biologist studying pink dolphins on the Amazon River.",
-  "popularity": 2.0092,
+  "popularity": 1.4596,
   "posterPath": "/htrU3ly6waXgL74qbP2890BT8YL.jpg",
+  "primaryTrailer": {
+    "key": "zQNPIQqWfXQ",
+    "language": "en",
+    "name": "Trailer",
+    "official": true,
+    "publishedAt": "2026-01-07",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.3,
   "regionGaps": {
     "AE": {
@@ -150,7 +287,7 @@
     }
   },
   "runtime": 84,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -160,8 +297,11 @@
   "videos": [
     {
       "key": "zQNPIQqWfXQ",
+      "language": "en",
       "name": "Trailer",
       "official": true,
+      "publishedAt": "2026-01-07",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

@@ -48,6 +48,12 @@
       "id": 3183705,
       "name": "Tomo Nakai",
       "profilePath": "/eIhDystP9bgrhN5A51WaSzew9CK.jpg"
+    },
+    {
+      "character": "出版社社長",
+      "id": 6741028,
+      "name": "矢彦沢清志",
+      "profilePath": "/h772U8OVcNKDnUF9KvzgxWO8yfO.jpg"
     }
   ],
   "companies": [
@@ -67,7 +73,102 @@
   "externalIds": {
     "imdbId": "tt42634767"
   },
-  "fetchedAt": 1793554197690,
+  "extra": {
+    "backdrops": [
+      "/fAeLdAfBLN6jLwaMFlLwKelGbFb.jpg",
+      "/lpE8uaNHgEK9FxDyZfvqfMuhQhP.jpg",
+      "/AqVsv18uEgUFSAazuB8Y2NmHBOd.jpg",
+      "/pQeRA6VU8rUTwr4WecZShqhwaBz.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Kôki Yoshida"
+    ],
+    "homepage": "https://haiyoshin.com",
+    "networks": [],
+    "posters": [
+      "/cYk2m5Bmgl66O3hB88MZt6XD3PF.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 541134,
+        "posterPath": "/rSq6cq0LCcbro10jbEaPTEb3WmW.jpg",
+        "title": "The Good Nurse",
+        "type": "movie"
+      },
+      {
+        "id": 65650,
+        "posterPath": "/fJSdqHzpMeCkXMrILYt1SdGN2sL.jpg",
+        "title": "The Good Doctor",
+        "type": "movie"
+      },
+      {
+        "id": 13252,
+        "posterPath": "/8KhDbFg9STRlvrOLvaQ7PjOo7XT.jpg",
+        "title": "Cleaner",
+        "type": "movie"
+      },
+      {
+        "id": 7007,
+        "posterPath": "/eaoTusWFLCDnIJOwlUaXiWmrLyt.jpg",
+        "title": "Rising Sun",
+        "type": "movie"
+      },
+      {
+        "id": 395458,
+        "posterPath": "/yqYwf0kPK2SaCWM80msl4nYK6U7.jpg",
+        "title": "Suburbicon",
+        "type": "movie"
+      },
+      {
+        "id": 1530875,
+        "posterPath": "/4GJTUSjbCGynQo4PpTTNzzxYfBM.jpg",
+        "title": "All the Devils Are Here",
+        "type": "movie"
+      },
+      {
+        "id": 950063,
+        "posterPath": "/cd4n38adySpFP6ANJQBoNdgMJZ3.jpg",
+        "title": "The Devil You Know",
+        "type": "movie"
+      },
+      {
+        "id": 2118,
+        "posterPath": "/7jqrauDn3HabyvKfeKTBjzKNeom.jpg",
+        "title": "L.A. Confidential",
+        "type": "movie"
+      },
+      {
+        "id": 3594,
+        "posterPath": "/iPJwdvgX3I5dEw9QhDOG3hxUvMp.jpg",
+        "title": "The Number 23",
+        "type": "movie"
+      },
+      {
+        "id": 823766,
+        "posterPath": "/wZvZgA7IkDX78UilzqBGh0QTQvC.jpg",
+        "title": "The Wonder",
+        "type": "movie"
+      },
+      {
+        "id": 1700,
+        "posterPath": "/klPO5oh1LOxiPpdDXZo1ADgpKcw.jpg",
+        "title": "Misery",
+        "type": "movie"
+      },
+      {
+        "id": 878183,
+        "posterPath": "/jhlc1nsD8nnnGymEFaZ0twMH6M6.jpg",
+        "title": "The Independent",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Kôki Yoshida"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -84,17 +185,60 @@
     }
   ],
   "id": 1630435,
-  "keywords": [],
+  "keywords": [
+    "based on novel or book",
+    "ethical dilemma",
+    "elder care",
+    "medical ethics",
+    "day care",
+    "medical thriller",
+    "human suspense",
+    "day care clinic"
+  ],
   "languages": [
     {
       "code": "ja",
       "name": "Japanese"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Yukiya Kitamura",
+      "Naomasa Musaka",
+      "Tomo Nakai"
+    ],
+    "country": "Japan",
+    "director": "Kôki Yoshida",
+    "fetchedAt": 1797326434323,
+    "genres": [],
+    "imdbId": "tt42634767",
+    "imdbRating": 7.1,
+    "imdbVotes": 15,
+    "language": "Japanese",
+    "plot": "Among the elderly who attend the day care facility \"Ijinzaka Clinic,\" a groundbreaking treatment devised by the director, Tadashi Urushihara, was secretly spreading. This medical procedure, which aims for cost-effective care, deal...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTUzNDM2MWYtZjA3MC00YTk4LTk1ZjgtOTk2ZmQ0NDVjZDk5XkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "released": "15 May 2026",
+    "runtimeMinutes": 125,
+    "writers": [
+      "Yô Kusakabe",
+      "Kôki Yoshida"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "廃用身",
   "overview": "At the \"Ijinzaka Clinic\" day service, a revolutionary treatment devised by Director Urushihara is secretly spreading among the elderly. Aiming for the ultimate cost-effective care, the amputation of \"Disusebody\" (limbs with no hope of recovery) has reportedly led to unexpected positive side effects, such as patients feeling \"lighter in body and mind\" or \"developing a gentler personality.\" Yagura, an editor who hears these rumors, senses a potential revolution in geriatric medicine and proposes a book deal to Urushihara. However, an internal whistleblower leak about the daycare center soon surfaces in a weekly magazine. Following a shocking incident at a patient's home, everything begins to spiral into darkness.",
-  "popularity": 1.8349,
+  "popularity": 1.3784,
   "posterPath": "/iYtDEFbfdcfNHvC0o2tN0GT8iM.jpg",
+  "primaryTrailer": {
+    "key": "8-DiIixg0QU",
+    "language": "en",
+    "name": "JAFF21 Trailer | THE A CARE  Disusebody | Asian Perspectives Features",
+    "official": false,
+    "publishedAt": "2026-10-09",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7,
   "regionGaps": {
     "AE": {
@@ -120,14 +264,24 @@
   },
   "releaseDates": {},
   "runtime": 125,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "THE A-CARE -Disusebody-",
   "translations": {},
   "type": "movie",
-  "videos": [],
+  "videos": [
+    {
+      "key": "8-DiIixg0QU",
+      "language": "en",
+      "name": "JAFF21 Trailer | THE A CARE  Disusebody | Asian Perspectives Features",
+      "official": false,
+      "publishedAt": "2026-10-09",
+      "size": 1080,
+      "type": "Trailer"
+    }
+  ],
   "voteCount": 5,
   "watchProviders": {}
 }

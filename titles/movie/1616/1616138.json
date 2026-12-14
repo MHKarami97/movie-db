@@ -44,9 +44,106 @@
   ],
   "digitalDate": null,
   "externalIds": {
-    "imdbId": "tt39370293"
+    "imdbId": "tt39370293",
+    "wikidataId": "Q142383723"
   },
-  "fetchedAt": 1795674215456,
+  "extra": {
+    "backdrops": [
+      "/hrq7JDH3oN9XojIqQOxxMZPGoNo.jpg",
+      "/6PCm2v52obISNnwO4Nl4pT6CmQd.jpg",
+      "/AneAFqvie1YXZ9XrTpfKuM2VWEG.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Tobias Nölle",
+      "Loran Bonnardot"
+    ],
+    "networks": [],
+    "posters": [
+      "/9DPBGoVwxnGtEkUaB0YwpBTPaSc.jpg",
+      "/qX0LgDjhY9BiGhuhoskrVDVInXs.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 49650,
+        "posterPath": "/3XXWWVKbePGBu6Q7e0ngve5cwBB.jpg",
+        "title": "Daguerréotypes",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 21925,
+        "posterPath": "/ljUamOgAyFoUcOAmVQdoYYwmqGh.jpg",
+        "title": "Naqoyqatsi",
+        "type": "movie"
+      },
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 961722,
+        "posterPath": "/cVdkjqmIipF2DCvDwt16BRv7e9o.jpg",
+        "title": "Sidney",
+        "type": "movie"
+      },
+      {
+        "id": 450945,
+        "posterPath": "/96ScsrVx2tAlWuiZYgqwcuGYdYK.jpg",
+        "title": "I Am Heath Ledger",
+        "type": "movie"
+      },
+      {
+        "id": 84309,
+        "posterPath": "/6CbjWJpB4TowXNXykRoUzqvyfVH.jpg",
+        "title": "Marina Abramović: The Artist Is Present",
+        "type": "movie"
+      },
+      {
+        "id": 70703,
+        "posterPath": "/ex8S1Xypc8NHb2jvI3hZskPyVhh.jpg",
+        "title": "The Captains",
+        "type": "movie"
+      },
+      {
+        "id": 44737,
+        "posterPath": "/zfXmRDjbMewZWAIGfKwMG5xjxzj.jpg",
+        "title": "Babies",
+        "type": "movie"
+      },
+      {
+        "id": 28900,
+        "posterPath": "/vmayq2Waak7cqmDLNYnB1lzxEiu.jpg",
+        "title": "Halloween: 25 Years of Terror",
+        "type": "movie"
+      },
+      {
+        "id": 936643,
+        "posterPath": "/pQOLNPHe4rwXl3RpKNa0VWjYNLR.jpg",
+        "title": "Marvel Studios Assembled: The Making of Hawkeye",
+        "type": "movie"
+      },
+      {
+        "id": 1094473,
+        "posterPath": "/vWNVHtwOhcoOEUSrY1iHRGbgH8O.jpg",
+        "title": "Bambi: A Tale of Life in the Woods",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Loran Bonnardot",
+      "Tobias Nölle"
+    ]
+  },
+  "fetchedAt": 1797885701552,
   "gapDays": null,
   "genres": [
     {
@@ -66,10 +163,38 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Loran Bonnardot",
+      "Martin Green",
+      "Glenda Rogers"
+    ],
+    "awards": "1 nomination total",
+    "country": "Switzerland",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Documentary"
+    ],
+    "imdbId": "tt39370293",
+    "imdbVotes": 15,
+    "language": "English, French",
+    "plot": "A Paris doctor who's been friends with a Tristan da Cunha fisherman for 30 years makes one final journey to the world's most remote inhabited island, planning to settle there permanently.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDM1ZGUwYjMtZDVlNy00YTgwLTliOTAtYzk5NTFiZDBhNTI2XkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "15 Feb 2026",
+    "runtimeMinutes": 90,
+    "writers": [
+      "Tobias Nölle",
+      "Loran Bonnardot"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Tristan Forever",
   "overview": "For 30 years, a doctor from Paris has maintained a friendship with a fisherman on Tristan da Cunha, the most isolated inhabited island in the world. Now he travels back one more time, with the plan to stay there for good.",
+  "popularity": 0.9012,
   "posterPath": "/9DPBGoVwxnGtEkUaB0YwpBTPaSc.jpg",
-  "rating": 0,
+  "primaryTrailer": null,
+  "rating": 8,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -98,7 +223,7 @@
     }
   },
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -106,6 +231,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 0,
+  "voteCount": 1,
   "watchProviders": {}
 }

@@ -23,7 +23,94 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/4v6WfmhQUshw4ncsDsyWCxbOIut.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "networks": [],
+    "posters": [
+      "/8fnGnpUEHUieaXpNhu27zQokt5m.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 290382,
+        "posterPath": "/oFPVC3ival04a9Yijm716QXOsCA.jpg",
+        "title": "Roger Waters The Wall",
+        "type": "movie"
+      },
+      {
+        "id": 617773,
+        "posterPath": "/aT5lsPynkYhDgFZH48jdNLobnZY.jpg",
+        "title": "Western Stars",
+        "type": "movie"
+      },
+      {
+        "id": 229296,
+        "posterPath": "/WxwzHNSumoYLP15QppvomGJJYr.jpg",
+        "title": "Justin Bieber's Believe",
+        "type": "movie"
+      },
+      {
+        "id": 923403,
+        "posterPath": "/4MPsj31FTnfXg1NO93lzr3PqNuE.jpg",
+        "title": "The Beatles: Get Back - The Rooftop Concert",
+        "type": "movie"
+      },
+      {
+        "id": 1425725,
+        "posterPath": "/aAbU0BuIQa6CUPOqsvUoPK39apD.jpg",
+        "title": "Hans Zimmer & Friends: Diamond in the Desert",
+        "type": "movie"
+      },
+      {
+        "id": 597965,
+        "posterPath": "/b2L91hIyRSpM59ArCCJk0U02XWv.jpg",
+        "title": "The Show Must Go On: The Queen + Adam Lambert Story",
+        "type": "movie"
+      },
+      {
+        "id": 1447853,
+        "posterPath": "/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
+        "title": "Oasis: Don't Look Back in Anger",
+        "type": "movie"
+      },
+      {
+        "id": 1515899,
+        "posterPath": "/zfFvltKHntGBupFuubx3r61v48e.jpg",
+        "title": "Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D)",
+        "type": "movie"
+      },
+      {
+        "id": 32742,
+        "posterPath": "/u1x1J8O9mm7uMvFvbPQhaZerbSU.jpg",
+        "title": "Nirvana: Live! Tonight! Sold Out!!",
+        "type": "movie"
+      },
+      {
+        "id": 426410,
+        "posterPath": "/hlass0Pq1j6WD6JAucH3mXBoWo4.jpg",
+        "title": "Score: A Film Music Documentary",
+        "type": "movie"
+      },
+      {
+        "id": 939790,
+        "posterPath": "/v8tVvNTIDL2KP7a5iLDtqF2NhNL.jpg",
+        "title": "OLIVIA RODRIGO: driving home 2 u (a SOUR film)",
+        "type": "movie"
+      },
+      {
+        "id": 137366,
+        "posterPath": "/2xVMTx1aqSgFBTFf6vuRNlmv9xR.jpg",
+        "title": "Led Zeppelin: Celebration Day",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -36,7 +123,12 @@
     }
   ],
   "id": 1878018,
-  "keywords": [],
+  "keywords": [
+    "classical music",
+    "orchestra",
+    "concert film",
+    "music"
+  ],
   "languages": [
     {
       "code": "nl",
@@ -45,7 +137,7 @@
   ],
   "originalTitle": "André Rieu’s 2027 Summer Concert",
   "overview": "",
-  "popularity": 0.1164,
+  "popularity": 0.1987,
   "posterPath": "/8fnGnpUEHUieaXpNhu27zQokt5m.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -73,7 +165,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Planned",
   "tagline": "",
   "theatricalDate": null,

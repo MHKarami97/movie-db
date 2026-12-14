@@ -97,7 +97,103 @@
     "imdbId": "tt39772804",
     "wikidataId": "Q134606087"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/t0j0cdNS2WQMxeVKpEsM4t9srCZ.jpg",
+      "/9PYpL7iv7B0CpitvQgteJ3Y1X8J.jpg",
+      "/z78KW6P6q6lxicA65xoPdarqtKy.jpg",
+      "/rf3PRVyNl7XeGLBHBvaZeDjeWdP.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Linda Hambäck"
+    ],
+    "homepage": "https://leefilm.se/",
+    "networks": [],
+    "posters": [
+      "/h8HJcS2o1hYVOvxQ8sJsFk0nUOx.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 26700,
+        "posterPath": "/ulAjLGPTbPtiJS9QsFosNSUhIgY.jpg",
+        "title": "Nocturna",
+        "type": "movie"
+      },
+      {
+        "id": 638134,
+        "posterPath": "/gtwqIYSOCRwEndZTg9s6iWjEZc1.jpg",
+        "title": "Pets United",
+        "type": "movie"
+      },
+      {
+        "id": 409122,
+        "posterPath": "/wRrvPis7C8YfbOBuuyUoZel7MC4.jpg",
+        "title": "Scooby-Doo! and WWE: Curse of the Speed Demon",
+        "type": "movie"
+      },
+      {
+        "id": 385103,
+        "posterPath": "/jHo2M1OiH9Re33jYtUQdfzPeUkx.jpg",
+        "title": "Scoob!",
+        "type": "movie"
+      },
+      {
+        "id": 823609,
+        "posterPath": "/fD3w59S1e3otqTMQDzxLq24khUf.jpg",
+        "title": "Monster Family 2",
+        "type": "movie"
+      },
+      {
+        "id": 1128606,
+        "posterPath": "/iPyuXrj4lmmQ40TBg5eDhvd7ShV.jpg",
+        "title": "Snoopy Presents: Welcome Home, Franklin",
+        "type": "movie"
+      },
+      {
+        "id": 410113,
+        "posterPath": "/mab5wPeGVjbMyYMzyzfdKKnG9cl.jpg",
+        "title": "The Loud House Movie",
+        "type": "movie"
+      },
+      {
+        "id": 1128604,
+        "posterPath": "/lFDPyo6mdooNcHvgy17gz1GEjg4.jpg",
+        "title": "Snoopy Presents: One-of-a-Kind Marcie",
+        "type": "movie"
+      },
+      {
+        "id": 1029119,
+        "posterPath": "/hjVIpMS8gOEaLB87kpgEOqdDCrk.jpg",
+        "title": "Minions & More Volume 1",
+        "type": "movie"
+      },
+      {
+        "id": 513736,
+        "posterPath": "/8BqoJXMhrV9KfKmodPtyi67VgBG.jpg",
+        "title": "LEGO DC Comics Super Heroes: Aquaman - Rage of Atlantis",
+        "type": "movie"
+      },
+      {
+        "id": 203696,
+        "posterPath": "/yI12z4mrNDl75no6zxQS2pBswG4.jpg",
+        "title": "Scooby-Doo! Stage Fright",
+        "type": "movie"
+      },
+      {
+        "id": 610445,
+        "posterPath": "/tozlkmWRBT7orZIVnX6nSs7QQbI.jpg",
+        "title": "Mosley",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jessika Jankert",
+      "Linda Hambäck"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -125,9 +221,30 @@
       "name": "Swedish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Maia Hansson Bergqvist",
+      "Mats Blomberg",
+      "Ella Broman"
+    ],
+    "country": "Sweden",
+    "director": "Linda Hambäck",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Animation"
+    ],
+    "imdbId": "tt39772804",
+    "writers": [
+      "Linda Hambäck",
+      "Jessika Jankert",
+      "Frida Nilsson"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Dante & miljonerna",
   "overview": "10 million euros go missing and the prime suspect is forced to flee and ends up in the city dump. In the search for the truth, two heads clash – but what price friendship?",
-  "popularity": 1.3196,
+  "popularity": 3.1052,
   "posterPath": "/h8HJcS2o1hYVOvxQ8sJsFk0nUOx.jpg",
   "primaryTrailer": {
     "key": "p9bUu1Uhhf0",
@@ -167,7 +284,7 @@
     }
   },
   "runtime": 76,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

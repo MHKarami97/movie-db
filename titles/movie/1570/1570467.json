@@ -60,6 +60,12 @@
       "id": 52686,
       "name": "Aki Avni",
       "profilePath": "/dHH9PEWB72aDnEbYgsqmz23fkDQ.jpg"
+    },
+    {
+      "character": "",
+      "id": 4179695,
+      "name": "Yarden Toussia-Cohen",
+      "profilePath": "/tVXoaQt2MeXgQR26IRP46StnyQV.jpg"
     }
   ],
   "companies": [],
@@ -73,7 +79,96 @@
   "externalIds": {
     "imdbId": "tt38789002"
   },
-  "fetchedAt": 1793990790150,
+  "extra": {
+    "backdrops": [
+      "/uhPybdQtmsHmzU7Fc3R8zaW1jZF.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Danny A. Abeckaser"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 574207,
+        "posterPath": "/7fojgblOYLelv0yi9OczouCfR16.jpg",
+        "title": "The Operative",
+        "type": "movie"
+      },
+      {
+        "id": 846956,
+        "posterPath": "/gMtIlf5hq9RwiUtq8dFdrX8aRGK.jpg",
+        "title": "Rogue Agent",
+        "type": "movie"
+      },
+      {
+        "id": 9829,
+        "posterPath": "/r3mdSgsnpoi4UiUufdybhjha68t.jpg",
+        "title": "United 93",
+        "type": "movie"
+      },
+      {
+        "id": 726209,
+        "posterPath": "/29rhl1xopxA7JlGVVsf1UHfYPvN.jpg",
+        "title": "Leave the World Behind",
+        "type": "movie"
+      },
+      {
+        "id": 775996,
+        "posterPath": "/6XYLiMxHAaCsoyrVo38LBWMw2p8.jpg",
+        "title": "Outside the Wire",
+        "type": "movie"
+      },
+      {
+        "id": 493675,
+        "posterPath": "/znkwk7R4wb0JpT0Lc3a0sAPnnD0.jpg",
+        "title": "Profile",
+        "type": "movie"
+      },
+      {
+        "id": 9383,
+        "posterPath": "/sd3qUIv5uoP2oTbqv66CzXSPjKG.jpg",
+        "title": "Hollow Man",
+        "type": "movie"
+      },
+      {
+        "id": 38199,
+        "posterPath": "/6yQqguytl10FhImngDHV90Aqewa.jpg",
+        "title": "Unthinkable",
+        "type": "movie"
+      },
+      {
+        "id": 2320,
+        "posterPath": "/hLjXkFr9fHlWzRVwu1T31QSVHRq.jpg",
+        "title": "Executive Decision",
+        "type": "movie"
+      },
+      {
+        "id": 10958,
+        "posterPath": "/4l8syk51fHsmWzM2xdEouOzV4rb.jpg",
+        "title": "Flight 93",
+        "type": "movie"
+      },
+      {
+        "id": 1043565,
+        "posterPath": "/fUi9vNYQaB8QtrbEyS9J6vbKJJt.jpg",
+        "title": "Mindcage",
+        "type": "movie"
+      },
+      {
+        "id": 553087,
+        "posterPath": "/tULZeNNlwLvXPdQpERfrfYyZfTC.jpg",
+        "title": "Oslo",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Kosta Kondilopoulos"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -86,7 +181,13 @@
     }
   ],
   "id": 1570467,
-  "keywords": [],
+  "keywords": [
+    "based on true story",
+    "pager",
+    "terrorist plot",
+    "technology runs amok",
+    "lebanon"
+  ],
   "languages": [
     {
       "code": "ar",
@@ -97,11 +198,45 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Itzik Cohen",
+      "Daniella Pick",
+      "Moran Atias"
+    ],
+    "country": "Israel",
+    "director": "Danny A. Abeckaser",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Thriller"
+    ],
+    "imdbId": "tt38789002",
+    "imdbRating": 5.4,
+    "imdbVotes": 22,
+    "plot": "Follows a covert Israeli operation targeting Hezbollah where thousands of pagers and walkie-talkies in possession of its operatives exploded simultaneously in Lebanon.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BY2I0ZTQ0NDctZjI2My00N2Q0LWI1ZDQtZDUxY2I0MTRmNzE4XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "released": "06 Nov 2026",
+    "runtimeMinutes": 82,
+    "writers": [
+      "Kosta Kondilopoulos"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Frequency of Fear",
   "overview": "In September 2024, a covert Israeli operation took aim at decimating Islamist militant group Hezbollah, in which thousands of pagers and walkie-talkies in the possession of its operatives exploded simultaneously in Lebanon.",
-  "popularity": 1.471,
-  "posterPath": "/aUAHtBalyuiMMu8dz2iJN90kYm6.jpg",
-  "rating": 0,
+  "popularity": 1.473,
+  "posterPath": "/zzxWBdkOWDzOhUD7BdpKKlylAMn.jpg",
+  "primaryTrailer": {
+    "key": "7f-8kO-YY1A",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-11-03",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 8.3,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -126,7 +261,7 @@
   },
   "releaseDates": {},
   "runtime": 72,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -136,11 +271,14 @@
   "videos": [
     {
       "key": "7f-8kO-YY1A",
-      "name": "Frequency Of Fear (Official Trailer) | One notification. Total devastation. Are you tuned in? 📟⚠️",
+      "language": "en",
+      "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-11-03",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 0,
+  "voteCount": 7,
   "watchProviders": {}
 }

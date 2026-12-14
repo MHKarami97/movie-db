@@ -61,7 +61,99 @@
   "externalIds": {
     "imdbId": "tt51200460"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/eRGkTmudNYnW29X5t98J2X4eBF3.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Shekhar S. Jha"
+    ],
+    "networks": [],
+    "posters": [
+      "/7Bcs4ISjGLoWBycDGviKUWh3whU.jpg",
+      "/e4p7gt2ZFMIX1wG4zheixVy2A5C.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1093995,
+        "posterPath": "/gKNxccXBO8lAyLIxE9R6kmVI3C2.jpg",
+        "title": "Chief of Station",
+        "type": "movie"
+      },
+      {
+        "id": 846956,
+        "posterPath": "/gMtIlf5hq9RwiUtq8dFdrX8aRGK.jpg",
+        "title": "Rogue Agent",
+        "type": "movie"
+      },
+      {
+        "id": 375846,
+        "posterPath": "/hlJSkTnCZsotjOJjAA5jrdckH0o.jpg",
+        "title": "Bad Sister",
+        "type": "movie"
+      },
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 32627,
+        "posterPath": "/qrdrQkgQoPYhE22ntyY8P3gzwLv.jpg",
+        "title": "The MacKintosh Man",
+        "type": "movie"
+      },
+      {
+        "id": 1130276,
+        "posterPath": "/7AfBMebJS8mEtSV5ymdxEPpgvXb.jpg",
+        "title": "Succubus",
+        "type": "movie"
+      },
+      {
+        "id": 256474,
+        "posterPath": "/zLqmFJWiXnkhKFmx1dbsARwNWgu.jpg",
+        "title": "In the Blood",
+        "type": "movie"
+      },
+      {
+        "id": 763788,
+        "posterPath": "/8RqdjlPjyN59FnMkw5nnpaRXJde.jpg",
+        "title": "Dangerous",
+        "type": "movie"
+      },
+      {
+        "id": 1561969,
+        "posterPath": "/xm5ER19nTk7iuWFaiNRUYe3Zlz.jpg",
+        "title": "Baramulla",
+        "type": "movie"
+      },
+      {
+        "id": 979806,
+        "posterPath": "/3E3TAy3fSksFDJ4TS6maL9xNEgU.jpg",
+        "title": "Shades of Desire",
+        "type": "movie"
+      },
+      {
+        "id": 41109,
+        "posterPath": "/2gBM8c36HIwn4vc2UuMeliqiCKY.jpg",
+        "title": "Don 2",
+        "type": "movie"
+      },
+      {
+        "id": 19345,
+        "posterPath": "/iAlUN6XFuvSz1it58aH2cuEITrt.jpg",
+        "title": "Black Widow",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Shekhar S. Jha"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -70,16 +162,43 @@
     }
   ],
   "id": 1827344,
-  "keywords": [],
+  "keywords": [
+    "suspense thriller"
+  ],
   "languages": [
     {
       "code": "hi",
       "name": "Hindi"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Pranutan Bahl",
+      "Ashok Charan",
+      "Yashodhar Pareek"
+    ],
+    "country": "India",
+    "director": "Shekhar S. Jha",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "imdbId": "tt51200460",
+    "language": "Hindi",
+    "plot": "No one is right or wrong. Eeryone is a pawn , not knowing who is the king, making the moves.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BY2Y5ODQwMDktOTIxYy00NmVkLTg3ZGMtZDM1ZmQ1OGZkOGY3XkEyXkFqcGc@._V1_QL75_UX380_CR0,14,380,562_.jpg",
+    "released": "11 Dec 2026",
+    "writers": [
+      "Shekhar S. Jha"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Pyaade",
   "overview": "In a game where everyone believes they are in control, invisible forces are quietly moving the pieces. Every player pulling the strings is being pulled by someone else, and the true architect behind the entire system has always remained unknown.",
-  "popularity": 2.0221,
+  "popularity": 2.0661,
   "posterPath": "/e4p7gt2ZFMIX1wG4zheixVy2A5C.jpg",
   "primaryTrailer": {
     "key": "5M9LkuZ7Uhk",
@@ -115,7 +234,7 @@
   },
   "releaseDates": {},
   "runtime": 125,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

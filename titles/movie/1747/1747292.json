@@ -60,6 +60,18 @@
       "id": 2458843,
       "name": "Alejandro Puente",
       "profilePath": "/8dqOlNGhPfQR3JENOVCFB0ef1Hq.jpg"
+    },
+    {
+      "character": "Andres Vergara",
+      "id": 6403876,
+      "name": "Ricardo Montez",
+      "profilePath": null
+    },
+    {
+      "character": "Andrea \"Psicologa\" Verdú",
+      "id": 17088,
+      "name": "Ana López Mercado",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -101,12 +113,101 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2027-10-08",
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/tYsbA2ukbpnv1XK9obSB1AUdzJy.jpg"
+    ],
+    "budget": 1900000,
+    "certification": "R",
+    "creators": [],
+    "directors": [],
+    "networks": [],
+    "posters": [
+      "/rrQ8zxW8pFwh6VuDMdGc4MuMHBy.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 5722,
+        "posterPath": "/eslylQSssnNIV4f06fHtfxPTH3I.jpg",
+        "title": "Beyond the Valley of the Dolls",
+        "type": "movie"
+      },
+      {
+        "id": 673159,
+        "posterPath": "/y5QXP7qdwtPRiZy6cQTjRoaTXuW.jpg",
+        "title": "Hooking Up",
+        "type": "movie"
+      },
+      {
+        "id": 52629,
+        "posterPath": "/ar8BpJ5xAzTIw9bqD9Sra6TjBvw.jpg",
+        "title": "El Infierno",
+        "type": "movie"
+      },
+      {
+        "id": 17247,
+        "posterPath": "/h7ovpCYol1s3i3rNn7iv7vFPo62.jpg",
+        "title": "Battle in Heaven",
+        "type": "movie"
+      },
+      {
+        "id": 327331,
+        "posterPath": "/xGY5rr8441ib0lT9mtHZn7e8Aay.jpg",
+        "title": "The Dirt",
+        "type": "movie"
+      },
+      {
+        "id": 10537,
+        "posterPath": "/x1LM3dzGuG6xOz0aT2e71o11vhu.jpg",
+        "title": "The Doors",
+        "type": "movie"
+      },
+      {
+        "id": 13375,
+        "posterPath": "/rUYqLL2DXnWuyXoH468AlumoJIE.jpg",
+        "title": "The Tit and the Moon",
+        "type": "movie"
+      },
+      {
+        "id": 28054,
+        "posterPath": "/6bMixbyW8y1klTJDy7ETAt9h1eJ.jpg",
+        "title": "Suburbia",
+        "type": "movie"
+      },
+      {
+        "id": 79026,
+        "posterPath": "/10J7EQ8WvMYku8lcZrLewV2Ko4I.jpg",
+        "title": "El padrino: The Latin Godfather",
+        "type": "movie"
+      },
+      {
+        "id": 271467,
+        "posterPath": "/nplQTnjWiE4mGP1eeaDmNqaF0oR.jpg",
+        "title": "School Dance",
+        "type": "movie"
+      },
+      {
+        "id": 22021,
+        "posterPath": "/sN00Cvlahl6JLC2TAUBL0jZOqD3.jpg",
+        "title": "Coffy",
+        "type": "movie"
+      },
+      {
+        "id": 15869,
+        "posterPath": "/bk7685BYE1GZmChtcvg1jAZpa0G.jpg",
+        "title": "Cheaters",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -119,7 +220,16 @@
     }
   ],
   "id": 1747292,
-  "keywords": [],
+  "keywords": [
+    "mexico",
+    "narcos",
+    "mentira",
+    "poder",
+    "sexo",
+    "psicología",
+    "buena musica",
+    "redención"
+  ],
   "languages": [
     {
       "code": "es",
@@ -128,8 +238,9 @@
   ],
   "originalTitle": "GDL",
   "overview": "GDL is a Mexican dark comedy-drama film set in Guadalajara. We meet Daniel Lurdez, a young man who, after arriving in the city, ends up in a psychologist’s office. Seeing that he is clearly struggling, she asks him, “Why do you feel like you feel this way?” Daniel begins to tell his story, and through his memories, we experience his first year in Guadalajara: the people he met, his relationships, parties, hopes, disappointments, and failures. Throughout this year, we discover a gigantic, contradictory, and vibrant city; a monster that slowly transforms everyone who arrives. Guadalajara promises opportunities and a new life, but it can also destroy the dreams of those trying to find their place in it. Daniel arrived looking to become someone different. In the end, the city turned him into someone he never imagined he would become. GODS, DEVILS AND LIARS.",
-  "popularity": 1.1848,
+  "popularity": 1.6996,
   "posterPath": "/rrQ8zxW8pFwh6VuDMdGc4MuMHBy.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -159,7 +270,7 @@
     }
   },
   "runtime": 216,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": null,
@@ -169,8 +280,11 @@
   "videos": [
     {
       "key": "yCU2n9RU4sY",
+      "language": "en",
       "name": "stay_2024_prod_davidlizarraga.wav | David Lizarraga · NOKID | Official Video",
       "official": false,
+      "publishedAt": "2024-01-12",
+      "size": 2160,
       "type": "Clip"
     }
   ],

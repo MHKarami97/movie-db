@@ -1,5 +1,5 @@
 {
-  "backdropPath": "/7EzH0dlEN9OZWWBXBWwT5PbMNUz.jpg",
+  "backdropPath": "/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
   "cast": [
     {
       "character": "Self",
@@ -12,6 +12,18 @@
       "id": 125825,
       "name": "Benjamin Netanyahu",
       "profilePath": "/bmpbaBWPwvPE0Wp1KyNaj8nfVzL.jpg"
+    },
+    {
+      "character": "Self (archive footage) (uncredited)",
+      "id": 4330909,
+      "name": "Isaac Herzog",
+      "profilePath": "/fHjietGRcGjqnturSLfPi9kp8eF.jpg"
+    },
+    {
+      "character": "Self (archive footage) (uncredited)",
+      "id": 1355087,
+      "name": "Yoav Gallant",
+      "profilePath": "/qdAVyChixHOiKBnwl4c4BrMV5IV.jpg"
     }
   ],
   "companies": [
@@ -39,32 +51,183 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     },
     {
       "code": "GB",
       "name": "United Kingdom"
     }
   ],
-  "digitalDate": null,
+  "digitalDate": "2026-12-07",
   "externalIds": {
     "imdbId": "tt44766123",
     "wikidataId": "Q141168534"
   },
-  "fetchedAt": 1793464384390,
-  "gapDays": null,
+  "extra": {
+    "backdrops": [
+      "/zzGSyhtXwY27WYKE5SvqrhgTPqG.jpg",
+      "/i6Rz2KqPMWSMBvP1SQtcIqz7Kpy.jpg",
+      "/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
+      "/5Dh4KSTZ0kz5cSyxrJT3YgOrEAf.jpg",
+      "/qkuEfYYOZTW6ymbZMeyJeYQaMd7.jpg",
+      "/e816gdi0OXuUF2cswQLb9Tccygy.jpg",
+      "/7EzH0dlEN9OZWWBXBWwT5PbMNUz.jpg",
+      "/zwdehcgVC5auuGHHg3EGBHl4kKM.jpg"
+    ],
+    "budget": 750000,
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Yuval Abraham",
+      "Rachel Szor"
+    ],
+    "homepage": "https://nazafilm.org",
+    "networks": [],
+    "posters": [
+      "/AguwqW48n0hHonbZxm9HVJVB9Xy.jpg",
+      "/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
+      "/lfgCbltB3cfzuIMJhQl9lRbZC5e.jpg",
+      "/2C1SvWQe0UV1HzWbqRsGjoaFS4H.jpg",
+      "/62ghIJX6ByPRSfV81WP1YmeV35G.jpg",
+      "/uLsG2CW8oHnmXWdtPyruSegI8rF.jpg",
+      "/8BOWk7SC71yKWSFmDFLYq1M4ad4.jpg",
+      "/2W7YoBjI9dyCAxU9Cm6Xu6PTjgJ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1591516,
+        "posterPath": "/xCawp08whOaJS434IDlBytX7sSm.jpg",
+        "title": "Evil Influencer: The Jodi Hildebrandt Story",
+        "type": "movie"
+      },
+      {
+        "id": 1013609,
+        "posterPath": "/bTJvGRD7AKaEMUOahCDfvq5rwx5.jpg",
+        "title": "The Anthrax Attacks: In the Shadow of 9/11",
+        "type": "movie"
+      },
+      {
+        "id": 39312,
+        "posterPath": "/62DCMBMJU1ZVezVEawyatpFoJwI.jpg",
+        "title": "Restrepo",
+        "type": "movie"
+      },
+      {
+        "id": 1058616,
+        "posterPath": "/zIRp1IeuPh4GgqFCH3y0DQuY9xP.jpg",
+        "title": "20 Days in Mariupol",
+        "type": "movie"
+      },
+      {
+        "id": 473415,
+        "posterPath": "/agHt57rWI2MvteLhuCXAJtWcKYL.jpg",
+        "title": "Voyeur",
+        "type": "movie"
+      },
+      {
+        "id": 1723460,
+        "posterPath": "/bKrqQGLlIM8qjCjWhHTg6AhrlsY.jpg",
+        "title": "A Toxic Love Story",
+        "type": "movie"
+      },
+      {
+        "id": 293310,
+        "posterPath": "/nOVhX69EAxtSKEEnr5UcSd5UVci.jpg",
+        "title": "Citizenfour",
+        "type": "movie"
+      },
+      {
+        "id": 428501,
+        "posterPath": "/c1RxAfjPsSWV1PxuxnJM9BXMTFP.jpg",
+        "title": "City of Ghosts",
+        "type": "movie"
+      },
+      {
+        "id": 1422166,
+        "posterPath": "/rVTGlKuJUeqgmznxhlpKDKClili.jpg",
+        "title": "The Age of Disclosure",
+        "type": "movie"
+      },
+      {
+        "id": 1516391,
+        "posterPath": "/3kVAkwPrNNw3kxe2yJVatj86QKo.jpg",
+        "title": "Cover-Up",
+        "type": "movie"
+      },
+      {
+        "id": 1584619,
+        "posterPath": "/hW93OYJnnHwGaGa4S2mNxlEhgsF.jpg",
+        "title": "Murder in Monaco",
+        "type": "movie"
+      },
+      {
+        "id": 621729,
+        "posterPath": "/2Zb8U2EXBv36DGG9jaEESNEeJv9.jpg",
+        "title": "The Cave",
+        "type": "movie"
+      }
+    ],
+    "revenue": 14966053,
+    "reviews": [
+      {
+        "author": "ohd45",
+        "content": "You can simply find a person, sit them down in the dark, and declare that the absence of evidence is an artistic device. And there you are - Venice applauds you.",
+        "url": "https://www.themoviedb.org/review/6aa6a072ae157f1621cb9e18"
+      },
+      {
+        "author": "Puffypoofy",
+        "content": "Pure propaganda against all the evidence showing the opposite.  \r\nIt's what the leftist extremists love to see and it helps propagating hamas' fake narrative.  \r\nWatch it for the trash that it is. Then have a look at all the real footage from hamas that  \r\nthat was made by hamas self on October 7th.",
+        "url": "https://www.themoviedb.org/review/6ab628aedaebb1fff2498640"
+      },
+      {
+        "author": "CinemaSerf",
+        "content": "Twenty-four men and women have taken part in this tensely but very naturally directed assessment of Israeli government policy on the routine killing of what they rather neutrally refer to as \"NAZA\". Those are individuals who have nothing at all to do with Hamas but are deemed to be acceptable collateral damage if they happen to be located near those identified as legitimate targets. It's been filmed on the rooftops of a thriving and modern night-time Tel Aviv, interrupted by the occassional air-raid sirens, as director Yuvul Abraham questions many of those closely connected with the planning and execution of this strategy about just how deliberate, calculated and knowingly indiscriminate their actions were. Despite them coming from different areas of their establishment, there is an astonishing consistency from their remarks and what I also found quite curious was that of all of these people who readily acknowledged that dozens if not more people were regularly bombed or shot by snipers, none of them ever appear to have said no when given an order. To a person, they complied even if their consciences were troubling them - and I thought that quite surprising. Naturally, they are anonymised but I have to say that listening to them and watching them draw diagrams and describe their roles, you wouldn't have to be \"Poirot\" to establish their real identities were you to be watching from IDF headquarters, so there is a degree of courage on display here as Abraham elicits some testim",
+        "url": "https://www.themoviedb.org/review/6ad1c60174817686c6c62587"
+      }
+    ],
+    "writers": []
+  },
+  "fetchedAt": 1797697475048,
+  "gapDays": 68,
   "genres": [
     {
       "id": 99,
       "name": "Documentary"
-    },
-    {
-      "id": 10752,
-      "name": "War"
     }
   ],
   "id": 1755291,
-  "keywords": [],
+  "keywords": [
+    "israel",
+    "palestinian-israeli conflict",
+    "palestine",
+    "war crimes",
+    "fascism",
+    "interview",
+    "tel aviv, israel",
+    "zionism",
+    "genocide",
+    "rooftop",
+    "ex soldier",
+    "macabre",
+    "terrorist bombing",
+    "disturbed",
+    "shocking",
+    "whistleblower",
+    "crime against humanity",
+    "factual",
+    "direct",
+    "former soldier",
+    "critical",
+    "intense",
+    "israeli war crimes",
+    "palestinian diaspora",
+    "distressing",
+    "informative",
+    "palestinian genocide",
+    "anonymous testimonies",
+    "jewish supremacy",
+    "starvation as a weapon of war"
+  ],
   "languages": [
     {
       "code": "he",
@@ -106,9 +269,18 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "NAZA",
   "overview": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
-  "popularity": 19.4857,
-  "posterPath": "/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
-  "rating": 8.1,
+  "popularity": 14.3008,
+  "posterPath": "/AguwqW48n0hHonbZxm9HVJVB9Xy.jpg",
+  "primaryTrailer": {
+    "key": "40KW6knYMo4",
+    "language": "en",
+    "name": "Exclusive Trailer [Subtitled]",
+    "official": true,
+    "publishedAt": "2026-09-25",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 8,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -121,13 +293,13 @@
       "theatricalDate": null
     },
     "GB": {
-      "digitalDate": null,
-      "gapDays": null,
+      "digitalDate": "2026-12-07",
+      "gapDays": 52,
       "theatricalDate": "2026-10-16"
     },
     "US": {
-      "digitalDate": null,
-      "gapDays": null,
+      "digitalDate": "2026-12-07",
+      "gapDays": 68,
       "theatricalDate": "2026-09-30"
     }
   },
@@ -136,15 +308,17 @@
       "premiere": "2026-10-18"
     },
     "GB": {
+      "digital": "2026-12-07",
       "theatricalLimited": "2026-10-16"
     },
     "US": {
+      "digital": "2026-12-07",
       "premiere": "2026-09-26",
       "theatricalLimited": "2026-09-30"
     }
   },
   "runtime": 77,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "A window into systems of mass killing.",
   "theatricalDate": "2026-09-30",
@@ -156,23 +330,32 @@
   "videos": [
     {
       "key": "HgGR59tmy7U",
+      "language": "en",
       "name": "NAZA Introduction with Producers James Wilson and Harry Davies",
       "official": true,
+      "publishedAt": "2026-09-29",
+      "size": 2160,
       "type": "Featurette"
     },
     {
       "key": "K-b4DxbhQmY",
+      "language": "en",
       "name": "Yuval Abraham and Rachel Szor on NAZA",
       "official": true,
+      "publishedAt": "2026-09-27",
+      "size": 2160,
       "type": "Featurette"
     },
     {
       "key": "40KW6knYMo4",
+      "language": "en",
       "name": "Exclusive Trailer [Subtitled]",
       "official": true,
+      "publishedAt": "2026-09-25",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 125,
+  "voteCount": 214,
   "watchProviders": {}
 }

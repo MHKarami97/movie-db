@@ -60,6 +60,30 @@
       "id": 4233834,
       "name": "Antonio Dinatale",
       "profilePath": null
+    },
+    {
+      "character": "Wade",
+      "id": 3042560,
+      "name": "Justin Mobley",
+      "profilePath": null
+    },
+    {
+      "character": "Illuminati",
+      "id": 6494136,
+      "name": "Hans Pfrang",
+      "profilePath": null
+    },
+    {
+      "character": "Comms Leader",
+      "id": 5097631,
+      "name": "Ernest Pittman",
+      "profilePath": null
+    },
+    {
+      "character": "Taliban Soldier (uncredited)",
+      "id": 5537442,
+      "name": "Marjahone Twitty",
+      "profilePath": "/ar2WxItzHd6EFt2gpVyD54oJqEn.jpg"
     }
   ],
   "companies": [
@@ -74,7 +98,112 @@
   "externalIds": {
     "imdbId": "tt42941113"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/FGjyKdJbrrqABr8x4ZwQLGrmbs.jpg",
+      "/nmOyxmSFLKU3Qt7Iam8uu6we19b.jpg",
+      "/1WGfpLCIGZdSIC8vjBmy6sf8dy9.jpg",
+      "/g1sskBXiOMLlbNjKep8OWx0Pbmd.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Tommy Jackson"
+    ],
+    "networks": [],
+    "posters": [
+      "/znWUESPFa1QlvHii4Zc6d0pUxmH.jpg",
+      "/n3nt25MVatqxXd8Qd31frAC343R.jpg",
+      "/us8yXqpAu6gv0zEHzbBHl654avK.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 260063,
+        "posterPath": "/fmI6cpKVpw9sDyDmcgXJcnyckww.jpg",
+        "title": "Seal Team Eight: Behind Enemy Lines",
+        "type": "movie"
+      },
+      {
+        "id": 877013,
+        "posterPath": "/wltdRZfeKDux9yKThlGKwjWhUil.jpg",
+        "title": "Hell Hath No Fury",
+        "type": "movie"
+      },
+      {
+        "id": 975902,
+        "posterPath": "/g57hTF2TYytHMveoKDpUN8iFk1p.jpg",
+        "title": "Boudica",
+        "type": "movie"
+      },
+      {
+        "id": 567189,
+        "posterPath": "/6OnlqShdRinhJwV1uGiRE70lD63.jpg",
+        "title": "Tom Clancy's Without Remorse",
+        "type": "movie"
+      },
+      {
+        "id": 931642,
+        "posterPath": "/gCOSDDyN0qA8rGoVwsZc72v3RuZ.jpg",
+        "title": "Lights Out",
+        "type": "movie"
+      },
+      {
+        "id": 41057,
+        "posterPath": "/fDC55I2v1WbtK3V0E7sTW1Hn0a9.jpg",
+        "title": "Lost Command",
+        "type": "movie"
+      },
+      {
+        "id": 1094974,
+        "posterPath": "/xNLiMNyFzKTL9PVIEulG55Hei8j.jpg",
+        "title": "Take Cover",
+        "type": "movie"
+      },
+      {
+        "id": 763025,
+        "posterPath": "/2tkwrelJopWtF75LYyXNzk494nL.jpg",
+        "title": "Never Back Down: Revolt",
+        "type": "movie"
+      },
+      {
+        "id": 31623,
+        "posterPath": "/qSrcs7zmF61aRtzmOVPxeBBowap.jpg",
+        "title": "Battleground",
+        "type": "movie"
+      },
+      {
+        "id": 39787,
+        "posterPath": "/i3tnWvBTV6d0YOldO3guhpLS8WT.jpg",
+        "title": "Jacknife",
+        "type": "movie"
+      },
+      {
+        "id": 1093995,
+        "posterPath": "/gKNxccXBO8lAyLIxE9R6kmVI3C2.jpg",
+        "title": "Chief of Station",
+        "type": "movie"
+      },
+      {
+        "id": 1241436,
+        "posterPath": "/l39TlELomwysfsr37vrvCV6rmaQ.jpg",
+        "title": "Warfare",
+        "type": "movie"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "barndoorbalooney6544",
+        "content": "One of the most impressive aspects of Land of Wolves is its cinematography. The film consistently looks stunning, with sweeping desert landscapes, atmospheric lighting, and dynamic action sequences that give the story a cinematic scale rarely seen in independent productions. Every frame feels carefully composed, helping immerse the audience in the harsh and unforgiving world the characters inhabit. The visuals elevate the tension, making both the quiet moments and the brutal action scenes equally impactful. Combined with a gripping survival story and strong performances, the cinematography helps transform Land of Wolves into a thriller that feels far bigger than its budget. Even more impressive is that Indie Black Magic brought this vision to life through sheer determination and passion, making the final result an inspiring achievement in independent filmmaking.",
+        "url": "https://www.themoviedb.org/review/6a356fd73262a57167be873f"
+      },
+      {
+        "author": "Steveb29",
+        "content": "I am sure somewhere in this movie was a story, unfortunately I couldn't find it. And yet I tortured myself for ninety minutes when I should have cut my losses after the first 20 minutes slipped by .. when will I learn? If blood, gore and pointless aggression is your thing, this is the movie for you .. 6/10 ⭐⭐",
+        "url": "https://www.themoviedb.org/review/6ae77915dbada81cfbf1bbdf"
+      }
+    ],
+    "writers": []
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -89,11 +218,42 @@
   "id": 1712326,
   "keywords": [],
   "languages": [],
+  "omdb": {
+    "actors": [
+      "James William Clark",
+      "Matthew Gray",
+      "Justin Mobley"
+    ],
+    "country": "United States",
+    "director": "Tommy Jackson",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Action"
+    ],
+    "imdbId": "tt42941113",
+    "language": "English",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjczNzRhZTMtNzkxZi00YzA4LWIzZTMtN2U3MDAxNjMxOTRmXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "released": "19 Jun 2026",
+    "writers": [
+      "Tommy Jackson"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Land of Wolves",
   "overview": "When a covert rescue mission goes wrong, four former Navy SEALs are captured and thrown into an underground death match. Watched by depraved billionaires, they are forced to fight in a brutal tournament. With no weapons and no way out, the team must rely on their training and unbreakable bond to survive the bloody arena, dismantle the entire operation and reclaim their freedom.",
-  "popularity": 1.6105,
+  "popularity": 1.6003,
   "posterPath": "/znWUESPFa1QlvHii4Zc6d0pUxmH.jpg",
-  "rating": 7.8,
+  "primaryTrailer": {
+    "key": "597SnN9kOYg",
+    "language": "en",
+    "name": "LAND OF WOLVES Official Trailer (2026)",
+    "official": false,
+    "publishedAt": "2026-05-22",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 7.2,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -122,7 +282,7 @@
     }
   },
   "runtime": 100,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -132,12 +292,15 @@
   "videos": [
     {
       "key": "597SnN9kOYg",
+      "language": "en",
       "name": "LAND OF WOLVES Official Trailer (2026)",
       "official": false,
+      "publishedAt": "2026-05-22",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 8,
+  "voteCount": 10,
   "watchProviders": {
     "US": {
       "ads": [
@@ -219,11 +382,6 @@
           "id": 192,
           "logoPath": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
           "name": "YouTube"
-        },
-        {
-          "id": 538,
-          "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-          "name": "Plex"
         }
       ]
     }

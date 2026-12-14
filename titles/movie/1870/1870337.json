@@ -60,6 +60,24 @@
       "id": 6726581,
       "name": "Michele Longo",
       "profilePath": null
+    },
+    {
+      "character": "Antonella Ippolito",
+      "id": 6726582,
+      "name": "Luigia Milillo",
+      "profilePath": null
+    },
+    {
+      "character": "Don Antonio",
+      "id": 6726584,
+      "name": "Luca Mastrolitti",
+      "profilePath": null
+    },
+    {
+      "character": "EX Moglie Leonardo",
+      "id": 6726587,
+      "name": "Gesi Bianco",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -74,7 +92,96 @@
   "externalIds": {
     "imdbId": "tt4344444"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Giulio Antonio Parente"
+    ],
+    "networks": [],
+    "posters": [
+      "/iNzF3oLTJ5XoeIORl73iJ1PAfeC.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 19345,
+        "posterPath": "/iAlUN6XFuvSz1it58aH2cuEITrt.jpg",
+        "title": "Black Widow",
+        "type": "movie"
+      },
+      {
+        "id": 46041,
+        "posterPath": "/hWC6UXgbQZ7HNWbsD95F8gIoll5.jpg",
+        "title": "The Quiller Memorandum",
+        "type": "movie"
+      },
+      {
+        "id": 26654,
+        "posterPath": "/kzVULA1agXKgi5cc2fbyWiDKiuF.jpg",
+        "title": "Conflict",
+        "type": "movie"
+      },
+      {
+        "id": 17131,
+        "posterPath": "/wMUEEEdqKWIN9BxcSFx3dlFb7i1.jpg",
+        "title": "The Glass Key",
+        "type": "movie"
+      },
+      {
+        "id": 1128547,
+        "posterPath": "/mnNYETN1kxmf3DbUSDTGGaUBEHs.jpg",
+        "title": "Islands",
+        "type": "movie"
+      },
+      {
+        "id": 25386,
+        "posterPath": "/4W6uCqZK8X2JSmq3iD5sboJO8XP.jpg",
+        "title": "The 39 Steps",
+        "type": "movie"
+      },
+      {
+        "id": 1285959,
+        "posterPath": "/eiVvE3ax5BRoTOihqc591e2IJT9.jpg",
+        "title": "The Passenger",
+        "type": "movie"
+      },
+      {
+        "id": 36342,
+        "posterPath": "/xA3lvN5YLQ6VHT7OGzMXgcumDQJ.jpg",
+        "title": "Each Dawn I Die",
+        "type": "movie"
+      },
+      {
+        "id": 62789,
+        "posterPath": "/ue4OgtZ9pUvthCNH9h3vK2xeNqL.jpg",
+        "title": "Illustrious Corpses",
+        "type": "movie"
+      },
+      {
+        "id": 42530,
+        "posterPath": "/9u8Jn04HR4n2u6IQB9otYoYKAxY.jpg",
+        "title": "What's the Matter with Helen?",
+        "type": "movie"
+      },
+      {
+        "id": 15360,
+        "posterPath": "/dij60cVBL39B5t1SdGQr33APksC.jpg",
+        "title": "The Night Stalker",
+        "type": "movie"
+      },
+      {
+        "id": 34667,
+        "posterPath": "/nFAXOu7vz23YAmcCaH7YI2F7a2V.jpg",
+        "title": "Nightfall",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Giulio Antonio Parente"
+    ]
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -83,7 +190,11 @@
     }
   ],
   "id": 1870337,
-  "keywords": [],
+  "keywords": [
+    "limbo",
+    "la strada per la vita",
+    "limbo -la strada per la vita-"
+  ],
   "languages": [
     {
       "code": "it",
@@ -92,7 +203,7 @@
   ],
   "originalTitle": "LIMBO - LA STRADA PER LA VITA-",
   "overview": "",
-  "popularity": 0.1896,
+  "popularity": 0.452,
   "posterPath": "/iNzF3oLTJ5XoeIORl73iJ1PAfeC.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -120,7 +231,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,

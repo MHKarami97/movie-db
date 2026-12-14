@@ -22,7 +22,97 @@
     "instagramId": "bnl2025_film",
     "twitterId": "BNL2025_film"
   },
-  "fetchedAt": 1794895348514,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Ryuichi Iwakura"
+    ],
+    "networks": [],
+    "posters": [
+      "/tnHfUeqBv6xDQPX9PEnnpAXCgiC.jpg",
+      "/nDTGnNOR8iDn9grztoBhdkg4HJy.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 348869,
+        "posterPath": "/em1O57xmPso5qpz8FLe64atAPGq.jpg",
+        "title": "Passion",
+        "type": "movie"
+      },
+      {
+        "id": 42113,
+        "posterPath": "/h3iNimtw6HsFTtAvEDF3XYZ4Y5T.jpg",
+        "title": "The Ballad of Narayama",
+        "type": "movie"
+      },
+      {
+        "id": 101382,
+        "posterPath": "/1oRhyRvqNUAezLbxLxC4kNJV3FB.jpg",
+        "title": "Utamaro and His Five Women",
+        "type": "movie"
+      },
+      {
+        "id": 295886,
+        "posterPath": "/z8Fg0EcHvNLjvASg0h1FbwvrIXe.jpg",
+        "title": "Brotherly Love",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 547590,
+        "posterPath": "/6LSJL2KHUAxSjDTWA5V5Cr7sNNd.jpg",
+        "title": "El Chicano",
+        "type": "movie"
+      },
+      {
+        "id": 545237,
+        "posterPath": "/mSTrRgXGzu2t1jVhTexIqwSHlk7.jpg",
+        "title": "The Nest",
+        "type": "movie"
+      },
+      {
+        "id": 413452,
+        "posterPath": "/7PcdXBLsTaZKSO2aUONgPlZVriK.jpg",
+        "title": "Cardboard Boxer",
+        "type": "movie"
+      },
+      {
+        "id": 467433,
+        "posterPath": "/4DwBNsU23aI3A83Mtpj2QDmmXAH.jpg",
+        "title": "A Question of Faith",
+        "type": "movie"
+      },
+      {
+        "id": 31165,
+        "posterPath": "/2umd8KCnjamgEk9RpSUDQ9TltbW.jpg",
+        "title": "Inside I'm Dancing",
+        "type": "movie"
+      },
+      {
+        "id": 32636,
+        "posterPath": "/sYkkHsqXyUcFoLbXt4WNwnRRpT1.jpg",
+        "title": "Vanya on 42nd Street",
+        "type": "movie"
+      },
+      {
+        "id": 35030,
+        "posterPath": "/vgqmNCe9PKibdGpdWuhA6Ozuso.jpg",
+        "title": "The Young One",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Ryuichi Iwakura"
+    ]
+  },
+  "fetchedAt": 1797885701552,
   "gapDays": null,
   "genres": [
     {
@@ -40,8 +130,17 @@
   ],
   "originalTitle": "BRAND NEW LOVE",
   "overview": "",
-  "popularity": 0.1286,
+  "popularity": 0.7261,
   "posterPath": "/tnHfUeqBv6xDQPX9PEnnpAXCgiC.jpg",
+  "primaryTrailer": {
+    "key": "0ruRs16qI9E",
+    "language": "en",
+    "name": "映画『BRAND NEW LOVE』予告編",
+    "official": false,
+    "publishedAt": "2025-07-17T03:00:02.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -67,7 +166,7 @@
   },
   "releaseDates": {},
   "runtime": 84,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -77,8 +176,11 @@
   "videos": [
     {
       "key": "0ruRs16qI9E",
+      "language": "en",
       "name": "映画『BRAND NEW LOVE』予告編",
       "official": false,
+      "publishedAt": "2025-07-17T03:00:02.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

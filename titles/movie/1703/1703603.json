@@ -19,7 +19,100 @@
   "externalIds": {
     "imdbId": "tt39308444"
   },
-  "fetchedAt": 1796499933973,
+  "extra": {
+    "backdrops": [
+      "/erBcDH0fz3Zgr2DA0m79oWW4Ryg.jpg",
+      "/lEf2iA8635KtQsQHMMtuXKbXTFy.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Jeff Tomsic"
+    ],
+    "networks": [],
+    "posters": [
+      "/s06sbzsQd7WDxDUJC1ZVSWqGhml.jpg",
+      "/gUgxDNzbCXMLPCu0fsWzqnsEo86.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 17159,
+        "posterPath": "/irVU3PHIdg36Rh8tSKnKCdmHLEO.jpg",
+        "title": "Eddie Murphy Raw",
+        "type": "movie"
+      },
+      {
+        "id": 1244705,
+        "posterPath": "/qiLCOoJoMrheVzbgrurjp57upf8.jpg",
+        "title": "Adam Sandler: Love You",
+        "type": "movie"
+      },
+      {
+        "id": 355178,
+        "posterPath": "/bZji0NPuue5QkO9K5ypvb4CoRnj.jpg",
+        "title": "Amy Schumer: Live at the Apollo",
+        "type": "movie"
+      },
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 1262852,
+        "posterPath": "/5ntu2EZsk1HDaV7OjhZJT7OumSt.jpg",
+        "title": "Jimmy Carr: Natural Born Killer",
+        "type": "movie"
+      },
+      {
+        "id": 517596,
+        "posterPath": "/ykIpbOWvqx3Jz6oMFss5ldIVkfU.jpg",
+        "title": "Adam Sandler: 100% Fresh",
+        "type": "movie"
+      },
+      {
+        "id": 459295,
+        "posterPath": "/bvTyPBdS4tiJ4Nv2zPnT9kAjSoD.jpg",
+        "title": "Sarah Silverman: A Speck of Dust",
+        "type": "movie"
+      },
+      {
+        "id": 185574,
+        "posterPath": "/4roFbQgNik1M8oTN7anqihfNF2i.jpg",
+        "title": "Louis C.K.: Oh My God",
+        "type": "movie"
+      },
+      {
+        "id": 508933,
+        "posterPath": "/mTGuQL74RnxHvTUmBTIAR4h2xmL.jpg",
+        "title": "Ricky Gervais: Humanity",
+        "type": "movie"
+      },
+      {
+        "id": 1417677,
+        "posterPath": "/vBdVi94tI9AH3oNgNtVuHc6vYu7.jpg",
+        "title": "Bill Burr: Drop Dead Years",
+        "type": "movie"
+      },
+      {
+        "id": 542694,
+        "posterPath": "/copmXyrJzSCyODgcchPgGAjssk7.jpg",
+        "title": "Bert Kreischer: Secret Time",
+        "type": "movie"
+      },
+      {
+        "id": 973164,
+        "posterPath": "/ry2HDP5KyEV3R7htXlFAeQbbXgf.jpg",
+        "title": "Ricky Gervais: SuperNature",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Hannah Berner"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -28,7 +121,10 @@
     }
   ],
   "id": 1703603,
-  "keywords": [],
+  "keywords": [
+    "stand-up comedy",
+    "comedy special"
+  ],
   "languages": [
     {
       "code": "en",
@@ -37,8 +133,17 @@
   ],
   "originalTitle": "Hannah Berner: None of My Business",
   "overview": "Follows Hannah Berner as she questions her future, exposes her unorthodox career path, dishes dating secrets and admits she's \"part-time hot.\"",
-  "popularity": 0.7333,
+  "popularity": 0.5913,
   "posterPath": "/s06sbzsQd7WDxDUJC1ZVSWqGhml.jpg",
+  "primaryTrailer": {
+    "key": "tGFQWsMomVk",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-05-21",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7.2,
   "regionGaps": {
     "AE": {
@@ -68,7 +173,7 @@
     }
   },
   "runtime": 52,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -78,8 +183,11 @@
   "videos": [
     {
       "key": "tGFQWsMomVk",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-05-21",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
@@ -103,11 +211,6 @@
       "ads": [],
       "buy": [],
       "flatrate": [
-        {
-          "id": 337,
-          "logoPath": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-          "name": "Disney Plus"
-        },
         {
           "id": 15,
           "logoPath": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",

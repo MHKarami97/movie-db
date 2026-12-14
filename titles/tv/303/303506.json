@@ -60,6 +60,24 @@
       "id": 1658652,
       "name": "Eneko Sagardoy",
       "profilePath": "/rDVddEvLjCMSdR9Uu7zFds2pQEz.jpg"
+    },
+    {
+      "character": "",
+      "id": 1928187,
+      "name": "Paula Usero",
+      "profilePath": "/j632HcbVgMvUSzbiK8r6JwMKwXD.jpg"
+    },
+    {
+      "character": "",
+      "id": 589779,
+      "name": "Nao Albet",
+      "profilePath": "/pgYEo13UvxcFWEv9hBvlcMIyzeD.jpg"
+    },
+    {
+      "character": "",
+      "id": 1331701,
+      "name": "Albert Pla",
+      "profilePath": "/zND6odCRSkLJMWxpy1QfCk7axtA.jpg"
     }
   ],
   "companies": [
@@ -136,12 +154,117 @@
       }
     ]
   },
-  "externalIds": {},
-  "fetchedAt": 1796965654073,
+  "externalIds": {
+    "imdbId": "tt38754060"
+  },
+  "extra": {
+    "backdrops": [],
+    "creators": [
+      "Sergio G. Sánchez"
+    ],
+    "directors": [
+      "Sergio G. Sánchez",
+      "Pedro Martín Calero"
+    ],
+    "episodesCount": 7,
+    "homepage": "https://www.netflix.com/title/81787657",
+    "networks": [
+      "Netflix"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 80335,
+        "posterPath": "/6GTzd7ZeivgBOrIn45720nsq0TU.jpg",
+        "title": "Homecoming",
+        "type": "tv"
+      },
+      {
+        "id": 116761,
+        "posterPath": "/ebXgoq33gsIC3ULeX53gZKN86No.jpg",
+        "title": "Julia",
+        "type": "tv"
+      },
+      {
+        "id": 74428,
+        "posterPath": "/sqe3I68PRfHig0lgiDUrWVEVlsk.jpg",
+        "title": "Rosario Tijeras (Mexico)",
+        "type": "tv"
+      },
+      {
+        "id": 13040,
+        "posterPath": "/bT3ZbAF2tsQ6poF373QcsHI5j8N.jpg",
+        "title": "Muchachitas como tú",
+        "type": "tv"
+      },
+      {
+        "id": 32702,
+        "posterPath": "/ipH8hykZHXhGWPeD75etXLttq4E.jpg",
+        "title": "A Corazón Abierto",
+        "type": "tv"
+      },
+      {
+        "id": 2199,
+        "posterPath": "/vfG5gafbtxtfMvgDdNi56evx4Og.jpg",
+        "title": "Tales of the Unexpected",
+        "type": "tv"
+      },
+      {
+        "id": 12861,
+        "posterPath": "/l1ufpjYSfQ0yqf860oXmlIaFS1M.jpg",
+        "title": "Amigas y Rivales",
+        "type": "tv"
+      },
+      {
+        "id": 18350,
+        "posterPath": "/5l9c4cjcauBpogEqaVbsITHA47K.jpg",
+        "title": "Atrévete a Soñar",
+        "type": "tv"
+      },
+      {
+        "id": 3828,
+        "posterPath": "/elvCmYxmwVzv2va3rLKponOJOfm.jpg",
+        "title": "Hill Street Blues",
+        "type": "tv"
+      },
+      {
+        "id": 10370,
+        "posterPath": "/AmOBNQXTMPsi3NvcadHxfM4xEVZ.jpg",
+        "title": "The Hitchhiker",
+        "type": "tv"
+      },
+      {
+        "id": 44824,
+        "posterPath": "/uA5nvnaSBr6SIqPPgSeIPZMRKtC.jpg",
+        "title": "Forbidden Love",
+        "type": "tv"
+      },
+      {
+        "id": 62552,
+        "posterPath": "/3vYFr3aKxWKNDbvjO29p0Bbpc5p.jpg",
+        "title": "Lo imperdonable",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": [
+      "Sergio G. Sánchez",
+      "Guillem Clua"
+    ]
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
   "id": 303506,
-  "keywords": [],
+  "keywords": [
+    "podcaster"
+  ],
   "languages": [
     {
       "code": "es",
@@ -158,8 +281,8 @@
     "seasonNumber": 1
   },
   "originalTitle": "En el círculo del asesino",
-  "overview": "",
-  "popularity": 1.8988,
+  "overview": "A podcaster and a veteran reporter look back at Spain's first modern serial killer, who preyed on women along the Mediterranean coast in the 1990s.",
+  "popularity": 1.3471,
   "posterPath": null,
   "primaryTrailer": null,
   "rating": 0,
@@ -200,7 +323,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2027-02-12",
@@ -211,10 +334,10 @@
       "seasonNumber": 1
     }
   ],
-  "status": "Planned",
+  "status": "In Production",
   "tagline": "",
   "theatricalDate": null,
-  "title": "In the Murderer’s Circle",
+  "title": "Echoes of a Killer",
   "translations": {},
   "type": "tv",
   "videos": [],

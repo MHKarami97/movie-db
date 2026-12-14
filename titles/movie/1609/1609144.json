@@ -50,7 +50,100 @@
   "externalIds": {
     "imdbId": "tt38566773"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/wjYSbcrK3OdRyZEKWp043HvEXfX.jpg"
+    ],
+    "collection": "Purché finisca bene",
+    "creators": [],
+    "directors": [
+      "Ago Panini"
+    ],
+    "networks": [],
+    "posters": [
+      "/epxdQEEPe70ew9THfheqrVOEPPe.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 463252,
+        "posterPath": "/tnrjUwRVzKriT3dKHRVQutfzYH3.jpg",
+        "title": "My Favorite Wedding",
+        "type": "movie"
+      },
+      {
+        "id": 932430,
+        "posterPath": "/zVgRfuBvsFTU4mFvDt1Qlqo1CRo.jpg",
+        "title": "Prom Pact",
+        "type": "movie"
+      },
+      {
+        "id": 49455,
+        "posterPath": "/vHPJGFP7UONECmRW1blxcJ5clJ6.jpg",
+        "title": "The Short & Curlies",
+        "type": "movie"
+      },
+      {
+        "id": 809340,
+        "posterPath": "/oz71mRn4UeiE7wr7KV5mUwsncA3.jpg",
+        "title": "Her Pen Pal",
+        "type": "movie"
+      },
+      {
+        "id": 366017,
+        "posterPath": "/b2G8efmhPl8hXtQCCmWXNuXRjF6.jpg",
+        "title": "You Cast A Spell On Me",
+        "type": "movie"
+      },
+      {
+        "id": 173557,
+        "posterPath": "/2wwRnQQ4KLgmc24Y7fr8FqP2IER.jpg",
+        "title": "The Seven Year Hitch",
+        "type": "movie"
+      },
+      {
+        "id": 46064,
+        "posterPath": "/5oWZJChuObK0STDK3FiPNgxzFfr.jpg",
+        "title": "Den Brother",
+        "type": "movie"
+      },
+      {
+        "id": 298317,
+        "posterPath": "/ffNqpSglkigE2eIVFGSXUYihFCN.jpg",
+        "title": "My Boyfriends' Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 1142767,
+        "posterPath": "/uXjZ75x4hoR3FaSnGfot1PKQasV.jpg",
+        "title": "Bringing Christmas Home",
+        "type": "movie"
+      },
+      {
+        "id": 795980,
+        "posterPath": "/50dVUPdEI1qWhiTnIWN3NIZqftn.jpg",
+        "title": "As Luck Would Have It",
+        "type": "movie"
+      },
+      {
+        "id": 377428,
+        "posterPath": "/2iU19KivcXMk27837pwsVv6wcTj.jpg",
+        "title": "All Things Valentine",
+        "type": "movie"
+      },
+      {
+        "id": 43735,
+        "posterPath": "/jxzR92vsqUBcBaYKpxE397i0Da7.jpg",
+        "title": "The Nanny Express",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Luca Monesi",
+      "Sara Cavosi"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -69,11 +162,34 @@
   "id": 1609144,
   "keywords": [],
   "languages": [],
+  "omdb": {
+    "actors": [
+      "Giuseppe Zeno",
+      "Clotilde Sabatino",
+      "Alex Cendron"
+    ],
+    "country": "Italy",
+    "director": "Ago Panini",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt38566773",
+    "imdbVotes": 13,
+    "language": "Italian",
+    "plot": "It follows a man who has lost everything, because of his character and his obsession with victory. And through a team of desperate people, the underdogs par excellence, who regains balance and with it affection and love.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNmRiNGNlZWEtYzQ3MS00MGJiLWE5MTYtYTJmZDM1MTYxMmM0XkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "07 Jan 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Tempi supplementari",
   "overview": "",
-  "popularity": 0.737,
+  "popularity": 1.6475,
   "posterPath": "/epxdQEEPe70ew9THfheqrVOEPPe.jpg",
-  "rating": 4,
+  "primaryTrailer": null,
+  "rating": 4.3,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -98,7 +214,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -106,6 +222,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 6,
+  "voteCount": 7,
   "watchProviders": {}
 }

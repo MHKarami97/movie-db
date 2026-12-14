@@ -1,5 +1,5 @@
 {
-  "backdropPath": null,
+  "backdropPath": "/8mtIT2qdrN5WmhxKdSge4o1cAWl.jpg",
   "cast": [
     {
       "character": "",
@@ -12,22 +12,151 @@
       "id": 1174467,
       "name": "Bao Jianfeng",
       "profilePath": "/uxcM72kcp4YUTic8sQz8vBSceR9.jpg"
+    },
+    {
+      "character": "",
+      "id": 17433,
+      "name": "Badema",
+      "profilePath": "/8m2QvlbJH6385UQKeXzY8gNlrbt.jpg"
+    },
+    {
+      "character": "",
+      "id": 1336317,
+      "name": "Bao Yin Ni Mu Hu",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 5062449,
+      "name": "Shao Haolin",
+      "profilePath": "/1bo8xQwoZZcy7oSlRcF1iYPTK7B.jpg"
+    },
+    {
+      "character": "",
+      "id": 3297922,
+      "name": "Huailong Li",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6707553,
+      "name": "张馨元",
+      "profilePath": "/bsO1zQS4pGHlepqTs1pbObgfYuy.jpg"
     }
   ],
   "companies": [],
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1796017306225,
+  "extra": {
+    "backdrops": [
+      "/8mtIT2qdrN5WmhxKdSge4o1cAWl.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Luna Wang"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 41362,
+        "posterPath": "/txLRWBOjPISJ8NNypcNqeejMs2b.jpg",
+        "title": "Princess",
+        "type": "movie"
+      },
+      {
+        "id": 408355,
+        "posterPath": "/yCV6x3ovzdPEF8LC7JmTr0wOxs3.jpg",
+        "title": "Throne of Elves",
+        "type": "movie"
+      },
+      {
+        "id": 555457,
+        "posterPath": "/vIFyMT7HIUdfYPqgjsFsXlbaVZx.jpg",
+        "title": "Four Kids and It",
+        "type": "movie"
+      },
+      {
+        "id": 830027,
+        "posterPath": "/uXq56XNfgRgBdCW65K6goiMUr3o.jpg",
+        "title": "A Fairy Tale After All",
+        "type": "movie"
+      },
+      {
+        "id": 33321,
+        "posterPath": "/eJ6ciRPyZrAMjlEoJDbSZjw5uxB.jpg",
+        "title": "The Dirt Bike Kid",
+        "type": "movie"
+      },
+      {
+        "id": 15909,
+        "posterPath": "/1KCgtq413cBz1qgMT0gkPX67xzZ.jpg",
+        "title": "Kermit's Swamp Years",
+        "type": "movie"
+      },
+      {
+        "id": 30923,
+        "posterPath": "/kpXmXjqeyuSYCtNuGMytWQLdKX.jpg",
+        "title": "Alice in Wonderland",
+        "type": "movie"
+      },
+      {
+        "id": 1001884,
+        "posterPath": "/AnfXxsoLBS6JDpu65vHsEvEcWSA.jpg",
+        "title": "Dashing Through the Snow",
+        "type": "movie"
+      },
+      {
+        "id": 72984,
+        "posterPath": "/t7JGa8XRHtBgDcIOnQp9ZMJu5yr.jpg",
+        "title": "Hansel and Gretel",
+        "type": "movie"
+      },
+      {
+        "id": 1047431,
+        "posterPath": "/tJgCmwkf2ytEHYHv8vH3QtRGVPW.jpg",
+        "title": "Prancer: A Christmas Tale",
+        "type": "movie"
+      },
+      {
+        "id": 1358305,
+        "posterPath": "/wZDLyFkI9YtBg1lSL4G9RUtCYIg.jpg",
+        "title": "A Tooth Fairy Tale",
+        "type": "movie"
+      },
+      {
+        "id": 51885,
+        "posterPath": "/hdaNnfexnCqQswV1q2gVo8BYtff.jpg",
+        "title": "The Sun Also Rises",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Luna Wang"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 14,
+      "name": "Fantasy"
+    },
+    {
+      "id": 10751,
+      "name": "Family"
+    }
+  ],
   "id": 1853979,
   "keywords": [],
   "languages": [],
   "originalTitle": "我们的太空",
   "overview": "",
-  "popularity": 0.6252,
-  "posterPath": null,
+  "popularity": 1.329,
+  "posterPath": "/1kMyMnrYkzecrdwUaK4GGMHw3ac.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -38,7 +167,7 @@
     "CN": {
       "digitalDate": null,
       "gapDays": null,
-      "theatricalDate": null
+      "theatricalDate": "2027-01-19"
     },
     "GB": {
       "digitalDate": null,
@@ -51,12 +180,16 @@
       "theatricalDate": null
     }
   },
-  "releaseDates": {},
+  "releaseDates": {
+    "CN": {
+      "theatrical": "2027-01-19"
+    }
+  },
   "runtime": null,
-  "schemaVersion": 2,
-  "status": "Released",
+  "schemaVersion": 5,
+  "status": "In Production",
   "tagline": "",
-  "theatricalDate": null,
+  "theatricalDate": "2027-01-19",
   "title": "我们的太空",
   "translations": {},
   "type": "movie",

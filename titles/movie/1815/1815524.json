@@ -15,8 +15,95 @@
     }
   ],
   "digitalDate": null,
-  "externalIds": {},
-  "fetchedAt": 1795286075847,
+  "externalIds": {
+    "imdbId": "tt53309736"
+  },
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "domenico antonacci"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 758879,
+        "posterPath": "/xhRbfdGRcEv6RUiAfWnER2pOCcU.jpg",
+        "title": "A Castle for Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 81005,
+        "posterPath": "/9jSI7saUX9Qz0JLh19jX2ulEwL7.jpg",
+        "title": "Jack the Giant Slayer",
+        "type": "movie"
+      },
+      {
+        "id": 16068,
+        "posterPath": "/bIhOn8xKsOQGjiNCQ8sKoQyYmNa.jpg",
+        "title": "Babylon 5: The Legend of the Rangers - To Live and Die in Starlight",
+        "type": "movie"
+      },
+      {
+        "id": 25694,
+        "posterPath": "/k4hlsqfhEtTrEtiDE647qxTR6PI.jpg",
+        "title": "Alice in Wonderland",
+        "type": "movie"
+      },
+      {
+        "id": 776561,
+        "posterPath": "/xJtBlQIJaioDugwl5ZQbgrMRSi5.jpg",
+        "title": "Strawberry Mansion",
+        "type": "movie"
+      },
+      {
+        "id": 245842,
+        "posterPath": "/sZ3ZxAjy26ZEo3WM4JFdOkoE5sS.jpg",
+        "title": "The King's Daughter",
+        "type": "movie"
+      },
+      {
+        "id": 324544,
+        "posterPath": "/dDlfjR7gllmr8HTeN6rfrYhTdwX.jpg",
+        "title": "In the Lost Lands",
+        "type": "movie"
+      },
+      {
+        "id": 42001,
+        "posterPath": "/gWXeEzpOavcmv1Ca8sjqkorfuIO.jpg",
+        "title": "The Princess and the Goblin",
+        "type": "movie"
+      },
+      {
+        "id": 59860,
+        "posterPath": "/dcbqyycrWA56HXq5lm41HYuED8Y.jpg",
+        "title": "Monte Carlo",
+        "type": "movie"
+      },
+      {
+        "id": 25132,
+        "posterPath": "/mgVuriiCXK1cGoXzZD7kO9w28DF.jpg",
+        "title": "Shorts",
+        "type": "movie"
+      },
+      {
+        "id": 847,
+        "posterPath": "/pAIRGMIdN7ZdZhflazdV2ezuJ9f.jpg",
+        "title": "Willow",
+        "type": "movie"
+      },
+      {
+        "id": 290595,
+        "posterPath": "/ekHPrneEoa1EoDclWdillOKznqM.jpg",
+        "title": "The Huntsman: Winter's War",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -29,7 +116,14 @@
     }
   ],
   "id": 1815524,
-  "keywords": [],
+  "keywords": [
+    "italy",
+    "legend",
+    "castle",
+    "medieval",
+    "albino",
+    "girl"
+  ],
   "languages": [
     {
       "code": "it",
@@ -38,9 +132,10 @@
   ],
   "originalTitle": "Azzurrina – Oltre il tempo",
   "overview": "",
-  "popularity": 0.5686,
+  "popularity": 0.4376,
   "posterPath": "/2t4vd35oC0bFCYbvUPPwQyeALez.jpg",
-  "rating": 2.5,
+  "primaryTrailer": null,
+  "rating": 2.4,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -65,7 +160,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -73,6 +168,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 5,
+  "voteCount": 6,
   "watchProviders": {}
 }

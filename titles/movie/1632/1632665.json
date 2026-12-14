@@ -15,6 +15,12 @@
     },
     {
       "character": "",
+      "id": 85522,
+      "name": "Abbas",
+      "profilePath": "/gxIFUlmgoRHBHdSABjJi2lWxkIJ.jpg"
+    },
+    {
+      "character": "",
       "id": 1295762,
       "name": "Keerthy Suresh",
       "profilePath": "/fTdgSinsAitdujBBEUEA72GY0pv.jpg"
@@ -59,7 +65,99 @@
   "externalIds": {
     "imdbId": "tt41149696"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Anil Ravipudi"
+    ],
+    "networks": [],
+    "posters": [
+      "/m6QQ7RcgG0Hw8jyvBDFfVmIx5Qd.jpg",
+      "/jap5WejhP3RqDa9i0Yiv1qQPWyS.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 11286,
+        "posterPath": "/lt7UL1WfqqNkJCi6pITdAA7oSsl.jpg",
+        "title": "The Cannonball Run",
+        "type": "movie"
+      },
+      {
+        "id": 262227,
+        "posterPath": "/gu3bzAFuQH3fZEFnCsj9uWGZH0v.jpg",
+        "title": "Race Gurram",
+        "type": "movie"
+      },
+      {
+        "id": 333876,
+        "posterPath": "/imy349BY9TwqCmV5i4HemRBfO1y.jpg",
+        "title": "Son of Satyamurthy",
+        "type": "movie"
+      },
+      {
+        "id": 638134,
+        "posterPath": "/gtwqIYSOCRwEndZTg9s6iWjEZc1.jpg",
+        "title": "Pets United",
+        "type": "movie"
+      },
+      {
+        "id": 353595,
+        "posterPath": "/x7RowYDdokZgb8yW2cAlOS70JiK.jpg",
+        "title": "LEGO DC Comics Super Heroes: Justice League - Attack of the Legion of Doom!",
+        "type": "movie"
+      },
+      {
+        "id": 981848,
+        "posterPath": "/5Z9KqbOA8WbInbmB0TsO62L7QIy.jpg",
+        "title": "Double Threat",
+        "type": "movie"
+      },
+      {
+        "id": 513736,
+        "posterPath": "/8BqoJXMhrV9KfKmodPtyi67VgBG.jpg",
+        "title": "LEGO DC Comics Super Heroes: Aquaman - Rage of Atlantis",
+        "type": "movie"
+      },
+      {
+        "id": 726739,
+        "posterPath": "/4BgSWFMW2MJ0dT5metLzsRWO7IJ.jpg",
+        "title": "Cats & Dogs 3: Paws Unite",
+        "type": "movie"
+      },
+      {
+        "id": 39180,
+        "posterPath": "/29iKqRGRcNqhrT710ohxVq5WwcE.jpg",
+        "title": "See Spot Run",
+        "type": "movie"
+      },
+      {
+        "id": 401650,
+        "posterPath": "/jDixhOwE3MszqEdZ87464mMaESB.jpg",
+        "title": "DC Super Hero Girls: Hero of the Year",
+        "type": "movie"
+      },
+      {
+        "id": 50327,
+        "posterPath": "/muzQuNYEQfZEPIN7G5shtKKT3fP.jpg",
+        "title": "To Grandmother's House We Go",
+        "type": "movie"
+      },
+      {
+        "id": 54540,
+        "posterPath": "/k3IHj3utp8m0X1KpNHyfOIsypE1.jpg",
+        "title": "Beverly Hills Chihuahua 2",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Anil Ravipudi",
+      "S. Krishna"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -83,10 +181,31 @@
       "name": "Telugu"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Venkatesh Daggubati",
+      "Keerthy Suresh",
+      "Krithi Shetty"
+    ],
+    "country": "India",
+    "director": "Anil Ravipudi",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Comedy",
+      "Family"
+    ],
+    "imdbId": "tt41149696",
+    "language": "Telugu",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjQyNjAwYzctOGQ5ZS00NWZiLWJhZmEtMzEwMWUyYWY3ODIxXkEyXkFqcGc@._V1_QL75_UY562_CR22,0,380,562_.jpg",
+    "writers": [],
+    "year": "2027"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "జనవరి 12 విడుదల",
   "overview": "Two army officers and best friends, Venkat Reddy and Bal Reddy, are very efficient in handling crises situations regarding national defense. When Bal Reddy returns to his native village, he encounters an unexpected rift in within a family divided by tradition, identity, and pride. Venkat Reddy steps in to heal the growing rift, but faces unimaginable difficulties in the process.",
-  "popularity": 1.5195,
-  "posterPath": null,
+  "popularity": 2.4218,
+  "posterPath": "/m6QQ7RcgG0Hw8jyvBDFfVmIx5Qd.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -116,7 +235,7 @@
     }
   },
   "runtime": 150,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": "2027-01-12",

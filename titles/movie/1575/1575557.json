@@ -39,7 +39,96 @@
     "imdbId": "tt36944448",
     "wikidataId": "Q138301934"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/Al239m1zryoA6HCIn7pNY9zT56m.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Marco Castaldi"
+    ],
+    "networks": [],
+    "posters": [
+      "/kI0bfCgLTyeizvLyR0x1QM5cn4s.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 380225,
+        "posterPath": "/pSVdOFu22jGWRHyCoJwIJTYuDBD.jpg",
+        "title": "Like Crazy",
+        "type": "movie"
+      },
+      {
+        "id": 42269,
+        "posterPath": "/zGGWYpiKNwjpKxelPxOMqJnUgDs.jpg",
+        "title": "We All Loved Each Other So Much",
+        "type": "movie"
+      },
+      {
+        "id": 1541477,
+        "posterPath": "/4Gw8ukw5aAUP1uzNtYZ0CNTUy5A.jpg",
+        "title": "You, Me, Us",
+        "type": "movie"
+      },
+      {
+        "id": 433503,
+        "posterPath": "/5D9mvVo7nJ7YYZXoNKQiABYAR55.jpg",
+        "title": "The House of Tomorrow",
+        "type": "movie"
+      },
+      {
+        "id": 624484,
+        "posterPath": "/kkXak83SO83ASJoSyu7Nlf9MSXI.jpg",
+        "title": "The Predators",
+        "type": "movie"
+      },
+      {
+        "id": 19413,
+        "posterPath": "/rl2wUqZAZSEXymyvH3U7onEQfMN.jpg",
+        "title": "Ugly, Dirty and Bad",
+        "type": "movie"
+      },
+      {
+        "id": 889598,
+        "posterPath": "/hQPk5oULFxeezq5Viq9SqjLoeDG.jpg",
+        "title": "An Irish Goodbye",
+        "type": "movie"
+      },
+      {
+        "id": 1220515,
+        "posterPath": "/uDMrdPAQHjvbSxFiYrWWVE3dYrD.jpg",
+        "title": "Treasure",
+        "type": "movie"
+      },
+      {
+        "id": 419459,
+        "posterPath": "/p7RVsyi67S95RyNJjX99E1MaOsA.jpg",
+        "title": "Landline",
+        "type": "movie"
+      },
+      {
+        "id": 88057,
+        "posterPath": "/lRDn3rLSYPiLPurOOWYy3iCMFet.jpg",
+        "title": "A Beginner's Guide to Endings",
+        "type": "movie"
+      },
+      {
+        "id": 542714,
+        "posterPath": "/b7tHjke4TIaFWuzg26FwsACHUUC.jpg",
+        "title": "Sometimes Always Never",
+        "type": "movie"
+      },
+      {
+        "id": 43609,
+        "posterPath": "/aO4tSR7YdVUhM7QyXMRlNWNYGcg.jpg",
+        "title": "My Own Love Song",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -59,10 +148,37 @@
       "name": "Italian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Beatrice Arnera",
+      "Raoul Bova",
+      "Margherita Di Rauso"
+    ],
+    "country": "Italy",
+    "director": "Marco Castaldi",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt36944448",
+    "imdbVotes": 24,
+    "language": "Italian",
+    "plot": "The theme of the fragility of bonds and contemporary family dynamics is the common thread between the parallel events of two couples, between unstable balances and new beginnings.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTQ0ZTY0MzEtODkzMS00ZmJlLWJlY2QtMzQ2NDY0ODQ2NGI2XkEyXkFqcGc@._V1_SX300.jpg",
+    "runtimeMinutes": 97,
+    "writers": [
+      "Luca De Bei",
+      "Chiara Laudani",
+      "Clemente Meucci"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Amici comuni",
   "overview": "",
-  "popularity": 0.6074,
+  "popularity": 1.2693,
   "posterPath": "/6tLRcsrHDpdBZQSJI234Mc3rTub.jpg",
+  "primaryTrailer": null,
   "rating": 4.8,
   "regionGaps": {
     "AE": {
@@ -88,7 +204,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

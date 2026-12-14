@@ -87,7 +87,99 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/6B9X8wp9XvjlucbWi03c94AMK0y.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Claudio Del Falco"
+    ],
+    "networks": [],
+    "posters": [
+      "/zdn5QgBLdPtKjKKJ55g7DyvjKst.jpg",
+      "/1K4p0wR08CTpBs6uCRRfQZrqDae.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 70387,
+        "posterPath": "/2RqnEBkdOjSF1E8NsQQmtQATXgW.jpg",
+        "title": "A Man Called Sledge",
+        "type": "movie"
+      },
+      {
+        "id": 52916,
+        "posterPath": "/pbM3vxFTYIpz6BZg4OP5S9f5mKo.jpg",
+        "title": "Sabata",
+        "type": "movie"
+      },
+      {
+        "id": 90720,
+        "posterPath": "/bdoM24jbpxMvpiS2OCjCNkJP0H8.jpg",
+        "title": "The Hellbenders",
+        "type": "movie"
+      },
+      {
+        "id": 81270,
+        "posterPath": "/uGhH5hd0wqfWLw1P5Xr7ozKoZZ9.jpg",
+        "title": "Tepepa",
+        "type": "movie"
+      },
+      {
+        "id": 61594,
+        "posterPath": "/kqakl71MiIHvtStOBEyBejHdrtp.jpg",
+        "title": "The Grand Duel",
+        "type": "movie"
+      },
+      {
+        "id": 32142,
+        "posterPath": "/qq9fkHnSbzzEVWOcnflwzcKpTRF.jpg",
+        "title": "Barquero",
+        "type": "movie"
+      },
+      {
+        "id": 19946,
+        "posterPath": "/9hX2IlU9trlVThCV5fe0n3fBvcU.jpg",
+        "title": "A Man Called Blade",
+        "type": "movie"
+      },
+      {
+        "id": 884315,
+        "posterPath": "/xfwHIY865AYJoFgBAYoAJLvPLO9.jpg",
+        "title": "Terror on the Prairie",
+        "type": "movie"
+      },
+      {
+        "id": 90015,
+        "posterPath": "/lL6y17DDsiO0NCcfFhUqApY9Bb5.jpg",
+        "title": "Bandidos",
+        "type": "movie"
+      },
+      {
+        "id": 46570,
+        "posterPath": "/vvhnbqZmnu3D2LGxSj2bIUZKW3k.jpg",
+        "title": "Today We Kill, Tomorrow We Die!",
+        "type": "movie"
+      },
+      {
+        "id": 83124,
+        "posterPath": "/9USuV1t7fouQ8ObLXJ86OnsbIGt.jpg",
+        "title": "Light the Fuse… Sartana Is Coming",
+        "type": "movie"
+      },
+      {
+        "id": 40141,
+        "posterPath": "/vR071DK3PNAkApOTkPW4PPGBdCQ.jpg",
+        "title": "Massacre Time",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Claudio Del Falco"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -96,7 +188,9 @@
     }
   ],
   "id": 1705660,
-  "keywords": [],
+  "keywords": [
+    "italian western movie"
+  ],
   "languages": [
     {
       "code": "it",
@@ -105,8 +199,9 @@
   ],
   "originalTitle": "Django Undisputed 2 Justice is done",
   "overview": "",
-  "popularity": 0.8492,
+  "popularity": 0.7243,
   "posterPath": "/1K4p0wR08CTpBs6uCRRfQZrqDae.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -132,7 +227,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,

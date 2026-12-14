@@ -128,7 +128,116 @@
     "instagramId": "britishbakeoff",
     "twitterId": "britishbakeoff"
   },
-  "fetchedAt": 1796622231396,
+  "extra": {
+    "backdrops": [
+      "/jRuc6rFAEY6tEV5wc9kopEGJfuo.jpg",
+      "/ufQbcJaLoKrHO7dJfOaPLJBbrYC.jpg",
+      "/pYlppqTSGrPpt0Swlrcr1MwAwTk.jpg",
+      "/8OxOrx3jo7qsjsw3sgIKGd8oJIl.jpg",
+      "/jtuuoWauYH4akioo0YQUMWRebYg.jpg",
+      "/fKsPeZDW3xSPtehGyBCLb5Zb9nW.jpg",
+      "/4WuRwaFAne9T879qXdlPNc3vnhA.jpg",
+      "/psrUEfxIP7PwBk1vFQ9h0NSzIau.jpg"
+    ],
+    "creators": [
+      "Anna Beattie"
+    ],
+    "directors": [],
+    "episodesCount": 100,
+    "homepage": "https://www.channel4.com/programmes/the-great-british-bake-off",
+    "lastAirDate": "2026-11-24",
+    "networks": [
+      "Channel 4"
+    ],
+    "posters": [
+      "/zZBzkM3XXZHOauKlHSv3Vg6e4iZ.jpg",
+      "/bG51CdS25evMAdilV4oYkQx5sGn.jpg",
+      "/xzVGm4omtpVuyDsaYQiTeGpgsj.jpg",
+      "/lriBkOjU8Ngzme1Ooj2qH2DsTLs.jpg",
+      "/mQlz8mflmLqXcrsFajcB1djlxO5.jpg",
+      "/uPkA3Va4JpoleSYMDugJYfmmTH2.jpg",
+      "/qUZE7Qvm8bmkgVL3D6jSRBbbngX.jpg",
+      "/oU2msrZb6Tlm1HngXTVYbGi8h20.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 34549,
+        "posterPath": "/bNa02AorKSBRfWfVPmsL7SJrdfs.jpg",
+        "title": "The Great British Bake Off",
+        "type": "tv"
+      },
+      {
+        "id": 158646,
+        "posterPath": "/nDohKinqCX0EudNNstxYWI730jI.jpg",
+        "title": "Is It Cake?",
+        "type": "tv"
+      },
+      {
+        "id": 254514,
+        "posterPath": "/yHBttKi9pU9A1FdAKL1CMACBzIp.jpg",
+        "title": "Harry Potter: Wizards of Baking",
+        "type": "tv"
+      },
+      {
+        "id": 77791,
+        "posterPath": "/3wLAkbQu2Ld1rjiEeFvHnqmO5zN.jpg",
+        "title": "Nailed It!",
+        "type": "tv"
+      },
+      {
+        "id": 80341,
+        "posterPath": "/e6acuhLK1eGaJy46uqJJE8q6MhP.jpg",
+        "title": "Sugar Rush",
+        "type": "tv"
+      },
+      {
+        "id": 57755,
+        "posterPath": "/eF6jXEiUcUtwrg3k4aI7qSTVJpR.jpg",
+        "title": "MasterChef Junior",
+        "type": "tv"
+      },
+      {
+        "id": 133090,
+        "posterPath": "/hqvELiloDxYwAv1SF0Nkg7vmbfv.jpg",
+        "title": "Baking Impossible",
+        "type": "tv"
+      },
+      {
+        "id": 17404,
+        "posterPath": "/x7g390tj73dtlGX3ajZrlQRcRpO.jpg",
+        "title": "Chopped",
+        "type": "tv"
+      },
+      {
+        "id": 4360,
+        "posterPath": "/qHTuJ9LvGlLImr7n8Rg0KaTxG9L.jpg",
+        "title": "Iron Chef America",
+        "type": "tv"
+      },
+      {
+        "id": 30745,
+        "posterPath": "/tzbSNgNrquLhXpR0M0jihkEFM0m.jpg",
+        "title": "My Kitchen Rules",
+        "type": "tv"
+      },
+      {
+        "id": 62,
+        "posterPath": "/A8pSOaknOrNCPRssEyRYsHCRLZ3.jpg",
+        "title": "The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 16395,
+        "posterPath": "/m5akdtbWznF8KpOewKyKw0C36s1.jpg",
+        "title": "MasterChef Australia",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 10,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -137,7 +246,11 @@
     }
   ],
   "id": 87012,
-  "keywords": [],
+  "keywords": [
+    "food",
+    "baking",
+    "reality competition"
+  ],
   "languages": [
     {
       "code": "en",
@@ -155,8 +268,17 @@
   "nextEpisodeToAir": null,
   "originalTitle": "The Great British Bake Off",
   "overview": "Britain's best amateur bakers compete in the iconic white tent - all united in their aim to prove their baking skills and impress judges Paul Hollywood and Prue Leith.",
-  "popularity": 24.4084,
+  "popularity": 11.9601,
   "posterPath": "/zZBzkM3XXZHOauKlHSv3Vg6e4iZ.jpg",
+  "primaryTrailer": {
+    "key": "0EGEassda6g",
+    "language": "en",
+    "name": "Trailer",
+    "official": true,
+    "publishedAt": "2017-08-22T08:23:20.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 8.1,
   "regionGaps": {
     "AE": {
@@ -195,7 +317,7 @@
     }
   },
   "runtime": 60,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2017-12-25",
@@ -295,8 +417,11 @@
   "videos": [
     {
       "key": "0EGEassda6g",
+      "language": "en",
       "name": "Trailer",
       "official": true,
+      "publishedAt": "2017-08-22T08:23:20.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

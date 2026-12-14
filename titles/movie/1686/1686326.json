@@ -49,7 +49,105 @@
   "externalIds": {
     "imdbId": "tt41559880"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/rAqFDIezocktFUtNCRqZ2wTKjUq.jpg",
+      "/1xV4Yv3Ma2Cu92GwT4tYUQCaEos.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Gustavo Cova"
+    ],
+    "homepage": "https://www.netflix.com/title/81995282",
+    "networks": [],
+    "posters": [
+      "/xjBwm6dIt3TMRPK0CFDrMVmt5TG.jpg",
+      "/yDbFSN7Jj0K4a7YFSV4OXQ4Lqhy.jpg",
+      "/yztcgz4OOw8PuiQKky6a1JLObnH.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 836919,
+        "posterPath": "/kqQfs98qAEwirmuZM48JH6ydQjb.jpg",
+        "title": "Who Are You, Charlie Brown?",
+        "type": "movie"
+      },
+      {
+        "id": 979163,
+        "posterPath": "/mnp0INIjyWt4AziWmTHgPk9IFoE.jpg",
+        "title": "Beyond Infinity: Buzz and the Journey to Lightyear",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 1236419,
+        "posterPath": "/fmOPcP8WRvm8cok4Hz3REwD7rlJ.jpg",
+        "title": "Piece by Piece",
+        "type": "movie"
+      },
+      {
+        "id": 940075,
+        "posterPath": "/ociUlULY2vZkenQqwTnwK4aq2Y1.jpg",
+        "title": "Embrace the Panda: Making Turning Red",
+        "type": "movie"
+      },
+      {
+        "id": 346401,
+        "posterPath": "/cZhguyhaCAcRCSEn1QUHPCDSKzk.jpg",
+        "title": "Daft Punk Unchained",
+        "type": "movie"
+      },
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 597965,
+        "posterPath": "/b2L91hIyRSpM59ArCCJk0U02XWv.jpg",
+        "title": "The Show Must Go On: The Queen + Adam Lambert Story",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 536841,
+        "posterPath": "/3eBZxi0xcXBnEYq4m4YTVf0eHWX.jpg",
+        "title": "Diego Maradona",
+        "type": "movie"
+      },
+      {
+        "id": 939790,
+        "posterPath": "/v8tVvNTIDL2KP7a5iLDtqF2NhNL.jpg",
+        "title": "OLIVIA RODRIGO: driving home 2 u (a SOUR film)",
+        "type": "movie"
+      },
+      {
+        "id": 417198,
+        "posterPath": "/2ScetO35rdhBIdYPXvhPJdXPUVm.jpg",
+        "title": "Voyage of Time: The IMAX Experience",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Hernán Casciari",
+      "Ariel Fernández",
+      "Gustavo Cova",
+      "Andrés Emilio"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -69,10 +167,33 @@
       "name": "Spanish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Emiliano Martínez",
+      "Agustín Aristarán",
+      "Lionel Messi"
+    ],
+    "country": "Argentina",
+    "director": "Gustavo Cova",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Documentary",
+      "Sport"
+    ],
+    "imdbId": "tt41559880",
+    "plot": "Emiliano, a dreamy boy from Mar del Plata, became the 'Dibu' we all know today, one of the great heroes of Argentine football. Written by Hernán Casciari and directed by Gustavo Cova, it tells the story of this kid who discovers h...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYWUyNzEyZWQtNjEyOS00M2RkLThmNmQtMmRlZGNlOThhNDY2XkEyXkFqcGc@._V1_QL75_UY562_CR36,0,380,562_.jpg",
+    "released": "28 May 2026",
+    "runtimeMinutes": 77,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Dibu Martínez: El pibe que ataja el tiempo",
   "overview": "Mixing animation and interviews, this film follows Emi Martínez's journey to becoming a legendary goalkeeper, from small-town Argentina to world glory.",
-  "popularity": 1.3387,
+  "popularity": 1.4163,
   "posterPath": "/xjBwm6dIt3TMRPK0CFDrMVmt5TG.jpg",
+  "primaryTrailer": null,
   "rating": 5.9,
   "regionGaps": {
     "AE": {
@@ -102,7 +223,7 @@
     }
   },
   "runtime": 77,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

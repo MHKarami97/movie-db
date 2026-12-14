@@ -35,9 +35,105 @@
   ],
   "digitalDate": "2026-04-23",
   "externalIds": {
-    "imdbId": "tt41559856"
+    "imdbId": "tt41559856",
+    "wikidataId": "Q141946555"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/x6pJGUc9hXOEjvhtDZ0W8cPOzQy.jpg",
+      "/4tshDvLSZFb7zJv5W0eglhb3XHp.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Alejandro Hartmann"
+    ],
+    "homepage": "https://haddockfilms.com",
+    "networks": [],
+    "posters": [
+      "/zZsAUMaGXi10fqEcfBqS6nuLxj0.jpg",
+      "/5uRgn0Qt7Qxs6rAfdOh2t75Oboh.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 1000194,
+        "posterPath": "/1qkIyRyXsrXaear1OdJd0QWaAkC.jpg",
+        "title": "Bank Robbers: The Last Great Heist",
+        "type": "movie"
+      },
+      {
+        "id": 603106,
+        "posterPath": "/dfxi1TZ5OwYMoz4OWjuQlcxI3VQ.jpg",
+        "title": "Capital in the Twenty-First Century",
+        "type": "movie"
+      },
+      {
+        "id": 352197,
+        "posterPath": "/qAeaTynkC8WPgna0UTTnb0WGswq.jpg",
+        "title": "Heart of a Dog",
+        "type": "movie"
+      },
+      {
+        "id": 13364,
+        "posterPath": "/4FSBT712p6OwawSqLCkloNSqMaM.jpg",
+        "title": "Deliver Us from Evil",
+        "type": "movie"
+      },
+      {
+        "id": 961722,
+        "posterPath": "/cVdkjqmIipF2DCvDwt16BRv7e9o.jpg",
+        "title": "Sidney",
+        "type": "movie"
+      },
+      {
+        "id": 84309,
+        "posterPath": "/6CbjWJpB4TowXNXykRoUzqvyfVH.jpg",
+        "title": "Marina Abramović: The Artist Is Present",
+        "type": "movie"
+      },
+      {
+        "id": 936643,
+        "posterPath": "/pQOLNPHe4rwXl3RpKNa0VWjYNLR.jpg",
+        "title": "Marvel Studios Assembled: The Making of Hawkeye",
+        "type": "movie"
+      },
+      {
+        "id": 13222,
+        "posterPath": "/7c5FUlodgZl52tMlpw2G64kqttt.jpg",
+        "title": "The Devil and Daniel Johnston",
+        "type": "movie"
+      },
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 1155770,
+        "posterPath": "/xsDb7JlPS6QnI26bTP3sREz9n0K.jpg",
+        "title": "The Pigeon Tunnel",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Lucas Bucci",
+      "Tomás Sposato"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -53,11 +149,40 @@
       "name": "Spanish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Gonzalo Abadie",
+      "Jorge Ávalos",
+      "Osvaldo Bazán"
+    ],
+    "country": "Argentina",
+    "director": "Alejandro Hartmann",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Documentary"
+    ],
+    "imdbId": "tt41559856",
+    "imdbRating": 5.8,
+    "imdbVotes": 540,
+    "language": "Spanish",
+    "plot": "A charming housewife, María de las Mercedes Bernardina Bolla Aponte de Murano, is investigated for poisoning her friends at tea time. The story about the poisoner of Monserrat.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMWUwZGU3ZGYtZmVkMi00Mzc3LTkzOWMtOTkxMmMyYmVlYjUxXkEyXkFqcGc@._V1_QL75_UY562_CR23,0,380,562_.jpg",
+    "rated": "TV-MA",
+    "released": "23 Apr 2026",
+    "runtimeMinutes": 103,
+    "writers": [
+      "Lucas Bucci",
+      "Tomás Sposato"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Yiya Murano: Muerte a la hora del té",
   "overview": "Yiya Murano poisoned her friends to cover up scams in 1970s Argentina and became a dark figure in popular culture. Freed in the 1990s, she reappeared as a pop icon. Today, her son Martín seeks to reveal her true face.",
-  "popularity": 0.8558,
+  "popularity": 1.0741,
   "posterPath": "/5uRgn0Qt7Qxs6rAfdOh2t75Oboh.jpg",
-  "rating": 7.1,
+  "primaryTrailer": null,
+  "rating": 6.9,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -86,7 +211,7 @@
     }
   },
   "runtime": 103,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -94,7 +219,7 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 7,
+  "voteCount": 8,
   "watchProviders": {
     "AE": {
       "ads": [],

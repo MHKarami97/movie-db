@@ -81,7 +81,101 @@
     "imdbId": "tt35405429",
     "wikidataId": "Q137671750"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/n2fbbUv9zSqbjgawJKLpPw064YW.jpg",
+      "/PWaFVd9BeTKBfEwvdBIgmoihKF.jpg",
+      "/oVDKXlLQ5KeE9zvWDcUX6zmoY8O.jpg",
+      "/kkudL9gPZ7pjobXd5uQScpYpCbz.jpg",
+      "/rNpZLkoSes8DrbV1yHWC2DNTdeG.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Emmanuel Patron"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 18391,
+        "posterPath": "/nREZhCfkUgl6XqMZAvd6DCbVj2c.jpg",
+        "title": "Easy Money",
+        "type": "movie"
+      },
+      {
+        "id": 467905,
+        "posterPath": "/vxMeKC7o5Gi8IHMi6lUgsdprTqv.jpg",
+        "title": "How to Make a Killing",
+        "type": "movie"
+      },
+      {
+        "id": 43267,
+        "posterPath": "/49qYMV5re5pug1ybxNQ4VUp6Owv.jpg",
+        "title": "29th Street",
+        "type": "movie"
+      },
+      {
+        "id": 1662958,
+        "posterPath": "/7HDsSxJ4Vve54cNmpk7Qtmai77n.jpg",
+        "title": "Louis C.K.: Ridiculous",
+        "type": "movie"
+      },
+      {
+        "id": 745608,
+        "posterPath": "/9JuykPCoy4JJsmoGac7CB19xWow.jpg",
+        "title": "Employee of the Month",
+        "type": "movie"
+      },
+      {
+        "id": 1516724,
+        "posterPath": "/12HNBcAUI8IdRlXfOuhWGqrTqpx.jpg",
+        "title": "Good Vibes Only",
+        "type": "movie"
+      },
+      {
+        "id": 999582,
+        "posterPath": "/1Cg4G1iQpisGXmWqns5uo4I6fPk.jpg",
+        "title": "Babes",
+        "type": "movie"
+      },
+      {
+        "id": 598133,
+        "posterPath": "/rYUbFhuHc13cET2PSrevbVC92y8.jpg",
+        "title": "The F**k-It List",
+        "type": "movie"
+      },
+      {
+        "id": 987917,
+        "posterPath": "/krA2iXd1PK1vhg4jeWfbSD4fSJi.jpg",
+        "title": "Old Dads",
+        "type": "movie"
+      },
+      {
+        "id": 40585,
+        "posterPath": "/gwUIueYeSvjQ3Ax1d2qB8H0S1qr.jpg",
+        "title": "We Will All Meet in Paradise",
+        "type": "movie"
+      },
+      {
+        "id": 173185,
+        "posterPath": "/7PbiUzPjM6ZvD9sGppBtdLcDdwx.jpg",
+        "title": "It Boy",
+        "type": "movie"
+      },
+      {
+        "id": 19489,
+        "posterPath": "/95AseMukZsjgDXC9NtgVQESAVgY.jpg",
+        "title": "Held Up",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Emmanuel Patron",
+      "Armelle Patron"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -97,9 +191,35 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "André Dussollier",
+      "Miou-Miou",
+      "Arnaud Ducret"
+    ],
+    "country": "France, Belgium",
+    "director": "Emmanuel Patron",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt35405429",
+    "imdbRating": 5.6,
+    "imdbVotes": 342,
+    "plot": "A trio of siblings faces turmoil when their parents reveal they've won the lottery but refuse to share a cent, unraveling buried secrets, unspoken tensions, and deep-seated jealousy that shake the family to its core.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODY3YzVmNjktNjllZC00YjFlLTgyZDUtYTE4NTExMmM3MTUyXkEyXkFqcGc@._V1_QL75_UY562_CR17,0,380,562_.jpg",
+    "released": "25 Feb 2026",
+    "runtimeMinutes": 86,
+    "writers": [
+      "Armelle Patron",
+      "Emmanuel Patron"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Chers parents",
   "overview": "A trio of siblings faces turmoil when their parents reveal they've won the lottery but refuse to share a cent, unraveling buried secrets, unspoken tensions, and deep-seated jealousy that shake the family to its core.",
-  "popularity": 1.2321,
+  "popularity": 1.1985,
   "posterPath": "/rOYf8JDUsCI4EoHeS2p399Q9wyi.jpg",
   "primaryTrailer": null,
   "rating": 6.2,
@@ -127,7 +247,7 @@
   },
   "releaseDates": {},
   "runtime": 86,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Families (are supposed to) do everything together!",
   "theatricalDate": null,

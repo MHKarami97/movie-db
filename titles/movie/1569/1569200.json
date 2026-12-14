@@ -10,7 +10,7 @@
     {
       "character": "",
       "id": 97369,
-      "name": "Aleksandr Robak",
+      "name": "Alexander Robak",
       "profilePath": "/a1eLJv6F91FYPRRfmBam27KOnjj.jpg"
     },
     {
@@ -22,7 +22,7 @@
     {
       "character": "",
       "id": 587910,
-      "name": "Andrey Smolyakov",
+      "name": "Andrei Smolyakov",
       "profilePath": "/AcuDKPIUa6xD3LYGqDr7gqEj3o9.jpg"
     },
     {
@@ -60,6 +60,12 @@
       "id": 1627021,
       "name": "Marina Denisova",
       "profilePath": "/7ux3xsCorFTkBxYpkASRfMiTPhO.jpg"
+    },
+    {
+      "character": "",
+      "id": 5948601,
+      "name": "Sanora Kirsanova",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -80,7 +86,95 @@
     "imdbId": "tt38786522",
     "wikidataId": "Q137783529"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Yury Bykov"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 916605,
+        "posterPath": "/bSqpOGzaKBdGkBLmcm1JJIVryYy.jpg",
+        "title": "The Infernal Machine",
+        "type": "movie"
+      },
+      {
+        "id": 30858,
+        "posterPath": "/5YopFtvwt2hJ8h3pwbl3XzXX3iE.jpg",
+        "title": "Terra Nova",
+        "type": "movie"
+      },
+      {
+        "id": 721452,
+        "posterPath": "/i4kPwXPlM1iy8Jf3S1uuLuwqQAV.jpg",
+        "title": "One Night in Bangkok",
+        "type": "movie"
+      },
+      {
+        "id": 253849,
+        "posterPath": "/6bsz5CNrgw84xsx0FTnrDt8Yuub.jpg",
+        "title": "John Doe: Vigilante",
+        "type": "movie"
+      },
+      {
+        "id": 56669,
+        "posterPath": "/gHQCFroGpj3Tj4PIU5qFu3ZnVVu.jpg",
+        "title": "Hider in the House",
+        "type": "movie"
+      },
+      {
+        "id": 256474,
+        "posterPath": "/zLqmFJWiXnkhKFmx1dbsARwNWgu.jpg",
+        "title": "In the Blood",
+        "type": "movie"
+      },
+      {
+        "id": 306482,
+        "posterPath": "/4x7gzun1Llfgt9AtMj9Jx8druIF.jpg",
+        "title": "Partisan",
+        "type": "movie"
+      },
+      {
+        "id": 1636891,
+        "posterPath": "/kQbmqipH7YvmILnB0PF8faOEcUp.jpg",
+        "title": "Mexicali",
+        "type": "movie"
+      },
+      {
+        "id": 20847,
+        "posterPath": "/jY89jWUNT53D854qY4J7T6RsywL.jpg",
+        "title": "The Needle",
+        "type": "movie"
+      },
+      {
+        "id": 51272,
+        "posterPath": "/zC2vwbgqMDEEg3jbIZZRuNSKF0X.jpg",
+        "title": "Wolfy",
+        "type": "movie"
+      },
+      {
+        "id": 13054,
+        "posterPath": "/k8lbsM0Nl0c1Qp7NnARWjS6TTRA.jpg",
+        "title": "Rise of the Footsoldier",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Yury Bykov",
+      "Savva Minaev"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -100,10 +194,36 @@
       "name": "Russian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Anna Banshchikova",
+      "Pyotr Barancheev",
+      "Artyom Bystrov"
+    ],
+    "country": "Russia",
+    "director": "Yuriy Bykov",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "imdbId": "tt38786522",
+    "language": "Russian",
+    "plot": "A mysterious man named Dmitriy Zorin arrives at the climbers camp one night, two days late, and immediately irritates everyone around him. No one knows who he is or why he's there, but he and a group of ten enthusiasts are set to ...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYmZiMjgwYjUtYTdmMS00OGQ4LWJlNWUtNjkwYTc5MTA3MjMyXkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+    "released": "03 Dec 2026",
+    "writers": [
+      "Yuriy Bykov",
+      "Savva Minaev"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Вершина",
   "overview": "A mysterious man named Dmitriy Zorin arrives at the climbers camp one night, two days late, and immediately irritates everyone around him. No one knows who he is or why he's there, but he and a group of ten enthusiasts are set to ascend to the mountain's summit under the supervision of three guides. The experienced guides know the weather is turning bad and it's best to cancel the trip, but their desire to earn money is stronger. On the way to the 5,200-meter peak, they face blizzards, avalanches, wild animals, bitter cold, and conflict. But danger is not the main obstacle for Zorin and the others, because the closer they get to the summit, the more obvious it becomes: there's no escaping yourself; it's time to face your fears and the mistakes of your past.",
-  "popularity": 2.0134,
-  "posterPath": "/sHKsjA7nHNVRUbu05gggWpdys3N.jpg",
+  "popularity": 1.3255,
+  "posterPath": "/bMWYZtF9HejUdi1NCmlPNKIWSpf.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -129,8 +249,8 @@
   },
   "releaseDates": {},
   "runtime": 90,
-  "schemaVersion": 2,
-  "status": "Post Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "Peak",

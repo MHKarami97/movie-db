@@ -98,7 +98,104 @@
   "externalIds": {
     "imdbId": "tt21410714"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/ama9va91KfqeRM3ziRbJFrF49jc.jpg"
+    ],
+    "certification": "TV-MA",
+    "creators": [
+      "William Wells"
+    ],
+    "directors": [],
+    "episodesCount": 15,
+    "lastAirDate": "2025-02-05",
+    "networks": [],
+    "posters": [
+      "/j36BL9rPb4OEgMZ7XDM3eKPKn4O.jpg",
+      "/sw2uC0QpqoyrT0gEdOBNklIermM.jpg",
+      "/uTQwtsVEs7Ezf7DuJUZ6ZQhzFLq.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 709,
+        "posterPath": "/x5O2W1JulF0TM16HEITgVNML3KS.jpg",
+        "title": "Robot Chicken",
+        "type": "tv"
+      },
+      {
+        "id": 5921,
+        "posterPath": "/rbMgK2e5HuOMqHFqBMDMahU7h4S.jpg",
+        "title": "The Life & Times of Tim",
+        "type": "tv"
+      },
+      {
+        "id": 133808,
+        "posterPath": "/mayaOgDJUn6c5ZbVPpH6OnCZGYX.jpg",
+        "title": "Ten Year Old Tom",
+        "type": "tv"
+      },
+      {
+        "id": 262657,
+        "posterPath": "/m4lklbc3fzGhTe8IxhVQ1JFV8et.jpg",
+        "title": "Shin Chan",
+        "type": "tv"
+      },
+      {
+        "id": 1542,
+        "posterPath": "/htOTzAqXEuf5rmqmmcHJG6avqde.jpg",
+        "title": "Frisky Dingo",
+        "type": "tv"
+      },
+      {
+        "id": 7985,
+        "posterPath": "/fqF6s89GdSyHTwuI4seqBrvapHR.jpg",
+        "title": "Seth MacFarlane's Cavalcade of Cartoon Comedy",
+        "type": "tv"
+      },
+      {
+        "id": 74204,
+        "posterPath": "/1Zio9w1tAd3r5Gu4d9AzTSx2hnT.jpg",
+        "title": "Big Mouth",
+        "type": "tv"
+      },
+      {
+        "id": 1434,
+        "posterPath": "/3PFsEuAiyLkWsP4GG6dIV37Q6gu.jpg",
+        "title": "Family Guy",
+        "type": "tv"
+      },
+      {
+        "id": 539,
+        "posterPath": "/ffXx3qq4eopQMof6M26tZ2yiiT3.jpg",
+        "title": "Squidbillies",
+        "type": "tv"
+      },
+      {
+        "id": 39680,
+        "posterPath": "/gxzKGspzftXVmhIquL2tYdt9ZU5.jpg",
+        "title": "China, IL",
+        "type": "tv"
+      },
+      {
+        "id": 251,
+        "posterPath": "/jCWOkfMLsT2sGHadCkmR65MWtJu.jpg",
+        "title": "Aqua Teen Hunger Force",
+        "type": "tv"
+      },
+      {
+        "id": 1433,
+        "posterPath": "/eb9sH2am9IUSQ8GhXTNAVoujk8W.jpg",
+        "title": "American Dad!",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 2,
+    "writers": [
+      "William Wells"
+    ]
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [
     {
@@ -111,7 +208,11 @@
     }
   ],
   "id": 281376,
-  "keywords": [],
+  "keywords": [
+    "satire",
+    "adult animation",
+    "sitcom"
+  ],
   "languages": [
     {
       "code": "en",
@@ -136,8 +237,17 @@
   },
   "originalTitle": "Conrad And The Dudes",
   "overview": "The three dim-witted dudes, Conrad, Professor Willy, and Doorknuckle are in for the strangest times they’re about to have.",
-  "popularity": 0.3398,
+  "popularity": 0.3067,
   "posterPath": "/j36BL9rPb4OEgMZ7XDM3eKPKn4O.jpg",
+  "primaryTrailer": {
+    "key": "PKYEVrG5RhA",
+    "language": "en",
+    "name": "Conrad And The Dudes Season 1 Trailer",
+    "official": false,
+    "publishedAt": "2025-02-06T03:46:42.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 1,
   "regionGaps": {
     "AE": {
@@ -176,7 +286,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2022-07-29",
@@ -204,20 +314,29 @@
   "videos": [
     {
       "key": "PKYEVrG5RhA",
+      "language": "en",
       "name": "Conrad And The Dudes Season 1 Trailer",
       "official": false,
+      "publishedAt": "2025-02-06T03:46:42.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "4D1BWcgOhV0",
+      "language": "en",
       "name": "Conrad and the Dudes Sneak Peek - Doorknuckle goes off topic",
       "official": false,
+      "publishedAt": "2023-12-23T21:12:20.000Z",
+      "size": 1080,
       "type": "Clip"
     },
     {
       "key": "Tw3H-UtuWDk",
+      "language": "en",
       "name": "Conrad And The Dudes Sneak Peek - Willy is not the same as he used to.",
       "official": false,
+      "publishedAt": "2023-01-09T21:00:13.000Z",
+      "size": 1080,
       "type": "Clip"
     }
   ],

@@ -65,7 +65,99 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1794261012106,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Dinesh S"
+    ],
+    "networks": [],
+    "posters": [
+      "/t2qP1HqbcbYDoPJe8p4AJPyB5oF.jpg",
+      "/fPtfcaoenIWiqlP76VP62qV1ChP.jpg",
+      "/osOA6DpO058veQaG9fN3pGOuX1h.jpg",
+      "/nTFxst8UStE9vzefpsNdVzaZ5jo.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 763148,
+        "posterPath": "/dxWHyMY4HoXH8LiEhYlga2OtK5B.jpg",
+        "title": "Time Is Up",
+        "type": "movie"
+      },
+      {
+        "id": 1315986,
+        "posterPath": "/yLkxfnWMeI2cT2iePD0G8E3l1Ov.jpg",
+        "title": "Man with No Past",
+        "type": "movie"
+      },
+      {
+        "id": 447362,
+        "posterPath": "/bP7u19opmHXYeTCUwGjlLldmUMc.jpg",
+        "title": "Life in a Year",
+        "type": "movie"
+      },
+      {
+        "id": 665894,
+        "posterPath": "/hqqEHkLUdOyoDYcvXi0lUEeQ748.jpg",
+        "title": "Really Love",
+        "type": "movie"
+      },
+      {
+        "id": 584288,
+        "posterPath": "/48P3lTdsg19OfmrD5av0VJYcjLM.jpg",
+        "title": "Sylvie's Love",
+        "type": "movie"
+      },
+      {
+        "id": 467433,
+        "posterPath": "/4DwBNsU23aI3A83Mtpj2QDmmXAH.jpg",
+        "title": "A Question of Faith",
+        "type": "movie"
+      },
+      {
+        "id": 745376,
+        "posterPath": "/xyGsnp4Ld5PmJYYWnfuYYoENhHt.jpg",
+        "title": "Hello, Goodbye, and Everything in Between",
+        "type": "movie"
+      },
+      {
+        "id": 434203,
+        "posterPath": "/vySlYPqOrI5s8Nu6bzpGKQbotVy.jpg",
+        "title": "Newness",
+        "type": "movie"
+      },
+      {
+        "id": 724089,
+        "posterPath": "/x5o8cLZfEXMoZczTYWLrUo1P7UJ.jpg",
+        "title": "Gabriel's Inferno: Part II",
+        "type": "movie"
+      },
+      {
+        "id": 25673,
+        "posterPath": "/tkaFbPy8kEQ06xggPqhdiGJuVA4.jpg",
+        "title": "A Place in the Sun",
+        "type": "movie"
+      },
+      {
+        "id": 16022,
+        "posterPath": "/fq2Va94FZOImNwNvz0MII3K86Py.jpg",
+        "title": "Nine Lives",
+        "type": "movie"
+      },
+      {
+        "id": 1281195,
+        "posterPath": "/y23B9EnC0LDw8zMKlpXJauyLH7k.jpg",
+        "title": "Truly Naked",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Dinesh S"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -78,7 +170,13 @@
     }
   ],
   "id": 1821534,
-  "keywords": [],
+  "keywords": [
+    "destiny",
+    "character study",
+    "romantic drama",
+    "timelines",
+    "magical realism"
+  ],
   "languages": [
     {
       "code": "en",
@@ -91,8 +189,9 @@
   ],
   "originalTitle": "The Breakup Project",
   "overview": "A boy living in a shadowed world finds his life forever changed by a girl who arrives like a shooting star. Instead of letting her pass by to wish away his crises, he makes a wish to anchor her to his world. But the longer she stays, the more her wild, magical light begins to fade into the ordinary. When the star finally loses her shine, he must decide if she is still the one he wants. Did she stay? Will he choose her? And what happened to the crises he left unsolved?",
-  "popularity": 0.0848,
+  "popularity": 0.2454,
   "posterPath": "/t2qP1HqbcbYDoPJe8p4AJPyB5oF.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -118,7 +217,7 @@
   },
   "releaseDates": {},
   "runtime": 128,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "If you know, you know",
   "theatricalDate": null,

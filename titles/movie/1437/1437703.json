@@ -60,6 +60,36 @@
       "id": 1269866,
       "name": "Manuel Carrillo",
       "profilePath": null
+    },
+    {
+      "character": "Farmacéutico",
+      "id": 6475827,
+      "name": "Jose Luis López Osorno",
+      "profilePath": null
+    },
+    {
+      "character": "Estela",
+      "id": 6475829,
+      "name": "Morena Rahez",
+      "profilePath": null
+    },
+    {
+      "character": "Lavandera",
+      "id": 6475832,
+      "name": "Guadalupe Batista",
+      "profilePath": null
+    },
+    {
+      "character": "Inquilino Elevador",
+      "id": 1987743,
+      "name": "Fernando Benítez",
+      "profilePath": null
+    },
+    {
+      "character": "Paciente en cama",
+      "id": 2255004,
+      "name": "Patricia Yáñez",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -100,7 +130,107 @@
     "imdbId": "tt35854741",
     "wikidataId": "Q137829298"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/dlVvlYfvpD05KYbKFxEUvskvWWd.jpg",
+      "/4iYwjP8BntVijSbrLb8M8K9Lt90.jpg",
+      "/9oyonRBAPEmzcYfF2CVQW40TgFY.jpg",
+      "/f5YnKdH9jEsfNrjayNbYqpNH2jT.jpg",
+      "/ipnlu4R8O4XZjozLl5Ew3LXxw6j.jpg",
+      "/5Oh7vnclQbGbuH0scOq5KlHiWz3.jpg",
+      "/8HsrqxwF9w5haZRS7SGK3k4yztC.jpg",
+      "/xtJh3eGP3GfxwWekaYQMiarP9JI.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Fernando Eimbcke"
+    ],
+    "networks": [],
+    "posters": [
+      "/8msXampT9kNOyyKaWkfGZ0bZIzR.jpg",
+      "/XuwzTXKjaFZVDJaH406rjooF8j.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 88057,
+        "posterPath": "/lRDn3rLSYPiLPurOOWYy3iCMFet.jpg",
+        "title": "A Beginner's Guide to Endings",
+        "type": "movie"
+      },
+      {
+        "id": 119738,
+        "posterPath": "/lR1ssqRzslQx9WtTOKnfgqbNB1y.jpg",
+        "title": "Thunderstruck",
+        "type": "movie"
+      },
+      {
+        "id": 1013154,
+        "posterPath": "/eEj1TGrGc4IQ8bscFC17Ggdg6ft.jpg",
+        "title": "Hard Truths",
+        "type": "movie"
+      },
+      {
+        "id": 9583,
+        "posterPath": "/hI05FJ8wgPROHQgLtfJ4ZuH3l4b.jpg",
+        "title": "Divine Secrets of the Ya-Ya Sisterhood",
+        "type": "movie"
+      },
+      {
+        "id": 31459,
+        "posterPath": "/xmnZQwgNoTuzPr65QwLAEpFu9UP.jpg",
+        "title": "It Runs in the Family",
+        "type": "movie"
+      },
+      {
+        "id": 1487317,
+        "posterPath": "/2gJiHJYhPXQy4ovDD5ZvSjwYfMZ.jpg",
+        "title": "Therapy Done Right",
+        "type": "movie"
+      },
+      {
+        "id": 29968,
+        "posterPath": "/6lIWlFX1A1PaCo1wPNwF0Q8PWc4.jpg",
+        "title": "Nothing in Common",
+        "type": "movie"
+      },
+      {
+        "id": 776098,
+        "posterPath": "/ohaIkrTd47z43IuLlwwNg7bi96c.jpg",
+        "title": "Chang Can Dunk",
+        "type": "movie"
+      },
+      {
+        "id": 652962,
+        "posterPath": "/Apl0WFx61trVOoxvc8Erd5cbP8X.jpg",
+        "title": "Half Brothers",
+        "type": "movie"
+      },
+      {
+        "id": 542714,
+        "posterPath": "/b7tHjke4TIaFWuzg26FwsACHUUC.jpg",
+        "title": "Sometimes Always Never",
+        "type": "movie"
+      },
+      {
+        "id": 785522,
+        "posterPath": "/e8yxFPOvNmhlfUXBqiNvvpMI4t5.jpg",
+        "title": "Skater Girl",
+        "type": "movie"
+      },
+      {
+        "id": 366505,
+        "posterPath": "/uyWCqamhJImIwLdPgSmXNn2UwX5.jpg",
+        "title": "The Olive Tree",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Fernando Eimbcke",
+      "Vanesa Garnica"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -113,16 +243,53 @@
     }
   ],
   "id": 1437703,
-  "keywords": [],
+  "keywords": [
+    "loss",
+    "grief",
+    "family",
+    "childhood",
+    "drama",
+    "comedy",
+    "b&w"
+  ],
   "languages": [
     {
       "code": "es",
       "name": "Spanish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Teresita Sánchez",
+      "Hugo Ramírez",
+      "Bastian Escobar"
+    ],
+    "awards": "1 nomination total",
+    "country": "Mexico",
+    "director": "Fernando Eimbcke",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "imdbId": "tt35854741",
+    "imdbRating": 6.2,
+    "imdbVotes": 50,
+    "language": "Spanish",
+    "plot": "When Olga has to rent out a room in her apartment to a father, she forms an unlikely bond with his nine-year old son when, unexpectedly, their lives become intertwined.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYmVmZGJmY2YtMTNiYi00Y2Y2LWJhMzUtMjEyNjU2Yjk5MjFkXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "18 Feb 2026",
+    "runtimeMinutes": 99,
+    "writers": [
+      "Fernando Eimbcke",
+      "Vanesa Garnica"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Moscas",
   "overview": "Olga lives a strictly regulated life without attachments in a vast apartment block. When out of financial necessity she rents a room in her apartment to a man who also sneaks-in his nine-year-old son, an unlikely bond forms. Her carefully controlled world begins to shift, and their lives become intertwined against her will.",
-  "popularity": 2.1481,
+  "popularity": 1.5604,
   "posterPath": "/8msXampT9kNOyyKaWkfGZ0bZIzR.jpg",
   "primaryTrailer": {
     "key": "wtuCOy5ZW6A",
@@ -165,7 +332,7 @@
     }
   },
   "runtime": 101,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

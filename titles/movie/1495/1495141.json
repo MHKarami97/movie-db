@@ -30,6 +30,36 @@
       "id": 93801,
       "name": "Hiroshi Kamiya",
       "profilePath": "/5aAAOlQ2hW5EqEQOzk4UeroxcTN.jpg"
+    },
+    {
+      "character": "Bora (voice)",
+      "id": 1279666,
+      "name": "Takeo Otsuka",
+      "profilePath": "/wqeAMR0HOGUPBXz0TCNxDR51cQy.jpg"
+    },
+    {
+      "character": "Ahab (voice)",
+      "id": 552339,
+      "name": "Kazuhiro Yamaji",
+      "profilePath": "/fgGTdhTiWViGmjl2kABHWzLIpZ0.jpg"
+    },
+    {
+      "character": "Structure (voice)",
+      "id": 2603957,
+      "name": "Yuuki Shin",
+      "profilePath": "/pyOAlLSA9ZabbVy5HD8j9QuUdV8.jpg"
+    },
+    {
+      "character": "Mike (voice)",
+      "id": 2956795,
+      "name": "Hina Youmiya",
+      "profilePath": "/tOy21NTNnKuZG48JCL673tTP16z.jpg"
+    },
+    {
+      "character": "Masu's Son (voice)",
+      "id": 1588597,
+      "name": "Atsumi Tanezaki",
+      "profilePath": "/6tM8GU7QvrdUCvR4kxqVUZivtvO.jpg"
     }
   ],
   "companies": [
@@ -57,7 +87,103 @@
     "twitterId": "ghost_yoruhate",
     "wikidataId": "Q134776037"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/5mBijAs1hu00x6UvrIlz5ePsnZW.jpg",
+      "/9QCtpTarj9qhAvRzA8pJ0xaGTQ2.jpg",
+      "/uDvhmOWfHtE8vxFWImb0JTrAXyN.jpg",
+      "/i4TvTpz2JswSI7YjrZdSoY9qtSz.jpg",
+      "/66IeuKJQxVN3jcTA8IrrMrt9FqZ.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Shingo Natsume"
+    ],
+    "networks": [],
+    "posters": [
+      "/oKBUwuZiujlKeiEtwZ7GYZCOOxX.jpg",
+      "/mFDXwHtXzQb9FPcJfboELzQdGgw.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 269650,
+        "posterPath": "/yISvzOlV0x1D667oRcUBxxDR0LZ.jpg",
+        "title": "Appleseed Alpha",
+        "type": "movie"
+      },
+      {
+        "id": 225745,
+        "posterPath": "/bXhogkZCR0aOQ077rfMULYbDmtH.jpg",
+        "title": "Steins;Gate: The Movie - Load Region of Déjà Vu",
+        "type": "movie"
+      },
+      {
+        "id": 514710,
+        "posterPath": "/5jURYLaG6BX0klRHsiHc3pzOlOm.jpg",
+        "title": "Modest Heroes",
+        "type": "movie"
+      },
+      {
+        "id": 64809,
+        "posterPath": "/9E1muIHzVoml9wwuVc6KJmO7MSw.jpg",
+        "title": "Mai Mai Miracle",
+        "type": "movie"
+      },
+      {
+        "id": 42070,
+        "posterPath": "/tKy8pmvIw986oSvij2HYYode521.jpg",
+        "title": "A Wind Named Amnesia",
+        "type": "movie"
+      },
+      {
+        "id": 257346,
+        "posterPath": "/wJcyYVRPZDOZOD2w0r2R6wuZqqN.jpg",
+        "title": "Avengers Confidential: Black Widow & Punisher",
+        "type": "movie"
+      },
+      {
+        "id": 304023,
+        "posterPath": "/5TJ8ilNGZe6OyVaj4VMmT3lp2x4.jpg",
+        "title": "Expelled from Paradise",
+        "type": "movie"
+      },
+      {
+        "id": 59717,
+        "posterPath": "/4OcNyx3gxR52IMpSVY2entIok8H.jpg",
+        "title": "Adieu Galaxy Express 999",
+        "type": "movie"
+      },
+      {
+        "id": 265712,
+        "posterPath": "/wc7XQbfx6EIQqCuvmBMt3aisb2Y.jpg",
+        "title": "Stand by Me Doraemon",
+        "type": "movie"
+      },
+      {
+        "id": 15916,
+        "posterPath": "/dcEUGvckbePFzPKhGXnS9T3kZMG.jpg",
+        "title": "Angel's Egg",
+        "type": "movie"
+      },
+      {
+        "id": 15575,
+        "posterPath": "/1QXGWJ0bsmbMUDBXXfS1RnFadkS.jpg",
+        "title": "Bleach the Movie: Memories of Nobody",
+        "type": "movie"
+      },
+      {
+        "id": 36218,
+        "posterPath": "/jbH0tIEymhyd6uk4xV4vrS6qybV.jpg",
+        "title": "Pokémon: Jirachi Wish Maker",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Shingo Natsume"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -74,7 +200,10 @@
     }
   ],
   "id": 1495141,
-  "keywords": [],
+  "keywords": [
+    "anime",
+    "near future"
+  ],
   "languages": [
     {
       "code": "ja",
@@ -101,8 +230,9 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "ghost／夜の果て",
   "overview": "I want to know what is ＜real＞. Set in the near future where labor is no longer necessary, this is the story of Neekei, a girl who continues seeking the “real” while resisting the order of a content society.",
-  "popularity": 3.8995,
+  "popularity": 3.9693,
   "posterPath": "/oKBUwuZiujlKeiEtwZ7GYZCOOxX.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -135,7 +265,7 @@
     }
   },
   "runtime": 110,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

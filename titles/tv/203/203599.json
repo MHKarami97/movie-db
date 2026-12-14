@@ -11,7 +11,7 @@
   "countries": [
     {
       "code": "HK",
-      "name": "Hong Kong"
+      "name": "Hong Kong SAR China"
     }
   ],
   "digitalDate": "2005-06-06",
@@ -564,7 +564,107 @@
     ]
   },
   "externalIds": {},
-  "fetchedAt": 1794511516390,
+  "extra": {
+    "backdrops": [
+      "/aCiXh5QX6bg0BtpFEBXKaZYScB4.jpg",
+      "/z15HurwyGjmxYFiTMBTHxfmKoX4.jpg",
+      "/hNwopoqRDazw1uPHY2jSNmV2gS2.jpg",
+      "/9hUCenEkWotUoVhL2Pex31gmNaU.jpg",
+      "/sm2r0TmemHLBzpGwDz8AGK2lg86.jpg",
+      "/YUmLHvjGkkIr0vaLASxDujhkNs.jpg"
+    ],
+    "creators": [
+      "Cheung Ka-Ling"
+    ],
+    "directors": [],
+    "episodesCount": 5773,
+    "homepage": "https://www.mytvsuper.com/en/programme/scoop_37/Scoop/",
+    "lastAirDate": "2026-03-09",
+    "networks": [
+      "TVB Jade"
+    ],
+    "posters": [
+      "/qo6y0XvSBlKM3XCbYVdcR3a6qyQ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 2035,
+        "posterPath": "/7PeIlDjm9KviwuXMmvc7w5RGGNm.jpg",
+        "title": "20/20",
+        "type": "tv"
+      },
+      {
+        "id": 4384,
+        "posterPath": "/9hlfC6LHVRJ2ekIWYG8FTttIYmQ.jpg",
+        "title": "Frontline",
+        "type": "tv"
+      },
+      {
+        "id": 60381,
+        "posterPath": "/6OnwNi6qU3fbiyUChoKndiw69rS.jpg",
+        "title": "Mountain Men",
+        "type": "tv"
+      },
+      {
+        "id": 68430,
+        "posterPath": "/2I2KNf7jZhtkuVVTCqdIgGiNmlI.jpg",
+        "title": "Live PD",
+        "type": "tv"
+      },
+      {
+        "id": 4086,
+        "posterPath": "/fPpDR6kw8bA0iZ8a0dUbexVVzn3.jpg",
+        "title": "Diners, Drive-Ins and Dives",
+        "type": "tv"
+      },
+      {
+        "id": 1478,
+        "posterPath": "/63tzS2P1B7FQD8MJFoKmvUYK9hz.jpg",
+        "title": "The F Word",
+        "type": "tv"
+      },
+      {
+        "id": 60910,
+        "posterPath": "/a1pZCA3nmZvQGI1L21Riuglfw6f.jpg",
+        "title": "Life Below Zero",
+        "type": "tv"
+      },
+      {
+        "id": 3719,
+        "posterPath": "/kniPe4BLIcj2WnErZcFeHo50q6B.jpg",
+        "title": "48 Hours",
+        "type": "tv"
+      },
+      {
+        "id": 49297,
+        "posterPath": "/faMFGFfNVfoyFRzEW9xODCtatj7.jpg",
+        "title": "The Incredible Dr. Pol",
+        "type": "tv"
+      },
+      {
+        "id": 86845,
+        "posterPath": "/wymPX91jNHS52v1tPeDggpryyFu.jpg",
+        "title": "Paranormal Caught on Camera",
+        "type": "tv"
+      },
+      {
+        "id": 4898,
+        "posterPath": "/ju5yLIWBMKwuSnCLWRRprCtx0Fq.jpg",
+        "title": "Bizarre Foods with Andrew Zimmern",
+        "type": "tv"
+      },
+      {
+        "id": 59097,
+        "posterPath": "/45mrc5BtsFUrU5DjCb5DQNGGwTV.jpg",
+        "title": "Highway Thru Hell",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 22,
+    "writers": []
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [
     {
@@ -581,7 +681,12 @@
     }
   ],
   "id": 203599,
-  "keywords": [],
+  "keywords": [
+    "entertainer",
+    "hong kong",
+    "tv reporter",
+    "livelihood"
+  ],
   "languages": [
     {
       "code": "cn",
@@ -599,7 +704,9 @@
   "nextEpisodeToAir": null,
   "originalTitle": "東張西望",
   "overview": "Scoop is a comprehensive information programme of Television Broadcasts Limited.\n\nThe content of the program is mainly based on entertainment news and personal follow-up of the artists, and will also be interspersed with the latest trends of TVB dramas and artists. Some entertainment news content clips will be rebroadcast on the next day's \"Entertainment Live\".\n\nThis program will be broadcast on Jade Channel from 19:30-20:00 (Hong Kong time) from June 6, 2005, and will be broadcast every day from March 3, 2019, and will be broadcast on myTV (later myTV SUPER) to provide \"Program Review\".",
+  "popularity": 36.0994,
   "posterPath": "/qo6y0XvSBlKM3XCbYVdcR3a6qyQ.jpg",
+  "primaryTrailer": null,
   "rating": 7.2,
   "regionGaps": {
     "AE": {
@@ -638,7 +745,7 @@
     }
   },
   "runtime": 30,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2005-06-06",

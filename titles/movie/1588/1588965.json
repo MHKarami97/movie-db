@@ -12,14 +12,107 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2025-12-24",
   "externalIds": {
     "imdbId": "tt38965502"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/rf77DGsOpm0Xi5h3nTAtwjmZYjp.jpg",
+      "/yJvSNQQJrTvtHk9qAKRpIpZPRb7.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Ryan Polito"
+    ],
+    "networks": [],
+    "posters": [
+      "/jny234URpLAYsnFKxfqadyQ0swz.jpg",
+      "/wOEp9M1vnhKgVchZEOPdXKqStzP.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 17159,
+        "posterPath": "/irVU3PHIdg36Rh8tSKnKCdmHLEO.jpg",
+        "title": "Eddie Murphy Raw",
+        "type": "movie"
+      },
+      {
+        "id": 517596,
+        "posterPath": "/ykIpbOWvqx3Jz6oMFss5ldIVkfU.jpg",
+        "title": "Adam Sandler: 100% Fresh",
+        "type": "movie"
+      },
+      {
+        "id": 1244705,
+        "posterPath": "/qiLCOoJoMrheVzbgrurjp57upf8.jpg",
+        "title": "Adam Sandler: Love You",
+        "type": "movie"
+      },
+      {
+        "id": 355178,
+        "posterPath": "/bZji0NPuue5QkO9K5ypvb4CoRnj.jpg",
+        "title": "Amy Schumer: Live at the Apollo",
+        "type": "movie"
+      },
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 1262852,
+        "posterPath": "/5ntu2EZsk1HDaV7OjhZJT7OumSt.jpg",
+        "title": "Jimmy Carr: Natural Born Killer",
+        "type": "movie"
+      },
+      {
+        "id": 1208476,
+        "posterPath": "/i4fbnHXE7qW6AT41xv9XLekvJeZ.jpg",
+        "title": "Ricky Gervais: Armageddon",
+        "type": "movie"
+      },
+      {
+        "id": 508933,
+        "posterPath": "/mTGuQL74RnxHvTUmBTIAR4h2xmL.jpg",
+        "title": "Ricky Gervais: Humanity",
+        "type": "movie"
+      },
+      {
+        "id": 459295,
+        "posterPath": "/bvTyPBdS4tiJ4Nv2zPnT9kAjSoD.jpg",
+        "title": "Sarah Silverman: A Speck of Dust",
+        "type": "movie"
+      },
+      {
+        "id": 185574,
+        "posterPath": "/4roFbQgNik1M8oTN7anqihfNF2i.jpg",
+        "title": "Louis C.K.: Oh My God",
+        "type": "movie"
+      },
+      {
+        "id": 1662958,
+        "posterPath": "/7HDsSxJ4Vve54cNmpk7Qtmai77n.jpg",
+        "title": "Louis C.K.: Ridiculous",
+        "type": "movie"
+      },
+      {
+        "id": 191489,
+        "posterPath": "/3bjakdfXXzQ1M82vpqyQXH85lz0.jpg",
+        "title": "Bill Burr: You People Are All The Same",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Tom Segura"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -28,7 +121,10 @@
     }
   ],
   "id": 1588965,
-  "keywords": [],
+  "keywords": [
+    "stand-up comedy",
+    "hilarious"
+  ],
   "languages": [
     {
       "code": "en",
@@ -37,8 +133,17 @@
   ],
   "originalTitle": "Tom Segura: Teacher",
   "overview": "Parenting fails. Blackout bar stories. Career regrets. Tom Segura explores the darkly funny side of life's most unpredictable lessons.",
-  "popularity": 0.6101,
+  "popularity": 0.8494,
   "posterPath": "/jny234URpLAYsnFKxfqadyQ0swz.jpg",
+  "primaryTrailer": {
+    "key": "Ro_GA5GaJwI",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2025-12-18",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.3,
   "regionGaps": {
     "AE": {
@@ -68,7 +173,7 @@
     }
   },
   "runtime": 68,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -78,14 +183,20 @@
   "videos": [
     {
       "key": "DJktsLoUPfY",
+      "language": "en",
       "name": "The Making of Tom Segura: Teacher | Netflix is a Joke",
       "official": true,
+      "publishedAt": "2025-12-23",
+      "size": 1080,
       "type": "Behind the Scenes"
     },
     {
       "key": "Ro_GA5GaJwI",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2025-12-18",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

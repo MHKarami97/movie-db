@@ -79,7 +79,101 @@
     "twitterId": "kb_anime_jp",
     "wikidataId": "Q139570701"
   },
-  "fetchedAt": 1796868487305,
+  "extra": {
+    "backdrops": [
+      "/fR2wnADwKxS2uWDRxWkJzlfAWdt.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 1,
+    "homepage": "https://anime.kagurabachi.jp/",
+    "networks": [
+      "TV Tokyo"
+    ],
+    "posters": [
+      "/lCK1VFDcbY5FJ7OXBsjtcrQEyLA.jpg",
+      "/p1XbmOQ8DXu5xDsc6bOPYlHGaLc.jpg",
+      "/7idmEeZ5ct6FJODcv3XkTdOXtpy.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 36134,
+        "posterPath": "/q8u8G9sYg4oXXwCBaRBEwECwsNb.jpg",
+        "title": "The Sacred Blacksmith",
+        "type": "tv"
+      },
+      {
+        "id": 34791,
+        "posterPath": "/rQt8X4kjBxah0laGwUVJISf1086.jpg",
+        "title": "Claymore",
+        "type": "tv"
+      },
+      {
+        "id": 234995,
+        "posterPath": "/rLeQZRlvJmXnIIV65lNOO3RGrqP.jpg",
+        "title": "Sengoku Youko",
+        "type": "tv"
+      },
+      {
+        "id": 260823,
+        "posterPath": "/ujQp5egkJOkDHx4TehlgHePFcRv.jpg",
+        "title": "From Old Country Bumpkin to Master Swordsman",
+        "type": "tv"
+      },
+      {
+        "id": 72028,
+        "posterPath": "/4eoy0JtNxlgdEn4NAPZfq9duIWL.jpg",
+        "title": "Katsugeki: Touken Ranbu",
+        "type": "tv"
+      },
+      {
+        "id": 37471,
+        "posterPath": "/aeQOCeForAiquZMFEbCA602xrs2.jpg",
+        "title": "Nura: Rise of the Yokai Clan",
+        "type": "tv"
+      },
+      {
+        "id": 254017,
+        "posterPath": "/cxD3FQP4hDU5hSABwdQCvGrrnz6.jpg",
+        "title": "YAIBA: Samurai Legend",
+        "type": "tv"
+      },
+      {
+        "id": 92090,
+        "posterPath": "/cylJC7IgsWxvAboT6LLgvHWLJgk.jpg",
+        "title": "Blade of the Immortal",
+        "type": "tv"
+      },
+      {
+        "id": 45502,
+        "posterPath": "/jtJYpBrN2mOCjSZSTJm1GVogUh8.jpg",
+        "title": "Queen's Blade",
+        "type": "tv"
+      },
+      {
+        "id": 66053,
+        "posterPath": "/4IOMuCcuQG4N8TGdgCzCTqN7WE8.jpg",
+        "title": "Berserk",
+        "type": "tv"
+      },
+      {
+        "id": 117465,
+        "posterPath": "/1V9I7SvZbYoMbSvdtnlkkq9SB1k.jpg",
+        "title": "Hell's Paradise",
+        "type": "tv"
+      },
+      {
+        "id": 64671,
+        "posterPath": "/f3ZgoCfGwKlPEbKXwkY4esfN57s.jpg",
+        "title": "The Asterisk War",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [
     {
@@ -96,7 +190,19 @@
     }
   ],
   "id": 320905,
-  "keywords": [],
+  "keywords": [
+    "blacksmith",
+    "samurai",
+    "katana",
+    "sword",
+    "revenge",
+    "based on manga",
+    "dark fantasy",
+    "shounen",
+    "anime",
+    "family legacy",
+    "urban fantasy"
+  ],
   "languages": [
     {
       "code": "ja",
@@ -128,8 +234,17 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "カグラバチ",
   "overview": "Chihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally torn apart by an attack from the mysterious sorcerer organization, the Hishaku. What is stolen from them are the six Enchanted Blades—swords of immense power capable of shaping the fate of the nation—and the gentle, warm life they once shared. From that day on, everything changed. In a world engulfed in darkness, Chihiro takes up Enten, the seventh Enchanted Blade left behind by his father, and sets out on a blood-soaked path of revenge.",
-  "popularity": 2.4634,
+  "popularity": 7.3374,
   "posterPath": "/lCK1VFDcbY5FJ7OXBsjtcrQEyLA.jpg",
+  "primaryTrailer": {
+    "key": "LFJJA8Qeqz4",
+    "language": "en",
+    "name": "Official Teaser Trailer [ENG SUB]",
+    "official": true,
+    "publishedAt": "2026-04-27T12:09:37.000Z",
+    "size": 1080,
+    "type": "Teaser"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -168,7 +283,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2027-04-03",
@@ -188,8 +303,11 @@
   "videos": [
     {
       "key": "LFJJA8Qeqz4",
+      "language": "en",
       "name": "Official Teaser Trailer [ENG SUB]",
       "official": true,
+      "publishedAt": "2026-04-27T12:09:37.000Z",
+      "size": 1080,
       "type": "Teaser"
     }
   ],

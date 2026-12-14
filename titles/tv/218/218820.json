@@ -6,11 +6,6 @@
       "id": 57070,
       "logoPath": "/n9lWAxrMTx5y37qLukEb1oXIYpW.png",
       "name": "LRT"
-    },
-    {
-      "id": 114247,
-      "logoPath": "/bwcRttyGrH1lxP36JbmXxSe48J3.png",
-      "name": "YouTube"
     }
   ],
   "countries": [
@@ -75,7 +70,7 @@
       {
         "airDate": "2027-01-23",
         "episodeNumber": 1,
-        "name": "Semifinal 1",
+        "name": "Episode 1",
         "overview": "",
         "stillPath": null,
         "voteAverage": 0
@@ -83,7 +78,7 @@
       {
         "airDate": "2027-01-30",
         "episodeNumber": 2,
-        "name": "Semifinal 2",
+        "name": "Episode 2",
         "overview": "",
         "stillPath": null,
         "voteAverage": 0
@@ -91,7 +86,7 @@
       {
         "airDate": "2027-02-06",
         "episodeNumber": 3,
-        "name": "Semifinal 3",
+        "name": "Episode 3",
         "overview": "",
         "stillPath": null,
         "voteAverage": 0
@@ -99,7 +94,7 @@
       {
         "airDate": "2027-02-13",
         "episodeNumber": 4,
-        "name": "Semifinal 4",
+        "name": "Episode 4",
         "overview": "",
         "stillPath": null,
         "voteAverage": 0
@@ -107,7 +102,7 @@
       {
         "airDate": "2027-02-20",
         "episodeNumber": 5,
-        "name": "The Grand Final",
+        "name": "Final",
         "overview": "",
         "stillPath": null,
         "voteAverage": 0
@@ -119,7 +114,104 @@
     "imdbId": "tt13535116",
     "instagramId": "eurovizija.lt"
   },
-  "fetchedAt": 1793940074615,
+  "extra": {
+    "backdrops": [
+      "/tPRLYKbtujMA8xUlh5qb1X366iz.jpg",
+      "/8CdehvFQlICUmqIwa9G3WmrABUz.jpg",
+      "/hXNMjRyc6kjER85yHyc8nSZhDPE.jpg",
+      "/9fBbxmsyF7fO9Fzb6FL7cPSupvl.jpg",
+      "/12WKtGyw36h7XJdvT2UmMui2fH1.jpg",
+      "/l8PpozmXtjKaqgyFtkSRo3eWjDh.jpg",
+      "/aKMVRud174lKwG08Yer6aNn6pqt.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 163,
+    "homepage": "http://Eurovizija.lt",
+    "lastAirDate": "2026-02-28",
+    "networks": [
+      "LRT Televizija"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 2778,
+        "posterPath": "/4S36URhKU4sBL1gC2B5UxmTlZMl.jpg",
+        "title": "Wheel of Fortune",
+        "type": "tv"
+      },
+      {
+        "id": 71957,
+        "posterPath": "/syR1jnNWkCBKVjPXA2FmCcdXxJI.jpg",
+        "title": "World of Dance",
+        "type": "tv"
+      },
+      {
+        "id": 94064,
+        "posterPath": "/cuRaXy34MGIxKa8VzG5QQcQUXp6.jpg",
+        "title": "LEGO Masters",
+        "type": "tv"
+      },
+      {
+        "id": 62,
+        "posterPath": "/A8pSOaknOrNCPRssEyRYsHCRLZ3.jpg",
+        "title": "The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 37678,
+        "posterPath": "/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
+        "title": "The Voice",
+        "type": "tv"
+      },
+      {
+        "id": 88754,
+        "posterPath": "/cS3fgG76OB4f9cjxdAaoB3l6aXR.jpg",
+        "title": "LEGO Masters",
+        "type": "tv"
+      },
+      {
+        "id": 33927,
+        "posterPath": "/itU2jGOa5ZxidqZEsHyKgI95Mvd.jpg",
+        "title": "Love It or List It",
+        "type": "tv"
+      },
+      {
+        "id": 62481,
+        "posterPath": "/vY8Bep9K9oFSz0C9gnTVipfBciU.jpg",
+        "title": "Beat Bobby Flay",
+        "type": "tv"
+      },
+      {
+        "id": 1508,
+        "posterPath": "/iisHVZ6we56PE4BcV1csB46SbiG.jpg",
+        "title": "Dancing with the Stars",
+        "type": "tv"
+      },
+      {
+        "id": 204082,
+        "posterPath": "/eAjXAgdjPMZH9Ugub7XYPowFoS1.jpg",
+        "title": "Squid Game: The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 62618,
+        "posterPath": "/hgbymM0HJrXZVFHPCSXD6XmKkUo.jpg",
+        "title": "Flip or Flop",
+        "type": "tv"
+      },
+      {
+        "id": 72095,
+        "posterPath": "/jJ7rgZSPSRKvZKITrC9moKZi72J.jpg",
+        "title": "Fear Factor",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 27,
+    "writers": []
+  },
+  "fetchedAt": 1797885701552,
   "gapDays": null,
   "genres": [
     {
@@ -132,7 +224,11 @@
     }
   ],
   "id": 218820,
-  "keywords": [],
+  "keywords": [
+    "lithuania",
+    "eurovision song contest",
+    "national selection"
+  ],
   "languages": [
     {
       "code": "lt",
@@ -151,7 +247,7 @@
     "airDate": "2027-01-23",
     "episodeNumber": 1,
     "id": 8081364,
-    "name": "Semifinal 1",
+    "name": "Episode 1",
     "overview": "",
     "seasonNumber": 27
   },
@@ -175,8 +271,17 @@
   "omdbCheckedAt": 1797133486846,
   "originalTitle": "Eurovizija.LT",
   "overview": "„Eurovizijos dainų konkurso nacionalinė atranka“ is the national final to select the Lithuanian entry for the Eurovision Song Contest.",
-  "popularity": 3.9968,
+  "popularity": 5.9109,
   "posterPath": "/1hdfAD5foR0aJ6UAbY5f3nYKdvJ.jpg",
+  "primaryTrailer": {
+    "key": "dNWhlLBY5R4",
+    "language": "en",
+    "name": "Burgas 2027 - Host City Reveal - Eurovision Song Contest 2027 | #Eurovision2027",
+    "official": false,
+    "publishedAt": "2026-08-13T08:06:16.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.5,
   "regionGaps": {
     "AE": {
@@ -215,7 +320,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": null,
@@ -451,8 +556,11 @@
   "videos": [
     {
       "key": "dNWhlLBY5R4",
+      "language": "en",
       "name": "Burgas 2027 - Host City Reveal - Eurovision Song Contest 2027 | #Eurovision2027",
       "official": false,
+      "publishedAt": "2026-08-13T08:06:16.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

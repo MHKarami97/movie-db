@@ -125,7 +125,112 @@
     "imdbId": "tt0434695",
     "wikidataId": "Q1757847"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/mDPGW3RLYiipUYOl9g0hdGhIWcG.jpg"
+    ],
+    "creators": [
+      "Casper Christensen",
+      "Frank Hvam"
+    ],
+    "directors": [
+      "Anders Skovshoved",
+      "Casper Christensen"
+    ],
+    "episodesCount": 103,
+    "homepage": "https://play.tv2.dk/serie/klovn",
+    "lastAirDate": "2026-09-13",
+    "networks": [
+      "TV 2 Zulu",
+      "TV 2",
+      "TV 2 Play"
+    ],
+    "posters": [
+      "/lq4lTNeScVNoulCBUhtSTif5R6N.jpg",
+      "/zpJVLPpjPuwVsGnAzG02e2e6aM7.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1849,
+        "posterPath": "/pXQIwDfMMDF6GVJdgLm68Exm5wo.jpg",
+        "title": "Benson",
+        "type": "tv"
+      },
+      {
+        "id": 2455,
+        "posterPath": "/jxfsNMQxlgsoUoLOTF4CB6s5gxO.jpg",
+        "title": "Coach",
+        "type": "tv"
+      },
+      {
+        "id": 634,
+        "posterPath": "/g2DGlUraEwKxrsKtbtCYqUSz7zy.jpg",
+        "title": "Who's the Boss?",
+        "type": "tv"
+      },
+      {
+        "id": 9895,
+        "posterPath": "/abMymAYr5R1yVeNl9NZs3x27RoY.jpg",
+        "title": "Rowan & Martin's Laugh-In",
+        "type": "tv"
+      },
+      {
+        "id": 2016,
+        "posterPath": "/hRzbRLRJ8VgEJyTVyoVwDfGOfVr.jpg",
+        "title": "Mama's Family",
+        "type": "tv"
+      },
+      {
+        "id": 89611,
+        "posterPath": "/464MyJvlG2Po8J1ObAwRljf2Exf.jpg",
+        "title": "The Unicorn",
+        "type": "tv"
+      },
+      {
+        "id": 30667,
+        "posterPath": "/kvCVEK1AeNTBbY5OREw2YdRa9bF.jpg",
+        "title": "The George Burns and Gracie Allen Show",
+        "type": "tv"
+      },
+      {
+        "id": 2574,
+        "posterPath": "/ocUYoa7QptPAg4jsyQB88f5M8tP.jpg",
+        "title": "Bosom Buddies",
+        "type": "tv"
+      },
+      {
+        "id": 62819,
+        "posterPath": "/sEzplvZRKoFxiF7x6bG5dffiTwy.jpg",
+        "title": "Another Period",
+        "type": "tv"
+      },
+      {
+        "id": 75,
+        "posterPath": "/ulm7wLxyxDNO8kEe12oTM5efWfb.jpg",
+        "title": "Two Guys and a Girl",
+        "type": "tv"
+      },
+      {
+        "id": 32294,
+        "posterPath": "/oSd0I8hc62W8xZVCOpZvRXS90Ty.jpg",
+        "title": "Hot in Cleveland",
+        "type": "tv"
+      },
+      {
+        "id": 46431,
+        "posterPath": "/e6tG9AQBgBT2mBDxKJVdLbQchdy.jpg",
+        "title": "Love Thy Neighbor",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 12,
+    "writers": [
+      "Casper Christensen",
+      "Frank Hvam"
+    ]
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -134,7 +239,9 @@
     }
   ],
   "id": 367,
-  "keywords": [],
+  "keywords": [
+    "klovn"
+  ],
   "languages": [
     {
       "code": "da",
@@ -176,9 +283,10 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Klovn",
   "overview": "Klovn is a Danish sitcom, which first aired on the Danish TV channel TV2 Zulu. It focuses on the life of the main character Frank and Casper. The show builds its comedy around quiet everyday situations, social awkwardness, uncomfortable silences and general faux pas.\n\nKlovn usually gets compared to the American sitcom Curb Your Enthusiasm by Larry David. It’s also shot handheld, in a pseudo-realistic style. Some have also mistakenly compared the theme to Curb Your Enthusiasm’s, despite it being a direct reference to Jacques Tati’s Mr. Hulot movies. The poster for the first film can be seen in Casper and Frank’s offices throughout the series.  Klovn initially ran 6 seasons on TV2 Zulu from 2005-2009 and was renewed with an additional 3 seasons that aired from 2018-2022.",
-  "popularity": 23.3354,
+  "popularity": 14.8184,
   "posterPath": "/lq4lTNeScVNoulCBUhtSTif5R6N.jpg",
-  "rating": 8.4,
+  "primaryTrailer": null,
+  "rating": 8.2,
   "regionGaps": {
     "AE": {
       "digitalDate": "2005-02-07",
@@ -216,7 +324,7 @@
     }
   },
   "runtime": 25,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2022-11-27",
@@ -330,6 +438,6 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 32,
+  "voteCount": 34,
   "watchProviders": {}
 }

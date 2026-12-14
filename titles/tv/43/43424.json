@@ -8,6 +8,12 @@
       "profilePath": "/grazPudfrj4kJYAiWGDOPKZwCFm.jpg"
     },
     {
+      "character": "Petyr Tudjarov - Djaro",
+      "id": 1255952,
+      "name": "Mihail Bilalov",
+      "profilePath": "/eYWlpcalfnQBPZ50ZuJAHatXvU0.jpg"
+    },
+    {
       "character": "Ivo Andonov",
       "id": 84197,
       "name": "Zahari Baharov",
@@ -32,16 +38,16 @@
       "profilePath": "/vCp3rI3MF87hQSChHjM77fTX2TU.jpg"
     },
     {
-      "character": "Petyr Tudjarov - Djaro",
-      "id": 1255952,
-      "name": "Mihail Bilalov",
-      "profilePath": "/eYWlpcalfnQBPZ50ZuJAHatXvU0.jpg"
-    },
-    {
       "character": "Niya Tudjarova",
       "id": 1614484,
       "name": "Yoanna Temelkova",
       "profilePath": "/hmb6UBMM75sgjNxMZQY2DyQQVXu.jpg"
+    },
+    {
+      "character": "Zarev",
+      "id": 1291804,
+      "name": "Plamen Manassiev",
+      "profilePath": "/8ArvpvvDscMGKPf0KHOZogFfg3M.jpg"
     },
     {
       "character": "Chernia",
@@ -53,19 +59,37 @@
       "character": "Viktoria",
       "id": 586061,
       "name": "Radina Kardzhilova",
-      "profilePath": "/9RDO1RmPQwVlviOJPz2pa2Bqa6q.jpg"
+      "profilePath": "/enLOWQyMfClyXJD7SiRs0i8tjtu.jpg"
     },
     {
-      "character": "Zarev",
-      "id": 1291804,
-      "name": "Plamen Manassiev",
-      "profilePath": "/8ArvpvvDscMGKPf0KHOZogFfg3M.jpg"
+      "character": "Karina",
+      "id": 5076686,
+      "name": "Velina Georgieva",
+      "profilePath": "/ye3wl9tb2LnVZ7dTdhSHsPL3kQJ.jpg"
+    },
+    {
+      "character": "Rafi",
+      "id": 1047261,
+      "name": "Ivo Arakov",
+      "profilePath": "/7nlXWtQY55nYqpedjXYsweOaPua.jpg"
+    },
+    {
+      "character": "Magi",
+      "id": 2999262,
+      "name": "Klimentina Fartsova",
+      "profilePath": "/wOEQNXA5mCQJfwkpy4STOCjFytR.jpg"
+    },
+    {
+      "character": "Inspektor Vasev",
+      "id": 1458545,
+      "name": "Tigran Torosyan",
+      "profilePath": null
     }
   ],
   "companies": [
     {
       "id": 19381,
-      "logoPath": null,
+      "logoPath": "/nprLmmk47o8DuGwAVDQrobNOxNC.png",
       "name": "SIA Advertising"
     },
     {
@@ -112,15 +136,15 @@
         "episodeNumber": 4,
         "name": "Episode 4",
         "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
+        "stillPath": "/lwpdcMNrpJf0svqiHE2Ycfjk7Id.jpg",
+        "voteAverage": 9
       },
       {
         "airDate": "2026-11-07",
         "episodeNumber": 5,
         "name": "Episode 5",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/uY1ICqouJGLGsShqGhEXvEZaM1G.jpg",
         "voteAverage": 0
       },
       {
@@ -128,48 +152,48 @@
         "episodeNumber": 6,
         "name": "Episode 6",
         "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
+        "stillPath": "/xSlVPVJQzk7F9G4nYVuvhc0NmO9.jpg",
+        "voteAverage": 8
       },
       {
         "airDate": "2026-11-21",
         "episodeNumber": 7,
         "name": "Episode 7",
         "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
+        "stillPath": "/7JIcKWE676824zRbb3Ve6r4qkRB.jpg",
+        "voteAverage": 8
       },
       {
         "airDate": "2026-11-28",
         "episodeNumber": 8,
         "name": "Episode 8",
         "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
+        "stillPath": "/roEuOxuJGi76l76DfJLg7b5kXI6.jpg",
+        "voteAverage": 8
       },
       {
         "airDate": "2026-12-05",
         "episodeNumber": 9,
         "name": "Episode 9",
         "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
+        "stillPath": "/6LbBOtRQrMtkGp8ecX4vfJeqIIK.jpg",
+        "voteAverage": 8
       },
       {
         "airDate": "2026-12-12",
         "episodeNumber": 10,
         "name": "Episode 10",
         "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
+        "stillPath": "/do0aw9ebalyJTWol9DVEoFUPMJD.jpg",
+        "voteAverage": 9
       },
       {
         "airDate": "2026-12-19",
         "episodeNumber": 11,
         "name": "Episode 11",
         "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
+        "stillPath": "/y0EGmTnjZTQQpbqfDLQTKVw2QPe.jpg",
+        "voteAverage": 9
       },
       {
         "airDate": "2026-12-26",
@@ -187,7 +211,114 @@
     "instagramId": "podprikritie.official",
     "wikidataId": "Q11025986"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/p45wKa9K0TuoLfacgHZSK1pIR1i.jpg",
+      "/k0ORSGA1WfN6iOvXcJDstFWm5GU.jpg",
+      "/ic2zzHB9C2LMsWmmYcMUHA1W8Yq.jpg",
+      "/tmNjPC4XeTWkyOCsxu7XmzLpDLi.jpg",
+      "/orJmnsRI0tLsqKr11UgNl6c1k2e.jpg",
+      "/tE0mDCEfJ2SmLUHH0XeC7wQsYeI.jpg",
+      "/2ZdsFvXXvVoGUOdTYUFXeSbrLxa.jpg",
+      "/yMElerpSGf7zDLeqp85DHqMyokh.jpg"
+    ],
+    "certification": "TV-MA",
+    "creators": [
+      "Dimitar Mitovski"
+    ],
+    "directors": [
+      "Viktor Bozhinov"
+    ],
+    "episodesCount": 72,
+    "lastAirDate": "2026-10-24",
+    "networks": [
+      "BNT 1"
+    ],
+    "posters": [
+      "/evIjfFZrqGW9gUkQr4Lh3lEDg5p.jpg",
+      "/x1XPfSUFnrBYZgEmFmSwWqVJDjt.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 2966,
+        "posterPath": "/he4iKKlgXnT7kPAjvYFeREiHPmj.jpg",
+        "title": "Crime Story",
+        "type": "tv"
+      },
+      {
+        "id": 6550,
+        "posterPath": "/pDKRxvfp5vB3FrHZ0g3oHvnHQKG.jpg",
+        "title": "Wiseguy",
+        "type": "tv"
+      },
+      {
+        "id": 10020,
+        "posterPath": "/eKqO6PMfSW4YUJYhZrB82TSjwor.jpg",
+        "title": "Police Woman",
+        "type": "tv"
+      },
+      {
+        "id": 758,
+        "posterPath": "/8dIJo5P3d1soSxKJvjkxDX1816H.jpg",
+        "title": "The Sweeney",
+        "type": "tv"
+      },
+      {
+        "id": 3828,
+        "posterPath": "/elvCmYxmwVzv2va3rLKponOJOfm.jpg",
+        "title": "Hill Street Blues",
+        "type": "tv"
+      },
+      {
+        "id": 9855,
+        "posterPath": "/wfhiGakYfjk8XeDKRpya9P4tNu9.jpg",
+        "title": "Police Story",
+        "type": "tv"
+      },
+      {
+        "id": 6204,
+        "posterPath": "/ujGg6IKiEoE5aqkddHepSWPfqXb.jpg",
+        "title": "Murphy's Law",
+        "type": "tv"
+      },
+      {
+        "id": 1059,
+        "posterPath": "/zcHUwD20mqMD4g8LKdpKD12QRhE.jpg",
+        "title": "T. J. Hooker",
+        "type": "tv"
+      },
+      {
+        "id": 100383,
+        "posterPath": "/wtmV4qF9ADKn8BQ1nHq3eTFjuaS.jpg",
+        "title": "Almost Paradise",
+        "type": "tv"
+      },
+      {
+        "id": 600,
+        "posterPath": "/9ESXaOpVv2EsORITmUz9z26hqC8.jpg",
+        "title": "Renegade",
+        "type": "tv"
+      },
+      {
+        "id": 2468,
+        "posterPath": "/9Hpeu6FfEsWuy2rED3JuAMdNKhk.jpg",
+        "title": "The Streets of San Francisco",
+        "type": "tv"
+      },
+      {
+        "id": 99121,
+        "posterPath": "/9uW1W9q0zKPzPdRwIcL3eCDJsfw.jpg",
+        "title": "Walker",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 6,
+    "writers": [
+      "Vanya Nikolova"
+    ]
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -204,7 +335,20 @@
     }
   ],
   "id": 43424,
-  "keywords": [],
+  "keywords": [
+    "underground world",
+    "fight",
+    "gangster",
+    "undercover agent",
+    "police operation",
+    "police",
+    "cop",
+    "street race",
+    "mafia",
+    "undercover cop",
+    "police corruption",
+    "narcotics"
+  ],
   "languages": [
     {
       "code": "bg",
@@ -212,18 +356,18 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-24",
-    "episodeNumber": 3,
-    "id": 7848795,
-    "name": "Episode 3",
+    "airDate": "2026-12-19",
+    "episodeNumber": 11,
+    "id": 7848815,
+    "name": "Episode 11",
     "overview": "",
     "seasonNumber": 6
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-10-31",
-    "episodeNumber": 4,
-    "id": 7848797,
-    "name": "Episode 4",
+    "airDate": "2026-12-26",
+    "episodeNumber": 12,
+    "id": 7848818,
+    "name": "Episode 12",
     "overview": "",
     "seasonNumber": 6
   },
@@ -255,8 +399,17 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Под прикритие",
   "overview": "Just an ordinary boy from the Sofia suburbs becomes the first bulgarian undercover cop. Forced by his father when he was young to lie and cheat, Martin becomes the perfect liar. That skill, and also the hatred of the 'underworld' makes him the perfect match for a dangerous mission - to infiltrate the crime organisation of a rich and powerful businessman. While infiltrating and living in fear of being uncovered, Martin falls in love with the most inappropriate woman - Djaro's girlfriend, Suni. Just when he gains the trust of the mobsters, it appears that the real enemy is in the police. Martin is alone against all, facing difficult decisions.",
-  "popularity": 63.5274,
+  "popularity": 34.992,
   "posterPath": "/evIjfFZrqGW9gUkQr4Lh3lEDg5p.jpg",
+  "primaryTrailer": {
+    "key": "YGYQgCBlu9k",
+    "language": "en",
+    "name": "UNDERCOVER Trailer Season 1",
+    "official": false,
+    "publishedAt": "2013-04-24T13:42:04.000Z",
+    "size": 480,
+    "type": "Trailer"
+  },
   "rating": 7.2,
   "regionGaps": {
     "AE": {
@@ -295,7 +448,7 @@
     }
   },
   "runtime": 54,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2011-04-17",
@@ -341,7 +494,7 @@
       "airDate": "2026-10-10",
       "episodeCount": 12,
       "name": "Season 6",
-      "overview": "The plot moves between the time before and after the events of the main storyline: it traces the backstory of Djaro’s gang—prior to the arrival of Martin and Commissioner Popov’s investigation—and connects \"old hands\" like Ivo Andonov, Kukata, Bliznaka, and Kosama with new players, including Toni Amigoto, Yavor Krastanov, and more than a few sexy women.",
+      "overview": "The plot moves between the time before and after the events of the main storyline: it traces the backstory of Djaro’s gang—prior to the arrival of Martin and Commissioner Popov’s investigation—and connects \"old hands\" like Ivo Andonov, Kukata, Bliznaka, and Kosama with new players, including Toni Amigoto, Yavor Krastеv, and more than a few sexy women.",
       "posterPath": "/evIjfFZrqGW9gUkQr4Lh3lEDg5p.jpg",
       "seasonNumber": 6
     }
@@ -355,12 +508,15 @@
   "videos": [
     {
       "key": "YGYQgCBlu9k",
+      "language": "en",
       "name": "UNDERCOVER Trailer Season 1",
       "official": false,
+      "publishedAt": "2013-04-24T13:42:04.000Z",
+      "size": 480,
       "type": "Trailer"
     }
   ],
-  "voteCount": 44,
+  "voteCount": 46,
   "watchProviders": {
     "GB": {
       "ads": [],
@@ -373,7 +529,7 @@
       ],
       "flatrate": [],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/43424/watch?locale=GB",
+      "link": "https://www.themoviedb.org/tv/43424-pod-prikritie/watch?locale=GB",
       "rent": []
     }
   }

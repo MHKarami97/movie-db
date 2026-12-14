@@ -60,6 +60,42 @@
       "id": 6305111,
       "name": "Arthur",
       "profilePath": "/asZ3mXfXXzdagjObrce1SiqptRf.jpg"
+    },
+    {
+      "character": "Paola",
+      "id": 6305137,
+      "name": "Paola",
+      "profilePath": "/eZ7priDEgK5gLyk7zYQYVhzJaNf.jpg"
+    },
+    {
+      "character": "Simon",
+      "id": 6305191,
+      "name": "Simon",
+      "profilePath": "/pI2tZu59bP1EPCLa4zYjCOx2f1i.jpg"
+    },
+    {
+      "character": "Azad",
+      "id": 6305202,
+      "name": "Azad",
+      "profilePath": "/gQLdDjzWYnKES89vR9tYoqf65mC.jpg"
+    },
+    {
+      "character": "Robin",
+      "id": 6305234,
+      "name": "Robin",
+      "profilePath": "/h9uaEDh5WizPpZE4sLmXZq7qB51.jpg"
+    },
+    {
+      "character": "Willy",
+      "id": 6305263,
+      "name": "Willy",
+      "profilePath": "/gE4g1vdio8Q2WAiilkiA6qTYNGF.jpg"
+    },
+    {
+      "character": "Kurtis",
+      "id": 6320866,
+      "name": "Kurtis",
+      "profilePath": "/sQP5K4e6VpmHkpBEa8dcDT7ia4L.jpg"
     }
   ],
   "companies": [
@@ -558,7 +594,106 @@
     "twitterId": "SecretStory_tf1",
     "wikidataId": "Q13419757"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/go422YL6ytCPCZsrTCBmAJYaI72.jpg",
+      "/xLJCjJA87r41kZ65EJo135faVc0.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 1313,
+    "homepage": "http://www.tf1.fr/tf1/secret-story",
+    "lastAirDate": "2026-08-20",
+    "networks": [
+      "Plug RTL",
+      "TF1",
+      "TMC",
+      "NT1",
+      "TFX",
+      "TF1+"
+    ],
+    "posters": [
+      "/WMrPHcfm29AIItYLNJKM4YItwZ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 76912,
+        "posterPath": "/4LpkmwUrtLFoVoR0HqIXgweLfQT.jpg",
+        "title": "Celebrity Big Brother",
+        "type": "tv"
+      },
+      {
+        "id": 62,
+        "posterPath": "/A8pSOaknOrNCPRssEyRYsHCRLZ3.jpg",
+        "title": "The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 4940,
+        "posterPath": "/cEMlNl2madv94cfsNHbPiFBCaFg.jpg",
+        "title": "Bad Girls Club",
+        "type": "tv"
+      },
+      {
+        "id": 204082,
+        "posterPath": "/eAjXAgdjPMZH9Ugub7XYPowFoS1.jpg",
+        "title": "Squid Game: The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 82450,
+        "posterPath": "/ex0M3ZSdq0BjZzRJQz9CGss4aBn.jpg",
+        "title": "The Circle",
+        "type": "tv"
+      },
+      {
+        "id": 65300,
+        "posterPath": "/sOmmcqfsEQqmDWMvgJCKZJOFECr.jpg",
+        "title": "The Real Housewives of Potomac",
+        "type": "tv"
+      },
+      {
+        "id": 262469,
+        "posterPath": "/tWHl9QaUaz4sKEUk1qCaGqQDARq.jpg",
+        "title": "Dating Naked UK",
+        "type": "tv"
+      },
+      {
+        "id": 87387,
+        "posterPath": "/tzGWOT9h3p1Km38rUTndS4B1Lii.jpg",
+        "title": "Glow Up: Britain's Next Make-Up Star",
+        "type": "tv"
+      },
+      {
+        "id": 3752,
+        "posterPath": "/nFQyP89WGXtsDeD7ShiERRZ0kVy.jpg",
+        "title": "Fort Boyard",
+        "type": "tv"
+      },
+      {
+        "id": 30957,
+        "posterPath": "/x1jq0atcQg6UkaZpco0kFL6QHuM.jpg",
+        "title": "The Amazing Race",
+        "type": "tv"
+      },
+      {
+        "id": 82108,
+        "posterPath": "/peOOcVU2GxYTAMNGPAr5NkCxBGe.jpg",
+        "title": "Celebrity Family Feud",
+        "type": "tv"
+      },
+      {
+        "id": 39614,
+        "posterPath": "/dLfTwqgw948vgD1NbBVeyonhKN4.jpg",
+        "title": "The Voice UK",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 14,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -567,7 +702,10 @@
     }
   ],
   "id": 46271,
-  "keywords": [],
+  "keywords": [
+    "competition",
+    "housemates"
+  ],
   "languages": [
     {
       "code": "fr",
@@ -604,8 +742,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Secret Story",
   "overview": "The game contestants are cut off from the rest of the world during ten to fifteen weeks in a house called “house of secrets”, where every room is fitted with video cameras, except the restroom. The goal is to keep a secret while trying to discover the other contestants' secret.",
-  "popularity": 41.2722,
+  "popularity": 23.1372,
   "posterPath": "/jDFFyXE04vv9pvHzJESgbJnNRc2.jpg",
+  "primaryTrailer": null,
   "rating": 4.3,
   "regionGaps": {
     "AE": {
@@ -644,7 +783,7 @@
     }
   },
   "runtime": 81,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2025-06-21",

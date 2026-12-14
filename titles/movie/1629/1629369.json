@@ -23,14 +23,109 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-04-03",
   "externalIds": {
     "imdbId": "tt32572716"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/xQFxoGYtwMBAq89DPa9gUcLlOdA.jpg",
+      "/6ThYbkDc7ElTQLRNnzBMkHsdHIu.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Marina Zenovich"
+    ],
+    "networks": [],
+    "posters": [
+      "/zoa2XatA43nKhF1kx8nVcVyH1M0.jpg",
+      "/5VdcUIbJ9tBq7mpGB5gfZrY0IQ1.jpg",
+      "/eRU5PfMrmwUfZGCm1fv2CUxuYvY.jpg",
+      "/aIcA8zMuHW9ORafJMuScEl7J7mN.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 377462,
+        "posterPath": "/nFmg2G4IJ0x9mALXkYFN8Gw0Dw5.jpg",
+        "title": "O.J.: Made in America",
+        "type": "movie"
+      },
+      {
+        "id": 13364,
+        "posterPath": "/4FSBT712p6OwawSqLCkloNSqMaM.jpg",
+        "title": "Deliver Us from Evil",
+        "type": "movie"
+      },
+      {
+        "id": 575169,
+        "posterPath": "/ye4XXk8SZeQYhq1RsdMx3kyPHEA.jpg",
+        "title": "Dirty John: The Dirty Truth",
+        "type": "movie"
+      },
+      {
+        "id": 1400382,
+        "posterPath": "/jq9BGaBpGmlrJJsFEMAVlfpLkYh.jpg",
+        "title": "Predators",
+        "type": "movie"
+      },
+      {
+        "id": 1461714,
+        "posterPath": "/6KpfMouMavYr1UwTz6612YhYjbs.jpg",
+        "title": "My Mom Jayne",
+        "type": "movie"
+      },
+      {
+        "id": 390520,
+        "posterPath": "/aeHMJUVHo0EgfiFaM7pyxK5k8qu.jpg",
+        "title": "Team Foxcatcher",
+        "type": "movie"
+      },
+      {
+        "id": 352197,
+        "posterPath": "/qAeaTynkC8WPgna0UTTnb0WGswq.jpg",
+        "title": "Heart of a Dog",
+        "type": "movie"
+      },
+      {
+        "id": 1261924,
+        "posterPath": "/r3PJPXuSArGK8tM6lBUyPUTtIbJ.jpg",
+        "title": "What Jennifer Did",
+        "type": "movie"
+      },
+      {
+        "id": 376534,
+        "posterPath": "/p1Od99QxnzCB9vKu9uxkZQlPZQ5.jpg",
+        "title": "Cameraperson",
+        "type": "movie"
+      },
+      {
+        "id": 82914,
+        "posterPath": "/6NcYnLOIg8V2ysBbQdajcejL8jc.jpg",
+        "title": "Fastest",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 1115191,
+        "posterPath": "/2s6Pe9l2NJMFDiscCIx7DwjDJMT.jpg",
+        "title": "Poisoned: The Dirty Truth About Your Food",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Rowan Moore Gerety"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -43,17 +138,65 @@
     }
   ],
   "id": 1629369,
-  "keywords": [],
+  "keywords": [
+    "homicide",
+    "interview",
+    "murder",
+    "young woman",
+    "home video",
+    "true crime",
+    "austin, texas",
+    "murder investigation",
+    "female athlete",
+    "bicycle race",
+    "woman director",
+    "cyclist",
+    "homicide investigation",
+    "competitive",
+    "factual",
+    "murder victim",
+    "biographical",
+    "sports cyclist",
+    "murder of daughter"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [],
+    "country": "United States",
+    "director": "Marina Zenovich",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Documentary",
+      "Crime"
+    ],
+    "imdbId": "tt32572716",
+    "language": "English",
+    "plot": "An intimate portrait of cyclist Moriah Wilson, raised by a fierce, loving family, whose singular drive propelled her to athletic brilliance before her life was tragically cut short by murder.",
+    "released": "12 Mar 2026",
+    "rtScore": 80,
+    "runtimeMinutes": 95,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "The Truth and Tragedy of Moriah Wilson",
   "overview": "An intimate, arresting portrait of cyclist Moriah Wilson—raised by a fierce, loving family—whose singular drive becomes her superpower, carrying her to athletic brilliance and, devastatingly, toward a life cut short by murder.",
-  "popularity": 1.5218,
+  "popularity": 1.9481,
   "posterPath": "/zoa2XatA43nKhF1kx8nVcVyH1M0.jpg",
+  "primaryTrailer": {
+    "key": "n0zKkQ9eUfY",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-03-19",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7.4,
   "regionGaps": {
     "AE": {
@@ -87,7 +230,7 @@
     }
   },
   "runtime": 97,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -97,12 +240,15 @@
   "videos": [
     {
       "key": "n0zKkQ9eUfY",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-03-19",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 58,
+  "voteCount": 65,
   "watchProviders": {
     "AE": {
       "ads": [],

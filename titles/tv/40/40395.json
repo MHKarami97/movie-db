@@ -60,6 +60,12 @@
       "id": 121752,
       "name": "Yuka Itaya",
       "profilePath": "/suvWRzz51lLo73XqcGtbqH2Fz9m.jpg"
+    },
+    {
+      "character": "Jinjiro Nakano",
+      "id": 142676,
+      "name": "Hiroshi Okochi",
+      "profilePath": "/96jUkq5cBePhTChmabhI9qTuJbO.jpg"
     }
   ],
   "companies": [
@@ -85,7 +91,100 @@
     "imdbId": "tt1614320",
     "wikidataId": "Q5963660"
   },
-  "fetchedAt": 1796205503106,
+  "extra": {
+    "backdrops": [
+      "/mWfBsb4bAIFxhYqH3wZXj3qINy0.jpg",
+      "/tRlOLgbvhzJ8lKY8QsLdV6zIb14.jpg",
+      "/aJxSmKhWDb7IxABL4gRdJBGg4YK.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 54,
+    "homepage": "https://www.fujitv.co.jp/zettaireido",
+    "lastAirDate": "2025-12-15",
+    "networks": [
+      "Fuji TV"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 40663,
+        "posterPath": "/8u8rCCeuBufMQ1VlGX0lruhDaPR.jpg",
+        "title": "AIBOU: Tokyo Detective Duo",
+        "type": "tv"
+      },
+      {
+        "id": 45194,
+        "posterPath": "/tvozcbojiCAHIFar7kdaGfwSWew.jpg",
+        "title": "Dragnet",
+        "type": "tv"
+      },
+      {
+        "id": 1620,
+        "posterPath": "/pNW64pjaHvf6purNaFhq4SHYRfl.jpg",
+        "title": "CSI: Miami",
+        "type": "tv"
+      },
+      {
+        "id": 587,
+        "posterPath": "/wn1kkCGHJcUQ7C8umfQH9LL2zXR.jpg",
+        "title": "Barnaby Jones",
+        "type": "tv"
+      },
+      {
+        "id": 39185,
+        "posterPath": "/yeYImRVVEX6LM2151oEkmNUKLVR.jpg",
+        "title": "Vera",
+        "type": "tv"
+      },
+      {
+        "id": 39276,
+        "posterPath": "/AvbMRqe3wSe4DBzIYl56CBlcalw.jpg",
+        "title": "Unforgettable",
+        "type": "tv"
+      },
+      {
+        "id": 3216,
+        "posterPath": "/xayGSRT2GbcFTwNIqt6l355v29F.jpg",
+        "title": "Baretta",
+        "type": "tv"
+      },
+      {
+        "id": 6204,
+        "posterPath": "/ujGg6IKiEoE5aqkddHepSWPfqXb.jpg",
+        "title": "Murphy's Law",
+        "type": "tv"
+      },
+      {
+        "id": 5920,
+        "posterPath": "/k0kMdO52LpC5JWgd0uWEH7gqcCe.jpg",
+        "title": "The Mentalist",
+        "type": "tv"
+      },
+      {
+        "id": 1415,
+        "posterPath": "/q9dObe29W4bDpgzUfOOH3ZnzDbR.jpg",
+        "title": "Elementary",
+        "type": "tv"
+      },
+      {
+        "id": 764,
+        "posterPath": "/pz7tsWxe0TTdfJnWPjZAEnrSl5M.jpg",
+        "title": "Midsomer Murders",
+        "type": "tv"
+      },
+      {
+        "id": 4582,
+        "posterPath": "/Fu9Sv0pQ0s89uWwwXcaG0kiNW7.jpg",
+        "title": "Ironside",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 5,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -102,7 +201,18 @@
     }
   ],
   "id": 40395,
-  "keywords": [],
+  "keywords": [
+    "detective",
+    "undercover agent",
+    "investigation",
+    "police",
+    "organized crime",
+    "police officer",
+    "criminal investigation",
+    "forensic",
+    "cold case",
+    "police procedural"
+  ],
   "languages": [
     {
       "code": "ja",
@@ -138,8 +248,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "絶対零度",
   "overview": "Izumi Sakuragi is a new police sergeant with the Special Investigations Office, which was set up within the Metropolitan Police in November last year. The new investigation team uses DNA analysis and the latest in forensics science to investigate cold cases as well as cases suspected to involve missing persons.",
-  "popularity": 35.9577,
+  "popularity": 40.8938,
   "posterPath": "/kqk2GROSyVnQpHDyTC4g5wjgJXl.jpg",
+  "primaryTrailer": null,
   "rating": 7.8,
   "regionGaps": {
     "AE": {
@@ -178,7 +289,7 @@
     }
   },
   "runtime": 49,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2011-07-08",

@@ -51,7 +51,98 @@
   "externalIds": {
     "imdbId": "tt41593519"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/mLhOcA3IJ04uo77wc892lCF1V9s.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "David Tryhorn",
+      "Ben Nicholas"
+    ],
+    "networks": [],
+    "posters": [
+      "/cKAMMOqso5FGGNsugh5mLPjBsxM.jpg",
+      "/yPrEyvHJC75ik6IrQTrgeKBVrnK.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 1684240,
+        "posterPath": "/d0pODTh6FOwn87iOeXGb7nKOdNT.jpg",
+        "title": "Jamie Vardy",
+        "type": "movie"
+      },
+      {
+        "id": 536841,
+        "posterPath": "/3eBZxi0xcXBnEYq4m4YTVf0eHWX.jpg",
+        "title": "Diego Maradona",
+        "type": "movie"
+      },
+      {
+        "id": 94623,
+        "posterPath": "/kv3tPDvWyGTQ2Nb66LTXwK18iXR.jpg",
+        "title": "Directed by John Ford",
+        "type": "movie"
+      },
+      {
+        "id": 1461714,
+        "posterPath": "/6KpfMouMavYr1UwTz6612YhYjbs.jpg",
+        "title": "My Mom Jayne",
+        "type": "movie"
+      },
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 1114590,
+        "posterPath": "/mybL2Hd3PvsY7Qyjf7W6BKsoECu.jpg",
+        "title": "Anna Nicole Smith: You Don't Know Me",
+        "type": "movie"
+      },
+      {
+        "id": 38868,
+        "posterPath": "/uzt9AkMIxm84IStnjU1hB4o3bWG.jpg",
+        "title": "A Decade Under the Influence",
+        "type": "movie"
+      },
+      {
+        "id": 262436,
+        "posterPath": "/tFN3IDKbPPyVOrEAkN4bLqBHb7W.jpg",
+        "title": "Champs",
+        "type": "movie"
+      },
+      {
+        "id": 450945,
+        "posterPath": "/96ScsrVx2tAlWuiZYgqwcuGYdYK.jpg",
+        "title": "I Am Heath Ledger",
+        "type": "movie"
+      },
+      {
+        "id": 28900,
+        "posterPath": "/vmayq2Waak7cqmDLNYnB1lzxEiu.jpg",
+        "title": "Halloween: 25 Years of Terror",
+        "type": "movie"
+      },
+      {
+        "id": 508003,
+        "posterPath": "/bc5kAqhNfLitH7zMlLvLRbxV0xD.jpg",
+        "title": "McQueen",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -71,9 +162,39 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "David Beckham",
+      "Éric Cantona",
+      "Alex Ferguson"
+    ],
+    "awards": "1 nomination total",
+    "country": "United Kingdom",
+    "director": "Ben Nicholas, David Tryhorn",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Documentary",
+      "Biography",
+      "Sport"
+    ],
+    "imdbId": "tt41593519",
+    "imdbRating": 6.7,
+    "imdbVotes": 17,
+    "language": "English",
+    "metascore": 69,
+    "plot": "Follows footballer Eric Cantona, branded unmanageable and retired in disgrace at 25, who finds redemption at Manchester United under manager Alex Ferguson who channels his brilliance.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BY2Y5NzM1YWYtNjFlMS00NjJkLWEyNGYtNWI1M2Q1Nzk5ZWRlXkEyXkFqcGc@._V1_QL75_UY562_CR330,0,380,562_.jpg",
+    "released": "15 May 2026",
+    "runtimeMinutes": 115,
+    "writers": [
+      "Stevan Riley"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Cantona",
   "overview": "Told largely in his own words, the remarkable story of Eric Cantona's journey from volatile French prodigy to Manchester United legend.",
-  "popularity": 0.769,
+  "popularity": 1.5696,
   "posterPath": "/cKAMMOqso5FGGNsugh5mLPjBsxM.jpg",
   "primaryTrailer": {
     "key": "naHErmSAG6E",
@@ -114,7 +235,7 @@
     }
   },
   "runtime": 115,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-12-07",

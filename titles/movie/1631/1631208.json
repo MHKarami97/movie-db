@@ -53,7 +53,104 @@
     "instagramId": "@dreadpresents",
     "twitterId": "@dreadpresents"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/njzRgYxdvlVfxrponW24htVznCe.jpg",
+      "/7bKFEvVx5hzmk9EdDwNJDQTTaqB.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Chad Ferrin"
+    ],
+    "homepage": "https://epic-pictures.com/film/sunset-strip-killers",
+    "networks": [],
+    "posters": [
+      "/1ocGuTdAg9xPT5XIZHGR8rg1KiX.jpg",
+      "/l4qSXk5zXCJOrjTyOC7fpMzRTdS.jpg",
+      "/xdhXjYGPZaor9rAELvExoXGOPZS.jpg",
+      "/x5q2wayk4ru6G127gsjFIBjOpig.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 899294,
+        "posterPath": "/5NpXoAi3nEQkEgLO09nmotPfyNa.jpg",
+        "title": "Frank and Penelope",
+        "type": "movie"
+      },
+      {
+        "id": 37342,
+        "posterPath": "/ttiI7okdfXITHGLS2E9aijKGhOy.jpg",
+        "title": "Maniac",
+        "type": "movie"
+      },
+      {
+        "id": 1530875,
+        "posterPath": "/4GJTUSjbCGynQo4PpTTNzzxYfBM.jpg",
+        "title": "All the Devils Are Here",
+        "type": "movie"
+      },
+      {
+        "id": 808023,
+        "posterPath": "/vXHzO26mJaOt4VO7ZFiM6No5ScT.jpg",
+        "title": "The Virtuoso",
+        "type": "movie"
+      },
+      {
+        "id": 1227816,
+        "posterPath": "/vfEG79SQIg3p6B8rBLVeIo2BBhb.jpg",
+        "title": "Red Right Hand",
+        "type": "movie"
+      },
+      {
+        "id": 1024627,
+        "posterPath": "/uj6BjK7OXSCDhg0AjC2duL34vwQ.jpg",
+        "title": "The System",
+        "type": "movie"
+      },
+      {
+        "id": 13059,
+        "posterPath": "/qRs8osQJZLItwQER2bzuuK9A0sp.jpg",
+        "title": "The Signal",
+        "type": "movie"
+      },
+      {
+        "id": 835112,
+        "posterPath": "/1MGcMWgxYPFrBMjIAHcQqmsOIGS.jpg",
+        "title": "Ted Bundy: American Boogeyman",
+        "type": "movie"
+      },
+      {
+        "id": 808396,
+        "posterPath": "/5kiLS9nsSJxDdlYUyYGiSUt8Fi8.jpg",
+        "title": "God Is a Bullet",
+        "type": "movie"
+      },
+      {
+        "id": 1128377,
+        "posterPath": "/rnrrZfFiUIpL00wUh15OBKStnDD.jpg",
+        "title": "In Cold Light",
+        "type": "movie"
+      },
+      {
+        "id": 1146344,
+        "posterPath": "/u9ebASTgYomEuSeAIL1siPpJxiy.jpg",
+        "title": "Misdirection",
+        "type": "movie"
+      },
+      {
+        "id": 253849,
+        "posterPath": "/6bsz5CNrgw84xsx0FTnrDt8Yuub.jpg",
+        "title": "John Doe: Vigilante",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Chuck Parello",
+      "Timothy Croteau"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": 4,
   "genres": [
     {
@@ -77,11 +174,47 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Brenda James",
+      "Ken May",
+      "Robert Miano"
+    ],
+    "country": "United States",
+    "director": "Chad Ferrin",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Crime",
+      "Horror",
+      "Thriller"
+    ],
+    "imdbId": "tt37371014",
+    "language": "English",
+    "plot": "Based on a true story, Sunset Strip Killers follows Doug Clark and Carol Bundy, whose crimes shocked 1980s Los Angeles. Beneath the neon glow of the Sunset Strip, Carol, a lonely nurse, becomes entangled with Doug, a charismatic y...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjI0MDY4M2UtODkyYi00OWMzLTgxNWQtOTlmNTIyYzNiMmM3XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "released": "14 Jul 2026",
+    "runtimeMinutes": 88,
+    "writers": [
+      "Timothy Croteau",
+      "Chuck Parello"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Sunset Strip Killers",
   "overview": "Based on a true story, in 1980s Los Angeles, nurse Carol Bundy falls for the charming but deadly Doug Clark. Drawn into his world of murder, obsession, and blood, she becomes complicit in shocking crimes across the city.",
-  "popularity": 1.3388,
+  "popularity": 1.0064,
   "posterPath": "/1ocGuTdAg9xPT5XIZHGR8rg1KiX.jpg",
-  "rating": 7.1,
+  "primaryTrailer": {
+    "key": "tOcsdniS_mY",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-06-12",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 7.5,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -111,7 +244,7 @@
     }
   },
   "runtime": 88,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Love. Fame. Murder.",
   "theatricalDate": "2026-07-10",
@@ -121,12 +254,15 @@
   "videos": [
     {
       "key": "tOcsdniS_mY",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-06-12",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 6,
+  "voteCount": 7,
   "watchProviders": {
     "US": {
       "ads": [
@@ -139,11 +275,6 @@
           "id": 538,
           "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
           "name": "Plex"
-        },
-        {
-          "id": 2077,
-          "logoPath": "/1gC0K43JMyMtVpqczxvwBp0pkxn.png",
-          "name": "Plex Channel"
         },
         {
           "id": 1963,

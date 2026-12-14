@@ -31,7 +31,97 @@
   "externalIds": {
     "imdbId": "tt47906552"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/kOVZEAheT7hTlua7UQQd6eebJYC.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Yang Liping"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 375533,
+        "posterPath": "/dc0Rkyi3DOpdS3mxQ1SVzOQDlrs.jpg",
+        "title": "Wolf Girl and Black Prince",
+        "type": "movie"
+      },
+      {
+        "id": 998731,
+        "posterPath": "/xjZjNaUVF9mX7ekOL3lvBUi72eQ.jpg",
+        "title": "Sasaki and Miyano: Graduation",
+        "type": "movie"
+      },
+      {
+        "id": 372754,
+        "posterPath": "/cIfRCA5wEvj9tApca4UDUagQEiM.jpg",
+        "title": "Dou kyu sei – Classmates",
+        "type": "movie"
+      },
+      {
+        "id": 515295,
+        "posterPath": "/yUWhMaXRFTPxR0QClWEUxVeHrzj.jpg",
+        "title": "Kase-san and Morning Glories",
+        "type": "movie"
+      },
+      {
+        "id": 630924,
+        "posterPath": "/o8XDtQQbplfbVLEa0RlQlbuXVBI.jpg",
+        "title": "Holiday Date",
+        "type": "movie"
+      },
+      {
+        "id": 433950,
+        "posterPath": "/laijmNN64UKXnOdtM45cTsm3Bo8.jpg",
+        "title": "Daytime Shooting Star",
+        "type": "movie"
+      },
+      {
+        "id": 1124348,
+        "posterPath": "/7O3EQA5wuX1t86sLvH9XQQs8tKB.jpg",
+        "title": "Our Secret Diary",
+        "type": "movie"
+      },
+      {
+        "id": 480614,
+        "posterPath": "/l0XPQ2aOAEKpfuVF1Q56vzktlFC.jpg",
+        "title": "A Gift to Remember",
+        "type": "movie"
+      },
+      {
+        "id": 404785,
+        "posterPath": "/6wYBXgSJHoLc1eLYDDJOuwMUAjy.jpg",
+        "title": "Evergreen Love",
+        "type": "movie"
+      },
+      {
+        "id": 510938,
+        "posterPath": "/tpdLAbE4C7AMY77xFNguMX1XIb8.jpg",
+        "title": "The Matchmaker's Playbook",
+        "type": "movie"
+      },
+      {
+        "id": 1218925,
+        "posterPath": "/jRCu8F0nypHTj9O2ofVZ42FcPER.jpg",
+        "title": "Chainsaw Man - The Movie: Reze Arc",
+        "type": "movie"
+      },
+      {
+        "id": 114372,
+        "posterPath": "/kghwkWiK99pPscP61Tm771Vu5lm.jpg",
+        "title": "Fist of the North Star: Legend of Raoh - Chapter of Fierce Fighting",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Erika Nakayama",
+      "伊賀大嗣"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -40,17 +130,43 @@
     }
   ],
   "id": 1785664,
-  "keywords": [],
+  "keywords": [
+    "based on manga",
+    "boys' love (bl)"
+  ],
   "languages": [
     {
       "code": "ja",
       "name": "Japanese"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Haru Kashiwagi",
+      "Toshie Negishi",
+      "Nagisa Saito"
+    ],
+    "country": "Japan",
+    "director": "Yang Liping",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Romance"
+    ],
+    "imdbId": "tt47906552",
+    "language": "Japanese",
+    "plot": "Kusakabe Daichi a university student is attracted step by step so fast to Jun Igawa, fiance of sister; who is truly handsome and seems totally perfect. However Jun Igawa has a secret. And Daichi suspects of him. Why is Jun engaged...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTk2ZmFjNzItYTdmOS00OTU3LTg5MTMtOTUzOTQyM2I5NWFjXkEyXkFqcGc@._V1_QL75_UY280_CR109,0,280,280_.jpg",
+    "released": "28 Oct 2026",
+    "runtimeMinutes": 106,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "羊の皮を着たケモノ",
   "overview": "It depicts the relationship between university student Kusakabe Daichi and Igawa Jun, the seemingly perfect and handsome fiancé of Daichi's older sister.  Although Daichi finds Igawa suspicious precisely because he seems to have no flaws whatsoever, he gradually finds himself drawn to him. However, Igawa has a hidden side that no one knows about.",
-  "popularity": 1.4288,
+  "popularity": 1.6027,
   "posterPath": "/gqGz9hj8T8p7M5XeFnb5BtKZrHU.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -76,7 +192,7 @@
   },
   "releaseDates": {},
   "runtime": 106,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

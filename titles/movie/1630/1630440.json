@@ -36,7 +36,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-02-10",
@@ -44,7 +44,104 @@
     "imdbId": "tt15716368",
     "wikidataId": "Q139665833"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/6rLaRBNSwnrt9JG7himGqYpPnkz.jpg",
+      "/c89jLEpI2kZcMVPyjkqk91IT4pO.jpg",
+      "/1EoBhhSIgMuCc7DRwrOBWgL6Yxa.jpg",
+      "/zK10y6nFlFfa6DLOFnyKQsO1xT1.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Andre Hepburn",
+      "Andrew Adler"
+    ],
+    "networks": [],
+    "posters": [
+      "/8z9CkHQaPy4eaoVwFubQF0iqgBt.jpg",
+      "/qVr4p4oRWiyOt5tvGyEA8frlyQU.jpg",
+      "/16POrARpzDHAYT5PoTxvxJkWH4e.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1426297,
+        "posterPath": "/ixWeYfvXT9AbfM0QPb9kwbVLbLV.jpg",
+        "title": "Play Dead",
+        "type": "movie"
+      },
+      {
+        "id": 675531,
+        "posterPath": "/sFBDjWdw8gHSI2dMivP7H52iwvp.jpg",
+        "title": "Dark Harvest",
+        "type": "movie"
+      },
+      {
+        "id": 1314829,
+        "posterPath": "/g1v1ogfa8PCvcYJ1JSmrqbcHMAP.jpg",
+        "title": "Monkey’s Magic Merry Go Round",
+        "type": "movie"
+      },
+      {
+        "id": 814889,
+        "posterPath": "/3EpZ2ksjijmdr8BhISP03PYzNFW.jpg",
+        "title": "Never Let Go",
+        "type": "movie"
+      },
+      {
+        "id": 31596,
+        "posterPath": "/cdV3CGZ88oglZWRdCRYoNY69izZ.jpg",
+        "title": "Lemora: A Child's Tale of the Supernatural",
+        "type": "movie"
+      },
+      {
+        "id": 2662,
+        "posterPath": "/29c2qgXmSREosLBevOILEuMWzQC.jpg",
+        "title": "House of 1000 Corpses",
+        "type": "movie"
+      },
+      {
+        "id": 1020696,
+        "posterPath": "/zeiwFQzyMNp6JBwCfSspG5ZcoLp.jpg",
+        "title": "Play Dead",
+        "type": "movie"
+      },
+      {
+        "id": 785759,
+        "posterPath": "/a6JHz23BOfbzWxL5JsrBWQHqMuh.jpg",
+        "title": "Two Witches",
+        "type": "movie"
+      },
+      {
+        "id": 476299,
+        "posterPath": "/ma9gY6OikBev8MsMaeA6h2EIdGo.jpg",
+        "title": "Ghostland",
+        "type": "movie"
+      },
+      {
+        "id": 741613,
+        "posterPath": "/6e53nMgW5pXBMCc6AMvnXLWspFJ.jpg",
+        "title": "The Boy Behind the Door",
+        "type": "movie"
+      },
+      {
+        "id": 687340,
+        "posterPath": "/ve3xYpDIUTLSvwcUErd82T4JSJq.jpg",
+        "title": "Abigail Haunting",
+        "type": "movie"
+      },
+      {
+        "id": 1051560,
+        "posterPath": "/6QIeZuKirT4cXVpW7ilVZmcRmdK.jpg",
+        "title": "The Devil Comes at Night",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Devin Fearn"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -60,10 +157,35 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [],
+    "country": "United States",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Horror"
+    ],
+    "imdbId": "tt15716368",
+    "language": "English",
+    "plot": "Facing the horror of Voodoo, escaped convicts find themselves in a situation beyond their worst nightmares. With homeowner Abigail held hostage, they are left to grapple with the unknown powers of a Voodoo Priest and a house that ...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTM2MDE5N2ItZTliMy00ZjlkLTg0ZDctMzk5YTExNjZlNzU1XkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "03 Apr 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Bad Voodoo",
   "overview": "Two escaped convicts break into a house and take a hostage, only to discover that the hideout houses something far more dangerous: a voodoo curse born from a grieving couple’s thirst for vengeance. As the night spirals into terror, they must battle an unseen power that feeds on guilt, blood, and lost souls.",
-  "popularity": 0.5543,
+  "popularity": 1.4087,
   "posterPath": "/8z9CkHQaPy4eaoVwFubQF0iqgBt.jpg",
+  "primaryTrailer": {
+    "key": "HC-kqdFwPxw",
+    "language": "en",
+    "name": "Trailer",
+    "official": true,
+    "publishedAt": "2025-10-13",
+    "size": 2160,
+    "type": "Trailer"
+  },
   "rating": 3.4,
   "regionGaps": {
     "AE": {
@@ -96,7 +218,7 @@
     }
   },
   "runtime": 86,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Justice, not revenge.",
   "theatricalDate": null,
@@ -106,8 +228,11 @@
   "videos": [
     {
       "key": "HC-kqdFwPxw",
+      "language": "en",
       "name": "Trailer",
       "official": true,
+      "publishedAt": "2025-10-13",
+      "size": 2160,
       "type": "Trailer"
     }
   ],
@@ -140,7 +265,18 @@
       ]
     },
     "GB": {
-      "ads": [],
+      "ads": [
+        {
+          "id": 613,
+          "logoPath": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png",
+          "name": "Amazon Prime Video Free with Ads"
+        },
+        {
+          "id": 1898,
+          "logoPath": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png",
+          "name": "Amazon MX Player"
+        }
+      ],
       "buy": [
         {
           "id": 10,
@@ -196,11 +332,6 @@
           "id": 613,
           "logoPath": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png",
           "name": "Amazon Prime Video Free with Ads"
-        },
-        {
-          "id": 1963,
-          "logoPath": "/n6E9OeoQicCDd43PnLsMpVIVYFK.png",
-          "name": "Xumo Play"
         },
         {
           "id": 1898,

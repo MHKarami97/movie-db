@@ -60,6 +60,42 @@
       "id": 6455516,
       "name": "SASHA B",
       "profilePath": null
+    },
+    {
+      "character": "Nurse #2",
+      "id": 6455517,
+      "name": "Amissa Juliet",
+      "profilePath": null
+    },
+    {
+      "character": "TRICK OR TREATER #1",
+      "id": 3943744,
+      "name": "Isabella Fell",
+      "profilePath": null
+    },
+    {
+      "character": "Hospital Patient",
+      "id": 3943754,
+      "name": "Natalie Gaydos",
+      "profilePath": null
+    },
+    {
+      "character": "Grim Reaper",
+      "id": 3052599,
+      "name": "Glen Meadmore",
+      "profilePath": null
+    },
+    {
+      "character": "POET",
+      "id": 5260353,
+      "name": "Ken Camp",
+      "profilePath": null
+    },
+    {
+      "character": "SOLACE",
+      "id": 6600199,
+      "name": "Amanda Shiles",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -72,7 +108,100 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793853689151,
+  "extra": {
+    "backdrops": [],
+    "budget": 500,
+    "creators": [],
+    "directors": [
+      "Case Esparros"
+    ],
+    "networks": [],
+    "posters": [
+      "/tl2Jw6mOVjgn8U9n4oy4ZV4jAfA.jpg",
+      "/2NspcnNly4WbeR8hFHECfmbfx5y.jpg",
+      "/dNYaGsAp2u21WlWDPOAdwfBxLBB.jpg",
+      "/vpW3OzVJnHsk1NifEa5HnXXE8IU.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 137321,
+        "posterPath": "/sdmHGy9c92SjAhz1h05TSLfnnAj.jpg",
+        "title": "Winter's Tale",
+        "type": "movie"
+      },
+      {
+        "id": 16022,
+        "posterPath": "/fq2Va94FZOImNwNvz0MII3K86Py.jpg",
+        "title": "Nine Lives",
+        "type": "movie"
+      },
+      {
+        "id": 447362,
+        "posterPath": "/bP7u19opmHXYeTCUwGjlLldmUMc.jpg",
+        "title": "Life in a Year",
+        "type": "movie"
+      },
+      {
+        "id": 13610,
+        "posterPath": "/xgVxmbD4mLtvelP8U5jbT7Rxjiv.jpg",
+        "title": "Christmas Cottage",
+        "type": "movie"
+      },
+      {
+        "id": 57412,
+        "posterPath": "/pQJvgDUJRtsUiv4UzGzBCGel95d.jpg",
+        "title": "Peter Ibbetson",
+        "type": "movie"
+      },
+      {
+        "id": 540023,
+        "posterPath": "/96snLzPYifC4FyL2uOnzo4DPgCv.jpg",
+        "title": "Wander Darkly",
+        "type": "movie"
+      },
+      {
+        "id": 392818,
+        "posterPath": "/b7DWSZeP9Rxbmoase8RaIg6I369.jpg",
+        "title": "The Transfiguration",
+        "type": "movie"
+      },
+      {
+        "id": 1339206,
+        "posterPath": "/t45V9B1kSvwVpupWie1t9e1YWXe.jpg",
+        "title": "The Surrender",
+        "type": "movie"
+      },
+      {
+        "id": 390874,
+        "posterPath": "/wRMgle7vPFvSMq5R76JhsH54W4S.jpg",
+        "title": "Ashes in the Snow",
+        "type": "movie"
+      },
+      {
+        "id": 27517,
+        "posterPath": "/iQXBMr4NzQst4X0rDU6MII6ZUOM.jpg",
+        "title": "The Man Who Laughs",
+        "type": "movie"
+      },
+      {
+        "id": 132137,
+        "posterPath": "/9VHFRTE8TWSL2ivZaVcUEu6ACc1.jpg",
+        "title": "Werewolf: The Beast Among Us",
+        "type": "movie"
+      },
+      {
+        "id": 1281195,
+        "posterPath": "/y23B9EnC0LDw8zMKlpXJauyLH7k.jpg",
+        "title": "Truly Naked",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Case Esparros"
+    ]
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [
     {
@@ -98,8 +227,9 @@
   ],
   "originalTitle": "The Holiday Trilogy",
   "overview": "Three interconnected tales of distorted human connection come together to form a melancholic portrait about the complicated emotions that surround the holidays.  Each chapter is shot by a different Los Angeles-based SOV (Shot-on-Video) filmmaker .",
-  "popularity": 0.7264,
+  "popularity": 1.1737,
   "posterPath": "/tl2Jw6mOVjgn8U9n4oy4ZV4jAfA.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -125,12 +255,13 @@
   },
   "releaseDates": {
     "US": {
+      "premiere": "2026-05-23",
       "theatrical": "2026-12-11"
     }
   },
   "runtime": 70,
-  "schemaVersion": 2,
-  "status": "In Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-12-11",
   "title": "The Holiday Trilogy",

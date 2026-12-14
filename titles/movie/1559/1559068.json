@@ -25,6 +25,11 @@
       "id": 171659,
       "logoPath": "/ha1f2fPtUQpNi7AUo80ie6EapXm.png",
       "name": "Tandem"
+    },
+    {
+      "id": 302336,
+      "logoPath": null,
+      "name": "Manna Studios"
     }
   ],
   "countries": [
@@ -34,10 +39,105 @@
     }
   ],
   "digitalDate": null,
-  "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "externalIds": {
+    "imdbId": "tt41538536"
+  },
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Mathieu Cesar"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 547590,
+        "posterPath": "/6LSJL2KHUAxSjDTWA5V5Cr7sNNd.jpg",
+        "title": "El Chicano",
+        "type": "movie"
+      },
+      {
+        "id": 570137,
+        "posterPath": "/tMW0B2Hou4nXnZGCPkucRSgI3U0.jpg",
+        "title": "Brother",
+        "type": "movie"
+      },
+      {
+        "id": 764686,
+        "posterPath": "/ymHLBkyX7TpYyJLSIyHswrMjQgc.jpg",
+        "title": "The Divide",
+        "type": "movie"
+      },
+      {
+        "id": 44164,
+        "posterPath": "/7iRACW1bYueLZJ7CpyWMJgB1Ta4.jpg",
+        "title": "Chaos",
+        "type": "movie"
+      },
+      {
+        "id": 63880,
+        "posterPath": "/zMsWl13cKCgCV6SAALtQTZEt5Ou.jpg",
+        "title": "Adieu Philippine",
+        "type": "movie"
+      },
+      {
+        "id": 895659,
+        "posterPath": "/t5UGtAsH24q3t9GQpj0A7t9HXY9.jpg",
+        "title": "The Passengers of the Night",
+        "type": "movie"
+      },
+      {
+        "id": 271919,
+        "posterPath": "/xVPxeYMU5mPbGfqF7Rs2ZmtGqbu.jpg",
+        "title": "The Cage",
+        "type": "movie"
+      },
+      {
+        "id": 32636,
+        "posterPath": "/sYkkHsqXyUcFoLbXt4WNwnRRpT1.jpg",
+        "title": "Vanya on 42nd Street",
+        "type": "movie"
+      },
+      {
+        "id": 295886,
+        "posterPath": "/z8Fg0EcHvNLjvASg0h1FbwvrIXe.jpg",
+        "title": "Brotherly Love",
+        "type": "movie"
+      },
+      {
+        "id": 467433,
+        "posterPath": "/4DwBNsU23aI3A83Mtpj2QDmmXAH.jpg",
+        "title": "A Question of Faith",
+        "type": "movie"
+      },
+      {
+        "id": 34025,
+        "posterPath": "/rPzxkRMb4WXL3hchssrr7pRtyEs.jpg",
+        "title": "Kisses",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Mathieu Cesar",
+      "Abdesslam Oulahbib"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
   "id": 1559068,
   "keywords": [],
   "languages": [
@@ -48,8 +148,9 @@
   ],
   "originalTitle": "Abracadabra",
   "overview": "",
-  "popularity": 0.4242,
+  "popularity": 0.4131,
   "posterPath": "/yQ52CF09CtlOvnMrCxfxHepX3xm.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -74,8 +175,8 @@
     }
   },
   "releaseDates": {},
-  "runtime": null,
-  "schemaVersion": 2,
+  "runtime": 100,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": null,

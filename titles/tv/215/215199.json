@@ -25,7 +25,112 @@
   "externalIds": {
     "instagramId": "ddeun._.ddeun"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/7eYJoPknPrVhl3l5WLjijRd6wT3.jpg",
+      "/rlvJ9Ng7as26p9g62Zmh7lb2Ql5.jpg"
+    ],
+    "creators": [
+      "Jo Eun-jin",
+      "Yu Jae-seok"
+    ],
+    "directors": [
+      "Jo Eun-jin",
+      "Jo Soo-bin",
+      "Lee Eun-sol"
+    ],
+    "episodesCount": 155,
+    "homepage": "http://youtube.com/@ddeunddeun",
+    "lastAirDate": "2026-11-14",
+    "networks": [
+      "YouTube"
+    ],
+    "posters": [
+      "/2n8dBK8wyGYN3Wf124ojxHHCkHF.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 82873,
+        "posterPath": "/sBix25bie9UQFzbarN51DpFO5ky.jpg",
+        "title": "The Kelly Clarkson Show",
+        "type": "tv"
+      },
+      {
+        "id": 14544,
+        "posterPath": "/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+        "title": "Koffee with Karan",
+        "type": "tv"
+      },
+      {
+        "id": 2225,
+        "posterPath": "/oZ7fBwLRgKYyJcliFOfp03xv6Mk.jpg",
+        "title": "Who Wants to Be a Millionaire?",
+        "type": "tv"
+      },
+      {
+        "id": 42021,
+        "posterPath": "/wEsDfVvYNsAgmJeynSQGuLKyhcJ.jpg",
+        "title": "Talking Dead",
+        "type": "tv"
+      },
+      {
+        "id": 2261,
+        "posterPath": "/uSvET5YUvHNDIeoCpErrbSmasFb.jpg",
+        "title": "The Tonight Show Starring Johnny Carson",
+        "type": "tv"
+      },
+      {
+        "id": 9890,
+        "posterPath": "/uDkndfnwbEGeSY4YmZbTRg4U5RQ.jpg",
+        "title": "The Dick Cavett Show",
+        "type": "tv"
+      },
+      {
+        "id": 68597,
+        "posterPath": "/zKahWiEtLRKC4lxeVPyPkNaTirO.jpg",
+        "title": "Martha & Snoop's Potluck Dinner Party",
+        "type": "tv"
+      },
+      {
+        "id": 64711,
+        "posterPath": "/qCSXMlSNtgqTkrAYzK9dWPS7hHR.jpg",
+        "title": "StarTalk with Neil deGrasse Tyson",
+        "type": "tv"
+      },
+      {
+        "id": 4020,
+        "posterPath": "/1v9PXvumKXZT9AKzNjqdAADNPKS.jpg",
+        "title": "8 Out of 10 Cats",
+        "type": "tv"
+      },
+      {
+        "id": 46732,
+        "posterPath": "/nwcFFwWc0CYKW95ytYQqtC5D3sa.jpg",
+        "title": "MTV Video Music Awards",
+        "type": "tv"
+      },
+      {
+        "id": 80865,
+        "posterPath": "/aauFzhjAGSemDpDBSmWDJpkeQiw.jpg",
+        "title": "13 Reasons Why: Beyond the Reasons",
+        "type": "tv"
+      },
+      {
+        "id": 3836,
+        "posterPath": "/fRXcgV3d0dexf7WFyNpPZcMmr2p.jpg",
+        "title": "At the Movies",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": [
+      "Jung Chae-hyu",
+      "Kim Song-hwa",
+      "Kim Yi-jin"
+    ]
+  },
+  "fetchedAt": 1797885701552,
   "gapDays": null,
   "genres": [
     {
@@ -34,7 +139,10 @@
     }
   ],
   "id": 215199,
-  "keywords": [],
+  "keywords": [
+    "talk show",
+    "freedom"
+  ],
   "languages": [
     {
       "code": "ko",
@@ -42,18 +150,27 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-10",
-    "episodeNumber": 153,
-    "id": 8016467,
-    "name": "Episode 153",
+    "airDate": "2026-11-14",
+    "episodeNumber": 156,
+    "id": 8137932,
+    "name": "Episode 156",
     "overview": "",
     "seasonNumber": 1
   },
   "nextEpisodeToAir": null,
   "originalTitle": "핑계고",
   "overview": "Yoo Jae-suk Welfare Content Pinggyego (Just an Excuse)\n\nIt is a content where Yoo Jae-suk freely chats with his favorite friends for various excuses and provides small stories and laughter.",
-  "popularity": 44.5658,
+  "popularity": 30.1134,
   "posterPath": "/2n8dBK8wyGYN3Wf124ojxHHCkHF.jpg",
+  "primaryTrailer": {
+    "key": "m9m_eHVEGYA",
+    "language": "en",
+    "name": "[ENG] Explanation_video_for_Pinggyego.mp4 (Subtitled)",
+    "official": false,
+    "publishedAt": "2022-11-15T09:00:25.000Z",
+    "size": 1080,
+    "type": "Teaser"
+  },
   "rating": 9.7,
   "regionGaps": {
     "AE": {
@@ -92,7 +209,7 @@
     }
   },
   "runtime": 40,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2022-12-17",
@@ -104,7 +221,7 @@
     },
     {
       "airDate": "2022-11-17",
-      "episodeCount": 152,
+      "episodeCount": 155,
       "name": "Season 1",
       "overview": "Yoo Jae-suk's Welfare Content",
       "posterPath": "/2n8dBK8wyGYN3Wf124ojxHHCkHF.jpg",
@@ -120,8 +237,11 @@
   "videos": [
     {
       "key": "m9m_eHVEGYA",
+      "language": "en",
       "name": "[ENG] Explanation_video_for_Pinggyego.mp4 (Subtitled)",
       "official": false,
+      "publishedAt": "2022-11-15T09:00:25.000Z",
+      "size": 1080,
       "type": "Teaser"
     }
   ],

@@ -60,6 +60,48 @@
       "id": 1535233,
       "name": "Ángel de Miguel",
       "profilePath": "/9MIRTVsSnCa4wHw5H8w74QSdRtV.jpg"
+    },
+    {
+      "character": "Professor Beckett",
+      "id": 1629345,
+      "name": "Bruno Cabrerizo",
+      "profilePath": "/6eLwjlUkaaa4ZqZDbZbAmEVGgPl.jpg"
+    },
+    {
+      "character": "Jasper Hunter",
+      "id": 5494442,
+      "name": "Edoardo De Marte",
+      "profilePath": "/yfwgEgfSCIyI5CyxZplfHsNQEIL.jpg"
+    },
+    {
+      "character": "Luigi",
+      "id": 2938998,
+      "name": "Alessio Di Chirico",
+      "profilePath": "/1Nbxs00ymbM94QfBn3Brdp93vxs.jpg"
+    },
+    {
+      "character": "August White",
+      "id": 5094678,
+      "name": "Jim Bannister",
+      "profilePath": null
+    },
+    {
+      "character": "Pietro",
+      "id": 3560563,
+      "name": "Marco Patrassi",
+      "profilePath": null
+    },
+    {
+      "character": "Bouncer",
+      "id": 6006559,
+      "name": "Riccardo Rischia",
+      "profilePath": null
+    },
+    {
+      "character": "MMA Referee",
+      "id": 6017956,
+      "name": "Olga Zhandarmoya",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -94,7 +136,109 @@
     "imdbId": "tt36331860",
     "wikidataId": "Q137786118"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/ohUhHOqW8cM59Ay5UjqplLzJbH3.jpg",
+      "/o0jRpVznKXuLvoXQX9UTKVtGjxK.jpg",
+      "/nQS2esz8u3AmTqEAZheVnupw2i1.jpg",
+      "/dWibfl4IqKm3fJ5dW46tsPpU2ga.jpg",
+      "/wZczqBIX40sD3wb0IlGdYIteAKv.jpg",
+      "/4jrdU5p1K8H61Fgmk6pCHEb5LBf.jpg",
+      "/WoQpLboj2L4hTaWubyR63AMGsk.jpg",
+      "/dpBMczaFeaPwkCWf9DnIe4uugOB.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Roger Kumble"
+    ],
+    "networks": [],
+    "posters": [
+      "/jfwHKRHRE2X4NTexdzblaioHH51.jpg",
+      "/4QWAPETLYZosiwXQCTMu1KerXxI.jpg",
+      "/pz6D5JQnNrEzhkcBYyCBWoslPxQ.jpg",
+      "/xmoO861IKm1ycJ52mLGc3nwINKV.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1078600,
+        "posterPath": "/gZQU8BtCH2IbMZq6QETiU4HXQSR.jpg",
+        "title": "Marked Men: Rule + Shaw",
+        "type": "movie"
+      },
+      {
+        "id": 1477317,
+        "posterPath": "/nLxu237EJAisFCYKK48hN9Plobx.jpg",
+        "title": "Your Fault: London",
+        "type": "movie"
+      },
+      {
+        "id": 724089,
+        "posterPath": "/x5o8cLZfEXMoZczTYWLrUo1P7UJ.jpg",
+        "title": "Gabriel's Inferno: Part II",
+        "type": "movie"
+      },
+      {
+        "id": 434203,
+        "posterPath": "/vySlYPqOrI5s8Nu6bzpGKQbotVy.jpg",
+        "title": "Newness",
+        "type": "movie"
+      },
+      {
+        "id": 337167,
+        "posterPath": "/jjPJ4s3DWZZvI4vw8Xfi4Vqa1Q8.jpg",
+        "title": "Fifty Shades Freed",
+        "type": "movie"
+      },
+      {
+        "id": 341174,
+        "posterPath": "/w3qa274gvca9t8pkUoG8nfQgTU3.jpg",
+        "title": "Fifty Shades Darker",
+        "type": "movie"
+      },
+      {
+        "id": 744114,
+        "posterPath": "/wdbiMjXd4CxPfCx4r4Jfy8cGec0.jpg",
+        "title": "My Policeman",
+        "type": "movie"
+      },
+      {
+        "id": 540023,
+        "posterPath": "/96snLzPYifC4FyL2uOnzo4DPgCv.jpg",
+        "title": "Wander Darkly",
+        "type": "movie"
+      },
+      {
+        "id": 846956,
+        "posterPath": "/gMtIlf5hq9RwiUtq8dFdrX8aRGK.jpg",
+        "title": "Rogue Agent",
+        "type": "movie"
+      },
+      {
+        "id": 763148,
+        "posterPath": "/dxWHyMY4HoXH8LiEhYlga2OtK5B.jpg",
+        "title": "Time Is Up",
+        "type": "movie"
+      },
+      {
+        "id": 85654,
+        "posterPath": "/1lCi4gHuQmnqn5laJFYZZfaEW9F.jpg",
+        "title": "Fire with Fire",
+        "type": "movie"
+      },
+      {
+        "id": 1294203,
+        "posterPath": "/ttN5D6GKOwKWHmCzDGctAvaNMAi.jpg",
+        "title": "My Fault: London",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Serena Tateo",
+      "Veronica Galli"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -107,7 +251,11 @@
     }
   ],
   "id": 1317672,
-  "keywords": [],
+  "keywords": [
+    "based on novel or book",
+    "desperate",
+    "embarrassed"
+  ],
   "languages": [
     {
       "code": "en",
@@ -145,7 +293,7 @@
   "omdbCheckedAt": 1797133486846,
   "originalTitle": "Love Me Love Me",
   "overview": "After her brother's death, June moves to Milan for a fresh start, finding comfort in Will, the perfect honor student at her new international school. But when his troubled best friend James—hiding a dangerous life in clandestine MMA fights—sparks a rivalry that quickly turns into irresistible attraction, June must choose between safety and a love that upends everything she thought she wanted.",
-  "popularity": 7.3764,
+  "popularity": 5.9989,
   "posterPath": "/jfwHKRHRE2X4NTexdzblaioHH51.jpg",
   "primaryTrailer": {
     "key": "B7prWpweShU",
@@ -185,7 +333,7 @@
     }
   },
   "runtime": 99,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -266,7 +414,7 @@
       "type": "Teaser"
     }
   ],
-  "voteCount": 346,
+  "voteCount": 347,
   "watchProviders": {
     "AE": {
       "ads": [],

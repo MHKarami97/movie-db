@@ -1,5 +1,5 @@
 {
-  "backdropPath": null,
+  "backdropPath": "/rzRuDPsPDJbndgYPZdoPs54zuQ9.jpg",
   "cast": [
     {
       "character": "Mechanic",
@@ -60,6 +60,12 @@
       "id": 6495462,
       "name": "Sarah Lockett",
       "profilePath": null
+    },
+    {
+      "character": "Female Cop",
+      "id": 6495463,
+      "name": "Oyinkansola Yusuff",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -74,37 +80,184 @@
       "name": "Gossip Goblin, Inc."
     }
   ],
-  "countries": [],
+  "countries": [
+    {
+      "code": "US",
+      "name": "United States"
+    }
+  ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt43702464",
     "instagramId": "gossipgoblin",
-    "twitterId": "Gossip_Goblin"
+    "twitterId": "Gossip_Goblin",
+    "wikidataId": "Q141958073"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/rzRuDPsPDJbndgYPZdoPs54zuQ9.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Zack London"
+    ],
+    "homepage": "https://godsdontgivegifts.com/",
+    "networks": [],
+    "posters": [
+      "/okncenYPZPIYjXEuuC4FSMtgR0o.jpg",
+      "/2N2QN3NrrijUwzpd75Inq7lEGr7.jpg",
+      "/oSWIsIuwFeYeprv2mRtogSiyFht.jpg",
+      "/eBpWxBpLE6C4s05PlBkVQ5WUhIa.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 152795,
+        "posterPath": "/oeT9rwfCBayxgVoUn1yZGmkZlUq.jpg",
+        "title": "The Congress",
+        "type": "movie"
+      },
+      {
+        "id": 394355,
+        "posterPath": "/cjUNXJIXBHmKjpI0oH5MmEKgOTt.jpg",
+        "title": "Hulk Vs.",
+        "type": "movie"
+      },
+      {
+        "id": 1190012,
+        "posterPath": "/18IsRVfs5MkkTcqTGlUAnka6sCh.jpg",
+        "title": "South Park: Joining the Panderverse",
+        "type": "movie"
+      },
+      {
+        "id": 1023915,
+        "posterPath": "/l67ir3kU53FYd6Vjwhqrkih1H1P.jpg",
+        "title": "2073",
+        "type": "movie"
+      },
+      {
+        "id": 114478,
+        "posterPath": "/xJJY16XSazUgDvbWEXQ1ulLiz8q.jpg",
+        "title": "Starship Troopers: Invasion",
+        "type": "movie"
+      },
+      {
+        "id": 472027,
+        "posterPath": "/o07IwF9s1Ch9EnyV7jqJHQ3BorU.jpg",
+        "title": "Batman: The Dark Knight Returns",
+        "type": "movie"
+      },
+      {
+        "id": 13158,
+        "posterPath": "/aBXyeBxnncSWC1LjCXQ9NrU5F8C.jpg",
+        "title": "Aqua Teen Hunger Force Colon Movie Film for Theaters",
+        "type": "movie"
+      },
+      {
+        "id": 1141182,
+        "posterPath": "/dQdIj2OYELhLzECWONY932wGRxA.jpg",
+        "title": "Die Alone",
+        "type": "movie"
+      },
+      {
+        "id": 703771,
+        "posterPath": "/vFIHbiy55smzi50RmF8LQjmpGcx.jpg",
+        "title": "Deathstroke: Knights & Dragons - The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 78,
+        "posterPath": "/63N9uy8nd9j7Eog2axPQ8lbr3Wj.jpg",
+        "title": "Blade Runner",
+        "type": "movie"
+      },
+      {
+        "id": 846867,
+        "posterPath": "/105stT9GkiENXiYqvWYKoAuHKQL.jpg",
+        "title": "Mad God",
+        "type": "movie"
+      },
+      {
+        "id": 1121575,
+        "posterPath": "/qlXLiFKf2kvJ4K2VDBC5Z048vm3.jpg",
+        "title": "Babylon 5: The Road Home",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jacob Batchelor",
+      "Zack London"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
+    {
+      "id": 16,
+      "name": "Animation"
+    },
     {
       "id": 878,
       "name": "Science Fiction"
     },
     {
-      "id": 16,
-      "name": "Animation"
+      "id": 53,
+      "name": "Thriller"
     }
   ],
   "id": 1736335,
-  "keywords": [],
+  "keywords": [
+    "anthology",
+    "adult animation",
+    "sci-fi anthology",
+    "ai generated",
+    "dystopian sci-fi"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Richard Cotton",
+      "Sam Dale",
+      "Ben Kersley"
+    ],
+    "director": "Zack London",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Animation",
+      "Sci-Fi"
+    ],
+    "imdbId": "tt43702464",
+    "language": "English",
+    "plot": "On NiiroCradle, where bodies are disposable and consciousness has been commoditized, four interconnected stories collide with the horrifying consequences of humanity's attempt to transcend the flesh.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjA2ZTk4ZDktYzA5Ni00ZTdlLTgzZTEtZTM1ODBkN2ZjMmU5XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "released": "04 Dec 2026",
+    "runtimeMinutes": 104,
+    "writers": [
+      "Jacob Batchelor",
+      "Zack London"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Gods Don't Give Gifts",
   "overview": "\"Gods Don't Give Gifts\" traces the fallout of humanity besting earthly limitations like death and memory through technology and how it grapples with humanity as a result.",
-  "popularity": 1.6389,
+  "popularity": 1.306,
   "posterPath": "/okncenYPZPIYjXEuuC4FSMtgR0o.jpg",
+  "primaryTrailer": {
+    "key": "1G5LArU7tmE",
+    "language": "en",
+    "name": "Gods Don't Give Gifts - Official Trailer (2026)",
+    "official": false,
+    "publishedAt": "2026-10-06",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -125,27 +278,31 @@
     "US": {
       "digitalDate": null,
       "gapDays": null,
-      "theatricalDate": "2026-12-04"
+      "theatricalDate": "2027-01-22"
     }
   },
   "releaseDates": {
     "US": {
-      "theatricalLimited": "2026-12-04"
+      "premiere": "2026-12-04",
+      "theatrical": "2027-01-22"
     }
   },
-  "runtime": 104,
-  "schemaVersion": 2,
+  "runtime": 107,
+  "schemaVersion": 5,
   "status": "In Production",
-  "tagline": "",
-  "theatricalDate": "2026-12-04",
+  "tagline": "When do we stop being human.",
+  "theatricalDate": "2027-01-22",
   "title": "Gods Don't Give Gifts",
   "translations": {},
   "type": "movie",
   "videos": [
     {
       "key": "1G5LArU7tmE",
+      "language": "en",
       "name": "Gods Don't Give Gifts - Official Trailer (2026)",
       "official": false,
+      "publishedAt": "2026-10-06",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

@@ -8,13 +8,13 @@
       "profilePath": "/p0LjCRqVqgTyvlZScMmsVFCnTIt.jpg"
     },
     {
-      "character": "Jung Byeong-su",
+      "character": "Jung Byung-su",
       "id": 1292971,
       "name": "Park Hae-joon",
       "profilePath": "/heNKjLHWCQXXfkDB1Hb2nhuhDCf.jpg"
     },
     {
-      "character": "Kang Jeong-hoon",
+      "character": "Kang Jung-hun",
       "id": 1988291,
       "name": "Ong Seong-wu",
       "profilePath": "/wkEE49MqC6oCeTC3YqMfmM0FOmt.jpg"
@@ -26,7 +26,7 @@
       "profilePath": "/tyTSdGaVKotPmJXGNtz6fXoj8Tc.jpg"
     },
     {
-      "character": "Kyeong-eun",
+      "character": "Kyung-eun",
       "id": 1374543,
       "name": "Lee Sang-hee",
       "profilePath": "/lf0RoPOizR5YGBolLwWrHj0WQeB.jpg"
@@ -60,6 +60,18 @@
       "id": 3724257,
       "name": "Sim Woo-sung",
       "profilePath": "/6jM6LmINGsLa0wnBObuiWGYjxbD.jpg"
+    },
+    {
+      "character": "",
+      "id": 3685020,
+      "name": "Shim So-young",
+      "profilePath": "/bvwnlm90dTpS9TySJgBQ00Ag8Ai.jpg"
+    },
+    {
+      "character": "",
+      "id": 3037465,
+      "name": "Yun Hui-cheol",
+      "profilePath": "/fGOEJaGjLdabZTuMDB4Ban0iRGQ.jpg"
     }
   ],
   "companies": [
@@ -77,9 +89,106 @@
   ],
   "digitalDate": null,
   "externalIds": {
-    "imdbId": "tt47462845"
+    "imdbId": "tt47462845",
+    "wikidataId": "Q123354198"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/rKzePJCdenenGoY5SMOfPzb9fUG.jpg",
+      "/fetKqvueNbgH897pu8wS1P2ZL2y.jpg",
+      "/wsP9WFwZfh0jy2jLDDQf96tPtLS.jpg",
+      "/cQAxRhjUY9QhDXEJayr57zoXnxA.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Kim Ji-hyun"
+    ],
+    "homepage": "https://www.lotteent.com/30",
+    "networks": [],
+    "posters": [
+      "/drzAe3sMyUw5zSSc0kh9dUNPkjs.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 82631,
+        "posterPath": "/7Repugxu8BQXMYSGpzqRrBjFRna.jpg",
+        "title": "Won't Back Down",
+        "type": "movie"
+      },
+      {
+        "id": 829503,
+        "posterPath": "/xP1GXV1gms9b5BpHZP7S8qs8FO.jpg",
+        "title": "Gigi & Nate",
+        "type": "movie"
+      },
+      {
+        "id": 38557,
+        "posterPath": "/bXIlE2QVIarVug9wpyPIz2xiWxf.jpg",
+        "title": "The River",
+        "type": "movie"
+      },
+      {
+        "id": 113294,
+        "posterPath": "/wrsIUs4esWv3oncNpRI4ERon4bF.jpg",
+        "title": "Fast Girls",
+        "type": "movie"
+      },
+      {
+        "id": 13074,
+        "posterPath": "/rJKTZf2QIhUwvqsfkher1JlLCdZ.jpg",
+        "title": "Resurrecting the Champ",
+        "type": "movie"
+      },
+      {
+        "id": 730823,
+        "posterPath": "/oIqK5raxC3dXKbJx5QHa5vCD86J.jpg",
+        "title": "Miracle: Letters to the President",
+        "type": "movie"
+      },
+      {
+        "id": 26514,
+        "posterPath": "/eipRC5W6XyPKThZ9Z1kQGov3Np0.jpg",
+        "title": "Where the Red Fern Grows",
+        "type": "movie"
+      },
+      {
+        "id": 9815,
+        "posterPath": "/ih87q15J13ntUPsLvNNO9nGsRtn.jpg",
+        "title": "Goal II: Living the Dream",
+        "type": "movie"
+      },
+      {
+        "id": 397520,
+        "posterPath": "/naohj9jmNggrodVingNs1veCwXJ.jpg",
+        "title": "Anne of Green Gables",
+        "type": "movie"
+      },
+      {
+        "id": 1233655,
+        "posterPath": "/s1SNVyTWWmvpWK439bOrRF9xywS.jpg",
+        "title": "Omaha",
+        "type": "movie"
+      },
+      {
+        "id": 589612,
+        "posterPath": "/cK5D0ss2LLSZtOZKvgOVTcCdXIE.jpg",
+        "title": "A Call to Spy",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Kim Ji-hyun",
+      "Bang Woo-ri"
+    ]
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -88,17 +197,44 @@
     }
   ],
   "id": 750334,
-  "keywords": [],
+  "keywords": [
+    "based on movie"
+  ],
   "languages": [
     {
       "code": "ko",
       "name": "Korean"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Ryu Seung-ryong",
+      "Park Hae-joon",
+      "Ong Seong-wu"
+    ],
+    "country": "South Korea",
+    "director": "Ji-Hyun Kim",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt47462845",
+    "language": "Korean",
+    "plot": "The extraordinary story of brothers who has been raising cattle for 30 years, not once exchanging words with each other.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGFlNjg2ZjQtOGJhOC00NDBiLThlNTctNjgyZTE5NDg5NGI3XkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+    "released": "07 Oct 2026",
+    "runtimeMinutes": 110,
+    "writers": [
+      "Grímur Hákonarson"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "정가네",
-  "overview": "Brothers living like strangers for over 30 years, Man-su and Byung-su raise cattle separately but get caught up in an unexpected crisis together.",
-  "popularity": 0.9637,
-  "posterPath": "/u5Kdh0X6vsggOzBUFIMjttdtlni.jpg",
+  "overview": "Man-su, a gruff older brother who has not exchanged a single word with his younger brother in 30 years, and Byung-su, a prickly younger brother who treats only his older brother with hostility, are brothers in name only. Byung-su, who has regarded his older brother as a lifelong rival, finally takes first place after beating Man-su, whose cow had won the Hoengsan Top Cow Contest for six consecutive years. But that very night, a cow suddenly begins showing unusual symptoms, throwing Hoengsan into chaos. Just as the entire village is left in shock, a calf named Jang-su is born at Man-su's ranch. Unable to reveal Jang-su’s existence, Man-su finds himself joining forces with Byung-su in order to protect him...",
+  "popularity": 0.7698,
+  "posterPath": "/drzAe3sMyUw5zSSc0kh9dUNPkjs.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -123,22 +259,15 @@
     }
   },
   "releaseDates": {},
-  "runtime": 110,
-  "schemaVersion": 2,
+  "runtime": 111,
+  "schemaVersion": 5,
   "status": "Released",
-  "tagline": "",
+  "tagline": "Brothers in nothing on a secret mission",
   "theatricalDate": null,
   "title": "Cattle Run",
   "translations": {},
   "type": "movie",
-  "videos": [
-    {
-      "key": "-U5B5tGVeTk",
-      "name": "BIFF2026 Trailer | 정가네 Cattle Run | 한국영화의 오늘 - 스페셜 프리미어",
-      "official": false,
-      "type": "Trailer"
-    }
-  ],
+  "videos": [],
   "voteCount": 0,
   "watchProviders": {}
 }

@@ -60,6 +60,48 @@
       "id": 6356707,
       "name": "Parker Six Rimawi",
       "profilePath": null
+    },
+    {
+      "character": "Polie (voice)",
+      "id": 5795555,
+      "name": "Calvin Rimawi",
+      "profilePath": null
+    },
+    {
+      "character": "Mom (voice)",
+      "id": 3870847,
+      "name": "Jaclynn Cherry",
+      "profilePath": null
+    },
+    {
+      "character": "Louie (voice)",
+      "id": 6356708,
+      "name": "Bobby Beauchamp",
+      "profilePath": null
+    },
+    {
+      "character": "Florence (voice)",
+      "id": 6356710,
+      "name": "Emily Tonge-chappell",
+      "profilePath": null
+    },
+    {
+      "character": "Carolina (voice)",
+      "id": 6356711,
+      "name": "Isla Tonge-chappell",
+      "profilePath": null
+    },
+    {
+      "character": "Grandma (voice)",
+      "id": 6356712,
+      "name": "Bronwyn Robertson",
+      "profilePath": null
+    },
+    {
+      "character": "Rambo (voice)",
+      "id": 2831424,
+      "name": "Martin Richard Chappell",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -72,14 +114,111 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-06-12",
   "externalIds": {
     "imdbId": "tt41635253"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/wIUjx3YT2SRBpH2b1CYrsIFAFzZ.jpg",
+      "/zmzwPAHrVRCbO4bxVkfC02zjBK7.jpg",
+      "/2wtL9EBP8wmnDnlV5O9SN5T6TtK.jpg",
+      "/rC21xZpR3v9vNrpJ1zrCp0jnknK.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Alex Heerman",
+      "Monroe Robertson"
+    ],
+    "homepage": "https://theasylum.cc/index.php/titles/detail?id=670",
+    "networks": [],
+    "posters": [
+      "/lY4GSWvOGquJMZEY0e20v7i7Om4.jpg",
+      "/xqhgJsbEcJyR7aQ3GnjZdMeO2lk.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 33539,
+        "posterPath": "/aGmed955Bv1ok2YBjjhAA71b7OF.jpg",
+        "title": "Once Upon a Forest",
+        "type": "movie"
+      },
+      {
+        "id": 823609,
+        "posterPath": "/fD3w59S1e3otqTMQDzxLq24khUf.jpg",
+        "title": "Monster Family 2",
+        "type": "movie"
+      },
+      {
+        "id": 723895,
+        "posterPath": "/7ECPZaRczTQiUgPtZzyOiHxlfbe.jpg",
+        "title": "Dragons: Rescue Riders: Secrets of the Songwing",
+        "type": "movie"
+      },
+      {
+        "id": 664236,
+        "posterPath": "/9cnHvJPXNNxhnxHdDWHIEmxoilF.jpg",
+        "title": "Extinct",
+        "type": "movie"
+      },
+      {
+        "id": 338103,
+        "posterPath": "/2mTL6xmlBvPSA5IvTzy5B3WCvOb.jpg",
+        "title": "Curious George 3: Back to the Jungle",
+        "type": "movie"
+      },
+      {
+        "id": 638134,
+        "posterPath": "/gtwqIYSOCRwEndZTg9s6iWjEZc1.jpg",
+        "title": "Pets United",
+        "type": "movie"
+      },
+      {
+        "id": 1029119,
+        "posterPath": "/hjVIpMS8gOEaLB87kpgEOqdDCrk.jpg",
+        "title": "Minions & More Volume 1",
+        "type": "movie"
+      },
+      {
+        "id": 778855,
+        "posterPath": "/2v6f1EqTo4FUxVT9MDXpF6158AX.jpg",
+        "title": "Chickenhare and the Hamster of Darkness",
+        "type": "movie"
+      },
+      {
+        "id": 375107,
+        "posterPath": "/7XURM64DYa9DpS70I2rM4suvq1s.jpg",
+        "title": "Duck Duck Goose",
+        "type": "movie"
+      },
+      {
+        "id": 416153,
+        "posterPath": "/5YHjyjd2N0ZXcnGuB8G1nIa6h9t.jpg",
+        "title": "Arctic Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 624620,
+        "posterPath": "/o0fA2vc5v25YqKZs0rsMb2o0GVi.jpg",
+        "title": "PAW Patrol: Ready, Race, Rescue!",
+        "type": "movie"
+      },
+      {
+        "id": 19004,
+        "posterPath": "/abcJUBDHi6hxibSgm2bxYK1wAZK.jpg",
+        "title": "The Land Before Time III: The Time of the Great Giving",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Alex Heerman"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -96,17 +235,58 @@
     }
   ],
   "id": 1698874,
-  "keywords": [],
+  "keywords": [
+    "artificial intelligence (a.i.)",
+    "mockbuster",
+    "ai generated"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Tom Arnold",
+      "D.C. Douglas",
+      "Diamond Marie Buckley"
+    ],
+    "country": "United States",
+    "director": "Alex Heerman, Monroe Robertson",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Animation",
+      "Adventure"
+    ],
+    "imdbId": "tt41635253",
+    "imdbRating": 2,
+    "imdbVotes": 33,
+    "language": "English",
+    "plot": "When a new action figure accidentally knocks a princess doll over the backyard fence, a group of mismatched toys must work together to bring her home before dark.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNWE0NzQyOTAtZWI3Yy00N2RlLTg4M2MtODlkNWM4MTFhNTFkXkEyXkFqcGc@._V1_QL75_UY562_CR8,0,380,562_.jpg",
+    "rated": "TV-G",
+    "released": "12 Jun 2026",
+    "runtimeMinutes": 78,
+    "writers": [
+      "Alex Heerman"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "New Toy Story",
   "overview": "When a new action figure accidentally knocks a princess doll over the backyard fence, a group of mismatched toys must work together to bring her home before dark.",
-  "popularity": 0.8452,
+  "popularity": 1.0589,
   "posterPath": "/lY4GSWvOGquJMZEY0e20v7i7Om4.jpg",
+  "primaryTrailer": {
+    "key": "aEzw6814ZPc",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-06-10",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 1,
   "regionGaps": {
     "AE": {
@@ -136,7 +316,7 @@
     }
   },
   "runtime": 78,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Heroes come in all sizes.",
   "theatricalDate": null,
@@ -146,15 +326,86 @@
   "videos": [
     {
       "key": "aEzw6814ZPc",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-06-10",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
   "voteCount": 5,
   "watchProviders": {
+    "GB": {
+      "ads": [
+        {
+          "id": 613,
+          "logoPath": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png",
+          "name": "Amazon Prime Video Free with Ads"
+        },
+        {
+          "id": 1898,
+          "logoPath": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png",
+          "name": "Amazon MX Player"
+        }
+      ],
+      "buy": [
+        {
+          "id": 2,
+          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name": "Apple TV Store"
+        },
+        {
+          "id": 35,
+          "logoPath": "/872dfVu1biZISJ8rO143CZZutPR.png",
+          "name": "Rakuten TV"
+        },
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        }
+      ],
+      "flatrate": [
+        {
+          "id": 9,
+          "logoPath": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "id": 2100,
+          "logoPath": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1698874-new-toy-story/watch?locale=GB",
+      "rent": [
+        {
+          "id": 2,
+          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name": "Apple TV Store"
+        },
+        {
+          "id": 35,
+          "logoPath": "/872dfVu1biZISJ8rO143CZZutPR.png",
+          "name": "Rakuten TV"
+        },
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        }
+      ]
+    },
     "US": {
-      "ads": [],
+      "ads": [
+        {
+          "id": 538,
+          "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "name": "Plex"
+        }
+      ],
       "buy": [
         {
           "id": 10,

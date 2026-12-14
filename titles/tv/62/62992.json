@@ -68,7 +68,97 @@
     "imdbId": "tt0289801",
     "wikidataId": "Q1151723"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 6727,
+    "homepage": "http://www.ndr.de/das",
+    "lastAirDate": "2026-01-05",
+    "networks": [
+      "NDR Fernsehen",
+      "N3"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 7967,
+        "posterPath": "/nm4ubPrrnksdaD9EAvqzClfGlFo.jpg",
+        "title": "The Rachel Maddow Show",
+        "type": "tv"
+      },
+      {
+        "id": 651,
+        "posterPath": "/d0wn9btLfygVREA4Fp6Y6HdzqYF.jpg",
+        "title": "60 Minutes",
+        "type": "tv"
+      },
+      {
+        "id": 82873,
+        "posterPath": "/sBix25bie9UQFzbarN51DpFO5ky.jpg",
+        "title": "The Kelly Clarkson Show",
+        "type": "tv"
+      },
+      {
+        "id": 2261,
+        "posterPath": "/uSvET5YUvHNDIeoCpErrbSmasFb.jpg",
+        "title": "The Tonight Show Starring Johnny Carson",
+        "type": "tv"
+      },
+      {
+        "id": 9890,
+        "posterPath": "/uDkndfnwbEGeSY4YmZbTRg4U5RQ.jpg",
+        "title": "The Dick Cavett Show",
+        "type": "tv"
+      },
+      {
+        "id": 4020,
+        "posterPath": "/1v9PXvumKXZT9AKzNjqdAADNPKS.jpg",
+        "title": "8 Out of 10 Cats",
+        "type": "tv"
+      },
+      {
+        "id": 64711,
+        "posterPath": "/qCSXMlSNtgqTkrAYzK9dWPS7hHR.jpg",
+        "title": "StarTalk with Neil deGrasse Tyson",
+        "type": "tv"
+      },
+      {
+        "id": 2225,
+        "posterPath": "/oZ7fBwLRgKYyJcliFOfp03xv6Mk.jpg",
+        "title": "Who Wants to Be a Millionaire?",
+        "type": "tv"
+      },
+      {
+        "id": 1738,
+        "posterPath": "/cRqVCZPAzaerPv4ysDrXdkyXZ8M.jpg",
+        "title": "60 Minutes Australia",
+        "type": "tv"
+      },
+      {
+        "id": 46732,
+        "posterPath": "/nwcFFwWc0CYKW95ytYQqtC5D3sa.jpg",
+        "title": "MTV Video Music Awards",
+        "type": "tv"
+      },
+      {
+        "id": 259383,
+        "posterPath": "/hLEfmXVsChXKRA8Kxb5J37IhDgr.jpg",
+        "title": "Cobra Kai: Inside the Dojo",
+        "type": "tv"
+      },
+      {
+        "id": 98069,
+        "posterPath": "/kaCjmS5tyAcfCrcdKuqxQ1CwvZ9.jpg",
+        "title": "Crisis Aftermath",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 36,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -120,9 +210,10 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "DAS!",
   "overview": "Every evening at 6:45 p.m. sharp, a prominent guest takes a seat on the red sofa—and DAS! provides daily updates on what's hot in the north.",
-  "popularity": 276.2565,
+  "popularity": 115.5456,
   "posterPath": "/yMg0l6hxCnR94Fcl1F1IEkmG26V.jpg",
-  "rating": 4.7,
+  "primaryTrailer": null,
+  "rating": 5,
   "regionGaps": {
     "AE": {
       "digitalDate": "1991-01-02",
@@ -160,7 +251,7 @@
     }
   },
   "runtime": 45,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2003-04-20",
@@ -466,6 +557,6 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 6,
+  "voteCount": 8,
   "watchProviders": {}
 }

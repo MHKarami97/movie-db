@@ -60,6 +60,30 @@
       "id": 2054543,
       "name": "Jean-Baptiste Durand",
       "profilePath": "/2jq62gDeZjmia61SXGl3x2i7xk2.jpg"
+    },
+    {
+      "character": "Friend of the fight",
+      "id": 6235122,
+      "name": "Gaétan Martin",
+      "profilePath": null
+    },
+    {
+      "character": "The old coach",
+      "id": 6235123,
+      "name": "Pascal Drille",
+      "profilePath": null
+    },
+    {
+      "character": "The young coach",
+      "id": 2680479,
+      "name": "Clément Gonzalez",
+      "profilePath": null
+    },
+    {
+      "character": "The opponent",
+      "id": 6235125,
+      "name": "Logan Doinel",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -84,7 +108,104 @@
   "externalIds": {
     "imdbId": "tt42575764"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/p4lktKDaHSAwUDtiGELgFm9LAJf.jpg",
+      "/fqLABJ98LizloQPu3iymWpBFEpm.jpg",
+      "/uKmXkPPAbA8vKUKysNUblbQCi5F.jpg",
+      "/1TEQeucaVZQ4qiNcXu1jyDlbYvt.jpg",
+      "/nHrXUJ4TiJDHuTyzdQiiru4u3BH.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Yann Berlier",
+      "Lola Cambourieu"
+    ],
+    "networks": [],
+    "posters": [
+      "/iTZr8tfHKAk8SDR4DjzT7Dvb4lC.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 34025,
+        "posterPath": "/rPzxkRMb4WXL3hchssrr7pRtyEs.jpg",
+        "title": "Kisses",
+        "type": "movie"
+      },
+      {
+        "id": 151826,
+        "posterPath": "/fyZ6OW6750keTIftUWwFuPa4uCN.jpg",
+        "title": "The Man Who Laughs",
+        "type": "movie"
+      },
+      {
+        "id": 164020,
+        "posterPath": "/3ZtWAO07BL1H6AKbWKiiB38dQAx.jpg",
+        "title": "Uncontrollable Circumstances",
+        "type": "movie"
+      },
+      {
+        "id": 997669,
+        "posterPath": "/Aa0wBvNVpawluKM8QRAVnP3QNbg.jpg",
+        "title": "My Neighbor Adolf",
+        "type": "movie"
+      },
+      {
+        "id": 895659,
+        "posterPath": "/t5UGtAsH24q3t9GQpj0A7t9HXY9.jpg",
+        "title": "The Passengers of the Night",
+        "type": "movie"
+      },
+      {
+        "id": 1507877,
+        "posterPath": "/xU8iyvhGQQIU9geuFxPbyNquhdX.jpg",
+        "title": "Another Day",
+        "type": "movie"
+      },
+      {
+        "id": 35030,
+        "posterPath": "/vgqmNCe9PKibdGpdWuhA6Ozuso.jpg",
+        "title": "The Young One",
+        "type": "movie"
+      },
+      {
+        "id": 15036,
+        "posterPath": "/tij0ItjV75Fa15rxX6tXUvIN3KC.jpg",
+        "title": "Eden Is West",
+        "type": "movie"
+      },
+      {
+        "id": 1108336,
+        "posterPath": "/eEF2q2e3vntpKsHa4hQfaF0CVR8.jpg",
+        "title": "Wild Diamond",
+        "type": "movie"
+      },
+      {
+        "id": 151138,
+        "posterPath": "/t3BdC8nEa8TlSg1EqXflhon1BHB.jpg",
+        "title": "The Visit",
+        "type": "movie"
+      },
+      {
+        "id": 63880,
+        "posterPath": "/zMsWl13cKCgCV6SAALtQTZEt5Ou.jpg",
+        "title": "Adieu Philippine",
+        "type": "movie"
+      },
+      {
+        "id": 430446,
+        "posterPath": "/oucoXiLsc07YryywgjddmU3YoDV.jpg",
+        "title": "Come Sunday",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Yann Berlier",
+      "Lola Cambourieu"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -100,9 +221,30 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Anouk Berlier Cambourieu",
+      "Hugo Carton",
+      "Jean-Baptiste Durand"
+    ],
+    "country": "France",
+    "director": "Yann Berlier, Lola Cambourieu",
+    "fetchedAt": 1797565095603,
+    "genres": [],
+    "imdbId": "tt42575764",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZmIwOTk2ZjAtNDllYy00ZGYwLWJhOWMtOWU5ZDI2ZTNmMDlhXkEyXkFqcGc@._V1_QL75_UX280_CR0,25,280,280_.jpg",
+    "released": "13 May 2026",
+    "runtimeMinutes": 125,
+    "writers": [
+      "Yann Berlier",
+      "Lola Cambourieu"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Mauvaise étoile",
   "overview": "Scorching heat in a suburban neighborhood in the South of France. It’s the end-of-year party at the local sports club. Birds are falling from their nests, wildfires are raging, and Kiki remains under the spell of her Bad Star.",
-  "popularity": 0.8856,
+  "popularity": 2.114,
   "posterPath": "/iTZr8tfHKAk8SDR4DjzT7Dvb4lC.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -130,7 +272,7 @@
   },
   "releaseDates": {},
   "runtime": 125,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

@@ -60,6 +60,36 @@
       "id": 1679344,
       "name": "Maggie Aderin-Pocock",
       "profilePath": "/15DHKlBkGbZnAL9JJOwuDj6DMW2.jpg"
+    },
+    {
+      "character": "Pizza Delivery Man",
+      "id": 1701696,
+      "name": "Michael Clarke",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 3082260,
+      "name": "Jason Fox",
+      "profilePath": "/atNwnbLnww1z12EzzgHqe27XwJV.jpg"
+    },
+    {
+      "character": "Security Guard",
+      "id": 62971,
+      "name": "Marek Larwood",
+      "profilePath": "/2IJDv6Cpaw04k4DvOVhOrKC1CUg.jpg"
+    },
+    {
+      "character": "Security Guard 2",
+      "id": 2250381,
+      "name": "Ed Jones",
+      "profilePath": "/4vNSwuZ7WR0PKRTRtTr4m8ze2fh.jpg"
+    },
+    {
+      "character": "Father Christmas",
+      "id": 1240641,
+      "name": "Greg Davies",
+      "profilePath": "/fjpb97YWHZKgPx6BmbiPYd1nWa7.jpg"
     }
   ],
   "companies": [
@@ -84,7 +114,101 @@
   "externalIds": {
     "imdbId": "tt39255626"
   },
-  "fetchedAt": 1796307586570,
+  "extra": {
+    "backdrops": [
+      "/wELWwOTnsj2TCh46MpPB36sB5BB.jpg",
+      "/1GRPvwUFpsqFfaTqBINJvgDHzoa.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Anthony Wilcox"
+    ],
+    "homepage": "https://www.channel4.com/programmes/finding-father-christmas",
+    "networks": [],
+    "posters": [
+      "/m8y56MLMAtE1S3lI14cN3cqIPrh.jpg",
+      "/lBfw6Uxsrkq8pNGsHOspXiMYidw.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 26542,
+        "posterPath": "/ju3DMlm7cgQNIuWpY2UfZ201xxm.jpg",
+        "title": "A Flintstone Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 762879,
+        "posterPath": "/tCE4EHfSfGJHKSBIvbSCtplElLE.jpg",
+        "title": "Christmas...Again?!",
+        "type": "movie"
+      },
+      {
+        "id": 33871,
+        "posterPath": "/59GoXODSKpd3yMXgM4xXlNmf7jq.jpg",
+        "title": "Merry Christmas, Drake & Josh",
+        "type": "movie"
+      },
+      {
+        "id": 367536,
+        "posterPath": "/mMhcB2v3dO7zuufueCuFDDlschC.jpg",
+        "title": "A Gift Wrapped Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 17037,
+        "posterPath": "/4US5gvImk3ohdyRLTvgQwWuTnVW.jpg",
+        "title": "I'll Be Home for Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 49358,
+        "posterPath": "/o3F7vQJYKeDJoVJXBrQS5H2D1za.jpg",
+        "title": "A Very Brady Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 1034168,
+        "posterPath": "/ozGEBpK6BtLoQhEM4WkGnqBmT0W.jpg",
+        "title": "The 12 Days of Christmas Eve",
+        "type": "movie"
+      },
+      {
+        "id": 1001884,
+        "posterPath": "/AnfXxsoLBS6JDpu65vHsEvEcWSA.jpg",
+        "title": "Dashing Through the Snow",
+        "type": "movie"
+      },
+      {
+        "id": 421632,
+        "posterPath": "/jecVCKLA2rttDps4jiFdtd0pA3n.jpg",
+        "title": "I'll Be Home for Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 1050266,
+        "posterPath": "/ycy6Ks6Ort2k3A8VQKgEsJkJbp8.jpg",
+        "title": "Who Killed Santa? A Murderville Murder Mystery",
+        "type": "movie"
+      },
+      {
+        "id": 365762,
+        "posterPath": "/qmMahviTDwv6uRehlGxWNbTuoOc.jpg",
+        "title": "Angels in the Snow",
+        "type": "movie"
+      },
+      {
+        "id": 454467,
+        "posterPath": "/ljxeeVQJra8O4slFsmmnf5NgFx4.jpg",
+        "title": "Noelle",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Mark Chappell"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -105,17 +229,59 @@
     }
   ],
   "id": 1594250,
-  "keywords": [],
+  "keywords": [
+    "holiday",
+    "santa claus",
+    "teenage boy",
+    "single father",
+    "mailman"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Lenny Rush",
+      "James Buckley",
+      "Rochenda Sandall"
+    ],
+    "awards": "2 nominations total",
+    "country": "United Kingdom",
+    "director": "Anthony Wilcox",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt39255626",
+    "imdbRating": 6.2,
+    "imdbVotes": 477,
+    "language": "English",
+    "plot": "A 16-year-old boy goes on a quest to prove his dad wrong and that actually Father Christmas does exist.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjMwNTA4ZTUtYTU0NC00NmNlLTg4NDgtOGUxMjNhNzEwNjNkXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "released": "24 Dec 2025",
+    "runtimeMinutes": 69,
+    "writers": [
+      "Mark Chappell"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Finding Father Christmas",
   "overview": "A 16-year-old boy goes on a quest to prove his dad wrong and that actually Father Christmas does exist.",
-  "popularity": 0.8861,
+  "popularity": 1.576,
   "posterPath": "/m8y56MLMAtE1S3lI14cN3cqIPrh.jpg",
+  "primaryTrailer": {
+    "key": "vgZeisiaQ7M",
+    "language": "en",
+    "name": "16-year-old Chris still believes that Father Christmas is real",
+    "official": true,
+    "publishedAt": "2025-12-09",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 5.9,
   "regionGaps": {
     "AE": {
@@ -146,7 +312,7 @@
     }
   },
   "runtime": 75,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -156,20 +322,29 @@
   "videos": [
     {
       "key": "iyyTHmFJTIQ",
+      "language": "en",
       "name": "Finding Father Christmas Full Trailer",
       "official": false,
+      "publishedAt": "2025-12-11",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "AC_cG_CXf2Y",
+      "language": "en",
       "name": "Finding Father Christmas Short Trailer",
       "official": false,
+      "publishedAt": "2025-12-11",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "vgZeisiaQ7M",
+      "language": "en",
       "name": "16-year-old Chris still believes that Father Christmas is real",
       "official": true,
+      "publishedAt": "2025-12-09",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

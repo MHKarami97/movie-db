@@ -23,7 +23,7 @@
   "companies": [
     {
       "id": 13674,
-      "logoPath": null,
+      "logoPath": "/idozIXJfg6AN0JjXgYbtQ0WIy2k.png",
       "name": "Working Dog"
     }
   ],
@@ -237,7 +237,103 @@
     "twitterId": "HYBPA",
     "wikidataId": "Q17006222"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/cfi5cAE3m4WVZL5tI1J2z3C7rSv.jpg",
+      "/9pUVok3hAkm8nGi2A93RD8atfwc.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 355,
+    "homepage": "https://10play.com.au/have-you-been-paying-attention",
+    "lastAirDate": "2026-10-12",
+    "networks": [
+      "10"
+    ],
+    "posters": [
+      "/8UrQBNGHJJ71M4qD980CiE0VFup.jpg",
+      "/1X3qEwvcEakoCQlW1btAsgoz7j1.jpg",
+      "/ge39NerhVnDzrdIDpoIA4sI0CqV.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1554,
+        "posterPath": "/9zWVsauqP7GM9E1N9WDYVf9CWe3.jpg",
+        "title": "QI",
+        "type": "tv"
+      },
+      {
+        "id": 43323,
+        "posterPath": "/5undCFoglpvKYFmu404ve9mh6on.jpg",
+        "title": "Comedy Bang! Bang!",
+        "type": "tv"
+      },
+      {
+        "id": 1220,
+        "posterPath": "/vrbqaBXB8AALynQzpWz6JdCPEJS.jpg",
+        "title": "The Graham Norton Show",
+        "type": "tv"
+      },
+      {
+        "id": 1847,
+        "posterPath": "/ez0fX5nA68BJWL8jfP6dYr5WrcL.jpg",
+        "title": "Never Mind the Buzzcocks",
+        "type": "tv"
+      },
+      {
+        "id": 498,
+        "posterPath": "/fTBC5EpsgKmli9VQcJMtqQ08Qj4.jpg",
+        "title": "Late Show with David Letterman",
+        "type": "tv"
+      },
+      {
+        "id": 4020,
+        "posterPath": "/1v9PXvumKXZT9AKzNjqdAADNPKS.jpg",
+        "title": "8 Out of 10 Cats",
+        "type": "tv"
+      },
+      {
+        "id": 2299,
+        "posterPath": "/9I00u4M54u5tulUQT6qVFOZKMvt.jpg",
+        "title": "Nick Cannon Presents: Wild 'N Out",
+        "type": "tv"
+      },
+      {
+        "id": 2261,
+        "posterPath": "/uSvET5YUvHNDIeoCpErrbSmasFb.jpg",
+        "title": "The Tonight Show Starring Johnny Carson",
+        "type": "tv"
+      },
+      {
+        "id": 2798,
+        "posterPath": "/pxoYF6XKKRE6jY0U4xaVVhneIh0.jpg",
+        "title": "Space Ghost Coast to Coast",
+        "type": "tv"
+      },
+      {
+        "id": 9890,
+        "posterPath": "/uDkndfnwbEGeSY4YmZbTRg4U5RQ.jpg",
+        "title": "The Dick Cavett Show",
+        "type": "tv"
+      },
+      {
+        "id": 9895,
+        "posterPath": "/abMymAYr5R1yVeNl9NZs3x27RoY.jpg",
+        "title": "Rowan & Martin's Laugh-In",
+        "type": "tv"
+      },
+      {
+        "id": 65701,
+        "posterPath": "/jMpBQr2aNOFAI6wsC47zsOG6qOh.jpg",
+        "title": "Good Mythical Morning",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 14,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -250,7 +346,9 @@
     }
   ],
   "id": 67378,
-  "keywords": [],
+  "keywords": [
+    "panel show"
+  ],
   "languages": [
     {
       "code": "en",
@@ -290,8 +388,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Have You Been Paying Attention?",
   "overview": "Topical comedy-quiz show featuring five guests competing to see who can remember the most about events of the week. A fast-paced, funny look at international affairs, politics, sport and entertainment news, we test just how well our contestants have been paying attention.",
-  "popularity": 44.0288,
+  "popularity": 21.1639,
   "posterPath": "/8UrQBNGHJJ71M4qD980CiE0VFup.jpg",
+  "primaryTrailer": null,
   "rating": 7.3,
   "regionGaps": {
     "AE": {
@@ -330,7 +429,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2014-03-09",
@@ -438,7 +537,7 @@
     },
     {
       "airDate": "2025-05-12",
-      "episodeCount": 24,
+      "episodeCount": 22,
       "name": "Season 13",
       "overview": "",
       "posterPath": null,

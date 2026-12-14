@@ -14,22 +14,28 @@
       "profilePath": null
     },
     {
+      "character": "Coraline’s Boyfriend",
+      "id": 2239159,
+      "name": "Brady Noon",
+      "profilePath": "/qn7dJS2XxKfSoJdK9BVgFiPEeCJ.jpg"
+    },
+    {
       "character": "Parker",
       "id": 6461903,
       "name": "Brandon Cherubin Worthington",
       "profilePath": null
     },
     {
-      "character": "Coralline’s Boyfriend",
-      "id": 2239159,
-      "name": "Brady Noon",
-      "profilePath": "/qn7dJS2XxKfSoJdK9BVgFiPEeCJ.jpg"
-    },
-    {
       "character": "Parker’s Friend",
       "id": 4738228,
       "name": "Lox Pratt",
       "profilePath": "/7emX09ZcVBJ91TsS9qYy8EayoFU.jpg"
+    },
+    {
+      "character": "TBA",
+      "id": 56731,
+      "name": "Jessica Alba",
+      "profilePath": "/hPoy6FRfiCIxguX3w2CoBbDoaEV.jpg"
     }
   ],
   "companies": [],
@@ -40,7 +46,7 @@
       {
         "airDate": "2028-08-28",
         "episodeNumber": 1,
-        "name": "To Be Announced",
+        "name": "Not real men",
         "overview": "To Be Announced",
         "stillPath": null,
         "voteAverage": 0
@@ -48,7 +54,92 @@
     ]
   },
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 1,
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 100088,
+        "posterPath": "/dmo6TYuuJgaYinXBPjrgG9mB5od.jpg",
+        "title": "The Last of Us",
+        "type": "tv"
+      },
+      {
+        "id": 124364,
+        "posterPath": "/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
+        "title": "FROM",
+        "type": "tv"
+      },
+      {
+        "id": 46331,
+        "posterPath": "/fwH0ePhd7m3swtCuFeubtR49ZTd.jpg",
+        "title": "Under the Dome",
+        "type": "tv"
+      },
+      {
+        "id": 61888,
+        "posterPath": "/vONS5oceFmM93hsS3q3mvQ1iBC3.jpg",
+        "title": "The Last Man on Earth",
+        "type": "tv"
+      },
+      {
+        "id": 124073,
+        "posterPath": "/dnz8XLoesHeQtgeKf4Aftcoqgf6.jpg",
+        "title": "The Bite",
+        "type": "tv"
+      },
+      {
+        "id": 83247,
+        "posterPath": "/35sVWjQKLdJpxtTuHI79pW4e5IC.jpg",
+        "title": "Haunted",
+        "type": "tv"
+      },
+      {
+        "id": 224941,
+        "posterPath": "/oKxBWbXmnWFO2Wh1QRTtshdfIRa.jpg",
+        "title": "The Boroughs",
+        "type": "tv"
+      },
+      {
+        "id": 62251,
+        "posterPath": "/wzYQGEYYvZyeuSWMHbQvhvOh8lc.jpg",
+        "title": "Tyler Perry's If Loving You Is Wrong",
+        "type": "tv"
+      },
+      {
+        "id": 88052,
+        "posterPath": "/d27fZpY8jSZDOs1k0JCL0RY0b94.jpg",
+        "title": "Black Summer",
+        "type": "tv"
+      },
+      {
+        "id": 61345,
+        "posterPath": "/gXfeDMkEcHoYBvtkbU11g3F81b.jpg",
+        "title": "Z Nation",
+        "type": "tv"
+      },
+      {
+        "id": 67439,
+        "posterPath": "/g6yUXELmMWiSGcoAbloAxW0kEUB.jpg",
+        "title": "Aftermath",
+        "type": "tv"
+      },
+      {
+        "id": 86374,
+        "posterPath": "/yThmbQkxSzW4HHdAaoj8RYHFH3i.jpg",
+        "title": "War of the Worlds",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [],
   "id": 336022,
@@ -59,14 +150,15 @@
     "airDate": "2028-08-28",
     "episodeNumber": 1,
     "id": 7835091,
-    "name": "To Be Announced",
+    "name": "Not real men",
     "overview": "To Be Announced",
     "seasonNumber": 1
   },
   "originalTitle": "No, I'm Not a Human",
-  "overview": "When a catastrophic solar event makes daylight lethal, a family is forced into nocturnal lockdown. Aunt Marlene is left watching over her niece Coraline, nephew Parker, Coraline’s boyfriend, and his friend while their parents are away. Each night, desperate strangers knock on the door seeking shelter. Some are human. Some are not. As the group decides who to let in and who to turn away, subtle signs begin to appear and the line between survivor and Visitor grows dangerously thin.",
-  "popularity": 0.7308,
+  "overview": "When a catastrophic solar event makes daylight lethal, a family is forced into nocturnal lockdown. Aunt Marlene is left watching over her niece , nephew Parker, Coraline’s boyfriend, and his friend while their parents are away. Each night, desperate strangers knock on the door seeking shelter. Some are human. Some are not. As the group decides who to let in and who to turn away, subtle signs begin to appear and the line between survivor and Visitor grows dangerously thin.",
+  "popularity": 54.9873,
   "posterPath": null,
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -105,7 +197,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2028-08-28",
@@ -116,7 +208,7 @@
       "seasonNumber": 1
     }
   ],
-  "status": "Returning Series",
+  "status": "Planned",
   "tagline": "",
   "theatricalDate": null,
   "title": "No, I'm Not a Human",

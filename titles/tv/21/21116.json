@@ -94,13 +94,130 @@
         "stillPath": null,
         "voteAverage": 0
       }
+    ],
+    "39": [
+      {
+        "airDate": "2026-09-11",
+        "episodeNumber": 1,
+        "name": "Episode 1",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-12",
+        "episodeNumber": 2,
+        "name": "Episode 2",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-12",
+        "episodeNumber": 3,
+        "name": "Episode 3",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      }
     ]
   },
   "externalIds": {
     "imdbId": "tt0207932",
     "wikidataId": "Q370296"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [
+      "Wolfgang Rademann"
+    ],
+    "directors": [],
+    "episodesCount": 136,
+    "homepage": "http://traumschiff.zdf.de/das-traumschiff/das-traumschiff-5988794.html",
+    "lastAirDate": "2026-11-22",
+    "networks": [
+      "ZDF"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1823,
+        "posterPath": "/fnsnazlj2bt3Fuj0pJ7wBPmuMLO.jpg",
+        "title": "The Love Boat",
+        "type": "tv"
+      },
+      {
+        "id": 15079,
+        "posterPath": "/1qfSlnVLvgWqV4XlFB8YNvtKTSy.jpg",
+        "title": "The Suite Life on Deck",
+        "type": "tv"
+      },
+      {
+        "id": 13819,
+        "posterPath": "/9rAaWmsUUBPTJWYM0Ze7yl5l4N8.jpg",
+        "title": "Die Sendung mit der Maus",
+        "type": "tv"
+      },
+      {
+        "id": 10118,
+        "posterPath": "/5uvDdhz7Fq2OceIbmmOVpk2cSwx.jpg",
+        "title": "Father Knows Best",
+        "type": "tv"
+      },
+      {
+        "id": 4568,
+        "posterPath": "/605jNVI63jueuJTKg032F7U7xEj.jpg",
+        "title": "Pepper Ann",
+        "type": "tv"
+      },
+      {
+        "id": 10649,
+        "posterPath": "/emKpcFHWRosNoQQGyOU0lSn8yAM.jpg",
+        "title": "The Donna Reed Show",
+        "type": "tv"
+      },
+      {
+        "id": 3346,
+        "posterPath": "/lLsan6D6IluDpbaTqZmVPnR5v7g.jpg",
+        "title": "Petticoat Junction",
+        "type": "tv"
+      },
+      {
+        "id": 5133,
+        "posterPath": "/1Tl9FH0gFmaFDyW4J3eAowMwt8O.jpg",
+        "title": "Leave It to Beaver",
+        "type": "tv"
+      },
+      {
+        "id": 94686,
+        "posterPath": "/9UtwdSXDkDMvqAdMJsbB8JLlBEH.jpg",
+        "title": "Tyler Perry's Sistas",
+        "type": "tv"
+      },
+      {
+        "id": 2692,
+        "posterPath": "/eyQsN8bU27fdIs2D66gFmcIo0dM.jpg",
+        "title": "My Wife and Kids",
+        "type": "tv"
+      },
+      {
+        "id": 76818,
+        "posterPath": "/kr2VHCPjn4JHE5GDfdvep5iQzLF.jpg",
+        "title": "Chicken Girls",
+        "type": "tv"
+      },
+      {
+        "id": 543,
+        "posterPath": "/wcfbfActZ9VZ3anFqe3YYNWOHsG.jpg",
+        "title": "The Proud Family",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 10,
+    "writers": []
+  },
+  "fetchedAt": 1797885701552,
   "gapDays": null,
   "genres": [
     {
@@ -117,7 +234,12 @@
     }
   ],
   "id": 21116,
-  "keywords": [],
+  "keywords": [
+    "cruise",
+    "travel",
+    "cruise ship",
+    "german cruiser"
+  ],
   "languages": [
     {
       "code": "de",
@@ -125,18 +247,18 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-04-05",
-    "episodeNumber": 109,
-    "id": 7089908,
-    "name": "Episode 109",
-    "overview": "",
-    "seasonNumber": 1
-  },
-  "nextEpisodeToAir": {
     "airDate": "2026-11-22",
     "episodeNumber": 110,
     "id": 7799569,
     "name": "Episode 110",
+    "overview": "",
+    "seasonNumber": 1
+  },
+  "nextEpisodeToAir": {
+    "airDate": "2026-12-26",
+    "episodeNumber": 111,
+    "id": 7905900,
+    "name": "Episode 111",
     "overview": "",
     "seasonNumber": 1
   },
@@ -163,9 +285,10 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "Das Traumschiff",
   "overview": "The series is about a cruise ship that travels to places around the world.",
-  "popularity": 46.5354,
+  "popularity": 25.8228,
   "posterPath": "/6Jb2jvnbly0E0xLvpTCLsr9wD2O.jpg",
-  "rating": 5,
+  "primaryTrailer": null,
+  "rating": 4.8,
   "regionGaps": {
     "AE": {
       "digitalDate": "1981-11-22",
@@ -203,7 +326,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1986-11-30",
@@ -252,6 +375,46 @@
       "overview": "",
       "posterPath": null,
       "seasonNumber": 13
+    },
+    {
+      "airDate": "2022-11-12",
+      "episodeCount": 4,
+      "name": "Season 35",
+      "overview": "",
+      "posterPath": null,
+      "seasonNumber": 35
+    },
+    {
+      "airDate": "2023-11-20",
+      "episodeCount": 4,
+      "name": "Season 36",
+      "overview": "",
+      "posterPath": null,
+      "seasonNumber": 36
+    },
+    {
+      "airDate": "2024-11-16",
+      "episodeCount": 4,
+      "name": "Season 37",
+      "overview": "",
+      "posterPath": null,
+      "seasonNumber": 37
+    },
+    {
+      "airDate": "2025-11-15",
+      "episodeCount": 4,
+      "name": "Season 38",
+      "overview": "",
+      "posterPath": null,
+      "seasonNumber": 38
+    },
+    {
+      "airDate": "2026-09-11",
+      "episodeCount": 3,
+      "name": "Season 39",
+      "overview": "",
+      "posterPath": null,
+      "seasonNumber": 39
     }
   ],
   "status": "Returning Series",
@@ -261,6 +424,6 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 17,
+  "voteCount": 18,
   "watchProviders": {}
 }

@@ -72,7 +72,100 @@
     "imdbId": "tt43686481",
     "wikidataId": "Q141282275"
   },
-  "fetchedAt": 1793504874718,
+  "extra": {
+    "backdrops": [
+      "/65SI6sY1fPolzvy1T1DbZ6RXp9D.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Nicola Sorcinelli"
+    ],
+    "networks": [],
+    "posters": [
+      "/zReOL1Nh4p0VPHbCbL618DwCpRD.jpg",
+      "/nJQ5cIzNNGM6WRjgPKtSC83XOWw.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 49133,
+        "posterPath": "/nnLpA4mqb3gvhNJQZ00cOyBmeq3.jpg",
+        "title": "Lamerica",
+        "type": "movie"
+      },
+      {
+        "id": 121791,
+        "posterPath": "/gNJzPOnQ2RBr51PdULm89b4BlLx.jpg",
+        "title": "The Attack",
+        "type": "movie"
+      },
+      {
+        "id": 1473635,
+        "posterPath": "/1o0FTRrtcPFboam4pZRbkwPnDTX.jpg",
+        "title": "Things We Don't Say",
+        "type": "movie"
+      },
+      {
+        "id": 283698,
+        "posterPath": "/pSLlzA8bJWaLjrm7F7IAhJiHNVi.jpg",
+        "title": "Hungry Hearts",
+        "type": "movie"
+      },
+      {
+        "id": 35030,
+        "posterPath": "/vgqmNCe9PKibdGpdWuhA6Ozuso.jpg",
+        "title": "The Young One",
+        "type": "movie"
+      },
+      {
+        "id": 630382,
+        "posterPath": "/acegb881gcQFZmbh3JvYbuxWSiN.jpg",
+        "title": "Aspromonte: Land of The Forgotten",
+        "type": "movie"
+      },
+      {
+        "id": 1192174,
+        "posterPath": "/ns0qUI7Y8cK5g6XSvRHmNANAN99.jpg",
+        "title": "The Negotiator",
+        "type": "movie"
+      },
+      {
+        "id": 24653,
+        "posterPath": "/2ubdrvMHcRTFzkUdmSIuvupLqRS.jpg",
+        "title": "The Consequences of Love",
+        "type": "movie"
+      },
+      {
+        "id": 20857,
+        "posterPath": "/9RMcwwnK8a9WCt8dVlwmtNsFCg3.jpg",
+        "title": "Hardball",
+        "type": "movie"
+      },
+      {
+        "id": 32075,
+        "posterPath": "/6Wx9oZ7WUoootNLv70EDq6nyDqW.jpg",
+        "title": "A Dry White Season",
+        "type": "movie"
+      },
+      {
+        "id": 59053,
+        "posterPath": "/2Jc60w8ZemDMYqyJUStcQKy6syi.jpg",
+        "title": "The Raffle",
+        "type": "movie"
+      },
+      {
+        "id": 110447,
+        "posterPath": "/basum4NDZlibx0Vbd3AKqIOFXYm.jpg",
+        "title": "Dormant Beauty",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Nicola Sorcinelli",
+      "Andrea Brusa"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -90,8 +183,17 @@
   ],
   "originalTitle": "Balcanica",
   "overview": "Music has been banned in Afghanistan, and now an orchestra conductor and his son, a tuba player, attempt to start over by emigrating along the Balkan route. During their flight, seemingly endless, they cross paths with an Italian woman, a doctor. This encounter will change the two refugees’ lives and that of the young woman as well.",
-  "popularity": 0.9469,
+  "popularity": 1.3859,
   "posterPath": "/zReOL1Nh4p0VPHbCbL618DwCpRD.jpg",
+  "primaryTrailer": {
+    "key": "UQGIWtiYEzo",
+    "language": "en",
+    "name": "BALCANICA - Official Trailer",
+    "official": true,
+    "publishedAt": "2026-09-24",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.9,
   "regionGaps": {
     "AE": {
@@ -117,7 +219,7 @@
   },
   "releaseDates": {},
   "runtime": 81,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -127,8 +229,11 @@
   "videos": [
     {
       "key": "UQGIWtiYEzo",
+      "language": "en",
       "name": "BALCANICA - Official Trailer",
       "official": true,
+      "publishedAt": "2026-09-24",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

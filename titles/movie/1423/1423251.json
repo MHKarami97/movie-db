@@ -62,7 +62,105 @@
     "imdbId": "tt31593809",
     "wikidataId": "Q138863347"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/6x8dmH88jWTKFKoe7QxL7oFEbB6.jpg",
+      "/yrsWvYxnmA7ntxZtO9K0OInjyRA.jpg",
+      "/gWMPQuQTakDowfDplUu3aSP2t6V.jpg",
+      "/tcoEv6XTxsvQZ2nS0TuOPaVvJS0.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Abhilash Reddy"
+    ],
+    "networks": [],
+    "posters": [
+      "/aduDhtZAcV6OlZzr7zAFbLE5aWE.jpg",
+      "/cKuFTk3qqrASg2nopJwDdeAroeF.jpg",
+      "/uNN0DqB7fwGeX3uNhTfQzzKhgTP.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 15397,
+        "posterPath": "/cPoiPR15ylyBCNIr9zmUAzEb1Jm.jpg",
+        "title": "I Am David",
+        "type": "movie"
+      },
+      {
+        "id": 743227,
+        "posterPath": "/9juXj68arIv7A20X7FAiJlJGSJd.jpg",
+        "title": "Wish Upon a Unicorn",
+        "type": "movie"
+      },
+      {
+        "id": 1309070,
+        "posterPath": "/pfwcQwARh7Gt2f8JEPxxiscqkpo.jpg",
+        "title": "WWE Royal Rumble 2025",
+        "type": "movie"
+      },
+      {
+        "id": 42759,
+        "posterPath": "/bK6Vr1zce4HK3WvdAAQVSBL3dU2.jpg",
+        "title": "The Call of the Wild",
+        "type": "movie"
+      },
+      {
+        "id": 35645,
+        "posterPath": "/rbiCeXOKdTJXhuWTrIzcfrFNKHT.jpg",
+        "title": "Gold Diggers: The Secret of Bear Mountain",
+        "type": "movie"
+      },
+      {
+        "id": 145728,
+        "posterPath": "/1nBeQJdKgq45eQGxXohp5fG1jn7.jpg",
+        "title": "Discovering Dinotopia",
+        "type": "movie"
+      },
+      {
+        "id": 2712,
+        "posterPath": "/bmwFf3fMgBKqtiST5sQ7wapeLFB.jpg",
+        "title": "Jacob",
+        "type": "movie"
+      },
+      {
+        "id": 518978,
+        "posterPath": "/pGhbw9hVsDIO70QhQAYG9quTqKF.jpg",
+        "title": "Miss Fisher and the Crypt of Tears",
+        "type": "movie"
+      },
+      {
+        "id": 547090,
+        "posterPath": "/f33covTdn10G4IE7fJ0RbDU9l7K.jpg",
+        "title": "Cave Rescue",
+        "type": "movie"
+      },
+      {
+        "id": 40718,
+        "posterPath": "/ln7zx4wFEtnA3AhoZRR1Z1tgPxw.jpg",
+        "title": "Wake of the Red Witch",
+        "type": "movie"
+      },
+      {
+        "id": 290595,
+        "posterPath": "/ekHPrneEoa1EoDclWdillOKznqM.jpg",
+        "title": "The Huntsman: Winter's War",
+        "type": "movie"
+      },
+      {
+        "id": 283564,
+        "posterPath": "/ApN2lteDsoIU5dDHJXeqVD13vpd.jpg",
+        "title": "SlugTerra: Return of the Elementals",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Abhilash Reddy",
+      "MVS Bharadwaj",
+      "Shravan Madala"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -79,7 +177,11 @@
     }
   ],
   "id": 1423251,
-  "keywords": [],
+  "keywords": [
+    "bike racing",
+    "bikers",
+    "motor racing"
+  ],
   "languages": [
     {
       "code": "te",
@@ -106,7 +208,7 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "బైకర్",
   "overview": "A seasoned motocross rider returns to the grueling sport he once abandoned, confronting fierce competition and a father who might push him to the brink.",
-  "popularity": 2.5607,
+  "popularity": 3.6786,
   "posterPath": "/aduDhtZAcV6OlZzr7zAFbLE5aWE.jpg",
   "primaryTrailer": {
     "key": "IBl_MIY3l88",
@@ -149,7 +251,7 @@
     }
   },
   "runtime": 162,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Go All The Way",
   "theatricalDate": "2026-04-03",

@@ -60,6 +60,54 @@
       "id": 2384927,
       "name": "Sharna Burgess",
       "profilePath": "/aemdvskmxl5wUF8Szuh8R1Wb7Un.jpg"
+    },
+    {
+      "character": "Betty",
+      "id": 2557436,
+      "name": "Meghan Carrasquillo",
+      "profilePath": "/f6NJoqr1nxZ86qkGWIp4Qs2NXk.jpg"
+    },
+    {
+      "character": "",
+      "id": 5081895,
+      "name": "Tank Jones",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 2343832,
+      "name": "James Pratt",
+      "profilePath": "/5REeVtkltYKSOgFjYw7JUWXodqR.jpg"
+    },
+    {
+      "character": "",
+      "id": 4459188,
+      "name": "Rachel Pizzolato",
+      "profilePath": "/paaS2ZjS568trV7IUVGwtLvuXTT.jpg"
+    },
+    {
+      "character": "",
+      "id": 1463206,
+      "name": "Jody Quigley",
+      "profilePath": "/w3eFsl9ll2S8RN7cCdmTErjelcV.jpg"
+    },
+    {
+      "character": "",
+      "id": 97864,
+      "name": "Richard Gabai",
+      "profilePath": "/1FppmSr9gfvgN8adpGYfoFRke7P.jpg"
+    },
+    {
+      "character": "",
+      "id": 1151841,
+      "name": "Liz Honey",
+      "profilePath": "/mFxMLfvwNewWEtz8zC9F37BVcBG.jpg"
+    },
+    {
+      "character": "",
+      "id": 3950136,
+      "name": "Savoy Bailey",
+      "profilePath": "/8kDNpZtaLAztSnDIKyL7ClervP.jpg"
     }
   ],
   "companies": [],
@@ -69,7 +117,101 @@
     "imdbId": "tt21950128",
     "wikidataId": "Q142073390"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/bM5eaVQlbrT0V1ZpU8pod8GNJdK.jpg",
+      "/eR8kGxCZ22ItmlAELcTxrGE5uS0.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Thomas J. Churchill"
+    ],
+    "networks": [],
+    "posters": [
+      "/mfNvQfGDRVp4NWofAtxNaZsLJDq.jpg",
+      "/3ceATxo7CutnLfeo4OyMTErMkYD.jpg",
+      "/cz3ZhQpyHU4RFAeIyOaaokK48Yj.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 623520,
+        "posterPath": "/r7U6HTvhFV6z9bvIyPydJeVI3Ao.jpg",
+        "title": "Z",
+        "type": "movie"
+      },
+      {
+        "id": 1020696,
+        "posterPath": "/zeiwFQzyMNp6JBwCfSspG5ZcoLp.jpg",
+        "title": "Play Dead",
+        "type": "movie"
+      },
+      {
+        "id": 14397,
+        "posterPath": "/mxs3ox33B3IWs6jMAS3EZ0TckXm.jpg",
+        "title": "Whisper",
+        "type": "movie"
+      },
+      {
+        "id": 543917,
+        "posterPath": "/u9UfbDVilnhT3fa82aTFs3O0TsA.jpg",
+        "title": "Bloodline",
+        "type": "movie"
+      },
+      {
+        "id": 739901,
+        "posterPath": "/tDmWqD80zzxQZhgSzDEOW2llS0L.jpg",
+        "title": "The Possessed",
+        "type": "movie"
+      },
+      {
+        "id": 551994,
+        "posterPath": "/aV9n5MyLZQsoXNfbZG5OOf16IkP.jpg",
+        "title": "The Shed",
+        "type": "movie"
+      },
+      {
+        "id": 1117321,
+        "posterPath": "/dfaN69DMjxGmhuoYkWFmsAYwBT0.jpg",
+        "title": "You'll Never Find Me",
+        "type": "movie"
+      },
+      {
+        "id": 32051,
+        "posterPath": "/4ezD93ytLd8707j3Qvg53Mpz5ff.jpg",
+        "title": "Race with the Devil",
+        "type": "movie"
+      },
+      {
+        "id": 1162858,
+        "posterPath": "/kE6FV8Lc9Aqir6OlgaNgnbFcy9E.jpg",
+        "title": "The Other",
+        "type": "movie"
+      },
+      {
+        "id": 849369,
+        "posterPath": "/3YBdvIrYlWGXAp2jJGNMbwXp7tZ.jpg",
+        "title": "Superhost",
+        "type": "movie"
+      },
+      {
+        "id": 44698,
+        "posterPath": "/LmdVqM8DrCZmcghCyPZDHLI1Xm.jpg",
+        "title": "The Evil",
+        "type": "movie"
+      },
+      {
+        "id": 1251717,
+        "posterPath": "/shKGDGrwqmc9x2aTJcQszoXinq0.jpg",
+        "title": "Vicious",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Thomas J. Churchill"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -89,9 +231,35 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Robert Carradine",
+      "Brian Austin Green",
+      "Anson Williams"
+    ],
+    "country": "United States",
+    "director": "Thomas J. Churchill",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "imdbId": "tt21950128",
+    "imdbRating": 1.9,
+    "imdbVotes": 11,
+    "plot": "A desperate farmer resorts to the unthinkable to reclaim his livestock. A blood pact unleashes killer pigs returning to their nightmare's genesis. The farmhouse and inhabitants are shrouded in darkness when the three piggies come ...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzUyNmIzNmUtNzgyOS00YTIxLWE0NDMtNmRjZDEzNTlhM2VhXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "released": "25 Sep 2026",
+    "runtimeMinutes": 95,
+    "writers": [
+      "Thomas J. Churchill"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "The 3 Killer Pigs",
   "overview": "A local farmer is desperate and does the unthinkable in his attempt to get his precious livestock back. A blood oath is put in place when the killer pigs make their way back to where their nightmare began. Darkness shrouds the farmhouse and its occupants when the three piggies come home.",
-  "popularity": 1.8172,
+  "popularity": 1.9468,
   "posterPath": "/mfNvQfGDRVp4NWofAtxNaZsLJDq.jpg",
   "primaryTrailer": null,
   "rating": 4,
@@ -123,7 +291,7 @@
     }
   },
   "runtime": 96,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

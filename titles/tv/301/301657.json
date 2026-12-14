@@ -5,11 +5,22 @@
       "character": "Evil Uno",
       "id": 1425582,
       "name": "Nicolas Dansereau",
-      "profilePath": "/3UuK4dwts2QaKdSctL9A9Q1gJzY.jpg"
+      "profilePath": "/gcjpWeuxj0oSKvgB7PCUVHrbeo6.jpg"
     }
   ],
-  "companies": [],
-  "countries": [],
+  "companies": [
+    {
+      "id": 296121,
+      "logoPath": null,
+      "name": "Mystery Wrestling"
+    }
+  ],
+  "countries": [
+    {
+      "code": "CA",
+      "name": "Canada"
+    }
+  ],
   "digitalDate": "2023-04-30",
   "episodes": {
     "4": [
@@ -106,7 +117,7 @@
         "episodeNumber": 12,
         "name": "Mystery Wrestling #32",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/deZg0xPeqYTVsf4k5h1qN7bZLWK.jpg",
         "voteAverage": 0
       }
     ],
@@ -132,11 +143,109 @@
   "externalIds": {
     "imdbId": "tt15052270"
   },
-  "fetchedAt": 1795928521566,
+  "extra": {
+    "backdrops": [
+      "/8ve0tJ01gtpLnAnwHBa2Ss0I5Pm.jpg"
+    ],
+    "creators": [
+      "Nicolas Dansereau",
+      "Patrick Lozinski",
+      "Steven Boivin"
+    ],
+    "directors": [],
+    "episodesCount": 34,
+    "homepage": "https://www.mysterywrestling.com/",
+    "lastAirDate": "2026-12-12",
+    "networks": [],
+    "posters": [
+      "/ucZjFp802lgj1DX53n80p81hz6q.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 88401,
+        "posterPath": "/gHBKjBzCSHdraabjSnAFOMEf4Uf.jpg",
+        "title": "Dark Side of the Ring",
+        "type": "tv"
+      },
+      {
+        "id": 91555,
+        "posterPath": "/uXst536FXtszhbUJzFikifRKvrK.jpg",
+        "title": "All Elite Wrestling: Dynamite",
+        "type": "tv"
+      },
+      {
+        "id": 31991,
+        "posterPath": "/9nLBX5Bf7PW4FAaWJLXpFFdeTlV.jpg",
+        "title": "WWE NXT",
+        "type": "tv"
+      },
+      {
+        "id": 70573,
+        "posterPath": "/aqQlgRgUwVTfbdxe33vfDEMiCa2.jpg",
+        "title": "GLOW",
+        "type": "tv"
+      },
+      {
+        "id": 4656,
+        "posterPath": "/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
+        "title": "Raw",
+        "type": "tv"
+      },
+      {
+        "id": 1549,
+        "posterPath": "/nO1dO7DjG9A3FyiJWSMo0GoaKQW.jpg",
+        "title": "WWE Friday Night SmackDown",
+        "type": "tv"
+      },
+      {
+        "id": 1837,
+        "posterPath": "/8P8t7aSlX8C1Oe3vHGRFSMQfADs.jpg",
+        "title": "WCW Monday Nitro",
+        "type": "tv"
+      },
+      {
+        "id": 126997,
+        "posterPath": "/itLcy79zMVU9K4OTU4h8I61nPJi.jpg",
+        "title": "All Elite Wrestling: Rampage",
+        "type": "tv"
+      },
+      {
+        "id": 61928,
+        "posterPath": "/by1AztJ9I1gjWKPL3XdYxiFOU5T.jpg",
+        "title": "Lucha Underground",
+        "type": "tv"
+      },
+      {
+        "id": 477,
+        "posterPath": "/fHC5OJt0lQEGqRYA9noy4u7xgVH.jpg",
+        "title": "WWE Saturday Night's Main Event",
+        "type": "tv"
+      },
+      {
+        "id": 58578,
+        "posterPath": "/sBYXdVVehQ5oZfOXvOmDU94MRrN.jpg",
+        "title": "Total Divas",
+        "type": "tv"
+      },
+      {
+        "id": 3894,
+        "posterPath": "/h3qIiG22Uy62ZgLLtXkh5PdfiSL.jpg",
+        "title": "WWE ECW",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 5,
+    "writers": []
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [],
   "id": 301657,
-  "keywords": [],
+  "keywords": [
+    "sports entertainment",
+    "professional wrestling"
+  ],
   "languages": [
     {
       "code": "en",
@@ -144,14 +253,6 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-11-28",
-    "episodeNumber": 11,
-    "id": 8191235,
-    "name": "Mystery Wrestling #31",
-    "overview": "",
-    "seasonNumber": 4
-  },
-  "nextEpisodeToAir": {
     "airDate": "2026-12-12",
     "episodeNumber": 12,
     "id": 8191237,
@@ -159,10 +260,37 @@
     "overview": "",
     "seasonNumber": 4
   },
+  "nextEpisodeToAir": {
+    "airDate": "2027-01-07",
+    "episodeNumber": 1,
+    "id": 8191240,
+    "name": "Mystery Wrestling #33",
+    "overview": "",
+    "seasonNumber": 5
+  },
+  "omdb": {
+    "actors": [],
+    "country": "Canada",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Action",
+      "Drama",
+      "Sport"
+    ],
+    "imdbId": "tt15052270",
+    "language": "English, American Sign Language, Spanish",
+    "plot": "Mystery Wrestling 1 (2019) Wrestlers included: Evil Uno vs. Junior Benito Ray St-Jean vs. ???. Mystery Wrestling matches often involve multiple wrestlers, including tag teams.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDU4ZmM1NjYtNGY2MS00NmE1LThiMzAtNzU3NWZhYmM0ZjgxXkEyXkFqcGc@._V1_QL75_UX1000_CR0,0,1000,563_.jpg",
+    "released": "16 Feb 2019",
+    "writers": [],
+    "year": "2019"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Mystery Wrestling",
   "overview": "Mystery Wrestling is a professional wrestling show where every participant is a mystery! Hosted by AEW pro wrestler Evil Uno and a special guest commentator, you never truly know what will happen. It's a mystery!",
-  "popularity": 2.0816,
+  "popularity": 6.731,
   "posterPath": "/ucZjFp802lgj1DX53n80p81hz6q.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -200,8 +328,8 @@
       "tv": "2023-04-30"
     }
   },
-  "runtime": 120,
-  "schemaVersion": 2,
+  "runtime": null,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2025-08-11",
@@ -212,7 +340,7 @@
       "seasonNumber": 0
     },
     {
-      "airDate": "2023-04-29",
+      "airDate": "2023-04-30",
       "episodeCount": 5,
       "name": "2023",
       "overview": "1-5",

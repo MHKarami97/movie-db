@@ -11,7 +11,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "1953-03-19",
@@ -45,31 +45,7 @@
         "stillPath": null,
         "voteAverage": 0
       }
-    ],
-    "77": [],
-    "78": [],
-    "79": [],
-    "80": [],
-    "81": [],
-    "82": [],
-    "83": [],
-    "84": [],
-    "85": [],
-    "86": [],
-    "87": [],
-    "88": [],
-    "89": [],
-    "90": [],
-    "91": [],
-    "92": [],
-    "93": [],
-    "94": [],
-    "95": [],
-    "96": [],
-    "97": [],
-    "98": [],
-    "99": [],
-    "100": []
+    ]
   },
   "externalIds": {
     "facebookId": "TheAcademy",
@@ -77,11 +53,124 @@
     "twitterId": "TheAcademy",
     "wikidataId": "Q19020"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/pqT7uxtlAGYycXRatxOMsbvmoCT.jpg",
+      "/7qHWCWYWoGIJumRNSwHFxJm0trC.jpg",
+      "/AvydGD3Y03ad7QLxQ3tAZ3VVkng.jpg",
+      "/6zy2RirK6L1r5UFZSxFJJ43nwZ6.jpg",
+      "/f9W6AbjsoYq7367T69U4h3dzZaj.jpg",
+      "/2C30ZKyYyj0AKxFuBC9atFPN0XL.jpg",
+      "/fga95w01nU0UVUSHpeeNz92zv8M.jpg",
+      "/1WiPDyY9WTZY7CAsbXl2Q12QqV8.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 76,
+    "homepage": "http://www.oscars.org/",
+    "lastAirDate": "2026-03-15",
+    "networks": [
+      "ABC",
+      "NBC",
+      "Hulu"
+    ],
+    "posters": [
+      "/wyMHJMQp8WpmBg9CxefvbQnFhrm.jpg",
+      "/gzwQgiOJEOxjmcDr3wucUHtkwpz.jpg",
+      "/3tZlf6S0HzaIigTufuy1vx406j6.jpg",
+      "/wF43fJ8D85i79ZrLZsnUZ2JurbP.jpg",
+      "/cJAYP1aSA4ZJXj0DMhPUl2sIukU.jpg",
+      "/8S8JfmAnQHdqLqTMugxQaW1VtAS.jpg",
+      "/ykV4RtcxuRudqxydXjyyDAaEgH6.jpg",
+      "/sSsBn4CeTAnSF6uWCwr3zpKknYV.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 3976,
+        "posterPath": "/e4JAJ3UGBmAshXQG69uH9AgnZkp.jpg",
+        "title": "So You Think You Can Dance",
+        "type": "tv"
+      },
+      {
+        "id": 651,
+        "posterPath": "/d0wn9btLfygVREA4Fp6Y6HdzqYF.jpg",
+        "title": "60 Minutes",
+        "type": "tv"
+      },
+      {
+        "id": 1549,
+        "posterPath": "/nO1dO7DjG9A3FyiJWSMo0GoaKQW.jpg",
+        "title": "WWE Friday Night SmackDown",
+        "type": "tv"
+      },
+      {
+        "id": 517,
+        "posterPath": "/8dAOUHYn1R98IK6RiO243kLSwuV.jpg",
+        "title": "The Ultimate Fighter",
+        "type": "tv"
+      },
+      {
+        "id": 15069,
+        "posterPath": "/orhckEZ9DR4uqsMwHDwKFtQ2jNw.jpg",
+        "title": "American Masters",
+        "type": "tv"
+      },
+      {
+        "id": 68780,
+        "posterPath": "/poQgqeiKzA50etdQoJxELMA6M4s.jpg",
+        "title": "Star",
+        "type": "tv"
+      },
+      {
+        "id": 3828,
+        "posterPath": "/elvCmYxmwVzv2va3rLKponOJOfm.jpg",
+        "title": "Hill Street Blues",
+        "type": "tv"
+      },
+      {
+        "id": 32415,
+        "posterPath": "/oQxrvUhP3ycwnlxIrIMQ9Z3kleq.jpg",
+        "title": "Conan",
+        "type": "tv"
+      },
+      {
+        "id": 1181,
+        "posterPath": "/lEnbc7LXmutB4am7XovZDPd5esT.jpg",
+        "title": "American Experience",
+        "type": "tv"
+      },
+      {
+        "id": 1508,
+        "posterPath": "/iisHVZ6we56PE4BcV1csB46SbiG.jpg",
+        "title": "Dancing with the Stars",
+        "type": "tv"
+      },
+      {
+        "id": 90832,
+        "posterPath": "/sYtKqlqfdyR0noZAR6Npv1Bcpmr.jpg",
+        "title": "The Movies",
+        "type": "tv"
+      },
+      {
+        "id": 2024,
+        "posterPath": "/oHGpB5zv3CGar9Xhe1Trrv6uh03.jpg",
+        "title": "The People's Court",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 76,
+    "writers": []
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [],
   "id": 27023,
-  "keywords": [],
+  "keywords": [
+    "awards show",
+    "music"
+  ],
   "languages": [
     {
       "code": "en",
@@ -106,9 +195,18 @@
   },
   "originalTitle": "The Oscars",
   "overview": "An annual American awards ceremony honoring cinematic achievements in the film industry. The various category winners are awarded a copy of a statuette, officially the Academy Award of Merit, that is better known by its nickname Oscar.",
-  "popularity": 27.9916,
+  "popularity": 13.8372,
   "posterPath": "/wyMHJMQp8WpmBg9CxefvbQnFhrm.jpg",
-  "rating": 7.1,
+  "primaryTrailer": {
+    "key": "5-JWqwPRA6c",
+    "language": "en",
+    "name": "95th Oscar Nominees Luncheon: Class Photo",
+    "official": true,
+    "publishedAt": "2023-02-14T01:31:39.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 7,
   "regionGaps": {
     "AE": {
       "digitalDate": "1953-03-19",
@@ -146,7 +244,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1953-03-19",
@@ -755,198 +853,6 @@
       "overview": "",
       "posterPath": null,
       "seasonNumber": 76
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 77",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 77
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 78",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 78
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 79",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 79
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 80",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 80
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 81",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 81
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 82",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 82
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 83",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 83
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 84",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 84
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 85",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 85
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 86",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 86
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 87",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 87
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 88",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 88
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 89",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 89
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 90",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 90
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 91",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 91
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 92",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 92
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 93",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 93
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 94",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 94
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 95",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 95
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 96",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 96
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 97",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 97
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 98",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 98
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 99",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 99
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 100",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 100
     }
   ],
   "status": "Returning Series",
@@ -958,324 +864,483 @@
   "videos": [
     {
       "key": "XjvnclCos_0",
+      "language": "en",
       "name": "Conan O'Brien's 98th Oscars Cold Open (2026)",
       "official": true,
+      "publishedAt": "2026-03-16T03:04:46.000Z",
+      "size": 1080,
       "type": "Clip"
     },
     {
       "key": "Jwwv_BrDvlU",
+      "language": "en",
       "name": "Oscars 2026: Two films tie for best live action short",
       "official": true,
+      "publishedAt": "2026-03-16T00:33:37.000Z",
+      "size": 1080,
       "type": "Clip"
     },
     {
       "key": "_coFFIDVJ_Y",
+      "language": "en",
       "name": "Conan O' Brien's opening Monologue at the 97th Oscars 2025",
       "official": false,
+      "publishedAt": "2025-03-03T07:13:24.000Z",
+      "size": 1080,
       "type": "Clip"
     },
     {
       "key": "HrAHAzlchX0",
+      "language": "en",
       "name": "Seth MacFarlane 2013 OSCARS' Opening",
       "official": false,
+      "publishedAt": "2024-05-03T22:07:59.000Z",
+      "size": 720,
       "type": "Clip"
     },
     {
       "key": "fo6T5BwxFh0",
+      "language": "en",
       "name": "Ryan Gosling, Mark Ronson, Slash & The Kens - I'm Just Ken (Live From The Oscars 2024)",
       "official": false,
+      "publishedAt": "2024-03-11T21:41:00.000Z",
+      "size": 720,
       "type": "Clip"
     },
     {
       "key": "RwzvmqlS7Pw",
+      "language": "en",
       "name": "Oscars 2024: John Mulaney thinks \"Field of Dreams\" should have been nominated for Best Picture",
       "official": true,
+      "publishedAt": "2024-03-11T04:09:16.000Z",
+      "size": 1080,
       "type": "Clip"
     },
     {
       "key": "ehJ6oQHSkCk",
+      "language": "en",
       "name": "John Cena (Sort Of) Streaks at the Oscars",
       "official": true,
+      "publishedAt": "2024-03-11T00:50:01.000Z",
+      "size": 720,
       "type": "Clip"
     },
     {
       "key": "IYuS3XEJsbY",
+      "language": "en",
       "name": "Jimmy Kimmel’s Oscars Monologue 2024",
       "official": true,
+      "publishedAt": "2024-03-10T23:55:51.000Z",
+      "size": 1080,
       "type": "Clip"
     },
     {
       "key": "DZldmL7zeSY",
+      "language": "en",
       "name": "Michelle Yeoh Wins Best Actress for 'Everything Everywhere All at Once' | 95th Oscars (2023)",
       "official": true,
+      "publishedAt": "2023-04-18T15:00:07.000Z",
+      "size": 1080,
       "type": "Clip"
     },
     {
       "key": "PD2w1NNoNE4",
+      "language": "en",
       "name": "Brendan Fraser Wins Best Actor in a Leading Role for 'The Whale' | 95th Oscars (2023)",
       "official": true,
+      "publishedAt": "2023-04-18T14:00:07.000Z",
+      "size": 1080,
       "type": "Clip"
     },
     {
       "key": "EZ1SUKxSAi4",
+      "language": "en",
       "name": "Ke Huy Quan Wins Best Supporting Actor for 'Everything Everywhere All at Once' | 95th Oscars (2023)",
       "official": true,
+      "publishedAt": "2023-04-11T16:00:11.000Z",
+      "size": 1080,
       "type": "Clip"
     },
     {
       "key": "NG9CTXAA6SY",
+      "language": "en",
       "name": "'Naatu Naatu' song from #RRR LIVE dance performance at the 95th Academy Awards | Oscars 2023",
       "official": false,
+      "publishedAt": "2023-03-13T02:59:56.000Z",
+      "size": 1080,
       "type": "Clip"
     },
     {
       "key": "GoM-64EkchU",
+      "language": "en",
       "name": "Jimmy Kimmel’s Oscars Monologue 2023",
       "official": true,
+      "publishedAt": "2023-03-13T02:48:00.000Z",
+      "size": 1080,
       "type": "Clip"
     },
     {
       "key": "5-JWqwPRA6c",
+      "language": "en",
       "name": "95th Oscar Nominees Luncheon: Class Photo",
       "official": true,
+      "publishedAt": "2023-02-14T01:31:39.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "EAHZsxbDdhw",
+      "language": "en",
       "name": "1959 Academy Awards Canada (1958) [4K] [FTD-0793]",
       "official": false,
+      "publishedAt": "2022-06-02T05:00:03.000Z",
+      "size": 2160,
       "type": "Trailer"
     },
     {
       "key": "myjEoDypUD8",
+      "language": "en",
       "name": "Watch the uncensored moment Will Smith smacks Chris Rock on stage at the Oscars, drops F-bomb",
       "official": false,
+      "publishedAt": "2022-03-28T03:06:53.000Z",
+      "size": 1080,
       "type": "Clip"
     },
     {
       "key": "NZ49tEUL_7s",
+      "language": "en",
       "name": "59th Annual Academy Awards Commercial (1987) [FTD-0687]",
       "official": false,
+      "publishedAt": "2022-02-16T06:00:07.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "9IFw2eP5jaA",
+      "language": "en",
       "name": "57th Annual Academy Awards Commercial (1985) [FTD-0648]",
       "official": false,
+      "publishedAt": "2022-01-08T06:00:03.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "KcRyabmdoME",
+      "language": "en",
       "name": "Academy Awards Sweepstakes snipe featuring Jane Russell (1957) [FTD-0621]",
       "official": false,
+      "publishedAt": "2021-12-12T06:00:04.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "szEJHljsEeI",
+      "language": "en",
       "name": "69th Academy Awards (1997) advertisement [FTD-0527]",
       "official": false,
+      "publishedAt": "2021-09-08T05:00:13.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "ZCb68DmP6Rc",
+      "language": "en",
       "name": "68th Academy Awards (1996) [FTD-0454]",
       "official": false,
+      "publishedAt": "2021-06-28T05:00:07.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "Wg_Ql89fWy4",
+      "language": "en",
       "name": "\"Parasite\" wins Best Picture",
       "official": true,
+      "publishedAt": "2020-03-11T16:06:45.000Z",
+      "size": 1080,
       "type": "Clip"
     },
     {
       "key": "ekMl5VHBH4I",
+      "language": "en",
       "name": "Bong Joon Ho wins Best Director | 92nd Oscars (2020)",
       "official": true,
+      "publishedAt": "2020-03-11T16:06:25.000Z",
+      "size": 1080,
       "type": "Clip"
     },
     {
       "key": "E_eHmzFIp1E",
+      "language": "en",
       "name": "Joe Pesci winning an Oscar® for \"Goodfellas\"",
       "official": false,
+      "publishedAt": "2019-11-11T06:03:30.000Z",
+      "size": 360,
       "type": "Clip"
     },
     {
       "key": "5Gt-mHvv-yw",
+      "language": "en",
       "name": "\"Blade Runner 2049\" wins Best Cinematography",
       "official": true,
+      "publishedAt": "2018-04-17T08:26:40.000Z",
+      "size": 720,
       "type": "Clip"
     },
     {
       "key": "GCQn_FkFElI",
+      "language": "en",
       "name": "\"Moonlight\" wins Best Picture | 89th Oscars (2017)",
       "official": true,
+      "publishedAt": "2017-04-03T07:35:51.000Z",
+      "size": 720,
       "type": "Clip"
     },
     {
       "key": "PkjLMWS3U4Q",
+      "language": "en",
       "name": "Jimmy Kimmel’s Tribute to Matt Damon at the Oscars",
       "official": true,
+      "publishedAt": "2017-02-27T05:31:14.000Z",
+      "size": 720,
       "type": "Clip"
     },
     {
       "key": "fDkXHWMNNmc",
+      "language": "en",
       "name": "Jimmy Kimmel’s Oscars Monologue",
       "official": true,
+      "publishedAt": "2017-02-27T02:54:33.000Z",
+      "size": 720,
       "type": "Clip"
     },
     {
       "key": "l2cKwvrdJws",
+      "language": "en",
       "name": "Beavis and Butt-head at the Oscars®",
       "official": true,
+      "publishedAt": "2016-02-04T20:37:41.000Z",
+      "size": 1080,
       "type": "Clip"
     },
     {
       "key": "EWBc-ir6IFM",
+      "language": "en",
       "name": "The Oscars Streaker | 46th Oscars (1974)",
       "official": true,
+      "publishedAt": "2015-03-30T22:14:42.000Z",
+      "size": 480,
       "type": "Clip"
     },
     {
       "key": "llgL7mGYVTI",
+      "language": "en",
       "name": "Halle Berry Wins Best Actress: 74th Oscars (2002)",
       "official": true,
+      "publishedAt": "2014-05-23T18:38:21.000Z",
+      "size": 480,
       "type": "Clip"
     },
     {
       "key": "bXZqQl_rNoo",
+      "language": "en",
       "name": "Jurassic Park Wins Visual Effects: 1994 Oscars",
       "official": true,
+      "publishedAt": "2014-03-20T14:35:18.000Z",
+      "size": 480,
       "type": "Clip"
     },
     {
       "key": "GsSWj51uGnI",
+      "language": "en",
       "name": "Ellen DeGeneres takes a selfie at the Oscars",
       "official": true,
+      "publishedAt": "2014-03-11T19:48:49.000Z",
+      "size": 1080,
       "type": "Clip"
     },
     {
       "key": "HUmX6CiMoFk",
+      "language": "en",
       "name": "Ellen DeGeneres' 86th Oscars Opening",
       "official": true,
+      "publishedAt": "2014-03-11T19:48:49.000Z",
+      "size": 1080,
       "type": "Clip"
     },
     {
       "key": "w-9VamodYP8",
+      "language": "en",
       "name": "Up Wins Animated Feature: 2010 Oscars",
       "official": true,
+      "publishedAt": "2014-02-06T23:43:04.000Z",
+      "size": 480,
       "type": "Clip"
     },
     {
       "key": "ETFHeMSIMGc",
+      "language": "en",
       "name": "Pee-wee Herman, RoboCop and ED 209 at the Oscars",
       "official": true,
+      "publishedAt": "2013-11-11T17:54:41.000Z",
+      "size": 480,
       "type": "Clip"
     },
     {
       "key": "GELDEEgWsCI",
+      "language": "en",
       "name": "\"Z\" Wins Foreign Language Film: 1970 Oscars",
       "official": true,
+      "publishedAt": "2013-10-03T18:29:49.000Z",
+      "size": 480,
       "type": "Clip"
     },
     {
       "key": "y88VU3qbSpY",
+      "language": "en",
       "name": "\"My Uncle\" (\"Mon Oncle\") Wins Foreign Language Film: 1959 Oscars",
       "official": true,
+      "publishedAt": "2013-07-11T20:48:41.000Z",
+      "size": 480,
       "type": "Clip"
     },
     {
       "key": "quXpYb1IhY8",
+      "language": "en",
       "name": "\"Lawrence of Arabia\" winning Best Picture",
       "official": true,
+      "publishedAt": "2013-04-30T23:59:09.000Z",
+      "size": 480,
       "type": "Clip"
     },
     {
       "key": "noBg9gn-OBo",
+      "language": "en",
       "name": "Funniest Part of 2012 Oscars",
       "official": false,
+      "publishedAt": "2013-03-03T20:14:16.000Z",
+      "size": 1080,
       "type": "Clip"
     },
     {
       "key": "JNu2ZPAPlCg",
+      "language": "en",
       "name": "Seth Macfarlane's best moment (The 85th Annual Academy Awards 2013).",
       "official": false,
+      "publishedAt": "2013-02-26T04:54:00.000Z",
+      "size": 360,
       "type": "Clip"
     },
     {
       "key": "Icy2CfEdQAQ",
+      "language": "en",
       "name": "Oscars Promo: Seth MacFarlane Is Ready",
       "official": true,
+      "publishedAt": "2013-01-10T19:57:19.000Z",
+      "size": 360,
       "type": "Trailer"
     },
     {
       "key": "2mgrxvTdl-Q",
+      "language": "en",
       "name": "Steven Spielberg watches Oscar nominations in 1976",
       "official": false,
+      "publishedAt": "2012-02-24T21:44:51.000Z",
+      "size": 720,
       "type": "Featurette"
     },
     {
       "key": "eqjO39TX5RY",
+      "language": "en",
       "name": "Anne Bancroft winning Best Actress",
       "official": true,
+      "publishedAt": "2011-08-03T22:36:04.000Z",
+      "size": 480,
       "type": "Clip"
     },
     {
       "key": "-VcWRJHBUDM",
+      "language": "en",
       "name": "Philip Seymour Hoffman Wins Best Actor: 2006 Oscars",
       "official": true,
+      "publishedAt": "2011-03-31T23:03:32.000Z",
+      "size": 480,
       "type": "Clip"
     },
     {
       "key": "qCzTyxXPy1o",
+      "language": "en",
       "name": "Sidney Poitier Wins Best Actor | 36th Oscars (1964)",
       "official": true,
+      "publishedAt": "2010-11-23T19:27:55.000Z",
+      "size": 480,
       "type": "Clip"
     },
     {
       "key": "q6Egi5V_jNU",
+      "language": "en",
       "name": "Robin Williams Wins Supporting Actor: 1998 Oscars",
       "official": true,
+      "publishedAt": "2010-01-04T20:58:52.000Z",
+      "size": 480,
       "type": "Clip"
     },
     {
       "key": "Jrt2xoy5UHo",
+      "language": "en",
       "name": "Heath Ledger Wins Best Supporting Actor for the Joker in 'The Dark Knight' | 81st Oscars (2009)",
       "official": true,
+      "publishedAt": "2009-02-26T03:07:14.000Z",
+      "size": 1080,
       "type": "Clip"
     },
     {
       "key": "YbbzaS8rcak",
+      "language": "en",
       "name": "Martin Scorsese Wins Best Directing | 79th Oscars (2007)",
       "official": true,
+      "publishedAt": "2009-02-04T04:24:46.000Z",
+      "size": 360,
       "type": "Clip"
     },
     {
       "key": "ubcVEuA55jc",
+      "language": "en",
       "name": "Frank Sinatra Wins Supporting Actor: 1954 Oscars",
       "official": true,
+      "publishedAt": "2008-04-25T01:50:37.000Z",
+      "size": 480,
       "type": "Clip"
     },
     {
       "key": "xJp7Wd6Af2A",
+      "language": "en",
       "name": "James Cameron Wins Best Director: 70th Oscars (1998)",
       "official": true,
+      "publishedAt": "2008-03-14T21:51:23.000Z",
+      "size": 480,
       "type": "Clip"
     },
     {
       "key": "AGxL5AFzzMY",
+      "language": "en",
       "name": "Jack Palance Wins Supporting Actor: 1992 Oscars",
       "official": true,
+      "publishedAt": "2008-02-20T02:25:12.000Z",
+      "size": 480,
       "type": "Clip"
     },
     {
       "key": "J3Pl-qvA1X8",
+      "language": "en",
       "name": "Charlie Chaplin's Honorary Award | 44th Oscars (1972)",
       "official": true,
+      "publishedAt": "2008-02-19T22:47:03.000Z",
+      "size": 480,
       "type": "Clip"
     }
   ],
-  "voteCount": 88,
+  "voteCount": 91,
   "watchProviders": {
     "US": {
       "ads": [],

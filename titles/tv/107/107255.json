@@ -60,6 +60,12 @@
       "id": 1325962,
       "name": "Daiki Yamashita",
       "profilePath": "/rQNdJdZewk7VGP16ZNbpfJ9ZeMd.jpg"
+    },
+    {
+      "character": "Chen Motong 'NoNo' (voice)",
+      "id": 6306045,
+      "name": "本渡楓",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -90,6 +96,7 @@
       "name": "China"
     }
   ],
+  "crew": [],
   "digitalDate": "2022-08-19",
   "episodes": {
     "3": []
@@ -99,7 +106,111 @@
     "twitterId": "ryuzoku_jp",
     "wikidataId": "Q133294800"
   },
-  "fetchedAt": 1794766926929,
+  "extra": {
+    "backdrops": [
+      "/16oOT4iNCEnYXByMYhNGto5a32g.jpg",
+      "/2W2gxJQ5xP8XUqnSp3KfJDjy6jA.jpg",
+      "/bFooePi2CGOaZ8eWfS9a3yhqlU9.jpg",
+      "/o69UcsJa3pXaULuLRaB7JFOmEwT.jpg",
+      "/9qfe3z5Ozh3q4O6pPPB0kW3G6fT.jpg",
+      "/iXsni4MKzd67KcpClr1BxX14Qzj.jpg",
+      "/zmXA0toQ670E6pXTTElHMaFW8Mq.jpg",
+      "/euOoMK9Q37obfzwRdyU5mx0jvVX.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 40,
+    "lastAirDate": "2025-12-12",
+    "networks": [
+      "Tencent Video"
+    ],
+    "posters": [
+      "/4OxjZt3Evt0UY65Ozr4C4S895CO.jpg",
+      "/yseehEeTcaGQWJKhPy6GZ8ectU4.jpg",
+      "/A0WIbYjUSMtmdcdrDiGpqFezxBA.jpg",
+      "/30KsGGCYp0egxw6VMSxRWUQvoGQ.jpg",
+      "/hwM7oL6PKfUZBaOb3k0pQZhGcpQ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 50137,
+        "posterPath": "/pTLBkalS00rc9FSxgdt4bcwWdvH.jpg",
+        "title": "RWBY",
+        "type": "tv"
+      },
+      {
+        "id": 139161,
+        "posterPath": "/pQQfFEWTOyKxW3pfpqNyhfhISAX.jpg",
+        "title": "A Herbivorous Dragon of 5,000 Years Gets Unfairly Villainized",
+        "type": "tv"
+      },
+      {
+        "id": 259537,
+        "posterPath": "/2pT4uBFKymVPLktor6dbeOZzDcJ.jpg",
+        "title": "Sword of Coming",
+        "type": "tv"
+      },
+      {
+        "id": 135934,
+        "posterPath": "/zjQTSYZEmy0GVnK1aFLvNiAwluo.jpg",
+        "title": "The Legend of Vox Machina",
+        "type": "tv"
+      },
+      {
+        "id": 98123,
+        "posterPath": "/7By0jV3kf9MVvv3X3K8u4mhRUwp.jpg",
+        "title": "The Daily Life of the Immortal King",
+        "type": "tv"
+      },
+      {
+        "id": 198182,
+        "posterPath": "/ehRRWs1EfeYiX4ysLLapWeKG4Pq.jpg",
+        "title": "Throne of Seal",
+        "type": "tv"
+      },
+      {
+        "id": 205715,
+        "posterPath": "/tEv842Nd5uMSavURG4aQO1pNtst.jpg",
+        "title": "Gen V",
+        "type": "tv"
+      },
+      {
+        "id": 101172,
+        "posterPath": "/dShQsQFLSivwCIRjC7crsnznPXY.jpg",
+        "title": "Swallowed Star",
+        "type": "tv"
+      },
+      {
+        "id": 1399,
+        "posterPath": "/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg",
+        "title": "Game of Thrones",
+        "type": "tv"
+      },
+      {
+        "id": 118956,
+        "posterPath": "/s1wP1YeQS9fgSHiXZ3yJb2ufB2D.jpg",
+        "title": "DOTA: Dragon's Blood",
+        "type": "tv"
+      },
+      {
+        "id": 67063,
+        "posterPath": "/i3Vg5SKaWWNjMvK3CsuK5itIrzG.jpg",
+        "title": "Hitori No Shita - The Outcast",
+        "type": "tv"
+      },
+      {
+        "id": 280078,
+        "posterPath": "/kJD5I0pvRCNhMvLTfI1rZHciCEf.jpg",
+        "title": "The All-Devouring Whale: Homecoming",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 3,
+    "writers": []
+  },
+  "fetchedAt": 1798305258650,
   "gapDays": null,
   "genres": [
     {
@@ -116,11 +227,22 @@
     }
   ],
   "id": 107255,
-  "keywords": [],
+  "keywords": [
+    "based on novel or book",
+    "college",
+    "dragon",
+    "dark fantasy",
+    "invitation",
+    "school life",
+    "college student",
+    "web series",
+    "student",
+    "donghua"
+  ],
   "languages": [
     {
       "code": "zh",
-      "name": "Mandarin"
+      "name": "Chinese"
     }
   ],
   "lastEpisodeToAir": {
@@ -128,14 +250,53 @@
     "episodeNumber": 24,
     "id": 6388750,
     "name": "The Emperor's Verdict",
-    "overview": "",
+    "overview": "Renata fled with the unconscious Zero in her arms, only to be bombarded by fighter jets. On the verge of death, Zero woke up, reviving her and summoning the Black Dragon to annihilate the enemy. Although the truth of history lies buried beneath the snow, Renata and Zero have been reborn under new names, and the story continues...",
     "seasonNumber": 2
   },
   "nextEpisodeToAir": null,
+  "omdb": {
+    "actors": [
+      "Daiki Yamashita",
+      "Jinwen Chen",
+      "Kaede Hondo"
+    ],
+    "awards": "5 wins total",
+    "country": "China",
+    "fetchedAt": 1798305319622,
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "imdbId": "tt27442011",
+    "imdbRating": 7.1,
+    "imdbVotes": 677,
+    "language": "Mandarin, Chinese, Japanese",
+    "plot": "An ordinary high school student, Lu Mingfei, one day received an admission letter from Cassel College, a foreign private university. After hesitating and hesitating, Lu Mingfei decided to find out.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNmY2YjMzNmYtNmI3NC00MWFlLWEyMTYtOWQ3NzdkM2E3ZjQzXkEyXkFqcGc@._V1_QL75_UY562_CR11,0,380,562_.jpg",
+    "rated": "TV-14",
+    "released": "06 Apr 2024",
+    "totalSeasons": "2",
+    "writers": [
+      "Jiang Nan"
+    ],
+    "year": "2022–"
+  },
+  "omdbCheckedAt": 1798305319622,
   "originalTitle": "龙族",
   "overview": "A letter from Cassell College broke the calm life of the youth. The unexpected admission notice, the frightened interview, the surprise rescue under the full view of the public, and the day of freedom to display their heroic spirit. When Lu Mingfei decided to choose the hidden option, the ordinary youth embarked on the legendary road of fighting against the dragon race.",
+  "popularity": 22.834,
   "posterPath": "/4OxjZt3Evt0UY65Ozr4C4S895CO.jpg",
-  "rating": 7.4,
+  "primaryTrailer": {
+    "key": "j3azzxRVU0k",
+    "language": "en",
+    "name": "Official Trailer [Subtitled]",
+    "official": true,
+    "publishedAt": "2024-04-03T16:00:37.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 7.3,
   "regionGaps": {
     "AE": {
       "digitalDate": "2022-08-19",
@@ -173,7 +334,7 @@
     }
   },
   "runtime": 23,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2022-08-19",
@@ -211,18 +372,21 @@
   "status": "Returning Series",
   "tagline": "",
   "theatricalDate": null,
-  "title": "Dragon Raja -The Blazing Dawn-",
+  "title": "Dragon Raja",
   "translations": {},
   "type": "tv",
   "videos": [
     {
       "key": "j3azzxRVU0k",
+      "language": "en",
       "name": "Official Trailer [Subtitled]",
       "official": true,
+      "publishedAt": "2024-04-03T16:00:37.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 32,
+  "voteCount": 36,
   "watchProviders": {
     "AE": {
       "ads": [],

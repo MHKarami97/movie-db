@@ -102,7 +102,95 @@
   "externalIds": {
     "imdbId": "tt1541150"
   },
-  "fetchedAt": 1796086182626,
+  "extra": {
+    "backdrops": [],
+    "creators": [
+      "Kamran Pasha",
+      "Steven S. DeKnight"
+    ],
+    "directors": [],
+    "episodesCount": 10,
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 758,
+        "posterPath": "/8dIJo5P3d1soSxKJvjkxDX1816H.jpg",
+        "title": "The Sweeney",
+        "type": "tv"
+      },
+      {
+        "id": 114165,
+        "posterPath": "/qDbaafRfWkOuQAhOOeI4kcFJl3a.jpg",
+        "title": "Kung Fu",
+        "type": "tv"
+      },
+      {
+        "id": 2209,
+        "posterPath": "/uyfaW5hbsEg4bWgcgVUo4CjwZT.jpg",
+        "title": "Dempsey and Makepeace",
+        "type": "tv"
+      },
+      {
+        "id": 9855,
+        "posterPath": "/wfhiGakYfjk8XeDKRpya9P4tNu9.jpg",
+        "title": "Police Story",
+        "type": "tv"
+      },
+      {
+        "id": 5050,
+        "posterPath": "/5aSZlCZ0zEvww83kmFFxlbCElPf.jpg",
+        "title": "Sea Hunt",
+        "type": "tv"
+      },
+      {
+        "id": 1465,
+        "posterPath": "/5wCJ8Rt9PA1j6jzzmUQg0EjsxwV.jpg",
+        "title": "Danger Man",
+        "type": "tv"
+      },
+      {
+        "id": 219760,
+        "posterPath": "/9mYeRoWguq5etbwJRdF8BXFKiF.jpg",
+        "title": "The Terminal List: Dark Wolf",
+        "type": "tv"
+      },
+      {
+        "id": 222766,
+        "posterPath": "/tYLecM3WSEjlkKhkGiH5G68Dprm.jpg",
+        "title": "The Day of the Jackal",
+        "type": "tv"
+      },
+      {
+        "id": 11129,
+        "posterPath": "/dweZx97UEDy6UTivtf404qdPyei.jpg",
+        "title": "S.W.A.T.",
+        "type": "tv"
+      },
+      {
+        "id": 73117,
+        "posterPath": "/5T3VJOF4ti3ep6JXqSgyzSGdv0h.jpg",
+        "title": "Knightfall",
+        "type": "tv"
+      },
+      {
+        "id": 3414,
+        "posterPath": "/36oUFRNJQORpL9fmnrSXdFqEGty.jpg",
+        "title": "Scarecrow and Mrs. King",
+        "type": "tv"
+      },
+      {
+        "id": 1532,
+        "posterPath": "/aBj5oTi1uibVcXDoCJeKseJNY2d.jpg",
+        "title": "Starsky & Hutch",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [
     {
@@ -115,7 +203,11 @@
     }
   ],
   "id": 339713,
-  "keywords": [],
+  "keywords": [
+    "based on myths, legends or folklore",
+    "one thousand and one nights",
+    "epic fantasy"
+  ],
   "languages": [
     {
       "code": "en",
@@ -133,8 +225,9 @@
   },
   "originalTitle": "Arabian Nights",
   "overview": "Shahrazad must join forces with Sinbad, Aladdin and Ali Baba to save the world from an evil sorcerer leading the Jinn, dark spirits from another dimension. In the process, she becomes the greatest storyteller of all time, incorporating her adventures into the legendary tales which still inspire humanity today.",
-  "popularity": 0.4648,
+  "popularity": 1.932,
   "posterPath": null,
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -173,7 +266,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2028-12-31",
@@ -199,6 +292,11 @@
           "id": 613,
           "logoPath": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png",
           "name": "Amazon Prime Video Free with Ads"
+        },
+        {
+          "id": 2409,
+          "logoPath": "/dNF4vWhF3TduWvOyfVxEyTqSNRl.png",
+          "name": "Fawesome"
         },
         {
           "id": 1898,

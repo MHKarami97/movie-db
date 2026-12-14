@@ -11,7 +11,7 @@
       "character": "",
       "id": 124995,
       "name": "Li Naiwen",
-      "profilePath": "/wiLgtAy6XOoSz79BxFX9vX4GRiJ.jpg"
+      "profilePath": "/arHaj4hCNAuyrevZYRB9xmW3Ue8.jpg"
     },
     {
       "character": "",
@@ -23,7 +23,7 @@
       "character": "",
       "id": 2365187,
       "name": "Liu Yuning",
-      "profilePath": "/6JvMALlglmZB5gutlheu4J5KjAI.jpg"
+      "profilePath": "/rSA2EuhthoESKLjbQyspirq1p6n.jpg"
     },
     {
       "character": "",
@@ -49,6 +49,20 @@
     {
       "code": "CN",
       "name": "China"
+    }
+  ],
+  "crew": [
+    {
+      "id": 2415641,
+      "job": "Director",
+      "name": "Wang Hailong",
+      "profilePath": "/wTIw0PwJVAtXIQl56LR9a7JjVL6.jpg"
+    },
+    {
+      "id": 2415641,
+      "job": "Creator",
+      "name": "Wang Hailong",
+      "profilePath": "/wTIw0PwJVAtXIQl56LR9a7JjVL6.jpg"
     }
   ],
   "digitalDate": "2025-07-27",
@@ -217,7 +231,103 @@
     ]
   },
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/8KjVA97182D6RF1cDl6bE6o7zAz.jpg",
+      "/sYw9FpsaXCiCukpRZtZeUUFETPJ.jpg",
+      "/mLFNWyJfGGurfNTY50NArPVmgka.jpg"
+    ],
+    "creators": [
+      "Wang Hailong"
+    ],
+    "directors": [
+      "Wang Hailong"
+    ],
+    "episodesCount": 40,
+    "lastAirDate": "2026-08-30",
+    "networks": [
+      "Tencent Video"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 29173,
+        "posterPath": "/uzPQ3FvOtmMrvGsNnKPoIJuMJON.jpg",
+        "title": "House Hunters International",
+        "type": "tv"
+      },
+      {
+        "id": 1636,
+        "posterPath": "/jjfTTjVYWyD6rGHVbnC44IrsJ7P.jpg",
+        "title": "Top of the Pops",
+        "type": "tv"
+      },
+      {
+        "id": 78533,
+        "posterPath": "/6YH3rdUqxIR07h7ZvyT4jf8ADzi.jpg",
+        "title": "Jersey Shore: Family Vacation",
+        "type": "tv"
+      },
+      {
+        "id": 17562,
+        "posterPath": "/h153yXT3KeNBM7nzCjkfn8qIBr9.jpg",
+        "title": "Rob Dyrdek's Fantasy Factory",
+        "type": "tv"
+      },
+      {
+        "id": 2778,
+        "posterPath": "/4S36URhKU4sBL1gC2B5UxmTlZMl.jpg",
+        "title": "Wheel of Fortune",
+        "type": "tv"
+      },
+      {
+        "id": 30957,
+        "posterPath": "/x1jq0atcQg6UkaZpco0kFL6QHuM.jpg",
+        "title": "The Amazing Race",
+        "type": "tv"
+      },
+      {
+        "id": 69886,
+        "posterPath": "/fTyEg49HD4ekxdgYtcIL9pw2gfB.jpg",
+        "title": "Ultimate Beastmaster",
+        "type": "tv"
+      },
+      {
+        "id": 62481,
+        "posterPath": "/vY8Bep9K9oFSz0C9gnTVipfBciU.jpg",
+        "title": "Beat Bobby Flay",
+        "type": "tv"
+      },
+      {
+        "id": 258321,
+        "posterPath": "/9XhuLVDsLfNV6DUQXQhgf8uRWAD.jpg",
+        "title": "Jet Lag: The Game",
+        "type": "tv"
+      },
+      {
+        "id": 34996,
+        "posterPath": "/jkyDmoX6FK4JvoAeZ1Tg4X4nLTl.jpg",
+        "title": "Teen Mom 2",
+        "type": "tv"
+      },
+      {
+        "id": 85904,
+        "posterPath": "/7ABC84sjxDZ5qCmemulT7ItzXhi.jpg",
+        "title": "Temptation Island",
+        "type": "tv"
+      },
+      {
+        "id": 61789,
+        "posterPath": "/uUrQfZHcnaSwmW7ZtkLEQ1lmpYl.jpg",
+        "title": "Alaskan Bush People",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 2,
+    "writers": []
+  },
+  "fetchedAt": 1798213021213,
   "gapDays": null,
   "genres": [
     {
@@ -226,11 +336,13 @@
     }
   ],
   "id": 296202,
-  "keywords": [],
+  "keywords": [
+    "travel"
+  ],
   "languages": [
     {
       "code": "zh",
-      "name": "Mandarin"
+      "name": "Chinese"
     }
   ],
   "lastEpisodeToAir": {
@@ -244,7 +356,9 @@
   "nextEpisodeToAir": null,
   "originalTitle": "地球超新鲜",
   "overview": "A squad of celebrity travel junkies forms the Global Vibe Tribe, tracing Earth's pulse to uncover its freshest hidden gems. Through wildly original journeys, they chase universal joy across the planet, one vibing destination at a time.",
+  "popularity": 16.2371,
   "posterPath": "/olnV8BefOFnj3U3qcvlYdylAzDq.jpg",
+  "primaryTrailer": null,
   "rating": 8.8,
   "regionGaps": {
     "AE": {
@@ -283,7 +397,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2025-07-20",
@@ -325,12 +439,12 @@
       "flatrate": [
         {
           "id": 623,
-          "logoPath": "/wonfCSSdI55EfVFlWJyyQZIlYx7.png",
-          "name": "WeTV"
+          "logoPath": "/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png",
+          "name": "Tencent Video"
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/296202/watch?locale=AE",
+      "link": "https://www.themoviedb.org/tv/296202-de-qiu-chao-xin-xian/watch?locale=AE",
       "rent": []
     },
     "US": {
@@ -339,12 +453,12 @@
       "flatrate": [
         {
           "id": 623,
-          "logoPath": "/wonfCSSdI55EfVFlWJyyQZIlYx7.png",
-          "name": "WeTV"
+          "logoPath": "/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png",
+          "name": "Tencent Video"
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/296202/watch?locale=US",
+      "link": "https://www.themoviedb.org/tv/296202-de-qiu-chao-xin-xian/watch?locale=US",
       "rent": []
     }
   }

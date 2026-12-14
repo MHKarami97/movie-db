@@ -60,6 +60,48 @@
       "id": 5913157,
       "name": "Pedro Strop",
       "profilePath": null
+    },
+    {
+      "character": "Self (Pitcher)",
+      "id": 5913160,
+      "name": "Edison Volq",
+      "profilePath": null
+    },
+    {
+      "character": "Self (Pitcher)",
+      "id": 5913161,
+      "name": "Juan Cedeño",
+      "profilePath": null
+    },
+    {
+      "character": "Self (Pitcher)",
+      "id": 5913164,
+      "name": "José Verás",
+      "profilePath": null
+    },
+    {
+      "character": "Self (Pitcher)",
+      "id": 5913167,
+      "name": "Atahualpa Severino",
+      "profilePath": null
+    },
+    {
+      "character": "Self (Infielder)",
+      "id": 5913172,
+      "name": "Erik Aybar",
+      "profilePath": null
+    },
+    {
+      "character": "Self (Catcher)",
+      "id": 5913184,
+      "name": "Francisco Peña",
+      "profilePath": null
+    },
+    {
+      "character": "Self (Catcher)",
+      "id": 5913188,
+      "name": "Carlos Santana",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -87,7 +129,98 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/6eHQ4ou2frH4MxwRTOyagnsPVdZ.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Miguel Vásquez"
+    ],
+    "networks": [],
+    "posters": [
+      "/8FilXyOOwKaORGW1XqaTs45UnfO.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 256876,
+        "posterPath": "/y2e6I7A8AgNTfB1MeNZfhh9Q4ES.jpg",
+        "title": "Red Army",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 428501,
+        "posterPath": "/c1RxAfjPsSWV1PxuxnJM9BXMTFP.jpg",
+        "title": "City of Ghosts",
+        "type": "movie"
+      },
+      {
+        "id": 1642859,
+        "posterPath": "/yZqhFJDenLfgF1VygOOCNmAdS1P.jpg",
+        "title": "Iron Maiden: Burning Ambition",
+        "type": "movie"
+      },
+      {
+        "id": 213831,
+        "posterPath": "/3hpSSMwwGYIAKqAJpxsbebd4cfZ.jpg",
+        "title": "Drew: The Man Behind the Poster",
+        "type": "movie"
+      },
+      {
+        "id": 229296,
+        "posterPath": "/WxwzHNSumoYLP15QppvomGJJYr.jpg",
+        "title": "Justin Bieber's Believe",
+        "type": "movie"
+      },
+      {
+        "id": 21925,
+        "posterPath": "/ljUamOgAyFoUcOAmVQdoYYwmqGh.jpg",
+        "title": "Naqoyqatsi",
+        "type": "movie"
+      },
+      {
+        "id": 1247031,
+        "posterPath": "/kunqcryDeYZxBg4ESat2We5qRtD.jpg",
+        "title": "Federer: Twelve Final Days",
+        "type": "movie"
+      },
+      {
+        "id": 21710,
+        "posterPath": "/26KoTqt7297hMcyU98hzlENhZJc.jpg",
+        "title": "Fuck",
+        "type": "movie"
+      },
+      {
+        "id": 40534,
+        "posterPath": "/gUgLeFsVDuOQdzZkLW4IRw0FICb.jpg",
+        "title": "Jonas Brothers: The Concert Experience",
+        "type": "movie"
+      },
+      {
+        "id": 1457515,
+        "posterPath": "/hsJtBhMxNDGzW5KcQ9qz3EQGnEt.jpg",
+        "title": "Air Force Elite: Thunderbirds",
+        "type": "movie"
+      },
+      {
+        "id": 1515899,
+        "posterPath": "/zfFvltKHntGBupFuubx3r61v48e.jpg",
+        "title": "Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D)",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Héctor (Tito) Pereyra"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -100,7 +233,13 @@
     }
   ],
   "id": 1608653,
-  "keywords": [],
+  "keywords": [
+    "baseball",
+    "sports documentary",
+    "documentary",
+    "world baseball classic",
+    "world baseball classic 2013"
+  ],
   "languages": [
     {
       "code": "es",
@@ -109,8 +248,9 @@
   ],
   "originalTitle": "Plátano Champion",
   "overview": "A summary of the Dominican Republic's undefeated championship run in the 2013 World Baseball Classic.",
-  "popularity": 0.1328,
+  "popularity": 0.5419,
   "posterPath": "/8FilXyOOwKaORGW1XqaTs45UnfO.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -136,7 +276,7 @@
   },
   "releaseDates": {},
   "runtime": 43,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "God had mangú for breakfast",
   "theatricalDate": null,

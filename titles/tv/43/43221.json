@@ -28,7 +28,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2012-03-24",
@@ -64,7 +64,7 @@
         "name": "The Road We Took",
         "overview": "Henry Louis Gates, Jr. introduces actor Lizzie Caplan and comedian Hasan Minhaj to ancestors whose brave decisions forever reshaped their families.",
         "stillPath": null,
-        "voteAverage": 5.5
+        "voteAverage": 6.7
       },
       {
         "airDate": "2026-02-03",
@@ -130,7 +130,115 @@
     "imdbId": "tt2326517",
     "wikidataId": "Q5449973"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/bsKCOAlHe8vlMGuEljEzEYrOzmj.jpg",
+      "/cs5GXO86r7TqiDhHNI412byxh3a.jpg",
+      "/6dC7Mq1jBZOfKB5tkH09yn7OYHp.jpg",
+      "/wZTj4xXQVoEFI7S3Ym3YfqshANR.jpg",
+      "/hFeHWVhzNCb0BETaWje7cX3oYPA.jpg",
+      "/NgHYOsEe5j46XmVpykBytzt9OG.jpg",
+      "/xIrvE9gdo4Pbiu5z1NCDzBcuOOa.jpg",
+      "/1zUGxxjLAWNcCrAp7oY1XZ2Vo81.jpg"
+    ],
+    "certification": "TV-PG",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 127,
+    "homepage": "http://www.pbs.org/wnet/finding-your-roots/",
+    "lastAirDate": "2026-04-14",
+    "networks": [
+      "PBS"
+    ],
+    "posters": [
+      "/25RJm3FmH8to42K5ZT9cGs6KUhY.jpg",
+      "/h9JX8nX12nl2AfUdO3aqg2IwmGu.jpg",
+      "/jGmHRSWFg5EwtkznSm24PoCN1uF.jpg",
+      "/AwB5G1O1Ojd8iAbbaGPgXR6LTQF.jpg",
+      "/9CQKcJ1MN6POO5hi4sZGJEspeCr.jpg",
+      "/d4CSYByEefe43AXMlMyKEihEPGU.jpg",
+      "/lz2CBSW1qwQXKET0QUcn9eYFBQx.jpg",
+      "/7XhwS6zVJrL8lLe0xL5rsqozijf.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 3956,
+        "posterPath": "/v7vzsmEDVDzUgEuiMAMRdyh0abW.jpg",
+        "title": "Who Do You Think You Are?",
+        "type": "tv"
+      },
+      {
+        "id": 15069,
+        "posterPath": "/orhckEZ9DR4uqsMwHDwKFtQ2jNw.jpg",
+        "title": "American Masters",
+        "type": "tv"
+      },
+      {
+        "id": 38122,
+        "posterPath": "/iJsBQRZoEehX8biph7XkkFjtoM2.jpg",
+        "title": "Mysteries at the Museum",
+        "type": "tv"
+      },
+      {
+        "id": 1181,
+        "posterPath": "/lEnbc7LXmutB4am7XovZDPd5esT.jpg",
+        "title": "American Experience",
+        "type": "tv"
+      },
+      {
+        "id": 92371,
+        "posterPath": "/6ipyh4VHk8r3tgba1BMEUBlBsr6.jpg",
+        "title": "The Food That Built America",
+        "type": "tv"
+      },
+      {
+        "id": 3739,
+        "posterPath": "/zuXXivVEjOkMswJvNFFRmJW0bTZ.jpg",
+        "title": "E! True Hollywood Story",
+        "type": "tv"
+      },
+      {
+        "id": 4498,
+        "posterPath": "/7P7vi7RIn5qthQAZrOBIu8zA3pg.jpg",
+        "title": "Top Gear",
+        "type": "tv"
+      },
+      {
+        "id": 157202,
+        "posterPath": "/m50q06XxSU8mjErAt3QMJnMkwqI.jpg",
+        "title": "Super/Natural",
+        "type": "tv"
+      },
+      {
+        "id": 113085,
+        "posterPath": "/lo2RNy38zs422CaOCUcuaqMmZdc.jpg",
+        "title": "History's Greatest Mysteries",
+        "type": "tv"
+      },
+      {
+        "id": 90832,
+        "posterPath": "/sYtKqlqfdyR0noZAR6Npv1Bcpmr.jpg",
+        "title": "The Movies",
+        "type": "tv"
+      },
+      {
+        "id": 229516,
+        "posterPath": "/2MKY8LIUIXPNUHIWneadd5dqPXF.jpg",
+        "title": "Superpowered: The DC Story",
+        "type": "tv"
+      },
+      {
+        "id": 105288,
+        "posterPath": "/eGGHsfDkZXek0qGJ1wsuoVzHEOh.jpg",
+        "title": "Down to Earth with Zac Efron",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 13,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -139,7 +247,12 @@
     }
   ],
   "id": 43221,
-  "keywords": [],
+  "keywords": [
+    "dna",
+    "celebrity",
+    "ancestry",
+    "genealogy"
+  ],
   "languages": [
     {
       "code": "en",
@@ -187,9 +300,18 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Finding Your Roots",
   "overview": "Noted Harvard scholar Henry Louis Gates, Jr.  has been helping people discover long-lost relatives hidden for generations within the branches of their family trees.  Professor Gates utilizes a team of genealogists to reconstruct the paper trail left behind by our ancestors and the world’s leading geneticists to decode our DNA and help us travel thousands of years into the past to discover the origins of our earliest forebears.",
-  "popularity": 29.3726,
+  "popularity": 16.4783,
   "posterPath": "/25RJm3FmH8to42K5ZT9cGs6KUhY.jpg",
-  "rating": 6.2,
+  "primaryTrailer": {
+    "key": "mUQhvn1uWSc",
+    "language": "en",
+    "name": "FINDING YOUR ROOTS | Season 4 Official Teaser Trailer | PBS",
+    "official": true,
+    "publishedAt": "2017-09-06T14:17:00.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 6.3,
   "regionGaps": {
     "AE": {
       "digitalDate": "2012-03-24",
@@ -227,7 +349,7 @@
     }
   },
   "runtime": 60,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2012-03-24",
@@ -343,12 +465,15 @@
   "videos": [
     {
       "key": "mUQhvn1uWSc",
+      "language": "en",
       "name": "FINDING YOUR ROOTS | Season 4 Official Teaser Trailer | PBS",
       "official": true,
+      "publishedAt": "2017-09-06T14:17:00.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 21,
+  "voteCount": 22,
   "watchProviders": {
     "GB": {
       "ads": [],
@@ -393,11 +518,6 @@
           "name": "Plex"
         },
         {
-          "id": 2077,
-          "logoPath": "/1gC0K43JMyMtVpqczxvwBp0pkxn.png",
-          "name": "Plex Channel"
-        },
-        {
           "id": 2621,
           "logoPath": "/gq031DkuykfuuHVoLPx9BFNyfPU.png",
           "name": "KQED"
@@ -427,9 +547,19 @@
       ],
       "flatrate": [
         {
+          "id": 9,
+          "logoPath": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
           "id": 209,
           "logoPath": "/kwKCUFjKjq1GlZeIjImBV62IypB.png",
           "name": "PBS"
+        },
+        {
+          "id": 2100,
+          "logoPath": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
         },
         {
           "id": 2430,

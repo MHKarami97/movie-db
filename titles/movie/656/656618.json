@@ -23,7 +23,7 @@
       "character": "McKenzie (voice)",
       "id": 10215,
       "name": "Paul McCartney",
-      "profilePath": "/sCPsv9ueP5UR6BkMSmRDlwbra6S.jpg"
+      "profilePath": "/6MR08WHN8MpQqdiZeNwdsO3oGLG.jpg"
     },
     {
       "character": "Barrel (voice)",
@@ -59,7 +59,13 @@
       "character": "Mina (voice)",
       "id": 139820,
       "name": "Pom Klementieff",
-      "profilePath": "/hfUKAI2kXTMMWjno0i4sLPJud5N.jpg"
+      "profilePath": "/6Jih1fz178231Ne1eg3WNBQ9vnJ.jpg"
+    },
+    {
+      "character": "Bigsby (voice)",
+      "id": 4275,
+      "name": "Alain Chabat",
+      "profilePath": "/xRjymE6LIJd0useKWN2R1WgKDRy.jpg"
     }
   ],
   "companies": [
@@ -107,7 +113,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     },
     {
       "code": "FR",
@@ -127,7 +133,113 @@
     "imdbId": "tt1458167",
     "wikidataId": "Q116225239"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/gWV0gdBuEqXTjCamMQ9b48TqY7f.jpg",
+      "/8ztuRj4QzYfrix0tUa5n4lxV8R5.jpg",
+      "/rzjzWJd3agFqnnIT1ulJoNJa85J.jpg",
+      "/iaGEul8IuVNWINb8itsX77B2Tw8.jpg",
+      "/o4iI2pb6VqazyRx6a6ONaBSGDal.jpg",
+      "/ye3LoKYqp4ab9q2sYXxsnfMzItP.jpg",
+      "/ffPF7WZRfXlzUoiJFDlGLbxlC3x.jpg"
+    ],
+    "budget": 30000000,
+    "creators": [],
+    "directors": [
+      "Toby Genkel"
+    ],
+    "homepage": "https://www.gaumont.com/en/movie/high-in-the-clouds",
+    "networks": [],
+    "posters": [
+      "/vAm5BfDasZ7wePDjIgbrV5kTYgl.jpg",
+      "/4BP4DUuj29HhOcybUCLbyu8YRZw.jpg",
+      "/cmwYfyY11Ggyt88ceUFmxLTktkA.jpg",
+      "/4ciGq6LMflg2AkmUxx5XAMmg8FN.jpg",
+      "/pYeasSxpyldyYi9QzEHLhsLDzGe.jpg",
+      "/u2j2gcKarS0r0qi5cEN1wEdMXrQ.jpg",
+      "/41ebawMwcNSvFz7DRMrfMtUrDSV.jpg",
+      "/nSwDsyvEJxSZRn9jUIGmdKCfNps.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 570480,
+        "posterPath": "/yfTXk9T3iNxuOcnA72AirzueLxL.jpg",
+        "title": "Trouble",
+        "type": "movie"
+      },
+      {
+        "id": 621876,
+        "posterPath": "/syobJCxZcIJl0OpjNroZSQKa1kW.jpg",
+        "title": "Flora & Ulysses",
+        "type": "movie"
+      },
+      {
+        "id": 763568,
+        "posterPath": "/oOQMJM7G2W8v2AEK722k8welIJY.jpg",
+        "title": "Arlo the Alligator Boy",
+        "type": "movie"
+      },
+      {
+        "id": 59981,
+        "posterPath": "/5XiNCjFudNX0Wj5LanPuIb8E9pU.jpg",
+        "title": "Legends of Oz: Dorothy's Return",
+        "type": "movie"
+      },
+      {
+        "id": 939210,
+        "posterPath": "/sAYBC3WhhiX25629HLpCvkpGk9q.jpg",
+        "title": "Blue's Big City Adventure",
+        "type": "movie"
+      },
+      {
+        "id": 333667,
+        "posterPath": "/7RXi2afiNJGU8EB79SD8HYoSz4O.jpg",
+        "title": "Rock Dog",
+        "type": "movie"
+      },
+      {
+        "id": 335777,
+        "posterPath": "/xOfdQHNF9TlrdujyAjiKfUhxSXy.jpg",
+        "title": "The Nut Job 2: Nutty by Nature",
+        "type": "movie"
+      },
+      {
+        "id": 449406,
+        "posterPath": "/eRLlrhbdYE7XN6VtcZKy6o2BsOw.jpg",
+        "title": "Vivo",
+        "type": "movie"
+      },
+      {
+        "id": 227783,
+        "posterPath": "/4iHnGlmOjAj2k5zUftYDIzSITCf.jpg",
+        "title": "The Nut Job",
+        "type": "movie"
+      },
+      {
+        "id": 901362,
+        "posterPath": "/bkpPTZUdq31UGDovmszsg2CchiI.jpg",
+        "title": "Trolls Band Together",
+        "type": "movie"
+      },
+      {
+        "id": 454458,
+        "posterPath": "/p97LQ1TL95mptVL2AS8Rz1cJCQg.jpg",
+        "title": "UglyDolls",
+        "type": "movie"
+      },
+      {
+        "id": 335797,
+        "posterPath": "/rwopfpHqPCYBSgBuZwkaXXqHp14.jpg",
+        "title": "Sing",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jon Croker"
+    ]
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -152,17 +264,50 @@
     }
   ],
   "id": 656618,
-  "keywords": [],
+  "keywords": [
+    "based on novel or book",
+    "squirrel",
+    "musical",
+    "based on children's book",
+    "children's book",
+    "cartoon squirrel",
+    "book adaptation"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [],
+    "country": "United States, United Kingdom",
+    "director": "Timothy Reckart",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "imdbId": "tt1458167",
+    "language": "English",
+    "plot": "A squirrel embarks on a journey to find an animal sanctuary.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BM2MwZWI3MTctYTg2Zi00N2QyLWFmMTYtM2UwNzQ4YWZjMzY5XkEyXkFqcGdeQXVyNTM3ODU5NTA@._V1_SX300.jpg",
+    "rated": "TV-Y",
+    "runtimeMinutes": 113,
+    "writers": [
+      "Philip Ardagh",
+      "Jon Croker",
+      "Geoff Dunbar"
+    ],
+    "year": "2023"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "High in the Clouds",
   "overview": "After he accidentally sparked a revolution against Gretsch, the bossy diva-owl who has banned all music from his town, a teenage squirrel named Wirral embarks on an extraordinary journey to set music free.",
-  "popularity": 1.5187,
+  "popularity": 1.3156,
   "posterPath": "/4ciGq6LMflg2AkmUxx5XAMmg8FN.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -188,7 +333,7 @@
   },
   "releaseDates": {},
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "Listen to the voice within you!",
   "theatricalDate": null,
@@ -198,8 +343,11 @@
   "videos": [
     {
       "key": "-B5F98RGVYc",
+      "language": "en",
       "name": "Terry Kalagian 🌹Toby Genkel 🌹Christian De Vita",
       "official": false,
+      "publishedAt": "2025-06-18T12:55:49.000Z",
+      "size": 2160,
       "type": "Behind the Scenes"
     }
   ],

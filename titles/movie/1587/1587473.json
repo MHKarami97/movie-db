@@ -100,7 +100,107 @@
     "twitterId": "kuchimovie",
     "wikidataId": "Q139620403"
   },
-  "fetchedAt": 1795981756507,
+  "extra": {
+    "backdrops": [
+      "/ueVTN8JbsgJmBDbt6y1lguzyPQA.jpg",
+      "/m0IlYw2zVUtBUmQQkAgoKPKoxr7.jpg",
+      "/sjpb4G2OBqk8anxJgr2xokzwZ4y.jpg",
+      "/eZlsf8a1yq9YdHX8hE30b1XqBQk.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Takashi Shimizu"
+    ],
+    "networks": [],
+    "posters": [
+      "/vfVg7yq8vmOndh8LkVtAoVnILX5.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 21935,
+        "posterPath": "/jqQfKmqR2qXjEjJ2F0cH5DbwIGv.jpg",
+        "title": "The Haunting Hour: Don't Think About It",
+        "type": "movie"
+      },
+      {
+        "id": 11772,
+        "posterPath": "/fmpTnUKTcrpuxLSY23gQMUf9qu7.jpg",
+        "title": "The Haunting",
+        "type": "movie"
+      },
+      {
+        "id": 1265800,
+        "posterPath": "/b3ZlT121rjvwtUfmyF83hZ5n6te.jpg",
+        "title": "House of Sayuri",
+        "type": "movie"
+      },
+      {
+        "id": 17898,
+        "posterPath": "/52CvWYuJyWcMTPvsfcmsxaVHi7f.jpg",
+        "title": "Silver Bullet",
+        "type": "movie"
+      },
+      {
+        "id": 47553,
+        "posterPath": "/aLhx6RsJOYocRR6kJE1094utwWS.jpg",
+        "title": "Twice-Told Tales",
+        "type": "movie"
+      },
+      {
+        "id": 83579,
+        "posterPath": "/knEO4TxWPv9M2WwydYU9k0rXua5.jpg",
+        "title": "The Hound of the Baskervilles",
+        "type": "movie"
+      },
+      {
+        "id": 37618,
+        "posterPath": "/grAI6PofWfdW41bNUY5uKRiLn4z.jpg",
+        "title": "The Asphyx",
+        "type": "movie"
+      },
+      {
+        "id": 758724,
+        "posterPath": "/2DFkiExCtXcmpepQiLgkSQhxZu8.jpg",
+        "title": "The Cellar",
+        "type": "movie"
+      },
+      {
+        "id": 11868,
+        "posterPath": "/9UHOATvzXQWbElSGygOY1ar3vpp.jpg",
+        "title": "Dracula",
+        "type": "movie"
+      },
+      {
+        "id": 11791,
+        "posterPath": "/gJNscfPsBnQRdIjjdrTIHVCRwvY.jpg",
+        "title": "The Hound of the Baskervilles",
+        "type": "movie"
+      },
+      {
+        "id": 8851,
+        "posterPath": "/ctOwn1Ibg3SjDG4WulvFvSH0PRT.jpg",
+        "title": "The Blob",
+        "type": "movie"
+      },
+      {
+        "id": 52408,
+        "posterPath": "/zJ16L8nW2ouQmV0DQ2yebICIPy6.jpg",
+        "title": "Tomie: Rebirth",
+        "type": "movie"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Chris Sawin",
+        "content": "Overall, *The Mouths* is a solid entry in the supernatural horror genre. The story is crazy yet gripping, the performances are outstanding, and the film takes you on a bizarre yet memorable trip centered on opening Pandora’s box without ever figuring out how to close it.\r\n\r\nbit.ly/TheMouths",
+        "url": "https://www.themoviedb.org/review/6a7124765165cd48fba2780b"
+      }
+    ],
+    "writers": [
+      "Masahiro Yamaura"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -109,17 +209,55 @@
     }
   ],
   "id": 1587473,
-  "keywords": [],
+  "keywords": [
+    "based on novel or book",
+    "test of courage",
+    "supernatural",
+    "mockumentary",
+    "disappearance",
+    "curse",
+    "psychological horror",
+    "university student",
+    "mystery",
+    "thriller",
+    "based on web novel",
+    "horror mockumentary",
+    "horrror"
+  ],
   "languages": [
     {
       "code": "ja",
       "name": "Japanese"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Rihito Itagaki"
+    ],
+    "country": "Japan",
+    "director": "Takashi Shimizu",
+    "fetchedAt": 1797326434323,
+    "genres": [],
+    "imdbId": "tt39029729",
+    "imdbRating": 6.2,
+    "imdbVotes": 14,
+    "language": "Japanese",
+    "plot": "Film adaptation of Sesuji's novel \"Kuchi ni Kansuru Anketo\".",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNmFkN2QzYWMtMGUzNS00N2I3LWIyNTQtODY4YjI4MjE1MjAzXkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "released": "03 Jul 2026",
+    "runtimeMinutes": 89,
+    "writers": [
+      "Sesuji",
+      "Takashi Shimizu"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "口に関するアンケート",
   "overview": "Seeking a late-night thrill, four university friends visit a legendary cursed tree in a haunted cemetery. When one of them disappears and the others are haunted by terrifying visions of a ghostly woman, they discover some legends demand a deadly price. Feature-length adaptation of Sesuji's \"Kuchi ni Kansuru Ankēto\".",
-  "popularity": 2.108,
+  "popularity": 4.8436,
   "posterPath": "/vfVg7yq8vmOndh8LkVtAoVnILX5.jpg",
+  "primaryTrailer": null,
   "rating": 7,
   "regionGaps": {
     "AE": {
@@ -145,7 +283,7 @@
   },
   "releaseDates": {},
   "runtime": 89,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

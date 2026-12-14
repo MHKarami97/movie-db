@@ -12,14 +12,110 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-09-15",
   "externalIds": {
     "imdbId": "tt39052963"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/Ag6J86izoe6b6mGD8HDI0TFK8hj.jpg",
+      "/jQpQsZiSySAS8zx7NiocBbwuFxb.jpg",
+      "/c7pW8Xeb18URBJLuVO0wvU4Zz3R.jpg",
+      "/zlH79RbGRBZP4pVZMrut75Ic6YS.jpg",
+      "/pDS73IhT7dgGyLgsVwvxsmusQYv.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Shannon Hartman"
+    ],
+    "networks": [],
+    "posters": [
+      "/ex8xdDlmo0HWv716Ml5DDMwTkAt.jpg",
+      "/roJOM50ROcXiT84rjGZwVE6YMSp.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 17159,
+        "posterPath": "/irVU3PHIdg36Rh8tSKnKCdmHLEO.jpg",
+        "title": "Eddie Murphy Raw",
+        "type": "movie"
+      },
+      {
+        "id": 449359,
+        "posterPath": "/wKEGwRmv7mAPaQ00bpIPvr8KROq.jpg",
+        "title": "Jo Koy: Live from Seattle",
+        "type": "movie"
+      },
+      {
+        "id": 1244705,
+        "posterPath": "/qiLCOoJoMrheVzbgrurjp57upf8.jpg",
+        "title": "Adam Sandler: Love You",
+        "type": "movie"
+      },
+      {
+        "id": 459295,
+        "posterPath": "/bvTyPBdS4tiJ4Nv2zPnT9kAjSoD.jpg",
+        "title": "Sarah Silverman: A Speck of Dust",
+        "type": "movie"
+      },
+      {
+        "id": 517596,
+        "posterPath": "/ykIpbOWvqx3Jz6oMFss5ldIVkfU.jpg",
+        "title": "Adam Sandler: 100% Fresh",
+        "type": "movie"
+      },
+      {
+        "id": 185574,
+        "posterPath": "/4roFbQgNik1M8oTN7anqihfNF2i.jpg",
+        "title": "Louis C.K.: Oh My God",
+        "type": "movie"
+      },
+      {
+        "id": 191489,
+        "posterPath": "/3bjakdfXXzQ1M82vpqyQXH85lz0.jpg",
+        "title": "Bill Burr: You People Are All The Same",
+        "type": "movie"
+      },
+      {
+        "id": 1662958,
+        "posterPath": "/7HDsSxJ4Vve54cNmpk7Qtmai77n.jpg",
+        "title": "Louis C.K.: Ridiculous",
+        "type": "movie"
+      },
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 904263,
+        "posterPath": "/i0JKuE6hyWw3bwEY3Yi7BYPh7dy.jpg",
+        "title": "Jimmy Carr: His Dark Material",
+        "type": "movie"
+      },
+      {
+        "id": 355178,
+        "posterPath": "/bZji0NPuue5QkO9K5ypvb4CoRnj.jpg",
+        "title": "Amy Schumer: Live at the Apollo",
+        "type": "movie"
+      },
+      {
+        "id": 879540,
+        "posterPath": "/lSK4iExkkVnrA8iPxZwbs8IfnUy.jpg",
+        "title": "Dave Chappelle: The Closer",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jo Koy"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -28,18 +124,46 @@
     }
   ],
   "id": 1770859,
-  "keywords": [],
+  "keywords": [
+    "stand-up comedy"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Jo Koy"
+    ],
+    "country": "United States",
+    "director": "Shannon Hartman",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Comedy",
+      "Talk-Show"
+    ],
+    "imdbId": "tt39052963",
+    "imdbRating": 6.5,
+    "imdbVotes": 93,
+    "language": "English",
+    "plot": "Jo Koy relives a wild dental disaster, recounts getting fired from McDonald's and celebrates his veteran stepdad in this hilariously heartfelt set.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYTk2OGY3NzgtN2JkMy00OGFkLTk0NmYtMGFiZmE4NGQ3Y2IzXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "released": "15 Sep 2026",
+    "runtimeMinutes": 56,
+    "writers": [
+      "Jo Koy"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Jo Koy: Blue in the Face",
   "overview": "Jo Koy relives a wild dental disaster, recounts getting fired from McDonald's and celebrates his veteran stepdad in this hilariously heartfelt set.",
-  "popularity": 0.9955,
+  "popularity": 0.6344,
   "posterPath": "/ex8xdDlmo0HWv716Ml5DDMwTkAt.jpg",
-  "rating": 6.8,
+  "primaryTrailer": null,
+  "rating": 6.1,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -68,7 +192,7 @@
     }
   },
   "runtime": 56,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -76,7 +200,7 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 5,
+  "voteCount": 7,
   "watchProviders": {
     "AE": {
       "ads": [],

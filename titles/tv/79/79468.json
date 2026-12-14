@@ -29,7 +29,7 @@
       "character": "Лена Балабина",
       "id": 1176636,
       "name": "Irina Nizina",
-      "profilePath": "/zM9yMoc6Qo5tBmMHSipSNWBwAjp.jpg"
+      "profilePath": "/sn42KOu8F5WNIpNKicRFz1CExiH.jpg"
     },
     {
       "character": "Джордж",
@@ -60,6 +60,24 @@
       "id": 2027287,
       "name": "Anton Eskin",
       "profilePath": "/kstuB3PxFRfVhSHsZUXkVz8NNkA.jpg"
+    },
+    {
+      "character": "Сиплый",
+      "id": 1292151,
+      "name": "Sergey Neudachin",
+      "profilePath": "/vpoLdpaJbuMwQavtW9XwyTxIMoo.jpg"
+    },
+    {
+      "character": "Михей",
+      "id": 1112276,
+      "name": "Konstantin Topolaga",
+      "profilePath": "/jNmJipe4B5fXVxWFyy5ZhURb3co.jpg"
+    },
+    {
+      "character": "Мариам Шапиро",
+      "id": 128769,
+      "name": "Yuliya Takshina",
+      "profilePath": "/mYCPKZB43KdvTptHf9nFVYXVdn1.jpg"
     }
   ],
   "companies": [
@@ -280,7 +298,112 @@
   "externalIds": {
     "imdbId": "tt3786484"
   },
-  "fetchedAt": 1795373734473,
+  "extra": {
+    "backdrops": [
+      "/ukaguRyFyRKlnrzHrk1dfmvdLCu.jpg",
+      "/lyMk3gt92RpZxPqtDTEiUZ6RObT.jpg",
+      "/9DMRNtpzgzKbh4gXBLXYHu3KYCp.jpg",
+      "/13Ufn3i3v5IYWPNZ6iYLAchSqdn.jpg",
+      "/zwSeDlqvYUrCl8Z6kKsVdGXYOxj.jpg"
+    ],
+    "creators": [
+      "Vladimir Melnik",
+      "Andrey Shishov",
+      "Nikita Evgan"
+    ],
+    "directors": [
+      "Vladimir Melnik"
+    ],
+    "episodesCount": 180,
+    "lastAirDate": "2026-07-21",
+    "networks": [
+      "Channel One",
+      "NTV ",
+      "Premier"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 106454,
+        "posterPath": "/9iAxAxeX5RjB39ckhxPMDCJPpG9.jpg",
+        "title": "The Afterparty",
+        "type": "tv"
+      },
+      {
+        "id": 157061,
+        "posterPath": "/na9wvf1AM1RUI6UuMYb6QmhKeg2.jpg",
+        "title": "The Devil's Hour",
+        "type": "tv"
+      },
+      {
+        "id": 213306,
+        "posterPath": "/6hhKdavCEZi8d584ZtIrQIrBvZI.jpg",
+        "title": "Cross",
+        "type": "tv"
+      },
+      {
+        "id": 91545,
+        "posterPath": "/8UhkwuaDFDarOO1GffY6XX6ZilP.jpg",
+        "title": "Young Wallander",
+        "type": "tv"
+      },
+      {
+        "id": 4860,
+        "posterPath": "/pthoQb9tOrM0gi43ZER4cOKgm8D.jpg",
+        "title": "Waking the Dead",
+        "type": "tv"
+      },
+      {
+        "id": 74826,
+        "posterPath": "/2s75hYx4FQitQMYafOUSrQXL24q.jpg",
+        "title": "Buzzfeed Unsolved: True Crime",
+        "type": "tv"
+      },
+      {
+        "id": 247518,
+        "posterPath": "/oskgLp7inXPU9NgfL2NWRW0KK2e.jpg",
+        "title": "Grotesquerie",
+        "type": "tv"
+      },
+      {
+        "id": 106349,
+        "posterPath": "/rcI50B1ytbaozGWmblkMRYBPPsm.jpg",
+        "title": "Crime",
+        "type": "tv"
+      },
+      {
+        "id": 302074,
+        "posterPath": "/iNOXveSqB5tUTmGKxp5flQuQ72f.jpg",
+        "title": "R.J. Decker",
+        "type": "tv"
+      },
+      {
+        "id": 133813,
+        "posterPath": "/2DEa0Bz3j9ZhPRdBmNyco38OR6p.jpg",
+        "title": "Death and Other Details",
+        "type": "tv"
+      },
+      {
+        "id": 72748,
+        "posterPath": "/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
+        "title": "Strike",
+        "type": "tv"
+      },
+      {
+        "id": 292741,
+        "posterPath": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+        "title": "Nocturne",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 10,
+    "writers": [
+      "Andrey Shishov",
+      "Nikita Evgan"
+    ]
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -336,8 +459,9 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "Балабол",
   "overview": "A happy-go-lucky detective confronts criminals and solves cases with fast-talking, hard-hitting style.",
-  "popularity": 22.3671,
+  "popularity": 29.1868,
   "posterPath": "/QNWj4vbAkbmT0X65RZ1KkPzsmh.jpg",
+  "primaryTrailer": null,
   "rating": 7.8,
   "regionGaps": {
     "AE": {
@@ -376,7 +500,7 @@
     }
   },
   "runtime": 52,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2014-05-19",

@@ -53,13 +53,37 @@
       "character": "Maya",
       "id": 4301485,
       "name": "Eloy Maharani",
-      "profilePath": null
+      "profilePath": "/57PaaBJ2DMgoniL0c2Wv83oV8kD.jpg"
     },
     {
       "character": "Avi",
       "id": 3777714,
       "name": "Ridwan Raoull Rohaz",
       "profilePath": "/cwTJVhCTffN0PwHvv8mlDTjPddF.jpg"
+    },
+    {
+      "character": "Tri",
+      "id": 2738803,
+      "name": "Saad Afero",
+      "profilePath": "/aEVSfyedKNg655KOhccm8sXay3G.jpg"
+    },
+    {
+      "character": "Rangga",
+      "id": 6654005,
+      "name": "Guntur Mulyo",
+      "profilePath": null
+    },
+    {
+      "character": "Host",
+      "id": 6653554,
+      "name": "Annie Yang",
+      "profilePath": "/2N3mpT8mgJ9SkZTyyXU3D8LIgPz.jpg"
+    },
+    {
+      "character": "",
+      "id": 6654121,
+      "name": "Adhe Phastello",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -86,7 +110,96 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1796387313629,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Lutfi Anas"
+    ],
+    "networks": [],
+    "posters": [
+      "/vPcqoo34VpMe1JLaMys1JIiGgNN.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 16941,
+        "posterPath": "/hQdFebtqcbwKELQHKf1hcjIHD0D.jpg",
+        "title": "Intermission",
+        "type": "movie"
+      },
+      {
+        "id": 556867,
+        "posterPath": "/pMyCYtgfBmMisX3RFc5eH6zIV5Y.jpg",
+        "title": "Breaking News in Yuba County",
+        "type": "movie"
+      },
+      {
+        "id": 95755,
+        "posterPath": "/z7j98OiCC6v0gOXJ9VF5t2kV169.jpg",
+        "title": "Small Apartments",
+        "type": "movie"
+      },
+      {
+        "id": 52770,
+        "posterPath": "/xKjGI2AAg5UHaBvVVR7oI865Zth.jpg",
+        "title": "Things Change",
+        "type": "movie"
+      },
+      {
+        "id": 67899,
+        "posterPath": "/x9Qi1B8cMUiRg5ouFV3lqX67eRJ.jpg",
+        "title": "Thick as Thieves",
+        "type": "movie"
+      },
+      {
+        "id": 15075,
+        "posterPath": "/wjyod5CrKYCZnEGvf8ZkxhLOTk6.jpg",
+        "title": "One Last Thing...",
+        "type": "movie"
+      },
+      {
+        "id": 31776,
+        "posterPath": "/s6FODEWgJ9XDwKunGLWEmexguUs.jpg",
+        "title": "Where the Money Is",
+        "type": "movie"
+      },
+      {
+        "id": 41009,
+        "posterPath": "/rZnWNxcIFNaTdshmkaFkmFkpQsB.jpg",
+        "title": "Perrier's Bounty",
+        "type": "movie"
+      },
+      {
+        "id": 597588,
+        "posterPath": "/fUHraqHqMM4rzDa2Lbg0oJC6qEN.jpg",
+        "title": "Lucky Grandma",
+        "type": "movie"
+      },
+      {
+        "id": 489930,
+        "posterPath": "/x4DRZfTqOlmzNWAvy4vcKWkgEGL.jpg",
+        "title": "Blindspotting",
+        "type": "movie"
+      },
+      {
+        "id": 20637,
+        "posterPath": "/gCaWBW6qQ0otWliRi0Gs4bAzgDX.jpg",
+        "title": "Panic",
+        "type": "movie"
+      },
+      {
+        "id": 34769,
+        "posterPath": "/a1ce5xYYkwSCqIHh0nGKnh7Zs7Q.jpg",
+        "title": "Defendor",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Wayne William-Smith"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -104,11 +217,21 @@
   ],
   "id": 1824715,
   "keywords": [],
-  "languages": [],
+  "languages": [
+    {
+      "code": "id",
+      "name": "Indonesian"
+    },
+    {
+      "code": "en",
+      "name": "English"
+    }
+  ],
   "originalTitle": "Go Kill",
   "overview": "Arif, once a celebrated comedian who toured the globe, now struggles with odd jobs to get by. His life takes a turn when he meets Reza, a promising young stand-up comic, and agrees to mentor him. As he helps Reza find his comedic voice, Arif rediscovers his own passion for comedy. Balancing his rekindled career with his long-term relationship with Yuni and his entanglements with a menacing crime boss Budi, Arif faces a tumultuous journey of rediscovery and redemption.",
-  "popularity": 1.6843,
+  "popularity": 1.2979,
   "posterPath": "/vPcqoo34VpMe1JLaMys1JIiGgNN.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -134,8 +257,8 @@
   },
   "releaseDates": {},
   "runtime": 90,
-  "schemaVersion": 2,
-  "status": "Released",
+  "schemaVersion": 5,
+  "status": "In Production",
   "tagline": "",
   "theatricalDate": null,
   "title": "Go Kill",

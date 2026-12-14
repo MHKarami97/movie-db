@@ -78,7 +78,104 @@
     "imdbId": "tt27871792",
     "wikidataId": "Q131747029"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/flo7Xmyxz2wDUjr5Ff0VrxaVwlY.jpg",
+      "/tdnELQLFvXfmNgmmfLVSDP5FP0Q.jpg",
+      "/AtiWWYdiIWxyoAGxakwxr8fIOL8.jpg",
+      "/eejtlxzDNEzFs5oKhQAz4rXOULG.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Emilio Portes"
+    ],
+    "networks": [],
+    "posters": [
+      "/7kaglo9sblVsQrKsUqaVxrfc6ag.jpg",
+      "/hXf9xXZJpe8Av3mLJK1Jgg9NPDH.jpg",
+      "/9NsZJ1myaaD9fXZpSuStKQ4R6O5.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1339206,
+        "posterPath": "/t45V9B1kSvwVpupWie1t9e1YWXe.jpg",
+        "title": "The Surrender",
+        "type": "movie"
+      },
+      {
+        "id": 132137,
+        "posterPath": "/9VHFRTE8TWSL2ivZaVcUEu6ACc1.jpg",
+        "title": "Werewolf: The Beast Among Us",
+        "type": "movie"
+      },
+      {
+        "id": 1330421,
+        "posterPath": "/sGo5ti82LlydAZrvcsaj31iPuEI.jpg",
+        "title": "Bone Lake",
+        "type": "movie"
+      },
+      {
+        "id": 392818,
+        "posterPath": "/b7DWSZeP9Rxbmoase8RaIg6I369.jpg",
+        "title": "The Transfiguration",
+        "type": "movie"
+      },
+      {
+        "id": 1114905,
+        "posterPath": "/yMeKoe3ui4Pad8FUOJwCby3SOWe.jpg",
+        "title": "Death's Roulette",
+        "type": "movie"
+      },
+      {
+        "id": 543917,
+        "posterPath": "/u9UfbDVilnhT3fa82aTFs3O0TsA.jpg",
+        "title": "Bloodline",
+        "type": "movie"
+      },
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 1142414,
+        "posterPath": "/46Um9OTHNA390mMxwpSSc2m35Zp.jpg",
+        "title": "Cheat",
+        "type": "movie"
+      },
+      {
+        "id": 899294,
+        "posterPath": "/5NpXoAi3nEQkEgLO09nmotPfyNa.jpg",
+        "title": "Frank and Penelope",
+        "type": "movie"
+      },
+      {
+        "id": 18405,
+        "posterPath": "/2Y35XCUS8U8vC8vs0HDEVkPu1BM.jpg",
+        "title": "The Last House on the Left",
+        "type": "movie"
+      },
+      {
+        "id": 18256,
+        "posterPath": "/rZv3aUkNngyZeiCgAjOEF5n0tve.jpg",
+        "title": "Castle Freak",
+        "type": "movie"
+      },
+      {
+        "id": 216580,
+        "posterPath": "/bsPV6pXVDTAGbl4Tg4xWkm3Kkl.jpg",
+        "title": "Savaged",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Alan Maldonado",
+      "Emilio Portes"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -102,9 +199,38 @@
       "name": "Spanish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Paloma Woolrich",
+      "Ana Serradilla",
+      "José Sefami"
+    ],
+    "awards": "21 wins total",
+    "country": "Mexico",
+    "director": "Emilio Portes",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "imdbId": "tt27871792",
+    "imdbRating": 5.6,
+    "imdbVotes": 457,
+    "language": "Spanish",
+    "plot": "Cata recently widowed, is forced to leave her kids alone for the night. With the house to themselves, mati and emi have a blast not knowing something will make them believe, each one separately, that his own brother's plotting to ...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYWI2N2QxNDctYjBlMi00OWQyLThjYjMtNzY2MGJiMzM1N2U0XkEyXkFqcGc@._V1_QL75_UX380_CR0,57,380,562_.jpg",
+    "released": "14 May 2026",
+    "runtimeMinutes": 97,
+    "writers": [
+      "Alan Maldonado",
+      "Emilio Portes"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "No dejes a los niños solos",
   "overview": "A mother moves into a new house with her two children. One night she must leave the siblings home alone. What begins as a blast of carefree play soon turns into a claustrophobic horror story.",
-  "popularity": 1.6286,
+  "popularity": 1.2178,
   "posterPath": "/7kaglo9sblVsQrKsUqaVxrfc6ag.jpg",
   "primaryTrailer": null,
   "rating": 6.8,
@@ -136,7 +262,7 @@
     }
   },
   "runtime": 97,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

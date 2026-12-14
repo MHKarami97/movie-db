@@ -33,7 +33,104 @@
     "imdbId": "tt39177776",
     "wikidataId": "Q137753087"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/b9TSiG1SD2tDdNqPmCsM0HulEs2.jpg",
+      "/9yPuPt7CmjFVVbjtYTCVqvY9MOt.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Indra Yudhistira"
+    ],
+    "homepage": "https://www.netflix.com/id/title/82627260",
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 101449,
+        "posterPath": "/weUy08h9xGNKutN608aqFWJDM9O.jpg",
+        "title": "Jim Gaffigan: Mr. Universe",
+        "type": "movie"
+      },
+      {
+        "id": 108930,
+        "posterPath": "/wY49QXYWm6tnVNPItjPxtQThAxv.jpg",
+        "title": "Jim Gaffigan: Beyond the Pale",
+        "type": "movie"
+      },
+      {
+        "id": 15251,
+        "posterPath": "/qnNXoflFXeUg692kulMKVJVRzYf.jpg",
+        "title": "Eddie Murphy: Delirious",
+        "type": "movie"
+      },
+      {
+        "id": 14540,
+        "posterPath": "/8HB4miftuPSJr7kCaS9MenC3PJt.jpg",
+        "title": "Jeff Dunham: Spark of Insanity",
+        "type": "movie"
+      },
+      {
+        "id": 20720,
+        "posterPath": "/hYYiubXgtEmWvsaKVp3ssAzUr9l.jpg",
+        "title": "Gabriel Iglesias: Hot and Fluffy",
+        "type": "movie"
+      },
+      {
+        "id": 198307,
+        "posterPath": "/lbsiIdFER9HuAhcTsr6MvfwZyvc.jpg",
+        "title": "Ricky Gervais Live 2: Politics",
+        "type": "movie"
+      },
+      {
+        "id": 903303,
+        "posterPath": "/hWeCGk21qWMYyFYVMRPlx4VjPks.jpg",
+        "title": "Jim Gaffigan: Comedy Monster",
+        "type": "movie"
+      },
+      {
+        "id": 14244,
+        "posterPath": "/cIuIOVRl558GziBkX3GbpsVGaik.jpg",
+        "title": "Chris Rock: Kill the Messenger",
+        "type": "movie"
+      },
+      {
+        "id": 590872,
+        "posterPath": "/cGGBMp1VD2LhfKsoQbFAoz4hFmv.jpg",
+        "title": "Nate Bargatze: The Tennessee Kid",
+        "type": "movie"
+      },
+      {
+        "id": 18809,
+        "posterPath": "/lQCwcT9M0h1DcHMjEWBK3zL6s2G.jpg",
+        "title": "How to Irritate People",
+        "type": "movie"
+      },
+      {
+        "id": 23319,
+        "posterPath": "/jffjpqXw6W9x6etUSYBkMPEQWRY.jpg",
+        "title": "Jerry Seinfeld: I'm Telling You for the Last Time",
+        "type": "movie"
+      },
+      {
+        "id": 32450,
+        "posterPath": "/r928uiKrN1mvPrqyHy2djLUBlAe.jpg",
+        "title": "Brain Donors",
+        "type": "movie"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Zeus",
+        "content": "Overall 7/10 stars review ratings from me.  ﻿🧆﻿﻿🍢﻿\r\n\r\nit made major news headlines after someone filed a police report against Pandji at Polda Metro Jaya, claiming certain segments of the show constituted blasphemy/defamation. Critics of the backlash view the show as a masterclass in comedy that challenges authority, while conservative groups heavily criticized it.",
+        "url": "https://www.themoviedb.org/review/6a5278abe9faa6ff50a12d00"
+      }
+    ],
+    "writers": [
+      "Pandji Pragiwaksono"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -42,7 +139,12 @@
     }
   ],
   "id": 1603423,
-  "keywords": [],
+  "keywords": [
+    "comedian",
+    "satire",
+    "stand-up comedy",
+    "critical"
+  ],
   "languages": [
     {
       "code": "id",
@@ -51,8 +153,17 @@
   ],
   "originalTitle": "Mens Rea",
   "overview": "In his 10th comedy special, Pandji Pragiwaksono riffs on Indonesian legal culture and the absurdities of daily life in this stand-up political satire.",
-  "popularity": 0.6613,
+  "popularity": 1.3223,
   "posterPath": "/6Y5opHynWs0XsjrZXeYGk23vEDc.jpg",
+  "primaryTrailer": {
+    "key": "09A_UhaPCZE",
+    "language": "en",
+    "name": "MENS REA SUDAH TAYANG DI NETLFLIX!",
+    "official": false,
+    "publishedAt": "2025-12-27",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7.7,
   "regionGaps": {
     "AE": {
@@ -78,7 +189,7 @@
   },
   "releaseDates": {},
   "runtime": 144,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -88,8 +199,11 @@
   "videos": [
     {
       "key": "09A_UhaPCZE",
+      "language": "en",
       "name": "MENS REA SUDAH TAYANG DI NETLFLIX!",
       "official": false,
+      "publishedAt": "2025-12-27",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

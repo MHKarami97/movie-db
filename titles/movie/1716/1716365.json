@@ -14,7 +14,98 @@
   "externalIds": {
     "imdbId": "tt42898211"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/dlZyjbzShd6P5nRTvezdqW34CsL.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Nate Bargatze"
+    ],
+    "networks": [],
+    "posters": [
+      "/e69aIyhBLJE1RcYT61K3cHv6UKt.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 444705,
+        "posterPath": "/lFGP9COk4X3sBqrkUpbQ78GdnZm.jpg",
+        "title": "Dave Chappelle: The Age of Spin",
+        "type": "movie"
+      },
+      {
+        "id": 699198,
+        "posterPath": "/xEgv1ZupccVoMQ2ZCEWuO4GdjI.jpg",
+        "title": "Jimmy O. Yang: Good Deal",
+        "type": "movie"
+      },
+      {
+        "id": 74510,
+        "posterPath": "/jk7C5sIDHSGiJjBQz6bmPNP1WOF.jpg",
+        "title": "Kevin Hart: Laugh at My Pain",
+        "type": "movie"
+      },
+      {
+        "id": 444706,
+        "posterPath": "/jaHuxnzJy616w4Muv2NxZgQ9fUu.jpg",
+        "title": "Dave Chappelle: Deep in the Heart of Texas",
+        "type": "movie"
+      },
+      {
+        "id": 14244,
+        "posterPath": "/cIuIOVRl558GziBkX3GbpsVGaik.jpg",
+        "title": "Chris Rock: Kill the Messenger",
+        "type": "movie"
+      },
+      {
+        "id": 198306,
+        "posterPath": "/zaMDxdza6goInr1dnKdRRhIn6Aq.jpg",
+        "title": "Ricky Gervais Live: Animals",
+        "type": "movie"
+      },
+      {
+        "id": 429801,
+        "posterPath": "/eOgTfgiIbrqVB9Ll0T5PtOD8RGb.jpg",
+        "title": "Gabriel Iglesias: I'm Sorry for What I Said When I Was Hungry",
+        "type": "movie"
+      },
+      {
+        "id": 494368,
+        "posterPath": "/3dLJ4kSwnMGlHlR6AxwWqTsKJFs.jpg",
+        "title": "Dave Chappelle: The Bird Revelation",
+        "type": "movie"
+      },
+      {
+        "id": 220153,
+        "posterPath": "/ujAXTyuFXmPrfw1Jvt3iM37cHl9.jpg",
+        "title": "Iliza Shlesinger: War Paint",
+        "type": "movie"
+      },
+      {
+        "id": 15251,
+        "posterPath": "/qnNXoflFXeUg692kulMKVJVRzYf.jpg",
+        "title": "Eddie Murphy: Delirious",
+        "type": "movie"
+      },
+      {
+        "id": 505159,
+        "posterPath": "/AdL5Vu9GcBlyC9T9bowojEOFs8X.jpg",
+        "title": "Chris Rock: Tamborine",
+        "type": "movie"
+      },
+      {
+        "id": 671652,
+        "posterPath": "/k3dWZYGa0Tq1mdOUrUXTF7i2n3z.jpg",
+        "title": "Taylor Tomlinson: Quarter-Life Crisis",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Ryan Hamilton"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -23,12 +114,23 @@
     }
   ],
   "id": 1716365,
-  "keywords": [],
+  "keywords": [
+    "stand-up comedy"
+  ],
   "languages": [],
   "originalTitle": "Ryan Hamilton: This Just Hit Me",
   "overview": "Leave it to Ryan Hamilton to get hit by a bus and have the last laugh — whether it's falling for his anesthesiologist or a dispensary trip with his mom.",
-  "popularity": 0.9591,
+  "popularity": 0.2665,
   "posterPath": "/e69aIyhBLJE1RcYT61K3cHv6UKt.jpg",
+  "primaryTrailer": {
+    "key": "Bl7DszAEKd0",
+    "language": "en",
+    "name": "Trailer",
+    "official": false,
+    "publishedAt": "2026-06-20",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.4,
   "regionGaps": {
     "AE": {
@@ -58,7 +160,7 @@
     }
   },
   "runtime": 53,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -68,8 +170,11 @@
   "videos": [
     {
       "key": "Bl7DszAEKd0",
+      "language": "en",
       "name": "Trailer",
       "official": false,
+      "publishedAt": "2026-06-20",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

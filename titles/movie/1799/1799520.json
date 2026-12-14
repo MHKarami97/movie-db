@@ -1,5 +1,5 @@
 {
-  "backdropPath": null,
+  "backdropPath": "/9sH6Sjc8yHTR84mcIkRIsPF1btb.jpg",
   "cast": [
     {
       "character": "Jade",
@@ -30,6 +30,18 @@
       "id": 1339557,
       "name": "Pedro Carvalho",
       "profilePath": "/m0ZJcAcSXYwLGmGAzJT4BLKLgB8.jpg"
+    },
+    {
+      "character": "",
+      "id": 1770560,
+      "name": "Melissa Batchelor",
+      "profilePath": "/idQbwUtNg1gY1kwIELFuqT0av6M.jpg"
+    },
+    {
+      "character": "",
+      "id": 4642043,
+      "name": "Jake Bryan-Amaning",
+      "profilePath": null
     }
   ],
   "companies": [],
@@ -38,7 +50,98 @@
   "externalIds": {
     "imdbId": "tt49763202"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/9sH6Sjc8yHTR84mcIkRIsPF1btb.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Veronica F. Nichols"
+    ],
+    "networks": [],
+    "posters": [
+      "/x5P6EB7D8B6S8lCmYutCw6Unv1m.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 795980,
+        "posterPath": "/50dVUPdEI1qWhiTnIWN3NIZqftn.jpg",
+        "title": "As Luck Would Have It",
+        "type": "movie"
+      },
+      {
+        "id": 878424,
+        "posterPath": "/rNvfIcaYjQjczvW6o3qdB7W4vz.jpg",
+        "title": "A Kindhearted Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 881853,
+        "posterPath": "/rKaJoJlrrxn1lTVoukWtysjyIjn.jpg",
+        "title": "The Enchanted Christmas Cake",
+        "type": "movie"
+      },
+      {
+        "id": 1100642,
+        "posterPath": "/e1fvQdD63RP2MS9jCB8jzg7fkdr.jpg",
+        "title": "'Twas the Text Before Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 1142767,
+        "posterPath": "/uXjZ75x4hoR3FaSnGfot1PKQasV.jpg",
+        "title": "Bringing Christmas Home",
+        "type": "movie"
+      },
+      {
+        "id": 238018,
+        "posterPath": "/aNfEqYoL7q1Pi6C9aMiaWjSVEnB.jpg",
+        "title": "The Christmas Ornament",
+        "type": "movie"
+      },
+      {
+        "id": 1026941,
+        "posterPath": "/oxA95knlryWfwtR52kb7sKGNSsy.jpg",
+        "title": "Christmas at the Drive-In",
+        "type": "movie"
+      },
+      {
+        "id": 54663,
+        "posterPath": "/kvhfunLx3iL3VM0rjmFLV2dcEyd.jpg",
+        "title": "Starting Over",
+        "type": "movie"
+      },
+      {
+        "id": 961769,
+        "posterPath": "/mmVZsiEYIN4AtRUCSJSIAZ8idjM.jpg",
+        "title": "Catering Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 971503,
+        "posterPath": "/d6ncfmoJksPy7ApH587XOmHcN5x.jpg",
+        "title": "A Merry Christmas Wish",
+        "type": "movie"
+      },
+      {
+        "id": 1028935,
+        "posterPath": "/5lDOz2zlfiprRYKAWUJRkdSaWhl.jpg",
+        "title": "Holiday Harmony",
+        "type": "movie"
+      },
+      {
+        "id": 1175674,
+        "posterPath": "/p3uZr6keOKa3P5iRdIHeozactwi.jpg",
+        "title": "Coupled Up for Christmas",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Lorna Osunsanmi"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -55,17 +158,57 @@
     }
   ],
   "id": 1799520,
-  "keywords": [],
+  "keywords": [
+    "lisbon, portugal",
+    "heart transplant",
+    "christmas",
+    "holiday abroad",
+    "grieving widow",
+    "love and loss"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Melissa Batchelor",
+      "Jake Bryan-Amaning",
+      "Pedro Carvalho"
+    ],
+    "country": "United Kingdom",
+    "director": "Veronica Nichols",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbId": "tt49763202",
+    "language": "English",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODgxODlkZTEtMmFmOC00YmRjLTljNmEtNjhkYTgwM2ZjYTViXkEyXkFqcGc@._V1_QL75_UY562_CR200,0,380,562_.jpg",
+    "rated": "TV-PG",
+    "released": "05 Dec 2026",
+    "writers": [
+      "Lorna Clarke Osunsanmi"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Christmas from the Heart",
   "overview": "A grieving widow travels to Lisbon to meet the recipient of her late husband's heart, only to fall for the woman's brother.",
-  "popularity": 1.9459,
-  "posterPath": null,
+  "popularity": 2.1065,
+  "posterPath": "/x5P6EB7D8B6S8lCmYutCw6Unv1m.jpg",
+  "primaryTrailer": {
+    "key": "a-ed7WeLxaY",
+    "language": "en",
+    "name": "Lifetime's Christmas From The Heart Trailer Starring Tia Mowry and Henderson Wade",
+    "official": false,
+    "publishedAt": "2026-11-26",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -95,14 +238,86 @@
     }
   },
   "runtime": 88,
-  "schemaVersion": 2,
-  "status": "Post Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "Christmas from the Heart",
   "translations": {},
   "type": "movie",
-  "videos": [],
+  "videos": [
+    {
+      "key": "a-ed7WeLxaY",
+      "language": "en",
+      "name": "Lifetime's Christmas From The Heart Trailer Starring Tia Mowry and Henderson Wade",
+      "official": false,
+      "publishedAt": "2026-11-26",
+      "size": 1080,
+      "type": "Trailer"
+    }
+  ],
   "voteCount": 0,
-  "watchProviders": {}
+  "watchProviders": {
+    "US": {
+      "ads": [
+        {
+          "id": 2383,
+          "logoPath": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name": "Philo"
+        }
+      ],
+      "buy": [
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        },
+        {
+          "id": 3,
+          "logoPath": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name": "Google Play Movies"
+        },
+        {
+          "id": 192,
+          "logoPath": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name": "YouTube"
+        },
+        {
+          "id": 7,
+          "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name": "Fandango At Home"
+        }
+      ],
+      "flatrate": [],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1799520-christmas-from-the-heart/watch?locale=US",
+      "rent": [
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        },
+        {
+          "id": 3,
+          "logoPath": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name": "Google Play Movies"
+        },
+        {
+          "id": 192,
+          "logoPath": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name": "YouTube"
+        },
+        {
+          "id": 7,
+          "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name": "Fandango At Home"
+        },
+        {
+          "id": 538,
+          "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "name": "Plex"
+        }
+      ]
+    }
+  }
 }

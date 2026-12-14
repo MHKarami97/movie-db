@@ -34,9 +34,108 @@
   ],
   "digitalDate": null,
   "externalIds": {
-    "imdbId": "tt42027122"
+    "imdbId": "tt42027122",
+    "wikidataId": "Q142154135"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/p8NfxilxJaV5cmtU4lHmBQOPLFv.jpg",
+      "/314XePXX60mKbKqYYGrtKBTWUcW.jpg",
+      "/7TbXDp5bUvFFbskfK2Kkapj8miC.jpg",
+      "/u3wQTv5k8SKfkF0MTiVMUUlSPdH.jpg",
+      "/dtBoS3jVQAHTDclUywxuEq3RK9T.jpg"
+    ],
+    "collection": "La Familia Del Barrio - Colección",
+    "creators": [],
+    "directors": [
+      "Sergio Lebrija",
+      "Ornella Antista"
+    ],
+    "homepage": "https://videocine.com.mx/peliculas/la-familia-del-barrio-la-maldicion-del-quinto-partido/",
+    "networks": [],
+    "posters": [
+      "/riJTZUL3Q2rKVoCE78Akbop7Yt8.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 537921,
+        "posterPath": "/udtlwWSJ45S0uQm29BvFvjPJGW0.jpg",
+        "title": "Fixed",
+        "type": "movie"
+      },
+      {
+        "id": 1219926,
+        "posterPath": "/kN5H9EhUqDWBAsbnbt2XNhS7BFe.jpg",
+        "title": "South Park (Not Suitable for Children)",
+        "type": "movie"
+      },
+      {
+        "id": 865140,
+        "posterPath": "/gNObb3Q1P2yO2Z14bs6AXx0cWVy.jpg",
+        "title": "Chilangolandia",
+        "type": "movie"
+      },
+      {
+        "id": 1148969,
+        "posterPath": "/2aBjSNnl1eIsR8RVNlczc1beL6l.jpg",
+        "title": "The (Almost) Legends",
+        "type": "movie"
+      },
+      {
+        "id": 450314,
+        "posterPath": "/QycuE6N4gckEuYzg0kgW9276JR.jpg",
+        "title": "Condorito: The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 192591,
+        "posterPath": "/bDMm9qdsAuWEHFqT24yllrXtkZf.jpg",
+        "title": "El Santos vs la Tetona Mendoza",
+        "type": "movie"
+      },
+      {
+        "id": 901908,
+        "posterPath": "/3gT6LThQL32bToudOdqZ0U8QgL8.jpg",
+        "title": "The Key Game",
+        "type": "movie"
+      },
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 554590,
+        "posterPath": "/3FldRByUqkzOPOZzsPO1PRFzbaQ.jpg",
+        "title": "Tod@s Caen",
+        "type": "movie"
+      },
+      {
+        "id": 476265,
+        "posterPath": "/k8YhZyktGdm13z4sOgOTy8ZfwCZ.jpg",
+        "title": "Me gusta, pero me asusta",
+        "type": "movie"
+      },
+      {
+        "id": 828898,
+        "posterPath": "/lLXFw6ZylfMf8pKAzAmVc3qDaPW.jpg",
+        "title": "The Venture Bros.: Radiant Is the Blood of the Baboon Heart",
+        "type": "movie"
+      },
+      {
+        "id": 1034062,
+        "posterPath": "/1eKWqTHp4OgKdx1QX1O9LxKHr1M.jpg",
+        "title": "Mortal Kombat Legends: Cage Match",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Sergio Lebrija"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -58,8 +157,9 @@
   ],
   "originalTitle": "La Familia Del Barrio: La Maldición del Quinto Partido",
   "overview": "Since 1994, Mexico has been eliminated time and again before the coveted fifth game. For El Abuelo, this is no coincidence: it's a curse. When he learns he only has a few months to live, he decides he can't die without seeing the national team break the curse. What begins as a patriotic crusade ends up becoming an illegal journey to the United States, where they discover that the devil lives in Los Angeles and that the mascot of the 1986 World Cup holds a secret that will change everything. Between failed attempts to cross the border, unexpected betrayals, and family revelations, the family returns to Mexico to perform a soccer ritual at the Estadio Azteca. To break the pact, they must gather eleven sacred relics of Mexican soccer and confront not only the devil, but their own past. While the entire country awaits the decisive penalty kick on television, the family wages a battle that could change the history of Mexican soccer.",
-  "popularity": 0.8827,
+  "popularity": 0.4705,
   "posterPath": "/riJTZUL3Q2rKVoCE78Akbop7Yt8.jpg",
+  "primaryTrailer": null,
   "rating": 9.2,
   "regionGaps": {
     "AE": {
@@ -85,7 +185,7 @@
   },
   "releaseDates": {},
   "runtime": 85,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -124,7 +224,13 @@
       ],
       "free": [],
       "link": "https://www.themoviedb.org/movie/1554631-la-familia-del-barrio-la-maldicion-del-quinto-partido/watch?locale=US",
-      "rent": []
+      "rent": [
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        }
+      ]
     }
   }
 }

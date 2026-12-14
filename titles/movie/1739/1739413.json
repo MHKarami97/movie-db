@@ -54,7 +54,104 @@
     "imdbId": "tt43718418",
     "wikidataId": "Q141580249"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/1GesAIS8yJh8ind31plRcJY5Bfk.jpg",
+      "/vJinbnolg6dDf7hZpbRjYr48NoC.jpg",
+      "/2rTzRJPSy4iCDi7DVgv3LJoEyQ6.jpg",
+      "/zCKNeA0nGf5rsG8JTvqCRbaj15t.jpg",
+      "/eemQhVzXlSON29QtXc0KoPC2iLG.jpg",
+      "/417ZajpUA6ldoNcQbaIiq3Eh16p.jpg",
+      "/smIcnSak0FmJz0XVAo1yQCj5Z0L.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Maha Harada"
+    ],
+    "networks": [],
+    "posters": [
+      "/5ckfbOjUr5Dq1umdoK6aa2fCD34.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 45806,
+        "posterPath": "/4GavXEdItxmP51soWRPPMVRQweV.jpg",
+        "title": "Nothing Personal",
+        "type": "movie"
+      },
+      {
+        "id": 245700,
+        "posterPath": "/rnVhl1PFSOoW5c6UhZJZt5TV98p.jpg",
+        "title": "Mr. Turner",
+        "type": "movie"
+      },
+      {
+        "id": 392795,
+        "posterPath": "/3SRtaCHpAo9oPrEfuRksR4AWe5i.jpg",
+        "title": "Harmonium",
+        "type": "movie"
+      },
+      {
+        "id": 1731,
+        "posterPath": "/wEs97E6NlySjkMEWsDYs0BhQ9Mw.jpg",
+        "title": "Helen",
+        "type": "movie"
+      },
+      {
+        "id": 374461,
+        "posterPath": "/5fCfZEQwcbuqVPyMu7pN5XNpK5V.jpg",
+        "title": "Mr. Church",
+        "type": "movie"
+      },
+      {
+        "id": 430446,
+        "posterPath": "/oucoXiLsc07YryywgjddmU3YoDV.jpg",
+        "title": "Come Sunday",
+        "type": "movie"
+      },
+      {
+        "id": 348869,
+        "posterPath": "/em1O57xmPso5qpz8FLe64atAPGq.jpg",
+        "title": "Passion",
+        "type": "movie"
+      },
+      {
+        "id": 544415,
+        "posterPath": "/416Pzzz2xzkSEOdiGMz1EOrKcBm.jpg",
+        "title": "Tigertail",
+        "type": "movie"
+      },
+      {
+        "id": 102001,
+        "posterPath": "/j1gotCDkKFmMdcSagxBUGalVbtt.jpg",
+        "title": "Like Someone in Love",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 24747,
+        "posterPath": "/wzbV4jsCWZqOEAmyjjGemLNZbK7.jpg",
+        "title": "Bobby Jones: Stroke of Genius",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Maha Harada"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -70,10 +167,35 @@
       "name": "Japanese"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Yû Aoi",
+      "Eita Nagayama",
+      "Issey Ogata"
+    ],
+    "awards": "1 win total",
+    "country": "Japan",
+    "director": "Maha Harada",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt43718418",
+    "imdbRating": 8.4,
+    "imdbVotes": 10,
+    "plot": "After receiving a key to her late father's room, art museum employee Satomi traces his final days and discovers a man who found quiet comfort in language, tea ceremony and small beauty, recognizing the grace in how he lived.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjIzODAxMTAzOF5BMl5BanBnXkFtZTcwOTYzNTMyNQ@@._V1_QL75_UY280_CR109,0,280,280_.jpg",
+    "writers": [
+      "Maha Harada"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "無用の人",
   "overview": "After receiving a key to her late father's room, art museum employee Satomi traces his final days and discovers a man who found quiet comfort in language, tea ceremony and small beauty, recognizing the grace in how he lived.",
-  "popularity": 1.3288,
+  "popularity": 1.1987,
   "posterPath": "/5ckfbOjUr5Dq1umdoK6aa2fCD34.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -99,7 +221,7 @@
   },
   "releaseDates": {},
   "runtime": 109,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

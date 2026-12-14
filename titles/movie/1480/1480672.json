@@ -60,6 +60,36 @@
       "id": 1974902,
       "name": "Sam Chemoul",
       "profilePath": "/7C6rF15OX7XcEaAlFPAunYvasuY.jpg"
+    },
+    {
+      "character": "Hélène",
+      "id": 2656983,
+      "name": "Lucie Gallo",
+      "profilePath": "/d8ySZtkRga0l06ba9qE2w2Ty4Wk.jpg"
+    },
+    {
+      "character": "Alexandre",
+      "id": 56286,
+      "name": "Thibault Vinçon",
+      "profilePath": "/1eSDqKiVLUyVIPsoC2EtAoGuzmC.jpg"
+    },
+    {
+      "character": "Marc",
+      "id": 1977924,
+      "name": "Sébastien Chassagne",
+      "profilePath": "/vfxdLu6VtD9nhS6z6d0FotBAPxV.jpg"
+    },
+    {
+      "character": "Lola",
+      "id": 4782435,
+      "name": "Ludmilla von Claer",
+      "profilePath": "/yPrv1h1rL1QhoZZltCFNmhVK3WB.jpg"
+    },
+    {
+      "character": "Claire (voix)",
+      "id": 1340300,
+      "name": "Claude Mathieu",
+      "profilePath": "/81p1vwNxyClHPcYx8Yvxky1NrLh.jpg"
     }
   ],
   "companies": [
@@ -85,7 +115,105 @@
     "imdbId": "tt38807757",
     "wikidataId": "Q140739344"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/focIzK3CnbgAe6SmpQxH0Gj68Nn.jpg",
+      "/rhvcNPQwRR2FSqhPoxNGxvhK6gw.jpg",
+      "/5zq5Fp52sJ1D4d74Cxx8phK0JTg.jpg",
+      "/8bZrsf8qJ9qiHfq0fLn5r8lDkjB.jpg",
+      "/eKZwIKRKgxWopihoSEvTFSYUR3Q.jpg",
+      "/sFSpRQ7Neqpug12IXEToslIMHZG.jpg",
+      "/4EdNioJ0VVZ6k76B4tZyRzG4TSE.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Nicolas Pariser"
+    ],
+    "networks": [],
+    "posters": [
+      "/2fvwypcDnZK1KwwD6UAC0Ti9dXE.jpg",
+      "/h6Sg83rifGZC1k0wCpVjZbTddqp.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 895659,
+        "posterPath": "/t5UGtAsH24q3t9GQpj0A7t9HXY9.jpg",
+        "title": "The Passengers of the Night",
+        "type": "movie"
+      },
+      {
+        "id": 1108336,
+        "posterPath": "/eEF2q2e3vntpKsHa4hQfaF0CVR8.jpg",
+        "title": "Wild Diamond",
+        "type": "movie"
+      },
+      {
+        "id": 64296,
+        "posterPath": "/roR2cQdgg6wXoAl99D2Dw9JDNxd.jpg",
+        "title": "My Little Loves",
+        "type": "movie"
+      },
+      {
+        "id": 9736,
+        "posterPath": "/g7n9ax9lKXdj6w9FZCptIcC3sgW.jpg",
+        "title": "Love Me No More",
+        "type": "movie"
+      },
+      {
+        "id": 44164,
+        "posterPath": "/7iRACW1bYueLZJ7CpyWMJgB1Ta4.jpg",
+        "title": "Chaos",
+        "type": "movie"
+      },
+      {
+        "id": 283698,
+        "posterPath": "/pSLlzA8bJWaLjrm7F7IAhJiHNVi.jpg",
+        "title": "Hungry Hearts",
+        "type": "movie"
+      },
+      {
+        "id": 820712,
+        "posterPath": "/ddMAnYkcCXRKmTYRoDsZM6O1x1u.jpg",
+        "title": "Secret Name",
+        "type": "movie"
+      },
+      {
+        "id": 78363,
+        "posterPath": "/uHBBHx7AXfk3tNhy3zYgF8DttYm.jpg",
+        "title": "My Little Princess",
+        "type": "movie"
+      },
+      {
+        "id": 764686,
+        "posterPath": "/ymHLBkyX7TpYyJLSIyHswrMjQgc.jpg",
+        "title": "The Divide",
+        "type": "movie"
+      },
+      {
+        "id": 1502759,
+        "posterPath": "/b5keZSJLDEJMGNWrht1urXmqrW5.jpg",
+        "title": "Jupiter",
+        "type": "movie"
+      },
+      {
+        "id": 719463,
+        "posterPath": "/srN0iA97EfjZReGlGyDNcDh8ZPs.jpg",
+        "title": "Haute Couture",
+        "type": "movie"
+      },
+      {
+        "id": 103717,
+        "posterPath": "/qXWGsizU1BQEbwn2mIlvHesBUtA.jpg",
+        "title": "You Ain't Seen Nothin' Yet",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Nicolas Pariser"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -101,9 +229,34 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Melvil Poupaud",
+      "Chiara Mastroianni",
+      "Golshifteh Farahani"
+    ],
+    "awards": "1 nomination total",
+    "country": "France",
+    "director": "Nicolas Pariser",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt38807757",
+    "language": "French",
+    "plot": "Léo, 49, just learned of the death of his biological father, whom he never knew. Before going to settle his father's estate in Italy, he decides to spend a few days in Paris where he looks back on his life.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjEyNDJjZjctMjFiYi00YzcwLTg4M2MtOTE3MTVhMTIxMDY1XkEyXkFqcGc@._V1_QL75_UY562_CR232,0,380,562_.jpg",
+    "released": "25 Nov 2026",
+    "runtimeMinutes": 107,
+    "writers": [
+      "Nicolas Pariser"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Un peu avant minuit",
   "overview": "As he is about to separate from his partner, with whom he lives in Eastern France, 49-year-old Léo learns of the death of his biological father whom he never knew. Before traveling to Italy to deal with the inheritance, he spends a few days in Paris to take stock of his life. Between conversations with his activist daughter and encounters with ghosts from his past, he begins to question his very existence, and, above all, his relationships with women.",
-  "popularity": 2.1755,
+  "popularity": 1.777,
   "posterPath": "/9f6C9iUTpPOiRm00wJgigTPXd6.jpg",
   "primaryTrailer": null,
   "rating": 6.9,
@@ -135,7 +288,7 @@
     }
   },
   "runtime": 107,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

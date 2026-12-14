@@ -1466,7 +1466,58 @@
     "twitterId": "NewsHour",
     "wikidataId": "Q7118447"
   },
-  "fetchedAt": 1796086182626,
+  "extra": {
+    "backdrops": [
+      "/RDFXwFdDLhOJ1Nmi0GSU7mWtOT.jpg",
+      "/p9rnIsIMiP0iyTToOHgrqhJvRYi.jpg",
+      "/jRRKaKTclidGuFPsroGo9knXD8T.jpg",
+      "/fOkxMjeI9Lsi1acnnEgKlxxoqq1.jpg",
+      "/76etWrmUNK755QNY8YmcLhJVpAJ.jpg",
+      "/mxVmEARo1Qt54k3oTRyQ6IsUFDs.jpg",
+      "/xD1I0FbsWa38hgbYArenDiRxagh.jpg",
+      "/hpmdT9PoI0vkfim6RyVyusI23V6.jpg"
+    ],
+    "certification": "TV-G",
+    "creators": [
+      "Jim Lehrer",
+      "Robert MacNeil"
+    ],
+    "directors": [],
+    "episodesCount": 3287,
+    "homepage": "https://www.pbs.org/newshour/",
+    "lastAirDate": "2026-08-28",
+    "networks": [
+      "PBS"
+    ],
+    "posters": [
+      "/5nfFB1wHQmNxkjaMNNMendPIRzb.jpg",
+      "/1IOCTC4SQk8N4cBwzjq9Zve8b9E.jpg",
+      "/rjRWx8XqwP8HPOVGCdkHpRZYoK.jpg",
+      "/lK4vSprOFT4Sgds3qeg08l37Q7F.jpg",
+      "/xNPew1EYKdLiV9fiRme6hm2ejWb.jpg",
+      "/rhd0rmg0dd4foBJJxiPzFKLon89.jpg",
+      "/r8uKLWTegeog1lSbfHxDgnFRd9A.jpg",
+      "/4BPOd0brboh3jLUThA9n0HaqijW.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 651,
+        "posterPath": "/d0wn9btLfygVREA4Fp6Y6HdzqYF.jpg",
+        "title": "60 Minutes",
+        "type": "tv"
+      },
+      {
+        "id": 1738,
+        "posterPath": "/cRqVCZPAzaerPv4ysDrXdkyXZ8M.jpg",
+        "title": "60 Minutes Australia",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 16,
+    "writers": []
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -1475,7 +1526,15 @@
     }
   ],
   "id": 1655,
-  "keywords": [],
+  "keywords": [
+    "public television",
+    "politics",
+    "news report",
+    "news",
+    "usa politics",
+    "us news",
+    "factual"
+  ],
   "languages": [
     {
       "code": "en",
@@ -1518,8 +1577,9 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "PBS News Hour",
   "overview": "America's first and longest running hour-long nightly news broadcast known for its in-depth coverage of issues and current events.",
-  "popularity": 17.3175,
+  "popularity": 19.5369,
   "posterPath": "/5nfFB1wHQmNxkjaMNNMendPIRzb.jpg",
+  "primaryTrailer": null,
   "rating": 5.6,
   "regionGaps": {
     "AE": {
@@ -1558,7 +1618,7 @@
     }
   },
   "runtime": 57,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2016-11-06",

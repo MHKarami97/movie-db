@@ -74,7 +74,97 @@
     "imdbId": "tt34984715",
     "wikidataId": "Q137778283"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/qGmHPQeRaI5M2uqm5vtrnGaPFpm.jpg",
+      "/81CU1x2f7hUsZF6WeCo6WQxYx7K.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Muralikanth Devasoth"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 763148,
+        "posterPath": "/dxWHyMY4HoXH8LiEhYlga2OtK5B.jpg",
+        "title": "Time Is Up",
+        "type": "movie"
+      },
+      {
+        "id": 31005,
+        "posterPath": "/2euV4acuuf7HulTNVwkMYSZ6IOp.jpg",
+        "title": "Moonlight Mile",
+        "type": "movie"
+      },
+      {
+        "id": 47837,
+        "posterPath": "/ta2ircBtQs8EZXe6QznCI5J6N3i.jpg",
+        "title": "The Fugitive Kind",
+        "type": "movie"
+      },
+      {
+        "id": 724089,
+        "posterPath": "/x5o8cLZfEXMoZczTYWLrUo1P7UJ.jpg",
+        "title": "Gabriel's Inferno: Part II",
+        "type": "movie"
+      },
+      {
+        "id": 584288,
+        "posterPath": "/48P3lTdsg19OfmrD5av0VJYcjLM.jpg",
+        "title": "Sylvie's Love",
+        "type": "movie"
+      },
+      {
+        "id": 32075,
+        "posterPath": "/6Wx9oZ7WUoootNLv70EDq6nyDqW.jpg",
+        "title": "A Dry White Season",
+        "type": "movie"
+      },
+      {
+        "id": 16022,
+        "posterPath": "/fq2Va94FZOImNwNvz0MII3K86Py.jpg",
+        "title": "Nine Lives",
+        "type": "movie"
+      },
+      {
+        "id": 888479,
+        "posterPath": "/slLGOl6rTiMVySAYesYUFnJaaTf.jpg",
+        "title": "Game of Love",
+        "type": "movie"
+      },
+      {
+        "id": 434203,
+        "posterPath": "/vySlYPqOrI5s8Nu6bzpGKQbotVy.jpg",
+        "title": "Newness",
+        "type": "movie"
+      },
+      {
+        "id": 390874,
+        "posterPath": "/wRMgle7vPFvSMq5R76JhsH54W4S.jpg",
+        "title": "Ashes in the Snow",
+        "type": "movie"
+      },
+      {
+        "id": 85542,
+        "posterPath": "/xFCJeLJDXYhrX6Z4bHbdiDeVUgm.jpg",
+        "title": "Trishna",
+        "type": "movie"
+      },
+      {
+        "id": 540023,
+        "posterPath": "/96snLzPYifC4FyL2uOnzo4DPgCv.jpg",
+        "title": "Wander Darkly",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Muralikanth Devasoth"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -87,18 +177,56 @@
     }
   ],
   "id": 1600883,
-  "keywords": [],
+  "keywords": [
+    "death",
+    "caste system",
+    "one day"
+  ],
   "languages": [
     {
       "code": "te",
       "name": "Telugu"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Muralidhar Goud",
+      "Bindhu Madhavi",
+      "Sivaji"
+    ],
+    "country": "India",
+    "director": "Muralikanth Devasoth",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt34984715",
+    "imdbRating": 8.2,
+    "imdbVotes": 4035,
+    "plot": "Raw drama where laughs and emotion crash into stark realities. Earthbound stories pulse with defiance, human spirit, and hope.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODBkMDgxMWYtMzcxYy00ZjlmLWJlZTAtYWJkMGQ5YmY3NDc0XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "released": "25 Dec 2025",
+    "runtimeMinutes": 135,
+    "writers": [
+      "Muralikanth Devasoth"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "దండోరా",
   "overview": "In a remote village, over a single day, four characters respond differently to the death of an upper-caste man named Shivaji.",
-  "popularity": 0.8348,
+  "popularity": 2.1123,
   "posterPath": "/hs3wQWyXPQEHxnMjXOXRoHY0dOG.jpg",
-  "rating": 6.5,
+  "primaryTrailer": {
+    "key": "tcHOHuu3S90",
+    "language": "en",
+    "name": "Dhandoraa Movie Official Trailer | Shivaji, Bindu Madhavi, Navdeep, Nandu",
+    "official": false,
+    "publishedAt": "2025-12-23",
+    "size": 2160,
+    "type": "Trailer"
+  },
+  "rating": 6.4,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -130,7 +258,7 @@
     }
   },
   "runtime": 136,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -140,18 +268,24 @@
   "videos": [
     {
       "key": "tcHOHuu3S90",
+      "language": "en",
       "name": "Dhandoraa Movie Official Trailer | Shivaji, Bindu Madhavi, Navdeep, Nandu",
       "official": false,
+      "publishedAt": "2025-12-23",
+      "size": 2160,
       "type": "Trailer"
     },
     {
       "key": "1q6E9RK0Aek",
+      "language": "en",
       "name": "#DHANDORAA Teaser | Shivaji | Bindu Madhavi | Navdeep | Nandu| Murali Kanth | Loukya Entertainments",
       "official": true,
+      "publishedAt": "2025-11-17",
+      "size": 2160,
       "type": "Teaser"
     }
   ],
-  "voteCount": 6,
+  "voteCount": 7,
   "watchProviders": {
     "AE": {
       "ads": [],
@@ -164,7 +298,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/movie/1600883/watch?locale=AE",
+      "link": "https://www.themoviedb.org/movie/1600883-dmdora/watch?locale=AE",
       "rent": []
     },
     "GB": {
@@ -183,7 +317,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/movie/1600883/watch?locale=GB",
+      "link": "https://www.themoviedb.org/movie/1600883-dmdora/watch?locale=GB",
       "rent": []
     },
     "US": {
@@ -202,7 +336,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/movie/1600883/watch?locale=US",
+      "link": "https://www.themoviedb.org/movie/1600883-dmdora/watch?locale=US",
       "rent": []
     }
   }

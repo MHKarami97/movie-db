@@ -81,7 +81,114 @@
   "externalIds": {
     "imdbId": "tt7265638"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/aVAsunbM5xh5yaQgA69SmdTTNeK.jpg",
+      "/5zGpKdXLGFYFqX0we1blyFiH3J1.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Kurt Martin"
+    ],
+    "networks": [],
+    "posters": [
+      "/qKDDXjFlWbSJIjSmSH6EzNENSy7.jpg",
+      "/nnQ9kmxEr332OSYhVcQqIsHgXI3.jpg",
+      "/ph0u1WD3snsO42Lh3Mmiw1siTf7.jpg",
+      "/v1lMdHOSPlx47KTsz41d5fzgjgk.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 493922,
+        "posterPath": "/4GFPuL14eXi66V96xBWY73Y9PfR.jpg",
+        "title": "Hereditary",
+        "type": "movie"
+      },
+      {
+        "id": 782936,
+        "posterPath": "/3FPnDTlX0LsaU4VD5mc82BMbchA.jpg",
+        "title": "Nocebo",
+        "type": "movie"
+      },
+      {
+        "id": 571384,
+        "posterPath": "/9jy9OzZi0Oy8Hdv603QWujbfCwx.jpg",
+        "title": "Come Play",
+        "type": "movie"
+      },
+      {
+        "id": 71373,
+        "posterPath": "/y7SL4Tl0I2iv6sCZuKYNluTEtJz.jpg",
+        "title": "Black Rainbow",
+        "type": "movie"
+      },
+      {
+        "id": 814800,
+        "posterPath": "/oHhD5jD4S5ElPNNFCDKXJAzMZ5h.jpg",
+        "title": "Goodnight Mommy",
+        "type": "movie"
+      },
+      {
+        "id": 623034,
+        "posterPath": "/be9olBBlehKUxLdkmYdz1U624Jc.jpg",
+        "title": "The Haunted",
+        "type": "movie"
+      },
+      {
+        "id": 513268,
+        "posterPath": "/xoaqGblOmZ3wliJJHjTG5dR9jKV.jpg",
+        "title": "Body Cam",
+        "type": "movie"
+      },
+      {
+        "id": 16342,
+        "posterPath": "/vTyc2ahe0qq7BVBlPD3L4zAl7WU.jpg",
+        "title": "The Children",
+        "type": "movie"
+      },
+      {
+        "id": 772973,
+        "posterPath": "/p1hH2FXEUHuY5kzm9bEBxEmdD8D.jpg",
+        "title": "The Inhabitant",
+        "type": "movie"
+      },
+      {
+        "id": 24740,
+        "posterPath": "/aUm4Jn9q55OhdHVzYWAUBXNY4G7.jpg",
+        "title": "The Entity",
+        "type": "movie"
+      },
+      {
+        "id": 863873,
+        "posterPath": "/r1h1YltM7bwzlWE330izIgQSwkj.jpg",
+        "title": "Caddo Lake",
+        "type": "movie"
+      },
+      {
+        "id": 44698,
+        "posterPath": "/LmdVqM8DrCZmcghCyPZDHLI1Xm.jpg",
+        "title": "The Evil",
+        "type": "movie"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "tender_buttkiss",
+        "content": "Abyssmal writing made me turn this movie off after half an hour. The dialogue between this Sissy Spacek rip-off and the kid she abducts was just horrendous. Then they threw in some weird creature shit which I guess is some manifestation of her grief? Fucking weird premise with just all around horrible narrative choices.",
+        "url": "https://www.themoviedb.org/review/6a9e0120c2ea45146cf57503"
+      },
+      {
+        "author": "Sierbahnn",
+        "content": "While this movie is in no way perfect, it does move from a haunting drama about grief into something supernatural and altogether more terrifying. Sometimes the pacing is off, but overall I felt that they had something going here and I don't begrudge them the effort. I think you might come to enjoy this one if you are thinking about grief and the creepy things that does to your mind.",
+        "url": "https://www.themoviedb.org/review/6aa40411d499d652f44a6ac2"
+      }
+    ],
+    "writers": [
+      "Kurt Martin"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -98,16 +205,35 @@
     }
   ],
   "id": 1361982,
-  "keywords": [],
+  "keywords": [
+    "monster",
+    "supernatural horror",
+    "grieving mother"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [],
+    "country": "Australia",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Thriller"
+    ],
+    "imdbId": "tt7265638",
+    "plot": "After losing her son to cancer, a grieving mother with a Creature in her home befriends another boy to replace her dead son, but her plans unravel when a retired detective starts searching for the missing child.",
+    "writers": [],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "The Room Below",
   "overview": "After losing her son to cancer, a grieving mother living with a mysterious creature in her home befriends another boy to replace her dead son. But when a retired detective begins investigating the child's disappearance, her carefully constructed world starts to unravel.",
-  "popularity": 1.2336,
+  "popularity": 1.2243,
   "posterPath": "/qKDDXjFlWbSJIjSmSH6EzNENSy7.jpg",
   "primaryTrailer": {
     "key": "VrkUcEx-2l8",
@@ -147,7 +273,7 @@
     }
   },
   "runtime": 100,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

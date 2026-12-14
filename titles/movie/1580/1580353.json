@@ -22,7 +22,7 @@
     {
       "character": "Hiyam",
       "id": 5050039,
-      "name": "Abrar Faisal",
+      "name": "Abrar Fisal",
       "profilePath": "/qjT34ylUaEnScCosRwMa7bm2LNH.jpg"
     },
     {
@@ -61,7 +61,103 @@
   "externalIds": {
     "imdbId": "tt38938597"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/Ae00E0rpUIihDrJ1C0HvhufYa5d.jpg",
+      "/lqfQ7TAdSeBeaJeAwgvKaSBfg5a.jpg"
+    ],
+    "certification": "PG-13",
+    "creators": [],
+    "directors": [
+      "Amine Lakhnech"
+    ],
+    "homepage": "https://www.netflix.com/title/81946208",
+    "networks": [],
+    "posters": [
+      "/oByEpwQEU0gtSzVO8nVTyu8fmjm.jpg",
+      "/lywGGyWI1pemiXEOTSvJxz8mfLR.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1248226,
+        "posterPath": "/fGodXWqJkkkbSebPIlxLSygV8GY.jpg",
+        "title": "Playdate",
+        "type": "movie"
+      },
+      {
+        "id": 227159,
+        "posterPath": "/boBOkwIqgrs8noxBUSDkkicKa4K.jpg",
+        "title": "Horrible Bosses 2",
+        "type": "movie"
+      },
+      {
+        "id": 14244,
+        "posterPath": "/cIuIOVRl558GziBkX3GbpsVGaik.jpg",
+        "title": "Chris Rock: Kill the Messenger",
+        "type": "movie"
+      },
+      {
+        "id": 28333,
+        "posterPath": "/c15TotHYrXPZSzjZCBfbup3fz4V.jpg",
+        "title": "The Ladies Man",
+        "type": "movie"
+      },
+      {
+        "id": 699198,
+        "posterPath": "/xEgv1ZupccVoMQ2ZCEWuO4GdjI.jpg",
+        "title": "Jimmy O. Yang: Good Deal",
+        "type": "movie"
+      },
+      {
+        "id": 91739,
+        "posterPath": "/kDUEegV4P8odhUTjHE2e2kWMZo3.jpg",
+        "title": "Much Ado About Nothing",
+        "type": "movie"
+      },
+      {
+        "id": 76489,
+        "posterPath": "/b0nNQCL90RGTwjxLEFsFFLQZKNe.jpg",
+        "title": "The Three Stooges",
+        "type": "movie"
+      },
+      {
+        "id": 119738,
+        "posterPath": "/lR1ssqRzslQx9WtTOKnfgqbNB1y.jpg",
+        "title": "Thunderstruck",
+        "type": "movie"
+      },
+      {
+        "id": 6393,
+        "posterPath": "/q3yEyOqJ5e3vAjK70qTnBMnmgYy.jpg",
+        "title": "Taking Care of Business",
+        "type": "movie"
+      },
+      {
+        "id": 35189,
+        "posterPath": "/htJbw1ztW0m7bdJytMMOXWhgHgq.jpg",
+        "title": "The Errand Boy",
+        "type": "movie"
+      },
+      {
+        "id": 408648,
+        "posterPath": "/v3RP6pp6pfRdvch6QioeQvNdMJs.jpg",
+        "title": "Batman and Harley Quinn",
+        "type": "movie"
+      },
+      {
+        "id": 19017,
+        "posterPath": "/8hLvJUBEFFQHgiJIPXywRD9KZft.jpg",
+        "title": "Dirty Mary Crazy Larry",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Abdulaziz Alessa",
+      "Ahmad Amer"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -77,10 +173,46 @@
       "name": "Arabic"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Abdelaziz Al Sikirin",
+      "Abdullah AlDaris",
+      "Mohamad Aldokhei"
+    ],
+    "country": "Saudi Arabia",
+    "director": "Amine Lakhnech",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt38938597",
+    "imdbRating": 4.3,
+    "imdbVotes": 532,
+    "language": "Arabic",
+    "plot": "Failed entrepreneur and struggling dad Sattam finds himself tangled in a madcap scheme when he decides to repay his debts - by kidnapping his own father.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjI2N2YwNjYtNzlmZS00MzAyLWI1YjktOTNkODY0NDA0YTg0XkEyXkFqcGc@._V1_QL75_UY562_CR11,0,380,562_.jpg",
+    "released": "11 Dec 2025",
+    "runtimeMinutes": 86,
+    "writers": [
+      "Abdulaziz Alessa",
+      "Ahmed Amer"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "رهين",
   "overview": "Failed entrepreneur and struggling dad Sattam finds himself tangled in a madcap scheme when he decides to repay his debts — by kidnapping his own father.",
-  "popularity": 1.4606,
+  "popularity": 6.339,
   "posterPath": "/oByEpwQEU0gtSzVO8nVTyu8fmjm.jpg",
+  "primaryTrailer": {
+    "key": "aS2qdsxVAcQ",
+    "language": "en",
+    "name": "Official Trailer [Subtitled]",
+    "official": true,
+    "publishedAt": "2025-12-04",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.4,
   "regionGaps": {
     "AE": {
@@ -116,7 +248,7 @@
     }
   },
   "runtime": 85,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -126,8 +258,11 @@
   "videos": [
     {
       "key": "aS2qdsxVAcQ",
+      "language": "en",
       "name": "Official Trailer [Subtitled]",
       "official": true,
+      "publishedAt": "2025-12-04",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
@@ -144,7 +279,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/movie/1580353/watch?locale=AE",
+      "link": "https://www.themoviedb.org/movie/1580353-rhyn/watch?locale=AE",
       "rent": []
     },
     "GB": {
@@ -163,7 +298,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/movie/1580353/watch?locale=GB",
+      "link": "https://www.themoviedb.org/movie/1580353-rhyn/watch?locale=GB",
       "rent": []
     },
     "US": {
@@ -182,7 +317,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/movie/1580353/watch?locale=US",
+      "link": "https://www.themoviedb.org/movie/1580353-rhyn/watch?locale=US",
       "rent": []
     }
   }

@@ -43,7 +43,96 @@
   "externalIds": {
     "imdbId": "tt29225502"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Ankur Pajni",
+      "Vishal Ranjan Mishra"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 25208,
+        "posterPath": "/xWjoiGvFZPXuBi93reGblvDHIax.jpg",
+        "title": "The Caveman's Valentine",
+        "type": "movie"
+      },
+      {
+        "id": 302528,
+        "posterPath": "/x496Ip0weJYfsEX23eNyzG4MjXV.jpg",
+        "title": "Remember",
+        "type": "movie"
+      },
+      {
+        "id": 33195,
+        "posterPath": "/qH3QzgkqJYcTVs5QoH9SOE80B8q.jpg",
+        "title": "Triage",
+        "type": "movie"
+      },
+      {
+        "id": 65650,
+        "posterPath": "/fJSdqHzpMeCkXMrILYt1SdGN2sL.jpg",
+        "title": "The Good Doctor",
+        "type": "movie"
+      },
+      {
+        "id": 1029827,
+        "posterPath": "/sACyr4aoAiOr97HvevgcxDmOYVL.jpg",
+        "title": "Drishyam 2",
+        "type": "movie"
+      },
+      {
+        "id": 1084409,
+        "posterPath": "/oKsS2mUf87ClNjrruq8s0aXrDSb.jpg",
+        "title": "A Talent for Murder",
+        "type": "movie"
+      },
+      {
+        "id": 40821,
+        "posterPath": "/i90GwuPa58Ndz8CE71sZF6D2jQX.jpg",
+        "title": "Endless Night",
+        "type": "movie"
+      },
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 848123,
+        "posterPath": "/ipn8khVVC4eToWiGf89WF9J5PJn.jpg",
+        "title": "Black Site",
+        "type": "movie"
+      },
+      {
+        "id": 595743,
+        "posterPath": "/6Y9fl8tD1xtyUrOHV2MkCYTpzgi.jpg",
+        "title": "SAS: Red Notice",
+        "type": "movie"
+      },
+      {
+        "id": 46041,
+        "posterPath": "/hWC6UXgbQZ7HNWbsD95F8gIoll5.jpg",
+        "title": "The Quiller Memorandum",
+        "type": "movie"
+      },
+      {
+        "id": 862552,
+        "posterPath": "/1VtHaELqLMovl8EueBWHDtihhzF.jpg",
+        "title": "The Ritual Killer",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Vishal Ranjan Mishra",
+      "Adhir Bhat"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -67,10 +156,34 @@
       "name": "Hindi"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Elena Roxana Maria Fernandes",
+      "Manj Gill",
+      "Sarah Hussain"
+    ],
+    "country": "India",
+    "director": "Vishal Mishra, Ankur Pajni",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Mystery"
+    ],
+    "imdbId": "tt29225502",
+    "language": "Hindi",
+    "plot": "Manav, entangled in an affair and fraud, faces his mistress' ultimatum: leave his wife or face exposure. Desperate, he plots to murder his wife, igniting a manipulative battle for survival while concealing secrets.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTRiMjU0NTktMmI0NS00ZDgwLWI5MjYtMzdhNWE0ZmEwMjRhXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "released": "11 Dec 2026",
+    "writers": [
+      "Adhir Bhat",
+      "Vishal Mishra"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Mr & Mrs Grey",
   "overview": "Beneath the surface of Chahat and Manav’s marriage lies a world of desire, obsession and secrets. As love turns into a dangerous game, the line between what’s right and what’s wrong begins to blur.  Because in their world, nothing is black or white. Everything is Grey.",
-  "popularity": 2.0729,
-  "posterPath": "/a3LQya87k7HyeaCB6vm9jo0thHQ.jpg",
+  "popularity": 1.4065,
+  "posterPath": "/cQH3XPV97MLdJ5oEmWFW66zCJMp.jpg",
   "primaryTrailer": {
     "key": "NyrDdC9stsQ",
     "language": "en",
@@ -105,7 +218,7 @@
   },
   "releaseDates": {},
   "runtime": 111,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

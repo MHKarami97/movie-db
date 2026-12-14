@@ -38,7 +38,108 @@
     "imdbId": "tt32284798",
     "wikidataId": "Q29371221"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/9BAuak729Z4OoXI6R6E5lw5Qx0L.jpg",
+      "/oFsRbP5Jnn48KuSfLorWwi4zDGZ.jpg",
+      "/gieecxMK6asXMYHeNiRjABzDkWr.jpg",
+      "/uKl6TM2dLZ6yNl1xvwSzyaH0Qk5.jpg",
+      "/mqLOjZObeSG8vAbnyepBG6iij2G.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Momoko Seto"
+    ],
+    "networks": [],
+    "posters": [
+      "/6aj55ZHI4bqTyY32gApKixLoJli.jpg",
+      "/ifd4ATI2PDsEu9S8RIlhOfNkxHE.jpg",
+      "/7iANFgxFGX9iXq2Bcbd46JDicHC.jpg",
+      "/3WzSOsrz90sWMAHlQvRerV6dFEs.jpg",
+      "/pz6FwuIqXLuxL3TMgdtEhsJbE9G.jpg",
+      "/3udaZHThsjOjcRtTxgdFhyIOd17.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 580600,
+        "posterPath": "/vwqEIL5SrsZFVvileNe9LuHbJy7.jpg",
+        "title": "Astro Kid",
+        "type": "movie"
+      },
+      {
+        "id": 7450,
+        "posterPath": "/el2iHk3LTJWfEnwrvcRkvWY501G.jpg",
+        "title": "Titan A.E.",
+        "type": "movie"
+      },
+      {
+        "id": 587562,
+        "posterPath": "/ckcn7tYzqVUABxMZhqHUbaSeLKf.jpg",
+        "title": "Two by Two: Overboard!",
+        "type": "movie"
+      },
+      {
+        "id": 594328,
+        "posterPath": "/m5ZGqyTN8BMRO3OApuSWHBfyySg.jpg",
+        "title": "Phineas and Ferb the Movie: Candace Against the Universe",
+        "type": "movie"
+      },
+      {
+        "id": 410113,
+        "posterPath": "/mab5wPeGVjbMyYMzyzfdKKnG9cl.jpg",
+        "title": "The Loud House Movie",
+        "type": "movie"
+      },
+      {
+        "id": 1029119,
+        "posterPath": "/hjVIpMS8gOEaLB87kpgEOqdDCrk.jpg",
+        "title": "Minions & More Volume 1",
+        "type": "movie"
+      },
+      {
+        "id": 789708,
+        "posterPath": "/3vm7LOe7DhkiA7umBhslQy9MdkY.jpg",
+        "title": "Hilda and the Mountain King",
+        "type": "movie"
+      },
+      {
+        "id": 832502,
+        "posterPath": "/i6ye8ueFhVE5pXatgyRrZ83LBD8.jpg",
+        "title": "The Monkey King",
+        "type": "movie"
+      },
+      {
+        "id": 730840,
+        "posterPath": "/efWd3qF4j8SEl83F2ekp1pbCzJZ.jpg",
+        "title": "Trollhunters: Rise of the Titans",
+        "type": "movie"
+      },
+      {
+        "id": 430162,
+        "posterPath": "/cAbP9VEq0JlIngr9DzKIPBz0HY7.jpg",
+        "title": "Revolting Rhymes",
+        "type": "movie"
+      },
+      {
+        "id": 560044,
+        "posterPath": "/9WrMmjdZvpxLQh1tCQ9tOd1asOb.jpg",
+        "title": "The Willoughbys",
+        "type": "movie"
+      },
+      {
+        "id": 537655,
+        "posterPath": "/tmSLN2bNCQ8fEex3rEw7GobJP3Z.jpg",
+        "title": "The Bears' Famous Invasion of Sicily",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Momoko Seto",
+      "Alain Layrac"
+    ]
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -63,17 +164,55 @@
     }
   ],
   "id": 999140,
-  "keywords": [],
+  "keywords": [
+    "woman director"
+  ],
   "languages": [
     {
       "code": "xx",
       "name": "No Language"
     }
   ],
+  "omdb": {
+    "actors": [],
+    "awards": "2 wins & 6 nominations total",
+    "country": "France, Belgium",
+    "director": "Momoko Seto",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family"
+    ],
+    "imdbId": "tt32284798",
+    "imdbRating": 6.2,
+    "imdbVotes": 289,
+    "language": "None",
+    "plot": "Rescued from Earth's nuclear annihilation, four friends crash-land on an unknown planet and courageously set out to locate a new home capable of sustaining their species.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYmE2ZjI4ZWMtYjQ1Zi00ZGY5LWI1ZDAtNmY3NDUxZDIzZDdiXkEyXkFqcGc@._V1_QL75_UY562_CR21,0,380,562_.jpg",
+    "released": "10 Mar 2026",
+    "runtimeMinutes": 76,
+    "writers": [
+      "Frédérique Aït-Touati",
+      "Christian Sardet",
+      "Jean-Marc Dupuy"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Planètes",
   "overview": "Two dandelion balls are the only survivors of a series of nuclear explosions that are destroying the Earth. At the end of their odyssey, they will find a new soil for the survival of their species.",
-  "popularity": 0.9826,
-  "posterPath": "/7iANFgxFGX9iXq2Bcbd46JDicHC.jpg",
+  "popularity": 2.3585,
+  "posterPath": "/ifd4ATI2PDsEu9S8RIlhOfNkxHE.jpg",
+  "primaryTrailer": {
+    "key": "SP4Oh4hOWCs",
+    "language": "en",
+    "name": "DANDELION'S ODYSSEY by Momoko Seto - Trailer",
+    "official": false,
+    "publishedAt": "2025-11-03T10:26:46.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 5.9,
   "regionGaps": {
     "AE": {
@@ -103,14 +242,24 @@
     }
   },
   "runtime": 76,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "Dandelion's Odyssey",
   "translations": {},
   "type": "movie",
-  "videos": [],
+  "videos": [
+    {
+      "key": "SP4Oh4hOWCs",
+      "language": "en",
+      "name": "DANDELION'S ODYSSEY by Momoko Seto - Trailer",
+      "official": false,
+      "publishedAt": "2025-11-03T10:26:46.000Z",
+      "size": 1080,
+      "type": "Trailer"
+    }
+  ],
   "voteCount": 7,
   "watchProviders": {}
 }

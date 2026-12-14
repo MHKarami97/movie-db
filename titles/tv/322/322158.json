@@ -633,7 +633,99 @@
     ]
   },
   "externalIds": {},
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/btB8KpYGTt2umL2rpjfsuz8qDuO.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 50,
+    "lastAirDate": "2026-12-09",
+    "networks": [
+      "Okoo"
+    ],
+    "posters": [
+      "/lnfX3zgfKyhRXCohrE9ONEgB6oi.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 61483,
+        "posterPath": "/3VAfR3qjRM5S88YZbFlkaZrrAz5.jpg",
+        "title": "The Little Prince",
+        "type": "tv"
+      },
+      {
+        "id": 3370,
+        "posterPath": "/scqjDAOkZiswdZwG5Z1C9LKyLwr.jpg",
+        "title": "Eek! The Cat",
+        "type": "tv"
+      },
+      {
+        "id": 10938,
+        "posterPath": "/jfIAxRMSLuMjczB0ezl8L9Ukzfi.jpg",
+        "title": "Bob the Builder",
+        "type": "tv"
+      },
+      {
+        "id": 18351,
+        "posterPath": "/2oxmUFLw7T37G9nKRAV5BtJaHgK.jpg",
+        "title": "Agent Spécial  Oso",
+        "type": "tv"
+      },
+      {
+        "id": 124920,
+        "posterPath": "/bk5bqkQVYC32lozZO6Z0ZLw32jv.jpg",
+        "title": "Rugrats",
+        "type": "tv"
+      },
+      {
+        "id": 16728,
+        "posterPath": "/ycC23EiA1VZ3DWx0v2GwCNycps1.jpg",
+        "title": "The Gumby Show",
+        "type": "tv"
+      },
+      {
+        "id": 2005,
+        "posterPath": "/c6GAZawF8ssx1v8zsunhDNsq8If.jpg",
+        "title": "The New Adventures of Winnie the Pooh",
+        "type": "tv"
+      },
+      {
+        "id": 552,
+        "posterPath": "/l33m47jc4oFmcHhHsNicTR6TBec.jpg",
+        "title": "Higglytown Heroes",
+        "type": "tv"
+      },
+      {
+        "id": 4230,
+        "posterPath": "/jTAQVBNVb9socC2IpjVqZuU4hKr.jpg",
+        "title": "PB&J Otter",
+        "type": "tv"
+      },
+      {
+        "id": 6673,
+        "posterPath": "/8dpk0bjBgX93ZkQxEI1daNSj3OW.jpg",
+        "title": "The Marvelous Misadventures of Flapjack",
+        "type": "tv"
+      },
+      {
+        "id": 7736,
+        "posterPath": "/vHL9EBFqyiT2d4oIxRxjwyg46dI.jpg",
+        "title": "Martha Speaks",
+        "type": "tv"
+      },
+      {
+        "id": 31499,
+        "posterPath": "/sejbZwyIgotzTRH9BdYqMKgtgIp.jpg",
+        "title": "Fish Hooks",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [
     {
@@ -654,14 +746,6 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-12-09",
-    "episodeNumber": 37,
-    "id": 8258113,
-    "name": "Episode 37",
-    "overview": "",
-    "seasonNumber": 1
-  },
-  "nextEpisodeToAir": {
     "airDate": "2026-12-16",
     "episodeNumber": 38,
     "id": 8258116,
@@ -669,9 +753,17 @@
     "overview": "",
     "seasonNumber": 1
   },
+  "nextEpisodeToAir": {
+    "airDate": "2026-12-23",
+    "episodeNumber": 39,
+    "id": 8258119,
+    "name": "Episode 39",
+    "overview": "",
+    "seasonNumber": 1
+  },
   "originalTitle": "Trotro et Zaza",
   "overview": "Trotro and Zaza is an animated series available on Okoo, suitable for children aged 3 to 6, that gently explores the relationship between a brother and sister. Through everyday situations, the series shows how to grow up together, manage emotions, and learn to live with others. Accessible, short, and reassuring, it is designed to support toddlers in their first social development.",
-  "popularity": 0.3077,
+  "popularity": 1.1595,
   "posterPath": "/lnfX3zgfKyhRXCohrE9ONEgB6oi.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -712,7 +804,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2026-04-01",

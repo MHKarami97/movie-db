@@ -5,7 +5,7 @@
       "character": "Self",
       "id": 4393803,
       "name": "Derrick Stroup",
-      "profilePath": null
+      "profilePath": "/w9UMWDoL5xHF6RYHvSRDivLRJXR.jpg"
     }
   ],
   "companies": [],
@@ -14,7 +14,97 @@
   "externalIds": {
     "imdbId": "tt40205709"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/fjOlKObpHK3CzfIMNILmEgrtr6E.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "networks": [],
+    "posters": [
+      "/ALacCRAvVTYFnFrD2sptuNt1Ds.jpg",
+      "/iRJY4fY55hptWqPAb8ooE1qWafB.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1195988,
+        "posterPath": "/hnSCLaB4phSI2B4I3ErUlQ1IGLN.jpg",
+        "title": "Matt Rife: Natural Selection",
+        "type": "movie"
+      },
+      {
+        "id": 17159,
+        "posterPath": "/irVU3PHIdg36Rh8tSKnKCdmHLEO.jpg",
+        "title": "Eddie Murphy Raw",
+        "type": "movie"
+      },
+      {
+        "id": 624932,
+        "posterPath": "/onTLKNYvTQ7f86LQZEj6EAUmpjt.jpg",
+        "title": "Dave Chappelle: Sticks & Stones",
+        "type": "movie"
+      },
+      {
+        "id": 517596,
+        "posterPath": "/ykIpbOWvqx3Jz6oMFss5ldIVkfU.jpg",
+        "title": "Adam Sandler: 100% Fresh",
+        "type": "movie"
+      },
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 1262852,
+        "posterPath": "/5ntu2EZsk1HDaV7OjhZJT7OumSt.jpg",
+        "title": "Jimmy Carr: Natural Born Killer",
+        "type": "movie"
+      },
+      {
+        "id": 1244705,
+        "posterPath": "/qiLCOoJoMrheVzbgrurjp57upf8.jpg",
+        "title": "Adam Sandler: Love You",
+        "type": "movie"
+      },
+      {
+        "id": 459295,
+        "posterPath": "/bvTyPBdS4tiJ4Nv2zPnT9kAjSoD.jpg",
+        "title": "Sarah Silverman: A Speck of Dust",
+        "type": "movie"
+      },
+      {
+        "id": 542694,
+        "posterPath": "/copmXyrJzSCyODgcchPgGAjssk7.jpg",
+        "title": "Bert Kreischer: Secret Time",
+        "type": "movie"
+      },
+      {
+        "id": 185574,
+        "posterPath": "/4roFbQgNik1M8oTN7anqihfNF2i.jpg",
+        "title": "Louis C.K.: Oh My God",
+        "type": "movie"
+      },
+      {
+        "id": 355178,
+        "posterPath": "/bZji0NPuue5QkO9K5ypvb4CoRnj.jpg",
+        "title": "Amy Schumer: Live at the Apollo",
+        "type": "movie"
+      },
+      {
+        "id": 1662958,
+        "posterPath": "/7HDsSxJ4Vve54cNmpk7Qtmai77n.jpg",
+        "title": "Louis C.K.: Ridiculous",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Derrick Stroup"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -23,12 +113,24 @@
     }
   ],
   "id": 1649249,
-  "keywords": [],
+  "keywords": [
+    "stand-up comedy",
+    "stand-up comedian"
+  ],
   "languages": [],
   "originalTitle": "Derrick Stroup: Nostalgic",
   "overview": "Stroup dives into his experience being a '90s kid in rural Alabama and everything that came along with it.",
-  "popularity": 0.2802,
+  "popularity": 0.3689,
   "posterPath": "/iRJY4fY55hptWqPAb8ooE1qWafB.jpg",
+  "primaryTrailer": {
+    "key": "D2l6Ybfwlbg",
+    "language": "en",
+    "name": "Trailer",
+    "official": false,
+    "publishedAt": "2026-02-25",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 5.3,
   "regionGaps": {
     "AE": {
@@ -58,7 +160,7 @@
     }
   },
   "runtime": 57,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -68,8 +170,11 @@
   "videos": [
     {
       "key": "D2l6Ybfwlbg",
+      "language": "en",
       "name": "Trailer",
       "official": false,
+      "publishedAt": "2026-02-25",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

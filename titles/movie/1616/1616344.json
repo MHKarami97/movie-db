@@ -1,20 +1,20 @@
 {
-  "backdropPath": null,
+  "backdropPath": "/sUx48sTDqaQdzsb8aVoziN59re0.jpg",
   "cast": [
     {
-      "character": "",
+      "character": "Sarah",
       "id": 2891991,
       "name": "Hailley Lauren",
       "profilePath": null
     },
     {
-      "character": "",
+      "character": "Sandy",
       "id": 1595615,
       "name": "Kelsey Pribilski",
       "profilePath": "/gM7uNT30FUd0x1JEL1UGWu1LsJr.jpg"
     },
     {
-      "character": "",
+      "character": "Michael",
       "id": 2742144,
       "name": "Tinus Seaux",
       "profilePath": null
@@ -45,13 +45,112 @@
       "name": "United States"
     }
   ],
-  "digitalDate": null,
+  "digitalDate": "2027-01-15",
   "externalIds": {
     "imdbId": "tt39368498",
     "wikidataId": "Q138675653"
   },
-  "fetchedAt": 1795640243421,
-  "gapDays": null,
+  "extra": {
+    "backdrops": [
+      "/sUx48sTDqaQdzsb8aVoziN59re0.jpg",
+      "/fyE42UT6woFDd5T7p63z8hVvUku.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "John Valley"
+    ],
+    "networks": [],
+    "posters": [
+      "/5xxVZDvVPZs4If01S7r9aTCgx5k.jpg",
+      "/atVXkvKZQ6eUOLp3wen6poAnjr5.jpg",
+      "/4P0vgEMvblUUJJU4zf1Uzfwyj65.jpg",
+      "/z3SlnpUxZgBecwpCVaSpYcZf5kR.jpg",
+      "/nWahGgsOnM5Ukz1bOsQepLqj48.jpg",
+      "/wOyMV79c8quamAwuN4xIcGGtLgh.jpg",
+      "/jiXUkCCd3mcr2Au8RcDYGuaQImc.jpg",
+      "/wQnr70YBj0An1WNsQmlLB4EM3aL.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 517116,
+        "posterPath": "/haQSrjFlq30I60UVN1VsB6uRwKM.jpg",
+        "title": "Haunt",
+        "type": "movie"
+      },
+      {
+        "id": 16342,
+        "posterPath": "/vTyc2ahe0qq7BVBlPD3L4zAl7WU.jpg",
+        "title": "The Children",
+        "type": "movie"
+      },
+      {
+        "id": 543917,
+        "posterPath": "/u9UfbDVilnhT3fa82aTFs3O0TsA.jpg",
+        "title": "Bloodline",
+        "type": "movie"
+      },
+      {
+        "id": 801937,
+        "posterPath": "/xCdSd7NnRdnL8DGLVhI95WhUNoi.jpg",
+        "title": "Silent Night, Deadly Night",
+        "type": "movie"
+      },
+      {
+        "id": 8461,
+        "posterPath": "/zs92sAOh3Q0kDIJkgaJFTBzSFka.jpg",
+        "title": "Funny Games",
+        "type": "movie"
+      },
+      {
+        "id": 696605,
+        "posterPath": "/sfKY55tfwyg0D0m9aWibmRoKLq4.jpg",
+        "title": "What Josiah Saw",
+        "type": "movie"
+      },
+      {
+        "id": 167032,
+        "posterPath": "/x9DzkDWp8O82Wzxk6otuD9bce9a.jpg",
+        "title": "Curse of Chucky",
+        "type": "movie"
+      },
+      {
+        "id": 1081208,
+        "posterPath": "/kz6oqKyKCjmR8V1JdnF9brp9DSn.jpg",
+        "title": "The Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 138943,
+        "posterPath": "/e2zef4gFoNsqfUIHVs9b3QrMxSu.jpg",
+        "title": "Daddy's Little Girl",
+        "type": "movie"
+      },
+      {
+        "id": 257117,
+        "posterPath": "/sbLeLo1cfJW2ySXslEA6G7y0vb0.jpg",
+        "title": "Blood Punch",
+        "type": "movie"
+      },
+      {
+        "id": 56669,
+        "posterPath": "/gHQCFroGpj3Tj4PIU5qFu3ZnVVu.jpg",
+        "title": "Hider in the House",
+        "type": "movie"
+      },
+      {
+        "id": 601844,
+        "posterPath": "/9wqKF883Kn9c0SZV4ZmkIkFhBLh.jpg",
+        "title": "Becky",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "John Valley"
+    ]
+  },
+  "fetchedAt": 1797565041235,
+  "gapDays": 0,
   "genres": [
     {
       "id": 27,
@@ -63,7 +162,11 @@
     }
   ],
   "id": 1616344,
-  "keywords": [],
+  "keywords": [
+    "childhood trauma",
+    "neighbor",
+    "dollhouse"
+  ],
   "languages": [
     {
       "code": "en",
@@ -72,8 +175,17 @@
   ],
   "originalTitle": "American Dollhouse",
   "overview": "Caught between a grotesque Christmas fantasy and her own childhood trauma, a woman's search for a fresh start in her hometown is violently interrupted by a psychopathic neighbor.",
-  "popularity": 0.7315,
-  "posterPath": "/4P0vgEMvblUUJJU4zf1Uzfwyj65.jpg",
+  "popularity": 1.6153,
+  "posterPath": "/5xxVZDvVPZs4If01S7r9aTCgx5k.jpg",
+  "primaryTrailer": {
+    "key": "z1WqvHQP75k",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-11-21",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -92,26 +204,43 @@
       "theatricalDate": null
     },
     "US": {
-      "digitalDate": null,
-      "gapDays": null,
+      "digitalDate": "2027-01-15",
+      "gapDays": 0,
       "theatricalDate": "2027-01-15"
     }
   },
   "releaseDates": {
+    "CN": {
+      "premiere": "2026-12-11"
+    },
+    "GB": {
+      "premiere": "2026-12-12"
+    },
     "US": {
+      "digital": "2027-01-15",
       "premiere": "2026-03-14",
-      "theatrical": "2027-01-15"
+      "theatricalLimited": "2027-01-15"
     }
   },
   "runtime": 87,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
-  "tagline": "",
+  "tagline": "There are bad neighbors everywhere.",
   "theatricalDate": "2027-01-15",
   "title": "American Dollhouse",
   "translations": {},
   "type": "movie",
-  "videos": [],
+  "videos": [
+    {
+      "key": "z1WqvHQP75k",
+      "language": "en",
+      "name": "Official Trailer",
+      "official": true,
+      "publishedAt": "2026-11-21",
+      "size": 1080,
+      "type": "Trailer"
+    }
+  ],
   "voteCount": 0,
   "watchProviders": {}
 }

@@ -60,6 +60,12 @@
       "id": 225163,
       "name": "Pitobash",
       "profilePath": "/p6BMCwXziu3tiqOfXYbHaS3ZZX1.jpg"
+    },
+    {
+      "character": "",
+      "id": 130680,
+      "name": "Sameer Kochhar",
+      "profilePath": "/77iaZ0mxIMVWYlwSd9LhcJ5rVOx.jpg"
     }
   ],
   "companies": [
@@ -80,7 +86,112 @@
     "imdbId": "tt47657999",
     "wikidataId": "Q141682667"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/faJB8DXU0LXwq5ebMLj5drz8S4N.jpg",
+      "/sKb5B0bhh0VAkpj0eWUQM5QJFBM.jpg",
+      "/iAyOkcRfsGQ0tM8YUNfxmWsz2Lv.jpg",
+      "/tYYCsmVYr1bobqBl1FGer84SSHl.jpg",
+      "/k1iWfhjB4XefNkhcJQ6uuALtPRP.jpg"
+    ],
+    "certification": "PG-13",
+    "creators": [],
+    "directors": [
+      "Dhruv Tripathi"
+    ],
+    "homepage": "https://www.netflix.com/title/81917272",
+    "networks": [],
+    "posters": [
+      "/lTk3vHkDKQ6gPS3gwG1szei4rU1.jpg",
+      "/s2hijfDW33tXhqRR7uxha2houbL.jpg",
+      "/xVabS4lTi6IMscr2FOucxydE6ZD.jpg",
+      "/7Ncfrt43mLLFB8yWcWON8imHr0Q.jpg",
+      "/Mg3Dv3qA3TBwdlw0bHZgmNxmCo.jpg",
+      "/dvfjjRf50ij2AEKxFoUhXJLKYeI.jpg",
+      "/tw4Y5g7Nb3beoNIiPfhlHrSe0j7.jpg",
+      "/zVPMcRmJgvliugMfk3S7hMb00rK.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 581361,
+        "posterPath": "/eKpzbERuhogYTwI3PwfVsAHXnuO.jpg",
+        "title": "Badla",
+        "type": "movie"
+      },
+      {
+        "id": 46041,
+        "posterPath": "/hWC6UXgbQZ7HNWbsD95F8gIoll5.jpg",
+        "title": "The Quiller Memorandum",
+        "type": "movie"
+      },
+      {
+        "id": 14590,
+        "posterPath": "/sYiasULoMJj84A5zheNyChGuhHY.jpg",
+        "title": "Shadow of the Thin Man",
+        "type": "movie"
+      },
+      {
+        "id": 854467,
+        "posterPath": "/8y1rfKHot8DF0cQhGvKXtYsMjNx.jpg",
+        "title": "Indemnity",
+        "type": "movie"
+      },
+      {
+        "id": 16759,
+        "posterPath": "/5TVniqOcXh3nKHVyVys1nUjgrgO.jpg",
+        "title": "Five Minutes of Heaven",
+        "type": "movie"
+      },
+      {
+        "id": 13534,
+        "posterPath": "/31pWUvnGn8ldxj4O95UuH1SOtLm.jpg",
+        "title": "How to Rob a Bank",
+        "type": "movie"
+      },
+      {
+        "id": 404733,
+        "posterPath": "/a0hTRjis1cxwmjOuBaS7WdDG3dj.jpg",
+        "title": "Overdrive",
+        "type": "movie"
+      },
+      {
+        "id": 32080,
+        "posterPath": "/xmpzuTWUEiVPsRz7kKXijNISUNq.jpg",
+        "title": "The Seven-Ups",
+        "type": "movie"
+      },
+      {
+        "id": 27590,
+        "posterPath": "/8qHvL1w0NYemVeppB1UKlAd1pS0.jpg",
+        "title": "Gotcha!",
+        "type": "movie"
+      },
+      {
+        "id": 878183,
+        "posterPath": "/jhlc1nsD8nnnGymEFaZ0twMH6M6.jpg",
+        "title": "The Independent",
+        "type": "movie"
+      },
+      {
+        "id": 28696,
+        "posterPath": "/yVbBTzr6hkTZBNCr01RKXcTyfGu.jpg",
+        "title": "The Wild One",
+        "type": "movie"
+      },
+      {
+        "id": 1001783,
+        "posterPath": "/fEYfXyWhFJScE0I5rHsS2JxIiPP.jpg",
+        "title": "LaRoy, Texas",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Dhruv Tripathi",
+      "Mihir Jadhav"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -93,7 +204,9 @@
     }
   ],
   "id": 1389172,
-  "keywords": [],
+  "keywords": [
+    "hindi"
+  ],
   "languages": [
     {
       "code": "hi",
@@ -127,7 +240,7 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "रिपोर्टिंग लाइव",
   "overview": "A young reporter and her reluctant cameraman chase a story, only to get entangled in an illegal sand-mining racket run by a ruthless syndicate.",
-  "popularity": 3.5758,
+  "popularity": 2.707,
   "posterPath": "/xVabS4lTi6IMscr2FOucxydE6ZD.jpg",
   "primaryTrailer": {
     "key": "GgGNG9XEJds",
@@ -167,7 +280,7 @@
     }
   },
   "runtime": 116,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Some stories refuse to be buried.",
   "theatricalDate": null,

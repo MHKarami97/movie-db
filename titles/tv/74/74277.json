@@ -204,8 +204,8 @@
       {
         "airDate": "2026-09-11",
         "episodeNumber": 24,
-        "name": "Episode 24",
-        "overview": "",
+        "name": "A Small General Store in Rural Hokkaido",
+        "overview": "A general store in Hokkaido sells food, gas and necessities. Students working at a dairy farm, a woman with her cat, veterinarians and more drop by. Join us for three days of smiles and struggles.",
         "stillPath": "/mhuSkcKvB4R4atmMY6ejIchrk9i.jpg",
         "voteAverage": 0
       },
@@ -248,6 +248,22 @@
         "overview": "",
         "stillPath": "/q3m2I9Q0FUXPgfn2rWxGDsv70K5.jpg",
         "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-04",
+        "episodeNumber": 30,
+        "name": "Episode 30",
+        "overview": "",
+        "stillPath": "/gqtZlhVGyKRLkgFYFhIl8DhtOjP.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-11",
+        "episodeNumber": 31,
+        "name": "Episode 31",
+        "overview": "",
+        "stillPath": "/zqdJtDTFxTcCnCvr3TRp3ysjwKw.jpg",
+        "voteAverage": 0
       }
     ]
   },
@@ -255,7 +271,101 @@
     "imdbId": "tt2821850",
     "wikidataId": "Q11322583"
   },
-  "fetchedAt": 1795894022649,
+  "extra": {
+    "backdrops": [
+      "/ddOkqXXGtJIKFP2O3MYmpGlPyic.jpg",
+      "/kq9cFwaFzhJjl2UEsoQVHFBw3C8.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 507,
+    "homepage": "https://www.web.nhk/tv/an/72hours/pl/series-tep-W3W8WRN8M3",
+    "lastAirDate": "2026-12-11",
+    "networks": [
+      "NHK G"
+    ],
+    "posters": [
+      "/iQO83tdISeenWmtG3wp6EteuGfZ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 102905,
+        "posterPath": "/3wY1EwinwrtpNZCwFmpDHZ5ISaK.jpg",
+        "title": "History 101",
+        "type": "tv"
+      },
+      {
+        "id": 292130,
+        "posterPath": "/atok9lbfro3hZxGTlaJZWN0BWRM.jpg",
+        "title": "Mr. Scorsese",
+        "type": "tv"
+      },
+      {
+        "id": 226135,
+        "posterPath": "/o9KmWrG9rbFhB7jWW4vFHTmqv28.jpg",
+        "title": "Arnold",
+        "type": "tv"
+      },
+      {
+        "id": 4994,
+        "posterPath": "/8R9gswhn3Cpul7dmjMpLv4aPYrK.jpg",
+        "title": "Biography",
+        "type": "tv"
+      },
+      {
+        "id": 15069,
+        "posterPath": "/orhckEZ9DR4uqsMwHDwKFtQ2jNw.jpg",
+        "title": "American Masters",
+        "type": "tv"
+      },
+      {
+        "id": 69763,
+        "posterPath": "/zkKBSwq8ViK88rNT1QSzQaaA4vu.jpg",
+        "title": "Mind Field",
+        "type": "tv"
+      },
+      {
+        "id": 101978,
+        "posterPath": "/qwc5RFNadL7YYtMfly58AjYUA50.jpg",
+        "title": "Disney Gallery / Star Wars: The Mandalorian",
+        "type": "tv"
+      },
+      {
+        "id": 83247,
+        "posterPath": "/35sVWjQKLdJpxtTuHI79pW4e5IC.jpg",
+        "title": "Haunted",
+        "type": "tv"
+      },
+      {
+        "id": 110818,
+        "posterPath": "/guk68CC6hiDKtHm8LUB9tnHXCHc.jpg",
+        "title": "Earth at Night in Colour",
+        "type": "tv"
+      },
+      {
+        "id": 1056,
+        "posterPath": "/3TAO5VgSyICVTL5Hvv6L4V12nig.jpg",
+        "title": "Doctor Who Confidential",
+        "type": "tv"
+      },
+      {
+        "id": 3562,
+        "posterPath": "/giUBXYnDAaJgNqA6iE3BMVE2EHp.jpg",
+        "title": "NOVA",
+        "type": "tv"
+      },
+      {
+        "id": 115391,
+        "posterPath": "/xk87pgtyn7Kib8iV8yhmH0CnsWx.jpg",
+        "title": "Surviving Death",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 17,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -264,7 +374,15 @@
     }
   ],
   "id": 74277,
-  "keywords": [],
+  "keywords": [
+    "slice of life",
+    "personal stories",
+    "everyday people",
+    "life and times",
+    "street interview",
+    "everyday life",
+    "everyday challenges"
+  ],
   "languages": [
     {
       "code": "ja",
@@ -272,10 +390,10 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-11-06",
-    "episodeNumber": 29,
-    "id": 8100911,
-    "name": "Episode 29",
+    "airDate": "2026-12-11",
+    "episodeNumber": 31,
+    "id": 8252702,
+    "name": "Episode 31",
     "overview": "",
     "seasonNumber": 17
   },
@@ -296,8 +414,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "ドキュメント72時間",
   "overview": "An unusual documentary series that delves into human dramas through chance encounters with ordinary people at selected spots. Filmed over 72 hours in a single location, the show captures glimpses into people's lives as they open up and share their stories.",
-  "popularity": 29.0428,
+  "popularity": 31.6797,
   "posterPath": "/iQO83tdISeenWmtG3wp6EteuGfZ.jpg",
+  "primaryTrailer": null,
   "rating": 8.5,
   "regionGaps": {
     "AE": {
@@ -336,7 +455,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2006-10-03",
@@ -468,7 +587,7 @@
     },
     {
       "airDate": "2026-01-09",
-      "episodeCount": 29,
+      "episodeCount": 31,
       "name": "2026",
       "overview": "",
       "posterPath": "/oJ4qbC3lCRWgalOKOEC1UTHVLk.jpg",
@@ -484,8 +603,11 @@
   "videos": [
     {
       "key": "DEGrQ5RuxgM",
+      "language": "en",
       "name": "Document 72 Hours",
       "official": false,
+      "publishedAt": "2020-07-23T09:41:40.000Z",
+      "size": 1080,
       "type": "Clip"
     }
   ],

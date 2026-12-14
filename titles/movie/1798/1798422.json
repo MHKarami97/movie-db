@@ -60,6 +60,12 @@
       "id": 1406716,
       "name": "Kohki Okada",
       "profilePath": "/3hnnNYqqq88lSwP6jTillNoaQvc.jpg"
+    },
+    {
+      "character": "",
+      "id": 5711997,
+      "name": "Eriko Matsuo",
+      "profilePath": null
     }
   ],
   "companies": [],
@@ -71,7 +77,96 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/jO4BHlMbzJ0y98DJ4K5ayoVTPFK.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Yoshihiro Tamura"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 27874,
+        "posterPath": "/mMES5XApmhBmc06RxsT1a0DmUHQ.jpg",
+        "title": "A Wrinkle in Time",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 82631,
+        "posterPath": "/7Repugxu8BQXMYSGpzqRrBjFRna.jpg",
+        "title": "Won't Back Down",
+        "type": "movie"
+      },
+      {
+        "id": 544415,
+        "posterPath": "/416Pzzz2xzkSEOdiGMz1EOrKcBm.jpg",
+        "title": "Tigertail",
+        "type": "movie"
+      },
+      {
+        "id": 940139,
+        "posterPath": "/79euHUJJtfgeGU63ef38KtNjXEn.jpg",
+        "title": "Here",
+        "type": "movie"
+      },
+      {
+        "id": 16056,
+        "posterPath": "/mkKSPO5CuYogooyUzRlNckoJTkd.jpg",
+        "title": "Winged Creatures",
+        "type": "movie"
+      },
+      {
+        "id": 122734,
+        "posterPath": "/5U7p8I2XDVXJKHoWpBrcNv8Hgh8.jpg",
+        "title": "The Wings of the Kirin",
+        "type": "movie"
+      },
+      {
+        "id": 829503,
+        "posterPath": "/xP1GXV1gms9b5BpHZP7S8qs8FO.jpg",
+        "title": "Gigi & Nate",
+        "type": "movie"
+      },
+      {
+        "id": 413337,
+        "posterPath": "/uLH92vwvTlOjnSCG5JqJtH1fT9p.jpg",
+        "title": "Girl in the Box",
+        "type": "movie"
+      },
+      {
+        "id": 692989,
+        "posterPath": "/lv8OxXYRQRfA08YJt6eatbPnzcT.jpg",
+        "title": "Lorelei",
+        "type": "movie"
+      },
+      {
+        "id": 227156,
+        "posterPath": "/dul62Av4pgi5x8LP7ELHzNyka9Z.jpg",
+        "title": "The Giver",
+        "type": "movie"
+      },
+      {
+        "id": 295237,
+        "posterPath": "/2FiIO8LD1Nla75SBcO7psMdskOs.jpg",
+        "title": "The Assault",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Yoshihiro Tamura"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -80,7 +175,9 @@
     }
   ],
   "id": 1798422,
-  "keywords": [],
+  "keywords": [
+    "based on novel or book"
+  ],
   "languages": [
     {
       "code": "ja",
@@ -89,8 +186,9 @@
   ],
   "originalTitle": "認知症世界の歩き方",
   "overview": "Yutaka, a cheerful 70-year-old living with dementia, no longer recognizes his estranged son, Yuki. Together, they journey to their former family home, encountering the mysterious world Yutaka experiences along the way. As forgotten memories and family wounds resurface, father and son gradually begin to reconnect.",
-  "popularity": 0.949,
+  "popularity": 1.3463,
   "posterPath": "/uBFPb9o9lUd6ijeKHEAYzfqlMZQ.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -116,8 +214,8 @@
   },
   "releaseDates": {},
   "runtime": 94,
-  "schemaVersion": 2,
-  "status": "Post Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "A Journey into the World of Dementia",

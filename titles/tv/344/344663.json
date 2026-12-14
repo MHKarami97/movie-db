@@ -1,8 +1,104 @@
 {
-  "backdropPath": null,
-  "cast": [],
-  "companies": [],
-  "countries": [],
+  "backdropPath": "/8ft5vyr1hB3FIzdrkh9ZFLVcpCu.jpg",
+  "cast": [
+    {
+      "character": "",
+      "id": 1294991,
+      "name": "Eve Ringuette",
+      "profilePath": "/9pnLWL4ZAeIks2mSPdBif0tNCRb.jpg"
+    },
+    {
+      "character": "",
+      "id": 4117077,
+      "name": "Océane Kitura Bohémier-Tootoo",
+      "profilePath": "/jbW2NFpw9bSYR5olTdg9UXgzKCU.jpg"
+    },
+    {
+      "character": "",
+      "id": 1157124,
+      "name": "Samian",
+      "profilePath": "/zBlYqkb0S4S28ZVFBDjQCu2VRcn.jpg"
+    },
+    {
+      "character": "",
+      "id": 6248420,
+      "name": "Charles Bender",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 557605,
+      "name": "Sandrine Bisson",
+      "profilePath": "/ikOoU2vbyQPGbXH4hM0MQQ72V2W.jpg"
+    },
+    {
+      "character": "",
+      "id": 977695,
+      "name": "Dominique Pétin",
+      "profilePath": "/ynTlx6exbHOgBWWx7135RoMrD4z.jpg"
+    },
+    {
+      "character": "",
+      "id": 1658206,
+      "name": "Pierre-Paul Alain",
+      "profilePath": "/oOdFGqstN46A7QRQAlJGwyOEQDg.jpg"
+    },
+    {
+      "character": "",
+      "id": 3037560,
+      "name": "Rashel Bessette",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 3286482,
+      "name": "Jessica Larsen",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 2879678,
+      "name": "Soleil Launière",
+      "profilePath": "/30ikYAr4lgnDchtLe4CgokC58uK.jpg"
+    },
+    {
+      "character": "",
+      "id": 1294994,
+      "name": "Kathia Rock",
+      "profilePath": "/6pLlkMfbXGWNok15cykoUDQ9cyW.jpg"
+    },
+    {
+      "character": "",
+      "id": 201086,
+      "name": "Martin David Peters",
+      "profilePath": "/jUONOt6r45gUGMskeXf9ZrBnIGU.jpg"
+    },
+    {
+      "character": "",
+      "id": 1029887,
+      "name": "Jean-François Pichette",
+      "profilePath": "/f5Rkz9o6fAc1HctNcqJarflU7lH.jpg"
+    },
+    {
+      "character": "",
+      "id": 1293483,
+      "name": "Jean-François Nadeau",
+      "profilePath": "/tGR71qFpAf5GBJcJS926ZjXtH0G.jpg"
+    }
+  ],
+  "companies": [
+    {
+      "id": 64324,
+      "logoPath": "/5mhgTCow1DvznQsrv9yk8Rffj4g.png",
+      "name": "Nish Media"
+    }
+  ],
+  "countries": [
+    {
+      "code": "CA",
+      "name": "Canada"
+    }
+  ],
   "digitalDate": "2027-01-06",
   "episodes": {
     "1": [
@@ -91,12 +187,128 @@
   "externalIds": {
     "imdbId": "tt43711570"
   },
-  "fetchedAt": 1796449134621,
+  "extra": {
+    "backdrops": [
+      "/8ft5vyr1hB3FIzdrkh9ZFLVcpCu.jpg"
+    ],
+    "creators": [
+      "Sonia Bonspille Boileau"
+    ],
+    "directors": [
+      "Sonia Bonspille Boileau",
+      "Jason Brennan"
+    ],
+    "episodesCount": 10,
+    "networks": [
+      "ICI Radio-Canada Télé",
+      "Aboriginal Peoples Television Network",
+      "ICI TOU.TV"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 341,
+        "posterPath": "/u49srJvTHKlgdakN4SQzFysfBlu.jpg",
+        "title": "Brothers and Sisters",
+        "type": "tv"
+      },
+      {
+        "id": 107365,
+        "posterPath": "/j8tbXWXrL15RucA6H4khq87dEXa.jpg",
+        "title": "Bel-Air",
+        "type": "tv"
+      },
+      {
+        "id": 33155,
+        "posterPath": "/m0lZo55EY4Mxf5MdkYoVoIkOR8W.jpg",
+        "title": "Offspring",
+        "type": "tv"
+      },
+      {
+        "id": 15354,
+        "posterPath": "/iGaEgeloGtoiNYYgyRMlEnEW58m.jpg",
+        "title": "Storm Over Paradise",
+        "type": "tv"
+      },
+      {
+        "id": 21762,
+        "posterPath": "/9KjKLJrrUI1sU9bNsQaQ5H8kTyY.jpg",
+        "title": "Parenthood",
+        "type": "tv"
+      },
+      {
+        "id": 269,
+        "posterPath": "/sOrelBaAhp7DZbPTivDwKEyPslC.jpg",
+        "title": "One Tree Hill",
+        "type": "tv"
+      },
+      {
+        "id": 2489,
+        "posterPath": "/gEXvWTXCQogRIKlUWBLrj5ihOWi.jpg",
+        "title": "Bleak House",
+        "type": "tv"
+      },
+      {
+        "id": 881,
+        "posterPath": "/7Zm7epVFEovMEVLpM6FvrjhaNXn.jpg",
+        "title": "Days of Our Lives",
+        "type": "tv"
+      },
+      {
+        "id": 2595,
+        "posterPath": "/ohcRf8CyVpQiUw2ZTmGQ2I4fH8D.jpg",
+        "title": "Knots Landing",
+        "type": "tv"
+      },
+      {
+        "id": 90399,
+        "posterPath": "/yZR31jvMgGwG4i0Z6Jee2iRUHyI.jpg",
+        "title": "Ambitions",
+        "type": "tv"
+      },
+      {
+        "id": 100575,
+        "posterPath": "/c2sBZga1A6cQnKfsDjSXddhmkad.jpg",
+        "title": "Tyler Perry's Ruthless",
+        "type": "tv"
+      },
+      {
+        "id": 259702,
+        "posterPath": "/yb682O0KCZlS5qRydxOytO5A6co.jpg",
+        "title": "The House of the Spirits",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": [
+      "Sonia Bonspille Boileau",
+      "Suzie Bouchard"
+    ]
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
   "id": 344663,
-  "keywords": [],
-  "languages": [],
+  "keywords": [
+    "indigenous",
+    "quebec"
+  ],
+  "languages": [
+    {
+      "code": "cr",
+      "name": "Cree"
+    },
+    {
+      "code": "fr",
+      "name": "French"
+    }
+  ],
   "lastEpisodeToAir": null,
   "nextEpisodeToAir": {
     "airDate": "2027-01-06",
@@ -106,10 +318,30 @@
     "overview": "",
     "seasonNumber": 1
   },
+  "omdb": {
+    "actors": [
+      "Léonard Dinello",
+      "Karl Graboshas",
+      "Océane Kitura Bohémier-Tootoo"
+    ],
+    "country": "Canada",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt43711570",
+    "language": "French",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZWY1NjhmZjctMWZjYy00ZTA2LWI2YTUtZDZjYjkwOWFlNzAwXkEyXkFqcGc@._V1_QL75_UX280_CR0,24,280,280_.jpg",
+    "released": "01 Jan 2027",
+    "writers": [],
+    "year": "2027–"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Kadebwe",
-  "overview": "",
-  "popularity": 1.3766,
+  "overview": "Reunited after their father's death, Rachel, Nathan, and Nibi inherit a hunting lodge on the condition that they decide its future together. They will discover that their legacy extends far beyond the family.",
+  "popularity": 3.0042,
   "posterPath": null,
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -148,7 +380,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2027-01-06",

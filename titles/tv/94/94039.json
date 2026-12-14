@@ -60,6 +60,18 @@
       "id": 2156554,
       "name": "Meme Yan",
       "profilePath": "/8Gf8Ji8CKJ3lhnKlnYM2ZpDOIXy.jpg"
+    },
+    {
+      "character": "观音大士 (voice)",
+      "id": 2121612,
+      "name": "Li Xiaomeng",
+      "profilePath": "/1YzRTxk9u9MKiNqZctSnOQA6FUq.jpg"
+    },
+    {
+      "character": "Ao Lie (voice)",
+      "id": 1837238,
+      "name": "Baomu Zhongyang",
+      "profilePath": "/ivP7HNs61U6LFWmqXE2zEUIbwph.jpg"
     }
   ],
   "companies": [
@@ -84,7 +96,101 @@
   "externalIds": {
     "wikidataId": "Q55252170"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/1BOhfoHofz8bso0fQTvXFuEd30O.jpg",
+      "/uEl4qC1lJQpsb4QtmQTdQL0tJQz.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 169,
+    "homepage": "https://space.bilibili.com/32741563",
+    "lastAirDate": "2026-07-14",
+    "networks": [
+      "bilibili",
+      "Tencent Video"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 4585,
+        "posterPath": "/yAWGCy2lklxLQTDFgG1UFcwyp8D.jpg",
+        "title": "Tripping the Rift",
+        "type": "tv"
+      },
+      {
+        "id": 67063,
+        "posterPath": "/i3Vg5SKaWWNjMvK3CsuK5itIrzG.jpg",
+        "title": "Hitori No Shita - The Outcast",
+        "type": "tv"
+      },
+      {
+        "id": 39373,
+        "posterPath": "/ieGCVoyOkOo6jNPM9v1L6jGiM0N.jpg",
+        "title": "Red vs. Blue",
+        "type": "tv"
+      },
+      {
+        "id": 101172,
+        "posterPath": "/dShQsQFLSivwCIRjC7crsnznPXY.jpg",
+        "title": "Swallowed Star",
+        "type": "tv"
+      },
+      {
+        "id": 97645,
+        "posterPath": "/nuBD4dlO7gfg4RhW0sS0pTeiYRc.jpg",
+        "title": "Solar Opposites",
+        "type": "tv"
+      },
+      {
+        "id": 50137,
+        "posterPath": "/pTLBkalS00rc9FSxgdt4bcwWdvH.jpg",
+        "title": "RWBY",
+        "type": "tv"
+      },
+      {
+        "id": 68135,
+        "posterPath": "/xsSPE6wCiqWDRVibF9jDmLjG438.jpg",
+        "title": "To Be Hero",
+        "type": "tv"
+      },
+      {
+        "id": 94252,
+        "posterPath": "/9uEmYSgYIMBEIN82VAlqZnatpxJ.jpg",
+        "title": "Human Resources",
+        "type": "tv"
+      },
+      {
+        "id": 219543,
+        "posterPath": "/bB3G6Ug1jfsOUptb0RJsqrgMVta.jpg",
+        "title": "Creature Commandos",
+        "type": "tv"
+      },
+      {
+        "id": 259819,
+        "posterPath": "/iCtbr0sIdaKZjhQH3Wr7hW6A1IU.jpg",
+        "title": "Rooster Fighter",
+        "type": "tv"
+      },
+      {
+        "id": 102788,
+        "posterPath": "/txl5QH4S5ZfwteAVBY4nteYxzxD.jpg",
+        "title": "Fog Hill of Five Elements",
+        "type": "tv"
+      },
+      {
+        "id": 1126,
+        "posterPath": "/ztbEMJuGfj3QmceGTiwI7kFwBok.jpg",
+        "title": "Happy Tree Friends",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 4,
+    "writers": []
+  },
+  "fetchedAt": 1798086794082,
   "gapDays": null,
   "genres": [
     {
@@ -101,11 +207,17 @@
     }
   ],
   "id": 94039,
-  "keywords": [],
+  "keywords": [
+    "monster",
+    "office worker",
+    "based on manhua",
+    "fantasy",
+    "donghua"
+  ],
   "languages": [
     {
       "code": "zh",
-      "name": "Mandarin"
+      "name": "Chinese"
     }
   ],
   "lastEpisodeToAir": {
@@ -119,8 +231,9 @@
   "nextEpisodeToAir": null,
   "originalTitle": "非人哉",
   "overview": "",
-  "popularity": 24.429,
+  "popularity": 26.3203,
   "posterPath": "/doKJa4rZoSbMskhe9RdJODSwFvS.jpg",
+  "primaryTrailer": null,
   "rating": 8.4,
   "regionGaps": {
     "AE": {
@@ -159,7 +272,7 @@
     }
   },
   "runtime": 5,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2017-12-11",

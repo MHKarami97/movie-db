@@ -84,7 +84,101 @@
   "externalIds": {
     "imdbId": "tt27666105"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [
+      "/ujGHkDGzZLS9PL3GFa2v3BW7tIP.jpg",
+      "/jOjOXwD8boH6ZRe6JzoVSrlAnEz.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Alex Ferrufino"
+    ],
+    "networks": [],
+    "posters": [
+      "/pOdwaXV1w3vvTn1s7FTvqBQIDp.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 512239,
+        "posterPath": "/elf6HOIOAwMlxc4ZBsprEc5VQHc.jpg",
+        "title": "The Corrupted",
+        "type": "movie"
+      },
+      {
+        "id": 938150,
+        "posterPath": "/rBZA12Hf4yZZgud6iPuFU49L7zk.jpg",
+        "title": "Wardriver",
+        "type": "movie"
+      },
+      {
+        "id": 893086,
+        "posterPath": "/mXJ2xI7B0Z9WxDjyv18anPsOxeE.jpg",
+        "title": "The Good Neighbor",
+        "type": "movie"
+      },
+      {
+        "id": 19092,
+        "posterPath": "/u23m3ILOMFRj0J7fKbmkioZPSqt.jpg",
+        "title": "Above the Rim",
+        "type": "movie"
+      },
+      {
+        "id": 20802,
+        "posterPath": "/sM9YZqppgCfVtFRX1eAgaaeaJQx.jpg",
+        "title": "Freebie and the Bean",
+        "type": "movie"
+      },
+      {
+        "id": 28699,
+        "posterPath": "/xPlQikmoHV1Rt1n0lwVYXkbWR0I.jpg",
+        "title": "Underworld U.S.A.",
+        "type": "movie"
+      },
+      {
+        "id": 531503,
+        "posterPath": "/weAvkxl0dnPevIKD8fwHjiOi6tc.jpg",
+        "title": "Point Blank",
+        "type": "movie"
+      },
+      {
+        "id": 13058,
+        "posterPath": "/pKyfNRTkpY5MmoAOCvL2ZmPoPn1.jpg",
+        "title": "Adulthood",
+        "type": "movie"
+      },
+      {
+        "id": 240916,
+        "posterPath": "/n0BUpxa6E8PYoZWbx5g6CxbdalX.jpg",
+        "title": "Reasonable Doubt",
+        "type": "movie"
+      },
+      {
+        "id": 899294,
+        "posterPath": "/5NpXoAi3nEQkEgLO09nmotPfyNa.jpg",
+        "title": "Frank and Penelope",
+        "type": "movie"
+      },
+      {
+        "id": 846956,
+        "posterPath": "/gMtIlf5hq9RwiUtq8dFdrX8aRGK.jpg",
+        "title": "Rogue Agent",
+        "type": "movie"
+      },
+      {
+        "id": 1659087,
+        "posterPath": "/9ISjrhA38HpSSGtfiCk8lpziC3K.jpg",
+        "title": "180",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Gilbert Milam Jr.",
+      "David Mansanalez"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": null,
   "genres": [
     {
@@ -97,16 +191,50 @@
     }
   ],
   "id": 1248230,
-  "keywords": [],
+  "keywords": [
+    "san francisco, california",
+    "coming of age"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Reed Shannon",
+      "Quincy Brooks",
+      "Zakee Brooks"
+    ],
+    "awards": "1 win & 1 nomination total",
+    "country": "United States",
+    "director": "Berner, Alex Ferrufino",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "imdbId": "tt27666105",
+    "imdbRating": 5.3,
+    "imdbVotes": 80,
+    "language": "English",
+    "plot": "Two brothers on diverging paths struggle to survive amidst the pressures of their community.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODIwZDMwNGItNGE5Yy00YzY5LWEzZGQtMjJjZGYxNTU4YTU1XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "rated": "R",
+    "released": "20 Jul 2026",
+    "rtScore": 91,
+    "runtimeMinutes": 100,
+    "writers": [
+      "Berner",
+      "David Mansanalez"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Splash City",
   "overview": "Two brothers on diverging paths struggle to survive amidst the pressures of their community.",
-  "popularity": 2.2202,
+  "popularity": 1.8316,
   "posterPath": "/pOdwaXV1w3vvTn1s7FTvqBQIDp.jpg",
   "primaryTrailer": {
     "key": "Vrze2vx3avI",
@@ -147,7 +275,7 @@
     }
   },
   "runtime": 100,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-07-20",

@@ -245,7 +245,99 @@
   "externalIds": {
     "imdbId": "tt39353101"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/yQ3GZElYKWbAxrxv32HAI5fn9ZQ.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 13,
+    "lastAirDate": "2026-04-06",
+    "networks": [
+      "kykNET"
+    ],
+    "posters": [
+      "/A71yhQt0vjg3MupmO0xs5GMdDP8.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 4535,
+        "posterPath": "/y4HP3SGLHeYi2TBhnXcoRRyhhJA.jpg",
+        "title": "American Chopper",
+        "type": "tv"
+      },
+      {
+        "id": 62481,
+        "posterPath": "/vY8Bep9K9oFSz0C9gnTVipfBciU.jpg",
+        "title": "Beat Bobby Flay",
+        "type": "tv"
+      },
+      {
+        "id": 83118,
+        "posterPath": "/wnDIhtrXrzGMfrQt2CzAKZluNVr.jpg",
+        "title": "Gordon, Gino and Fred's Road Trip",
+        "type": "tv"
+      },
+      {
+        "id": 29173,
+        "posterPath": "/uzPQ3FvOtmMrvGsNnKPoIJuMJON.jpg",
+        "title": "House Hunters International",
+        "type": "tv"
+      },
+      {
+        "id": 90046,
+        "posterPath": "/jw4KDjNmpBnMd7fEjbz9qTUmKJS.jpg",
+        "title": "90 Day Fiancé: The Other Way",
+        "type": "tv"
+      },
+      {
+        "id": 61575,
+        "posterPath": "/wJVDf4ZysdxhoREQIHlOM4phRNp.jpg",
+        "title": "90 Day Fiancé",
+        "type": "tv"
+      },
+      {
+        "id": 44470,
+        "posterPath": "/vf6BNtzaszynP4gzN6w36b1McFt.jpg",
+        "title": "Bar Rescue",
+        "type": "tv"
+      },
+      {
+        "id": 76300,
+        "posterPath": "/e3OgnW4ov16XueR5FxVzaFy7d4U.jpg",
+        "title": "Love After Lockup",
+        "type": "tv"
+      },
+      {
+        "id": 58832,
+        "posterPath": "/nDXJn6wEIQ6AfaWbt1APNQmyswU.jpg",
+        "title": "Naked and Afraid",
+        "type": "tv"
+      },
+      {
+        "id": 33927,
+        "posterPath": "/itU2jGOa5ZxidqZEsHyKgI95Mvd.jpg",
+        "title": "Love It or List It",
+        "type": "tv"
+      },
+      {
+        "id": 62618,
+        "posterPath": "/hgbymM0HJrXZVFHPCSXD6XmKkUo.jpg",
+        "title": "Flip or Flop",
+        "type": "tv"
+      },
+      {
+        "id": 32025,
+        "posterPath": "/obWweSxU8XrAtCqteHLasV8ktmD.jpg",
+        "title": "American Pickers",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 2,
+    "writers": []
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [
     {
@@ -277,16 +369,38 @@
     "overview": "",
     "seasonNumber": 2
   },
+  "omdb": {
+    "actors": [
+      "Melanie du Toit",
+      "Bobby van Jaarsveld",
+      "Brendan Peyper"
+    ],
+    "country": "South Africa",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Adventure",
+      "Music",
+      "Reality-TV"
+    ],
+    "imdbId": "tt39353101",
+    "language": "Afrikaans, English",
+    "plot": "When two South African singers decide to explore America without any plan, program or road map, the result will probably be unpredictable, real, full of humor, and packed with music.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMmVjMTRlMTEtZDc0Yy00NWQ3LWI1OGUtOWNmNWI4N2I4M2E0XkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "12 Jan 2026",
+    "writers": [],
+    "year": "2026–"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Ander Dam se Eende",
   "overview": "Bobby van Jaarsveld and Brendan Peyper go on a road trip across America in an RV: from the big city hustle and bustle of New York to the country rhythms of Nashville, the blues soul of Memphis and the pristine silence of the Grand Canyon. Each destination brings new people, new sounds and new discoveries that deeply touch the two artists.",
-  "popularity": 0.8188,
+  "popularity": 2.1893,
   "posterPath": "/A71yhQt0vjg3MupmO0xs5GMdDP8.jpg",
   "primaryTrailer": {
     "key": "UwTvM4j2uYk",
     "language": "en",
     "name": "Amptelike voorskou – Ander dam se eende | S1 | Ep 0 | kykNET",
     "official": false,
-    "publishedAt": "2025-11-24",
+    "publishedAt": "2025-11-24T11:00:58.000Z",
     "size": 1080,
     "type": "Trailer"
   },
@@ -328,7 +442,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2026-01-12",
@@ -359,7 +473,7 @@
       "language": "en",
       "name": "Amptelike voorskou – Ander dam se eende | S1 | Ep 0 | kykNET",
       "official": false,
-      "publishedAt": "2025-11-24",
+      "publishedAt": "2025-11-24T11:00:58.000Z",
       "size": 1080,
       "type": "Trailer"
     }

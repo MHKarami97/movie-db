@@ -17,7 +17,7 @@
       "character": "Kodi",
       "id": 6730646,
       "name": "Meera Sridesh",
-      "profilePath": "/3nQaWWH9QLtqIzuEnTzQ3ZFFKBU.jpg"
+      "profilePath": null
     },
     {
       "character": "Sasi",
@@ -50,19 +50,148 @@
       "profilePath": "/jkWY6I2BNvUinx57iFwg5IUGjlM.jpg"
     }
   ],
-  "companies": [],
+  "companies": [
+    {
+      "id": 323098,
+      "logoPath": null,
+      "name": "AS International Productions"
+    }
+  ],
   "countries": [],
   "digitalDate": null,
-  "externalIds": {},
-  "fetchedAt": 1796965654073,
+  "externalIds": {
+    "imdbId": "tt53286206"
+  },
+  "extra": {
+    "backdrops": [
+      "/29rTfK8Wl4W5yJ39o5gL5SFTmBv.jpg"
+    ],
+    "budget": 161822,
+    "creators": [],
+    "directors": [
+      "Anitas Raja"
+    ],
+    "networks": [],
+    "posters": [
+      "/vmkxAsqUofM1ZRWQpPtvMrKGhT4.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 565341,
+        "posterPath": "/dXkv8lkX9gdJyUxxrulJ2PWzidI.jpg",
+        "title": "The Sound of Silence",
+        "type": "movie"
+      },
+      {
+        "id": 467433,
+        "posterPath": "/4DwBNsU23aI3A83Mtpj2QDmmXAH.jpg",
+        "title": "A Question of Faith",
+        "type": "movie"
+      },
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 31165,
+        "posterPath": "/2umd8KCnjamgEk9RpSUDQ9TltbW.jpg",
+        "title": "Inside I'm Dancing",
+        "type": "movie"
+      },
+      {
+        "id": 430446,
+        "posterPath": "/oucoXiLsc07YryywgjddmU3YoDV.jpg",
+        "title": "Come Sunday",
+        "type": "movie"
+      },
+      {
+        "id": 463158,
+        "posterPath": "/sb7Pr5mS4l37gWOWcwVaFNclhZh.jpg",
+        "title": "My Dinner with Hervé",
+        "type": "movie"
+      },
+      {
+        "id": 159389,
+        "posterPath": "/3FF9YFuVvh5t393NxfME47wxqrZ.jpg",
+        "title": "TalhotBlond",
+        "type": "movie"
+      },
+      {
+        "id": 45806,
+        "posterPath": "/4GavXEdItxmP51soWRPPMVRQweV.jpg",
+        "title": "Nothing Personal",
+        "type": "movie"
+      },
+      {
+        "id": 544415,
+        "posterPath": "/416Pzzz2xzkSEOdiGMz1EOrKcBm.jpg",
+        "title": "Tigertail",
+        "type": "movie"
+      },
+      {
+        "id": 343795,
+        "posterPath": "/e3LKk8UdDyXDkov9k8iP2JJNChi.jpg",
+        "title": "90 Minutes in Heaven",
+        "type": "movie"
+      },
+      {
+        "id": 900409,
+        "posterPath": "/1ms0zRAMtbVq5XoIfrlcSj84g6G.jpg",
+        "title": "On Fire",
+        "type": "movie"
+      },
+      {
+        "id": 565348,
+        "posterPath": "/y2nzyAsOufAhqEEhsr0ArTCQBPz.jpg",
+        "title": "Adopt a Highway",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Anitas Raja"
+    ]
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
   "id": 1874510,
   "keywords": [],
   "languages": [],
+  "omdb": {
+    "actors": [
+      "Premkumar Vijayan",
+      "Ashok Kumar Balakrishnan",
+      "Meera Sridesh"
+    ],
+    "country": "India",
+    "director": "Anitas Raja",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt53286206",
+    "language": "Tamil",
+    "plot": "A man who believes money is the only thing that matters, ignores people, family and nature. A miraculous event in his life opens his eyes to the greatness and power of love. Not just him... but it changes the world around him. \"Lo...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNmMzNzBlNTYtYTZmMC00MjhhLTk5ZDYtNTA5OWMyYzU2ZGQyXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "released": "08 Jan 2027",
+    "runtimeMinutes": 109,
+    "writers": [
+      "Anitas Raja"
+    ],
+    "year": "2027"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "சாகாவரம்",
   "overview": "A man who believes money is the only thing that matters, ignores people, family and nature.  A miraculous event in his life opens his eyes to the greatness and power of love.  Not just him... but it changes the world around him.  “Love is the Greatest Wealth in Life.”",
-  "popularity": 0.9952,
+  "popularity": 1.4619,
   "posterPath": "/vmkxAsqUofM1ZRWQpPtvMrKGhT4.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -90,7 +219,7 @@
   },
   "releaseDates": {},
   "runtime": 109,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": null,

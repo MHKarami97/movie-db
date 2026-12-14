@@ -18,14 +18,108 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-05-19",
   "externalIds": {
     "imdbId": "tt41269788"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/ehn5kALlpjJtApSOdjAeEWqgXfw.jpg",
+      "/55xUrLIR210xN88A4KOViFfMLo5.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Julie Dash"
+    ],
+    "homepage": "https://www.netflix.com/title/81743118",
+    "networks": [],
+    "posters": [
+      "/nHE1A7YA51xegolfczZShIsO4dc.jpg",
+      "/oXU82DqaebxbrPyJkQt2MRfLhKG.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 573915,
+        "posterPath": "/rgP8ZrffMCWZE3XKf5NpTuO5YX7.jpg",
+        "title": "Wanda Sykes: Not Normal",
+        "type": "movie"
+      },
+      {
+        "id": 1215439,
+        "posterPath": "/AfRIwykHu9taHgq9DHktdwVLmWC.jpg",
+        "title": "Dave Chappelle: The Dreamer",
+        "type": "movie"
+      },
+      {
+        "id": 1262852,
+        "posterPath": "/5ntu2EZsk1HDaV7OjhZJT7OumSt.jpg",
+        "title": "Jimmy Carr: Natural Born Killer",
+        "type": "movie"
+      },
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 1244705,
+        "posterPath": "/qiLCOoJoMrheVzbgrurjp57upf8.jpg",
+        "title": "Adam Sandler: Love You",
+        "type": "movie"
+      },
+      {
+        "id": 862551,
+        "posterPath": "/bkjPoisqAavXUvtoirxTEcLLQyI.jpg",
+        "title": "Me Time",
+        "type": "movie"
+      },
+      {
+        "id": 1065890,
+        "posterPath": "/hGTJfBzS8rpNQiitbg6ZnwnD6um.jpg",
+        "title": "Chris Rock: Selective Outrage",
+        "type": "movie"
+      },
+      {
+        "id": 1601195,
+        "posterPath": "/534y0Pt72VEAUTV3THKpMxzCoB3.jpg",
+        "title": "Dave Chappelle: The Unstoppable...",
+        "type": "movie"
+      },
+      {
+        "id": 624932,
+        "posterPath": "/onTLKNYvTQ7f86LQZEj6EAUmpjt.jpg",
+        "title": "Dave Chappelle: Sticks & Stones",
+        "type": "movie"
+      },
+      {
+        "id": 17870,
+        "posterPath": "/b5T4xRePE7VckU5xAFZh6jUEgD0.jpg",
+        "title": "Chris Rock: Bigger & Blacker",
+        "type": "movie"
+      },
+      {
+        "id": 17159,
+        "posterPath": "/irVU3PHIdg36Rh8tSKnKCdmHLEO.jpg",
+        "title": "Eddie Murphy Raw",
+        "type": "movie"
+      },
+      {
+        "id": 20147,
+        "posterPath": "/udpZ1HTMNPS9fi4s6PNY2QLIJqf.jpg",
+        "title": "Dave Chappelle: For What It's Worth",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Wanda Sykes"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -34,7 +128,10 @@
     }
   ],
   "id": 1660612,
-  "keywords": [],
+  "keywords": [
+    "stand-up comedy",
+    "comedy"
+  ],
   "languages": [
     {
       "code": "en",
@@ -43,8 +140,17 @@
   ],
   "originalTitle": "Wanda Sykes: Legacy",
   "overview": "Wanda Sykes returns to her alma mater with a fearlessly funny takedown of everything from the state of the world to the cultural clash over washcloths.",
-  "popularity": 1.0853,
+  "popularity": 0.7212,
   "posterPath": "/nHE1A7YA51xegolfczZShIsO4dc.jpg",
+  "primaryTrailer": {
+    "key": "PC3u76Wzc74",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-05-04",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.6,
   "regionGaps": {
     "AE": {
@@ -77,7 +183,7 @@
     }
   },
   "runtime": 65,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -87,8 +193,11 @@
   "videos": [
     {
       "key": "PC3u76Wzc74",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-05-04",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

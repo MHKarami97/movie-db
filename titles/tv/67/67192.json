@@ -20,7 +20,7 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "1972-03-06",
@@ -619,7 +619,110 @@
     ]
   },
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/zcQRmnySOmVqT6WRmdztbiA9vVk.jpg",
+      "/2M2gS2MJuq4xoZJkw9mkGOLpKoI.jpg",
+      "/ybL08o0K83k0eUzgFZLX0ZLBVTP.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [
+      "Kanji Inoki"
+    ],
+    "directors": [],
+    "episodesCount": 1016,
+    "homepage": "http://www.njpw1972.com",
+    "lastAirDate": "2026-07-29",
+    "networks": [
+      "tv asahi",
+      "AXS TV",
+      "ABEMA",
+      "NJPW World"
+    ],
+    "posters": [
+      "/c6IZc3avqSgTzSXrrj9vV0EwRp.jpg",
+      "/pRrhgkuE6vKb7CQkcCR6GrrjP4u.jpg",
+      "/oXgVxzdWktZYLOoXv14yAXTJq4B.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 477,
+        "posterPath": "/fHC5OJt0lQEGqRYA9noy4u7xgVH.jpg",
+        "title": "WWE Saturday Night's Main Event",
+        "type": "tv"
+      },
+      {
+        "id": 126997,
+        "posterPath": "/itLcy79zMVU9K4OTU4h8I61nPJi.jpg",
+        "title": "All Elite Wrestling: Rampage",
+        "type": "tv"
+      },
+      {
+        "id": 94245,
+        "posterPath": "/nASkt8izgpR4toMYgiAnxfjWcE2.jpg",
+        "title": "Swagger",
+        "type": "tv"
+      },
+      {
+        "id": 68780,
+        "posterPath": "/poQgqeiKzA50etdQoJxELMA6M4s.jpg",
+        "title": "Star",
+        "type": "tv"
+      },
+      {
+        "id": 223438,
+        "posterPath": "/ifQ5ffAI6KfywBcSGoGU1YWO3yC.jpg",
+        "title": "The Couple Next Door",
+        "type": "tv"
+      },
+      {
+        "id": 727,
+        "posterPath": "/c5tRlIwUgV5SRQLiM105D3hfegf.jpg",
+        "title": "Return to Eden",
+        "type": "tv"
+      },
+      {
+        "id": 21762,
+        "posterPath": "/9KjKLJrrUI1sU9bNsQaQ5H8kTyY.jpg",
+        "title": "Parenthood",
+        "type": "tv"
+      },
+      {
+        "id": 211564,
+        "posterPath": "/nYRnuQNR13nEYaXkOZaY0qIWl2K.jpg",
+        "title": "Sullivan's Crossing",
+        "type": "tv"
+      },
+      {
+        "id": 3828,
+        "posterPath": "/elvCmYxmwVzv2va3rLKponOJOfm.jpg",
+        "title": "Hill Street Blues",
+        "type": "tv"
+      },
+      {
+        "id": 4638,
+        "posterPath": "/jpyxrPBjIaJ2UgYSl5RmjkMb8Jg.jpg",
+        "title": "TNA iMPACT!",
+        "type": "tv"
+      },
+      {
+        "id": 6127,
+        "posterPath": "/nVswrZQpqQND9TgwgbWgz18KgAo.jpg",
+        "title": "Agatha Christie's Marple",
+        "type": "tv"
+      },
+      {
+        "id": 155278,
+        "posterPath": "/epuxWxRq1cSvhw0SkWzSiuntrBs.jpg",
+        "title": "Dangerous Liaisons",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 55,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -628,7 +731,11 @@
     }
   ],
   "id": 67192,
-  "keywords": [],
+  "keywords": [
+    "wrestling",
+    "sports entertainment",
+    "pro wrestling"
+  ],
   "languages": [
     {
       "code": "en",
@@ -650,8 +757,17 @@
   "nextEpisodeToAir": null,
   "originalTitle": "New Japan Pro Wrestling",
   "overview": "New Japan Pro-Wrestling is a Japanese promotion founded by Antonio Inoki in 1972. Owing to its TV program aired on TV Asahi, it is the largest wrestling promotion in Japan and one of the largest in the world.",
-  "popularity": 139.708,
+  "popularity": 57.7814,
   "posterPath": "/c6IZc3avqSgTzSXrrj9vV0EwRp.jpg",
+  "primaryTrailer": {
+    "key": "8YURGQ49m1E",
+    "language": "en",
+    "name": "Wrestle Kingdom 13 Highlights",
+    "official": false,
+    "publishedAt": "2019-01-17T03:50:31.000Z",
+    "size": 1080,
+    "type": "Teaser"
+  },
   "rating": 8,
   "regionGaps": {
     "AE": {
@@ -690,7 +806,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1972-03-06",
@@ -1054,7 +1170,7 @@
     },
     {
       "airDate": "2017-01-04",
-      "episodeCount": 5,
+      "episodeCount": 6,
       "name": "Season 2017",
       "overview": "",
       "posterPath": "/lxetYv152A0mNX92ATCfDlR4PwS.jpg",
@@ -1142,8 +1258,11 @@
   "videos": [
     {
       "key": "8YURGQ49m1E",
+      "language": "en",
       "name": "Wrestle Kingdom 13 Highlights",
       "official": false,
+      "publishedAt": "2019-01-17T03:50:31.000Z",
+      "size": 1080,
       "type": "Teaser"
     }
   ],

@@ -363,7 +363,88 @@
     "imdbId": "tt0956046",
     "wikidataId": "Q2872670"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/4rqWmKm3VH9CbVgsfZBjTXqxm9D.jpg"
+    ],
+    "certification": "NR",
+    "creators": [
+      "Jacques-Virgile Villa",
+      "Jacques Bonnecarrère",
+      "Jean-Pierre Chapel",
+      "Georges de Caunes"
+    ],
+    "directors": [],
+    "episodesCount": 167,
+    "homepage": "https://www.auto-moto.com/",
+    "lastAirDate": "2026-10-25",
+    "networks": [
+      "TF1"
+    ],
+    "posters": [
+      "/1k2WWqtixI6JiURPrNDhiStckGA.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 82873,
+        "posterPath": "/sBix25bie9UQFzbarN51DpFO5ky.jpg",
+        "title": "The Kelly Clarkson Show",
+        "type": "tv"
+      },
+      {
+        "id": 4026,
+        "posterPath": "/gwZg0jXns5LNo8wUosZOThmOCRl.jpg",
+        "title": "CBS News Sunday Morning",
+        "type": "tv"
+      },
+      {
+        "id": 3231,
+        "posterPath": "/ftMUYGMA45FEAlRVMnYDuYdvWN2.jpg",
+        "title": "Match of the Day 2",
+        "type": "tv"
+      },
+      {
+        "id": 224,
+        "posterPath": "/tVFCu0jE9m5QHmHM4rzEFGs1kUI.jpg",
+        "title": "Match of the Day",
+        "type": "tv"
+      },
+      {
+        "id": 2225,
+        "posterPath": "/oZ7fBwLRgKYyJcliFOfp03xv6Mk.jpg",
+        "title": "Who Wants to Be a Millionaire?",
+        "type": "tv"
+      },
+      {
+        "id": 64711,
+        "posterPath": "/qCSXMlSNtgqTkrAYzK9dWPS7hHR.jpg",
+        "title": "StarTalk with Neil deGrasse Tyson",
+        "type": "tv"
+      },
+      {
+        "id": 704,
+        "posterPath": "/5vND6n2S47U80S6Zbxyslk1RUm5.jpg",
+        "title": "SportsCenter",
+        "type": "tv"
+      },
+      {
+        "id": 46732,
+        "posterPath": "/nwcFFwWc0CYKW95ytYQqtC5D3sa.jpg",
+        "title": "MTV Video Music Awards",
+        "type": "tv"
+      },
+      {
+        "id": 259383,
+        "posterPath": "/hLEfmXVsChXKRA8Kxb5J37IhDgr.jpg",
+        "title": "Cobra Kai: Inside the Dojo",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 6,
+    "writers": []
+  },
+  "fetchedAt": 1797885701552,
   "gapDays": null,
   "genres": [
     {
@@ -384,18 +465,18 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-25",
-    "episodeNumber": 6,
-    "id": 7914454,
-    "name": "Episode 6",
+    "airDate": "2026-12-20",
+    "episodeNumber": 14,
+    "id": 7914464,
+    "name": "Episode 14",
     "overview": "",
     "seasonNumber": 52
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-01",
-    "episodeNumber": 7,
-    "id": 7914456,
-    "name": "Episode 7",
+    "airDate": "2026-12-27",
+    "episodeNumber": 15,
+    "id": 7914465,
+    "name": "Episode 15",
     "overview": "",
     "seasonNumber": 52
   },
@@ -423,8 +504,9 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Automoto",
   "overview": "",
-  "popularity": 2.3976,
+  "popularity": 1.2934,
   "posterPath": "/1k2WWqtixI6JiURPrNDhiStckGA.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -463,7 +545,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1975-01-11",

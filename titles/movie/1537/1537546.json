@@ -41,7 +41,7 @@
       "character": "Susan",
       "id": 4430,
       "name": "Sharon Stone",
-      "profilePath": "/tVeUIOBzbbYuXNvi4jGxiF1ESwM.jpg"
+      "profilePath": "/5lYs0HaAvsXPZJpMcndbSeQdPgT.jpg"
     },
     {
       "character": "",
@@ -59,7 +59,55 @@
       "character": "",
       "id": 1285023,
       "name": "Ashley Park",
-      "profilePath": "/aFw4TmHuaAIpz9nCvtadtO1AYGZ.jpg"
+      "profilePath": "/4svlSinyW4IAapax4uk9oEdvPZR.jpg"
+    },
+    {
+      "character": "Teacher",
+      "id": 1255902,
+      "name": "Adam Shapiro",
+      "profilePath": "/AcUpgagCJaCzBTaiN2WQbh9hNYq.jpg"
+    },
+    {
+      "character": "Felipe Diaz",
+      "id": 1388183,
+      "name": "Brandon Morales",
+      "profilePath": "/pb7BrNAJznBzNltzj1QWWefzNsL.jpg"
+    },
+    {
+      "character": "Marcia",
+      "id": 39568,
+      "name": "Dey Young",
+      "profilePath": "/wHgYRlGBk5tiwM6r7ZSkdkc8H7f.jpg"
+    },
+    {
+      "character": "Nikki",
+      "id": 1446835,
+      "name": "Nikki McKenzie",
+      "profilePath": "/gVF12MOmytweVnZWnqP7pt9LWqc.jpg"
+    },
+    {
+      "character": "Casual Parent",
+      "id": 1105658,
+      "name": "Chase Fein",
+      "profilePath": "/kLIS6UgeV6SNhfywhZXZRxxnwZg.jpg"
+    },
+    {
+      "character": "Tai",
+      "id": 3443711,
+      "name": "Janira Reyes",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 203386,
+      "name": "Kelly Heyer",
+      "profilePath": "/ksq2wGShow0Ys8U2kZmpwreqPb9.jpg"
+    },
+    {
+      "character": "",
+      "id": 2273501,
+      "name": "Alexis Louder",
+      "profilePath": "/fCLuN1yyzMYPIuw7WndyYQ02cfv.jpg"
     }
   ],
   "companies": [
@@ -82,7 +130,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
@@ -90,7 +138,99 @@
     "imdbId": "tt38066489",
     "wikidataId": "Q137380437"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/pz9JC20ckn7jUMz0cG8HCWtldPh.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Lauren Miller Rogen"
+    ],
+    "networks": [],
+    "posters": [
+      "/qthjxiZ2cNvyQvVbbJz6rfUCEgk.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 829774,
+        "posterPath": "/zXr6AziPii0NFpbTANNpLrOPxRP.jpg",
+        "title": "Somewhere in Queens",
+        "type": "movie"
+      },
+      {
+        "id": 13073,
+        "posterPath": "/woPb5Bb5zpmjg3LtMUJIFfXpOCh.jpg",
+        "title": "Palindromes",
+        "type": "movie"
+      },
+      {
+        "id": 172631,
+        "posterPath": "/RiUNV96HPP14OfB7ILEOe2Vj26.jpg",
+        "title": "Family Weekend",
+        "type": "movie"
+      },
+      {
+        "id": 419459,
+        "posterPath": "/p7RVsyi67S95RyNJjX99E1MaOsA.jpg",
+        "title": "Landline",
+        "type": "movie"
+      },
+      {
+        "id": 261036,
+        "posterPath": "/4DpIWptBtqyeZD1mNS25N1XeZgI.jpg",
+        "title": "Match",
+        "type": "movie"
+      },
+      {
+        "id": 915523,
+        "posterPath": "/jsNulf9CgHSSRSCgdhNsLynUTvm.jpg",
+        "title": "Wildflower",
+        "type": "movie"
+      },
+      {
+        "id": 346681,
+        "posterPath": "/m63h5MxevYrKn3720hVgKZAx86S.jpg",
+        "title": "Wilson",
+        "type": "movie"
+      },
+      {
+        "id": 492188,
+        "posterPath": "/2JRyCKaRKyJAVpsIHeLvPw5nHmw.jpg",
+        "title": "Marriage Story",
+        "type": "movie"
+      },
+      {
+        "id": 88057,
+        "posterPath": "/lRDn3rLSYPiLPurOOWYy3iCMFet.jpg",
+        "title": "A Beginner's Guide to Endings",
+        "type": "movie"
+      },
+      {
+        "id": 1033148,
+        "posterPath": "/kajpShbFhOdpl6yCrLezMrr9tB4.jpg",
+        "title": "Die My Love",
+        "type": "movie"
+      },
+      {
+        "id": 27834,
+        "posterPath": "/qembyZYP4BSGoh9djmh8ga2nVfG.jpg",
+        "title": "CQ",
+        "type": "movie"
+      },
+      {
+        "id": 30309,
+        "posterPath": "/ziemD3ATULYKt399FkO1ZhAwrOH.jpg",
+        "title": "Real Women Have Curves",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Lauren Miller Rogen"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -103,17 +243,50 @@
     }
   ],
   "id": 1537546,
-  "keywords": [],
+  "keywords": [
+    "parenthood",
+    "toddler",
+    "divorced mother",
+    "dramedy",
+    "ensemble comedy"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Dan Stevens",
+      "Seth Rogen",
+      "Anna Kendrick"
+    ],
+    "country": "United States",
+    "director": "Lauren Miller Rogen",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Family"
+    ],
+    "imdbId": "tt38066489",
+    "language": "English",
+    "plot": "A couple grappling with parenthood finds their lives turned upside down when their friend and her toddler move in after a divorce, giving them an unexpected crash course in raising a child.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTJjODg2YWEtNmRhOS00MjI2LWI4ODYtZmI1YzExYjZmMDkxXkEyXkFqcGc@._V1_QL75_UY562_CR187,0,380,562_.jpg",
+    "rtScore": 88,
+    "runtimeMinutes": 96,
+    "writers": [
+      "Lauren Miller Rogen"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Babies",
   "overview": "Struggling with the decision of whether or not to bring a child into the world, Annie and her husband Aaron become instant co-parents when their newly-divorced friend moves into their home with her 4-year-old. An ensemble comedy drama about the journey to parenthood... or not.",
-  "popularity": 1.362,
+  "popularity": 1.3919,
   "posterPath": "/qthjxiZ2cNvyQvVbbJz6rfUCEgk.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -143,7 +316,7 @@
     }
   },
   "runtime": 96,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2027-02-19",

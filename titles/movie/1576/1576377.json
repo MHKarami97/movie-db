@@ -60,6 +60,54 @@
       "id": 6262694,
       "name": "Mani Sai K.",
       "profilePath": null
+    },
+    {
+      "character": "Sagar",
+      "id": 6262696,
+      "name": "Suresh Kommineni",
+      "profilePath": null
+    },
+    {
+      "character": "Church Father",
+      "id": 1064957,
+      "name": "Srinivasa Reddy",
+      "profilePath": "/aUMNaDeskPGyDoEGwqvBxZPnzYR.jpg"
+    },
+    {
+      "character": "Simpson Seenu",
+      "id": 2120686,
+      "name": "Getup Srinu",
+      "profilePath": "/xb2lJ213oU3DS6kMkDuqlf7EFeG.jpg"
+    },
+    {
+      "character": "Harish Chandra",
+      "id": 544980,
+      "name": "Subhalekha Sudhakar",
+      "profilePath": "/euDijVOTT0dbI3mWBOvU4q4RCk1.jpg"
+    },
+    {
+      "character": "Home Minister Melkote",
+      "id": 3325187,
+      "name": "Vadlamani Srinivas",
+      "profilePath": "/AxSe41CKf4JdcN7DzaAFc8ymhV.jpg"
+    },
+    {
+      "character": "National Security Advisor",
+      "id": 2304504,
+      "name": "Mathew Varghese",
+      "profilePath": "/yfC4N6Hyj4bM6IVYeZvu4SftdwQ.jpg"
+    },
+    {
+      "character": "Benji",
+      "id": 6262700,
+      "name": "Sai Smaran Dasu",
+      "profilePath": null
+    },
+    {
+      "character": "Flight Passenger",
+      "id": 6262702,
+      "name": "Lakshya Sri Siddhika",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -80,7 +128,100 @@
     "imdbId": "tt38907386",
     "wikidataId": "Q139590459"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/xh6ckq6XwAdkN7Z8lHIPT7jMhvT.jpg",
+      "/pGwst7LaXo0Sp61l7AQ98JNP84H.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Ritesh Rana"
+    ],
+    "networks": [],
+    "posters": [
+      "/wNqDTEXvDNNFD1aWYNou4uuDoPq.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 27590,
+        "posterPath": "/8qHvL1w0NYemVeppB1UKlAd1pS0.jpg",
+        "title": "Gotcha!",
+        "type": "movie"
+      },
+      {
+        "id": 13534,
+        "posterPath": "/31pWUvnGn8ldxj4O95UuH1SOtLm.jpg",
+        "title": "How to Rob a Bank",
+        "type": "movie"
+      },
+      {
+        "id": 522016,
+        "posterPath": "/xef9Ht77B2igqZv754HNdW8qZCk.jpg",
+        "title": "The 355",
+        "type": "movie"
+      },
+      {
+        "id": 854467,
+        "posterPath": "/8y1rfKHot8DF0cQhGvKXtYsMjNx.jpg",
+        "title": "Indemnity",
+        "type": "movie"
+      },
+      {
+        "id": 14550,
+        "posterPath": "/lBVjTP8Cb66GBabUBQaBUtV6OqD.jpg",
+        "title": "The Dream Team",
+        "type": "movie"
+      },
+      {
+        "id": 404733,
+        "posterPath": "/a0hTRjis1cxwmjOuBaS7WdDG3dj.jpg",
+        "title": "Overdrive",
+        "type": "movie"
+      },
+      {
+        "id": 24528,
+        "posterPath": "/qZTCweihd6H8IM2W1Bgk7M3HKrf.jpg",
+        "title": "Killer Bean Forever",
+        "type": "movie"
+      },
+      {
+        "id": 1218628,
+        "posterPath": "/v3ETgv42JkchzAYK4ZDI5VvsY3w.jpg",
+        "title": "Trouble Man",
+        "type": "movie"
+      },
+      {
+        "id": 13064,
+        "posterPath": "/4TPCzvOoQmmParPjgHCiqqiVYIJ.jpg",
+        "title": "Airborne",
+        "type": "movie"
+      },
+      {
+        "id": 678391,
+        "posterPath": "/dMxentLHEJPBMQCPXHrUKluODpe.jpg",
+        "title": "HIT: The First Case",
+        "type": "movie"
+      },
+      {
+        "id": 17143,
+        "posterPath": "/aTnstXEsEMvBUisyYlyAaOsMVV2.jpg",
+        "title": "Fast Track: No Limits",
+        "type": "movie"
+      },
+      {
+        "id": 1194915,
+        "posterPath": "/e2yVhbMkpi4JvvdIhvRpS0Muge7.jpg",
+        "title": "Saripodhaa Sanivaaram",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jeyendhra Aerrola",
+      "Ritesh Rana"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -104,11 +245,41 @@
       "name": "Telugu"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Satya",
+      "Rhea Singha",
+      "Ajay"
+    ],
+    "country": "India",
+    "director": "Ritesh Rana",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Thriller"
+    ],
+    "imdbId": "tt38907386",
+    "imdbRating": 7.5,
+    "imdbVotes": 79,
+    "language": "Telugu",
+    "plot": "Follows a flight attendant on a flight from Dubai to Kochi who gets caught up in a dangerous situation.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjdkMWE2MTYtZDZmNC00MTEzLWI1MTItNWExODQ4MzBiZWMzXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "released": "01 May 2026",
+    "runtimeMinutes": 135,
+    "writers": [
+      "Jeyendhra Aerrola",
+      "Ritesh Rana"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "జెట్‌లీ",
   "overview": "An attendant on a flight from Dubai to Kochi gets caught up in a dangerous situation.",
-  "popularity": 1.2028,
+  "popularity": 2.7479,
   "posterPath": "/wNqDTEXvDNNFD1aWYNou4uuDoPq.jpg",
-  "rating": 4.3,
+  "primaryTrailer": null,
+  "rating": 5.2,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -137,7 +308,7 @@
     }
   },
   "runtime": 132,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-05-01",
@@ -145,7 +316,7 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 5,
+  "voteCount": 7,
   "watchProviders": {
     "US": {
       "ads": [],
@@ -158,7 +329,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/movie/1576377/watch?locale=US",
+      "link": "https://www.themoviedb.org/movie/1576377-jet-li/watch?locale=US",
       "rent": []
     }
   }

@@ -60,6 +60,12 @@
       "id": 6599834,
       "name": "Earl McWilliams",
       "profilePath": null
+    },
+    {
+      "character": "Jordan’s Mom",
+      "id": 6599835,
+      "name": "Zalina Demasters",
+      "profilePath": null
     }
   ],
   "companies": [],
@@ -68,7 +74,98 @@
   "externalIds": {
     "imdbId": "tt37332038"
   },
-  "fetchedAt": 1796868487305,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "networks": [],
+    "posters": [
+      "/4mYz33ZktRh5ncKdtigCaUGgQfk.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 515248,
+        "posterPath": "/h0nz5lIBXeUZChBNfwL08bLWQaU.jpg",
+        "title": "Someone Great",
+        "type": "movie"
+      },
+      {
+        "id": 975043,
+        "posterPath": "/gspoAZ5p7G7D83OU9UFOmKICejw.jpg",
+        "title": "Which Brings Me to You",
+        "type": "movie"
+      },
+      {
+        "id": 1238379,
+        "posterPath": "/2JYSb2qiOSkAdCuIRmXRWBecAAr.jpg",
+        "title": "The Best You Can",
+        "type": "movie"
+      },
+      {
+        "id": 45225,
+        "posterPath": "/olQw61BotSq74LgpwQTn4qPYAk1.jpg",
+        "title": "The Big Picture",
+        "type": "movie"
+      },
+      {
+        "id": 1272149,
+        "posterPath": "/e5VR3nhLYG60znxaqU84wv4VSCb.jpg",
+        "title": "Bridget Jones: Mad About the Boy",
+        "type": "movie"
+      },
+      {
+        "id": 641934,
+        "posterPath": "/qKkaG7HVFVe7C1JuxTGwNz0eSyL.jpg",
+        "title": "Am I OK?",
+        "type": "movie"
+      },
+      {
+        "id": 21542,
+        "posterPath": "/88zspc72LIkfiuMnGpHnsWCuqEH.jpg",
+        "title": "Love Don't Co$t a Thing",
+        "type": "movie"
+      },
+      {
+        "id": 502292,
+        "posterPath": "/nAn3MRAUwbjVApN3qYkvsTEOAvx.jpg",
+        "title": "The Last Summer",
+        "type": "movie"
+      },
+      {
+        "id": 597219,
+        "posterPath": "/jC1PNXGET1ZZQyrJvdFhPfXdPP1.jpg",
+        "title": "The Half of It",
+        "type": "movie"
+      },
+      {
+        "id": 881209,
+        "posterPath": "/rK4jb2t3J98IXjY9O3nc8bX9yqt.jpg",
+        "title": "Happiness for Beginners",
+        "type": "movie"
+      },
+      {
+        "id": 8488,
+        "posterPath": "/x3W9H3nhGQbWSlyI8Amp2F6Z6cz.jpg",
+        "title": "Hitch",
+        "type": "movie"
+      },
+      {
+        "id": 80038,
+        "posterPath": "/cA6putv2ND8snBBa0t9WhlW1TfG.jpg",
+        "title": "Friends with Kids",
+        "type": "movie"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Rachel Klewicki",
+        "content": "Seen it a few times now, and I laugh out loud every time! Just a sweet, feel-good movie that you can enjoy at any age.",
+        "url": "https://www.themoviedb.org/review/6aebb52e704a0f0b0edd459d"
+      }
+    ],
+    "writers": []
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -85,12 +182,33 @@
     }
   ],
   "id": 1817215,
-  "keywords": [],
+  "keywords": [
+    "friendship",
+    "romcom",
+    "road trip",
+    "coming of age",
+    "midwest",
+    "dramedy",
+    "moving on",
+    "female writer",
+    "romantic dramedy",
+    "family friendly",
+    "female director"
+  ],
   "languages": [],
   "originalTitle": "Get On With It",
   "overview": "A mashup of classic mumblecore banter, laugh-out-loud comedy, and heartwarming relationships.  A quirky, 90-minute coming-of-age romcom, “Get On With It” examines the idea that growing up doesn’t happen just once.  Inspired by inter-generational friendships and grounded, fun watches like Superbad, Kings of Summer, and Shithouse, our film digs into those times when we want to run for the hills… but learn to move forward with a little help from a new perspective.",
-  "popularity": 0.6023,
+  "popularity": 0.7456,
   "posterPath": "/4mYz33ZktRh5ncKdtigCaUGgQfk.jpg",
+  "primaryTrailer": {
+    "key": "hLm04zzn2nk",
+    "language": "en",
+    "name": "GOWI TRAILER",
+    "official": false,
+    "publishedAt": "2026-11-04",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -120,8 +238,8 @@
     }
   },
   "runtime": 94,
-  "schemaVersion": 2,
-  "status": "Released",
+  "schemaVersion": 5,
+  "status": "In Production",
   "tagline": "Real life can wait a few more miles.",
   "theatricalDate": null,
   "title": "Get On With It",
@@ -130,8 +248,11 @@
   "videos": [
     {
       "key": "hLm04zzn2nk",
+      "language": "en",
       "name": "GOWI TRAILER",
       "official": false,
+      "publishedAt": "2026-11-04",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

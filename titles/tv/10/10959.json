@@ -92,7 +92,23 @@
         "episodeNumber": 4,
         "name": "Episode 4",
         "overview": "Jools welcomes Skepta, Jordan Rakei, Bloc Party, Johnny & Lillie Flynn, corto.alto and Rita Wilson.",
-        "stillPath": null,
+        "stillPath": "/vGqboT70VB2rXX2dXGu1qQ6IK6i.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-08",
+        "episodeNumber": 5,
+        "name": "Episode 5",
+        "overview": "Jools welcomes Jamie T, Antony Szmierek, Violet Grohl, Emily Bear, Tia Gordon and Leo Sayer to the show.",
+        "stillPath": "/rnW1Yhsc8COnRwBwGrEFilEIH8e.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-15",
+        "episodeNumber": 6,
+        "name": "Fontaines D.C.",
+        "overview": "Jools Holland introduces a special edition of the show starring one of the biggest bands in the world, Fontaines D.C.",
+        "stillPath": "/vuGn7JB2dsLOUiiNNY3LL2HxYhe.jpg",
         "voteAverage": 0
       }
     ]
@@ -101,7 +117,112 @@
     "imdbId": "tt0103469",
     "wikidataId": "Q616417"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/6WhG8ETy3AbZIfxHBvsmZS82RV.jpg",
+      "/pGEGFzTXVAj65q6UPWk7fq6asfh.jpg",
+      "/pWJfjBrf0PvVFUKuKxduL6Rk2Nk.jpg",
+      "/bWKmtZ5i0dfi5GdgpFa6Qrxc4Jp.jpg",
+      "/5sy4Mg40tPXXITrLE5sXI94AWN6.jpg",
+      "/AgGoYKFnDWJyHaSa9oxKmYVaOdi.jpg",
+      "/pUCmIVhG6DI3F4sibBq1vnso04d.jpg",
+      "/iYW7VpKmr7J3VaDb7xaikk89nbm.jpg"
+    ],
+    "creators": [
+      "Jools Holland"
+    ],
+    "directors": [],
+    "episodesCount": 484,
+    "homepage": "http://www.bbc.co.uk/later/",
+    "lastAirDate": "2026-11-15",
+    "networks": [
+      "BBC Two"
+    ],
+    "posters": [
+      "/4QmfzitM4bZhHqL6IlFwDkwDPVc.jpg",
+      "/qDiusSkFrvTQaN3lTAfVS0CmWNn.jpg",
+      "/d5CQAazlyahqsJlb7WLBvhmHOYE.jpg",
+      "/4ogEJhPnZCRQKm1y0qWsJekp3Rf.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 82873,
+        "posterPath": "/sBix25bie9UQFzbarN51DpFO5ky.jpg",
+        "title": "The Kelly Clarkson Show",
+        "type": "tv"
+      },
+      {
+        "id": 2261,
+        "posterPath": "/uSvET5YUvHNDIeoCpErrbSmasFb.jpg",
+        "title": "The Tonight Show Starring Johnny Carson",
+        "type": "tv"
+      },
+      {
+        "id": 42021,
+        "posterPath": "/wEsDfVvYNsAgmJeynSQGuLKyhcJ.jpg",
+        "title": "Talking Dead",
+        "type": "tv"
+      },
+      {
+        "id": 14544,
+        "posterPath": "/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+        "title": "Koffee with Karan",
+        "type": "tv"
+      },
+      {
+        "id": 2225,
+        "posterPath": "/oZ7fBwLRgKYyJcliFOfp03xv6Mk.jpg",
+        "title": "Who Wants to Be a Millionaire?",
+        "type": "tv"
+      },
+      {
+        "id": 9890,
+        "posterPath": "/uDkndfnwbEGeSY4YmZbTRg4U5RQ.jpg",
+        "title": "The Dick Cavett Show",
+        "type": "tv"
+      },
+      {
+        "id": 46732,
+        "posterPath": "/nwcFFwWc0CYKW95ytYQqtC5D3sa.jpg",
+        "title": "MTV Video Music Awards",
+        "type": "tv"
+      },
+      {
+        "id": 4020,
+        "posterPath": "/1v9PXvumKXZT9AKzNjqdAADNPKS.jpg",
+        "title": "8 Out of 10 Cats",
+        "type": "tv"
+      },
+      {
+        "id": 68597,
+        "posterPath": "/zKahWiEtLRKC4lxeVPyPkNaTirO.jpg",
+        "title": "Martha & Snoop's Potluck Dinner Party",
+        "type": "tv"
+      },
+      {
+        "id": 64711,
+        "posterPath": "/qCSXMlSNtgqTkrAYzK9dWPS7hHR.jpg",
+        "title": "StarTalk with Neil deGrasse Tyson",
+        "type": "tv"
+      },
+      {
+        "id": 80865,
+        "posterPath": "/aauFzhjAGSemDpDBSmWDJpkeQiw.jpg",
+        "title": "13 Reasons Why: Beyond the Reasons",
+        "type": "tv"
+      },
+      {
+        "id": 3836,
+        "posterPath": "/fRXcgV3d0dexf7WFyNpPZcMmr2p.jpg",
+        "title": "At the Movies",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 69,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -110,7 +231,12 @@
     }
   ],
   "id": 10959,
-  "keywords": [],
+  "keywords": [
+    "concert",
+    "live performance",
+    "music show",
+    "music"
+  ],
   "languages": [
     {
       "code": "en",
@@ -118,21 +244,14 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-25",
-    "episodeNumber": 3,
-    "id": 7950274,
-    "name": "Episode 3",
-    "overview": "Jools welcomes Dexys Midnight Runners, Courtney Barnett, Madra Salach, Ibibio Sound Machine, Mulaa Joans and Elkie Brooks to the show.",
+    "airDate": "2026-11-15",
+    "episodeNumber": 6,
+    "id": 8104649,
+    "name": "Fontaines D.C.",
+    "overview": "Jools Holland introduces a special edition of the show starring one of the biggest bands in the world, Fontaines D.C.",
     "seasonNumber": 69
   },
-  "nextEpisodeToAir": {
-    "airDate": "2026-11-01",
-    "episodeNumber": 4,
-    "id": 7994872,
-    "name": "Episode 4",
-    "overview": "Jools welcomes Skepta, Jordan Rakei, Bloc Party, Johnny & Lillie Flynn, corto.alto and Rita Wilson.",
-    "seasonNumber": 69
-  },
+  "nextEpisodeToAir": null,
   "omdb": {
     "actors": [
       "Jools Holland",
@@ -156,8 +275,9 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "Later... with Jools Holland",
   "overview": "Later... with Jools Holland is a contemporary British music television show hosted by Jools Holland.",
-  "popularity": 47.3816,
+  "popularity": 24.7904,
   "posterPath": "/4QmfzitM4bZhHqL6IlFwDkwDPVc.jpg",
+  "primaryTrailer": null,
   "rating": 5.9,
   "regionGaps": {
     "AE": {
@@ -196,7 +316,7 @@
     }
   },
   "runtime": 60,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1995-02-05",
@@ -752,7 +872,7 @@
     },
     {
       "airDate": "2026-10-11",
-      "episodeCount": 4,
+      "episodeCount": 6,
       "name": "Series 69",
       "overview": "",
       "posterPath": "/4QmfzitM4bZhHqL6IlFwDkwDPVc.jpg",
@@ -766,12 +886,18 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 9,
+  "voteCount": 10,
   "watchProviders": {
     "GB": {
       "ads": [],
       "buy": [],
-      "flatrate": [],
+      "flatrate": [
+        {
+          "id": 38,
+          "logoPath": "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png",
+          "name": "BBC iPlayer"
+        }
+      ],
       "free": [
         {
           "id": 38,

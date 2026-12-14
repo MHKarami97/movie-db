@@ -79,7 +79,102 @@
     "imdbId": "tt37161651",
     "wikidataId": "Q140660791"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/bccUtSQMXlZ5Cy2pYGuxg4bwHAr.jpg",
+      "/rPV2kukHTicuiMzKTqbUwnK6mgS.jpg",
+      "/aN3obEjsd5rxq44bwrhkpqwpkY4.jpg",
+      "/hbToySK8gnLfggm8WZkuQuuax9K.jpg",
+      "/m3BBSS7iPk5sz9oKhdrSunltB6k.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Ravi Namburii"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 14834,
+        "posterPath": "/8gmdToawg8gaSe9yWZjQ10v7noL.jpg",
+        "title": "Not Easily Broken",
+        "type": "movie"
+      },
+      {
+        "id": 745376,
+        "posterPath": "/xyGsnp4Ld5PmJYYWnfuYYoENhHt.jpg",
+        "title": "Hello, Goodbye, and Everything in Between",
+        "type": "movie"
+      },
+      {
+        "id": 665894,
+        "posterPath": "/hqqEHkLUdOyoDYcvXi0lUEeQ748.jpg",
+        "title": "Really Love",
+        "type": "movie"
+      },
+      {
+        "id": 364733,
+        "posterPath": "/cXyObe5aB63ueOndEXxXabgAvIi.jpg",
+        "title": "Blind",
+        "type": "movie"
+      },
+      {
+        "id": 426203,
+        "posterPath": "/fQeaB97z2g0vdu0tvu0T9me1aJF.jpg",
+        "title": "Love Everlasting",
+        "type": "movie"
+      },
+      {
+        "id": 226857,
+        "posterPath": "/7WDqvNmy4p6IJx8JjvzOtaV2IRr.jpg",
+        "title": "Endless Love",
+        "type": "movie"
+      },
+      {
+        "id": 788933,
+        "posterPath": "/47q3c4Srk0QB1BclgbKBlznvUYO.jpg",
+        "title": "Nobody Has to Know",
+        "type": "movie"
+      },
+      {
+        "id": 686142,
+        "posterPath": "/ouwKjq9SshrAzb2KIwa057O2I6N.jpg",
+        "title": "The Lost Husband",
+        "type": "movie"
+      },
+      {
+        "id": 47359,
+        "posterPath": "/qanKEFnNtHCOFVqu3fEl2drrLWR.jpg",
+        "title": "Racing with the Moon",
+        "type": "movie"
+      },
+      {
+        "id": 239571,
+        "posterPath": "/gSr79jDrR073FmLjIrZWar1lFD2.jpg",
+        "title": "The Best of Me",
+        "type": "movie"
+      },
+      {
+        "id": 447362,
+        "posterPath": "/bP7u19opmHXYeTCUwGjlLldmUMc.jpg",
+        "title": "Life in a Year",
+        "type": "movie"
+      },
+      {
+        "id": 18538,
+        "posterPath": "/2Gq1e0OC7r6L4V5dJaLgANk09xl.jpg",
+        "title": "Dot the I",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Sai Rajesh Neelam",
+      "Ravi Namburii"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -92,16 +187,42 @@
     }
   ],
   "id": 1443136,
-  "keywords": [],
+  "keywords": [
+    "romantic drama"
+  ],
   "languages": [
     {
       "code": "te",
       "name": "Telugu"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Sri Gouri Priya",
+      "Kiran Abbavaram"
+    ],
+    "country": "India",
+    "director": "Lucky Bezawada, Ravi Namburii",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbId": "tt37161651",
+    "language": "Telugu",
+    "plot": "Two young people navigate their first experience of love, dealing with its powerful emotions and obstacles while discovering the delicate nature of newfound romance.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYmNhOWU4ZmItNDNlYi00N2ZkLWFlZDEtM2RhNWI5NDgyYzQwXkEyXkFqcGc@._V1_QL75_UY562_CR37,0,380,562_.jpg",
+    "released": "25 Jul 2026",
+    "writers": [
+      "Ravi Namburii",
+      "Sai Rajesh Neelam"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "చెన్నై లవ్ స్టొరీ",
   "overview": "Two young people navigate their first experience of love, dealing with its powerful emotions and obstacles while discovering the delicate nature of newfound romance.",
-  "popularity": 1.5844,
+  "popularity": 2.1584,
   "posterPath": "/qrtPpMEdWCAM6ybsTvD9rcwdWIS.jpg",
   "primaryTrailer": {
     "key": "Zns2yEWQ7U0",
@@ -144,7 +265,7 @@
     }
   },
   "runtime": 184,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-07-24",

@@ -23,33 +23,33 @@
       {
         "airDate": "2026-11-27",
         "episodeNumber": 2,
-        "name": "Episode 2",
+        "name": "Ni naiz zuzendaria",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/49fiRemFWd8opFmXKTXEbPkKHg0.jpg",
         "voteAverage": 0
       },
       {
         "airDate": "2026-12-04",
         "episodeNumber": 3,
-        "name": "Episode 3",
+        "name": "24 ordu",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/l0CXMnM2KAzfzYG94HeE4hBYuul.jpg",
         "voteAverage": 0
       },
       {
         "airDate": "2026-12-11",
         "episodeNumber": 4,
-        "name": "Episode 4",
+        "name": "Gezur gehiegi",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/j4aUZwwlXALrDmpoIBNXU6eyMe9.jpg",
         "voteAverage": 0
       },
       {
         "airDate": "2026-12-18",
         "episodeNumber": 5,
-        "name": "Episode 5",
+        "name": "Non dago Luka?",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/qvT0pKFa1BcYxIkDIKIHA6FMiFo.jpg",
         "voteAverage": 0
       },
       {
@@ -111,7 +111,28 @@
     ]
   },
   "externalIds": {},
-  "fetchedAt": 1795475598522,
+  "extra": {
+    "backdrops": [
+      "/h37huDDgZW1v1BU8UlScriDLufm.jpg",
+      "/YscgWFS60giYyyKr9hrxiEqR5y.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 130,
+    "homepage": "https://www.eitb.eus/eu/telebista/programak/goazen/",
+    "lastAirDate": "2026-01-30",
+    "networks": [
+      "ETB 1"
+    ],
+    "posters": [
+      "/3WefATyaVequp4MEeIqiVPtRhBV.jpg"
+    ],
+    "recommendations": [],
+    "reviews": [],
+    "seasonsCount": 13,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [],
   "id": 72184,
@@ -123,25 +144,26 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-11-20",
-    "episodeNumber": 1,
-    "id": 7826599,
-    "name": "Basakabi-Wellington",
+    "airDate": "2026-12-18",
+    "episodeNumber": 5,
+    "id": 8166094,
+    "name": "Non dago Luka?",
     "overview": "",
     "seasonNumber": 13
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-27",
-    "episodeNumber": 2,
-    "id": 8166090,
-    "name": "Episode 2",
+    "airDate": "2026-12-25",
+    "episodeNumber": 6,
+    "id": 8166095,
+    "name": "Episode 6",
     "overview": "",
     "seasonNumber": 13
   },
   "originalTitle": "Go!azen",
   "overview": "",
-  "popularity": 5.3435,
+  "popularity": 6.772,
   "posterPath": "/3WefATyaVequp4MEeIqiVPtRhBV.jpg",
+  "primaryTrailer": null,
   "rating": 6,
   "regionGaps": {
     "AE": {
@@ -180,7 +202,7 @@
     }
   },
   "runtime": 60,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2008-11-13",

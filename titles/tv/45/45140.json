@@ -52,15 +52,126 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2013-04-23",
+  "episodes": {
+    "10": []
+  },
   "externalIds": {
     "imdbId": "tt2771780",
     "wikidataId": "Q3809524"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/o2iwGPtKJCUVOyMGUTwYgh0iARc.jpg",
+      "/bIHCUqaapZdRjd2kzSDiwzYyrpC.jpg",
+      "/s0cFeJHspEQ1maQLLVaP0B9cgYy.jpg",
+      "/k66XTEx0KwyKw8U95o5rx9FrSgL.jpg",
+      "/mlV1QYQ0iDUb8YjxjifvyC7Gcel.jpg",
+      "/k6tOYPGFsXLwAa0Cml4whIw86dH.jpg",
+      "/17ABnLq7w3Ip7shkx2YzjaREPbi.jpg",
+      "/kDkV89S2oQy8ZmGMZpO13rfhQEP.jpg"
+    ],
+    "certification": "TV-PG",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 454,
+    "homepage": "https://www.cartoonnetwork.com/video/teen-titans-go/index.html",
+    "lastAirDate": "2026-11-28",
+    "networks": [
+      "Cartoon Network"
+    ],
+    "posters": [
+      "/kPKAigYUlWRpnfo4Ptiwlz4FWXU.jpg",
+      "/mTMAxrRaDp0TFpdFVinD3grrqr9.jpg",
+      "/udaLIJ6Na7GOHjvTlyP9JFPTccv.jpg",
+      "/tszFEe4sNhIU4c8nYmoLSw7SoNU.jpg",
+      "/rJbYmhLST8lt6ZXNklmybhIEKD0.jpg",
+      "/uAzCRh9BBp8icVIWEbyIe9EYpA0.jpg",
+      "/z28MSo7QoP9U1ZoqDNK8u0ZZksw.jpg",
+      "/oHKr5EaZIsV5CZBWrkmuPYmjpci.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 21781,
+        "posterPath": "/3CdaaPZdU1Xv2c6hDaSVWhsXtuO.jpg",
+        "title": "The Super Hero Squad Show",
+        "type": "tv"
+      },
+      {
+        "id": 68837,
+        "posterPath": "/AdTh5kAXYwo0dwHONqCFO7y8Jmf.jpg",
+        "title": "Justice League Action",
+        "type": "tv"
+      },
+      {
+        "id": 127635,
+        "posterPath": "/etO5jDS5WgR4Y1lTyXhQcilJ6u2.jpg",
+        "title": "Spidey and His Amazing Friends",
+        "type": "tv"
+      },
+      {
+        "id": 63181,
+        "posterPath": "/oXwe3wVhdvvxiixL9UJf6PgBybZ.jpg",
+        "title": "Marvel's Guardians of the Galaxy",
+        "type": "tv"
+      },
+      {
+        "id": 40044,
+        "posterPath": "/gkGIiIIkHOeVXzwjBNFTRqTCnqF.jpg",
+        "title": "Marvel's Hulk and the Agents of S.M.A.S.H.",
+        "type": "tv"
+      },
+      {
+        "id": 34391,
+        "posterPath": "/jK3pc8XOQT8UgdvSjMFk8xLQOxE.jpg",
+        "title": "Marvel's Ultimate Spider-Man",
+        "type": "tv"
+      },
+      {
+        "id": 1977,
+        "posterPath": "/oHGY83FvCpMqBGjftalcBzI6tIx.jpg",
+        "title": "Loonatics Unleashed",
+        "type": "tv"
+      },
+      {
+        "id": 84200,
+        "posterPath": "/vRRvCUREeqqnp3hHdqep83eQjdP.jpg",
+        "title": "Justice League Unlimited",
+        "type": "tv"
+      },
+      {
+        "id": 46922,
+        "posterPath": "/Re9I5tauOspaJxYCIqRqavKT4F.jpg",
+        "title": "Ben 10: Omniverse",
+        "type": "tv"
+      },
+      {
+        "id": 604,
+        "posterPath": "/txuXDV4tb4xEkE4C6xeYMU4McT.jpg",
+        "title": "Teen Titans",
+        "type": "tv"
+      },
+      {
+        "id": 99583,
+        "posterPath": "/gsvZYRnpcYJoefRlFWFKx9o0P4H.jpg",
+        "title": "Danger Force",
+        "type": "tv"
+      },
+      {
+        "id": 61852,
+        "posterPath": "/f3TEP5SROTpL6e520ohhSNbUv1E.jpg",
+        "title": "Henry Danger",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 10,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -85,7 +196,18 @@
     }
   ],
   "id": 45140,
-  "keywords": [],
+  "keywords": [
+    "slapstick comedy",
+    "superhero",
+    "based on comic",
+    "parody",
+    "based on cartoon",
+    "madcap comedy",
+    "superhero team",
+    "pathetic",
+    "absurdist humor",
+    "disgusted"
+  ],
   "languages": [
     {
       "code": "en",
@@ -93,11 +215,11 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-09-12",
-    "episodeNumber": 49,
-    "id": 7016502,
-    "name": "Hollywood Squares",
-    "overview": "It's the Titans vs. the Justice League in a DC edition of Hollywood Squares, with Weird Al in the center square.",
+    "airDate": "2026-11-28",
+    "episodeNumber": 52,
+    "id": 7016501,
+    "name": "The Night Begins to Shine - Vinyl City (3)",
+    "overview": "Break Beat corrupts the Key to the City, and before the Titans can stop her, she uses it to corrupt the entire city. When B.E.R. is hurt in the chaos, they snap and unleash a giant 3D robot to destroy the city. With everything falling apart, the Titans must find a way to stop the robot, save the city, and undo the corruption before it's too late.",
     "seasonNumber": 9
   },
   "nextEpisodeToAir": null,
@@ -129,8 +251,17 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "Teen Titans Go!",
   "overview": "رابین، استارفایر، ریون، هیولا بوی و سایبورگ در ماجراجویی‌های کمدی کاملاً جدید بازمی‌گردند. آن‌ها ممکن است قهرمانان فوق العاده‌ای باشند که هر روز دنیا را نجات می دهند ... اما هنوز کسی باید لباس‌ها را بشوید!",
-  "popularity": 142.6919,
+  "popularity": 96.9918,
   "posterPath": "/kPKAigYUlWRpnfo4Ptiwlz4FWXU.jpg",
+  "primaryTrailer": {
+    "key": "2Cwksub4wdE",
+    "language": "en",
+    "name": "Teen Titans GO! | Teen Titans GO! | Cartoon Network",
+    "official": true,
+    "publishedAt": "2013-04-19T16:11:07.000Z",
+    "size": 720,
+    "type": "Trailer"
+  },
   "rating": 6.4,
   "regionGaps": {
     "AE": {
@@ -169,7 +300,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2017-09-12",
@@ -250,6 +381,14 @@
       "overview": "",
       "posterPath": "/73y5Vvp8WTEEDyGwJJTySz82TOI.jpg",
       "seasonNumber": 9
+    },
+    {
+      "airDate": null,
+      "episodeCount": 0,
+      "name": "Season 10",
+      "overview": "",
+      "posterPath": null,
+      "seasonNumber": 10
     }
   ],
   "status": "Returning Series",
@@ -264,12 +403,15 @@
   "videos": [
     {
       "key": "2Cwksub4wdE",
+      "language": "en",
       "name": "Teen Titans GO! | Teen Titans GO! | Cartoon Network",
       "official": true,
+      "publishedAt": "2013-04-19T16:11:07.000Z",
+      "size": 720,
       "type": "Trailer"
     }
   ],
-  "voteCount": 740,
+  "voteCount": 755,
   "watchProviders": {
     "AE": {
       "ads": [],

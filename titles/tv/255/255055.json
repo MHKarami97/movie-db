@@ -23,13 +23,19 @@
       "character": "Dr. Jake Heller",
       "id": 1415544,
       "name": "Jon-Michael Ecker",
-      "profilePath": "/d42BHsGCJWAULh16IHHsXriaf9l.jpg"
+      "profilePath": "/2JiJBwfmCjqc5c3cHzCCHOlPxuS.jpg"
     },
     {
       "character": "Dr. Joan Ridley",
       "id": 7427,
       "name": "Felicity Huffman",
       "profilePath": "/jiNWZu8YZqOKRHaxRM4tbvBKyfP.jpg"
+    },
+    {
+      "character": "Alice",
+      "id": 2031510,
+      "name": "Sherilyn Allen",
+      "profilePath": "/wlarQPkmTSChX3ErOKUfYxPPzA8.jpg"
     }
   ],
   "companies": [
@@ -45,7 +51,7 @@
     },
     {
       "id": 56214,
-      "logoPath": null,
+      "logoPath": "/cm94slPk0xyhDLwk0ZhzAPyr6CW.png",
       "name": "Channel Road Productions"
     },
     {
@@ -62,7 +68,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2025-01-07",
@@ -113,7 +119,7 @@
         "episodeNumber": 6,
         "name": "Facade",
         "overview": "Amy and Jake work together to treat a patient whose secret past puts her life in danger; after a key donor withdraws funding, Ben must scramble to save his artificial heart trial; Sonya and TJ's relationship is tested when Sonya's father visits.",
-        "stillPath": null,
+        "stillPath": "/8Uhmiyuyow4xObbCc8Q8Jue4JSh.jpg",
         "voteAverage": 0
       },
       {
@@ -121,15 +127,31 @@
         "episodeNumber": 7,
         "name": "Heroic Measures",
         "overview": "Revelations about Amy's brain health put her future at Westside in jeopardy. Gina pushes the limits of medicine to revive a patient who seems beyond saving. Meanwhile, Ben begins human trials on his artificial heart implant.",
-        "stillPath": null,
-        "voteAverage": 0
+        "stillPath": "/mKmj0jdUXon2lSkINWdfYJ1AElW.jpg",
+        "voteAverage": 10
       },
       {
         "airDate": "2026-11-17",
         "episodeNumber": 8,
-        "name": "Episode 8",
+        "name": "Operation",
+        "overview": "Amy treats a rural patient whose condition has worsened significantly due to a lack of medical resources. As Ben prepares to launch the artificial heart surgery trial, Jake grapples with his role in deciding which patient gets to go first.",
+        "stillPath": "/uH0IOkEuGMlZEy6sBlbnTihe9Px.jpg",
+        "voteAverage": 8.5
+      },
+      {
+        "airDate": "2026-12-01",
+        "episodeNumber": 9,
+        "name": "When It Rains...",
+        "overview": "When the first surgical patient in Ben's artificial heart trial suffers life-threatening complications, Amy and Ben must work closely together to save him, forcing their past secrets to finally come to light; the rest of Westside's staff attends a lavish Fundraising Gala where TJ's long-simmering demons reach an explosive breaking point.",
+        "stillPath": "/qDLC6Z42EWNg0dUQVSwpympI6Pw.jpg",
+        "voteAverage": 8.8
+      },
+      {
+        "airDate": "2027-01-05",
+        "episodeNumber": 10,
+        "name": "It Pours",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/b9kw0qIr1I431UpgmxXB6QQS1LX.jpg",
         "voteAverage": 0
       }
     ]
@@ -138,7 +160,117 @@
     "imdbId": "tt26748321",
     "wikidataId": "Q129676773"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/iTt37Rl8AidvU5aQf5M4odroCuF.jpg",
+      "/7Lt88SLmmP0fT1HNtX6FbgQYVHL.jpg",
+      "/6BhICGQ5R9ECB1St1jlAhpezZAn.jpg",
+      "/glwJphlFFgSF6Ptl78Yc0PdKNLO.jpg",
+      "/kpYnElM9Pg256YWz4Th4u7UUcfH.jpg",
+      "/ntTqve6lNmlJeH46OFGLnDavwHC.jpg",
+      "/uQpSWD06NXnEY3l0k4sVb7iSJ32.jpg",
+      "/13IJ7K7unaoR1eFZpNYt6yGvR7G.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [
+      "Barbie Kligman"
+    ],
+    "directors": [],
+    "episodesCount": 42,
+    "homepage": "https://www.fox.com/detail/series/SER003214BDSJ/doc",
+    "lastAirDate": "2026-12-01",
+    "networks": [
+      "FOX"
+    ],
+    "posters": [
+      "/sZeGoeE4pfPClCLEZHuC8ocReOw.jpg",
+      "/gLKkBC3zkaUVk8TG7cqtTEHWmiv.jpg",
+      "/9JLsCXcG96hLSJQiNvCEYuDBh3D.jpg",
+      "/hF5jyFAUTjEXUqq7bFwJZ17vDCF.jpg",
+      "/sCPtZFa7bKrIhsggw16cVsEYPdi.jpg",
+      "/i6ijJPNZapRoBLpd0WYKLefCbQ2.jpg",
+      "/d7n2xRwbMFnX2aXeX5d3GvyrAzY.jpg",
+      "/zk8YaULyHzzDx5WwrEV3q1QCtcn.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 93463,
+        "posterPath": "/gjdsbafuXxfBdpIBpONqImtBLfu.jpg",
+        "title": "Too Close",
+        "type": "tv"
+      },
+      {
+        "id": 240920,
+        "posterPath": "/AeoPVoc7Ojq7zZ6bujJCZFeKhDM.jpg",
+        "title": "Before",
+        "type": "tv"
+      },
+      {
+        "id": 259731,
+        "posterPath": "/cDSXLVQLkCSBIpBx3UW04TsfZ5c.jpg",
+        "title": "HIS & HERS",
+        "type": "tv"
+      },
+      {
+        "id": 156401,
+        "posterPath": "/hxDaeEiH3JeACOTQdiZys8tse7.jpg",
+        "title": "Fleishman Is in Trouble",
+        "type": "tv"
+      },
+      {
+        "id": 3172,
+        "posterPath": "/pW20ANAGdrgreYJExduUVaWos6H.jpg",
+        "title": "Private Practice",
+        "type": "tv"
+      },
+      {
+        "id": 83851,
+        "posterPath": "/3tDbJxobPN3EI2bBebL6zmusmw5.jpg",
+        "title": "The Undoing",
+        "type": "tv"
+      },
+      {
+        "id": 127641,
+        "posterPath": "/5wPNto4AHCczZ62QRWycUuBOuyT.jpg",
+        "title": "Surface",
+        "type": "tv"
+      },
+      {
+        "id": 4920,
+        "posterPath": "/bowEbW8Q3Oc02BvHBKTL5gWv9Nx.jpg",
+        "title": "Damages",
+        "type": "tv"
+      },
+      {
+        "id": 1416,
+        "posterPath": "/gO8Fo47KV1opiutRDdBS5jclTQB.jpg",
+        "title": "Grey's Anatomy",
+        "type": "tv"
+      },
+      {
+        "id": 60622,
+        "posterPath": "/a3VW6khsyUVKrG0GBCWFG3NzWPX.jpg",
+        "title": "Fargo",
+        "type": "tv"
+      },
+      {
+        "id": 95396,
+        "posterPath": "/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg",
+        "title": "Severance",
+        "type": "tv"
+      },
+      {
+        "id": 46786,
+        "posterPath": "/xXKcfZE7ulYxgjjYv51s0zDG69s.jpg",
+        "title": "Bates Motel",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 3,
+    "writers": []
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [
     {
@@ -147,7 +279,19 @@
     }
   ],
   "id": 255055,
-  "keywords": [],
+  "keywords": [
+    "minnesota",
+    "memory loss",
+    "doctor",
+    "ex-husband ex-wife relationship",
+    "brain injury",
+    "medical drama",
+    "fresh start",
+    "mother daughter relationship",
+    "personality change",
+    "loss of son",
+    "based on tv series"
+  ],
   "languages": [
     {
       "code": "hu",
@@ -163,19 +307,19 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-20",
-    "episodeNumber": 5,
-    "id": 7892007,
-    "name": "S.O.S.",
-    "overview": "Amy must help a family process the news that their daughter's sudden illness could be fatal, while enduring a barrage of intrusive memory seizures. Despite unease in their relationship, TJ and Sonya are forced to work together to treat a man whose injuries appear to be self-inflicted.",
+    "airDate": "2026-12-01",
+    "episodeNumber": 9,
+    "id": 8084423,
+    "name": "When It Rains...",
+    "overview": "When the first surgical patient in Ben's artificial heart trial suffers life-threatening complications, Amy and Ben must work closely together to save him, forcing their past secrets to finally come to light; the rest of Westside's staff attends a lavish Fundraising Gala where TJ's long-simmering demons reach an explosive breaking point.",
     "seasonNumber": 3
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-03",
-    "episodeNumber": 6,
-    "id": 7951841,
-    "name": "Facade",
-    "overview": "Amy and Jake work together to treat a patient whose secret past puts her life in danger; after a key donor withdraws funding, Ben must scramble to save his artificial heart trial; Sonya and TJ's relationship is tested when Sonya's father visits.",
+    "airDate": "2027-01-05",
+    "episodeNumber": 10,
+    "id": 8130097,
+    "name": "It Pours",
+    "overview": "",
     "seasonNumber": 3
   },
   "omdb": {
@@ -202,9 +346,18 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Doc",
   "overview": "داستان دکتر ایمی لارسن که طی تصادفی حافظه خود را از دست می‌دهد و باید دوباره از اول دوره کارآموزی را بگذراند تا زندگی‌اش را از نو بسازد...",
-  "popularity": 23.5081,
+  "popularity": 19.4136,
   "posterPath": "/sZeGoeE4pfPClCLEZHuC8ocReOw.jpg",
-  "rating": 7.4,
+  "primaryTrailer": {
+    "key": "nrFtaJ_fz9U",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2024-12-03T17:59:52.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 7.3,
   "regionGaps": {
     "AE": {
       "digitalDate": "2025-01-07",
@@ -242,7 +395,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2025-01-07",
@@ -262,7 +415,7 @@
     },
     {
       "airDate": "2026-09-22",
-      "episodeCount": 8,
+      "episodeCount": 10,
       "name": "Season 3",
       "overview": "",
       "posterPath": "/1rTwDmGJAO5A9GJAP37uapnbCyy.jpg",
@@ -281,24 +434,33 @@
   "videos": [
     {
       "key": "Rg0yl_uKkRc",
+      "language": "en",
       "name": "Extended Preview",
       "official": true,
+      "publishedAt": "2025-01-07T15:29:49.000Z",
+      "size": 1080,
       "type": "Clip"
     },
     {
       "key": "nrFtaJ_fz9U",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2024-12-03T17:59:52.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "7N7RD2Jyq3I",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2024-10-29T16:07:38.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 79,
+  "voteCount": 84,
   "watchProviders": {
     "GB": {
       "ads": [],

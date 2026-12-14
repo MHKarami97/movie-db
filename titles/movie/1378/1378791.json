@@ -60,6 +60,54 @@
       "id": 5405318,
       "name": "Isabelle Harriet",
       "profilePath": "/67kLkpkBQ0Po2p7d3CgaBHEglL4.jpg"
+    },
+    {
+      "character": "Penny",
+      "id": 2491823,
+      "name": "Juliette Crosbie",
+      "profilePath": "/2UM38gRUaXR6TFN5UeB0v66T3LF.jpg"
+    },
+    {
+      "character": "Chris",
+      "id": 1507494,
+      "name": "James Killeen",
+      "profilePath": "/yH8Cr8wtaLDkwGnfjStGyDCxHl7.jpg"
+    },
+    {
+      "character": "Doctor",
+      "id": 6639615,
+      "name": "Pamela Uba",
+      "profilePath": null
+    },
+    {
+      "character": "Drug Dealer",
+      "id": 143864,
+      "name": "Alan Maher",
+      "profilePath": null
+    },
+    {
+      "character": "Jazz Reveller",
+      "id": 5741942,
+      "name": "Leon Danza",
+      "profilePath": null
+    },
+    {
+      "character": "Jazz Reveler",
+      "id": 6639620,
+      "name": "Lemlem Gelaw",
+      "profilePath": null
+    },
+    {
+      "character": "Barman",
+      "id": 1474824,
+      "name": "Corey Macri",
+      "profilePath": null
+    },
+    {
+      "character": "Man in Bar",
+      "id": 1836699,
+      "name": "Diarmuid de Faoite",
+      "profilePath": "/xEojrF8PDiPaPZ2fxKDINr1FfDW.jpg"
     }
   ],
   "companies": [
@@ -89,7 +137,101 @@
     "imdbId": "tt34347792",
     "wikidataId": "Q136087547"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/tI0XbH8FhvVXLz8UDzEbr7ud4Ma.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Grant Gee"
+    ],
+    "networks": [],
+    "posters": [
+      "/zXZel9xntywX8PV7GgeP5fRYH33.jpg",
+      "/fGwz8f16pYPErspL0QpQYvOZMZj.jpg",
+      "/goLeMKuDfqN0cHq08O0LqnYDk7Z.jpg",
+      "/exHDyaXx7rK4tboHnY0WaBijnlM.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 303616,
+        "posterPath": "/czfLJDH44TRs7TZU19pOyt2UYtf.jpg",
+        "title": "Aaliyah: The Princess of R&B",
+        "type": "movie"
+      },
+      {
+        "id": 401743,
+        "posterPath": "/nRDu3SBQ1hFp2YeLhKa6WONKi3W.jpg",
+        "title": "The Most Hated Woman in America",
+        "type": "movie"
+      },
+      {
+        "id": 327528,
+        "posterPath": "/iEdh2CkSyDXBTAPlNS6uLF9yTTH.jpg",
+        "title": "Born to Be Blue",
+        "type": "movie"
+      },
+      {
+        "id": 41823,
+        "posterPath": "/sEa6m5RjfrqfTzY1eHkC85shiUF.jpg",
+        "title": "Mo' Better Blues",
+        "type": "movie"
+      },
+      {
+        "id": 417161,
+        "posterPath": "/jmxqf5dDkTEq0YtRsY5Ti55352h.jpg",
+        "title": "Miss Marple: The Mirror Crack'd from Side to Side",
+        "type": "movie"
+      },
+      {
+        "id": 16056,
+        "posterPath": "/mkKSPO5CuYogooyUzRlNckoJTkd.jpg",
+        "title": "Winged Creatures",
+        "type": "movie"
+      },
+      {
+        "id": 40821,
+        "posterPath": "/i90GwuPa58Ndz8CE71sZF6D2jQX.jpg",
+        "title": "Endless Night",
+        "type": "movie"
+      },
+      {
+        "id": 109417,
+        "posterPath": "/dB4L9yt9eFbVhx8tSuDUHoMeN4x.jpg",
+        "title": "Battle of the Year",
+        "type": "movie"
+      },
+      {
+        "id": 70925,
+        "posterPath": "/tMOAXwYuXCCmj7DvJW1e3Wafeib.jpg",
+        "title": "Oranges and Sunshine",
+        "type": "movie"
+      },
+      {
+        "id": 1084409,
+        "posterPath": "/oKsS2mUf87ClNjrruq8s0aXrDSb.jpg",
+        "title": "A Talent for Murder",
+        "type": "movie"
+      },
+      {
+        "id": 489928,
+        "posterPath": "/g3rMWJRP6rQO5qP9E6umeRq9hGA.jpg",
+        "title": "Blaze",
+        "type": "movie"
+      },
+      {
+        "id": 12411,
+        "posterPath": "/xCM4H72gaXGXvJKcocAx8LKxaQC.jpg",
+        "title": "Disgrace",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Mark O'Halloran"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -102,7 +244,10 @@
     }
   ],
   "id": 1378791,
-  "keywords": [],
+  "keywords": [
+    "based on novel or book",
+    "biography"
+  ],
   "languages": [
     {
       "code": "en",
@@ -138,7 +283,7 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Everybody Digs Bill Evans",
   "overview": "June 1961, NYC: legendary jazz pianist Bill Evans has found his musical voice and created the perfect trio, including bass player Scott LaFaro, said to be his soulmate through music. A residency at New York’s Village Vanguard culminates in the live taping of two of the greatest jazz records of all time in one night. Ten days later, LaFaro dies in a car crash. Numb with grief, Evans stops playing.",
-  "popularity": 3.4292,
+  "popularity": 2.591,
   "posterPath": "/zXZel9xntywX8PV7GgeP5fRYH33.jpg",
   "primaryTrailer": {
     "key": "ieufCVBEWQI",
@@ -184,7 +329,7 @@
     }
   },
   "runtime": 102,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-09-11",

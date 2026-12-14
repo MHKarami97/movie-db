@@ -70,7 +70,100 @@
   "externalIds": {
     "imdbId": "tt10478592"
   },
-  "fetchedAt": 1795031469102,
+  "extra": {
+    "backdrops": [
+      "/9QVeKcUvWtRsf1KU8ilSTdgsp2d.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Olivier Ducray"
+    ],
+    "networks": [],
+    "posters": [
+      "/nxQCg9XF72lQqmdro9aEIzwmSaj.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 808023,
+        "posterPath": "/vXHzO26mJaOt4VO7ZFiM6No5ScT.jpg",
+        "title": "The Virtuoso",
+        "type": "movie"
+      },
+      {
+        "id": 695282,
+        "posterPath": "/16JXKkATNiSKouOhxyg9lkHBag9.jpg",
+        "title": "Take Back",
+        "type": "movie"
+      },
+      {
+        "id": 899294,
+        "posterPath": "/5NpXoAi3nEQkEgLO09nmotPfyNa.jpg",
+        "title": "Frank and Penelope",
+        "type": "movie"
+      },
+      {
+        "id": 617986,
+        "posterPath": "/qZaKOi5hhPDSFrbvp7Tmu4dSzMq.jpg",
+        "title": "Three Days and a Life",
+        "type": "movie"
+      },
+      {
+        "id": 46041,
+        "posterPath": "/hWC6UXgbQZ7HNWbsD95F8gIoll5.jpg",
+        "title": "The Quiller Memorandum",
+        "type": "movie"
+      },
+      {
+        "id": 1128377,
+        "posterPath": "/rnrrZfFiUIpL00wUh15OBKStnDD.jpg",
+        "title": "In Cold Light",
+        "type": "movie"
+      },
+      {
+        "id": 938150,
+        "posterPath": "/rBZA12Hf4yZZgud6iPuFU49L7zk.jpg",
+        "title": "Wardriver",
+        "type": "movie"
+      },
+      {
+        "id": 127521,
+        "posterPath": "/vH15N6iRLPX9YM2Xalop15hvaLD.jpg",
+        "title": "6 Bullets",
+        "type": "movie"
+      },
+      {
+        "id": 970347,
+        "posterPath": "/6PCnxKZZIVRanWb710pNpYVkCSw.jpg",
+        "title": "The Killer",
+        "type": "movie"
+      },
+      {
+        "id": 1128546,
+        "posterPath": "/xle6jlJ7hldgVvfXvn6WfzyYOgl.jpg",
+        "title": "Barron's Cove",
+        "type": "movie"
+      },
+      {
+        "id": 253849,
+        "posterPath": "/6bsz5CNrgw84xsx0FTnrDt8Yuub.jpg",
+        "title": "John Doe: Vigilante",
+        "type": "movie"
+      },
+      {
+        "id": 721452,
+        "posterPath": "/i4kPwXPlM1iy8Jf3S1uuLuwqQAV.jpg",
+        "title": "One Night in Bangkok",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Olivier Ducray",
+      "Wilfried Méance",
+      "Jean-Paul Bathany"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -90,10 +183,42 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Charlotte Gainsbourg",
+      "Ben Homewood",
+      "Yvan Attal"
+    ],
+    "country": "United States, France",
+    "director": "Olivier Ducray, Robin Erard",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Thriller"
+    ],
+    "imdbId": "tt10478592",
+    "language": "French",
+    "plot": "A widow searching for closure. A detective hunting for truth. A thirty-day deadline that could change everything. And up in the mountains, the remains of a crash that holds all the answers.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDQyMzQ5NTEzNl5BMl5BanBnXkFtZTcwNjI3NTEzNQ@@._V1_QL75_UX280_CR0,25,280,280_.jpg",
+    "writers": [
+      "Antoine Bello",
+      "Olivier Ducray"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "L’Homme qui s’envola",
   "overview": "Sarah Chardonnet is 45 years old and has three children. She was also the wife of Paul Chardonnet—nicknamed “Walker”—who has just died in a plane crash while piloting his own aircraft. A brilliant entrepreneur with an increasingly bright future ahead of him, Walker is suddenly gone. Now a widow, Sarah finds herself left in charge of FlyEuropExpress, a logistics firm that has become the European leader in express transport—a company that must somehow be kept running. It is with anger that she receives François Schneider, a private investigator specializing in missing persons, who has been commissioned by FlyEuropExpress’s insurance company to confirm that Walker is indeed dead. The fact is, no body has been recovered…",
-  "popularity": 1.1038,
+  "popularity": 1.3497,
   "posterPath": "/cLebcaDS18ZKNxoX4Go4CzJpMul.jpg",
+  "primaryTrailer": {
+    "key": "xMRvYOW0MN8",
+    "language": "en",
+    "name": "L'Homme qui s'envola (2026) - Trailer (French OV French subs)",
+    "official": true,
+    "publishedAt": "2026-11-10",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -119,7 +244,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": null,
@@ -129,8 +254,11 @@
   "videos": [
     {
       "key": "xMRvYOW0MN8",
+      "language": "en",
       "name": "L'Homme qui s'envola (2026) - Trailer (French OV French subs)",
       "official": true,
+      "publishedAt": "2026-11-10",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

@@ -32,22 +32,154 @@
       "profilePath": "/oQzcu5cN2ABvgqxbWnZ4T0Gi1ly.jpg"
     }
   ],
-  "companies": [],
-  "countries": [],
+  "companies": [
+    {
+      "id": 45461,
+      "logoPath": "/gKKOrXKD2FEemp9CkvjNy0dLWX6.png",
+      "name": "Meta Film"
+    },
+    {
+      "id": 87754,
+      "logoPath": "/qoW4oiZk5rlL9RQjFgz2z6c35Et.png",
+      "name": "SAM Productions"
+    }
+  ],
+  "countries": [
+    {
+      "code": "DK",
+      "name": "Denmark"
+    }
+  ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt33494881"
   },
-  "fetchedAt": 1796770576791,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Mikkel Serup"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 15961,
+        "posterPath": "/h3hUu80dYIwusnnU9mYA7lrLIf.jpg",
+        "title": "King's Game",
+        "type": "movie"
+      },
+      {
+        "id": 196024,
+        "posterPath": "/eYnZnDAnWNPrImvznLm7SUQQvAj.jpg",
+        "title": "The Keeper of Lost Causes",
+        "type": "movie"
+      },
+      {
+        "id": 348668,
+        "posterPath": "/72T8HXXAHEkhM46t63PAtDUndof.jpg",
+        "title": "A Conspiracy of Faith",
+        "type": "movie"
+      },
+      {
+        "id": 65754,
+        "posterPath": "/8bokS83zGdhaXgN9tjidUKmAftW.jpg",
+        "title": "The Girl with the Dragon Tattoo",
+        "type": "movie"
+      },
+      {
+        "id": 254201,
+        "posterPath": "/gnXZXx5rDHfymhB7jCDdBjWgm2j.jpg",
+        "title": "The Absent One",
+        "type": "movie"
+      },
+      {
+        "id": 20458,
+        "posterPath": "/lRNSpYo7CVeJS8NravoByjJqFxy.jpg",
+        "title": "Headhunter",
+        "type": "movie"
+      },
+      {
+        "id": 9311,
+        "posterPath": "/2BwL0fKCaNRXfqMsu2uvFFS7dZX.jpg",
+        "title": "Smilla's Sense of Snow",
+        "type": "movie"
+      },
+      {
+        "id": 11963,
+        "posterPath": "/zinwtZqdb7gnc4zMu8dfkK1fMN3.jpg",
+        "title": "Three Days of the Condor",
+        "type": "movie"
+      },
+      {
+        "id": 283698,
+        "posterPath": "/pSLlzA8bJWaLjrm7F7IAhJiHNVi.jpg",
+        "title": "Hungry Hearts",
+        "type": "movie"
+      },
+      {
+        "id": 401743,
+        "posterPath": "/nRDu3SBQ1hFp2YeLhKa6WONKi3W.jpg",
+        "title": "The Most Hated Woman in America",
+        "type": "movie"
+      },
+      {
+        "id": 446807,
+        "posterPath": "/w4ibr8R702DCjwYniry1D1XwQXj.jpg",
+        "title": "The Girl in the Spider's Web",
+        "type": "movie"
+      },
+      {
+        "id": 9008,
+        "posterPath": "/3BYhikNhkWALAbpAdoL0rcBrl5A.jpg",
+        "title": "The Insider",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Nikolaj Arcel"
+    ]
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [],
   "id": 1869391,
   "keywords": [],
-  "languages": [],
+  "languages": [
+    {
+      "code": "da",
+      "name": "Danish"
+    }
+  ],
+  "omdb": {
+    "actors": [
+      "Anders W. Berthelsen",
+      "Mathilde Arcel",
+      "Søren Pilmark"
+    ],
+    "country": "Denmark",
+    "director": "Mikkel Serup",
+    "fetchedAt": 1798135940026,
+    "genres": [
+      "Thriller"
+    ],
+    "imdbId": "tt33494881",
+    "language": "Danish",
+    "plot": "When a death close to Ulrik Torp leaves behind a series of mysterious clues, he is reluctantly drawn back into journalism. With Emma, he digs into a case that takes them from Copenhagen to Norway and into an international politica...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjhjZWRhNGItM2Q1Zi00YzRjLTkyMTAtNWMyODBjYjRkOTdlXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "writers": [
+      "Nikolaj Arcel",
+      "Niels Krause-Kjær"
+    ],
+    "year": "2027"
+  },
+  "omdbCheckedAt": 1798135940026,
   "originalTitle": "Fandens Forår",
   "overview": "When a death close to Ulrik Torp leaves behind a series of mysterious clues, he is reluctantly drawn back into journalism. With Emma, he digs into a case that takes them from Copenhagen to Norway and into an international political power struggle with ties to the Danish government, involving hacking, misinformation and political polarization. An increasingly blurred line between truth and manipulation.",
-  "popularity": 0.3696,
+  "popularity": 4.1614,
   "posterPath": null,
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -73,8 +205,8 @@
   },
   "releaseDates": {},
   "runtime": 120,
-  "schemaVersion": 2,
-  "status": "Released",
+  "schemaVersion": 5,
+  "status": "In Production",
   "tagline": "",
   "theatricalDate": null,
   "title": "Fandens Forår",

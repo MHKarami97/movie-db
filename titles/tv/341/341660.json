@@ -1,7 +1,32 @@
 {
   "backdropPath": "/xaQSQJtv1j7UId2mYycJjSZaSM4.jpg",
-  "cast": [],
-  "companies": [],
+  "cast": [
+    {
+      "character": "Sora Akizuki",
+      "id": 1919881,
+      "name": "Gakuto Kajiwara",
+      "profilePath": "/kUer38jXf7vTD2TGGxJMZVYL5Te.jpg"
+    },
+    {
+      "character": "Miya Fuwa",
+      "id": 1971815,
+      "name": "Nene Hieda",
+      "profilePath": "/kg2cNTQ83bDadVBPJSrY2quRQpT.jpg"
+    },
+    {
+      "character": "Asahi Suzukaze",
+      "id": 3279626,
+      "name": "Haruna Mikawa",
+      "profilePath": "/nsrFjmDDzo4FDMhxyvuVk4mPEH3.jpg"
+    }
+  ],
+  "companies": [
+    {
+      "id": 74464,
+      "logoPath": "/q0CjdGQy6d59QkUTP2yWHk5Oa6E.png",
+      "name": "project No.9"
+    }
+  ],
   "countries": [],
   "digitalDate": "2027-04-01",
   "episodes": {
@@ -19,9 +44,106 @@
   "externalIds": {
     "twitterId": "bokusuki_PR"
   },
-  "fetchedAt": 1794337910228,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Kazuomi Koga"
+    ],
+    "episodesCount": 1,
+    "homepage": "https://bokusuki.com/",
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 127706,
+        "posterPath": "/h7xhJ1uWu7FurJ3W5iKzrfiPF3K.jpg",
+        "title": "Kiff",
+        "type": "tv"
+      },
+      {
+        "id": 61858,
+        "posterPath": "/1IaXQ40ri9fz4IoE1E7MnorL5Xw.jpg",
+        "title": "The Cyanide & Happiness Show",
+        "type": "tv"
+      },
+      {
+        "id": 44815,
+        "posterPath": "/pSULyaal6GjfhbsHnxap6IfWqyX.jpg",
+        "title": "Ikkyū-san",
+        "type": "tv"
+      },
+      {
+        "id": 37468,
+        "posterPath": "/yVFNssDdmDs9hohJDmShugwZCzR.jpg",
+        "title": "Dash Kappei",
+        "type": "tv"
+      },
+      {
+        "id": 107124,
+        "posterPath": "/wmPZzLov9OhiknK4jW4qE6mgvHf.jpg",
+        "title": "Animaniacs",
+        "type": "tv"
+      },
+      {
+        "id": 334,
+        "posterPath": "/eA4JJfHZ6DdfPd3BCu5qWm99Fl5.jpg",
+        "title": "Sealab 2021",
+        "type": "tv"
+      },
+      {
+        "id": 35138,
+        "posterPath": "/hiMKkopeJU4UB4OW3o4hpYS7CB8.jpg",
+        "title": "Hetalia",
+        "type": "tv"
+      },
+      {
+        "id": 293697,
+        "posterPath": "/fUl0cRLINKHxZlwABmoWQkoEs0r.jpg",
+        "title": "I Want to End This Love Game",
+        "type": "tv"
+      },
+      {
+        "id": 7972,
+        "posterPath": "/6zPRyKCHTvJk5JZSI7cwEnwLx7p.jpg",
+        "title": "Dumb and Dumber",
+        "type": "tv"
+      },
+      {
+        "id": 80462,
+        "posterPath": "/taElEb8RT6CTTTlj1eYiGPzro9X.jpg",
+        "title": "Chio's School Road",
+        "type": "tv"
+      },
+      {
+        "id": 32351,
+        "posterPath": "/lGwH9KWYhU16ZYyNX7mz30M0J1U.jpg",
+        "title": "Ugly Americans",
+        "type": "tv"
+      },
+      {
+        "id": 5921,
+        "posterPath": "/rbMgK2e5HuOMqHFqBMDMahU7h4S.jpg",
+        "title": "The Life & Times of Tim",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 16,
+      "name": "Animation"
+    },
+    {
+      "id": 35,
+      "name": "Comedy"
+    }
+  ],
   "id": 341660,
   "keywords": [],
   "languages": [
@@ -41,8 +163,9 @@
   },
   "originalTitle": "ぼくの好きな人が好きな人",
   "overview": "When Sora Akizuki confesses his feelings to Miya Fuwa, he gets rejected outright. As it turns out, she likes Asahi Suzukaze, the president of the mysterious “Clinical Trials Club.” When he joins the club to learn more about Asahi, he discovers that she also has a crush on someone else! Could this chain of crushes get any more complicated…?",
-  "popularity": 1.3793,
+  "popularity": 3.3405,
   "posterPath": "/ymUgVkHzeZU9LRm475F00FlM5Vx.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -81,7 +204,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2027-04-01",

@@ -24,6 +24,12 @@
       "id": 4459188,
       "name": "Rachel Pizzolato",
       "profilePath": "/paaS2ZjS568trV7IUVGwtLvuXTT.jpg"
+    },
+    {
+      "character": "",
+      "id": 3726742,
+      "name": "M.C. Huff",
+      "profilePath": "/fdSHoS0k5uwBZIkIPy2ma2ELNIr.jpg"
     }
   ],
   "companies": [],
@@ -44,7 +50,98 @@
   "externalIds": {
     "imdbId": "tt43591541"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/jPqmiN08EN1PR0ptPZHDDhvoyvK.jpg"
+    ],
+    "creators": [
+      "Luke Sparke"
+    ],
+    "directors": [],
+    "episodesCount": 1,
+    "networks": [],
+    "posters": [
+      "/5rtIL0BVYgWNej9bhs8UkIeW8Ak.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 10929,
+        "posterPath": "/4LSZNCSxDodwCP8EsKRTgMDUKY4.jpg",
+        "title": "The Wild Wild West",
+        "type": "tv"
+      },
+      {
+        "id": 1463,
+        "posterPath": "/22JRtJM5v7DHSBoA6g7wIPL3lPK.jpg",
+        "title": "The Adventures of Brisco County, Jr.",
+        "type": "tv"
+      },
+      {
+        "id": 13837,
+        "posterPath": "/mYgwFT8JXW6J5YTs8DuzDDOKXlS.jpg",
+        "title": "Wanted: Dead or Alive",
+        "type": "tv"
+      },
+      {
+        "id": 13889,
+        "posterPath": "/aBAspH0ymilRgCVUixnVJrR2iWy.jpg",
+        "title": "Saber Rider and the Star Sheriffs",
+        "type": "tv"
+      },
+      {
+        "id": 3345,
+        "posterPath": "/ljbqDwgOoqYvQ6WRnuLr8QleEkH.jpg",
+        "title": "Land of the Giants",
+        "type": "tv"
+      },
+      {
+        "id": 13859,
+        "posterPath": "/tYf5Sc83chWG2nBlo5xKdpBBwlI.jpg",
+        "title": "The Rifleman",
+        "type": "tv"
+      },
+      {
+        "id": 76479,
+        "posterPath": "/in1R2dDc421JxsoRWaIIAqVI2KE.jpg",
+        "title": "The Boys",
+        "type": "tv"
+      },
+      {
+        "id": 31179,
+        "posterPath": "/sAQSKgrYC0l5kQbLk8QXINAK6F4.jpg",
+        "title": "The Lone Ranger",
+        "type": "tv"
+      },
+      {
+        "id": 63007,
+        "posterPath": "/y3llxLK0DgkaOMGpjeqBe5qhIDy.jpg",
+        "title": "Gamer's Guide to Pretty Much Everything",
+        "type": "tv"
+      },
+      {
+        "id": 10980,
+        "posterPath": "/6aJRq7FGs2axLOdZNJ2G4IOQtMx.jpg",
+        "title": "Have Gun, Will Travel",
+        "type": "tv"
+      },
+      {
+        "id": 1437,
+        "posterPath": "/vZcKsy4sGAvWMVqLluwYuoi11Kj.jpg",
+        "title": "Firefly",
+        "type": "tv"
+      },
+      {
+        "id": 71577,
+        "posterPath": "/jwu04xIT0kNV9ZpVZ6wNBGPr0eG.jpg",
+        "title": "The New Legends of Monkey",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [
     {
@@ -74,8 +171,17 @@
   },
   "originalTitle": "Dinosaurs of the Wild West",
   "overview": "Dinosaurs of the Wild West is an alternate-history adventure media franchise and cinematic universe project blending American frontier mythology with a world where humans and dinosaurs have coexisted and shaped civilization together for generations.",
-  "popularity": 1.3403,
+  "popularity": 1.0229,
   "posterPath": "/5rtIL0BVYgWNej9bhs8UkIeW8Ak.jpg",
+  "primaryTrailer": {
+    "key": "OfsgDuvv_t0",
+    "language": "en",
+    "name": "Dinosaurs of the Wild West | Official Kickstarter Trailer (4K)",
+    "official": true,
+    "publishedAt": "2026-07-07T15:00:11.000Z",
+    "size": 2160,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -114,7 +220,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2027-05-31",
@@ -134,8 +240,11 @@
   "videos": [
     {
       "key": "OfsgDuvv_t0",
+      "language": "en",
       "name": "Dinosaurs of the Wild West | Official Kickstarter Trailer (4K)",
       "official": true,
+      "publishedAt": "2026-07-07T15:00:11.000Z",
+      "size": 2160,
       "type": "Trailer"
     }
   ],

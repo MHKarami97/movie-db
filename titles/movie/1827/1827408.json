@@ -62,7 +62,97 @@
     "instagramId": "kanoyoro_movie",
     "twitterId": "kanoyoro_movie"
   },
-  "fetchedAt": 1794864638140,
+  "extra": {
+    "backdrops": [
+      "/hugivY9nn33av7cM61hPoZAy7uZ.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "平塚直隆"
+    ],
+    "homepage": "https://kanoyoro-movie.com/",
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 447185,
+        "posterPath": "/kAPfDZV7u51d4pDWtCFoPKcuFmk.jpg",
+        "title": "Psychic Kusuo",
+        "type": "movie"
+      },
+      {
+        "id": 22025,
+        "posterPath": "/yDFAlS4KQsNBH7nRR2ktI5ADa5z.jpg",
+        "title": "Detroit Metal City",
+        "type": "movie"
+      },
+      {
+        "id": 1398050,
+        "posterPath": "/hHbzSzjJnmcq02l2razSScBEVBf.jpg",
+        "title": "Driver's Ed",
+        "type": "movie"
+      },
+      {
+        "id": 16156,
+        "posterPath": "/uKuAGLz9eUWw3tnuXPRChpK7lYI.jpg",
+        "title": "Sarah Silverman: Jesus Is Magic",
+        "type": "movie"
+      },
+      {
+        "id": 582570,
+        "posterPath": "/ztGSEcowBoHyRwcK0s5kIKVVXwy.jpg",
+        "title": "Sextuplets",
+        "type": "movie"
+      },
+      {
+        "id": 14166,
+        "posterPath": "/oTbmRS9OBqACIlgRkTqHIc1n6lO.jpg",
+        "title": "Pretty Persuasion",
+        "type": "movie"
+      },
+      {
+        "id": 14244,
+        "posterPath": "/cIuIOVRl558GziBkX3GbpsVGaik.jpg",
+        "title": "Chris Rock: Kill the Messenger",
+        "type": "movie"
+      },
+      {
+        "id": 17159,
+        "posterPath": "/irVU3PHIdg36Rh8tSKnKCdmHLEO.jpg",
+        "title": "Eddie Murphy Raw",
+        "type": "movie"
+      },
+      {
+        "id": 82386,
+        "posterPath": "/cEMYFKZdLMNlYoGixnCzFsDsW3d.jpg",
+        "title": "Ranma 1/2: Team Ranma vs. the Legendary Phoenix",
+        "type": "movie"
+      },
+      {
+        "id": 309924,
+        "posterPath": "/wY4xxrH2Ue7FKifqMSFw9TYZDca.jpg",
+        "title": "After the Ball",
+        "type": "movie"
+      },
+      {
+        "id": 28339,
+        "posterPath": "/sQPdz28o3LmEaknwwnKB8zqqIYF.jpg",
+        "title": "Hard to Die",
+        "type": "movie"
+      },
+      {
+        "id": 13589,
+        "posterPath": "/mwvsA31Ei0vYaOPRjF8FBL9For7.jpg",
+        "title": "Eddie Izzard: Dress to Kill",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "平塚直隆"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -80,8 +170,17 @@
   ],
   "originalTitle": "彼女にあったら、よろしくと",
   "overview": "Shoko, a playwright who runs a theater troupe in Tokyo, confides her creative struggles to an old friend, Noriko, who has come to see one of her plays. Noriko begins to share a strange experience she recently had—a story that passed from Nao (a friend from Noriko’s university days) to Saki, from Saki to Makoto, and from Makoto to Yuka. The tale of a mysterious girl encountered on Sakurajima unfolds as a chain of recollections, gradually blurring the lines between reality and something else.",
-  "popularity": 0.849,
+  "popularity": 1.7581,
   "posterPath": "/emWtTS0pwsbk9G0RjP89wgM7e9p.jpg",
+  "primaryTrailer": {
+    "key": "giy6G5-wdNQ",
+    "language": "en",
+    "name": "Main Trailer | Kano Yoro The Movie [11/27 Early Release in Kagoshima ★ 12/4 Wide Release]",
+    "official": false,
+    "publishedAt": "2026-10-08",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -107,14 +206,24 @@
   },
   "releaseDates": {},
   "runtime": 68,
-  "schemaVersion": 2,
-  "status": "Post Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "Kanojo ni Attara, Yoroshiku to",
   "translations": {},
   "type": "movie",
-  "videos": [],
+  "videos": [
+    {
+      "key": "giy6G5-wdNQ",
+      "language": "en",
+      "name": "Main Trailer | Kano Yoro The Movie [11/27 Early Release in Kagoshima ★ 12/4 Wide Release]",
+      "official": false,
+      "publishedAt": "2026-10-08",
+      "size": 1080,
+      "type": "Trailer"
+    }
+  ],
   "voteCount": 0,
   "watchProviders": {}
 }

@@ -225,7 +225,116 @@
     "imdbId": "tt1737565",
     "wikidataId": "Q1532410"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/h2LEazhlBqEB8N4R1KKlHYCm7YR.jpg",
+      "/sdLyOZjdfJeSkKxjxSo07FYYnmp.jpg",
+      "/AatOCskTsRtT6oXjYjWlD31HuYn.jpg",
+      "/lwJFPk6GtCon851a0WbQTWTkMDH.jpg",
+      "/fc1L3yxni95MLmpsp0srwvLpt1w.jpg",
+      "/bYmVakrDVLnLKRrHAujqInwQOcw.jpg",
+      "/pCcrZeb7vnQoF8T9BMPHw1uUffm.jpg"
+    ],
+    "certification": "TV-MA",
+    "creators": [
+      "Tony Wood",
+      "Ruth Wrigley"
+    ],
+    "directors": [],
+    "episodesCount": 445,
+    "homepage": "http://www.itv.com/essex",
+    "lastAirDate": "2026-09-07",
+    "networks": [
+      "ITV2",
+      "ITVBe"
+    ],
+    "posters": [
+      "/n6hnIR4HSSIF9xLsZyY8N29tQN4.jpg",
+      "/71rik6FBbM6THkt2YKBzpxXskC0.jpg",
+      "/li9Z1qnmwF3hirudu8tKr4l3Auj.jpg",
+      "/xk4Wt8eECLGPagcp8gJ8HE1yGFR.jpg",
+      "/wMCQXp82jha1a9BcM9UbZ7nobFY.jpg",
+      "/1zj5rDawA3UfkI7DkegyFcLK8SU.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 4940,
+        "posterPath": "/cEMlNl2madv94cfsNHbPiFBCaFg.jpg",
+        "title": "Bad Girls Club",
+        "type": "tv"
+      },
+      {
+        "id": 65300,
+        "posterPath": "/sOmmcqfsEQqmDWMvgJCKZJOFECr.jpg",
+        "title": "The Real Housewives of Potomac",
+        "type": "tv"
+      },
+      {
+        "id": 14814,
+        "posterPath": "/nddXOC8wYpIDv7giLzjjqIg8WDA.jpg",
+        "title": "Keeping Up with the Kardashians",
+        "type": "tv"
+      },
+      {
+        "id": 78533,
+        "posterPath": "/6YH3rdUqxIR07h7ZvyT4jf8ADzi.jpg",
+        "title": "Jersey Shore: Family Vacation",
+        "type": "tv"
+      },
+      {
+        "id": 233816,
+        "posterPath": "/1ACzNV3c4alBW7rUyo51n8uGoJw.jpg",
+        "title": "Love Island Games",
+        "type": "tv"
+      },
+      {
+        "id": 62113,
+        "posterPath": "/imocZNiNbsFua19Z0hidmTbOWv1.jpg",
+        "title": "Shahs of Sunset",
+        "type": "tv"
+      },
+      {
+        "id": 85904,
+        "posterPath": "/7ABC84sjxDZ5qCmemulT7ItzXhi.jpg",
+        "title": "Temptation Island",
+        "type": "tv"
+      },
+      {
+        "id": 116250,
+        "posterPath": "/wiPeSkj8WaU1A3PL4Y0he0Ouacz.jpg",
+        "title": "Bling Empire",
+        "type": "tv"
+      },
+      {
+        "id": 39416,
+        "posterPath": "/yYdo6k3QsRuyhgeFqfo3wPABBJc.jpg",
+        "title": "Geordie Shore",
+        "type": "tv"
+      },
+      {
+        "id": 262469,
+        "posterPath": "/tWHl9QaUaz4sKEUk1qCaGqQDARq.jpg",
+        "title": "Dating Naked UK",
+        "type": "tv"
+      },
+      {
+        "id": 67385,
+        "posterPath": "/rqrgb2CvBcaUD9UsTGynOBHmwqh.jpg",
+        "title": "Naked Attraction",
+        "type": "tv"
+      },
+      {
+        "id": 110381,
+        "posterPath": "/57DhzlJaKkkx2RlbH7Epb8P8YFJ.jpg",
+        "title": "The Real Housewives of Salt Lake City",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 37,
+    "writers": []
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [
     {
@@ -234,7 +343,9 @@
     }
   ],
   "id": 34284,
-  "keywords": [],
+  "keywords": [
+    "essex"
+  ],
   "languages": [
     {
       "code": "en",
@@ -276,8 +387,17 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "The Only Way Is Essex",
   "overview": "Part soap opera, part reality show, TOWIE follows the lives, loves and scandals of a group of real-life Essex guys and girls. Cameras capture the happenings at all kinds of glamorous locations as the cast meet up in nail bars, nightclubs and salons. Each episode features action filmed just a few days previously.",
-  "popularity": 34.6382,
+  "popularity": 19.0125,
   "posterPath": "/n6hnIR4HSSIF9xLsZyY8N29tQN4.jpg",
+  "primaryTrailer": {
+    "key": "pmkNZdUAKDg",
+    "language": "en",
+    "name": "TOWIE Trailer: Prepare Yourself For Drama | The Only Way Is Essex",
+    "official": false,
+    "publishedAt": "2024-10-11T16:00:52.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 4.4,
   "regionGaps": {
     "AE": {
@@ -316,7 +436,7 @@
     }
   },
   "runtime": 60,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2010-12-08",
@@ -632,26 +752,38 @@
   "videos": [
     {
       "key": "pmkNZdUAKDg",
+      "language": "en",
       "name": "TOWIE Trailer: Prepare Yourself For Drama | The Only Way Is Essex",
       "official": false,
+      "publishedAt": "2024-10-11T16:00:52.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "W-Q5iTUBPII",
+      "language": "en",
       "name": "TOWIE Trailer: The most EXPLOSIVE yet!? | The Only Way Is Essex",
       "official": false,
+      "publishedAt": "2024-05-17T15:30:08.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "rPJPBfxMHh0",
+      "language": "en",
       "name": "The Only Way is Essex Opener",
       "official": true,
+      "publishedAt": "2012-06-28T04:54:53.000Z",
+      "size": 480,
       "type": "Opening Credits"
     },
     {
       "key": "2jw0iNzxVFg",
+      "language": "en",
       "name": "The Only Way Is Essex ORIGINAL Promo",
       "official": false,
+      "publishedAt": "2011-02-23T18:51:35.000Z",
+      "size": 480,
       "type": "Trailer"
     }
   ],
@@ -727,7 +859,18 @@
         }
       ],
       "buy": [],
-      "flatrate": [],
+      "flatrate": [
+        {
+          "id": 9,
+          "logoPath": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "id": 2100,
+          "logoPath": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
       "free": [],
       "link": "https://www.themoviedb.org/tv/34284-the-only-way-is-essex/watch?locale=US",
       "rent": []

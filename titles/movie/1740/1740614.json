@@ -50,7 +50,98 @@
     "imdbId": "tt39818587",
     "wikidataId": "Q141222382"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/hwxT1gsIUJU0nHRTTgtUzkPpXtr.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "RAJESH KARNA"
+    ],
+    "networks": [],
+    "posters": [
+      "/xwktbz1EQrNTJVNkbXFrycBCIj4.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 31652,
+        "posterPath": "/dCPzsNt2Hznkr54J6wfGzpnE1Z4.jpg",
+        "title": "The Mean Season",
+        "type": "movie"
+      },
+      {
+        "id": 44026,
+        "posterPath": "/hoBfh3jmA3XDDx9tGgMwdGd37GE.jpg",
+        "title": "Mr. Arkadin",
+        "type": "movie"
+      },
+      {
+        "id": 1530875,
+        "posterPath": "/4GJTUSjbCGynQo4PpTTNzzxYfBM.jpg",
+        "title": "All the Devils Are Here",
+        "type": "movie"
+      },
+      {
+        "id": 1075519,
+        "posterPath": "/kNQ9Z3TQ5vU5fvwuHqZvLooFcCI.jpg",
+        "title": "The Locksmith",
+        "type": "movie"
+      },
+      {
+        "id": 999205,
+        "posterPath": "/8ZfKo5349nEssW0n2wqNf4vPtbZ.jpg",
+        "title": "Stowaway",
+        "type": "movie"
+      },
+      {
+        "id": 4959,
+        "posterPath": "/fneofXacvudxNUKyM61UtoilHRI.jpg",
+        "title": "The International",
+        "type": "movie"
+      },
+      {
+        "id": 1172009,
+        "posterPath": "/kn28W24slBLyGr8ZIZnxNE5YZrY.jpg",
+        "title": "The Black Book",
+        "type": "movie"
+      },
+      {
+        "id": 1059345,
+        "posterPath": "/jSR06FpV1H36OmW0jfEmvG73l2r.jpg",
+        "title": "Cult Killer",
+        "type": "movie"
+      },
+      {
+        "id": 13252,
+        "posterPath": "/8KhDbFg9STRlvrOLvaQ7PjOo7XT.jpg",
+        "title": "Cleaner",
+        "type": "movie"
+      },
+      {
+        "id": 513268,
+        "posterPath": "/xoaqGblOmZ3wliJJHjTG5dR9jKV.jpg",
+        "title": "Body Cam",
+        "type": "movie"
+      },
+      {
+        "id": 27004,
+        "posterPath": "/e5B7nG6xREL6lNnS34ZoAvXbB9l.jpg",
+        "title": "Ca$h",
+        "type": "movie"
+      },
+      {
+        "id": 862552,
+        "posterPath": "/1VtHaELqLMovl8EueBWHDtihhzF.jpg",
+        "title": "The Ritual Killer",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "RAJESH KARNA"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -65,9 +156,25 @@
   "id": 1740614,
   "keywords": [],
   "languages": [],
+  "omdb": {
+    "actors": [],
+    "country": "India",
+    "director": "Rajesh Karna",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Thriller"
+    ],
+    "imdbId": "tt39818587",
+    "language": "Telugu",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzcwNTIyOTctNjFiMi00Yjk3LWI0MmItMTFkODMwNmE4NDRjXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "15 May 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Newton's 3rd Law",
   "overview": "Follows an investigation into a double murder in 1999, with unexpected characters roped into the case as they search for justice amid intrigue and secrets.",
-  "popularity": 1.837,
+  "popularity": 1.6054,
   "posterPath": "/xwktbz1EQrNTJVNkbXFrycBCIj4.jpg",
   "primaryTrailer": {
     "key": "4YEAToQJJKs",
@@ -107,7 +214,7 @@
     }
   },
   "runtime": 138,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

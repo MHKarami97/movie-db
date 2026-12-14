@@ -18,7 +18,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2004-06-03",
@@ -200,7 +200,7 @@
         "name": "Rumors Kill",
         "overview": "After a mysterious motorcycle rider stalks and shoots down a Tulsa man, detectives must piece together the events leading up to his death to find out who wanted him dead and why.",
         "stillPath": null,
-        "voteAverage": 0
+        "voteAverage": 10
       },
       {
         "airDate": "2026-08-07",
@@ -240,7 +240,112 @@
     "imdbId": "tt0423652",
     "wikidataId": "Q7734069"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/48YcqBIy9AxowLuo8sUsqlJhcbt.jpg",
+      "/a6vY9aWk2ngM58qYu8vBsbSIzQM.jpg",
+      "/esvu1XRoW7XbzDVkInUFbAYhLe4.jpg",
+      "/m5wVOSoFWhfSPbjzQFd9cL3N3kg.jpg",
+      "/ix3keippyHAqIxx2EmYIFttmpqX.jpg",
+      "/ozXFlJN91dTf59iMPf2dlDuS4W6.jpg",
+      "/vzPxhRZqdOOpiQIFlpFArTsotxe.jpg",
+      "/sE2mVfvz471qOBKXUlGMp59ygLQ.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 610,
+    "homepage": "http://www.aetv.com/shows/the-first-48",
+    "lastAirDate": "2026-08-27",
+    "networks": [
+      "A&E"
+    ],
+    "posters": [
+      "/i6bSut4XPepaJ5VC6oG303iGKQU.jpg",
+      "/pVjAlU8psN6N9XUebYJPlqiUqRp.jpg",
+      "/sxs0dvd06vn00J6UpcAdVIp6KxS.jpg",
+      "/qvSNwtozPON5pytxlbwq2aCIhZq.jpg",
+      "/7Shr0xWUKeoqtqT2x49motaLaGD.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 10184,
+        "posterPath": "/46YGiC5kJhX6ArAwOR8ONwCTgck.jpg",
+        "title": "Snapped",
+        "type": "tv"
+      },
+      {
+        "id": 76458,
+        "posterPath": "/3CyMU8V6ZdArabPUMHo2K9kjqKn.jpg",
+        "title": "People Magazine Investigates",
+        "type": "tv"
+      },
+      {
+        "id": 12258,
+        "posterPath": "/sMVyuelqutkIntNBqjzZSCqS12k.jpg",
+        "title": "Cold Case Files",
+        "type": "tv"
+      },
+      {
+        "id": 11105,
+        "posterPath": "/k7zrsnodHEe3UUdwHG207rjdbrB.jpg",
+        "title": "Forensic Files",
+        "type": "tv"
+      },
+      {
+        "id": 73320,
+        "posterPath": "/h2aFb4tm7ygeiDC7MUCPNeYDSLy.jpg",
+        "title": "American Monster",
+        "type": "tv"
+      },
+      {
+        "id": 213193,
+        "posterPath": "/ajJl0eZfZCxeWiPoudfu4PgCAO4.jpg",
+        "title": "FIFA Uncovered",
+        "type": "tv"
+      },
+      {
+        "id": 135134,
+        "posterPath": "/gtsiHTu8aCBkL9qYXefmCEfAEYB.jpg",
+        "title": "Wild Crime",
+        "type": "tv"
+      },
+      {
+        "id": 93005,
+        "posterPath": "/435MrSukGQU4kF1deHfo4SQt6us.jpg",
+        "title": "The Murder Tapes",
+        "type": "tv"
+      },
+      {
+        "id": 62416,
+        "posterPath": "/vwND5lLcfdufhTMajPrj2U9Gnhq.jpg",
+        "title": "Fear Thy Neighbor",
+        "type": "tv"
+      },
+      {
+        "id": 10477,
+        "posterPath": "/7Cm3d7XZqwGnNEu9UI5pkLLPz1W.jpg",
+        "title": "Rescue 911",
+        "type": "tv"
+      },
+      {
+        "id": 11882,
+        "posterPath": "/d5YZ3ksV26Ki6pwprVT0nVaPCwP.jpg",
+        "title": "I Shouldn't Be Alive",
+        "type": "tv"
+      },
+      {
+        "id": 4038,
+        "posterPath": "/c7GMWnH8Bl9UCZYQ5UzExiYqkD8.jpg",
+        "title": "A Haunting",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 30,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -257,7 +362,10 @@
     }
   ],
   "id": 5146,
-  "keywords": [],
+  "keywords": [
+    "true crime",
+    "murder investigation"
+  ],
   "languages": [
     {
       "code": "en",
@@ -298,8 +406,9 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "The First 48",
   "overview": "The First 48 follows detectives from around the country during these first critical hours as they race against time to find the suspect. Gritty and fast-paced, it takes viewers behind the scenes of real-life investigations with unprecedented access to crime scenes, autopsies, forensic processing, and interrogations.",
-  "popularity": 24.4711,
+  "popularity": 28.4728,
   "posterPath": "/i6bSut4XPepaJ5VC6oG303iGKQU.jpg",
+  "primaryTrailer": null,
   "rating": 7.9,
   "regionGaps": {
     "AE": {
@@ -338,7 +447,7 @@
     }
   },
   "runtime": 45,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2011-05-11",
@@ -596,7 +705,7 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 103,
+  "voteCount": 106,
   "watchProviders": {
     "GB": {
       "ads": [
@@ -620,6 +729,11 @@
           "name": "Sky Go"
         },
         {
+          "id": 39,
+          "logoPath": "/oFAnvlaEW2KT6J7XM0DXjlWqKu9.png",
+          "name": "Now TV"
+        },
+        {
           "id": 1893,
           "logoPath": "/uIXahFheGRdRDGktc5JZKvhZRqv.png",
           "name": "Crime+ Investigation Play Amazon Channel"
@@ -631,11 +745,6 @@
     },
     "US": {
       "ads": [
-        {
-          "id": 2383,
-          "logoPath": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
-          "name": "Philo"
-        },
         {
           "id": 207,
           "logoPath": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png",

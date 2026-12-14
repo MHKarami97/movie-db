@@ -74,7 +74,101 @@
     "imdbId": "tt18375626",
     "wikidataId": "Q138660620"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/rVFW91FgYbya2Jeuu6MKhbwtawJ.jpg",
+      "/xYJULSBdrgUMttG204u5zI1v1dV.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Jonas Odenheimer"
+    ],
+    "networks": [],
+    "posters": [
+      "/7H7Aqun1GTiMAtlE6Z2DnwxUbo2.jpg",
+      "/bBSFGgoKNzgaLHaUOImUBYEZeVW.jpg",
+      "/1pfQTpoWrPkCIqF9lTgPpDiKhFf.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 26811,
+        "posterPath": "/ccQtFSAGievlTYpuS88PCTHzLu7.jpg",
+        "title": "Dr. Terror's House of Horrors",
+        "type": "movie"
+      },
+      {
+        "id": 785759,
+        "posterPath": "/a6JHz23BOfbzWxL5JsrBWQHqMuh.jpg",
+        "title": "Two Witches",
+        "type": "movie"
+      },
+      {
+        "id": 623520,
+        "posterPath": "/r7U6HTvhFV6z9bvIyPydJeVI3Ao.jpg",
+        "title": "Z",
+        "type": "movie"
+      },
+      {
+        "id": 715123,
+        "posterPath": "/bXLVZGgLgd7OwbfP6fC5GCfrxuD.jpg",
+        "title": "Books of Blood",
+        "type": "movie"
+      },
+      {
+        "id": 14397,
+        "posterPath": "/mxs3ox33B3IWs6jMAS3EZ0TckXm.jpg",
+        "title": "Whisper",
+        "type": "movie"
+      },
+      {
+        "id": 675531,
+        "posterPath": "/sFBDjWdw8gHSI2dMivP7H52iwvp.jpg",
+        "title": "Dark Harvest",
+        "type": "movie"
+      },
+      {
+        "id": 741613,
+        "posterPath": "/6e53nMgW5pXBMCc6AMvnXLWspFJ.jpg",
+        "title": "The Boy Behind the Door",
+        "type": "movie"
+      },
+      {
+        "id": 1241674,
+        "posterPath": "/aC892vhMsNwcIUX5UfrsTSy9IL9.jpg",
+        "title": "The Last Breath",
+        "type": "movie"
+      },
+      {
+        "id": 711705,
+        "posterPath": "/wX1t2sPKN2JGzp0rcg4sVx8fyid.jpg",
+        "title": "They Reach",
+        "type": "movie"
+      },
+      {
+        "id": 1136347,
+        "posterPath": "/sj41kN0tVEQm8GUFDXC6Kic1iwV.jpg",
+        "title": "The Bad Nun 3",
+        "type": "movie"
+      },
+      {
+        "id": 532408,
+        "posterPath": "/pYwZdnXVnVxAr7dx4MEK7tTK9gI.jpg",
+        "title": "The Boogeyman",
+        "type": "movie"
+      },
+      {
+        "id": 1356236,
+        "posterPath": "/hBJdzKPeDaC96AzlrtMWBomYSZV.jpg",
+        "title": "Saint Catherine",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jonas Odenheimer"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -90,9 +184,31 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Najarra Townsend",
+      "David Wayman",
+      "Mariah Nonnemacher"
+    ],
+    "awards": "5 wins total",
+    "country": "United Kingdom",
+    "director": "Jonas Odenheimer",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Horror"
+    ],
+    "imdbId": "tt18375626",
+    "language": "English",
+    "plot": "A group of crypto savvy friends begin experiencing strange occurrences after buying into a cursed NFT collection.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjk0YzUwNTMtZGE3ZC00NmIyLTk3ZGMtMzM1ODBjM2Y1YzAxXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "06 Mar 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "NFT: Cursed Images",
   "overview": "A group of crypto savvy friends begin experiencing strange occurrences after buying into a cursed NFT collection.",
-  "popularity": 0.7911,
+  "popularity": 1.0941,
   "posterPath": "/7H7Aqun1GTiMAtlE6Z2DnwxUbo2.jpg",
   "primaryTrailer": {
     "key": "Oo5xrPGzXag",
@@ -135,7 +251,7 @@
     }
   },
   "runtime": 73,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "You are NGMI.",
   "theatricalDate": null,

@@ -20,11 +20,134 @@
       "profilePath": null
     }
   ],
-  "companies": [],
-  "countries": [],
+  "companies": [
+    {
+      "id": 217438,
+      "logoPath": null,
+      "name": "Aldgate Pictures"
+    },
+    {
+      "id": 139109,
+      "logoPath": "/lzLSnNzlBzuYLXGEvYl6s0dja3j.png",
+      "name": "Trafalgar Releasing"
+    },
+    {
+      "id": 104151,
+      "logoPath": "/tEMOnfOGQsTacV6dbrLsbc4F7yn.png",
+      "name": "BBC Music"
+    }
+  ],
+  "countries": [
+    {
+      "code": "GB",
+      "name": "United Kingdom"
+    }
+  ],
   "digitalDate": null,
-  "externalIds": {},
-  "fetchedAt": 1795373734473,
+  "externalIds": {
+    "imdbId": "tt51436666"
+  },
+  "extra": {
+    "backdrops": [
+      "/7pkilXj86HOR7IIbsyOeb25DseM.jpg",
+      "/pTP5whE2arXgMzz5RteYDNlZhGu.jpg",
+      "/oSt3ucd6PH9Xk0IcuadDfoTWKxG.jpg",
+      "/tZzuden5uLDmjKiGNkEe0PsCrj7.jpg",
+      "/yJ8TtihhFoDpNuoxSJawaoAwjWx.jpg",
+      "/gUy7RWtAySfMoAq98YbIGr7iWcW.jpg",
+      "/2mQYSKlFuwgfZfrMDCiR0TyjoyX.jpg",
+      "/jBkCnKYllWMgq1jowIuK7tG7OBb.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Rohan Blair-Mangat"
+    ],
+    "homepage": "http://thiscinemamaycontainhope.com",
+    "networks": [],
+    "posters": [
+      "/5V5VEgSGH3rg5eMwfNseirCCiZI.jpg",
+      "/yy0qkPzx0sMhjHmNin7FPiNb8Fo.jpg",
+      "/pTb7tzKeNV7Izvi7duPeui5ebNB.jpg",
+      "/aSIL4f5no8t9JQlQBDH2MsJZCoq.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 832199,
+        "posterPath": "/2UluDoxoRtdfYoHQ4wqzT530CED.jpg",
+        "title": "Twenty One Pilots: Livestream Experience",
+        "type": "movie"
+      },
+      {
+        "id": 333122,
+        "posterPath": "/yqmeObm9ms4zMjTvQzoEaRKE9g7.jpg",
+        "title": "Katy Perry: The Prismatic World Tour Live",
+        "type": "movie"
+      },
+      {
+        "id": 1562010,
+        "posterPath": "/c11km7kLK2F30fTNHP5Si9m8foG.jpg",
+        "title": "Taylor Swift | The Eras Tour | The Final Show",
+        "type": "movie"
+      },
+      {
+        "id": 290382,
+        "posterPath": "/oFPVC3ival04a9Yijm716QXOsCA.jpg",
+        "title": "Roger Waters The Wall",
+        "type": "movie"
+      },
+      {
+        "id": 7944,
+        "posterPath": "/rMVrNWWaO3xAWZHFUbeamWPzVAC.jpg",
+        "title": "Shine a Light",
+        "type": "movie"
+      },
+      {
+        "id": 132,
+        "posterPath": "/7lWFVDYyeft9WbglHGEBUl9OLFu.jpg",
+        "title": "Gimme Shelter",
+        "type": "movie"
+      },
+      {
+        "id": 79201,
+        "posterPath": "/vIIrzyd2RI5uXwVtvJm28gU34kK.jpg",
+        "title": "God Bless Ozzy Osbourne",
+        "type": "movie"
+      },
+      {
+        "id": 28236,
+        "posterPath": "/gVVd7hEfOgJ3OYkOUaoCqIZMmpC.jpg",
+        "title": "Concert for George",
+        "type": "movie"
+      },
+      {
+        "id": 1642859,
+        "posterPath": "/yZqhFJDenLfgF1VygOOCNmAdS1P.jpg",
+        "title": "Iron Maiden: Burning Ambition",
+        "type": "movie"
+      },
+      {
+        "id": 158675,
+        "posterPath": "/2Wc9zeRzkywSdRB1thtkVZGzGNn.jpg",
+        "title": "Les Misérables: 25th Anniversary in Concert",
+        "type": "movie"
+      },
+      {
+        "id": 668800,
+        "posterPath": "/sHVeVCNhlY2asvoGsSMP5HOLbCI.jpg",
+        "title": "David Byrne's American Utopia",
+        "type": "movie"
+      },
+      {
+        "id": 412519,
+        "posterPath": "/m4K7iMnPRL6wGpwrGuFtCFv8h3M.jpg",
+        "title": "Honey 3: Dare to Dance",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -33,18 +156,50 @@
     }
   ],
   "id": 1832527,
-  "keywords": [],
+  "keywords": [
+    "concert film",
+    "royal albert hall"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Raye"
+    ],
+    "country": "United States, United Kingdom",
+    "director": "Rohan Blair-Mangat",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Music"
+    ],
+    "imdbId": "tt51436666",
+    "language": "English",
+    "plot": "Follow a four-act concert film shot at Royal Albert Hall with 117 musicians, reimagining RAYE's album amid 11 GRAMMY nominations, joined onstage by her family.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTZlMzE5ODItOGMxNy00MWZmLTg2ODgtNzc2MDRhNjg1ZjExXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "released": "13 Dec 2026",
+    "runtimeMinutes": 135,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "RAYE: THIS SYMPHONY MAY CONTAIN HOPE.",
-  "overview": "Follow a four-act concert film shot at Royal Albert Hall with 117 musicians, reimagining RAYE's album amid 11 nominations at the 2027 GRAMMY® Awards, joined onstage by her family.",
-  "popularity": 2.9063,
-  "posterPath": "/xgTJXpA4BmRU5RNR7tmiVaqdpGz.jpg",
-  "rating": 0,
+  "overview": "RAYE brings her acclaimed album THIS MUSIC MAY CONTAIN HOPE. to the big screen in a breathtaking orchestral experience filmed at London’s Royal Albert Hall. Joined by 117 musicians, she reimagines the album in a powerful four-act journey through love, loss, faith, joy and the complexities of being human. Blending cinematic grandeur with intimate, heartfelt moments, this extraordinary performance celebrates family, resilience and the healing power of music.",
+  "popularity": 3.8521,
+  "posterPath": "/5V5VEgSGH3rg5eMwfNseirCCiZI.jpg",
+  "primaryTrailer": {
+    "key": "6zxGjST6JyI",
+    "language": "en",
+    "name": "RAYE presents: THIS SYMPHONY MAY CONTAIN HOPE. (Official Film Trailer)",
+    "official": false,
+    "publishedAt": "2026-11-25",
+    "size": 2160,
+    "type": "Trailer"
+  },
+  "rating": 10,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -57,8 +212,8 @@
       "theatricalDate": null
     },
     "GB": {
-      "digitalDate": null,
-      "gapDays": null,
+      "digitalDate": "2026-12-22",
+      "gapDays": 9,
       "theatricalDate": "2026-12-13"
     },
     "US": {
@@ -69,6 +224,7 @@
   },
   "releaseDates": {
     "GB": {
+      "digital": "2026-12-22",
       "theatrical": "2026-12-13",
       "tv": "2026-12-21"
     },
@@ -76,15 +232,34 @@
       "theatrical": "2026-12-13"
     }
   },
-  "runtime": 135,
-  "schemaVersion": 2,
-  "status": "In Production",
+  "runtime": 131,
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-12-13",
   "title": "RAYE: THIS SYMPHONY MAY CONTAIN HOPE.",
   "translations": {},
   "type": "movie",
-  "videos": [],
-  "voteCount": 0,
+  "videos": [
+    {
+      "key": "zmq-NbWweQI",
+      "language": "en",
+      "name": "RAYE - I Know You’re Hurting. (Live at the Royal Albert Hall)",
+      "official": false,
+      "publishedAt": "2026-12-07",
+      "size": 1080,
+      "type": "Clip"
+    },
+    {
+      "key": "6zxGjST6JyI",
+      "language": "en",
+      "name": "RAYE presents: THIS SYMPHONY MAY CONTAIN HOPE. (Official Film Trailer)",
+      "official": false,
+      "publishedAt": "2026-11-25",
+      "size": 2160,
+      "type": "Trailer"
+    }
+  ],
+  "voteCount": 1,
   "watchProviders": {}
 }

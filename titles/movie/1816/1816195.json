@@ -60,6 +60,42 @@
       "id": 543212,
       "name": "Martin Drainville",
       "profilePath": "/tnjxtxhDduMkgPvrLEm3mOTBUSz.jpg"
+    },
+    {
+      "character": "Aristocrate",
+      "id": 141741,
+      "name": "Gregory Hlady",
+      "profilePath": "/nflwPaKuyIR6LMCqSH8G1FMxSlj.jpg"
+    },
+    {
+      "character": "Gardien de prison",
+      "id": 6076314,
+      "name": "Seb Lozon",
+      "profilePath": null
+    },
+    {
+      "character": "Pianiste",
+      "id": 2043212,
+      "name": "Martin Lizotte",
+      "profilePath": "/ceqEFwyHj7GVyov0SEUESCPjVk0.jpg"
+    },
+    {
+      "character": "Yolande",
+      "id": 3307284,
+      "name": "Veronique Verhoeven",
+      "profilePath": "/cta5Sk5p8HbIC8YtuZow5TUNqvc.jpg"
+    },
+    {
+      "character": "Danseuse",
+      "id": 6728004,
+      "name": "Sandrine Hovington",
+      "profilePath": null
+    },
+    {
+      "character": "Serveuse",
+      "id": 6728005,
+      "name": "Jamie Lee Rancourt",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -89,7 +125,100 @@
   "externalIds": {
     "imdbId": "tt40688280"
   },
-  "fetchedAt": 1796806922997,
+  "extra": {
+    "backdrops": [
+      "/8S9dJYuBcIlmERScFHp2TbfvnRw.jpg",
+      "/8sWkmDulSYi3rnvStvGXU9DH2CV.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Martin Villeneuve"
+    ],
+    "networks": [],
+    "posters": [
+      "/4ozhkPbCOkbZ9o11tEXK9gfDxIG.jpg",
+      "/6pjW9Xe53Js0BSAsDM8PydJJgiR.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 651881,
+        "posterPath": "/iEzAKYpwdfFprRV39B7GxJoz9LV.jpg",
+        "title": "Bye Bye Morons",
+        "type": "movie"
+      },
+      {
+        "id": 419459,
+        "posterPath": "/p7RVsyi67S95RyNJjX99E1MaOsA.jpg",
+        "title": "Landline",
+        "type": "movie"
+      },
+      {
+        "id": 259956,
+        "posterPath": "/h2V85AL6bt5jQi7rLHKy9CSLlFd.jpg",
+        "title": "About Alex",
+        "type": "movie"
+      },
+      {
+        "id": 28059,
+        "posterPath": "/7PdRbG09K9JHYyOwwCSn3OdJb0N.jpg",
+        "title": "SubUrbia",
+        "type": "movie"
+      },
+      {
+        "id": 31459,
+        "posterPath": "/xmnZQwgNoTuzPr65QwLAEpFu9UP.jpg",
+        "title": "It Runs in the Family",
+        "type": "movie"
+      },
+      {
+        "id": 43609,
+        "posterPath": "/aO4tSR7YdVUhM7QyXMRlNWNYGcg.jpg",
+        "title": "My Own Love Song",
+        "type": "movie"
+      },
+      {
+        "id": 27834,
+        "posterPath": "/qembyZYP4BSGoh9djmh8ga2nVfG.jpg",
+        "title": "CQ",
+        "type": "movie"
+      },
+      {
+        "id": 829774,
+        "posterPath": "/zXr6AziPii0NFpbTANNpLrOPxRP.jpg",
+        "title": "Somewhere in Queens",
+        "type": "movie"
+      },
+      {
+        "id": 43844,
+        "posterPath": "/a1GhF3nkGC3fb6Hnj9l6tyiKkl7.jpg",
+        "title": "The Baker's Wife",
+        "type": "movie"
+      },
+      {
+        "id": 336199,
+        "posterPath": "/dZAC0ziklqOoL9MC0dfuy4JxbMU.jpg",
+        "title": "Macadam Stories",
+        "type": "movie"
+      },
+      {
+        "id": 37189,
+        "posterPath": "/rN3XHSal61JWXjuzhoPBZMxhy7e.jpg",
+        "title": "Four Adventures of Reinette and Mirabelle",
+        "type": "movie"
+      },
+      {
+        "id": 926008,
+        "posterPath": "/9YDW8dCrQyRpppK5985hKY1Mc8X.jpg",
+        "title": "The Beanie Bubble",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Martin Villeneuve"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -111,8 +240,9 @@
   ],
   "originalTitle": "Imelda contre-attaque",
   "overview": "In her nineties, Imelda refuses to die quietly, launching an outrageous counterattack against everything that tried to silence her.",
-  "popularity": 0.2353,
+  "popularity": 0.887,
   "posterPath": "/4ozhkPbCOkbZ9o11tEXK9gfDxIG.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -142,8 +272,8 @@
     }
   },
   "runtime": 110,
-  "schemaVersion": 2,
-  "status": "Post Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "Imelda Strikes Back",

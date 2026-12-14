@@ -75,7 +75,95 @@
   "externalIds": {
     "imdbId": "tt52129719"
   },
-  "fetchedAt": 1796868487305,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Shera Anwar",
+      "Zura Anwar"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 16093,
+        "posterPath": "/9ddPGH7kMe81xznwIKCt17VFUPi.jpg",
+        "title": "Carnival of Souls",
+        "type": "movie"
+      },
+      {
+        "id": 40387,
+        "posterPath": "/uuWf1nMHYkKegwJB0iOzbPuiKkO.jpg",
+        "title": "Night Watch",
+        "type": "movie"
+      },
+      {
+        "id": 24655,
+        "posterPath": "/gFM9yMrO4fQMiG440Lx6bazB517.jpg",
+        "title": "The Car",
+        "type": "movie"
+      },
+      {
+        "id": 32080,
+        "posterPath": "/xmpzuTWUEiVPsRz7kKXijNISUNq.jpg",
+        "title": "The Seven-Ups",
+        "type": "movie"
+      },
+      {
+        "id": 404733,
+        "posterPath": "/a0hTRjis1cxwmjOuBaS7WdDG3dj.jpg",
+        "title": "Overdrive",
+        "type": "movie"
+      },
+      {
+        "id": 32166,
+        "posterPath": "/5pC2f3ewFmDV9KA6XbZLPx6tPb8.jpg",
+        "title": "Chasing Sleep",
+        "type": "movie"
+      },
+      {
+        "id": 993867,
+        "posterPath": "/6XZYA9VtCcidCU8Hus0J0V9wFhY.jpg",
+        "title": "Eradication",
+        "type": "movie"
+      },
+      {
+        "id": 1032823,
+        "posterPath": "/jwoaKYVqPgYemFpaANL941EF94R.jpg",
+        "title": "Trap",
+        "type": "movie"
+      },
+      {
+        "id": 2501,
+        "posterPath": "/aP8swke3gmowbkfZ6lmNidu0y9p.jpg",
+        "title": "The Bourne Identity",
+        "type": "movie"
+      },
+      {
+        "id": 13581,
+        "posterPath": "/6bpPtLRMbfSkH0k6sLdJRIcEeq3.jpg",
+        "title": "Dead of Night",
+        "type": "movie"
+      },
+      {
+        "id": 17131,
+        "posterPath": "/wMUEEEdqKWIN9BxcSFx3dlFb7i1.jpg",
+        "title": "The Glass Key",
+        "type": "movie"
+      },
+      {
+        "id": 1086260,
+        "posterPath": "/gC2aq87EyY56mC77dYf1XaRcUXb.jpg",
+        "title": "The Astronaut",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Zura Anwar"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -92,17 +180,56 @@
     }
   ],
   "id": 1841593,
-  "keywords": [],
+  "keywords": [
+    "bus",
+    "passenger",
+    "night bus",
+    "psychological",
+    "suspense",
+    "secret"
+  ],
   "languages": [
     {
       "code": "ms",
       "name": "Malay"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Fikree Bakar",
+      "Beto Kusyairy",
+      "Azhan Rani"
+    ],
+    "country": "Malaysia",
+    "director": "Shera Anwar, Zura Anwar",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Thriller"
+    ],
+    "imdbId": "tt52129719",
+    "language": "Malay",
+    "plot": "An express bus which makes multiple stops traveling from Kota Kinabalu to Tawau. The trip turns into a nightmare when the bus breaks down and becomes stranded on a deserted stretch of road. On board are six individuals who share a...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDM1MDcxZGQtYmFlZC00NWI1LWIyYzgtZDJjNTcyM2Q1NzM1XkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "released": "10 Dec 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Bas Malam",
   "overview": "An express bus which makes multiple stops traveling from Kota Kinabalu to Tawau. The trip turns into a nightmare when the bus breaks down and becomes stranded on a deserted stretch of road. On board are six individuals who share a dark secret that links them all together. As the night deepens, a series of mysterious and terrifying events unfolds, claiming their lives one by one.",
-  "popularity": 1.776,
+  "popularity": 2.4006,
   "posterPath": "/kJk7hd2yyulLFxpN3cHix3u6pbq.jpg",
+  "primaryTrailer": {
+    "key": "cP7qeMfnWfc",
+    "language": "en",
+    "name": "OFFICIAL TRAILER BAS MALAM | DI PAWAGAM 10 DISEMBER 2026",
+    "official": false,
+    "publishedAt": "2026-11-27",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -128,7 +255,7 @@
   },
   "releaseDates": {},
   "runtime": 40,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "6 People 1 Secret",
   "theatricalDate": null,
@@ -137,27 +264,48 @@
   "type": "movie",
   "videos": [
     {
+      "key": "XB-Frc_p4Lg",
+      "language": "en",
+      "name": "DI SEBALIK TABIR BAS MALAM | DI PAWAGAM 10 DISEMBER 2026",
+      "official": false,
+      "publishedAt": "2026-12-09",
+      "size": 1080,
+      "type": "Behind the Scenes"
+    },
+    {
       "key": "cP7qeMfnWfc",
+      "language": "en",
       "name": "OFFICIAL TRAILER BAS MALAM | DI PAWAGAM 10 DISEMBER 2026",
       "official": false,
+      "publishedAt": "2026-11-27",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "c2AGhyn5VBw",
+      "language": "en",
       "name": "TEASER TRAILER BAS MALAM | DI PAWAGAM 10 DISEMBER 2026",
       "official": false,
+      "publishedAt": "2026-11-23",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "j2EqadVdTqQ",
+      "language": "en",
       "name": "NIGHT BUS: The First Ride - Official Trailer | In Theaters December 10, 2026",
       "official": false,
+      "publishedAt": "2026-11-20",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "w-Qg6A_aBwA",
+      "language": "en",
       "name": "OFFICIAL TEASER TRAILER - BAS MALAM | DI PAWAGAM 2026",
       "official": false,
+      "publishedAt": "2026-10-01",
+      "size": 1080,
       "type": "Teaser"
     }
   ],

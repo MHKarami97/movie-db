@@ -5,16 +5,109 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1795410761256,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Sam C. Mac"
+    ],
+    "networks": [],
+    "posters": [
+      "/5n2dLGE23OqsLZ1YADOU4XIjHP6.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 21925,
+        "posterPath": "/ljUamOgAyFoUcOAmVQdoYYwmqGh.jpg",
+        "title": "Naqoyqatsi",
+        "type": "movie"
+      },
+      {
+        "id": 94623,
+        "posterPath": "/kv3tPDvWyGTQ2Nb66LTXwK18iXR.jpg",
+        "title": "Directed by John Ford",
+        "type": "movie"
+      },
+      {
+        "id": 213831,
+        "posterPath": "/3hpSSMwwGYIAKqAJpxsbebd4cfZ.jpg",
+        "title": "Drew: The Man Behind the Poster",
+        "type": "movie"
+      },
+      {
+        "id": 130824,
+        "posterPath": "/tDaxB5juEGwXD7oZwh8IXsnisar.jpg",
+        "title": "As I Was Moving Ahead Occasionally I Saw Brief Glimpses of Beauty",
+        "type": "movie"
+      },
+      {
+        "id": 1400780,
+        "posterPath": "/5AFbcDGT78cLZTyHTSDBohczjuO.jpg",
+        "title": "Come See Me in the Good Light",
+        "type": "movie"
+      },
+      {
+        "id": 939790,
+        "posterPath": "/v8tVvNTIDL2KP7a5iLDtqF2NhNL.jpg",
+        "title": "OLIVIA RODRIGO: driving home 2 u (a SOUR film)",
+        "type": "movie"
+      },
+      {
+        "id": 1114590,
+        "posterPath": "/mybL2Hd3PvsY7Qyjf7W6BKsoECu.jpg",
+        "title": "Anna Nicole Smith: You Don't Know Me",
+        "type": "movie"
+      },
+      {
+        "id": 1853,
+        "posterPath": "/dqKfq2oZLk4tT7rbH8MKXyHyDNy.jpg",
+        "title": "In the Realms of the Unreal",
+        "type": "movie"
+      },
+      {
+        "id": 603106,
+        "posterPath": "/dfxi1TZ5OwYMoz4OWjuQlcxI3VQ.jpg",
+        "title": "Capital in the Twenty-First Century",
+        "type": "movie"
+      },
+      {
+        "id": 1022256,
+        "posterPath": "/oMpsswJv8x4vnOnIKqs4xJs2Kn3.jpg",
+        "title": "Selena Gomez: My Mind & Me",
+        "type": "movie"
+      },
+      {
+        "id": 173210,
+        "posterPath": "/xxc7xbBOFqZEE57q375UZu0JsqZ.jpg",
+        "title": "Downloaded",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 99,
+      "name": "Documentary"
+    }
+  ],
   "id": 1839721,
   "keywords": [],
   "languages": [],
   "originalTitle": "I Need You to Break Open My Heart: The Story of China's First Experimental Film Group",
-  "overview": "From the Cultural Revolution to Reform and Opening, from June 1989 to contemporary China, the intertwined lives and careers of Shi Jian, Wang Zijun, Chen Jue, and Kuang Yang illuminate a country repeatedly remaking itself. In 1989, they formed Structure • Wave • Youth • Cinema, China's first experimental film group. Their central work, the eight-part Tiananmen, transformed Beijing into a laboratory for rethinking images, history, and everyday life. Through candid interviews, film excerpts, and archival footage, this documentary traces forty years of friendship and collaboration. Working largely inside state institutions, SWYC reshaped how ordinary people appeared on screen. Yet their achievements coexist with unfinished films and unseen histories. An intimate collective portrait becomes a history of modern China, asking what a nation loses when it cannot confront, record, and learn from its own past.",
-  "popularity": 0.1135,
-  "posterPath": null,
+  "overview": "From the Cultural Revolution to China today, the intertwined lives of Shi Jian, Wang Zijun, Chen Jue, and Kuang Yang illuminate a country repeatedly remaking itself. As Structure • Wave • Youth • Cinema, China’s first experimental film group, they helped shape China’s New Documentary Movement. Their films, including the eight-part Tiananmen, I Have Graduated, and Notes from Beijing, challenged documentary conventions, while programs such as Oriental Horizon and People’s Home transformed state television from within, bringing ordinary lives to the screen and putting cameras in ordinary people’s hands. Through interviews, film excerpts, and archival footage, I Need You to Break Open My Heart traces forty years of friendship, collaboration, and ambition. Yet their achievements coexist with unfinished films and unseen histories. An intimate collective portrait becomes a history of modern China, asking what a nation loses when it cannot confront, record, and learn from its own past.",
+  "popularity": 0.2759,
+  "posterPath": "/5n2dLGE23OqsLZ1YADOU4XIjHP6.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -38,10 +131,14 @@
       "theatricalDate": null
     }
   },
-  "releaseDates": {},
-  "runtime": null,
-  "schemaVersion": 2,
-  "status": "Released",
+  "releaseDates": {
+    "US": {
+      "premiere": "2027-02-01"
+    }
+  },
+  "runtime": 230,
+  "schemaVersion": 5,
+  "status": "Post Production",
   "tagline": "A film in six parts",
   "theatricalDate": null,
   "title": "I Need You to Break Open My Heart: The Story of China's First Experimental Film Group",

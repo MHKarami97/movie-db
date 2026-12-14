@@ -60,6 +60,30 @@
       "id": 1171510,
       "name": "Camélia Jordana",
       "profilePath": "/1yk7yArcgxOzN5OdUoPc8ZNvtAl.jpg"
+    },
+    {
+      "character": "Bandit",
+      "id": 6697876,
+      "name": "Boubaker Ameur-Zaïmeche",
+      "profilePath": null
+    },
+    {
+      "character": "Bandit",
+      "id": 6697878,
+      "name": "Kamel Ameur-Zaïmeche",
+      "profilePath": null
+    },
+    {
+      "character": "Oud Player",
+      "id": 6697879,
+      "name": "Oussama Bernaoui",
+      "profilePath": null
+    },
+    {
+      "character": "Flute Player",
+      "id": 6697880,
+      "name": "Azzedine Zekri",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -101,7 +125,105 @@
   "externalIds": {
     "imdbId": "tt43459267"
   },
-  "fetchedAt": 1796770576791,
+  "extra": {
+    "backdrops": [
+      "/jfHsmTiMT1NVCwdGMFgHs3Eeudj.jpg",
+      "/vaRKOmlHFtfkmQjzYeCBD6xi5zG.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Rabah Ameur-Zaïmeche"
+    ],
+    "networks": [],
+    "posters": [
+      "/3RKCfzCBmS1TynFZP1NYZd58eek.jpg",
+      "/y1CL8EerAS9zjGyILDMC4KIxgfM.jpg",
+      "/7P6qLYI7WAx6VxHbBecdiSu54Ym.jpg",
+      "/g61me7HawfNE7jY3YO8rKcanOHH.jpg",
+      "/lywHELIJBL49Zun2LVfivC7WNNm.jpg",
+      "/x9QtvKgqYkaE4T6yjMvcgiqAt6O.jpg",
+      "/tfmeNKJ1IRKepY6BLSIQgBrks9s.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 259611,
+        "posterPath": "/rjdJN48tBaLB7HdmyzBnlypXvPj.jpg",
+        "title": "Frontera",
+        "type": "movie"
+      },
+      {
+        "id": 3527,
+        "posterPath": "/sF9LWvw71gaGR46QtJIFGtLXhWc.jpg",
+        "title": "Don't Come Knocking",
+        "type": "movie"
+      },
+      {
+        "id": 43837,
+        "posterPath": "/lSk1CWl7EaHKBNMPaDWGnhRO598.jpg",
+        "title": "Union Pacific",
+        "type": "movie"
+      },
+      {
+        "id": 1404304,
+        "posterPath": "/gmmCh2BvTKp0YGT2FYG0eOQJELi.jpg",
+        "title": "The Isolate Thief",
+        "type": "movie"
+      },
+      {
+        "id": 36459,
+        "posterPath": "/mBd0BYXAUdEwoXWuFZ4ovzcVqAc.jpg",
+        "title": "Man in the Shadow",
+        "type": "movie"
+      },
+      {
+        "id": 722800,
+        "posterPath": "/uvPHL0ADhbYGFBVpAaWiV0wOrOJ.jpg",
+        "title": "The Drover's Wife: The Legend of Molly Johnson",
+        "type": "movie"
+      },
+      {
+        "id": 887767,
+        "posterPath": "/pvEtPxotI3POlVPvNxgrHJuDXfe.jpg",
+        "title": "Last Shoot Out",
+        "type": "movie"
+      },
+      {
+        "id": 46757,
+        "posterPath": "/ixhQwzGbyG7AYAHgvnwzAIxwMnH.jpg",
+        "title": "The Last Sunset",
+        "type": "movie"
+      },
+      {
+        "id": 333594,
+        "posterPath": "/s594RW4LJ6SEzpcO2qyiTEmCJ3W.jpg",
+        "title": "Echoes of War",
+        "type": "movie"
+      },
+      {
+        "id": 174751,
+        "posterPath": "/hmfZZ7QeD2RTqkCQX09OC2ehawz.jpg",
+        "title": "Jane Got a Gun",
+        "type": "movie"
+      },
+      {
+        "id": 42701,
+        "posterPath": "/oaySRq49jlCtoYjhoR7IhSga6Vm.jpg",
+        "title": "The Shooting",
+        "type": "movie"
+      },
+      {
+        "id": 88431,
+        "posterPath": "/Q94ZpugICOlgqLLR0TmoH05uuI.jpg",
+        "title": "The Proud Rebel",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Rabah Ameur-Zaïmeche"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -125,10 +247,36 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Slimane Dazi",
+      "Salim Ameur-Zaïmeche",
+      "Smaïl Ameur-Zaimeche"
+    ],
+    "awards": "1 nomination total",
+    "country": "France, Algeria, Saudi Arabia",
+    "director": "Rabah Ameur-Zaïmeche",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama",
+      "Western"
+    ],
+    "imdbId": "tt43459267",
+    "language": "French, Arabic",
+    "poster": "https://m.media-amazon.com/images/M/MV5BM2QxYjk5NmQtYWZhNC00ODI2LTgwOGQtOGQ3OWI1YTI3MTliXkEyXkFqcGc@._V1_QL75_UX380_CR0,25,380,562_.jpg",
+    "released": "16 Dec 2026",
+    "runtimeMinutes": 108,
+    "writers": [
+      "Rabah Ameur-Zaïmeche"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Route Algéricaine",
   "overview": "Slimane, an old, weary, and sick trucker, and Smaïn, his loader, are tasked with transporting a cargo deep into the Algerian Sahara. Along the way, they are violently attacked and their truck is stolen. When Anna, a young French researcher, and Sofiane, her traveling companion, come to their aid, the film plunges with them into the desert.",
-  "popularity": 1.0198,
+  "popularity": 1.7565,
   "posterPath": "/3RKCfzCBmS1TynFZP1NYZd58eek.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -158,7 +306,7 @@
     }
   },
   "runtime": 108,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

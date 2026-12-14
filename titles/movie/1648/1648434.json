@@ -18,7 +18,101 @@
   "externalIds": {
     "imdbId": "tt40201379"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "budget": 1000,
+    "creators": [],
+    "directors": [
+      "Ruthvik nandagiri"
+    ],
+    "networks": [],
+    "posters": [
+      "/31ceMg4HPYlj7ZBavlDCZRdXcHo.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 522016,
+        "posterPath": "/xef9Ht77B2igqZv754HNdW8qZCk.jpg",
+        "title": "The 355",
+        "type": "movie"
+      },
+      {
+        "id": 740903,
+        "posterPath": "/jEuKhYfeS4dz0uQj1yTZ2Gl8yNH.jpg",
+        "title": "The Unhealer",
+        "type": "movie"
+      },
+      {
+        "id": 1419229,
+        "posterPath": "/7YZ0JRRD7mt8Ov9eIEGWMbDybx2.jpg",
+        "title": "Silent Zone",
+        "type": "movie"
+      },
+      {
+        "id": 1016414,
+        "posterPath": "/tdp4Ahg8BgpLqPFIi7LLMwqiDt.jpg",
+        "title": "Street Fighter: Assassin's Fist The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 739901,
+        "posterPath": "/tDmWqD80zzxQZhgSzDEOW2llS0L.jpg",
+        "title": "The Possessed",
+        "type": "movie"
+      },
+      {
+        "id": 1058537,
+        "posterPath": "/dKdKUSGQ9E0G73WPr9xIHrofpkT.jpg",
+        "title": "Angels Fallen: Warriors of Peace",
+        "type": "movie"
+      },
+      {
+        "id": 297761,
+        "posterPath": "/sk3FZgh3sRrmr8vyhaitNobMcfh.jpg",
+        "title": "Suicide Squad",
+        "type": "movie"
+      },
+      {
+        "id": 141052,
+        "posterPath": "/eifGNCSDuxJeS1loAXil5bIGgvC.jpg",
+        "title": "Justice League",
+        "type": "movie"
+      },
+      {
+        "id": 181812,
+        "posterPath": "/db32LaOibwEliAmSL2jjDF6oDdj.jpg",
+        "title": "Star Wars: The Rise of Skywalker",
+        "type": "movie"
+      },
+      {
+        "id": 928480,
+        "posterPath": "/zD2UZkh0DwbDEMuOKIR7jgwgulZ.jpg",
+        "title": "Monster Summer",
+        "type": "movie"
+      },
+      {
+        "id": 32051,
+        "posterPath": "/4ezD93ytLd8707j3Qvg53Mpz5ff.jpg",
+        "title": "Race with the Devil",
+        "type": "movie"
+      },
+      {
+        "id": 436270,
+        "posterPath": "/rCtreCr4xiYEWDQTebybolIh6Xe.jpg",
+        "title": "Black Adam",
+        "type": "movie"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "jahangir786",
+        "content": "Review\r\n\r\nThe Final Hour (2027) delivers a tense and engaging slasher experience built around suspense, mystery, and survival. The story follows a group of friends who suddenly find themselves trapped in a deadly situation as a mysterious killer begins hunting them one by one. What makes the film interesting is the constant sense of tension and the feeling that danger can appear at any moment.\r\n\r\nThe film focuses strongly on atmosphere and suspense rather than relying only on typical horror tropes. Each moment builds toward the central question: who will survive the final hour? The characters are pushed into extreme situations where they must rely on courage, quick thinking, and trust to stay alive.\r\n\r\nWith its suspenseful tone and thriller elements, The Final Hour aims to keep viewers on edge from start to finish, delivering a chilling experience for fans of slasher and survival horror stories.",
+        "url": "https://www.themoviedb.org/review/69ada0d97e978ad39fc1e0d4"
+      }
+    ],
+    "writers": []
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -35,8 +129,17 @@
   "languages": [],
   "originalTitle": "The Final Hour",
   "overview": "A group of friends find themselves trapped in a deadly situation as a mysterious killer begins hunting them one by one during the final hour.",
-  "popularity": 0.0636,
+  "popularity": 0.0812,
   "posterPath": "/31ceMg4HPYlj7ZBavlDCZRdXcHo.jpg",
+  "primaryTrailer": {
+    "key": "Qg07DDG3BjI",
+    "language": "en",
+    "name": "THE FINAL HOUR (2027) : ANNOUNCEMENT",
+    "official": false,
+    "publishedAt": "2025-10-14",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -62,7 +165,7 @@
   },
   "releaseDates": {},
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "Slasher horror timeout",
   "theatricalDate": null,
@@ -72,8 +175,11 @@
   "videos": [
     {
       "key": "Qg07DDG3BjI",
+      "language": "en",
       "name": "THE FINAL HOUR (2027) : ANNOUNCEMENT",
       "official": false,
+      "publishedAt": "2025-10-14",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

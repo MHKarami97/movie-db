@@ -75,9 +75,104 @@
   ],
   "digitalDate": null,
   "externalIds": {
-    "imdbId": "tt41829787"
+    "imdbId": "tt41829787",
+    "wikidataId": "Q142081875"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/ofuOuq4xd8oF5Q3v5Kg69jfoFhj.jpg",
+      "/94SHHcqlkGd5h7OUpHMb1fHSjcN.jpg",
+      "/b2PkxzD1ApaEKATxzA9NZyDCtbm.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Maxence Voiseux"
+    ],
+    "networks": [],
+    "posters": [
+      "/9N5pi1BJB6HqhOrrkK8hIJhzBSG.jpg",
+      "/1JlkdYja7yTmscC0Oao3iXTQUxV.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 173210,
+        "posterPath": "/xxc7xbBOFqZEE57q375UZu0JsqZ.jpg",
+        "title": "Downloaded",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 28900,
+        "posterPath": "/vmayq2Waak7cqmDLNYnB1lzxEiu.jpg",
+        "title": "Halloween: 25 Years of Terror",
+        "type": "movie"
+      },
+      {
+        "id": 21925,
+        "posterPath": "/ljUamOgAyFoUcOAmVQdoYYwmqGh.jpg",
+        "title": "Naqoyqatsi",
+        "type": "movie"
+      },
+      {
+        "id": 1094473,
+        "posterPath": "/vWNVHtwOhcoOEUSrY1iHRGbgH8O.jpg",
+        "title": "Bambi: A Tale of Life in the Woods",
+        "type": "movie"
+      },
+      {
+        "id": 554967,
+        "posterPath": "/99xU63PePSbtffV5CUqPQYu84XY.jpg",
+        "title": "Varda by Agnès",
+        "type": "movie"
+      },
+      {
+        "id": 47426,
+        "posterPath": "/8JwbicUe7NsPk6azviHzUGpXT41.jpg",
+        "title": "South of the Border",
+        "type": "movie"
+      },
+      {
+        "id": 121831,
+        "posterPath": "/pWwZEW6kOpQ6CEw2n2y6kvVXYAK.jpg",
+        "title": "Love, Marilyn",
+        "type": "movie"
+      },
+      {
+        "id": 26763,
+        "posterPath": "/cAld4WLIUOP2rxt79UlDqhS9HlM.jpg",
+        "title": "Burma VJ: Reporting from a Closed Country",
+        "type": "movie"
+      },
+      {
+        "id": 22521,
+        "posterPath": "/10HlzNT0pqblQKgfo8fe7vPNxvG.jpg",
+        "title": "Terror's Advocate",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Maxence Voiseux"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -95,7 +190,7 @@
   ],
   "originalTitle": "Gabin",
   "overview": "Gabin, the youngest child of the Jourdel family, is set to take over his father's butcher shop. Torn between family loyalty and a desire to break free, he has other dreams.",
-  "popularity": 0.8301,
+  "popularity": 0.8494,
   "posterPath": "/9N5pi1BJB6HqhOrrkK8hIJhzBSG.jpg",
   "primaryTrailer": {
     "key": "_4XmhCbavrs",
@@ -138,7 +233,7 @@
     }
   },
   "runtime": 105,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

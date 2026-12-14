@@ -44,7 +44,7 @@
       "profilePath": "/k2rlfDSRwnvAMmwDfGebx77HwaY.jpg"
     },
     {
-      "character": "",
+      "character": "Jason",
       "id": 3570790,
       "name": "Justin Harvey",
       "profilePath": "/sB8FTFBs7xoiOCzbJM5X2vpi4Rr.jpg"
@@ -60,6 +60,36 @@
       "id": 5325573,
       "name": "Hwang Geun-hyung",
       "profilePath": "/7OPetSlFQRVHzmvbJ4TYO4ZTjNP.jpg"
+    },
+    {
+      "character": "Police",
+      "id": 2864313,
+      "name": "Ha Jin-chul",
+      "profilePath": "/d67bBCnHbqXRJvk299w4GeSEGBN.jpg"
+    },
+    {
+      "character": "Japanese Diplomat",
+      "id": 6474205,
+      "name": "Kwon Hee-wook",
+      "profilePath": "/opiwH3xIEaV2vpLhNLV3RsIaQR0.jpg"
+    },
+    {
+      "character": "Citizen",
+      "id": 6474236,
+      "name": "Kim Do-gyeong",
+      "profilePath": "/hBvVzwAFS3cUsBcn4bYeOwYNBXT.jpg"
+    },
+    {
+      "character": "Guest",
+      "id": 6468200,
+      "name": "Lee Joong-hyun",
+      "profilePath": "/wq0c0O0kPxhqMU8ODSmIeEhFgLa.jpg"
+    },
+    {
+      "character": "Blue",
+      "id": 140335,
+      "name": "Kim You-jung",
+      "profilePath": "/9MoDiFTclTYZcTRWjgAXzI1UL0z.jpg"
     }
   ],
   "companies": [
@@ -95,7 +125,108 @@
     "imdbId": "tt29452783",
     "wikidataId": "Q136657399"
   },
-  "fetchedAt": 1795117855725,
+  "extra": {
+    "backdrops": [
+      "/kiDd05NykJBIoEvJPSG5SOd7qc6.jpg",
+      "/1a7eYLE6E047Tkpm5Iwiiycuo4S.jpg",
+      "/cwPiYTAWb5zm8Rsc13oKozuksGR.jpg",
+      "/fvWh9wKkyq4FWaxEyCQLsP2b4zh.jpg",
+      "/ujW8NsgdjaK9rcWyyeTa8SXf7hj.jpg",
+      "/ijpYht2clTKPBeFX9UG3ac3uSTo.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Baek Jong-yeol"
+    ],
+    "homepage": "https://www.lotteent.com/156",
+    "networks": [],
+    "posters": [
+      "/bHRuUxWm7PsbUWOxh9ipgsulPx8.jpg",
+      "/5SHFK1EoJeYy9jPHWX32LDsMNAG.jpg",
+      "/7d2XcV2jI5jsXiTP5hg5kVKu6Yj.jpg",
+      "/p4MtBvKZwxgp9FjLF3tOJo2paEm.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 13970,
+        "posterPath": "/98c0nyZOLW9xdGJwvkzWQMiAgBT.jpg",
+        "title": "Arahan",
+        "type": "movie"
+      },
+      {
+        "id": 1131759,
+        "posterPath": "/uXdKubg6wHG9poAsKweUM1zQpdy.jpg",
+        "title": "Omniscient Reader: The Prophecy",
+        "type": "movie"
+      },
+      {
+        "id": 1036561,
+        "posterPath": "/67ZsRKbItt6B1yHlsJKgfPWOyuJ.jpg",
+        "title": "Shadow Master",
+        "type": "movie"
+      },
+      {
+        "id": 487242,
+        "posterPath": "/va1IgsZeWBbKLsZcFwz3CM1MkMu.jpg",
+        "title": "Suicide Squad: Hell to Pay",
+        "type": "movie"
+      },
+      {
+        "id": 23834,
+        "posterPath": "/c9ItiEc0OlFcxvQtKITxwU6o8tJ.jpg",
+        "title": "Volcano High",
+        "type": "movie"
+      },
+      {
+        "id": 50468,
+        "posterPath": "/hEyHVgBE28Jl13h2Qpbr3LH77sP.jpg",
+        "title": "Dr. Strange",
+        "type": "movie"
+      },
+      {
+        "id": 1007401,
+        "posterPath": "/8wyOdQRVrpoUb2wMdGHykaD17GM.jpg",
+        "title": "Mortal Kombat Legends: Snow Blind",
+        "type": "movie"
+      },
+      {
+        "id": 539626,
+        "posterPath": "/jo6ItNdatsIJuIN6WNXI94q74Yq.jpg",
+        "title": "Freedom Fighters: The Ray",
+        "type": "movie"
+      },
+      {
+        "id": 1034062,
+        "posterPath": "/1eKWqTHp4OgKdx1QX1O9LxKHr1M.jpg",
+        "title": "Mortal Kombat Legends: Cage Match",
+        "type": "movie"
+      },
+      {
+        "id": 879444,
+        "posterPath": "/8XF5EIDUOZv1p9orukdyERvv2Qn.jpg",
+        "title": "Accident Man: Hitman's Holiday",
+        "type": "movie"
+      },
+      {
+        "id": 1130818,
+        "posterPath": "/itUAkQmihFmRxMYTa3AkvIzMCV4.jpg",
+        "title": "Sheroes",
+        "type": "movie"
+      },
+      {
+        "id": 507244,
+        "posterPath": "/fSXZFZVfJmC2v0TkW711QD5o76N.jpg",
+        "title": "Afterburn",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Kang Sun-ju",
+      "Park Jung-sin"
+    ]
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -112,7 +243,9 @@
     }
   ],
   "id": 961214,
-  "keywords": [],
+  "keywords": [
+    "based on webcomic or webtoon"
+  ],
   "languages": [
     {
       "code": "ko",
@@ -144,9 +277,18 @@
   "omdbCheckedAt": 1797133486846,
   "originalTitle": "부활남: 더 레드",
   "overview": "Despite unwavering support from his best friend Young-ha and the unwavering support of his younger sister Ye-rin, job seeker Seok Hwan just can't seem to land a job, repeatedly failing interviews. One night, after yet another disastrous interview, he returns home only to be attacked by a group of strangers and killed. But 72 hours after his death, Seok Hwan suddenly opens his eyes as if nothing happened. He soon discovers that he possesses a special ability: no matter how many times he dies, he comes back to life. But there's little time to process his extraordinary new power before a mysterious figure known as Black, who has discovered Hwan's existence, begins hunting him down.  Yet with each resurrection, Seok Hwan grows stronger, unleashing powers beyond anything he could have imagined!",
-  "popularity": 6.9493,
+  "popularity": 5.8816,
   "posterPath": "/bHRuUxWm7PsbUWOxh9ipgsulPx8.jpg",
-  "rating": 4.8,
+  "primaryTrailer": {
+    "key": "FU3hfOVkPYI",
+    "language": "en",
+    "name": "Reawakened Man | Official Main Trailer | INTL",
+    "official": true,
+    "publishedAt": "2026-09-17T00:04:02.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 5.4,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -171,7 +313,7 @@
   },
   "releaseDates": {},
   "runtime": 102,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "I'll be back, alive.",
   "theatricalDate": null,
@@ -181,17 +323,23 @@
   "videos": [
     {
       "key": "FU3hfOVkPYI",
+      "language": "en",
       "name": "Reawakened Man | Official Main Trailer | INTL",
       "official": true,
+      "publishedAt": "2026-09-17T00:04:02.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "xYCXTTxsBpA",
+      "language": "en",
       "name": "Reawakened Man | Official Teaser Trailer | INTL",
       "official": true,
+      "publishedAt": "2026-08-20T01:00:16.000Z",
+      "size": 1080,
       "type": "Teaser"
     }
   ],
-  "voteCount": 5,
+  "voteCount": 8,
   "watchProviders": {}
 }

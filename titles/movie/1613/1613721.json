@@ -49,7 +49,99 @@
   "externalIds": {
     "imdbId": "tt39401002"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/4wYpP9sGjt0dlfCfVo6bJFwlSoe.jpg"
+    ],
+    "certification": "PG-13",
+    "creators": [],
+    "directors": [
+      "Zhao Cong"
+    ],
+    "networks": [],
+    "posters": [
+      "/l6jzWopN47S1EC7g7bplMcG0adO.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 782936,
+        "posterPath": "/3FPnDTlX0LsaU4VD5mc82BMbchA.jpg",
+        "title": "Nocebo",
+        "type": "movie"
+      },
+      {
+        "id": 513268,
+        "posterPath": "/xoaqGblOmZ3wliJJHjTG5dR9jKV.jpg",
+        "title": "Body Cam",
+        "type": "movie"
+      },
+      {
+        "id": 808396,
+        "posterPath": "/5kiLS9nsSJxDdlYUyYGiSUt8Fi8.jpg",
+        "title": "God Is a Bullet",
+        "type": "movie"
+      },
+      {
+        "id": 999205,
+        "posterPath": "/8ZfKo5349nEssW0n2wqNf4vPtbZ.jpg",
+        "title": "Stowaway",
+        "type": "movie"
+      },
+      {
+        "id": 522526,
+        "posterPath": "/zTYdMdMeMxkPxzLtbkP44HThIAW.jpg",
+        "title": "Mona Lisa and the Blood Moon",
+        "type": "movie"
+      },
+      {
+        "id": 13252,
+        "posterPath": "/8KhDbFg9STRlvrOLvaQ7PjOo7XT.jpg",
+        "title": "Cleaner",
+        "type": "movie"
+      },
+      {
+        "id": 71373,
+        "posterPath": "/y7SL4Tl0I2iv6sCZuKYNluTEtJz.jpg",
+        "title": "Black Rainbow",
+        "type": "movie"
+      },
+      {
+        "id": 375170,
+        "posterPath": "/2AaeSBHS8EhbcOS8cfAUqaPNGHP.jpg",
+        "title": "The Tag-Along",
+        "type": "movie"
+      },
+      {
+        "id": 1530875,
+        "posterPath": "/4GJTUSjbCGynQo4PpTTNzzxYfBM.jpg",
+        "title": "All the Devils Are Here",
+        "type": "movie"
+      },
+      {
+        "id": 916605,
+        "posterPath": "/bSqpOGzaKBdGkBLmcm1JJIVryYy.jpg",
+        "title": "The Infernal Machine",
+        "type": "movie"
+      },
+      {
+        "id": 1172009,
+        "posterPath": "/kn28W24slBLyGr8ZIZnxNE5YZrY.jpg",
+        "title": "The Black Book",
+        "type": "movie"
+      },
+      {
+        "id": 899294,
+        "posterPath": "/5NpXoAi3nEQkEgLO09nmotPfyNa.jpg",
+        "title": "Frank and Penelope",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Zhao Cong"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -66,17 +158,44 @@
     }
   ],
   "id": 1613721,
-  "keywords": [],
+  "keywords": [
+    "tang dynasty",
+    "costume drama"
+  ],
   "languages": [
     {
       "code": "zh",
-      "name": "Mandarin"
+      "name": "Chinese"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Dong Han",
+      "Xu Liu"
+    ],
+    "country": "China",
+    "director": "Cong Zhao",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Thriller"
+    ],
+    "imdbId": "tt39401002",
+    "language": "Chinese",
+    "plot": "During the chaotic final days of the Tang Dynasty, Wu Ling refuses to believe the rumors that his sister Wu Shuang has become a malevolent spirit. Using a forbidden resurrection technique, he brings her back to life and devises a ...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMThjYWU1M2MtZWE5Mi00MjJhLWFhZGEtYjg2NDhjNmY1YzlhXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "13 Jan 2026",
+    "runtimeMinutes": 83,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "判妖邪",
   "overview": "During the chaotic final days of the Tang Dynasty, Wu Ling refuses to believe the rumors that his sister Wu Shuang has become a malevolent spirit. Using a forbidden resurrection technique, he brings her back to life and devises a cunning plan in the shadowy Temple of the Plague God to uncover the real villains and restore justice.",
-  "popularity": 0.9059,
+  "popularity": 1.8666,
   "posterPath": "/l6jzWopN47S1EC7g7bplMcG0adO.jpg",
+  "primaryTrailer": null,
   "rating": 5.7,
   "regionGaps": {
     "AE": {
@@ -109,7 +228,7 @@
     }
   },
   "runtime": 83,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -130,7 +249,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/movie/1613721/watch?locale=AE",
+      "link": "https://www.themoviedb.org/movie/1613721-pan-yao-xie/watch?locale=AE",
       "rent": []
     }
   }

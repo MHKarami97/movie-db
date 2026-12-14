@@ -29,7 +29,98 @@
   "externalIds": {
     "imdbId": "tt41561164"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/vljqqk2HVBvmkDCla6CaQm5UCQW.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Chris Howe"
+    ],
+    "networks": [],
+    "posters": [
+      "/w3IE4q4aSDCscMt9RMVLAHi08K3.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 185574,
+        "posterPath": "/4roFbQgNik1M8oTN7anqihfNF2i.jpg",
+        "title": "Louis C.K.: Oh My God",
+        "type": "movie"
+      },
+      {
+        "id": 1262852,
+        "posterPath": "/5ntu2EZsk1HDaV7OjhZJT7OumSt.jpg",
+        "title": "Jimmy Carr: Natural Born Killer",
+        "type": "movie"
+      },
+      {
+        "id": 1417677,
+        "posterPath": "/vBdVi94tI9AH3oNgNtVuHc6vYu7.jpg",
+        "title": "Bill Burr: Drop Dead Years",
+        "type": "movie"
+      },
+      {
+        "id": 1208476,
+        "posterPath": "/i4fbnHXE7qW6AT41xv9XLekvJeZ.jpg",
+        "title": "Ricky Gervais: Armageddon",
+        "type": "movie"
+      },
+      {
+        "id": 1312150,
+        "posterPath": "/u54OhdSaaLBh02Y4Nf5cETkh8Ku.jpg",
+        "title": "Ricky Gervais: Mortality",
+        "type": "movie"
+      },
+      {
+        "id": 437752,
+        "posterPath": "/wQpJbMzfmzwb14MiUVC991LEyTV.jpg",
+        "title": "Bill Burr: Walk Your Way Out",
+        "type": "movie"
+      },
+      {
+        "id": 198308,
+        "posterPath": "/usn3lWXpbUHCIboiS84QWilKYwq.jpg",
+        "title": "Ricky Gervais Live 3: Fame",
+        "type": "movie"
+      },
+      {
+        "id": 21586,
+        "posterPath": "/5adS4LUGL9xi6XudEZt2vOd4rqq.jpg",
+        "title": "Robin Williams: An Evening at the Met",
+        "type": "movie"
+      },
+      {
+        "id": 198307,
+        "posterPath": "/lbsiIdFER9HuAhcTsr6MvfwZyvc.jpg",
+        "title": "Ricky Gervais Live 2: Politics",
+        "type": "movie"
+      },
+      {
+        "id": 43139,
+        "posterPath": "/d51I6HuDzwEk5CWZE4E4Uegz3WF.jpg",
+        "title": "The Horse's Mouth",
+        "type": "movie"
+      },
+      {
+        "id": 14166,
+        "posterPath": "/oTbmRS9OBqACIlgRkTqHIc1n6lO.jpg",
+        "title": "Pretty Persuasion",
+        "type": "movie"
+      },
+      {
+        "id": 17856,
+        "posterPath": "/dts9V7MhbhOKzcZIm3V5SA71KPm.jpg",
+        "title": "Ali G, Aiii",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Paul Smith"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -47,9 +138,18 @@
   ],
   "originalTitle": "Paul Smith: Pablo Live",
   "overview": "From one of the UK’s most viral stand-up comedians, in his debut special, “Paul Smith: Pablo Live” is the show you’ve all been waiting for. Filmed live at the 3Olympia Theatre in Dublin, it’s packed full of Smith’s signature, unflinching, laugh out loud comedy. Featuring a mix of his trademark audience roasting, razor-sharp wit and hilarious true stories of his everyday life, from spending money in the most irresponsible way possible, why boys are better than girls and raising kids without leading by example, this is the full, unfiltered Paul Smith experience, and you won't want to miss a minute of it.",
-  "popularity": 0.5392,
+  "popularity": 0.402,
   "posterPath": "/w3IE4q4aSDCscMt9RMVLAHi08K3.jpg",
-  "rating": 5.2,
+  "primaryTrailer": {
+    "key": "STOcaEJgF0o",
+    "language": "en",
+    "name": "Paul Smith: Pablo Live | Official Trailer",
+    "official": true,
+    "publishedAt": "2026-03-04",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 5.3,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -78,7 +178,7 @@
     }
   },
   "runtime": 84,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-04-17",
@@ -88,12 +188,15 @@
   "videos": [
     {
       "key": "STOcaEJgF0o",
+      "language": "en",
       "name": "Paul Smith: Pablo Live | Official Trailer",
       "official": true,
+      "publishedAt": "2026-03-04",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 6,
+  "voteCount": 7,
   "watchProviders": {
     "US": {
       "ads": [],

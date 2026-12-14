@@ -42,12 +42,103 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2027-03-07",
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "budget": 450,
+    "certification": "PG-13",
+    "creators": [],
+    "directors": [
+      "Micah Mayes"
+    ],
+    "networks": [],
+    "posters": [
+      "/g6oK6Vv1Q3K7NqeSPMIdlYeqEIU.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1422011,
+        "posterPath": "/6dfAGvZWbJnzWfSZ8gxFj63BNAH.jpg",
+        "title": "It Ends",
+        "type": "movie"
+      },
+      {
+        "id": 837,
+        "posterPath": "/qqqkiZSU9EBGZ1KiDmfn07S7qvv.jpg",
+        "title": "Videodrome",
+        "type": "movie"
+      },
+      {
+        "id": 846778,
+        "posterPath": "/uNzgeMetu9l4q9NDw7gtiUFwPOJ.jpg",
+        "title": "Margaux",
+        "type": "movie"
+      },
+      {
+        "id": 430231,
+        "posterPath": "/uVHPBTLb6Sj1Eso9HzyBAOMRheM.jpg",
+        "title": "The Endless",
+        "type": "movie"
+      },
+      {
+        "id": 628866,
+        "posterPath": "/rK2gW2kOIC5hG3JjVB81vU9v8gC.jpg",
+        "title": "The Return",
+        "type": "movie"
+      },
+      {
+        "id": 1083381,
+        "posterPath": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
+        "title": "Backrooms",
+        "type": "movie"
+      },
+      {
+        "id": 166271,
+        "posterPath": "/gBsO7Sp3g1oOaxQ44pomsJLm7m7.jpg",
+        "title": "Haunter",
+        "type": "movie"
+      },
+      {
+        "id": 110327,
+        "posterPath": "/p2QncmwniZv4ScBF9b5XAoghJsc.jpg",
+        "title": "The Caller",
+        "type": "movie"
+      },
+      {
+        "id": 145135,
+        "posterPath": "/wVhLQ3yqWMCZIO3zzyAoVva5VxE.jpg",
+        "title": "Dark Skies",
+        "type": "movie"
+      },
+      {
+        "id": 345911,
+        "posterPath": "/AjZXonSbqC3LdSr8xCUzMiQksrM.jpg",
+        "title": "Lights Out",
+        "type": "movie"
+      },
+      {
+        "id": 1104771,
+        "posterPath": "/u1JUhyzjrQzsC3aewLRPjRsry1y.jpg",
+        "title": "My House",
+        "type": "movie"
+      },
+      {
+        "id": 11096,
+        "posterPath": "/orY4PX3TNFdCbdVwhKY32UKMvoA.jpg",
+        "title": "Hide and Seek",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Micah Mayes"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -64,7 +155,19 @@
     }
   ],
   "id": 1711651,
-  "keywords": [],
+  "keywords": [
+    "window",
+    "nostalgic",
+    "lights",
+    "claustrophobic",
+    "television",
+    "ominous",
+    "hangout with bros",
+    "danger warning",
+    "retro",
+    "projector",
+    "tv"
+  ],
   "languages": [
     {
       "code": "en",
@@ -73,8 +176,9 @@
   ],
   "originalTitle": "Carver",
   "overview": "A hangout between two brothers experiences unexplainable and intrusive interruptions.",
-  "popularity": 0.1719,
+  "popularity": 0.784,
   "posterPath": "/g6oK6Vv1Q3K7NqeSPMIdlYeqEIU.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -104,7 +208,7 @@
     }
   },
   "runtime": 50,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "WARNING. THE COUNTY WEATHER SERVICE HAS ISSUED A WARNING FOR A METEOROLOGICAL EVENT. THE WARNING IS EFFECTIVE IMMEDIATELY AND CONTINUES UNTIL SUNRISE TOMORROW MORNING.",
   "theatricalDate": null,

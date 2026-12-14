@@ -11,7 +11,7 @@
       "character": "Sara",
       "id": 2462865,
       "name": "Hazel Moore",
-      "profilePath": "/8I3TgSeKDXa9q2dZSErfqTBt4wJ.jpg"
+      "profilePath": "/bqe1x1mIMCBbSY97tcodFRCKGgi.jpg"
     },
     {
       "character": "Mystery Man",
@@ -54,14 +54,114 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2025-12-05",
   "externalIds": {
     "imdbId": "tt38991353"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/mKIPsyjsE8NLfOmC1I6Up1hr8ip.jpg",
+      "/tRGy7dvsB4BYVBr6KKnirmNIzSS.jpg",
+      "/wyeSSLkCzGlQr4nercRXD7u5GiD.jpg",
+      "/f2Ri3bt3QyoUQuJ7PHOMtnkxIqy.jpg",
+      "/viOW9NVYgUJvBpzfibzBK3Q1f6z.jpg",
+      "/jRuh46PxNXgOvYlFYnfaGAd96DZ.jpg",
+      "/2VmfEpEbivh6kHaXszwTGMoUF3Q.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Charles Band"
+    ],
+    "networks": [],
+    "posters": [
+      "/AiEhp4sjeOImehd0PHO2Its9sPH.jpg",
+      "/ulxRVAA8Qb8koFQIbufqPRjdMRR.jpg",
+      "/l9PMnRlrauxa7yZBa8Ze96LOqzc.jpg",
+      "/8JT2vSOlRM7QuVkRVqkMwxSm14K.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1001835,
+        "posterPath": "/tea2gDZPxw0wfKC2S2VRWHagtt4.jpg",
+        "title": "Wifelike",
+        "type": "movie"
+      },
+      {
+        "id": 411143,
+        "posterPath": "/qqYOlCee3X7cKg05EOQH1htcHmy.jpg",
+        "title": "Tau",
+        "type": "movie"
+      },
+      {
+        "id": 258075,
+        "posterPath": "/wfHsUrNvtRqmCpo6l3SmaZZZ46E.jpg",
+        "title": "Cruel & Unusual",
+        "type": "movie"
+      },
+      {
+        "id": 942199,
+        "posterPath": "/u7ZwH93eoSf4Cv1ZXJeUgjw4grF.jpg",
+        "title": "Simulant",
+        "type": "movie"
+      },
+      {
+        "id": 262543,
+        "posterPath": "/h7SEtIWOfLsuCWhQgflev7ppRPq.jpg",
+        "title": "Automata",
+        "type": "movie"
+      },
+      {
+        "id": 505948,
+        "posterPath": "/ayPSqlpYIbeq1RiDekx6W9WUqrL.jpg",
+        "title": "I Am Mother",
+        "type": "movie"
+      },
+      {
+        "id": 446827,
+        "posterPath": "/sMqyMjzqMi8Nd57iITmzi1fE5rP.jpg",
+        "title": "Prodigy",
+        "type": "movie"
+      },
+      {
+        "id": 458005,
+        "posterPath": "/hagf4LA3FRD2o1wI3LhNzl0t5vo.jpg",
+        "title": "Zoe",
+        "type": "movie"
+      },
+      {
+        "id": 846778,
+        "posterPath": "/uNzgeMetu9l4q9NDw7gtiUFwPOJ.jpg",
+        "title": "Margaux",
+        "type": "movie"
+      },
+      {
+        "id": 1023915,
+        "posterPath": "/l67ir3kU53FYd6Vjwhqrkih1H1P.jpg",
+        "title": "2073",
+        "type": "movie"
+      },
+      {
+        "id": 881415,
+        "posterPath": "/uX8Z3qWJ5OjV1uP7yT6yRlw9UL9.jpg",
+        "title": "Love Me",
+        "type": "movie"
+      },
+      {
+        "id": 13059,
+        "posterPath": "/qRs8osQJZLItwQER2bzuuK9A0sp.jpg",
+        "title": "The Signal",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "J.P. Talbot"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -103,9 +203,18 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Prompt",
   "overview": "A young woman’s deepest fantasies come to life as she explores the seductive realm of artificial intelligence, only to uncover a shocking reality hiding behind her screens.",
-  "popularity": 2.4581,
+  "popularity": 4.106,
   "posterPath": "/AiEhp4sjeOImehd0PHO2Its9sPH.jpg",
-  "rating": 5.4,
+  "primaryTrailer": {
+    "key": "RTuoFcydFtw",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2025-11-20",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 4.8,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -134,7 +243,7 @@
     }
   },
   "runtime": 62,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Desire by design.",
   "theatricalDate": null,
@@ -144,24 +253,33 @@
   "videos": [
     {
       "key": "hy6SoGRFFfM",
+      "language": "en",
       "name": "Rent Or Buy  Full Moon Features",
       "official": true,
+      "publishedAt": "2025-12-30",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "1Q6ly90Ogv4",
+      "language": "en",
       "name": "VOD Release",
       "official": true,
+      "publishedAt": "2025-12-05",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "RTuoFcydFtw",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2025-11-20",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 14,
+  "voteCount": 16,
   "watchProviders": {
     "GB": {
       "ads": [

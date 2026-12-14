@@ -60,6 +60,24 @@
       "id": 5337942,
       "name": "Francis",
       "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 5337943,
+      "name": "Angelique",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 5337946,
+      "name": "Jaap",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 5337950,
+      "name": "Brigit",
+      "profilePath": null
     }
   ],
   "companies": [],
@@ -200,7 +218,103 @@
     ]
   },
   "externalIds": {},
-  "fetchedAt": 1795322180088,
+  "extra": {
+    "backdrops": [
+      "/yvipUYmQIZm96MO5DbophvtjPEH.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 22,
+    "homepage": "https://v2.videoland.com/only-joling-p_4677",
+    "lastAirDate": "2026-05-02",
+    "networks": [
+      "RTL 4",
+      "Videoland"
+    ],
+    "posters": [
+      "/3AdqE5rFoUbcbUrRHtvdGNigIkG.jpg",
+      "/4azdgQYBHIioKwqnS57rm4yPvZZ.jpg",
+      "/rheElKGS2PEOoegLHth2scdbAiu.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 62705,
+        "posterPath": "/2F0ADv2beVB4tRG0qx7YlWMvnDN.jpg",
+        "title": "Married at First Sight",
+        "type": "tv"
+      },
+      {
+        "id": 85904,
+        "posterPath": "/7ABC84sjxDZ5qCmemulT7ItzXhi.jpg",
+        "title": "Temptation Island",
+        "type": "tv"
+      },
+      {
+        "id": 29173,
+        "posterPath": "/uzPQ3FvOtmMrvGsNnKPoIJuMJON.jpg",
+        "title": "House Hunters International",
+        "type": "tv"
+      },
+      {
+        "id": 1636,
+        "posterPath": "/jjfTTjVYWyD6rGHVbnC44IrsJ7P.jpg",
+        "title": "Top of the Pops",
+        "type": "tv"
+      },
+      {
+        "id": 62481,
+        "posterPath": "/vY8Bep9K9oFSz0C9gnTVipfBciU.jpg",
+        "title": "Beat Bobby Flay",
+        "type": "tv"
+      },
+      {
+        "id": 4535,
+        "posterPath": "/y4HP3SGLHeYi2TBhnXcoRRyhhJA.jpg",
+        "title": "American Chopper",
+        "type": "tv"
+      },
+      {
+        "id": 31306,
+        "posterPath": "/8mP8C5czmUnTdVQDokmSUNj95tP.jpg",
+        "title": "Say Yes to the Dress",
+        "type": "tv"
+      },
+      {
+        "id": 116250,
+        "posterPath": "/wiPeSkj8WaU1A3PL4Y0he0Ouacz.jpg",
+        "title": "Bling Empire",
+        "type": "tv"
+      },
+      {
+        "id": 61575,
+        "posterPath": "/wJVDf4ZysdxhoREQIHlOM4phRNp.jpg",
+        "title": "90 Day Fiancé",
+        "type": "tv"
+      },
+      {
+        "id": 62,
+        "posterPath": "/A8pSOaknOrNCPRssEyRYsHCRLZ3.jpg",
+        "title": "The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 72095,
+        "posterPath": "/jJ7rgZSPSRKvZKITrC9moKZi72J.jpg",
+        "title": "Fear Factor",
+        "type": "tv"
+      },
+      {
+        "id": 3670,
+        "posterPath": "/xtEQVy408xsVw5ZX6Yu35pwJ1Ja.jpg",
+        "title": "Cops",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 3,
+    "writers": []
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [
     {
@@ -213,7 +327,7 @@
   "languages": [
     {
       "code": "nl",
-      "name": "Dutch"
+      "name": "Dutch; Flemish"
     }
   ],
   "lastEpisodeToAir": {
@@ -233,9 +347,10 @@
     "seasonNumber": 3
   },
   "originalTitle": "Only Joling",
-  "overview": "In the real-life soap Only Joling, Gerard is followed in the run-up to his 65th birthday and his 40th anniversary in the entertainment world and that is of course accompanied by many hilarious and extravagant moments.",
-  "popularity": 3.1631,
-  "posterPath": "/4azdgQYBHIioKwqnS57rm4yPvZZ.jpg",
+  "overview": "",
+  "popularity": 3.812,
+  "posterPath": "/3AdqE5rFoUbcbUrRHtvdGNigIkG.jpg",
+  "primaryTrailer": null,
   "rating": 7.8,
   "regionGaps": {
     "AE": {
@@ -273,8 +388,8 @@
       "tv": "2025-03-28"
     }
   },
-  "runtime": 58,
-  "schemaVersion": 2,
+  "runtime": 61,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2025-03-28",
@@ -289,7 +404,7 @@
       "episodeCount": 10,
       "name": "Season 2",
       "overview": "",
-      "posterPath": "/kfElFtAcdL8NBTO0f10K21bMTy7.jpg",
+      "posterPath": "/3AdqE5rFoUbcbUrRHtvdGNigIkG.jpg",
       "seasonNumber": 2
     },
     {

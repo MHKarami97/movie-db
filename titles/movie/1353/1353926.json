@@ -73,7 +73,100 @@
   "externalIds": {
     "imdbId": "tt43295610"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/kTp2i00tjARpsI6wTkU4Q8ArGaX.jpg",
+      "/6tqDcon0YXMj7WRaSVNVlEEhKqZ.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Xing Wenxiong"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1359227,
+        "posterPath": "/s3qM33JHOntz2D7o6FGRf5yuI1v.jpg",
+        "title": "LEGO Marvel Avengers: Mission Demolition",
+        "type": "movie"
+      },
+      {
+        "id": 13856,
+        "posterPath": "/5oGxZ9Itu8buWnB15p6sri3zh9n.jpg",
+        "title": "Special",
+        "type": "movie"
+      },
+      {
+        "id": 11244,
+        "posterPath": "/d30mZVOrY8n5KCvwaPkiQEFv1tc.jpg",
+        "title": "The Meteor Man",
+        "type": "movie"
+      },
+      {
+        "id": 71016,
+        "posterPath": "/gTdItOSkEkNbWd2sWfIRPDMFYtE.jpg",
+        "title": "The Return of Captain Invincible",
+        "type": "movie"
+      },
+      {
+        "id": 9425,
+        "posterPath": "/z4mRChqpbcf5IzQv01MfaEcgilC.jpg",
+        "title": "Soldier",
+        "type": "movie"
+      },
+      {
+        "id": 926670,
+        "posterPath": "/dFWj2rOGsqSIX1PHFghbCBgpMnk.jpg",
+        "title": "Henry Danger: The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 777411,
+        "posterPath": "/cnXvfZrj1azU5Rvbb8D7Fz0wkyt.jpg",
+        "title": "Landscape with Invisible Hand",
+        "type": "movie"
+      },
+      {
+        "id": 23728,
+        "posterPath": "/rd2jKIqFfJ8LgZEaBpAvLL44G10.jpg",
+        "title": "Our Man Flint",
+        "type": "movie"
+      },
+      {
+        "id": 429415,
+        "posterPath": "/qjnNdjrZIdi7d316SjjkgEjJRSg.jpg",
+        "title": "Extinction",
+        "type": "movie"
+      },
+      {
+        "id": 531306,
+        "posterPath": "/yhzTeZU5OULn3ePGF58Rc5oIocZ.jpg",
+        "title": "Rim of the World",
+        "type": "movie"
+      },
+      {
+        "id": 791155,
+        "posterPath": "/v6mvk0YC4o0PUdq82IbNRjIEEv3.jpg",
+        "title": "Secret Headquarters",
+        "type": "movie"
+      },
+      {
+        "id": 141867,
+        "posterPath": "/rw6xr9oeG5LSCJ4nyUbPIOCA8vd.jpg",
+        "title": "Power Rangers Samurai: Clash of the Red Rangers - The Movie",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Xing Wenxiong",
+      "史倩",
+      "Li Tianliang",
+      "Li Shuye"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": 63,
   "genres": [
     {
@@ -90,16 +183,51 @@
     }
   ],
   "id": 1353926,
-  "keywords": [],
+  "keywords": [
+    "superhero",
+    "alien invasion",
+    "hometown",
+    "science fiction",
+    "combat squad"
+  ],
   "languages": [
     {
       "code": "zh",
       "name": "Chinese"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Jingting Bai",
+      "Xiang Wei",
+      "Yongdai Ding"
+    ],
+    "country": "China",
+    "director": "Wenxiong Xing",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "imdbId": "tt43295610",
+    "imdbRating": 6.4,
+    "imdbVotes": 188,
+    "language": "Mandarin",
+    "plot": "Superhero Wang Changhai is specially dispatched back to hometown to form a superhero combat team. Facing the complex interpersonal relationships that have developed after years of peace, a series of hilarious stories unfold.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTdlMDJhYzEtNzYxMC00NmU3LTg3NGItOTA4MjE0MDRmYWM1XkEyXkFqcGc@._V1_QL75_UX380_CR0,22,380,562_.jpg",
+    "released": "03 Jul 2026",
+    "runtimeMinutes": 123,
+    "writers": [
+      "Shuye Li",
+      "Tianliang Li",
+      "Qian Shi"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "特立独行",
   "overview": "Thirty years ago, the Super Ying Association led by Superman Wang Changhai crushed the aliens. Years later, Wang Changhai was appointed to return to his hometown to set up a combat squad, but in the town of Rheinland, which had been peaceful for many years, human feelings and courtesies have left Wang Changhai overwhelmed, creating layers of obstacles to Wang's ability to complete his mission.",
-  "popularity": 1.1135,
+  "popularity": 2.2053,
   "posterPath": "/dWtKXfN97AMW5n3S6QoUVUMCU2S.jpg",
   "primaryTrailer": null,
   "rating": 6.4,
@@ -132,7 +260,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-07-03",

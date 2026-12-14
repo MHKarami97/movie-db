@@ -62,7 +62,96 @@
   "externalIds": {
     "imdbId": "tt39380871"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/2wI8PRkIoI9r5vJWY5xrwlK1gRy.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Hardik Soni"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 33202,
+        "posterPath": "/ua2QjZneNg6FsxrccsTkLy1wnwc.jpg",
+        "title": "Jo Jeeta Wohi Sikandar",
+        "type": "movie"
+      },
+      {
+        "id": 1227739,
+        "posterPath": "/vyezjSvSdLO0bvr6jSNuFi6yuiw.jpg",
+        "title": "Homebound",
+        "type": "movie"
+      },
+      {
+        "id": 32075,
+        "posterPath": "/6Wx9oZ7WUoootNLv70EDq6nyDqW.jpg",
+        "title": "A Dry White Season",
+        "type": "movie"
+      },
+      {
+        "id": 14882,
+        "posterPath": "/gHu64aEbNpkKM8Hh2NFDu45y3B6.jpg",
+        "title": "Hounddog",
+        "type": "movie"
+      },
+      {
+        "id": 692989,
+        "posterPath": "/lv8OxXYRQRfA08YJt6eatbPnzcT.jpg",
+        "title": "Lorelei",
+        "type": "movie"
+      },
+      {
+        "id": 31165,
+        "posterPath": "/2umd8KCnjamgEk9RpSUDQ9TltbW.jpg",
+        "title": "Inside I'm Dancing",
+        "type": "movie"
+      },
+      {
+        "id": 253484,
+        "posterPath": "/vQy6jouS9zXZISCxYLmDRzVWZhm.jpg",
+        "title": "1 Chance 2 Dance",
+        "type": "movie"
+      },
+      {
+        "id": 615466,
+        "posterPath": "/4QIpIHoYdlt9ekD6mSIxe0FylpR.jpg",
+        "title": "All Together Now",
+        "type": "movie"
+      },
+      {
+        "id": 846956,
+        "posterPath": "/gMtIlf5hq9RwiUtq8dFdrX8aRGK.jpg",
+        "title": "Rogue Agent",
+        "type": "movie"
+      },
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 29989,
+        "posterPath": "/lRKQ0CXJF1cIO1kc2XqdWptbaAX.jpg",
+        "title": "Skin",
+        "type": "movie"
+      },
+      {
+        "id": 364223,
+        "posterPath": "/vlw625tmRD1qFIy4JiOZzQKc98P.jpg",
+        "title": "Strange Weather",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Hardik Soni"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -80,8 +169,9 @@
   ],
   "originalTitle": "Khaali",
   "overview": "The film explores the emptiness of 19-year-old boy named as Naveen. The person who doesn't know what do in his life. The story explores the topic by showing the relationship between the parents and the child.",
-  "popularity": 0.1454,
+  "popularity": 0.2688,
   "posterPath": "/u9Ew2c06CR9MRRzAkCSZcM8wfPB.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -107,7 +197,7 @@
   },
   "releaseDates": {},
   "runtime": 79,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": null,
@@ -117,14 +207,20 @@
   "videos": [
     {
       "key": "NI8XXF7m4CI",
+      "language": "en",
       "name": "KHAALI Release Date Announcement",
       "official": false,
+      "publishedAt": "2026-06-10",
+      "size": 1080,
       "type": "Clip"
     },
     {
       "key": "pabZqriQBUY",
+      "language": "en",
       "name": "KHAALI (EMPTY) | FIRST FILM FESTIVAL ANNOUNCEMENT",
       "official": false,
+      "publishedAt": "2026-04-16",
+      "size": 1080,
       "type": "Clip"
     }
   ],

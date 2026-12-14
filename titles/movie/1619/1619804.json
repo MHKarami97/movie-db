@@ -60,6 +60,54 @@
       "id": 134219,
       "name": "Corrado Guzzanti",
       "profilePath": "/1rgR9e33mAVs3i0ZRZbb2Ajhoqv.jpg"
+    },
+    {
+      "character": "Cosimo Guazzelli",
+      "id": 126986,
+      "name": "Marco Messeri",
+      "profilePath": "/gmFRoo4ajcCddsfIYPMwNJNNuAs.jpg"
+    },
+    {
+      "character": "Agente Cioni",
+      "id": 2893490,
+      "name": "Daniele Marmi",
+      "profilePath": "/q1QUgJrYwYcMkpDaEy6Me88RgHj.jpg"
+    },
+    {
+      "character": "Agente Govoni",
+      "id": 549020,
+      "name": "Guglielmo Favilla",
+      "profilePath": "/l74KF9apIWRCfRRRKoJ4wouY0ZG.jpg"
+    },
+    {
+      "character": "Ottavio",
+      "id": 5138881,
+      "name": "Leonardo Cesaroni",
+      "profilePath": "/A4u3dtFwC9P5HYxmPYLZnuSWFPw.jpg"
+    },
+    {
+      "character": "Pigi",
+      "id": 1138749,
+      "name": "Alessandro Giallocosta",
+      "profilePath": "/ZSasNTwrwCYvCSWs5eTClm1KPj.jpg"
+    },
+    {
+      "character": "Bettina",
+      "id": 4588552,
+      "name": "Jerryann Desaya Johara Liguori",
+      "profilePath": null
+    },
+    {
+      "character": "Laura Bandinelli",
+      "id": 1921655,
+      "name": "Olga Rossi",
+      "profilePath": "/nNxDeqvdaF1ZmS4VTXhfVMtX1pu.jpg"
+    },
+    {
+      "character": "Franca",
+      "id": 5104115,
+      "name": "Alessia Spinelli",
+      "profilePath": "/y9nXAOnizhmuLs2AJTv1TdN4YLc.jpg"
     }
   ],
   "companies": [],
@@ -71,7 +119,97 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Roan Johnson"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 58404,
+        "posterPath": "/wAj2GiU25Xh8zgkEG7VC5zMj6cq.jpg",
+        "title": "The Treasure of San Gennaro",
+        "type": "movie"
+      },
+      {
+        "id": 56149,
+        "posterPath": "/6RU227m20neBsRS8WMNuO1BCFn8.jpg",
+        "title": "Bottle Rocket",
+        "type": "movie"
+      },
+      {
+        "id": 38362,
+        "posterPath": "/4A35BCPL2bIEtvxONiE8FxqDm1J.jpg",
+        "title": "The Con Artists",
+        "type": "movie"
+      },
+      {
+        "id": 27593,
+        "posterPath": "/phyNpVgqHmxn9tTXbljeyodTeVH.jpg",
+        "title": "Scotland, PA",
+        "type": "movie"
+      },
+      {
+        "id": 35944,
+        "posterPath": "/63JHVXD2bkPBdIFgprqXKu3k8bw.jpg",
+        "title": "Lucky Break",
+        "type": "movie"
+      },
+      {
+        "id": 38293,
+        "posterPath": "/ugFjZndHPI4lKZQtOVxWabmsi7K.jpg",
+        "title": "Porridge",
+        "type": "movie"
+      },
+      {
+        "id": 24109,
+        "posterPath": "/obBXkCU29eRzbVX5erjrAxugOpN.jpg",
+        "title": "Fun with Dick and Jane",
+        "type": "movie"
+      },
+      {
+        "id": 2144,
+        "posterPath": "/aIJAjhdMqraB1tkSii9BWuUXd8q.jpg",
+        "title": "One Night at McCool's",
+        "type": "movie"
+      },
+      {
+        "id": 158990,
+        "posterPath": "/15SXDNERXh3QEffPxDDbt0DVHij.jpg",
+        "title": "Wrong Cops",
+        "type": "movie"
+      },
+      {
+        "id": 367462,
+        "posterPath": "/80ifMmWcNMQ8uD4DTyMFEuJbEJG.jpg",
+        "title": "68 Kill",
+        "type": "movie"
+      },
+      {
+        "id": 1130818,
+        "posterPath": "/itUAkQmihFmRxMYTa3AkvIzMCV4.jpg",
+        "title": "Sheroes",
+        "type": "movie"
+      },
+      {
+        "id": 14550,
+        "posterPath": "/lBVjTP8Cb66GBabUBQaBUtV6OqD.jpg",
+        "title": "The Dream Team",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Roan Johnson",
+      "Ottavia Madeddu",
+      "Carlotta Massimi",
+      "Davide Lantieri"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -93,8 +231,9 @@
   ],
   "originalTitle": "I delitti del Barlume - La danza dello squalo",
   "overview": "",
-  "popularity": 0.7267,
+  "popularity": 0.9986,
   "posterPath": "/9HkR3ihGqB3cEuryhfvtQglsXN2.jpg",
+  "primaryTrailer": null,
   "rating": 6.8,
   "regionGaps": {
     "AE": {
@@ -120,7 +259,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

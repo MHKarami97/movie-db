@@ -60,6 +60,12 @@
       "id": 185694,
       "name": "Nichelle Hines",
       "profilePath": "/hrlcvzTFbaiF9haxViKcALCrTiV.jpg"
+    },
+    {
+      "character": "Todd",
+      "id": 4943361,
+      "name": "Tristan J. Watson",
+      "profilePath": "/AtZNxXSelkX23Yx9LxhA7tl6a14.jpg"
     }
   ],
   "companies": [],
@@ -68,7 +74,102 @@
   "externalIds": {
     "imdbId": "tt41611921"
   },
-  "fetchedAt": 1794544612725,
+  "extra": {
+    "backdrops": [
+      "/oQyFYI8HdaKkB1gNaehbs8D0dIP.jpg",
+      "/lHunujjHim6VO6pWvKHOKy9gdaW.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Rhonda Baraka"
+    ],
+    "networks": [],
+    "posters": [
+      "/imbX2GqQgeX1mAKI297qHdxRlMa.jpg",
+      "/mVNyp3H28aSULZB4gUrmkZTClgJ.jpg",
+      "/fPa4PuXxG8N0N0869XW6Ld7BZgC.jpg",
+      "/uA6JLqlS5iIGHrJdlgXlNHJbhqk.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 746056,
+        "posterPath": "/i2Q7WtmhXlDp8rDwTdmKBxiIMTZ.jpg",
+        "title": "A Glenbrooke Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 737779,
+        "posterPath": "/6ZgaL0HewMSMlvV6FHXG7VwtTMe.jpg",
+        "title": "Chateau Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 630921,
+        "posterPath": "/ulLuMX7E9ddrTeLga0SiohrFGwT.jpg",
+        "title": "Christmas in Evergreen: Tidings of Joy",
+        "type": "movie"
+      },
+      {
+        "id": 629985,
+        "posterPath": "/zjNW72nSDBNYduhD1wf0EBWVhNl.jpg",
+        "title": "Christmas Under the Stars",
+        "type": "movie"
+      },
+      {
+        "id": 490146,
+        "posterPath": "/vY8GqUw4qXds2HblGYhRu1XcAu1.jpg",
+        "title": "Christmas Next Door",
+        "type": "movie"
+      },
+      {
+        "id": 551603,
+        "posterPath": "/dSsJ68MHxtmnMOIaqafPm9SvfDa.jpg",
+        "title": "My Christmas Inn",
+        "type": "movie"
+      },
+      {
+        "id": 564637,
+        "posterPath": "/hht0P0qrFlSrITwNH77nWmaCqmO.jpg",
+        "title": "A Wedding for Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 737778,
+        "posterPath": "/piAaEyM0d18GW1R4Fjnqj4wIqwK.jpg",
+        "title": "On the 12th Date of Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 474987,
+        "posterPath": "/aAzbrvZLiurV0i7rJdVCXlOmVOa.jpg",
+        "title": "Marry Me at Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 550035,
+        "posterPath": "/wNs1pd1EBQKxJqnQaIkbpCw5gd8.jpg",
+        "title": "Christmas Made to Order",
+        "type": "movie"
+      },
+      {
+        "id": 626319,
+        "posterPath": "/fNBV615VlTSmdlM5NDXrSg4JRiE.jpg",
+        "title": "Write Before Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 630915,
+        "posterPath": "/fBf66qLun33OVdzjSOnQYJNWP1r.jpg",
+        "title": "Check Inn to Christmas",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Mary Kate Hegarty"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -77,12 +178,46 @@
     }
   ],
   "id": 1796880,
-  "keywords": [],
+  "keywords": [
+    "christmas"
+  ],
   "languages": [],
+  "omdb": {
+    "actors": [
+      "Joey Graziadei",
+      "Jamie Chung",
+      "Romaine Waite"
+    ],
+    "country": "United States",
+    "director": "Rhonda Baraka",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Romance"
+    ],
+    "imdbId": "tt41611921",
+    "language": "English",
+    "plot": "Firefight Dean enlists illustrator Laura to help plan a holiday party for his firehouse. As they plan the epic party, both begin to question their views on romance and the possibility of love at first spark.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNWFiMTUzYzYtNThjYi00NGNiLWFiYWItMjU2NGM2OWQ3ZWViXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "released": "02 Nov 2026",
+    "writers": [
+      "Mary Kate Hegarty"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "The Holiday Spark",
   "overview": "Firefight Dean enlists illustrator Laura to help plan a holiday party for his firehouse. As they plan the epic party, both begin to question their views on romance and the possibility of love at first spark.",
-  "popularity": 1.4799,
+  "popularity": 1.8318,
   "posterPath": "/imbX2GqQgeX1mAKI297qHdxRlMa.jpg",
+  "primaryTrailer": {
+    "key": "uzCEBtZnP60",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-10-13",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6,
   "regionGaps": {
     "AE": {
@@ -112,7 +247,7 @@
     }
   },
   "runtime": 86,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -122,8 +257,11 @@
   "videos": [
     {
       "key": "uzCEBtZnP60",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-10-13",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
@@ -138,7 +276,13 @@
         }
       ],
       "buy": [],
-      "flatrate": [],
+      "flatrate": [
+        {
+          "id": 2754,
+          "logoPath": "/dI7GHS1st3jWH8eW21x5YnJdUFN.png",
+          "name": "Howdy Amazon Channel"
+        }
+      ],
       "free": [],
       "link": "https://www.themoviedb.org/movie/1796880-the-holiday-spark/watch?locale=US",
       "rent": []

@@ -76,7 +76,97 @@
     "imdbId": "tt39045280",
     "wikidataId": "Q140358571"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/dNYw9e6CELdGbzUBHq4GwoZsjSD.jpg",
+      "/dO57t7SL4ZjkpZiIEjnJZK1kNdH.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Guido Chiesa"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1254624,
+        "posterPath": "/1jDo1nG7rtjaaQGpr6e73x9i9Xp.jpg",
+        "title": "Night Always Comes",
+        "type": "movie"
+      },
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 113936,
+        "posterPath": "/xiBsp3DTOSJLoLuUPBmfw5iHiXW.jpg",
+        "title": "The Roof",
+        "type": "movie"
+      },
+      {
+        "id": 24186,
+        "posterPath": "/i7w5Q2HP3dI6UbN59l3ZL55weir.jpg",
+        "title": "The Safety of Objects",
+        "type": "movie"
+      },
+      {
+        "id": 266036,
+        "posterPath": "/zQTZkicfwDJnkDdcgh8sH2Dsvmw.jpg",
+        "title": "Misunderstood",
+        "type": "movie"
+      },
+      {
+        "id": 88875,
+        "posterPath": "/hFGpoV5hDewXyBvjd44ajO58Sxw.jpg",
+        "title": "The Effect of Gamma Rays on Man-in-the-Moon Marigolds",
+        "type": "movie"
+      },
+      {
+        "id": 59053,
+        "posterPath": "/2Jc60w8ZemDMYqyJUStcQKy6syi.jpg",
+        "title": "The Raffle",
+        "type": "movie"
+      },
+      {
+        "id": 1368519,
+        "posterPath": "/v3DR8CF95hnLWOqSEQ94lnauW3O.jpg",
+        "title": "Five Seconds",
+        "type": "movie"
+      },
+      {
+        "id": 14882,
+        "posterPath": "/gHu64aEbNpkKM8Hh2NFDu45y3B6.jpg",
+        "title": "Hounddog",
+        "type": "movie"
+      },
+      {
+        "id": 1163,
+        "posterPath": "/A0PfwIMM7Mkit0ZoLzspgOWrmsQ.jpg",
+        "title": "The Miracle Worker",
+        "type": "movie"
+      },
+      {
+        "id": 364223,
+        "posterPath": "/vlw625tmRD1qFIy4JiOZzQKc98P.jpg",
+        "title": "Strange Weather",
+        "type": "movie"
+      },
+      {
+        "id": 333367,
+        "posterPath": "/eCMOtpzERbm065R03t8XbD5oogn.jpg",
+        "title": "Sky",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Nicoletta Micheli"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -85,7 +175,11 @@
     }
   ],
   "id": 1560020,
-  "keywords": [],
+  "keywords": [
+    "gentrification",
+    "blind woman",
+    "constructor"
+  ],
   "languages": [
     {
       "code": "it",
@@ -94,9 +188,10 @@
   ],
   "originalTitle": "Piccolo miracolo",
   "overview": "Davide Lancia, a wealthy forty-year-old with refined tastes and a weakness for all things beautiful, from women to art, owes his fortune to being the son of one of Rome's most powerful and unscrupulous builders. To spur him on, his father offers him the opportunity to finally prove himself a worthy heir to his empire: he must demolish a run-down building and build a luxury residence in its place. A deal Davide cannot refuse. However, a tenant still lives in the building who refuses to leave her apartment: Ursula, a blind, beautiful, determined, and feisty woman. His encounter with Ursula will upend Davide's plans and allow him to embrace a new way of living and seeing things.",
-  "popularity": 0.3532,
+  "popularity": 0.4179,
   "posterPath": "/yORPBlonS8FKOvx9QqkcKSDrRQx.jpg",
-  "rating": 5.5,
+  "primaryTrailer": null,
+  "rating": 5.7,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -121,7 +216,7 @@
   },
   "releaseDates": {},
   "runtime": 103,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -129,6 +224,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 6,
+  "voteCount": 7,
   "watchProviders": {}
 }

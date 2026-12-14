@@ -14,10 +14,28 @@
       "profilePath": "/1ZSa7cVDCKrMCUZ2tRXKJG81IhP.jpg"
     },
     {
-      "character": "Self - Jury",
+      "character": "Self - Judge",
+      "id": 5755845,
+      "name": "Felix Castillo",
+      "profilePath": "/89EAdJZJtl5HimWTp1jkXWH8E2P.jpg"
+    },
+    {
+      "character": "Self - Judge",
+      "id": 5755848,
+      "name": "Mar Ekkart",
+      "profilePath": "/zvpyQD9FXgLtCR7wrCJpd4L0BFE.jpg"
+    },
+    {
+      "character": "Self - Judge",
       "id": 1243503,
       "name": "Jan Kooijman",
       "profilePath": "/grSLZwIXyrW9l21zfX0mlwJL5iv.jpg"
+    },
+    {
+      "character": "Self - Judge",
+      "id": 1566893,
+      "name": "Nora Monsecour",
+      "profilePath": "/kByOWjSLJs9xaPy5ESvANidf61f.jpg"
     }
   ],
   "companies": [],
@@ -147,7 +165,105 @@
   "externalIds": {
     "imdbId": "tt36923938"
   },
-  "fetchedAt": 1794864638140,
+  "extra": {
+    "backdrops": [
+      "/7hkJOmrFEUOwUHoG4tMIS8TnOAx.jpg",
+      "/4bzNRCSqMIKnoZ3wEW5DvyZYag5.jpg",
+      "/14qA89OMeAYWw927p21vXiZfHKe.jpg",
+      "/otyDdJowYhjaSBZsxWcAd9m0V9r.jpg",
+      "/zyWMZbsXCxEOwYUtNeSrIshpH8H.jpg",
+      "/9LC8V1eddkl0hk1mTo7O0M1q7Ei.jpg",
+      "/ghCAe1hD50KyFdMziHEayvhKkVI.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 27,
+    "lastAirDate": "2026-12-20",
+    "networks": [
+      "VTM"
+    ],
+    "posters": [
+      "/qX9mnSFQMxd0fD5oO78dcl1MSpq.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1711,
+        "posterPath": "/b9Ki18BAlZqtU28THIgUkSfnq8T.jpg",
+        "title": "Strictly Come Dancing",
+        "type": "tv"
+      },
+      {
+        "id": 3976,
+        "posterPath": "/e4JAJ3UGBmAshXQG69uH9AgnZkp.jpg",
+        "title": "So You Think You Can Dance",
+        "type": "tv"
+      },
+      {
+        "id": 1508,
+        "posterPath": "/iisHVZ6we56PE4BcV1csB46SbiG.jpg",
+        "title": "Dancing with the Stars",
+        "type": "tv"
+      },
+      {
+        "id": 71957,
+        "posterPath": "/syR1jnNWkCBKVjPXA2FmCcdXxJI.jpg",
+        "title": "World of Dance",
+        "type": "tv"
+      },
+      {
+        "id": 39614,
+        "posterPath": "/dLfTwqgw948vgD1NbBVeyonhKN4.jpg",
+        "title": "The Voice UK",
+        "type": "tv"
+      },
+      {
+        "id": 40026,
+        "posterPath": "/eLtHnDXNCdBeyC5h1987C2FR3kQ.jpg",
+        "title": "Dance Moms",
+        "type": "tv"
+      },
+      {
+        "id": 62,
+        "posterPath": "/A8pSOaknOrNCPRssEyRYsHCRLZ3.jpg",
+        "title": "The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 249522,
+        "posterPath": "/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
+        "title": "Beast Games",
+        "type": "tv"
+      },
+      {
+        "id": 235493,
+        "posterPath": "/wsipinibYxrZhpkQ6MKxIMgL0hv.jpg",
+        "title": "The Alliance",
+        "type": "tv"
+      },
+      {
+        "id": 80079,
+        "posterPath": "/wGOxv5fCxdQ8pfyR2A2X7Vv0d4d.jpg",
+        "title": "American Idol",
+        "type": "tv"
+      },
+      {
+        "id": 204082,
+        "posterPath": "/eAjXAgdjPMZH9Ugub7XYPowFoS1.jpg",
+        "title": "Squid Game: The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 82450,
+        "posterPath": "/ex0M3ZSdq0BjZzRJQz9CGss4aBn.jpg",
+        "title": "The Circle",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 2,
+    "writers": []
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [
     {
@@ -156,34 +272,55 @@
     }
   ],
   "id": 273227,
-  "keywords": [],
+  "keywords": [
+    "dancing",
+    "dance competition",
+    "elimination"
+  ],
   "languages": [
     {
       "code": "nl",
-      "name": "Dutch"
+      "name": "Dutch; Flemish"
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-11-15",
-    "episodeNumber": 1,
-    "id": 8057316,
-    "name": "Episode 1",
+    "airDate": "2026-12-20",
+    "episodeNumber": 6,
+    "id": 8061968,
+    "name": "Episode 6",
     "overview": "",
     "seasonNumber": 2
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-22",
-    "episodeNumber": 2,
-    "id": 8057317,
-    "name": "Episode 2",
+    "airDate": "2026-12-27",
+    "episodeNumber": 7,
+    "id": 8137887,
+    "name": "Episode 7",
     "overview": "",
     "seasonNumber": 2
   },
+  "omdb": {
+    "actors": [
+      "Laura Seals Jottay",
+      "Jan Kooijman",
+      "Joanna Leunis"
+    ],
+    "country": "Belgium",
+    "fetchedAt": 1797326434323,
+    "genres": [],
+    "imdbId": "tt36923938",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzQ2Y2QyYzgtY2I1Ny00M2MyLTkzNzAtMTM4MGEwY2NmNjRhXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "released": "19 Oct 2018",
+    "writers": [],
+    "year": "2018–"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Dancing with the Stars",
   "overview": "Dance lovers, brace yourself, because VTM announces the long-awaited comeback of the dance competition of all dance competitions. 'Dancing With The Stars' will return from 2025 to where it started 18 years ago.\n\nThe well-known dancers put their best foot forward week after week and also show their hearts through their dance. Who will be crowned the ultimate dance talent? Who surprises the whole of Flanders with passion, emotion and dedication?",
-  "popularity": 2.1987,
+  "popularity": 2.2982,
   "posterPath": "/tIWXz2qKtcQCVLCnfY0DgxHrOyy.jpg",
-  "rating": 0,
+  "primaryTrailer": null,
+  "rating": 10,
   "regionGaps": {
     "AE": {
       "digitalDate": "2025-03-09",
@@ -221,7 +358,7 @@
     }
   },
   "runtime": 110,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2025-03-09",
@@ -233,7 +370,7 @@
     },
     {
       "airDate": "2026-11-15",
-      "episodeCount": 6,
+      "episodeCount": 14,
       "name": "Season 2",
       "overview": "",
       "posterPath": null,
@@ -247,6 +384,6 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 0,
+  "voteCount": 1,
   "watchProviders": {}
 }

@@ -47,7 +47,7 @@
       "character": "Noah Rollason",
       "id": 3716163,
       "name": "Lucien Duncan-Reid",
-      "profilePath": "/sliCDt3gkMHXcXusq72PLLFTbHG.jpg"
+      "profilePath": "/myJRN2GTf6Ckb2PNjSCva3cNz4z.jpg"
     },
     {
       "character": "Sam Moser",
@@ -60,6 +60,24 @@
       "id": 5382620,
       "name": "Diego Fuentes",
       "profilePath": null
+    },
+    {
+      "character": "Hannah Rollason",
+      "id": 5795178,
+      "name": "Tkaia Green",
+      "profilePath": null
+    },
+    {
+      "character": "Ms. Allison",
+      "id": 1463014,
+      "name": "Debra Hale",
+      "profilePath": "/tyNSZGsU9ijJsqNxacaO6Ln5asU.jpg"
+    },
+    {
+      "character": "Max Gomez",
+      "id": 84730,
+      "name": "Diego Fuentes",
+      "profilePath": "/rPrSkeZxv5ix2hg5yYeIiEwTpvO.jpg"
     }
   ],
   "companies": [
@@ -82,14 +100,107 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-07-07",
   "externalIds": {
     "imdbId": "tt42669039"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/9wTQzxrVtiAJh1SMOhtK5A7UExD.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Marni Banack"
+    ],
+    "networks": [],
+    "posters": [
+      "/azL8xUAXTnW700ffzchkKmUCvp8.jpg",
+      "/82fIlvIdYvpBxP4McuCB0enBabw.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 13499,
+        "posterPath": "/1SfsoUYXRRrfL31br8q4DlTYvKK.jpg",
+        "title": "Yours, Mine & Ours",
+        "type": "movie"
+      },
+      {
+        "id": 9066,
+        "posterPath": "/kbJfBJh5vEf5356Jlm6P37H48hD.jpg",
+        "title": "The Brady Bunch Movie",
+        "type": "movie"
+      },
+      {
+        "id": 833097,
+        "posterPath": "/zgtkXLJagDMlW4iXTCojL5guDeu.jpg",
+        "title": "Falling for Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 10897,
+        "posterPath": "/qI7PKX2JSw4yD2iQm3pyHvKir28.jpg",
+        "title": "The Little Rascals",
+        "type": "movie"
+      },
+      {
+        "id": 512895,
+        "posterPath": "/8wBEye516IKul9sW7JKGcFXVGfV.jpg",
+        "title": "Lady and the Tramp",
+        "type": "movie"
+      },
+      {
+        "id": 410113,
+        "posterPath": "/mab5wPeGVjbMyYMzyzfdKKnG9cl.jpg",
+        "title": "The Loud House Movie",
+        "type": "movie"
+      },
+      {
+        "id": 119738,
+        "posterPath": "/lR1ssqRzslQx9WtTOKnfgqbNB1y.jpg",
+        "title": "Thunderstruck",
+        "type": "movie"
+      },
+      {
+        "id": 39225,
+        "posterPath": "/lftVCP4BmMvikPBJ40391htsyUS.jpg",
+        "title": "With Six You Get Eggroll",
+        "type": "movie"
+      },
+      {
+        "id": 54540,
+        "posterPath": "/k3IHj3utp8m0X1KpNHyfOIsypE1.jpg",
+        "title": "Beverly Hills Chihuahua 2",
+        "type": "movie"
+      },
+      {
+        "id": 249057,
+        "posterPath": "/1mgLKQYIY9HGyEl7pF54Y6OVG1.jpg",
+        "title": "Finding Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 19414,
+        "posterPath": "/fuR4JH6Z0lxZsLzNeUItgVqeIcI.jpg",
+        "title": "Please Don't Eat the Daisies",
+        "type": "movie"
+      },
+      {
+        "id": 43735,
+        "posterPath": "/jxzR92vsqUBcBaYKpxE397i0Da7.jpg",
+        "title": "The Nanny Express",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Thomas Ambrosini",
+      "Ansley Gordon"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -113,11 +224,46 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Jesse Metcalfe",
+      "Kathryn Davis",
+      "Max Baribeau"
+    ],
+    "country": "United States",
+    "director": "Marni Banack",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Comedy",
+      "Family",
+      "Romance"
+    ],
+    "imdbId": "tt42669039",
+    "language": "English",
+    "plot": "Follows a single father and a single mom at Camp Evergreen during a summer cook-off, where cooking mishaps and heartfelt moments lead to an unexpected romantic connection.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYWZmY2Q4YzEtZjg2Zi00MDBlLThjZWItYmRjMmEzMmY2NDgxXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "released": "07 Jul 2026",
+    "writers": [
+      "Thomas Ambrosini",
+      "Ansley Gordon"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Summer Sparks",
   "overview": "Follows a single father and a single mom at Camp Evergreen during a summer cook-off, where cooking mishaps and heartfelt moments lead to an unexpected romantic connection.",
-  "popularity": 0.5351,
+  "popularity": 2.097,
   "posterPath": "/azL8xUAXTnW700ffzchkKmUCvp8.jpg",
-  "rating": 3.6,
+  "primaryTrailer": {
+    "key": "ookNGViP_gQ",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-06-10",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 4.1,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -146,7 +292,7 @@
     }
   },
   "runtime": 88,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -156,12 +302,15 @@
   "videos": [
     {
       "key": "ookNGViP_gQ",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-06-10",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 5,
+  "voteCount": 7,
   "watchProviders": {
     "GB": {
       "ads": [],

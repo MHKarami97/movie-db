@@ -18,7 +18,100 @@
   "countries": [],
   "digitalDate": "2026-12-11",
   "externalIds": {},
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/3NzagFwNM1pDf9G8wWjidIs2g1J.jpg"
+    ],
+    "budget": 2000,
+    "creators": [],
+    "directors": [
+      "Marcus Sanford"
+    ],
+    "networks": [],
+    "posters": [
+      "/tzSLJYh4uZeDN9UCrMnPmfhy0Xq.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1406,
+        "posterPath": "/9DVZpm9pQNB3M17cRo752zqUYhL.jpg",
+        "title": "City Slickers",
+        "type": "movie"
+      },
+      {
+        "id": 1019939,
+        "posterPath": "/jBg64OA2QEWL0zaOFMoAGipeGjJ.jpg",
+        "title": "Hundreds of Beavers",
+        "type": "movie"
+      },
+      {
+        "id": 50908,
+        "posterPath": "/vZQYkx5BrHQjwZwZaOeVugxtCSI.jpg",
+        "title": "Them Thar Hills",
+        "type": "movie"
+      },
+      {
+        "id": 188161,
+        "posterPath": "/1fhAJzhzlaHYAPqiKZN5ap7d5PE.jpg",
+        "title": "A Million Ways to Die in the West",
+        "type": "movie"
+      },
+      {
+        "id": 22575,
+        "posterPath": "/di0laTicoduEdp1WS10T8Poss7r.jpg",
+        "title": "Go West",
+        "type": "movie"
+      },
+      {
+        "id": 25599,
+        "posterPath": "/aUeUFkZAV8bwBpH2DB0iY24XF45.jpg",
+        "title": "Way Out West",
+        "type": "movie"
+      },
+      {
+        "id": 2617,
+        "posterPath": "/zxIoPZiqKOxrWvieumpxA6bOgkt.jpg",
+        "title": "The Great Outdoors",
+        "type": "movie"
+      },
+      {
+        "id": 1239146,
+        "posterPath": "/6hw6zvAsBSMyDxnk68XPpjZZyvz.jpg",
+        "title": "Woody Woodpecker Goes to Camp",
+        "type": "movie"
+      },
+      {
+        "id": 17804,
+        "posterPath": "/dyB8CdPQTv12k5Jkk3Rx257jxRw.jpg",
+        "title": "The Paleface",
+        "type": "movie"
+      },
+      {
+        "id": 554241,
+        "posterPath": "/nBLPIpReSatt1zcgVzSVzq5e581.jpg",
+        "title": "Playing with Fire",
+        "type": "movie"
+      },
+      {
+        "id": 44896,
+        "posterPath": "/A5MP1guV8pbruieG0tnpPIbaJtt.jpg",
+        "title": "Rango",
+        "type": "movie"
+      },
+      {
+        "id": 503619,
+        "posterPath": "/70mP0nwUmtaL44Y8aoUn6uBjJON.jpg",
+        "title": "The Package",
+        "type": "movie"
+      }
+    ],
+    "revenue": 1000,
+    "reviews": [],
+    "writers": [
+      "Garrett Grochowski"
+    ]
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": -8,
   "genres": [
     {
@@ -27,11 +120,15 @@
     }
   ],
   "id": 1826877,
-  "keywords": [],
+  "keywords": [
+    "wyoming, usa",
+    "fishing",
+    "comedy"
+  ],
   "languages": [],
   "originalTitle": "Shirley",
   "overview": "Two lifelong friends go on a camping and fishing trip in their home state of Wyoming.",
-  "popularity": 0.7687,
+  "popularity": 1.7555,
   "posterPath": "/tzSLJYh4uZeDN9UCrMnPmfhy0Xq.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -64,7 +161,7 @@
     }
   },
   "runtime": 40,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-12-19",

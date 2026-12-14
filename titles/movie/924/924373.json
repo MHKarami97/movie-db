@@ -60,6 +60,36 @@
       "id": 4854139,
       "name": "Ben Glover",
       "profilePath": null
+    },
+    {
+      "character": "Jackson",
+      "id": 4854140,
+      "name": "Jack Maclean",
+      "profilePath": null
+    },
+    {
+      "character": "Paras",
+      "id": 4854141,
+      "name": "Jennifer Kirkland",
+      "profilePath": null
+    },
+    {
+      "character": "Richard",
+      "id": 4854144,
+      "name": "Ali Mazhar Kolat",
+      "profilePath": null
+    },
+    {
+      "character": "Kofi's Teammate #1",
+      "id": 4854146,
+      "name": "Arian Quader",
+      "profilePath": null
+    },
+    {
+      "character": "Sheila's Friend",
+      "id": 4854148,
+      "name": "Jedi Harris",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -82,7 +112,103 @@
     "instagramId": "speciousthemovie",
     "twitterId": "SpeciousMovie"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/g1axSV8p21xbCnC0k8QAh9nQIqE.jpg",
+      "/ooDuxEBq2WMFm4hwF1s5lxzvh0c.jpg",
+      "/r3QMeTP9TYNIE1sFMBzSweMpqih.jpg"
+    ],
+    "budget": 1500,
+    "creators": [],
+    "directors": [
+      "Raeon George"
+    ],
+    "homepage": "http://www.raeonfilms.com",
+    "networks": [],
+    "posters": [
+      "/mn46kW6qujS2ZNdcaAuur1mif6K.jpg",
+      "/dH7s6iO2LjuK6Voa1714fD9YC6e.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 264660,
+        "posterPath": "/dmJW8IAKHKxFNiUnoDR7JfsK7Rp.jpg",
+        "title": "Ex Machina",
+        "type": "movie"
+      },
+      {
+        "id": 606234,
+        "posterPath": "/hmz9ySdCqW9FiHpM9JdSCkjQzFA.jpg",
+        "title": "Archive",
+        "type": "movie"
+      },
+      {
+        "id": 858035,
+        "posterPath": "/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+        "title": "Klara and the Sun",
+        "type": "movie"
+      },
+      {
+        "id": 644,
+        "posterPath": "/sSQKOI77EVSPPzp8fHzezRDDoV6.jpg",
+        "title": "A.I. Artificial Intelligence",
+        "type": "movie"
+      },
+      {
+        "id": 31165,
+        "posterPath": "/2umd8KCnjamgEk9RpSUDQ9TltbW.jpg",
+        "title": "Inside I'm Dancing",
+        "type": "movie"
+      },
+      {
+        "id": 20857,
+        "posterPath": "/9RMcwwnK8a9WCt8dVlwmtNsFCg3.jpg",
+        "title": "Hardball",
+        "type": "movie"
+      },
+      {
+        "id": 1212271,
+        "posterPath": "/9XTM42IJST6lwPxtK2iUwNaFvCT.jpg",
+        "title": "Eleanor the Great",
+        "type": "movie"
+      },
+      {
+        "id": 586707,
+        "posterPath": "/uOVGbT6TR8qiZiruX66yBRXq9Nv.jpg",
+        "title": "Life Like",
+        "type": "movie"
+      },
+      {
+        "id": 765245,
+        "posterPath": "/zzCdikGD9Qa5NT8lZtUv9dXNgsm.jpg",
+        "title": "Swan Song",
+        "type": "movie"
+      },
+      {
+        "id": 157353,
+        "posterPath": "/i3JqPtiJWnidaif3UA2K2Eng0hp.jpg",
+        "title": "Transcendence",
+        "type": "movie"
+      },
+      {
+        "id": 829503,
+        "posterPath": "/xP1GXV1gms9b5BpHZP7S8qs8FO.jpg",
+        "title": "Gigi & Nate",
+        "type": "movie"
+      },
+      {
+        "id": 37799,
+        "posterPath": "/n0ybibhJtQ5icDqTp8eRytcIHJx.jpg",
+        "title": "The Social Network",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Raeon George"
+    ]
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -91,7 +217,12 @@
     }
   ],
   "id": 924373,
-  "keywords": [],
+  "keywords": [
+    "friendship",
+    "artificial intelligence (a.i.)",
+    "psychological",
+    "melodrama"
+  ],
   "languages": [
     {
       "code": "en",
@@ -100,8 +231,9 @@
   ],
   "originalTitle": "SPECIOUS",
   "overview": "A scorned student uses AI to spread a rumor about their ex-situationship, leading to unintended consequences.",
-  "popularity": 0.3268,
+  "popularity": 0.7197,
   "posterPath": "/dH7s6iO2LjuK6Voa1714fD9YC6e.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -127,7 +259,7 @@
   },
   "releaseDates": {},
   "runtime": 120,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,

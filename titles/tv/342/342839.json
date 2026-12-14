@@ -149,6 +149,30 @@
         "overview": "",
         "stillPath": null,
         "voteAverage": 0
+      },
+      {
+        "airDate": "2027-03-08",
+        "episodeNumber": 16,
+        "name": "Episode 16",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2027-03-15",
+        "episodeNumber": 17,
+        "name": "Episode 17",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2027-03-22",
+        "episodeNumber": 18,
+        "name": "Episode 18",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
       }
     ]
   },
@@ -156,7 +180,94 @@
     "imdbId": "tt39008377",
     "wikidataId": "Q136912091"
   },
-  "fetchedAt": 1796868487305,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 32,
+    "homepage": "https://novatv.dnevnik.hr/zabavni/cash-or-trash/",
+    "lastAirDate": "2026-12-07",
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 62705,
+        "posterPath": "/2F0ADv2beVB4tRG0qx7YlWMvnDN.jpg",
+        "title": "Married at First Sight",
+        "type": "tv"
+      },
+      {
+        "id": 85904,
+        "posterPath": "/7ABC84sjxDZ5qCmemulT7ItzXhi.jpg",
+        "title": "Temptation Island",
+        "type": "tv"
+      },
+      {
+        "id": 29173,
+        "posterPath": "/uzPQ3FvOtmMrvGsNnKPoIJuMJON.jpg",
+        "title": "House Hunters International",
+        "type": "tv"
+      },
+      {
+        "id": 1636,
+        "posterPath": "/jjfTTjVYWyD6rGHVbnC44IrsJ7P.jpg",
+        "title": "Top of the Pops",
+        "type": "tv"
+      },
+      {
+        "id": 62481,
+        "posterPath": "/vY8Bep9K9oFSz0C9gnTVipfBciU.jpg",
+        "title": "Beat Bobby Flay",
+        "type": "tv"
+      },
+      {
+        "id": 4535,
+        "posterPath": "/y4HP3SGLHeYi2TBhnXcoRRyhhJA.jpg",
+        "title": "American Chopper",
+        "type": "tv"
+      },
+      {
+        "id": 31306,
+        "posterPath": "/8mP8C5czmUnTdVQDokmSUNj95tP.jpg",
+        "title": "Say Yes to the Dress",
+        "type": "tv"
+      },
+      {
+        "id": 61575,
+        "posterPath": "/wJVDf4ZysdxhoREQIHlOM4phRNp.jpg",
+        "title": "90 Day Fiancé",
+        "type": "tv"
+      },
+      {
+        "id": 116250,
+        "posterPath": "/wiPeSkj8WaU1A3PL4Y0he0Ouacz.jpg",
+        "title": "Bling Empire",
+        "type": "tv"
+      },
+      {
+        "id": 62,
+        "posterPath": "/A8pSOaknOrNCPRssEyRYsHCRLZ3.jpg",
+        "title": "The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 3670,
+        "posterPath": "/xtEQVy408xsVw5ZX6Yu35pwJ1Ja.jpg",
+        "title": "Cops",
+        "type": "tv"
+      },
+      {
+        "id": 79679,
+        "posterPath": "/7TiwmRjAgnTXZUKIySVxsRltfZD.jpg",
+        "title": "Gordon Ramsay's 24 Hours to Hell and Back",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 2,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -173,25 +284,26 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-12-07",
-    "episodeNumber": 3,
-    "id": 8235239,
-    "name": "Episode 3",
+    "airDate": "2026-12-21",
+    "episodeNumber": 5,
+    "id": 8235241,
+    "name": "Episode 5",
     "overview": "",
     "seasonNumber": 2
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-12-14",
-    "episodeNumber": 4,
-    "id": 8235240,
-    "name": "Episode 4",
+    "airDate": "2026-12-28",
+    "episodeNumber": 6,
+    "id": 8235242,
+    "name": "Episode 6",
     "overview": "",
     "seasonNumber": 2
   },
   "originalTitle": "Cash or Trash",
   "overview": "",
-  "popularity": 0.4187,
+  "popularity": 0.1666,
   "posterPath": "/qsdYzJ4uGqiy8aOFpvJBgm194nE.jpg",
+  "primaryTrailer": null,
   "rating": 7,
   "regionGaps": {
     "AE": {
@@ -230,7 +342,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2025-12-01",
@@ -242,7 +354,7 @@
     },
     {
       "airDate": "2026-11-23",
-      "episodeCount": 15,
+      "episodeCount": 18,
       "name": "Season 2",
       "overview": "",
       "posterPath": "/qsdYzJ4uGqiy8aOFpvJBgm194nE.jpg",

@@ -60,6 +60,24 @@
       "id": 2674795,
       "name": "Ryan Murray",
       "profilePath": null
+    },
+    {
+      "character": "Eliza",
+      "id": 4555416,
+      "name": "Maria Oxley Boardman",
+      "profilePath": null
+    },
+    {
+      "character": "Roj",
+      "id": 5508061,
+      "name": "Conor Dan Ryan",
+      "profilePath": null
+    },
+    {
+      "character": "Hardy",
+      "id": 3903327,
+      "name": "Cian Hoyne",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -91,14 +109,111 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt41435072"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/p8bXnT5In5gd9vIEDQNfzfHu2pr.jpg",
+      "/bROHr5IVg1DeO7D8dQ0cqvVh9qw.jpg",
+      "/p3gnoMIVkuZmNsodbMxgDngL99m.jpg"
+    ],
+    "collection": "Haunted Harmony Mysteries Collection",
+    "creators": [],
+    "directors": [
+      "Linda-Lisa Hayter"
+    ],
+    "homepage": "https://www.hallmarkchannel.com/haunted-harmony-mysteries-key-to-the-castle",
+    "networks": [],
+    "posters": [
+      "/l9Pm8DnilY7A1POSOacy1JEYE5Y.jpg",
+      "/nTHBYiHn5vYGF3zgUbTagngFtwi.jpg",
+      "/ypuuBAUaa7ob1IGaM0wZu2plegp.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 784410,
+        "posterPath": "/7AC6r7wgq8gToysiVSZYlRnB4Rs.jpg",
+        "title": "Crossword Mysteries: Riddle Me Dead",
+        "type": "movie"
+      },
+      {
+        "id": 910765,
+        "posterPath": "/76U8bHFPFXgfsdqLNOuNOzTk5tA.jpg",
+        "title": "Aurora Teagarden Mysteries: Haunted By Murder",
+        "type": "movie"
+      },
+      {
+        "id": 639254,
+        "posterPath": "/7F68QPWGpQalpMeGVTGZjoWYvKi.jpg",
+        "title": "Crossword Mysteries: Proposing Murder",
+        "type": "movie"
+      },
+      {
+        "id": 661329,
+        "posterPath": "/p6XxEalyrxAaXEWrBP7ZUxq9sbS.jpg",
+        "title": "Riddled with Deceit: A Martha's Vineyard Mystery",
+        "type": "movie"
+      },
+      {
+        "id": 15360,
+        "posterPath": "/dij60cVBL39B5t1SdGQr33APksC.jpg",
+        "title": "The Night Stalker",
+        "type": "movie"
+      },
+      {
+        "id": 606462,
+        "posterPath": "/zzrV6Zf06GmQuNxtHOzmJImtYjx.jpg",
+        "title": "Mystery 101: Playing Dead",
+        "type": "movie"
+      },
+      {
+        "id": 639289,
+        "posterPath": "/rkFB81pZF0iJLxM0Hd4LzOXcIaO.jpg",
+        "title": "Crossword Mysteries: Abracadaver",
+        "type": "movie"
+      },
+      {
+        "id": 793425,
+        "posterPath": "/5iMpl5atiDdG8GHZTAHPOhPDhGt.jpg",
+        "title": "Aurora Teagarden Mysteries: How to Con A Con",
+        "type": "movie"
+      },
+      {
+        "id": 681638,
+        "posterPath": "/s0Jh029ZNtTmjEG8X4DUblFN8nl.jpg",
+        "title": "Aurora Teagarden Mysteries: Heist and Seek",
+        "type": "movie"
+      },
+      {
+        "id": 410284,
+        "posterPath": "/w3eTA6XKKS8Fi1RInvgAjsYEsuW.jpg",
+        "title": "Annabelle Hooper and the Ghosts of Nantucket",
+        "type": "movie"
+      },
+      {
+        "id": 793465,
+        "posterPath": "/ujQEazbtIX9WnbXE9ZyJClabFiL.jpg",
+        "title": "Aurora Teagarden Mysteries: Til Death Do Us Part",
+        "type": "movie"
+      },
+      {
+        "id": 32021,
+        "posterPath": "/2VD53b72fbbW90vV5lF8nox8TTR.jpg",
+        "title": "The Night Strangler",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Kraig Wenman"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -118,11 +233,35 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Julie Lamberton",
+      "Adam Fergus",
+      "Sarah Gallagher"
+    ],
+    "country": "Canada",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Mystery"
+    ],
+    "imdbId": "tt41435072",
+    "language": "English",
+    "plot": "When a ghost hunter show comes to town, it's up to Gethsemane and Eamon to solve the unexpected murder of the host, allowing the brand-new spirit to cross-over.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTFjNjcxNDctMTQ4Ny00NWVmLThiZDEtZDBhYjA0M2M4ZDlmXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "rated": "TV-PG",
+    "released": "30 May 2026",
+    "writers": [
+      "Kraig Wenman"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Haunted Harmony Mysteries: Key to the Castle",
   "overview": "When a ghost hunter show comes to town, it's up to Gethsemane and Eamon to solve the unexpected murder of the host, allowing the brand-new spirit to cross-over.",
-  "popularity": 1.4159,
+  "popularity": 2.3264,
   "posterPath": "/l9Pm8DnilY7A1POSOacy1JEYE5Y.jpg",
-  "rating": 9.4,
+  "primaryTrailer": null,
+  "rating": 9.5,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -151,7 +290,7 @@
     }
   },
   "runtime": 84,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Behind the scenes. Beyond the grave",
   "theatricalDate": null,
@@ -161,12 +300,15 @@
   "videos": [
     {
       "key": "AowUOac9BVQ",
+      "language": "en",
       "name": "Sneak Peek - Haunted Harmony Mysteries: Buried at C - Starring Tamera Mowry-Housley",
       "official": true,
+      "publishedAt": "2025-10-11",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 10,
+  "voteCount": 12,
   "watchProviders": {
     "US": {
       "ads": [],

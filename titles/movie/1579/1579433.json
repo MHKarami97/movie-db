@@ -60,6 +60,12 @@
       "id": 1492529,
       "name": "Jun Hyo-seong",
       "profilePath": "/f9s0y70NyRLxhzfqA46hREqBfVX.jpg"
+    },
+    {
+      "character": "Safeguard",
+      "id": 6133552,
+      "name": "Kim In-ha",
+      "profilePath": "/oLEqw6Cj0mw7JMEiLxgsh9MzM5e.jpg"
     }
   ],
   "companies": [],
@@ -74,7 +80,101 @@
     "imdbId": "tt38958590",
     "wikidataId": "Q137843078"
   },
-  "fetchedAt": 1796307586570,
+  "extra": {
+    "backdrops": [
+      "/2L9USMyzeNsSNY3wjyBhrpYZOPS.jpg",
+      "/A2Qk2wE0RgMlabRMtyYAERZLLGp.jpg"
+    ],
+    "collection": "Mission: Cross Collection",
+    "creators": [],
+    "directors": [
+      "Lee Myung-hoon"
+    ],
+    "networks": [],
+    "posters": [
+      "/vntD1x8UtcigVrec66QBlXbTxpF.jpg",
+      "/4Yfg0RyYgGft8BdQE9npHmZb9c0.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1363123,
+        "posterPath": "/semFxuYx6HcrkZzslgAkBqfJvZk.jpg",
+        "title": "The Family Plan 2",
+        "type": "movie"
+      },
+      {
+        "id": 731738,
+        "posterPath": "/x54tAgLfS51fO5EcipNJJ9tfSRK.jpg",
+        "title": "The Paper Tigers",
+        "type": "movie"
+      },
+      {
+        "id": 522016,
+        "posterPath": "/xef9Ht77B2igqZv754HNdW8qZCk.jpg",
+        "title": "The 355",
+        "type": "movie"
+      },
+      {
+        "id": 1218628,
+        "posterPath": "/v3ETgv42JkchzAYK4ZDI5VvsY3w.jpg",
+        "title": "Trouble Man",
+        "type": "movie"
+      },
+      {
+        "id": 27590,
+        "posterPath": "/8qHvL1w0NYemVeppB1UKlAd1pS0.jpg",
+        "title": "Gotcha!",
+        "type": "movie"
+      },
+      {
+        "id": 23609,
+        "posterPath": "/An6QdeGRhDOMCXxw5pMcSiGyG2A.jpg",
+        "title": "Guns & Talks",
+        "type": "movie"
+      },
+      {
+        "id": 39021,
+        "posterPath": "/b4tuYWBMrmuRF2AnhwBrusW6boQ.jpg",
+        "title": "The Art of Fighting",
+        "type": "movie"
+      },
+      {
+        "id": 323675,
+        "posterPath": "/qKvVUHdiwqkXdlRsW4fHO7SAZef.jpg",
+        "title": "Ride Along 2",
+        "type": "movie"
+      },
+      {
+        "id": 18224,
+        "posterPath": "/aFxHUekr0n4ZHRD4tnzow3oqLBK.jpg",
+        "title": "Bionicle 3: Web of Shadows",
+        "type": "movie"
+      },
+      {
+        "id": 13064,
+        "posterPath": "/4TPCzvOoQmmParPjgHCiqqiVYIJ.jpg",
+        "title": "Airborne",
+        "type": "movie"
+      },
+      {
+        "id": 13387,
+        "posterPath": "/o4w9VF3GRZuXe9NHHvZ07pJespl.jpg",
+        "title": "Transporter 3",
+        "type": "movie"
+      },
+      {
+        "id": 13534,
+        "posterPath": "/31pWUvnGn8ldxj4O95UuH1SOtLm.jpg",
+        "title": "How to Rob a Bank",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Lee Myung-hoon"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -87,17 +187,53 @@
     }
   ],
   "id": 1579433,
-  "keywords": [],
+  "keywords": [
+    "sequel"
+  ],
   "languages": [
     {
       "code": "ko",
       "name": "Korean"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Hwang Jung-min",
+      "Yum Jung-ah",
+      "Jeong Man-sik"
+    ],
+    "country": "South Korea",
+    "director": "Lee Myung Hoon",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "imdbId": "tt38958590",
+    "language": "Korean",
+    "plot": "Kang-mu and Mi-seon race against time to prevent a mysterious group from illegally trafficking Korea's priceless cultural treasures across international borders in this high-octane thriller.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTlkYTI0YmUtMDI3OS00NWY0LTkxMDQtMWMzY2Q3NDRhZTE2XkEyXkFqcGc@._V1_QL75_UX280_CR0,25,280,280_.jpg",
+    "writers": [
+      "Lee Myung Hoon",
+      "Choi Young-rim"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "크로스 2",
   "overview": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
-  "popularity": 2.1145,
+  "popularity": 39.99,
   "posterPath": "/4Yfg0RyYgGft8BdQE9npHmZb9c0.jpg",
+  "primaryTrailer": {
+    "key": "aDrr_NnPoAY",
+    "language": "en",
+    "name": "Mission: Cross 2 | Official Trailer | Netflix [ENG SUB]",
+    "official": true,
+    "publishedAt": "2026-12-10",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -127,7 +263,7 @@
     }
   },
   "runtime": 113,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "Teamwork, leveled up. The action couple returns.",
   "theatricalDate": null,
@@ -136,9 +272,21 @@
   "type": "movie",
   "videos": [
     {
+      "key": "aDrr_NnPoAY",
+      "language": "en",
+      "name": "Mission: Cross 2 | Official Trailer | Netflix [ENG SUB]",
+      "official": true,
+      "publishedAt": "2026-12-10",
+      "size": 1080,
+      "type": "Trailer"
+    },
+    {
       "key": "VZ7k_XUDTpM",
+      "language": "en",
       "name": "Mission: Cross 2 | Official Teaser | Netflix [ENG SUB]",
       "official": true,
+      "publishedAt": "2026-11-26",
+      "size": 1080,
       "type": "Teaser"
     }
   ],

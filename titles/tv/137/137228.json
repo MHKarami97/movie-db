@@ -33,7 +33,7 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2021-08-24",
@@ -829,7 +829,108 @@
     "imdbId": "tt16022138",
     "wikidataId": "Q107736764"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/qNT2VZqK3ZQsXr5wBBXqO4kdVtk.jpg",
+      "/mUid3rbVigsDB3dgUUC04fYPrDB.jpg",
+      "/bjCtKmYqdwSemqKiB8FbNEwXWzm.jpg",
+      "/kf9Y8tjOKFGpiACR6RNcxGlDYel.jpg",
+      "/fQHLpGS8dHZQmccRM3orJAmcjka.jpg",
+      "/uTcddMTS88lwMDYvnPHZxncKSCN.jpg",
+      "/1sZ7rDT3z82BGMOHjM97koRQKxw.jpg"
+    ],
+    "certification": "TV-PG",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 526,
+    "homepage": "https://www.telemundo.com/shows/la-casa-de-los-famosos",
+    "lastAirDate": "2026-06-11",
+    "networks": [
+      "Telemundo"
+    ],
+    "posters": [
+      "/e9lsyKetO6Ndji4OlYxL8PNC6W.jpg",
+      "/kn5NCYW39Rlgc5jvLDD6PwMJTNB.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 62705,
+        "posterPath": "/2F0ADv2beVB4tRG0qx7YlWMvnDN.jpg",
+        "title": "Married at First Sight",
+        "type": "tv"
+      },
+      {
+        "id": 29173,
+        "posterPath": "/uzPQ3FvOtmMrvGsNnKPoIJuMJON.jpg",
+        "title": "House Hunters International",
+        "type": "tv"
+      },
+      {
+        "id": 62481,
+        "posterPath": "/vY8Bep9K9oFSz0C9gnTVipfBciU.jpg",
+        "title": "Beat Bobby Flay",
+        "type": "tv"
+      },
+      {
+        "id": 4535,
+        "posterPath": "/y4HP3SGLHeYi2TBhnXcoRRyhhJA.jpg",
+        "title": "American Chopper",
+        "type": "tv"
+      },
+      {
+        "id": 31306,
+        "posterPath": "/8mP8C5czmUnTdVQDokmSUNj95tP.jpg",
+        "title": "Say Yes to the Dress",
+        "type": "tv"
+      },
+      {
+        "id": 61575,
+        "posterPath": "/wJVDf4ZysdxhoREQIHlOM4phRNp.jpg",
+        "title": "90 Day Fiancé",
+        "type": "tv"
+      },
+      {
+        "id": 72095,
+        "posterPath": "/jJ7rgZSPSRKvZKITrC9moKZi72J.jpg",
+        "title": "Fear Factor",
+        "type": "tv"
+      },
+      {
+        "id": 62,
+        "posterPath": "/A8pSOaknOrNCPRssEyRYsHCRLZ3.jpg",
+        "title": "The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 3670,
+        "posterPath": "/xtEQVy408xsVw5ZX6Yu35pwJ1Ja.jpg",
+        "title": "Cops",
+        "type": "tv"
+      },
+      {
+        "id": 79679,
+        "posterPath": "/7TiwmRjAgnTXZUKIySVxsRltfZD.jpg",
+        "title": "Gordon Ramsay's 24 Hours to Hell and Back",
+        "type": "tv"
+      },
+      {
+        "id": 45669,
+        "posterPath": "/hHVAwZVjTFqJQDo8n6pEVdqGMWX.jpg",
+        "title": "Counting Cars",
+        "type": "tv"
+      },
+      {
+        "id": 62618,
+        "posterPath": "/hgbymM0HJrXZVFHPCSXD6XmKkUo.jpg",
+        "title": "Flip or Flop",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 6,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -874,8 +975,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "La Casa de los Famosos",
   "overview": "",
-  "popularity": 28.1766,
+  "popularity": 13.9068,
   "posterPath": "/jStjE7AL1dyczA30bAJKZD61QTE.jpg",
+  "primaryTrailer": null,
   "rating": 8.9,
   "regionGaps": {
     "AE": {
@@ -914,7 +1016,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2026-02-23",

@@ -53,7 +53,7 @@
   "companies": [
     {
       "id": 19157,
-      "logoPath": null,
+      "logoPath": "/oIfCuspzrFJYojiSbmoluooRRiw.png",
       "name": "Marathon Media"
     },
     {
@@ -97,7 +97,107 @@
     "twitterId": "lolirockband",
     "wikidataId": "Q18684456"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/bFXsGLnehH9hRbfeKUfKdydngVw.jpg",
+      "/bVr6Cd5uoA438inRpiHEbYxm1yE.jpg",
+      "/1hZutJVWfV5LBGuHYxVzwVpwlmt.jpg"
+    ],
+    "certification": "NR",
+    "creators": [
+      "David Michel",
+      "Jean-Louis Vandestoc"
+    ],
+    "directors": [],
+    "episodesCount": 53,
+    "homepage": "http://www.lolirock.fr/",
+    "lastAirDate": "2017-03-02",
+    "networks": [
+      "France 3",
+      "France 4"
+    ],
+    "posters": [
+      "/KsYUVrCHPHTDy8wapeXjzBvbIP.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 67175,
+        "posterPath": "/rnMgIX5Uc9S4r8WvZZByczz2kF7.jpg",
+        "title": "Elena of Avalor",
+        "type": "tv"
+      },
+      {
+        "id": 137,
+        "posterPath": "/8XTBHoLAEN3fa2QgszAgdW0pWne.jpg",
+        "title": "W.I.T.C.H.",
+        "type": "tv"
+      },
+      {
+        "id": 92649,
+        "posterPath": "/u86g1KKPwsysQx6gA9LJt93xrtA.jpg",
+        "title": "The Ghost and Molly McGee",
+        "type": "tv"
+      },
+      {
+        "id": 33765,
+        "posterPath": "/uvCchgn7uUUE2MJfhzg39M4RaZW.jpg",
+        "title": "My Little Pony: Friendship Is Magic",
+        "type": "tv"
+      },
+      {
+        "id": 247246,
+        "posterPath": "/ePgVXUAo1z8Bs2iLewcZ5ZH2wBR.jpg",
+        "title": "The Fairly OddParents: A New Wish",
+        "type": "tv"
+      },
+      {
+        "id": 936,
+        "posterPath": "/3AvUm2Lf7YnEb7yHIJmC87mh0kK.jpg",
+        "title": "Super Friends",
+        "type": "tv"
+      },
+      {
+        "id": 61923,
+        "posterPath": "/dKFL1AOdKNoazqZDg1zq2z69Lx1.jpg",
+        "title": "Star vs. the Forces of Evil",
+        "type": "tv"
+      },
+      {
+        "id": 14511,
+        "posterPath": "/vDxyfOf1lHfETsol3uhrjf9tLfg.jpg",
+        "title": "WordGirl",
+        "type": "tv"
+      },
+      {
+        "id": 32388,
+        "posterPath": "/iJfBAzPNojxE3LTcUhrev7TR0eH.jpg",
+        "title": "Ben & Holly's Little Kingdom",
+        "type": "tv"
+      },
+      {
+        "id": 2129,
+        "posterPath": "/iSPhSejcTf0uLNtltk7Thx8w75Z.jpg",
+        "title": "The Adventures of Jimmy Neutron: Boy Genius",
+        "type": "tv"
+      },
+      {
+        "id": 4630,
+        "posterPath": "/3ryMj7tIvVtiXyI2tLvHYTjOjq4.jpg",
+        "title": "The Fairly OddParents",
+        "type": "tv"
+      },
+      {
+        "id": 79732,
+        "posterPath": "/y6YLtlnV5FGh3Mhs5SUc80IQSV5.jpg",
+        "title": "She-Ra and the Princesses of Power",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 3,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -118,7 +218,16 @@
     }
   ],
   "id": 66762,
-  "keywords": [],
+  "keywords": [
+    "magic",
+    "friendship",
+    "princess",
+    "female protagonist",
+    "rock band",
+    "music",
+    "magical girl",
+    "anime inspired"
+  ],
   "languages": [
     {
       "code": "fr",
@@ -168,8 +277,9 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "LoliRock",
   "overview": "When Iris joins the girl group LoliRock, her life is changed forever, as a new world of music, mysteries and magical powers is revealed.",
-  "popularity": 16.5637,
+  "popularity": 9.3736,
   "posterPath": "/DGuBvzXHsgPBCMlxzAGca74kqq.jpg",
+  "primaryTrailer": null,
   "rating": 8.8,
   "regionGaps": {
     "AE": {
@@ -208,7 +318,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2014-10-18",
@@ -245,13 +355,7 @@
   "voteCount": 43,
   "watchProviders": {
     "GB": {
-      "ads": [
-        {
-          "id": 35,
-          "logoPath": "/872dfVu1biZISJ8rO143CZZutPR.png",
-          "name": "Rakuten TV"
-        }
-      ],
+      "ads": [],
       "buy": [
         {
           "id": 10,

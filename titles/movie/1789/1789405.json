@@ -11,7 +11,97 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1796086182626,
+  "extra": {
+    "backdrops": [],
+    "budget": 350,
+    "creators": [],
+    "directors": [
+      "Noor Ali"
+    ],
+    "networks": [],
+    "posters": [
+      "/lmNcTw1C5BfDLyWPY7LWSEeRuqZ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1218628,
+        "posterPath": "/v3ETgv42JkchzAYK4ZDI5VvsY3w.jpg",
+        "title": "Trouble Man",
+        "type": "movie"
+      },
+      {
+        "id": 1217602,
+        "posterPath": "/cpQ4VxBJO7vGV3IUdKzSNf4tH9V.jpg",
+        "title": "London Calling",
+        "type": "movie"
+      },
+      {
+        "id": 16214,
+        "posterPath": "/3qYgqCIrcKyq7eis9cOjIlGWRDE.jpg",
+        "title": "Hooper",
+        "type": "movie"
+      },
+      {
+        "id": 24528,
+        "posterPath": "/qZTCweihd6H8IM2W1Bgk7M3HKrf.jpg",
+        "title": "Killer Bean Forever",
+        "type": "movie"
+      },
+      {
+        "id": 1130818,
+        "posterPath": "/itUAkQmihFmRxMYTa3AkvIzMCV4.jpg",
+        "title": "Sheroes",
+        "type": "movie"
+      },
+      {
+        "id": 408648,
+        "posterPath": "/v3RP6pp6pfRdvch6QioeQvNdMJs.jpg",
+        "title": "Batman and Harley Quinn",
+        "type": "movie"
+      },
+      {
+        "id": 59917,
+        "posterPath": "/tW30OfbGhe2uFBw4cr6tKsZwCcl.jpg",
+        "title": "Cotton Comes to Harlem",
+        "type": "movie"
+      },
+      {
+        "id": 445993,
+        "posterPath": "/9dbZqft6gS34f4qVncU6APBAKWU.jpg",
+        "title": "The Marine 5: Battleground",
+        "type": "movie"
+      },
+      {
+        "id": 731738,
+        "posterPath": "/x54tAgLfS51fO5EcipNJJ9tfSRK.jpg",
+        "title": "The Paper Tigers",
+        "type": "movie"
+      },
+      {
+        "id": 531503,
+        "posterPath": "/weAvkxl0dnPevIKD8fwHjiOi6tc.jpg",
+        "title": "Point Blank",
+        "type": "movie"
+      },
+      {
+        "id": 487186,
+        "posterPath": "/liLQ8EFzHN06eFZ9KQMDK6cmGaK.jpg",
+        "title": "Halo: Nightfall",
+        "type": "movie"
+      },
+      {
+        "id": 293660,
+        "posterPath": "/3E53WEZJqP6aM84D8CckXx4pIHw.jpg",
+        "title": "Deadpool",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Noor Ali"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -24,7 +114,10 @@
     }
   ],
   "id": 1789405,
-  "keywords": [],
+  "keywords": [
+    "phantom",
+    "bhola"
+  ],
   "languages": [
     {
       "code": "ur",
@@ -41,8 +134,9 @@
   ],
   "originalTitle": "Bhola Phantom",
   "overview": "Ali, a middle-class boy from a small town, sets out to avenge his father he was assassinated by the corrupt and powerful politician, Shebaz Qureshi. Embracing his hidden internet persona, BHOLA PHANTOM and becomes a vigilante targeting the corrupt politician’s network, only to uncover a child trafficking operation that turns his personal revenge into a fight against something far bigger.",
-  "popularity": 0.2148,
+  "popularity": 0.3196,
   "posterPath": "/lmNcTw1C5BfDLyWPY7LWSEeRuqZ.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -68,7 +162,7 @@
   },
   "releaseDates": {},
   "runtime": 60,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Planned",
   "tagline": "Aapka Apna Superhero",
   "theatricalDate": null,

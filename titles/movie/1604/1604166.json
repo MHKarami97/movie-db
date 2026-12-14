@@ -43,7 +43,102 @@
   "externalIds": {
     "imdbId": "tt39309554"
   },
-  "fetchedAt": 1795894022649,
+  "extra": {
+    "backdrops": [
+      "/kzJDs8WkUTCcSvusSVSLhEkxquN.jpg",
+      "/oSlpzsL0S7Dq6s8W0yOEZUppgZ1.jpg",
+      "/hBnJwyjbAdIrNEFhAS6V3EnyDbm.jpg",
+      "/nhGkQK6QRpKo5fpntsFtjwYmSbO.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "黄浩忠"
+    ],
+    "networks": [],
+    "posters": [
+      "/f5uSzOe2BSRcWsu9IhH1yKspKhj.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 751820,
+        "posterPath": "/ikRoKb433FgJtd6KvdQGrMuUwKM.jpg",
+        "title": "Caught in Time",
+        "type": "movie"
+      },
+      {
+        "id": 492613,
+        "posterPath": "/9kX7Yew8IHsTtBsOcktA9BEjoNo.jpg",
+        "title": "The Parts You Lose",
+        "type": "movie"
+      },
+      {
+        "id": 783121,
+        "posterPath": "/rKyF3qvDjFmBJ3C5fog4WOdr9cH.jpg",
+        "title": "Moscow Mission",
+        "type": "movie"
+      },
+      {
+        "id": 480823,
+        "posterPath": "/vaZgso4P0wW9IsXTzpOtfU0UxbD.jpg",
+        "title": "Dirt",
+        "type": "movie"
+      },
+      {
+        "id": 854467,
+        "posterPath": "/8y1rfKHot8DF0cQhGvKXtYsMjNx.jpg",
+        "title": "Indemnity",
+        "type": "movie"
+      },
+      {
+        "id": 574894,
+        "posterPath": "/dGHJUVtn9ij8M3RbC3YdhSQ1Wgs.jpg",
+        "title": "The Big Shot",
+        "type": "movie"
+      },
+      {
+        "id": 1115379,
+        "posterPath": "/qdlcJnXY63t17xKFfROfafTbXsD.jpg",
+        "title": "Only the River Flows",
+        "type": "movie"
+      },
+      {
+        "id": 46041,
+        "posterPath": "/hWC6UXgbQZ7HNWbsD95F8gIoll5.jpg",
+        "title": "The Quiller Memorandum",
+        "type": "movie"
+      },
+      {
+        "id": 862855,
+        "posterPath": "/f3ryFcfGgBuLZMeEx6TMDinwiUy.jpg",
+        "title": "Cloudy Mountain",
+        "type": "movie"
+      },
+      {
+        "id": 613658,
+        "posterPath": "/ojFkOJUOc36O3SA0pZC1ccbAc2v.jpg",
+        "title": "The Rescue",
+        "type": "movie"
+      },
+      {
+        "id": 983311,
+        "posterPath": "/s6IeDuUx5AuF66RSk7njc9RJYxk.jpg",
+        "title": "Eye for an Eye",
+        "type": "movie"
+      },
+      {
+        "id": 228968,
+        "posterPath": "/6JAb9jQa4sONkutfqfR3I7LFpGd.jpg",
+        "title": "Kidnapping Mr. Heineken",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "刘若汀",
+      "姚夜辰"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -67,10 +162,34 @@
       "name": "Chinese"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Li-Nong Chen",
+      "Peiyao Jiang",
+      "Yang Song"
+    ],
+    "country": "China",
+    "director": "Boris Wong",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Action"
+    ],
+    "imdbId": "tt39309554",
+    "imdbVotes": 30,
+    "language": "Chinese",
+    "plot": "In recent years, a paste called \"Euphoria Cream\" has been circulating in Anyun, a border town in Dazhen. In the backyard of a brothel, Song Yin discovers his comrade Meng Duo, who has been missing for a year, tortured by his drug ...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzYxYjY4NjMtODZkNy00ZDVlLTg5NGMtYmU0ODFjNDlmNThmXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "27 Dec 2025",
+    "runtimeMinutes": 85,
+    "writers": [],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "无归客",
   "overview": "",
-  "popularity": 0.9488,
+  "popularity": 1.774,
   "posterPath": "/w5XMyN3lGnSBmr5TcZptC4Zg9OV.jpg",
+  "primaryTrailer": null,
   "rating": 4,
   "regionGaps": {
     "AE": {
@@ -103,7 +222,7 @@
     }
   },
   "runtime": 85,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

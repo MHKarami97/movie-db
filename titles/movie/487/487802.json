@@ -51,7 +51,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     },
     {
       "code": "ES",
@@ -67,7 +67,108 @@
     "imdbId": "tt37968650",
     "wikidataId": "Q135917878"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/594Plg7GC1RFPRx6KEwqCftZGUh.jpg",
+      "/dXz00wfgyvsKTylZXSTxMG6xRZZ.jpg",
+      "/gqNEwk8A6gp9ub4kopmRt9V6hb4.jpg",
+      "/tjqB7FDJNgYKrZAFhfCfvWN2uKi.jpg",
+      "/osw5jDeYeUUEzCryAm49x3oxLlD.jpg",
+      "/jK2mkNAqZefAPhQPxDFjBj27juE.jpg",
+      "/20oORqQqn6lxAjPl759Z6gUBr0z.jpg",
+      "/xq49QHkbdCftL7bNfkYbLD6xHJ0.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Zack Snyder"
+    ],
+    "networks": [],
+    "posters": [
+      "/to8YnDGzKvkxKweUI4v8iw6RMCs.jpg",
+      "/d11KbMQYVGKBZjWC1E6UMCKs1Op.jpg",
+      "/2YNMOAHEN2pywAPCaIIDj49s2vL.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 6106,
+        "posterPath": "/c5JgUmzN7syTFy9suwoHF3vhNsN.jpg",
+        "title": "Salvador",
+        "type": "movie"
+      },
+      {
+        "id": 12503,
+        "posterPath": "/yw73rD95RDqm6cMXi5Gw87KffId.jpg",
+        "title": "Under Fire",
+        "type": "movie"
+      },
+      {
+        "id": 929590,
+        "posterPath": "/sh7Rg8Er3tFcN9BpKIPOMvALgZd.jpg",
+        "title": "Civil War",
+        "type": "movie"
+      },
+      {
+        "id": 11983,
+        "posterPath": "/yw8x2i3vaHZZzpvqvF75E8q2N6M.jpg",
+        "title": "Proof of Life",
+        "type": "movie"
+      },
+      {
+        "id": 1315986,
+        "posterPath": "/yLkxfnWMeI2cT2iePD0G8E3l1Ov.jpg",
+        "title": "Man with No Past",
+        "type": "movie"
+      },
+      {
+        "id": 5353,
+        "posterPath": "/kXUfQGa7BoW856hDYAFtZLtiAAQ.jpg",
+        "title": "The Hunting Party",
+        "type": "movie"
+      },
+      {
+        "id": 60011,
+        "posterPath": "/xyBDhcgxyffS7uomHDLIuvNwvd9.jpg",
+        "title": "The Bang Bang Club",
+        "type": "movie"
+      },
+      {
+        "id": 106,
+        "posterPath": "/k3mW4qfJo6SKqe6laRyNGnbB9n5.jpg",
+        "title": "Predator",
+        "type": "movie"
+      },
+      {
+        "id": 1126,
+        "posterPath": "/tnFvXenEmwfESsw401SE6N9oFQp.jpg",
+        "title": "In My Father's Den",
+        "type": "movie"
+      },
+      {
+        "id": 1636891,
+        "posterPath": "/kQbmqipH7YvmILnB0PF8faOEcUp.jpg",
+        "title": "Mexicali",
+        "type": "movie"
+      },
+      {
+        "id": 11532,
+        "posterPath": "/yljdXaSK18SAg7rSzdwwutF2Lk2.jpg",
+        "title": "The Emerald Forest",
+        "type": "movie"
+      },
+      {
+        "id": 1369,
+        "posterPath": "/fVwRtWqEPdsCH21BVDGqgkAQcff.jpg",
+        "title": "Rambo: First Blood Part II",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Kurt Johnstad",
+      "Zack Snyder"
+    ]
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -80,18 +181,57 @@
     }
   ],
   "id": 487802,
-  "keywords": [],
+  "keywords": [
+    "war photographer",
+    "inspiration",
+    "photograph",
+    "south america",
+    "ghosts of the past",
+    "missing family"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Stuart Martin",
+      "Fra Fee",
+      "Sergio Herrera"
+    ],
+    "country": "United States",
+    "director": "Zack Snyder",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt37968650",
+    "language": "English",
+    "plot": "An ex-DEA agent searches South American mountains for his murdered diplomat siblings' children, aided by a junkie photographer who saw the killers, confronting past demons as reality blurs in remote wilderness.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOGQ4ZGZlNGQtMjYxMi00NGNhLTgwYmYtMzdkYTQzZmQzNTQyXkEyXkFqcGc@._V1_SX300.jpg",
+    "writers": [
+      "Kurt Johnstad",
+      "Zack Snyder"
+    ],
+    "year": "2027"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "The Last Photograph",
   "overview": "An ex-DEA operative must return to the mountains of South America in an effort to find his missing niece and nephew, following the brutal murders of their diplomat parents. Enlisting the help of a washed-up junkie war photographer, the only person to have seen the face of the killers, he sets out, determined to find the children and the truth, but soon learns he must also face the ghosts of his past.",
-  "popularity": 1.354,
+  "popularity": 1.4973,
   "posterPath": "/to8YnDGzKvkxKweUI4v8iw6RMCs.jpg",
-  "rating": 6.4,
+  "primaryTrailer": {
+    "key": "S3I5M0HyvYo",
+    "language": "en",
+    "name": "Trailer - TIFF 2026",
+    "official": true,
+    "publishedAt": "2026-08-31T14:02:47.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 6.5,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -116,7 +256,7 @@
   },
   "releaseDates": {},
   "runtime": 135,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -126,11 +266,23 @@
   "videos": [
     {
       "key": "S3I5M0HyvYo",
+      "language": "en",
       "name": "Trailer - TIFF 2026",
       "official": true,
+      "publishedAt": "2026-08-31T14:02:47.000Z",
+      "size": 1080,
       "type": "Trailer"
+    },
+    {
+      "key": "EbPm3ZLvu2E",
+      "language": "en",
+      "name": "Zack Snyder’s The Last Photograph - Teaser",
+      "official": false,
+      "publishedAt": "2026-08-17T19:15:55.000Z",
+      "size": 1080,
+      "type": "Teaser"
     }
   ],
-  "voteCount": 16,
+  "voteCount": 17,
   "watchProviders": {}
 }

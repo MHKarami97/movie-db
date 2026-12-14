@@ -31,7 +31,97 @@
     "imdbId": "tt1864268",
     "wikidataId": "Q139585205"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/pSzrfthqus4P0lKU7o0ZimPTR8L.jpg",
+      "/hm8kvk5bN5hnHXuJiruBWiB4twX.jpg",
+      "/nOgDQxVTs8DRhRTWdtxsU9buKfR.jpg",
+      "/3KIdztFVkPPXPzHGId7iZr2NdWr.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Christophe Dimitri Réveille"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 836919,
+        "posterPath": "/kqQfs98qAEwirmuZM48JH6ydQjb.jpg",
+        "title": "Who Are You, Charlie Brown?",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 979163,
+        "posterPath": "/mnp0INIjyWt4AziWmTHgPk9IFoE.jpg",
+        "title": "Beyond Infinity: Buzz and the Journey to Lightyear",
+        "type": "movie"
+      },
+      {
+        "id": 888910,
+        "posterPath": "/uJ4JUvORj4SRflrhE6qy8e6qHGY.jpg",
+        "title": "Camp Confidential: America's Secret Nazis",
+        "type": "movie"
+      },
+      {
+        "id": 417198,
+        "posterPath": "/2ScetO35rdhBIdYPXvhPJdXPUVm.jpg",
+        "title": "Voyage of Time: The IMAX Experience",
+        "type": "movie"
+      },
+      {
+        "id": 936643,
+        "posterPath": "/pQOLNPHe4rwXl3RpKNa0VWjYNLR.jpg",
+        "title": "Marvel Studios Assembled: The Making of Hawkeye",
+        "type": "movie"
+      },
+      {
+        "id": 39333,
+        "posterPath": "/jLvxcvpEbQ1bRETJZ3NlKpjQuLC.jpg",
+        "title": "180° South",
+        "type": "movie"
+      },
+      {
+        "id": 1059301,
+        "posterPath": "/bgsYXaUmmKXNUePmxxgx99n2cPS.jpg",
+        "title": "Guillermo del Toro's Pinocchio: Handcarved Cinema",
+        "type": "movie"
+      },
+      {
+        "id": 26408,
+        "posterPath": "/prfxsyG4SnlnqqulavCJ4RksFUA.jpg",
+        "title": "The War Room",
+        "type": "movie"
+      },
+      {
+        "id": 21925,
+        "posterPath": "/ljUamOgAyFoUcOAmVQdoYYwmqGh.jpg",
+        "title": "Naqoyqatsi",
+        "type": "movie"
+      },
+      {
+        "id": 961722,
+        "posterPath": "/cVdkjqmIipF2DCvDwt16BRv7e9o.jpg",
+        "title": "Sidney",
+        "type": "movie"
+      },
+      {
+        "id": 939790,
+        "posterPath": "/v8tVvNTIDL2KP7a5iLDtqF2NhNL.jpg",
+        "title": "OLIVIA RODRIGO: driving home 2 u (a SOUR film)",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -59,10 +149,41 @@
       "name": "Spanish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Fidel Castro",
+      "Ernesto 'Che' Guevara",
+      "Bill Ayers",
+      "Régis Debray"
+    ],
+    "country": "France",
+    "director": "Christophe Dimitri Réveille",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Biography"
+    ],
+    "imdbId": "tt1864268",
+    "language": "Spanish",
+    "released": "20 May 2015",
+    "writers": [
+      "Christophe Dimitri Réveille"
+    ],
+    "year": "2015"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Les Survivants du Che",
   "overview": "After the triumph of the Cuban Revolution in 1959, three guerrilla fighters followed Che Guevara in his attempt to carry the uprising beyond the island. In 1967, after their final battle in Bolivia and Che’s execution, these shadow warriors embarked on an extraordinary 2,400 km journey across Bolivia, pursued by 4,000 soldiers and navigating remote terrain in a bid to stay alive. Sixty years later, Che’s last surviving comrades recount this untold story of endurance and loyalty, in which individual destinies were shaped by the larger geopolitical currents of the Cold War. Blending rare archive footage, animation and exclusive interviews, the film brings a forgotten chapter of history into the present.",
-  "popularity": 1.001,
+  "popularity": 0.7818,
   "posterPath": "/qTiIhMhbE9i9LN4R9E1fCquW9c1.jpg",
+  "primaryTrailer": {
+    "key": "poLbXRPVuck",
+    "language": "en",
+    "name": "IDFA 2026 | Trailer | Che Guevara: The Last Companions",
+    "official": false,
+    "publishedAt": "2026-09-29",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7.4,
   "regionGaps": {
     "AE": {
@@ -88,7 +209,7 @@
   },
   "releaseDates": {},
   "runtime": 98,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -98,8 +219,11 @@
   "videos": [
     {
       "key": "poLbXRPVuck",
+      "language": "en",
       "name": "IDFA 2026 | Trailer | Che Guevara: The Last Companions",
       "official": false,
+      "publishedAt": "2026-09-29",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

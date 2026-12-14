@@ -32,7 +32,107 @@
   "externalIds": {
     "imdbId": "tt52573627"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/tfb0lz7rXzmuGmKXoIH03lYU6o3.jpg",
+      "/vMWF0IMfjHpqXJE33sWwVvX82ea.jpg",
+      "/mlJP8zIP4LFIKmkbra0gwbxYFek.jpg",
+      "/9pPHyiMZp65qR1DisRbc407MU7M.jpg",
+      "/1lYQ4EGm7swYJOUI4aQCSFjOi39.jpg",
+      "/cPnr4jMIrnoqFRHwHpI3ahPFcp0.jpg",
+      "/rfSdVxQI00xTrLMvVojqFZC5AED.jpg",
+      "/hIUpIavV5q7ahRwrf470mK7El5K.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Mark C. Eshleman"
+    ],
+    "homepage": "https://watch.twentyonepilots.com/",
+    "networks": [],
+    "posters": [
+      "/iMUXPqeOHoNqLyJ8AJStyibRBBF.jpg",
+      "/jxe9y5AuPc5zm1Krg8Z3vTkEfyj.jpg",
+      "/2ISdtBvOAsjthhEmNWVOvKEhPV8.jpg",
+      "/A5s0byRv6Y7YSfIsSjXA5tqxXbB.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 568332,
+        "posterPath": "/niMx0WNoKd55HxohjVnYAL7ySfw.jpg",
+        "title": "Taylor Swift: Reputation Stadium Tour",
+        "type": "movie"
+      },
+      {
+        "id": 832199,
+        "posterPath": "/2UluDoxoRtdfYoHQ4wqzT530CED.jpg",
+        "title": "Twenty One Pilots: Livestream Experience",
+        "type": "movie"
+      },
+      {
+        "id": 229296,
+        "posterPath": "/WxwzHNSumoYLP15QppvomGJJYr.jpg",
+        "title": "Justin Bieber's Believe",
+        "type": "movie"
+      },
+      {
+        "id": 1515899,
+        "posterPath": "/zfFvltKHntGBupFuubx3r61v48e.jpg",
+        "title": "Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D)",
+        "type": "movie"
+      },
+      {
+        "id": 1447853,
+        "posterPath": "/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
+        "title": "Oasis: Don't Look Back in Anger",
+        "type": "movie"
+      },
+      {
+        "id": 373558,
+        "posterPath": "/zwRGig0N8l6v5WxdrmwSBEBToAe.jpg",
+        "title": "Taylor Swift: The 1989 World Tour - Live",
+        "type": "movie"
+      },
+      {
+        "id": 44825,
+        "posterPath": "/bK0KMcbe3LMIoCIBiIAlIRONJKL.jpg",
+        "title": "Live Aid",
+        "type": "movie"
+      },
+      {
+        "id": 34759,
+        "posterPath": "/dz4erM8bFxDjMpZmKLWKS6ryHER.jpg",
+        "title": "Ziggy Stardust and the Spiders from Mars",
+        "type": "movie"
+      },
+      {
+        "id": 24128,
+        "posterPath": "/mRa1g477WrlltUzuxh6t27OXtdX.jpg",
+        "title": "Stop Making Sense",
+        "type": "movie"
+      },
+      {
+        "id": 1365141,
+        "posterPath": "/v6uuhdwzJpyMoYS0LGOoCnkgLXU.jpg",
+        "title": "Olivia Rodrigo: GUTS World Tour",
+        "type": "movie"
+      },
+      {
+        "id": 1469239,
+        "posterPath": "/5aXoQYwaQ7JJVUWclHAEXJgiS2M.jpg",
+        "title": "Karol G: Tomorrow Was Beautiful",
+        "type": "movie"
+      },
+      {
+        "id": 283559,
+        "posterPath": "/8b8DHnN9R8lRMbflfnNAV87qGZQ.jpg",
+        "title": "One Direction: Where We Are - The Concert Film",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797885701552,
   "gapDays": null,
   "genres": [
     {
@@ -41,18 +141,43 @@
     }
   ],
   "id": 1842730,
-  "keywords": [],
+  "keywords": [
+    "concert film"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [],
+    "country": "United States",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Music"
+    ],
+    "imdbId": "tt52573627",
+    "language": "English",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzJjNGEzMGMtOGEyZi00MjNkLWIyMjgtMDc0MmMwZGYzZGM0XkEyXkFqcGc@._V1_QL75_UX1000_CR0,35,1000,563_.jpg",
+    "released": "11 Dec 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Twenty One Pilots - Live In London: All Points East",
   "overview": "Twenty One Pilots from All Points East London, August 2026. Experience the sold-out show through the eyes of the 50,000 in attendance. Join the band and fans around the world in celebrating three years of touring coming to an end.",
-  "popularity": 0.7132,
+  "popularity": 2.8248,
   "posterPath": "/iMUXPqeOHoNqLyJ8AJStyibRBBF.jpg",
-  "primaryTrailer": null,
+  "primaryTrailer": {
+    "key": "Ttt__j0iH98",
+    "language": "en",
+    "name": "london was fun, man. so we put together a concert film, dude.",
+    "official": false,
+    "publishedAt": "2026-12-07T15:49:34.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 10,
   "regionGaps": {
     "AE": {
@@ -85,14 +210,33 @@
     }
   },
   "runtime": 121,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Watch Twenty One Pilots close a two album cycles and three years of touring.",
   "theatricalDate": null,
   "title": "Twenty One Pilots - Live In London: All Points East",
   "translations": {},
   "type": "movie",
-  "videos": [],
+  "videos": [
+    {
+      "key": "hs2ze6JzWNk",
+      "language": "en",
+      "name": "Twenty One Pilots - Drag Path (Live in London)",
+      "official": false,
+      "publishedAt": "2026-12-11T05:01:10.000Z",
+      "size": 2160,
+      "type": "Clip"
+    },
+    {
+      "key": "Ttt__j0iH98",
+      "language": "en",
+      "name": "london was fun, man. so we put together a concert film, dude.",
+      "official": false,
+      "publishedAt": "2026-12-07T15:49:34.000Z",
+      "size": 1080,
+      "type": "Trailer"
+    }
+  ],
   "voteCount": 1,
   "watchProviders": {}
 }

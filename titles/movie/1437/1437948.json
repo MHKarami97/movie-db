@@ -60,6 +60,24 @@
       "id": 2390967,
       "name": "Manon Clavel",
       "profilePath": "/nmYvluoCuLh5BpPlx6b6zrButTe.jpg"
+    },
+    {
+      "character": "Laura",
+      "id": 3685721,
+      "name": "Lina-Camélia Lumbroso",
+      "profilePath": "/ye30trA837RPWD9IbYWPKMmnMrQ.jpg"
+    },
+    {
+      "character": "Marie de Caro",
+      "id": 1123326,
+      "name": "Giacomo Fadda",
+      "profilePath": "/i4IG59qNv3u3Wreeq2jPcQ2V53B.jpg"
+    },
+    {
+      "character": "Farid",
+      "id": 1457858,
+      "name": "Mustapha Abourachid",
+      "profilePath": "/1cf0wFEIZMH084AJZ2skRQq0D6K.jpg"
     }
   ],
   "companies": [
@@ -80,7 +98,100 @@
     "imdbId": "tt42385458",
     "wikidataId": "Q140092141"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/zJSb4zzCAbIaNjEB3p2wq0bM4N2.jpg",
+      "/bGjWcRhScS9f5bFx27dThYhVt9Y.jpg",
+      "/jgpYoMmSLt5SvdLOpqHJptOzhBs.jpg",
+      "/6GJemtz0wic8aQGBE7vT7hRK4pb.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Julien Gaspar-Oliveri"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 520390,
+        "posterPath": "/9E9CB9YdhBl2q9tMqqXfKgf9hyP.jpg",
+        "title": "The Kindness of Strangers",
+        "type": "movie"
+      },
+      {
+        "id": 544415,
+        "posterPath": "/416Pzzz2xzkSEOdiGMz1EOrKcBm.jpg",
+        "title": "Tigertail",
+        "type": "movie"
+      },
+      {
+        "id": 692989,
+        "posterPath": "/lv8OxXYRQRfA08YJt6eatbPnzcT.jpg",
+        "title": "Lorelei",
+        "type": "movie"
+      },
+      {
+        "id": 1507877,
+        "posterPath": "/xU8iyvhGQQIU9geuFxPbyNquhdX.jpg",
+        "title": "Another Day",
+        "type": "movie"
+      },
+      {
+        "id": 253484,
+        "posterPath": "/vQy6jouS9zXZISCxYLmDRzVWZhm.jpg",
+        "title": "1 Chance 2 Dance",
+        "type": "movie"
+      },
+      {
+        "id": 58058,
+        "posterPath": "/q5LWron7LvX1XeKtTNEs47oY6Sf.jpg",
+        "title": "Élisa",
+        "type": "movie"
+      },
+      {
+        "id": 530956,
+        "posterPath": "/8xiV8j18GhWnnrfMGaDR0E5oOif.jpg",
+        "title": "All Day and a Night",
+        "type": "movie"
+      },
+      {
+        "id": 615466,
+        "posterPath": "/4QIpIHoYdlt9ekD6mSIxe0FylpR.jpg",
+        "title": "All Together Now",
+        "type": "movie"
+      },
+      {
+        "id": 966488,
+        "posterPath": "/qcGjol7ZnN5H8QjVdkb7tPk3ZVE.jpg",
+        "title": "All to Play For",
+        "type": "movie"
+      },
+      {
+        "id": 547590,
+        "posterPath": "/6LSJL2KHUAxSjDTWA5V5Cr7sNNd.jpg",
+        "title": "El Chicano",
+        "type": "movie"
+      },
+      {
+        "id": 653708,
+        "posterPath": "/qTCdyHTibEl90w6rDxTTHTX9k3O.jpg",
+        "title": "Herself",
+        "type": "movie"
+      },
+      {
+        "id": 1019404,
+        "posterPath": "/qgsjF2QmnCUi3GGsoAUyoOrvOgn.jpg",
+        "title": "The Wasp",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Julien Gaspar-Oliveri",
+      "Claudia Bottino"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -98,7 +209,7 @@
   ],
   "originalTitle": "La Frappe",
   "overview": "Nineteen-year-old Enzo and his twenty-year-old sister Carla have been left to fend for themselves for several years. When their father, Anthony, is released from prison, Enzo sees the fragile promise of a family to rebuild, unlike Carla, for whom the idea remains inconceivable. Haunted by his past, Enzo must confront a truth he has kept hidden for far too long.",
-  "popularity": 0.4239,
+  "popularity": 0.6005,
   "posterPath": "/aAdoRQO0szrDQC6H3nL4nyJHZ7a.jpg",
   "primaryTrailer": null,
   "rating": 7.1,
@@ -133,7 +244,7 @@
     }
   },
   "runtime": 106,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

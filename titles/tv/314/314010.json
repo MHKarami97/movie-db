@@ -1,6 +1,25 @@
 {
   "backdropPath": "/jWYvLqwG57wER7cFogwZFa400ek.jpg",
-  "cast": [],
+  "cast": [
+    {
+      "character": "Self - Host",
+      "id": 2196201,
+      "name": "Lauris Reiniks",
+      "profilePath": "/lpIZQE4QGFaTuDHlQbRYH697gaS.jpg"
+    },
+    {
+      "character": "Self - Host",
+      "id": 6008197,
+      "name": "Ketija Šēnberga",
+      "profilePath": "/hxdh3c1nqtabpk4I3jFY301G8IK.jpg"
+    },
+    {
+      "character": "Self - Host",
+      "id": 2582571,
+      "name": "Māra Sleja",
+      "profilePath": null
+    }
+  ],
   "companies": [
     {
       "id": 289337,
@@ -42,7 +61,16 @@
         "voteAverage": 0
       }
     ],
-    "12": []
+    "12": [
+      {
+        "airDate": "2027-02-06",
+        "episodeNumber": 1,
+        "name": "Final",
+        "overview": "",
+        "stillPath": "/qJOMFxwpwd5aQVubyWavB3Gq8sr.jpg",
+        "voteAverage": 0
+      }
+    ]
   },
   "externalIds": {
     "facebookId": "lsmsupernova",
@@ -50,7 +78,96 @@
     "instagramId": "lsmsupernova",
     "wikidataId": "Q19508432"
   },
-  "fetchedAt": 1796499933973,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 32,
+    "lastAirDate": "2026-02-14",
+    "networks": [
+      "YouTube",
+      "Latvijas Televizija"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1508,
+        "posterPath": "/iisHVZ6we56PE4BcV1csB46SbiG.jpg",
+        "title": "Dancing with the Stars",
+        "type": "tv"
+      },
+      {
+        "id": 2912,
+        "posterPath": "/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
+        "title": "Jeopardy!",
+        "type": "tv"
+      },
+      {
+        "id": 2778,
+        "posterPath": "/4S36URhKU4sBL1gC2B5UxmTlZMl.jpg",
+        "title": "Wheel of Fortune",
+        "type": "tv"
+      },
+      {
+        "id": 71494,
+        "posterPath": "/kwPQHGHTTgJ8x5KTQDB8F2T4dzC.jpg",
+        "title": "Golden Globe Awards",
+        "type": "tv"
+      },
+      {
+        "id": 18664,
+        "posterPath": "/9OkrZDHC23Q8xc2dKX0yVJDjnLt.jpg",
+        "title": "Cake Boss",
+        "type": "tv"
+      },
+      {
+        "id": 61789,
+        "posterPath": "/uUrQfZHcnaSwmW7ZtkLEQ1lmpYl.jpg",
+        "title": "Alaskan Bush People",
+        "type": "tv"
+      },
+      {
+        "id": 88754,
+        "posterPath": "/cS3fgG76OB4f9cjxdAaoB3l6aXR.jpg",
+        "title": "LEGO Masters",
+        "type": "tv"
+      },
+      {
+        "id": 94064,
+        "posterPath": "/cuRaXy34MGIxKa8VzG5QQcQUXp6.jpg",
+        "title": "LEGO Masters",
+        "type": "tv"
+      },
+      {
+        "id": 45,
+        "posterPath": "/aqM6QnuhSXzjHlKbXyKUqxaGiWu.jpg",
+        "title": "Top Gear",
+        "type": "tv"
+      },
+      {
+        "id": 133723,
+        "posterPath": "/tEHHfzqHnfNJUp4L30wQeYl2xRo.jpg",
+        "title": "Harry Potter: Hogwarts Tournament of Houses",
+        "type": "tv"
+      },
+      {
+        "id": 104999,
+        "posterPath": "/wvEISymvZ9qc2cgQuhQAifYPilU.jpg",
+        "title": "Floor Is Lava",
+        "type": "tv"
+      },
+      {
+        "id": 55808,
+        "posterPath": "/lKJfeUQtCHJGELet0h0lCQkju5D.jpg",
+        "title": "Gogglebox",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 12,
+    "writers": []
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [
     {
@@ -67,7 +184,11 @@
     }
   ],
   "id": 314010,
-  "keywords": [],
+  "keywords": [
+    "latvia",
+    "eurovision song contest",
+    "national selection"
+  ],
   "languages": [
     {
       "code": "lv",
@@ -109,8 +230,9 @@
   "omdbCheckedAt": 1797133486846,
   "originalTitle": "Supernova",
   "overview": "Supernova is a Latvian music entertainment show created by the Latvian broadcaster, LTV. It is currently used as the Latvian national selection for the Eurovision Song Contest.",
-  "popularity": 4.7964,
+  "popularity": 4.5147,
   "posterPath": "/kxoZzoBRI23Q6BKhzulh8YRAtM4.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -149,7 +271,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2015-02-01",

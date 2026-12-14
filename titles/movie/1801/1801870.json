@@ -32,7 +32,100 @@
   "externalIds": {
     "imdbId": "tt46832540"
   },
-  "fetchedAt": 1793990790150,
+  "extra": {
+    "backdrops": [
+      "/ocYYXEi2THSMFG25QR2SLtVH2jb.jpg",
+      "/5NFzU9Wee1NCRFDNru5H7sEulVB.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Max McGuire"
+    ],
+    "networks": [],
+    "posters": [
+      "/lSDX9TKJ0y4Jn5CDR0qLral5G2Z.jpg",
+      "/rcWyZUCbhFfoyRqexCezevlmQfE.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 737778,
+        "posterPath": "/piAaEyM0d18GW1R4Fjnqj4wIqwK.jpg",
+        "title": "On the 12th Date of Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 630915,
+        "posterPath": "/fBf66qLun33OVdzjSOnQYJNWP1r.jpg",
+        "title": "Check Inn to Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 626307,
+        "posterPath": "/gtEBjPz7xGkmvWPdLLdiIq19fhg.jpg",
+        "title": "Merry & Bright",
+        "type": "movie"
+      },
+      {
+        "id": 564637,
+        "posterPath": "/hht0P0qrFlSrITwNH77nWmaCqmO.jpg",
+        "title": "A Wedding for Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 299574,
+        "posterPath": "/lkC12zKrnpiTgOuP72eBfAifIy6.jpg",
+        "title": "One Starry Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 746060,
+        "posterPath": "/2YE5vNC4ClIXRWBvWEahul6jPOy.jpg",
+        "title": "Five Star Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 626319,
+        "posterPath": "/fNBV615VlTSmdlM5NDXrSg4JRiE.jpg",
+        "title": "Write Before Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 737779,
+        "posterPath": "/6ZgaL0HewMSMlvV6FHXG7VwtTMe.jpg",
+        "title": "Chateau Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 551603,
+        "posterPath": "/dSsJ68MHxtmnMOIaqafPm9SvfDa.jpg",
+        "title": "My Christmas Inn",
+        "type": "movie"
+      },
+      {
+        "id": 629985,
+        "posterPath": "/zjNW72nSDBNYduhD1wf0EBWVhNl.jpg",
+        "title": "Christmas Under the Stars",
+        "type": "movie"
+      },
+      {
+        "id": 550035,
+        "posterPath": "/wNs1pd1EBQKxJqnQaIkbpCw5gd8.jpg",
+        "title": "Christmas Made to Order",
+        "type": "movie"
+      },
+      {
+        "id": 480638,
+        "posterPath": "/4bn7xVSndMAO2TMZrSeY61dT7Bb.jpg",
+        "title": "The Perfect Christmas Present",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Erin Muroski"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -45,17 +138,44 @@
     }
   ],
   "id": 1801870,
-  "keywords": [],
+  "keywords": [
+    "christmas"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Dennis Andres",
+      "Ayesha Curry",
+      "Matthew Daddario"
+    ],
+    "country": "United States",
+    "director": "Max McGuire",
+    "fetchedAt": 1797614176621,
+    "genres": [
+      "Romance"
+    ],
+    "imdbId": "tt46832540",
+    "language": "English",
+    "plot": "Dating expert Chelsey is determined to break her so-called \"curse\" of always getting dumped during the holiday season.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNWNlZWZjNGYtMTlkNi00ZWRiLWI3ZTktNTJkN2U4MjIxZThjXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "released": "05 Nov 2026",
+    "writers": [
+      "Erin Muroski"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797614176621,
   "originalTitle": "Second Chance Holiday",
-  "overview": "Dating expert Chelsey (Ayesha Curry) is determined to break her so-called “curse” of always getting dumped during the holiday season. But when fate reunites her with her high school flame (Matthew Daddario), she wonders if her bad luck might just be the universe’s way of leading her back to her first love.",
+  "overview": "Dating expert Chelsey is determined to break her so-called “curse” of always getting dumped during the holiday season. But when fate reunites her with her high school flame, she wonders if her bad luck might just be the universe’s way of leading her back to her first love.",
+  "popularity": 1.1033,
   "posterPath": "/lSDX9TKJ0y4Jn5CDR0qLral5G2Z.jpg",
-  "rating": 0,
+  "primaryTrailer": null,
+  "rating": 2.9,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -79,15 +199,36 @@
     }
   },
   "releaseDates": {},
-  "runtime": null,
-  "schemaVersion": 2,
-  "status": "In Production",
+  "runtime": 77,
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "Second Chance Holiday",
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 0,
-  "watchProviders": {}
+  "voteCount": 5,
+  "watchProviders": {
+    "US": {
+      "ads": [
+        {
+          "id": 207,
+          "logoPath": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png",
+          "name": "The Roku Channel"
+        }
+      ],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 2754,
+          "logoPath": "/dI7GHS1st3jWH8eW21x5YnJdUFN.png",
+          "name": "Howdy Amazon Channel"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1801870-second-chance-holiday/watch?locale=US",
+      "rent": []
+    }
+  }
 }

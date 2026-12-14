@@ -73,7 +73,100 @@
     "imdbId": "tt38454793",
     "wikidataId": "Q140840684"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/oMIJpE1JLeIeQCt2bkB28G9zSd9.jpg",
+      "/7S6Cud1owxM3SiIqiA8LNoEKdkZ.jpg",
+      "/nkBi5Rif5Xu7ZlhVQ4nDRgA4ixK.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Aleksey Ionov"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 893086,
+        "posterPath": "/mXJ2xI7B0Z9WxDjyv18anPsOxeE.jpg",
+        "title": "The Good Neighbor",
+        "type": "movie"
+      },
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 574207,
+        "posterPath": "/7fojgblOYLelv0yi9OczouCfR16.jpg",
+        "title": "The Operative",
+        "type": "movie"
+      },
+      {
+        "id": 32075,
+        "posterPath": "/6Wx9oZ7WUoootNLv70EDq6nyDqW.jpg",
+        "title": "A Dry White Season",
+        "type": "movie"
+      },
+      {
+        "id": 831946,
+        "posterPath": "/jBKNAfANo4e3rzJtb7aHfYNd7b3.jpg",
+        "title": "Interceptor",
+        "type": "movie"
+      },
+      {
+        "id": 1280450,
+        "posterPath": "/njU663VbT88zZjsJYizfWcam6sS.jpg",
+        "title": "Stolen Girl",
+        "type": "movie"
+      },
+      {
+        "id": 19052,
+        "posterPath": "/sHbII8OHz2uoyOpPAVYe0LIJcdN.jpg",
+        "title": "Light It Up",
+        "type": "movie"
+      },
+      {
+        "id": 1000475,
+        "posterPath": "/bAKCbByXeZ9UyFKIR04ry4fCQX3.jpg",
+        "title": "River Wild",
+        "type": "movie"
+      },
+      {
+        "id": 610363,
+        "posterPath": "/2jtHkKhkA4kioi4km8uPql5G7WH.jpg",
+        "title": "The One",
+        "type": "movie"
+      },
+      {
+        "id": 1387382,
+        "posterPath": "/cbryTyaWdqrKpQCw6K7zm2jrB5v.jpg",
+        "title": "Hunting Season",
+        "type": "movie"
+      },
+      {
+        "id": 30669,
+        "posterPath": "/oyc5fDw1tBaE0d258sBNc9674WM.jpg",
+        "title": "Devil's Pond",
+        "type": "movie"
+      },
+      {
+        "id": 19092,
+        "posterPath": "/u23m3ILOMFRj0J7fKbmkioZPSqt.jpg",
+        "title": "Above the Rim",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Vladimir Batrameev",
+      "Alina Tyazhlova",
+      "Savva Minaev"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -86,18 +179,45 @@
     }
   ],
   "id": 1542847,
-  "keywords": [],
+  "keywords": [
+    "mountain",
+    "mountain climbing"
+  ],
   "languages": [
     {
       "code": "ru",
       "name": "Russian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Stepan Belozyorov",
+      "Mark Eydelshteyn",
+      "Tina Stojilkovic"
+    ],
+    "country": "Russia",
+    "director": "Aleksey Ionov",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Thriller"
+    ],
+    "imdbId": "tt38454793",
+    "language": "Russian",
+    "plot": "Dasha and Sasha are a happy newlywed. A honeymoon and a parachute jump over the foothills of Mount Elbrus are supposed to be the beginning of their new life. But fate intervenes. The pilot turns out to be Artyom-Dasha's ex, a man ...",
+    "released": "28 May 2026",
+    "writers": [
+      "Vladimir Batrameev",
+      "Alina Tyazhlova"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Пропасть",
   "overview": "Dasha and Sasha are a happy newlywed. A honeymoon and a parachute jump over the foothills of Mount Elbrus are supposed to be the beginning of their new life. But fate intervenes. The pilot turns out to be Artyom - Dasha's ex, a man she didn't even want to remember. When the plane crashes, the three are forced to jump without training. The lines get tangled. They miraculously survive - but find themselves suspended over a mountain abyss amid raging forest fires. Dasha finds herself between two men, each of whom is tied to her life. One is the present. The other is an unhealed past.",
-  "popularity": 1.3815,
+  "popularity": 2.2642,
   "posterPath": "/4KPlGs4JflyOG79ZYf9UX4n0qYN.jpg",
-  "rating": 4.2,
+  "primaryTrailer": null,
+  "rating": 4.1,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -122,7 +242,7 @@
   },
   "releaseDates": {},
   "runtime": 80,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -130,6 +250,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 6,
+  "voteCount": 8,
   "watchProviders": {}
 }

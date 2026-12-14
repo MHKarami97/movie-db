@@ -27,14 +27,14 @@
     },
     {
       "id": 157203,
-      "logoPath": null,
+      "logoPath": "/tY3FFNfTikXNPfrW3B9nRHJ8xiZ.png",
       "name": "Perler Productions"
     }
   ],
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2022-09-12",
@@ -45,7 +45,69 @@
     "twitterId": "sherrishowtv",
     "wikidataId": "Q115516674"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/n87JtjYf7qYRhKSdBBeDLtdSqCr.jpg",
+      "/7g5ntSj6rQANCZnkDKeRax1hhhD.jpg",
+      "/y1e4wd1e60vNitKfNu3uva9I5wJ.jpg",
+      "/15eLHymVClr31A8tCx8ryJqdNbe.jpg",
+      "/eI69oiSVPPV5gBnPrOO30c74CTm.jpg",
+      "/pdnQuXPCIYWPdc5X1e1OxRYdlTm.jpg",
+      "/jxZLAcvsVyAKIyZNDseGdZpt2RC.jpg",
+      "/6W9vGKbQGc4nyuody73oWVGfghc.jpg"
+    ],
+    "certification": "TV-PG",
+    "creators": [
+      "Sherri Shepherd"
+    ],
+    "directors": [],
+    "episodesCount": 496,
+    "homepage": "https://www.sherrishowtv.com",
+    "lastAirDate": "2026-02-11",
+    "networks": [
+      "Syndication"
+    ],
+    "posters": [
+      "/w6K4LsGYTBbuYpDG9qR20g6p1NT.jpg",
+      "/tNpISQ0ymMpZmfRCeJXceAjyzev.jpg",
+      "/lFoyDXXcrsoxOjBDvPvODvxMOv5.jpg",
+      "/drog454lnrgM6FAJuk7E5XhJC0w.jpg",
+      "/cZ1b49CxLxcsLuwceqXQq01RKyx.jpg",
+      "/vStsZXTfKGODGTHaugXQHk0fleK.jpg",
+      "/5PvZ5ugMlCIYQ1DZskPz7GjyHrA.jpg",
+      "/7vTRviwsXijYUcXaKSwKSojewKu.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 9890,
+        "posterPath": "/uDkndfnwbEGeSY4YmZbTRg4U5RQ.jpg",
+        "title": "The Dick Cavett Show",
+        "type": "tv"
+      },
+      {
+        "id": 2261,
+        "posterPath": "/uSvET5YUvHNDIeoCpErrbSmasFb.jpg",
+        "title": "The Tonight Show Starring Johnny Carson",
+        "type": "tv"
+      },
+      {
+        "id": 4020,
+        "posterPath": "/1v9PXvumKXZT9AKzNjqdAADNPKS.jpg",
+        "title": "8 Out of 10 Cats",
+        "type": "tv"
+      },
+      {
+        "id": 98069,
+        "posterPath": "/kaCjmS5tyAcfCrcdKuqxQ1CwvZ9.jpg",
+        "title": "Crisis Aftermath",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 4,
+    "writers": []
+  },
+  "fetchedAt": 1797885701552,
   "gapDays": null,
   "genres": [
     {
@@ -91,9 +153,10 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "Sherri",
   "overview": "Sherri Shepherd, actress, comic, and Emmy Award-winning longtime co-host of \"The View\", appears before a live audience with a daily dose of pop culture, comedy, conversations, and daytime talk staples, including celebrity and human interest interviews.",
-  "popularity": 123.2231,
+  "popularity": 59.3648,
   "posterPath": "/w6K4LsGYTBbuYpDG9qR20g6p1NT.jpg",
-  "rating": 2.6,
+  "primaryTrailer": null,
+  "rating": 2.8,
   "regionGaps": {
     "AE": {
       "digitalDate": "2022-09-12",
@@ -131,7 +194,7 @@
     }
   },
   "runtime": 42,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2022-09-12",
@@ -173,6 +236,6 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 15,
+  "voteCount": 16,
   "watchProviders": {}
 }

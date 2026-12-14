@@ -455,7 +455,100 @@
   "externalIds": {
     "imdbId": "tt35669556"
   },
-  "fetchedAt": 1795726124140,
+  "extra": {
+    "backdrops": [
+      "/3OjgHU2uDIjplXNcqhEc3a3fV39.jpg",
+      "/a88QwDzHcz4GzEYIBxpalymU2EQ.jpg",
+      "/nNzqh4ikx7xVsm7ZQ91zb2A5uN8.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 62,
+    "lastAirDate": "2026-02-26",
+    "networks": [
+      "TV2 Play",
+      "TV 2 Echo"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1636,
+        "posterPath": "/jjfTTjVYWyD6rGHVbnC44IrsJ7P.jpg",
+        "title": "Top of the Pops",
+        "type": "tv"
+      },
+      {
+        "id": 29173,
+        "posterPath": "/uzPQ3FvOtmMrvGsNnKPoIJuMJON.jpg",
+        "title": "House Hunters International",
+        "type": "tv"
+      },
+      {
+        "id": 3670,
+        "posterPath": "/xtEQVy408xsVw5ZX6Yu35pwJ1Ja.jpg",
+        "title": "Cops",
+        "type": "tv"
+      },
+      {
+        "id": 82450,
+        "posterPath": "/ex0M3ZSdq0BjZzRJQz9CGss4aBn.jpg",
+        "title": "The Circle",
+        "type": "tv"
+      },
+      {
+        "id": 17562,
+        "posterPath": "/h153yXT3KeNBM7nzCjkfn8qIBr9.jpg",
+        "title": "Rob Dyrdek's Fantasy Factory",
+        "type": "tv"
+      },
+      {
+        "id": 62,
+        "posterPath": "/A8pSOaknOrNCPRssEyRYsHCRLZ3.jpg",
+        "title": "The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 2778,
+        "posterPath": "/4S36URhKU4sBL1gC2B5UxmTlZMl.jpg",
+        "title": "Wheel of Fortune",
+        "type": "tv"
+      },
+      {
+        "id": 4940,
+        "posterPath": "/cEMlNl2madv94cfsNHbPiFBCaFg.jpg",
+        "title": "Bad Girls Club",
+        "type": "tv"
+      },
+      {
+        "id": 62705,
+        "posterPath": "/2F0ADv2beVB4tRG0qx7YlWMvnDN.jpg",
+        "title": "Married at First Sight",
+        "type": "tv"
+      },
+      {
+        "id": 31306,
+        "posterPath": "/8mP8C5czmUnTdVQDokmSUNj95tP.jpg",
+        "title": "Say Yes to the Dress",
+        "type": "tv"
+      },
+      {
+        "id": 62481,
+        "posterPath": "/vY8Bep9K9oFSz0C9gnTVipfBciU.jpg",
+        "title": "Beat Bobby Flay",
+        "type": "tv"
+      },
+      {
+        "id": 65300,
+        "posterPath": "/sOmmcqfsEQqmDWMvgJCKZJOFECr.jpg",
+        "title": "The Real Housewives of Potomac",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 3,
+    "writers": []
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [
     {
@@ -464,7 +557,9 @@
     }
   ],
   "id": 281423,
-  "keywords": [],
+  "keywords": [
+    "danish entertainment"
+  ],
   "languages": [
     {
       "code": "da",
@@ -507,8 +602,9 @@
   "omdbCheckedAt": 1797133486846,
   "originalTitle": "Spillet",
   "overview": "",
-  "popularity": 4.1172,
+  "popularity": 2.3899,
   "posterPath": "/cKLzljG4IcDnlF0EOmzxXmrv0Jr.jpg",
+  "primaryTrailer": null,
   "rating": 9,
   "regionGaps": {
     "AE": {
@@ -547,7 +643,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2025-01-22",

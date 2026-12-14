@@ -43,7 +43,108 @@
   "externalIds": {
     "imdbId": "tt33320124"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/AaKxIOeQycwbjC7Cjz7ZWEAMpQu.jpg",
+      "/qDjQJ7rEvpdHnfpqiYWR5sa9Urp.jpg",
+      "/qtFc3gioFRK0Xa6Dvuy0B2a3bDp.jpg",
+      "/pDUmQyxl6nkyoQvsKApunntpWaj.jpg",
+      "/au74pN5kVUhodFyQoPJqg5gN1k9.jpg",
+      "/sI4it7dzgeh92uVuCajdFUuAiIg.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Maiara Walsh"
+    ],
+    "networks": [],
+    "posters": [
+      "/jaUEZi2kKNDfgeVQttsIRveH9y0.jpg",
+      "/14e3WaORkMV1YkVpVLL3UJ6WzRC.jpg",
+      "/pLN7i90TZQQEQuwNNkhBksm7Ibi.jpg",
+      "/qsRkVOktuLcTknl8NDgXzVtlspi.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 24461,
+        "posterPath": "/kpVKZeMaTf6twAQycbccbeFjBDE.jpg",
+        "title": "Asylum",
+        "type": "movie"
+      },
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 763148,
+        "posterPath": "/dxWHyMY4HoXH8LiEhYlga2OtK5B.jpg",
+        "title": "Time Is Up",
+        "type": "movie"
+      },
+      {
+        "id": 434203,
+        "posterPath": "/vySlYPqOrI5s8Nu6bzpGKQbotVy.jpg",
+        "title": "Newness",
+        "type": "movie"
+      },
+      {
+        "id": 2251,
+        "posterPath": "/k8qn3o8AomSJd91HPpxQrw1KYN3.jpg",
+        "title": "Unfaithful",
+        "type": "movie"
+      },
+      {
+        "id": 50380,
+        "posterPath": "/5nWDXa8zOK0Jf2dVjBtUgmsw8fs.jpg",
+        "title": "Lockdown",
+        "type": "movie"
+      },
+      {
+        "id": 28054,
+        "posterPath": "/vydIE7nizxO04ER9EcDdbdaHh8c.jpg",
+        "title": "Suburbia",
+        "type": "movie"
+      },
+      {
+        "id": 250225,
+        "posterPath": "/72ctjjts0j8OFQkIFODT6RnYbBK.jpg",
+        "title": "The Duke of Burgundy",
+        "type": "movie"
+      },
+      {
+        "id": 370663,
+        "posterPath": "/tPhBftWySbanfEialbsUzOuccgN.jpg",
+        "title": "Below Her Mouth",
+        "type": "movie"
+      },
+      {
+        "id": 337167,
+        "posterPath": "/jjPJ4s3DWZZvI4vw8Xfi4Vqa1Q8.jpg",
+        "title": "Fifty Shades Freed",
+        "type": "movie"
+      },
+      {
+        "id": 976581,
+        "posterPath": "/ys0tzA5J0qW2mfMlrzJJdvipbmN.jpg",
+        "title": "Femme",
+        "type": "movie"
+      },
+      {
+        "id": 42634,
+        "posterPath": "/i0r0HPm4PEPNZL93lwE1fCGvL0b.jpg",
+        "title": "Petulia",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Maiara Walsh",
+      "Cameron Cowperthwaite"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -60,7 +161,10 @@
     }
   ],
   "id": 1351772,
-  "keywords": [],
+  "keywords": [
+    "open relationship",
+    "woman director"
+  ],
   "languages": [
     {
       "code": "en",
@@ -81,7 +185,7 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "Bight",
   "overview": "Hoping to rekindle their relationship, a young couple agrees to spend a weekend in seclusion with two friends who embrace a free-spirited, taboo-free lifestyle. What begins as a consensual experiment—involving partner swapping, intimate photography, and bondage—soon crosses the boundaries of trust. As hidden insecurities and a desire for control surface, the encounter devolves into a dangerous psychological game, where jealousy and manipulation threaten to destroy them all.",
-  "popularity": 18.0068,
+  "popularity": 11.3985,
   "posterPath": "/jaUEZi2kKNDfgeVQttsIRveH9y0.jpg",
   "primaryTrailer": {
     "key": "H3CiIdywCzE",
@@ -92,7 +196,7 @@
     "size": 1080,
     "type": "Trailer"
   },
-  "rating": 5.7,
+  "rating": 5.6,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -122,7 +226,7 @@
     }
   },
   "runtime": 93,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Penitence for our sins.",
   "theatricalDate": null,
@@ -140,7 +244,7 @@
       "type": "Trailer"
     }
   ],
-  "voteCount": 21,
+  "voteCount": 23,
   "watchProviders": {
     "US": {
       "ads": [

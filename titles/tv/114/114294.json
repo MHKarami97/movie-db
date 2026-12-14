@@ -41,7 +41,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2021-10-31",
@@ -1013,7 +1013,115 @@
     "imdbId": "tt13368190",
     "wikidataId": "Q97704102"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/yu4d0ZhR6pLzKpyNsFBfKMEkRrP.jpg",
+      "/gBYnHblm9zDbt5YSkLnUUYa0E1v.jpg",
+      "/xkiv3e1daoqil5MRJitCJcwUgk2.jpg",
+      "/deqvYnYvym5HBAfmqg8Sf8FwakC.jpg",
+      "/2rPOxXjH3Q3nQtufGiRvVnh5HgC.jpg",
+      "/54mD7eBqb4is6WPfi0C2KHRk5WM.jpg",
+      "/feUNevKmUVPoEXOf7ccrPhh3VVd.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 496,
+    "homepage": "https://www.amazon.com/dp/B09HGT7C8F",
+    "lastAirDate": "2026-10-23",
+    "networks": [
+      "Prime Video",
+      "IMDb TV",
+      "Amazon Freevee"
+    ],
+    "posters": [
+      "/7T9NmBJCC40zUJlWsvab9gqMPE7.jpg",
+      "/vpF8Z2Dj1ZZ6yIjUc5nfS2Nq6EZ.jpg",
+      "/gFYwkYbCoycCJbZbULRfF9QxRPB.jpg",
+      "/4E8Rb9vPbixxC0ZdzSkvE5fpeQa.jpg",
+      "/k15qqWRA2ngsltHeGtOcw5qxrQD.jpg",
+      "/o9brAE2rMtEr4aUGLaAs2iiH3WS.jpg",
+      "/8SOSIqQ2sF1OqjnDFQpJwCUeaxX.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 65300,
+        "posterPath": "/sOmmcqfsEQqmDWMvgJCKZJOFECr.jpg",
+        "title": "The Real Housewives of Potomac",
+        "type": "tv"
+      },
+      {
+        "id": 233816,
+        "posterPath": "/1ACzNV3c4alBW7rUyo51n8uGoJw.jpg",
+        "title": "Love Island Games",
+        "type": "tv"
+      },
+      {
+        "id": 99353,
+        "posterPath": "/8XhV6ke8ltRYoG4SYmibF2bGwrC.jpg",
+        "title": "Love Is Blind",
+        "type": "tv"
+      },
+      {
+        "id": 66902,
+        "posterPath": "/u88QjNj1xyGwnZMtSZjA9jDNNro.jpg",
+        "title": "Below Deck Mediterranean",
+        "type": "tv"
+      },
+      {
+        "id": 4940,
+        "posterPath": "/cEMlNl2madv94cfsNHbPiFBCaFg.jpg",
+        "title": "Bad Girls Club",
+        "type": "tv"
+      },
+      {
+        "id": 5583,
+        "posterPath": "/7K1IU6sf0w7TYqL8ao8dnEreQOB.jpg",
+        "title": "Wipeout",
+        "type": "tv"
+      },
+      {
+        "id": 87387,
+        "posterPath": "/tzGWOT9h3p1Km38rUTndS4B1Lii.jpg",
+        "title": "Glow Up: Britain's Next Make-Up Star",
+        "type": "tv"
+      },
+      {
+        "id": 110381,
+        "posterPath": "/57DhzlJaKkkx2RlbH7Epb8P8YFJ.jpg",
+        "title": "The Real Housewives of Salt Lake City",
+        "type": "tv"
+      },
+      {
+        "id": 218521,
+        "posterPath": "/pDMEWbEnWXkaVZ1IcNAqmAwSNtg.jpg",
+        "title": "Perfect Match",
+        "type": "tv"
+      },
+      {
+        "id": 2370,
+        "posterPath": "/shOVFku8daIGRpgjTdMZBxUAvsV.jpg",
+        "title": "Hell's Kitchen",
+        "type": "tv"
+      },
+      {
+        "id": 3863,
+        "posterPath": "/dMQxcOLpq0D6TEOZCotxZ3zZv81.jpg",
+        "title": "Countdown",
+        "type": "tv"
+      },
+      {
+        "id": 101046,
+        "posterPath": "/lS53aYWSjx9qHf2RODATEbsX3yZ.jpg",
+        "title": "Making the Cut",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 4,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -1022,7 +1130,11 @@
     }
   ],
   "id": 114294,
-  "keywords": [],
+  "keywords": [
+    "judge",
+    "court",
+    "television court"
+  ],
   "languages": [
     {
       "code": "en",
@@ -1064,9 +1176,18 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Judy Justice",
   "overview": "The Honorable Judy Sheindlin, retired Judge of the Manhattan family Court, brings her signature blend of sharp wit and wisdom, hilarious candor and unwavering honesty that has made her America’s favorite judge for over 25 years, as she presides over real cases, arbitrates binding decisions and delivers what only she can: “Judy Justice.”",
-  "popularity": 32.474,
+  "popularity": 20.8747,
   "posterPath": "/gFYwkYbCoycCJbZbULRfF9QxRPB.jpg",
-  "rating": 4.6,
+  "primaryTrailer": {
+    "key": "0i9fBOHQX2U",
+    "language": "en",
+    "name": "Court is back in session.",
+    "official": true,
+    "publishedAt": "2021-09-09T16:00:08.000Z",
+    "size": 720,
+    "type": "Teaser"
+  },
+  "rating": 4.8,
   "regionGaps": {
     "AE": {
       "digitalDate": "2021-10-31",
@@ -1104,7 +1225,7 @@
     }
   },
   "runtime": 25,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2021-10-31",
@@ -1148,18 +1269,24 @@
   "videos": [
     {
       "key": "u-HDYQO9Qm0",
+      "language": "en",
       "name": "Judy Justice | First Look Trailer | IMDb TV",
       "official": true,
+      "publishedAt": "2021-09-30T16:00:10.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "0i9fBOHQX2U",
+      "language": "en",
       "name": "Court is back in session.",
       "official": true,
+      "publishedAt": "2021-09-09T16:00:08.000Z",
+      "size": 720,
       "type": "Teaser"
     }
   ],
-  "voteCount": 17,
+  "voteCount": 18,
   "watchProviders": {
     "GB": {
       "ads": [

@@ -60,6 +60,30 @@
       "id": 1974047,
       "name": "Tommy O'Brien",
       "profilePath": "/sQJ8kyO1avOryeXQ676QsNa2MMz.jpg"
+    },
+    {
+      "character": "Arriving Cop",
+      "id": 6722695,
+      "name": "Jesse Santa Maria",
+      "profilePath": null
+    },
+    {
+      "character": "Cop 1",
+      "id": 5206194,
+      "name": "Mary DeMatteo",
+      "profilePath": null
+    },
+    {
+      "character": "Cop 2",
+      "id": 4236118,
+      "name": "Alex May",
+      "profilePath": null
+    },
+    {
+      "character": "Cop 3",
+      "id": 121802,
+      "name": "Nick May",
+      "profilePath": "/j1mqrSGGZ9Sf2sQ3xD1jW8FpHgJ.jpg"
     }
   ],
   "companies": [],
@@ -68,7 +92,107 @@
   "externalIds": {
     "imdbId": "tt34238476"
   },
-  "fetchedAt": 1796770576791,
+  "extra": {
+    "backdrops": [
+      "/wjebjsZ1RKrZWOf4Y6DmqcY7ZC9.jpg",
+      "/jtALMqepFKcDGpNsIi8vSTMMsPk.jpg",
+      "/yHTtckeqxYzWDNCiDwkS9RUxW7s.jpg",
+      "/u8vOOzQF135ES2qyw5XnH7GcN4t.jpg",
+      "/hbRufa0KaHGXeLENWwNhjzpUmSA.jpg",
+      "/tGGNz4CbciChA9EHmIuSuVPi1DS.jpg",
+      "/4eS7cATgjgbwCu2nMhf44nFPUAi.jpg",
+      "/7svPHOVp2obnlAU9rhwdTuxVJv3.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Serena Reynolds"
+    ],
+    "networks": [],
+    "posters": [
+      "/fqa1cvsxgY950snlJJskoyuiOB.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1426297,
+        "posterPath": "/ixWeYfvXT9AbfM0QPb9kwbVLbLV.jpg",
+        "title": "Play Dead",
+        "type": "movie"
+      },
+      {
+        "id": 514847,
+        "posterPath": "/wxPhn4ef1EAo5njxwBkAEVrlJJG.jpg",
+        "title": "The Hunt",
+        "type": "movie"
+      },
+      {
+        "id": 70199,
+        "posterPath": "/t98G6rq7UpGGiFdURecUDCiBqaT.jpg",
+        "title": "Dead of Winter",
+        "type": "movie"
+      },
+      {
+        "id": 1481608,
+        "posterPath": "/wGsZCpd0UWnU0YP5iRMB3qtIm1G.jpg",
+        "title": "Mother of Flies",
+        "type": "movie"
+      },
+      {
+        "id": 1027385,
+        "posterPath": "/xkRhMw0tBpDtg28bytxN2hrhyri.jpg",
+        "title": "Dangerous Game: The Legacy Murders",
+        "type": "movie"
+      },
+      {
+        "id": 1136347,
+        "posterPath": "/sj41kN0tVEQm8GUFDXC6Kic1iwV.jpg",
+        "title": "The Bad Nun 3",
+        "type": "movie"
+      },
+      {
+        "id": 1356236,
+        "posterPath": "/hBJdzKPeDaC96AzlrtMWBomYSZV.jpg",
+        "title": "Saint Catherine",
+        "type": "movie"
+      },
+      {
+        "id": 1242937,
+        "posterPath": "/nhhJkYau8nQMFgauvOudDjwj9vA.jpg",
+        "title": "The Dreadful",
+        "type": "movie"
+      },
+      {
+        "id": 1314829,
+        "posterPath": "/g1v1ogfa8PCvcYJ1JSmrqbcHMAP.jpg",
+        "title": "Monkey’s Magic Merry Go Round",
+        "type": "movie"
+      },
+      {
+        "id": 711705,
+        "posterPath": "/wX1t2sPKN2JGzp0rcg4sVx8fyid.jpg",
+        "title": "They Reach",
+        "type": "movie"
+      },
+      {
+        "id": 1130276,
+        "posterPath": "/7AfBMebJS8mEtSV5ymdxEPpgvXb.jpg",
+        "title": "Succubus",
+        "type": "movie"
+      },
+      {
+        "id": 1419229,
+        "posterPath": "/7YZ0JRRD7mt8Ov9eIEGWMbDybx2.jpg",
+        "title": "Silent Zone",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Kelly May",
+      "Serena Reyenolds",
+      "Aangi Tianzhu"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -110,8 +234,9 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Hollywoods",
   "overview": "A young actress pursuing her dreams in the wilderness becomes trapped in a deadly game with a failed actor, turning her quest for stardom into a fight for survival.",
-  "popularity": 2.5015,
+  "popularity": 2.0944,
   "posterPath": "/fqa1cvsxgY950snlJJskoyuiOB.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -125,7 +250,7 @@
       "theatricalDate": null
     },
     "GB": {
-      "digitalDate": null,
+      "digitalDate": "2026-12-07",
       "gapDays": null,
       "theatricalDate": null
     },
@@ -136,12 +261,15 @@
     }
   },
   "releaseDates": {
+    "GB": {
+      "digital": "2026-12-07"
+    },
     "US": {
       "digital": "2026-12-01"
     }
   },
   "runtime": 84,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -150,5 +278,134 @@
   "type": "movie",
   "videos": [],
   "voteCount": 0,
-  "watchProviders": {}
+  "watchProviders": {
+    "AE": {
+      "ads": [],
+      "buy": [
+        {
+          "id": 2555,
+          "logoPath": "/grSWrznc2QaymD5bM0MxMmcdrQl.png",
+          "name": "Bloodstream"
+        }
+      ],
+      "flatrate": [
+        {
+          "id": 2555,
+          "logoPath": "/grSWrznc2QaymD5bM0MxMmcdrQl.png",
+          "name": "Bloodstream"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1863144-hollywoods/watch?locale=AE",
+      "rent": [
+        {
+          "id": 2555,
+          "logoPath": "/grSWrznc2QaymD5bM0MxMmcdrQl.png",
+          "name": "Bloodstream"
+        }
+      ]
+    },
+    "GB": {
+      "ads": [],
+      "buy": [
+        {
+          "id": 2,
+          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name": "Apple TV Store"
+        },
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        },
+        {
+          "id": 2555,
+          "logoPath": "/grSWrznc2QaymD5bM0MxMmcdrQl.png",
+          "name": "Bloodstream"
+        }
+      ],
+      "flatrate": [
+        {
+          "id": 2555,
+          "logoPath": "/grSWrznc2QaymD5bM0MxMmcdrQl.png",
+          "name": "Bloodstream"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1863144-hollywoods/watch?locale=GB",
+      "rent": [
+        {
+          "id": 2,
+          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name": "Apple TV Store"
+        },
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        },
+        {
+          "id": 2555,
+          "logoPath": "/grSWrznc2QaymD5bM0MxMmcdrQl.png",
+          "name": "Bloodstream"
+        }
+      ]
+    },
+    "US": {
+      "ads": [],
+      "buy": [
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        },
+        {
+          "id": 2,
+          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name": "Apple TV Store"
+        },
+        {
+          "id": 7,
+          "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name": "Fandango At Home"
+        },
+        {
+          "id": 2555,
+          "logoPath": "/grSWrznc2QaymD5bM0MxMmcdrQl.png",
+          "name": "Bloodstream"
+        }
+      ],
+      "flatrate": [
+        {
+          "id": 2555,
+          "logoPath": "/grSWrznc2QaymD5bM0MxMmcdrQl.png",
+          "name": "Bloodstream"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1863144-hollywoods/watch?locale=US",
+      "rent": [
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        },
+        {
+          "id": 2,
+          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name": "Apple TV Store"
+        },
+        {
+          "id": 7,
+          "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name": "Fandango At Home"
+        },
+        {
+          "id": 2555,
+          "logoPath": "/grSWrznc2QaymD5bM0MxMmcdrQl.png",
+          "name": "Bloodstream"
+        }
+      ]
+    }
+  }
 }

@@ -12,7 +12,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2018-09-01",
@@ -245,9 +245,111 @@
     ]
   },
   "externalIds": {
-    "imdbId": "tt10519126"
+    "imdbId": "tt10519126",
+    "wikidataId": "Q142103990"
   },
-  "fetchedAt": 1794424086332,
+  "extra": {
+    "backdrops": [
+      "/dfWbyhujRsX6B0AcQE0f3QtUhxk.jpg",
+      "/yY4WG1c2dQsk2cH7L3VQhRjVNl2.jpg"
+    ],
+    "creators": [
+      "Indy Neidell"
+    ],
+    "directors": [
+      "Spartacus Olsson"
+    ],
+    "episodesCount": 391,
+    "homepage": "https://www.youtube.com/channel/UCP1AejCL4DA7jYkZAELRhHQ",
+    "lastAirDate": "2026-08-15",
+    "networks": [
+      "YouTube"
+    ],
+    "posters": [
+      "/lAnsvN2f1vCGRQsky2MjbkN1P2I.jpg",
+      "/wAs1ai9mVvebPK2Fz46oKjipeTt.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 42154,
+        "posterPath": "/1in5DbN4t8a7Osw9hCqWEmNoEZF.jpg",
+        "title": "World War II in Colour",
+        "type": "tv"
+      },
+      {
+        "id": 91724,
+        "posterPath": "/dZpfRWErT6wyvlgGanhhUM89aQa.jpg",
+        "title": "Greatest Events of World War II in Colour",
+        "type": "tv"
+      },
+      {
+        "id": 31750,
+        "posterPath": "/yOWSh88PQO01y3eiTp0YEQYpi0M.jpg",
+        "title": "The War",
+        "type": "tv"
+      },
+      {
+        "id": 316992,
+        "posterPath": "/MPN0glmZV3JnZfmXtKF32SRhDD.jpg",
+        "title": "World War II with Tom Hanks",
+        "type": "tv"
+      },
+      {
+        "id": 32236,
+        "posterPath": "/w8YRFvRITEbuqnuNl5DiiQ7ndjL.jpg",
+        "title": "WWII in HD",
+        "type": "tv"
+      },
+      {
+        "id": 751,
+        "posterPath": "/bWdwEYQQEsz9HuXy5m95z95BYQM.jpg",
+        "title": "The World at War",
+        "type": "tv"
+      },
+      {
+        "id": 77393,
+        "posterPath": "/gLhVbXlyPA9RZyYPOxrkqiZAfv5.jpg",
+        "title": "Hitler's Circle of Evil",
+        "type": "tv"
+      },
+      {
+        "id": 233237,
+        "posterPath": "/15wIhM1X6oRiId0tPPTVoXLT6mx.jpg",
+        "title": "World War II: From the Frontlines",
+        "type": "tv"
+      },
+      {
+        "id": 46353,
+        "posterPath": "/fBln8eob2wYQ98GftMBaU69OGgX.jpg",
+        "title": "Oliver Stone's Untold History of the United States",
+        "type": "tv"
+      },
+      {
+        "id": 38122,
+        "posterPath": "/iJsBQRZoEehX8biph7XkkFjtoM2.jpg",
+        "title": "Mysteries at the Museum",
+        "type": "tv"
+      },
+      {
+        "id": 127626,
+        "posterPath": "/kdWrvDC6ApgZL9HxDVYTXwtHZkM.jpg",
+        "title": "How to Become a Tyrant",
+        "type": "tv"
+      },
+      {
+        "id": 213193,
+        "posterPath": "/ajJl0eZfZCxeWiPoudfu4PgCAO4.jpg",
+        "title": "FIFA Uncovered",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 9,
+    "writers": [
+      "Indy Neidell"
+    ]
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -260,7 +362,9 @@
     }
   ],
   "id": 82670,
-  "keywords": [],
+  "keywords": [
+    "world war ii"
+  ],
   "languages": [
     {
       "code": "en",
@@ -298,8 +402,9 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "World War Two",
   "overview": "Follow the deadliest conflict in human history in real time, week by week, blow by blow.",
-  "popularity": 19.1629,
+  "popularity": 25.0047,
   "posterPath": "/lAnsvN2f1vCGRQsky2MjbkN1P2I.jpg",
+  "primaryTrailer": null,
   "rating": 8,
   "regionGaps": {
     "AE": {
@@ -338,11 +443,11 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2018-09-21",
-      "episodeCount": 634,
+      "episodeCount": 640,
       "name": "Specials",
       "overview": "WW II extras",
       "posterPath": "/dva3v5JhlEakVZAKXlccLPQ3yTd.jpg",
@@ -430,6 +535,20 @@
   "videos": [],
   "voteCount": 6,
   "watchProviders": {
+    "GB": {
+      "ads": [],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 2826,
+          "logoPath": "/3V9PAwsPADev3TTsxQz3XslmwH8.png",
+          "name": "History Hit Amazon Channel"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/tv/82670-world-war-two/watch?locale=GB",
+      "rent": []
+    },
     "US": {
       "ads": [
         {

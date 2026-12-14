@@ -1,5 +1,5 @@
 {
-  "backdropPath": "/qCKvxv9pa4s4PYFqCcSalQ2O11f.jpg",
+  "backdropPath": "/kDHpywsyUpi8ioFHsFZuZQOqyBX.jpg",
   "cast": [
     {
       "character": "Le médecin-psychiatre",
@@ -12,6 +12,18 @@
       "id": 1033713,
       "name": "Philippe Lelièvre",
       "profilePath": "/nxV1jkRqIqM0DZWHKJcUNUsJFku.jpg"
+    },
+    {
+      "character": "(Voix off)",
+      "id": 1721922,
+      "name": "Flavia Coste",
+      "profilePath": "/i1Ot6A9Rz12CXERk629AaMQmY7A.jpg"
+    },
+    {
+      "character": "(Voix off)",
+      "id": 5364673,
+      "name": "Amanda Russo",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -44,6 +56,11 @@
       "id": 307248,
       "logoPath": null,
       "name": "Fimalac Culture"
+    },
+    {
+      "id": 310,
+      "logoPath": "/4Gp5A4YdjPBfsHT47ngHMaXWmb9.png",
+      "name": "CNC"
     }
   ],
   "countries": [
@@ -54,7 +71,98 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1796499933973,
+  "extra": {
+    "backdrops": [
+      "/kDHpywsyUpi8ioFHsFZuZQOqyBX.jpg",
+      "/qCKvxv9pa4s4PYFqCcSalQ2O11f.jpg",
+      "/qVVzLYRFjLsn1KrBBf62QuVooq8.jpg",
+      "/1VZGjxPu0LdLnvAtq1saFgNmENS.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Vincent Massip",
+      "Flavia Coste"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 14645,
+        "posterPath": "/z86yqhtqmNxQN214OK4PUDbpBOq.jpg",
+        "title": "Santa Claus Is a Stinker",
+        "type": "movie"
+      },
+      {
+        "id": 986054,
+        "posterPath": "/2osbLk1MMt9qjXPKSB2hMcBUyrw.jpg",
+        "title": "Theater Camp",
+        "type": "movie"
+      },
+      {
+        "id": 11787,
+        "posterPath": "/dgd82hYmpiXDM1G867HqNaWe8wj.jpg",
+        "title": "Harvey",
+        "type": "movie"
+      },
+      {
+        "id": 16561,
+        "posterPath": "/e8g6sy7rBSzuBBgOZqH1Bkjquy7.jpg",
+        "title": "The Sunshine Boys",
+        "type": "movie"
+      },
+      {
+        "id": 12762,
+        "posterPath": "/tLbk15AVWj5ODiZDdZHT4GThoFe.jpg",
+        "title": "Broadway Danny Rose",
+        "type": "movie"
+      },
+      {
+        "id": 9506,
+        "posterPath": "/8wX3S5HjL3bgb2yi4CfR2qIqbdH.jpg",
+        "title": "Anger Management",
+        "type": "movie"
+      },
+      {
+        "id": 11890,
+        "posterPath": "/rGJOzUwHlkx8MKy2oR2qEiT7g4G.jpg",
+        "title": "Oscar",
+        "type": "movie"
+      },
+      {
+        "id": 1496491,
+        "posterPath": "/1RYOtCOlAV2Xeztv7nUnbFSYGpr.jpg",
+        "title": "Comédie-Française",
+        "type": "movie"
+      },
+      {
+        "id": 826953,
+        "posterPath": "/gXyv8pAHhJGhTS1MkQf96VHUAVO.jpg",
+        "title": "Better Nate Than Ever",
+        "type": "movie"
+      },
+      {
+        "id": 744653,
+        "posterPath": "/jbnazCHr8S2l2glyvjPTpa4NbEw.jpg",
+        "title": "The Thursday Murder Club",
+        "type": "movie"
+      },
+      {
+        "id": 198306,
+        "posterPath": "/zaMDxdza6goInr1dnKdRRhIn6Aq.jpg",
+        "title": "Ricky Gervais Live: Animals",
+        "type": "movie"
+      },
+      {
+        "id": 23319,
+        "posterPath": "/jffjpqXw6W9x6etUSYBkMPEQWRY.jpg",
+        "title": "Jerry Seinfeld: I'm Telling You for the Last Time",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -63,7 +171,18 @@
     }
   ],
   "id": 1851607,
-  "keywords": [],
+  "keywords": [
+    "theater play",
+    "borderline personality disorder",
+    "psychiatry",
+    "theater",
+    "drama",
+    "comedy",
+    "duet",
+    "black comedy",
+    "mad story",
+    "therapeutic comedy"
+  ],
   "languages": [
     {
       "code": "fr",
@@ -72,9 +191,10 @@
   ],
   "originalTitle": "Borderline",
   "overview": "",
-  "popularity": 1.4607,
-  "posterPath": "/niDkf2rIGLkCaI8cxeBJkYGpKDg.jpg",
-  "rating": 0,
+  "popularity": 3.1608,
+  "posterPath": "/mrckhKoL7ziPK2L9L6CtUGqNuWu.jpg",
+  "primaryTrailer": null,
+  "rating": 6.5,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -99,7 +219,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -107,6 +227,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 0,
+  "voteCount": 2,
   "watchProviders": {}
 }

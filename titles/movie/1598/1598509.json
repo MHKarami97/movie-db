@@ -25,7 +25,100 @@
   "externalIds": {
     "imdbId": "tt39285140"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/aOU07Yzx08BBq0vrfq0r4prbII7.jpg",
+      "/z6FyQLqaK9x1MUEpRYgUbetJfzL.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Brian Klein"
+    ],
+    "networks": [],
+    "posters": [
+      "/39flGRy4WiQIoNfTQwIKMxADk3K.jpg",
+      "/xVGmSm33XTLoxSBUqHaC1eL0p1g.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 16156,
+        "posterPath": "/uKuAGLz9eUWw3tnuXPRChpK7lYI.jpg",
+        "title": "Sarah Silverman: Jesus Is Magic",
+        "type": "movie"
+      },
+      {
+        "id": 1208476,
+        "posterPath": "/i4fbnHXE7qW6AT41xv9XLekvJeZ.jpg",
+        "title": "Ricky Gervais: Armageddon",
+        "type": "movie"
+      },
+      {
+        "id": 459295,
+        "posterPath": "/bvTyPBdS4tiJ4Nv2zPnT9kAjSoD.jpg",
+        "title": "Sarah Silverman: A Speck of Dust",
+        "type": "movie"
+      },
+      {
+        "id": 17159,
+        "posterPath": "/irVU3PHIdg36Rh8tSKnKCdmHLEO.jpg",
+        "title": "Eddie Murphy Raw",
+        "type": "movie"
+      },
+      {
+        "id": 508933,
+        "posterPath": "/mTGuQL74RnxHvTUmBTIAR4h2xmL.jpg",
+        "title": "Ricky Gervais: Humanity",
+        "type": "movie"
+      },
+      {
+        "id": 230170,
+        "posterPath": "/y0lI9LAOCMh04u8Z5CMPZwGNKLe.jpg",
+        "title": "Sarah Silverman: We Are Miracles",
+        "type": "movie"
+      },
+      {
+        "id": 1662958,
+        "posterPath": "/7HDsSxJ4Vve54cNmpk7Qtmai77n.jpg",
+        "title": "Louis C.K.: Ridiculous",
+        "type": "movie"
+      },
+      {
+        "id": 185574,
+        "posterPath": "/4roFbQgNik1M8oTN7anqihfNF2i.jpg",
+        "title": "Louis C.K.: Oh My God",
+        "type": "movie"
+      },
+      {
+        "id": 1262852,
+        "posterPath": "/5ntu2EZsk1HDaV7OjhZJT7OumSt.jpg",
+        "title": "Jimmy Carr: Natural Born Killer",
+        "type": "movie"
+      },
+      {
+        "id": 1065890,
+        "posterPath": "/hGTJfBzS8rpNQiitbg6ZnwnD6um.jpg",
+        "title": "Chris Rock: Selective Outrage",
+        "type": "movie"
+      },
+      {
+        "id": 1244705,
+        "posterPath": "/qiLCOoJoMrheVzbgrurjp57upf8.jpg",
+        "title": "Adam Sandler: Love You",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Sarah Millican"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -43,8 +136,17 @@
   ],
   "originalTitle": "Sarah Millican: Late Bloomer",
   "overview": "When Sarah Millican was a bairn, she wouldn't say boo to a goose. Quiet at school, not many friends, no boobs 'til she was 16. Now? NOW she is loud, with good friends, a cracking rack and goose booing all over the shop. In Sarah's seventh stand-up special, she explores how one became the other. Plus, lots of stuff about dinners and lady gardens.",
-  "popularity": 0.8134,
+  "popularity": 0.856,
   "posterPath": "/39flGRy4WiQIoNfTQwIKMxADk3K.jpg",
+  "primaryTrailer": {
+    "key": "AQqbh1GqDXw",
+    "language": "en",
+    "name": "Late Bloomer: Out Now! | Sarah Millican",
+    "official": false,
+    "publishedAt": "2025-12-15",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 5.2,
   "regionGaps": {
     "AE": {
@@ -74,7 +176,7 @@
     }
   },
   "runtime": 93,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Laugh at her, with her, beside her.",
   "theatricalDate": null,
@@ -84,14 +186,20 @@
   "videos": [
     {
       "key": "AQqbh1GqDXw",
+      "language": "en",
       "name": "Late Bloomer: Out Now! | Sarah Millican",
       "official": false,
+      "publishedAt": "2025-12-15",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "mG6v-gdY1l8",
+      "language": "en",
       "name": "Plants Make The WORST Christmas Presents | Sarah Millican Late Bloomer",
       "official": false,
+      "publishedAt": "2025-12-13",
+      "size": 1080,
       "type": "Clip"
     }
   ],

@@ -50,7 +50,115 @@
   "externalIds": {
     "imdbId": "tt36975519"
   },
-  "fetchedAt": 1793504874718,
+  "extra": {
+    "backdrops": [
+      "/zQmaXGt8MYNRZaV2YVqkFbCoTWq.jpg",
+      "/pgQp8PsOGdphffXw6E29dBEBmiS.jpg",
+      "/kLkUwf90gvDkwR9eBZnQlPo5Rsh.jpg",
+      "/xXI4piYkUQF006FdndPHSJJg60B.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Peter Stylianou"
+    ],
+    "networks": [],
+    "posters": [
+      "/akMSRVUZRBZlR9nzbEhRPoQ4xSu.jpg",
+      "/ktaGbNySsx0csWYRZJIGda27DL7.jpg",
+      "/oUHs4mwfNfe8oatqKwOFT9YvuZ1.jpg",
+      "/4tcrxmlqn8HP5pInFbmth7ySgoB.jpg",
+      "/57Z6qoRvmWhGkqu6XGIedK53Bx2.jpg",
+      "/hdRtSO9u0qzBZvOZLWHRU28oi9v.jpg",
+      "/i8qNQYULnnWLl74HFkzczAkh5yh.jpg",
+      "/eOrj7u1RkZNaPullH8rOFIFFT4g.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 347548,
+        "posterPath": "/lz6G41YdOK1CO2qOkoBe6cudofb.jpg",
+        "title": "Containment",
+        "type": "movie"
+      },
+      {
+        "id": 13059,
+        "posterPath": "/qRs8osQJZLItwQER2bzuuK9A0sp.jpg",
+        "title": "The Signal",
+        "type": "movie"
+      },
+      {
+        "id": 715123,
+        "posterPath": "/bXLVZGgLgd7OwbfP6fC5GCfrxuD.jpg",
+        "title": "Books of Blood",
+        "type": "movie"
+      },
+      {
+        "id": 846778,
+        "posterPath": "/uNzgeMetu9l4q9NDw7gtiUFwPOJ.jpg",
+        "title": "Margaux",
+        "type": "movie"
+      },
+      {
+        "id": 976720,
+        "posterPath": "/etvK8ni1adjXU8obDpdUxTTQT6n.jpg",
+        "title": "Vesper",
+        "type": "movie"
+      },
+      {
+        "id": 589594,
+        "posterPath": "/3zeEoWFqz5piolP0TQSIIsm6x8U.jpg",
+        "title": "Abduction",
+        "type": "movie"
+      },
+      {
+        "id": 628866,
+        "posterPath": "/rK2gW2kOIC5hG3JjVB81vU9v8gC.jpg",
+        "title": "The Return",
+        "type": "movie"
+      },
+      {
+        "id": 52015,
+        "posterPath": "/t1xEEYHO9ey8gxiIhDwNkOR39kD.jpg",
+        "title": "Stake Land",
+        "type": "movie"
+      },
+      {
+        "id": 614205,
+        "posterPath": "/quplqArDwiRV9sn3kl8gH8u29nA.jpg",
+        "title": "Dark Light",
+        "type": "movie"
+      },
+      {
+        "id": 740903,
+        "posterPath": "/jEuKhYfeS4dz0uQj1yTZ2Gl8yNH.jpg",
+        "title": "The Unhealer",
+        "type": "movie"
+      },
+      {
+        "id": 1141182,
+        "posterPath": "/dQdIj2OYELhLzECWONY932wGRxA.jpg",
+        "title": "Die Alone",
+        "type": "movie"
+      },
+      {
+        "id": 934194,
+        "posterPath": "/fmmRFQtsRrNOpmcfoxVIyE1LxxT.jpg",
+        "title": "Slash/Back",
+        "type": "movie"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Sierbahnn",
+        "content": "This was an interesting take on the body swap horror genre, and I think they pulled it off quite well. The characters are distinct enough for you to engage with them. They are fun to watch, and the premise is enticing and scary. The twists and turns feel earned, and the movie is technically proficient in its production. Overall, I was very happy to watch this, and I recommend it to all other horror fans.",
+        "url": "https://www.themoviedb.org/review/6abebc1e5149e14d33e143f5"
+      }
+    ],
+    "writers": [
+      "Peter Stylianou"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -80,8 +188,9 @@
   ],
   "originalTitle": "The Nice Ones",
   "overview": "When Kate joins her boyfriend’s friends at a remote countryside retreat, old wounds resurface as strange lights appear in the sky. As unease grows, members of the group begin to change—becoming unnervingly calm, kind, and “nice.” Dismissed as unstable, Kate struggles to convince the others something is wrong before the force behind it spreads.",
-  "popularity": 1.2509,
+  "popularity": 0.8343,
   "posterPath": "/akMSRVUZRBZlR9nzbEhRPoQ4xSu.jpg",
+  "primaryTrailer": null,
   "rating": 5.7,
   "regionGaps": {
     "AE": {
@@ -111,23 +220,46 @@
     }
   },
   "runtime": 89,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "The Nice Ones",
   "translations": {},
   "type": "movie",
-  "videos": [
-    {
-      "key": "LONOyoDBw-M",
-      "name": "THE NICE ONES Official Trailer - A Haunting Psychological Thriller",
-      "official": true,
-      "type": "Trailer"
-    }
-  ],
+  "videos": [],
   "voteCount": 13,
   "watchProviders": {
+    "GB": {
+      "ads": [],
+      "buy": [
+        {
+          "id": 2,
+          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name": "Apple TV Store"
+        },
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        }
+      ],
+      "flatrate": [],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1767073-the-nice-ones/watch?locale=GB",
+      "rent": [
+        {
+          "id": 2,
+          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name": "Apple TV Store"
+        },
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        }
+      ]
+    },
     "US": {
       "ads": [],
       "buy": [

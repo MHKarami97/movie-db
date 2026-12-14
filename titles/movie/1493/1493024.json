@@ -84,7 +84,99 @@
     "imdbId": "tt35994346",
     "wikidataId": "Q138659874"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/osy9gN2bm40IP6PHoYqLfntQgwY.jpg",
+      "/y0GgSi81f9tu2Lkb9s8qijr4EFL.jpg",
+      "/mK4nWmKeVtV9uQuMwvkZZ2GtERz.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Rocco Papaleo"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 57251,
+        "posterPath": "/kJENjmJmISO5AV2Ogu9wGy62Ldq.jpg",
+        "title": "Tickets",
+        "type": "movie"
+      },
+      {
+        "id": 1462322,
+        "posterPath": "/47RDKaRioCui7HUfzp0ddx9Wrom.jpg",
+        "title": "The Last One for the Road",
+        "type": "movie"
+      },
+      {
+        "id": 419459,
+        "posterPath": "/p7RVsyi67S95RyNJjX99E1MaOsA.jpg",
+        "title": "Landline",
+        "type": "movie"
+      },
+      {
+        "id": 27834,
+        "posterPath": "/qembyZYP4BSGoh9djmh8ga2nVfG.jpg",
+        "title": "CQ",
+        "type": "movie"
+      },
+      {
+        "id": 261036,
+        "posterPath": "/4DpIWptBtqyeZD1mNS25N1XeZgI.jpg",
+        "title": "Match",
+        "type": "movie"
+      },
+      {
+        "id": 380225,
+        "posterPath": "/pSVdOFu22jGWRHyCoJwIJTYuDBD.jpg",
+        "title": "Like Crazy",
+        "type": "movie"
+      },
+      {
+        "id": 259956,
+        "posterPath": "/h2V85AL6bt5jQi7rLHKy9CSLlFd.jpg",
+        "title": "About Alex",
+        "type": "movie"
+      },
+      {
+        "id": 1220515,
+        "posterPath": "/uDMrdPAQHjvbSxFiYrWWVE3dYrD.jpg",
+        "title": "Treasure",
+        "type": "movie"
+      },
+      {
+        "id": 1541477,
+        "posterPath": "/4Gw8ukw5aAUP1uzNtYZ0CNTUy5A.jpg",
+        "title": "You, Me, Us",
+        "type": "movie"
+      },
+      {
+        "id": 88057,
+        "posterPath": "/lRDn3rLSYPiLPurOOWYy3iCMFet.jpg",
+        "title": "A Beginner's Guide to Endings",
+        "type": "movie"
+      },
+      {
+        "id": 829774,
+        "posterPath": "/zXr6AziPii0NFpbTANNpLrOPxRP.jpg",
+        "title": "Somewhere in Queens",
+        "type": "movie"
+      },
+      {
+        "id": 671318,
+        "posterPath": "/n5nH4IcSmlYgAil6NOVvn6d35BH.jpg",
+        "title": "¿Y cómo es él?",
+        "type": "movie"
+      }
+    ],
+    "revenue": 734116,
+    "reviews": [],
+    "writers": [
+      "Rocco Papaleo"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -106,8 +198,9 @@
   ],
   "originalTitle": "Il Bene Comune",
   "overview": "A tour guide and a failed actress accompany four inmates to the Pollino massif, in search of the centuries-old Bosnian pine, a symbol of resilience. The journey quickly becomes a journey of transformation, filled with encounters and changes, punctuated by a music that takes shape step by step, becoming a collective voice capable of bringing together diverse bodies, emotions, and stories. In a harsh yet beautiful landscape, punctuated by unexpected solidarity, fragments of complex lives emerge, along with open wounds and a profound need to be seen and heard. Talking, singing, and naming what has been experienced becomes a way to release tensions and rediscover a sense of belonging, at least until a sudden event calls everything into question. Because, sometimes, sharing one's story is already a first step toward something bigger.",
-  "popularity": 0.7322,
+  "popularity": 0.7347,
   "posterPath": "/nUMekW0Zs12SniJuo1L1V9OypUd.jpg",
+  "primaryTrailer": null,
   "rating": 6.2,
   "regionGaps": {
     "AE": {
@@ -133,7 +226,7 @@
   },
   "releaseDates": {},
   "runtime": 103,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -141,6 +234,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 51,
+  "voteCount": 53,
   "watchProviders": {}
 }

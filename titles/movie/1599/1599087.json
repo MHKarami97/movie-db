@@ -18,14 +18,107 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-01-27",
   "externalIds": {
     "imdbId": "tt39151076"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/cRxkvkJi9dK19bei89r7CYZYyH6.jpg",
+      "/pN58gt918LynwwLuskELiyemVku.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Royale Watkins"
+    ],
+    "homepage": "https://www.netflix.com/title/81900681",
+    "networks": [],
+    "posters": [
+      "/4vnxJozxtK9K65UYXH2RNsE2Edo.jpg",
+      "/8FakVhJ29TxiTYrbooUeihT577C.jpg",
+      "/ukusUb3I4YnuTfkfryhh2nacq06.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 17159,
+        "posterPath": "/irVU3PHIdg36Rh8tSKnKCdmHLEO.jpg",
+        "title": "Eddie Murphy Raw",
+        "type": "movie"
+      },
+      {
+        "id": 1244705,
+        "posterPath": "/qiLCOoJoMrheVzbgrurjp57upf8.jpg",
+        "title": "Adam Sandler: Love You",
+        "type": "movie"
+      },
+      {
+        "id": 517596,
+        "posterPath": "/ykIpbOWvqx3Jz6oMFss5ldIVkfU.jpg",
+        "title": "Adam Sandler: 100% Fresh",
+        "type": "movie"
+      },
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 185574,
+        "posterPath": "/4roFbQgNik1M8oTN7anqihfNF2i.jpg",
+        "title": "Louis C.K.: Oh My God",
+        "type": "movie"
+      },
+      {
+        "id": 459295,
+        "posterPath": "/bvTyPBdS4tiJ4Nv2zPnT9kAjSoD.jpg",
+        "title": "Sarah Silverman: A Speck of Dust",
+        "type": "movie"
+      },
+      {
+        "id": 355178,
+        "posterPath": "/bZji0NPuue5QkO9K5ypvb4CoRnj.jpg",
+        "title": "Amy Schumer: Live at the Apollo",
+        "type": "movie"
+      },
+      {
+        "id": 1195988,
+        "posterPath": "/hnSCLaB4phSI2B4I3ErUlQ1IGLN.jpg",
+        "title": "Matt Rife: Natural Selection",
+        "type": "movie"
+      },
+      {
+        "id": 1262852,
+        "posterPath": "/5ntu2EZsk1HDaV7OjhZJT7OumSt.jpg",
+        "title": "Jimmy Carr: Natural Born Killer",
+        "type": "movie"
+      },
+      {
+        "id": 1215439,
+        "posterPath": "/AfRIwykHu9taHgq9DHktdwVLmWC.jpg",
+        "title": "Dave Chappelle: The Dreamer",
+        "type": "movie"
+      },
+      {
+        "id": 1662958,
+        "posterPath": "/7HDsSxJ4Vve54cNmpk7Qtmai77n.jpg",
+        "title": "Louis C.K.: Ridiculous",
+        "type": "movie"
+      },
+      {
+        "id": 624932,
+        "posterPath": "/onTLKNYvTQ7f86LQZEj6EAUmpjt.jpg",
+        "title": "Dave Chappelle: Sticks & Stones",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -34,7 +127,9 @@
     }
   ],
   "id": 1599087,
-  "keywords": [],
+  "keywords": [
+    "stand-up comedy"
+  ],
   "languages": [
     {
       "code": "en",
@@ -43,8 +138,17 @@
   ],
   "originalTitle": "Mike Epps: Delusional",
   "overview": "Follows comedian Mike Epps as he discusses how a little delusion and a lot of hustle made him a star.",
-  "popularity": 0.5264,
+  "popularity": 0.4071,
   "posterPath": "/4vnxJozxtK9K65UYXH2RNsE2Edo.jpg",
+  "primaryTrailer": {
+    "key": "71JUpIa8y6s",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-01-15",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.4,
   "regionGaps": {
     "AE": {
@@ -74,7 +178,7 @@
     }
   },
   "runtime": 60,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -84,8 +188,11 @@
   "videos": [
     {
       "key": "71JUpIa8y6s",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-01-15",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

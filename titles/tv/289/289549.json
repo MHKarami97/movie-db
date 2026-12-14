@@ -29,7 +29,7 @@
       "character": "Heidi",
       "id": 1252533,
       "name": "Sophia Di Martino",
-      "profilePath": "/qZdFp18btpQJfDoknxr7DgfRpcB.jpg"
+      "profilePath": "/lBOtTkMnpz3yMT1msq60aDLtMhs.jpg"
     },
     {
       "character": "Keith",
@@ -60,6 +60,12 @@
       "id": 6975,
       "name": "Meera Syal",
       "profilePath": "/xjndtTD7lIvuCSMtAYBQtTVwMGV.jpg"
+    },
+    {
+      "character": "Moira",
+      "id": 1650191,
+      "name": "Andrene Ward-Hammond",
+      "profilePath": "/w47gGojio6d18H52DZqamcNA0bL.jpg"
     }
   ],
   "companies": [
@@ -145,7 +151,105 @@
     "imdbId": "tt36501178",
     "wikidataId": "Q136483311"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/9fpYrcNHi4EasH04Tyn8w0XL3WD.jpg",
+      "/x9rqseBk0ZjylSTOHCMQbbtCDge.jpg",
+      "/fXKFh2oPlvgsL8yXN7hVBDCH5Am.jpg"
+    ],
+    "creators": [
+      "Will Sharpe"
+    ],
+    "directors": [],
+    "episodesCount": 7,
+    "homepage": "https://tv.apple.com/show/umc.cmc.771mea1fm11ta9k7x8oeocbck",
+    "networks": [
+      "Apple TV"
+    ],
+    "posters": [
+      "/8hMh9CJ3HA2sMbITNKkEInknAS9.jpg",
+      "/mll0yrR9P76gnqg8BAuDY9lLZO0.jpg",
+      "/p0gMJFthaDl2J5HVbO2IRv5R0vy.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 37731,
+        "posterPath": "/b1K4xB1FoExSQiPC92Euosa1trz.jpg",
+        "title": "Mr. Young",
+        "type": "tv"
+      },
+      {
+        "id": 124010,
+        "posterPath": "/8psLGtFzTMYCXxUNMpMOCB6doPn.jpg",
+        "title": "How I Met Your Father",
+        "type": "tv"
+      },
+      {
+        "id": 64254,
+        "posterPath": "/AcJM86PhgHAfbrF4dMKBaqO3cHV.jpg",
+        "title": "Master of None",
+        "type": "tv"
+      },
+      {
+        "id": 2291,
+        "posterPath": "/7pZFzfDJDxKvOpOdOKy1Z5hfiHp.jpg",
+        "title": "Smart Guy",
+        "type": "tv"
+      },
+      {
+        "id": 42032,
+        "posterPath": "/qal0vTHLsZfPKlSrmOX56sYKGUV.jpg",
+        "title": "Tyler Perry's For Better or Worse",
+        "type": "tv"
+      },
+      {
+        "id": 100883,
+        "posterPath": "/hd5fnBixab6IzfUwjC5wfdbX3eM.jpg",
+        "title": "Never Have I Ever",
+        "type": "tv"
+      },
+      {
+        "id": 96734,
+        "posterPath": "/6OTZ66ZlJvOVb5A8ALiPzTD0n3H.jpg",
+        "title": "High Fidelity",
+        "type": "tv"
+      },
+      {
+        "id": 94686,
+        "posterPath": "/9UtwdSXDkDMvqAdMJsbB8JLlBEH.jpg",
+        "title": "Tyler Perry's Sistas",
+        "type": "tv"
+      },
+      {
+        "id": 61637,
+        "posterPath": "/efMjjsthjr7UDsc3ab7DVUZNY3N.jpg",
+        "title": "Togetherness",
+        "type": "tv"
+      },
+      {
+        "id": 116450,
+        "posterPath": "/2b6E0pN19IGsmxSv6HyTKydKKdb.jpg",
+        "title": "And Just Like That…",
+        "type": "tv"
+      },
+      {
+        "id": 103783,
+        "posterPath": "/vxzWAyNw7T7r7a6aQdPe2bahMPh.jpg",
+        "title": "Little Voice",
+        "type": "tv"
+      },
+      {
+        "id": 47813,
+        "posterPath": "/eFBfQIouobewXiw5g1fWwwNt7t0.jpg",
+        "title": "Cuckoo",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [
     {
@@ -158,7 +262,12 @@
     }
   ],
   "id": 289549,
-  "keywords": [],
+  "keywords": [
+    "child prodigy",
+    "romcom",
+    "romance",
+    "thirty something"
+  ],
   "languages": [
     {
       "code": "en",
@@ -195,8 +304,9 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Prodigies",
   "overview": "Didi and Ren have been together since they were nine-year-old geniuses. Now in their early thirties and engaged to be married, they begin to wonder if they've settled for a life—and love—that's less than extraordinary.",
-  "popularity": 3.0939,
+  "popularity": 3.6131,
   "posterPath": "/8hMh9CJ3HA2sMbITNKkEInknAS9.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -235,7 +345,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2027-02-10",

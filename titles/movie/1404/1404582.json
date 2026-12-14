@@ -60,6 +60,12 @@
       "id": 2741979,
       "name": "Olga Navalón",
       "profilePath": null
+    },
+    {
+      "character": "Fotógrafa",
+      "id": 5859085,
+      "name": "Marina Redondo",
+      "profilePath": "/2igCFFRogdg9755VpMdf3z5m16a.jpg"
     }
   ],
   "companies": [
@@ -112,7 +118,104 @@
     "imdbId": "tt36629723",
     "wikidataId": "Q139592715"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/huyaaVZ46OboFSEr86UEoNc3ImW.jpg",
+      "/hwIDq8eIPNwdntgXcgSaAOVK1Pl.jpg",
+      "/93TwicSa63Lb5ZNsQESAtJfzUoS.jpg",
+      "/x0LDdHXP8YifFx4l5I7bZH3j4ee.jpg",
+      "/vV5cKQW2KGcWIXjbiVns4DWaXsb.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Laïla Marrakchi"
+    ],
+    "networks": [],
+    "posters": [
+      "/nKjDDlCII7M4VoGr1nlAl5UwwVz.jpg",
+      "/bmbByWoxekliIIo465ox8I63sJw.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 472500,
+        "posterPath": "/46rCwwajqDkruT2cJyW1DWhyJrv.jpg",
+        "title": "End of Sentence",
+        "type": "movie"
+      },
+      {
+        "id": 15397,
+        "posterPath": "/cPoiPR15ylyBCNIr9zmUAzEb1Jm.jpg",
+        "title": "I Am David",
+        "type": "movie"
+      },
+      {
+        "id": 77221,
+        "posterPath": "/9ikn974ObBFOnIre7JE4tDwQnGd.jpg",
+        "title": "Black Gold",
+        "type": "movie"
+      },
+      {
+        "id": 1636891,
+        "posterPath": "/kQbmqipH7YvmILnB0PF8faOEcUp.jpg",
+        "title": "Mexicali",
+        "type": "movie"
+      },
+      {
+        "id": 741067,
+        "posterPath": "/elZ6JCzSEvFOq4gNjNeZsnRFsvj.jpg",
+        "title": "Welcome to Sudden Death",
+        "type": "movie"
+      },
+      {
+        "id": 23305,
+        "posterPath": "/wXYKA6s6iFSYerh0nwb2zySFKvB.jpg",
+        "title": "The Warrior",
+        "type": "movie"
+      },
+      {
+        "id": 480823,
+        "posterPath": "/vaZgso4P0wW9IsXTzpOtfU0UxbD.jpg",
+        "title": "Dirt",
+        "type": "movie"
+      },
+      {
+        "id": 785522,
+        "posterPath": "/e8yxFPOvNmhlfUXBqiNvvpMI4t5.jpg",
+        "title": "Skater Girl",
+        "type": "movie"
+      },
+      {
+        "id": 1116488,
+        "posterPath": "/f2YbkFMN27uqAWqmWZmfj3CE1tF.jpg",
+        "title": "The Shepherd",
+        "type": "movie"
+      },
+      {
+        "id": 718633,
+        "posterPath": "/axibOQF9QnThrr8M37ufAYurP4R.jpg",
+        "title": "Bruised",
+        "type": "movie"
+      },
+      {
+        "id": 287628,
+        "posterPath": "/qixAor6q0GDPXcMEVgVi2fnWMb9.jpg",
+        "title": "Theeb",
+        "type": "movie"
+      },
+      {
+        "id": 1000475,
+        "posterPath": "/bAKCbByXeZ9UyFKIR04ry4fCQX3.jpg",
+        "title": "River Wild",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Laïla Marrakchi",
+      "Delphine Agut"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -136,9 +239,37 @@
       "name": "Spanish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Hajar Graigaa",
+      "Nisrin Erradi",
+      "Fatima Attif"
+    ],
+    "awards": "1 nomination total",
+    "country": "France, Spain, Morocco, Belgium",
+    "director": "Laïla Marrakchi",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt36629723",
+    "imdbRating": 5.7,
+    "imdbVotes": 20,
+    "language": "Arabic, Spanish",
+    "plot": "Two young women leave their native Morocco to work a season picking strawberries in Spain, until abuse and harassment shatter their hopes. Supported by a Spanish lawyer, they must decide whether to speak out against a powerful sys...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZmM4OTE5MmYtNzUxMC00OTBjLWEzZWQtMDQzNjcyOWVhMmMyXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "released": "18 May 2026",
+    "runtimeMinutes": 101,
+    "writers": [
+      "Delphine Agut",
+      "Laïla Marrakchi"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "La más dulce",
   "overview": "Hasna and Meriem leave their native Morocco to work a season picking strawberries in Spain, until abuse and harassment shatter their hopes. Supported by a Spanish lawyer, they must decide whether to speak out against a powerful system.",
-  "popularity": 0.8636,
+  "popularity": 0.9861,
   "posterPath": "/nKjDDlCII7M4VoGr1nlAl5UwwVz.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -166,7 +297,7 @@
   },
   "releaseDates": {},
   "runtime": 101,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

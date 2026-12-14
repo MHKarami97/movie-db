@@ -87,6 +87,38 @@
         "overview": "",
         "stillPath": null,
         "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-14",
+        "episodeNumber": 9,
+        "name": "Episode 9",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-21",
+        "episodeNumber": 10,
+        "name": "Episode 10",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-31",
+        "episodeNumber": 11,
+        "name": "Episode 11",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2027-01-16",
+        "episodeNumber": 12,
+        "name": "Episode 12",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
       }
     ]
   },
@@ -96,7 +128,87 @@
     "instagramId": "endirectdelunivers",
     "wikidataId": "Q3053536"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/s7BhhFlpat7KyglYSmL9swKmPKN.jpg",
+      "/gTzaf8UQKBQTyKjpVl1Vbf7JflI.jpg",
+      "/9OHjZoPIxFWQQNnL19fw9xytKz2.jpg",
+      "/gkcX9nET3NxChEA7jaynrw7dCTG.jpg",
+      "/lrerxFyGF5aMa3IPPuD9k42NjKh.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Jean-François Blais"
+    ],
+    "episodesCount": 227,
+    "homepage": "http://ici.radio-canada.ca/tele/en-direct-de-l-univers/site",
+    "lastAirDate": "2026-10-24",
+    "networks": [
+      "ICI Radio-Canada Télé"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 82873,
+        "posterPath": "/sBix25bie9UQFzbarN51DpFO5ky.jpg",
+        "title": "The Kelly Clarkson Show",
+        "type": "tv"
+      },
+      {
+        "id": 2261,
+        "posterPath": "/uSvET5YUvHNDIeoCpErrbSmasFb.jpg",
+        "title": "The Tonight Show Starring Johnny Carson",
+        "type": "tv"
+      },
+      {
+        "id": 9890,
+        "posterPath": "/uDkndfnwbEGeSY4YmZbTRg4U5RQ.jpg",
+        "title": "The Dick Cavett Show",
+        "type": "tv"
+      },
+      {
+        "id": 2225,
+        "posterPath": "/oZ7fBwLRgKYyJcliFOfp03xv6Mk.jpg",
+        "title": "Who Wants to Be a Millionaire?",
+        "type": "tv"
+      },
+      {
+        "id": 4020,
+        "posterPath": "/1v9PXvumKXZT9AKzNjqdAADNPKS.jpg",
+        "title": "8 Out of 10 Cats",
+        "type": "tv"
+      },
+      {
+        "id": 46732,
+        "posterPath": "/nwcFFwWc0CYKW95ytYQqtC5D3sa.jpg",
+        "title": "MTV Video Music Awards",
+        "type": "tv"
+      },
+      {
+        "id": 64711,
+        "posterPath": "/qCSXMlSNtgqTkrAYzK9dWPS7hHR.jpg",
+        "title": "StarTalk with Neil deGrasse Tyson",
+        "type": "tv"
+      },
+      {
+        "id": 259383,
+        "posterPath": "/hLEfmXVsChXKRA8Kxb5J37IhDgr.jpg",
+        "title": "Cobra Kai: Inside the Dojo",
+        "type": "tv"
+      },
+      {
+        "id": 98069,
+        "posterPath": "/kaCjmS5tyAcfCrcdKuqxQ1CwvZ9.jpg",
+        "title": "Crisis Aftermath",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 18,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -105,7 +217,10 @@
     }
   ],
   "id": 73817,
-  "keywords": [],
+  "keywords": [
+    "celebrity",
+    "variety show"
+  ],
   "languages": [
     {
       "code": "fr",
@@ -113,18 +228,18 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-24",
-    "episodeNumber": 6,
-    "id": 7951504,
-    "name": "Episode 6",
+    "airDate": "2026-11-21",
+    "episodeNumber": 10,
+    "id": 8103845,
+    "name": "Episode 10",
     "overview": "",
     "seasonNumber": 18
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-10-31",
-    "episodeNumber": 7,
-    "id": 7982943,
-    "name": "Episode 7",
+    "airDate": "2026-12-31",
+    "episodeNumber": 11,
+    "id": 8252073,
+    "name": "Episode 11",
     "overview": "",
     "seasonNumber": 18
   },
@@ -147,8 +262,9 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "En direct de l'univers",
   "overview": "",
-  "popularity": 27.1024,
+  "popularity": 12.281,
   "posterPath": "/4fjas6de3ElKhe1HwNYDUwH1Q23.jpg",
+  "primaryTrailer": null,
   "rating": 1,
   "regionGaps": {
     "AE": {
@@ -187,11 +303,11 @@
     }
   },
   "runtime": 44,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2012-12-31",
-      "episodeCount": 20,
+      "episodeCount": 21,
       "name": "Specials",
       "overview": "",
       "posterPath": null,
@@ -335,7 +451,7 @@
     },
     {
       "airDate": "2026-09-19",
-      "episodeCount": 8,
+      "episodeCount": 12,
       "name": "Season 18",
       "overview": "",
       "posterPath": null,

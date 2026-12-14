@@ -68,7 +68,102 @@
   "externalIds": {
     "imdbId": "tt42483037"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/izU1W6ljGsjoSpBC1SSyl72112f.jpg",
+      "/1VWmNG3oXpBh7gQBR7rmdqGEvEs.jpg",
+      "/wEbpWvX8fOlrZGflUud791zexTB.jpg",
+      "/1ClO3G02nreh4IBzlzUcjKi8djX.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Nathanaël Guedj",
+      "Adrien Piquet-Gauthier"
+    ],
+    "homepage": "https://www.primevideo.com/detail/0N1OJMWCMCIPNRCKSIPBLPSOAM",
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 746333,
+        "posterPath": "/Aie2kiYOUgZeakpshM2N64PKof1.jpg",
+        "title": "Superwho?",
+        "type": "movie"
+      },
+      {
+        "id": 10222,
+        "posterPath": "/tXSD8U5aVdGscQNcyY6C2ANVEuh.jpg",
+        "title": "Kickboxer",
+        "type": "movie"
+      },
+      {
+        "id": 1077280,
+        "posterPath": "/ff9iMXJjtRdm58nRzM88sNr5CTu.jpg",
+        "title": "Die Hart",
+        "type": "movie"
+      },
+      {
+        "id": 637157,
+        "posterPath": "/tzg5AEEu1T7nFOCq4gKbGBObhdk.jpg",
+        "title": "The Main Event",
+        "type": "movie"
+      },
+      {
+        "id": 11891,
+        "posterPath": "/gVsZ1hsJ9g11oCCav4N8ccp9bRw.jpg",
+        "title": "Kung Pow: Enter the Fist",
+        "type": "movie"
+      },
+      {
+        "id": 1168190,
+        "posterPath": "/gbVwHl4YPSq6BcC92TQpe7qUTh6.jpg",
+        "title": "The Wrecking Crew",
+        "type": "movie"
+      },
+      {
+        "id": 10074,
+        "posterPath": "/jRkt03dXCVKnbvcQm3ygU1cjg9Y.jpg",
+        "title": "Hot Rod",
+        "type": "movie"
+      },
+      {
+        "id": 731738,
+        "posterPath": "/x54tAgLfS51fO5EcipNJJ9tfSRK.jpg",
+        "title": "The Paper Tigers",
+        "type": "movie"
+      },
+      {
+        "id": 879444,
+        "posterPath": "/8XF5EIDUOZv1p9orukdyERvv2Qn.jpg",
+        "title": "Accident Man: Hitman's Holiday",
+        "type": "movie"
+      },
+      {
+        "id": 1340102,
+        "posterPath": "/ezFIXWTbIXlBuZ4kKgto4N3i3of.jpg",
+        "title": "Lion Fist",
+        "type": "movie"
+      },
+      {
+        "id": 2085,
+        "posterPath": "/bOpkcuJPhdZ4Re31oUS93H4uuM3.jpg",
+        "title": "Romeo Must Die",
+        "type": "movie"
+      },
+      {
+        "id": 6283,
+        "posterPath": "/aqBPrWOzXEO3rWEk3DYTHBjXNZb.jpg",
+        "title": "MouseHunt",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Nathanaël Guedj",
+      "Adrien Piquet-Gauthier"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -81,7 +176,16 @@
     }
   ],
   "id": 1566481,
-  "keywords": [],
+  "keywords": [
+    "fight",
+    "loser",
+    "family relationships",
+    "mixed martial arts (mma)",
+    "brothers",
+    "emotion",
+    "absurdity",
+    "dagestan"
+  ],
   "languages": [
     {
       "code": "fr",
@@ -90,8 +194,9 @@
   ],
   "originalTitle": "Marave",
   "overview": "It follows Manolo, a gentle, naive fairground worker. When their father gets sick, Manolo reunites with his older brother Georges, a con man who abandoned the family twenty years ago. Desperate to prove he is not a failure, Georges schemes to turn the physically strong Manolo into an MMA (Mixed Martial Arts) champion.",
-  "popularity": 0.9932,
+  "popularity": 0.809,
   "posterPath": "/7BtD77o0O3v2jlIXpGrR4GKGtMk.jpg",
+  "primaryTrailer": null,
   "rating": 4.8,
   "regionGaps": {
     "AE": {
@@ -117,7 +222,7 @@
   },
   "releaseDates": {},
   "runtime": 92,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -125,6 +230,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 20,
+  "voteCount": 22,
   "watchProviders": {}
 }

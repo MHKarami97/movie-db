@@ -404,25 +404,45 @@
     "44": []
   },
   "externalIds": {},
-  "fetchedAt": 1795117855725,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 44,
+    "networks": [],
+    "posters": [],
+    "recommendations": [],
+    "reviews": [],
+    "seasonsCount": 44,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [],
   "id": 342600,
   "keywords": [],
   "languages": [],
-  "lastEpisodeToAir": null,
+  "lastEpisodeToAir": {
+    "airDate": "2026-12-17",
+    "episodeNumber": 5,
+    "id": 8145838,
+    "name": "Episode 5",
+    "overview": "",
+    "seasonNumber": 1
+  },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-19",
-    "episodeNumber": 1,
-    "id": 8145801,
-    "name": "Episode 1",
+    "airDate": "2026-12-24",
+    "episodeNumber": 6,
+    "id": 8145839,
+    "name": "Episode 6",
     "overview": "",
     "seasonNumber": 1
   },
   "originalTitle": "El taxista multimillonario",
   "overview": "",
-  "popularity": 0.1229,
+  "popularity": 0.358,
   "posterPath": "/cxZLSpiThfZIuHxKCrZCUuAWk4R.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -461,7 +481,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2026-11-19",

@@ -66,7 +66,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2016-05-03",
@@ -216,13 +216,133 @@
         "stillPath": "/aws9MGPulzLBJu9Ah6Vp1EvS9mU.jpg",
         "voteAverage": 6.8
       }
+    ],
+    "12": [
+      {
+        "airDate": null,
+        "episodeNumber": 1,
+        "name": "Episode 1",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      }
     ]
   },
   "externalIds": {
     "imdbId": "tt5665418",
     "wikidataId": "Q24034518"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/icSS65Og4tnXpfNSAA3Q8Mvlot1.jpg",
+      "/44YZBY9eCyVM5nyZAmua6ovD64S.jpg",
+      "/y162EN00vVIEHw3OjSWTLGc9wAp.jpg",
+      "/txPV9Lse8iWrf9OC1YYQFeILkAk.jpg",
+      "/400Cv9wtEj8q6qrEvqHvk4pIkgB.jpg",
+      "/6ZVyx6Da2Mx4PCR6g6WLC6SjrE1.jpg",
+      "/hsYtoLx2vyqhQ1EYsnI2jl3NheP.jpg",
+      "/89YLKSvBNVlKiUUxp8vMOxw3aeY.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [
+      "Mark Cronin"
+    ],
+    "directors": [],
+    "episodesCount": 193,
+    "homepage": "http://www.bravotv.com/below-deck-mediterranean",
+    "lastAirDate": "2026-10-05",
+    "networks": [
+      "Bravo"
+    ],
+    "posters": [
+      "/u88QjNj1xyGwnZMtSZjA9jDNNro.jpg",
+      "/7aL6Wf5EISBYBd0CUV0XJsmhIKM.jpg",
+      "/vYw4XYldLkfmyMaVvAkUylPzwLF.jpg",
+      "/A9BWU4xFJjomsL20TBXEoXnTUCT.jpg",
+      "/me7OXtPRrY7rWSb9tpSazPLcEI9.jpg",
+      "/tuMa7GURff7itpaxqUtVE9XqMFo.jpg",
+      "/5fB4T5L1AiqDrDwsvbNdEe7oexW.jpg",
+      "/suPjkmIggokK3mNZ1TYsZHDblnm.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 65300,
+        "posterPath": "/sOmmcqfsEQqmDWMvgJCKZJOFECr.jpg",
+        "title": "The Real Housewives of Potomac",
+        "type": "tv"
+      },
+      {
+        "id": 110381,
+        "posterPath": "/57DhzlJaKkkx2RlbH7Epb8P8YFJ.jpg",
+        "title": "The Real Housewives of Salt Lake City",
+        "type": "tv"
+      },
+      {
+        "id": 50042,
+        "posterPath": "/xMkYEWMGB7F7YfzJ24DPXoDj8vo.jpg",
+        "title": "Below Deck",
+        "type": "tv"
+      },
+      {
+        "id": 62113,
+        "posterPath": "/imocZNiNbsFua19Z0hidmTbOWv1.jpg",
+        "title": "Shahs of Sunset",
+        "type": "tv"
+      },
+      {
+        "id": 4940,
+        "posterPath": "/cEMlNl2madv94cfsNHbPiFBCaFg.jpg",
+        "title": "Bad Girls Club",
+        "type": "tv"
+      },
+      {
+        "id": 139566,
+        "posterPath": "/fFXa0EJy8FD7chTN7u7YNMHpDDw.jpg",
+        "title": "Selling the OC",
+        "type": "tv"
+      },
+      {
+        "id": 116250,
+        "posterPath": "/wiPeSkj8WaU1A3PL4Y0he0Ouacz.jpg",
+        "title": "Bling Empire",
+        "type": "tv"
+      },
+      {
+        "id": 78533,
+        "posterPath": "/6YH3rdUqxIR07h7ZvyT4jf8ADzi.jpg",
+        "title": "Jersey Shore: Family Vacation",
+        "type": "tv"
+      },
+      {
+        "id": 85904,
+        "posterPath": "/7ABC84sjxDZ5qCmemulT7ItzXhi.jpg",
+        "title": "Temptation Island",
+        "type": "tv"
+      },
+      {
+        "id": 92611,
+        "posterPath": "/rGKdb9afwZSPSAZ2jN2SMf9tthQ.jpg",
+        "title": "RuPaul's Drag Race UK",
+        "type": "tv"
+      },
+      {
+        "id": 155431,
+        "posterPath": "/aVDyuOULmPFAMvTTfZnUr8GDcWa.jpg",
+        "title": "RuPaul's Drag Race UK vs The World",
+        "type": "tv"
+      },
+      {
+        "id": 101046,
+        "posterPath": "/lS53aYWSjx9qHf2RODATEbsX3yZ.jpg",
+        "title": "Making the Cut",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 12,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -231,7 +351,11 @@
     }
   ],
   "id": 66902,
-  "keywords": [],
+  "keywords": [
+    "spin off",
+    "charter",
+    "inspirational"
+  ],
   "languages": [
     {
       "code": "en",
@@ -274,9 +398,10 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "Below Deck Mediterranean",
   "overview": "Follow crew members living and working aboard a 150’ mega-yacht as it undertakes a charter season in the Mediterranean. Providing unparalleled service to wealthy and uncompromising guests is made even more difficult as the team faces everything from love triangles to seeing fellow crew members shockingly cross the line with guests.",
-  "popularity": 20.1228,
+  "popularity": 16.8345,
   "posterPath": "/u88QjNj1xyGwnZMtSZjA9jDNNro.jpg",
-  "rating": 7.7,
+  "primaryTrailer": null,
+  "rating": 7.8,
   "regionGaps": {
     "AE": {
       "digitalDate": "2016-05-03",
@@ -314,7 +439,7 @@
     }
   },
   "runtime": 60,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2016-03-23",
@@ -411,6 +536,14 @@
       "overview": "Set against the dazzling backdrop of Dubrovnik, Croatia along the Adriatic Sea, Capt. Sandy Yawn reunites with Chief Stew Aesha Scott, Bosun Nathan Gallagher and Deckhand Joe Bradley for their third and most unforgettable season together.",
       "posterPath": "/suPjkmIggokK3mNZ1TYsZHDblnm.jpg",
       "seasonNumber": 11
+    },
+    {
+      "airDate": null,
+      "episodeCount": 1,
+      "name": "Season 12",
+      "overview": "",
+      "posterPath": null,
+      "seasonNumber": 12
     }
   ],
   "status": "Returning Series",
@@ -422,12 +555,15 @@
   "videos": [
     {
       "key": "dTjIer2vbQc",
+      "language": "en",
       "name": "SNEAK PEEK: Your First Look at Below Deck Mediterranean Season 9 | Bravo",
       "official": true,
+      "publishedAt": "2024-04-23T18:59:49.000Z",
+      "size": 1080,
       "type": "Teaser"
     }
   ],
-  "voteCount": 65,
+  "voteCount": 66,
   "watchProviders": {
     "GB": {
       "ads": [],
@@ -458,11 +594,6 @@
           "id": 296,
           "logoPath": "/7j9bf0UmdxxmZtPsLggYLnGqrqS.png",
           "name": "Hayu Amazon Channel"
-        },
-        {
-          "id": 39,
-          "logoPath": "/oFAnvlaEW2KT6J7XM0DXjlWqKu9.png",
-          "name": "Now TV"
         }
       ],
       "free": [],
@@ -504,6 +635,11 @@
           "id": 386,
           "logoPath": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png",
           "name": "Peacock Premium"
+        },
+        {
+          "id": 2383,
+          "logoPath": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name": "Philo"
         },
         {
           "id": 2528,

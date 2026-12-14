@@ -58,7 +58,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-04-28",
@@ -118,7 +118,7 @@
         "name": "Seasickness",
         "overview": "Set out to sea with Mayor Loftis and cherished local figure, Wyck! They are attending to some business—best to simply enjoy the voyage.",
         "stillPath": "/lOmUL2aEjzmqk5UoZGylPPgPWoH.jpg",
-        "voteAverage": 8.1
+        "voteAverage": 8
       },
       {
         "airDate": "2026-06-02",
@@ -142,7 +142,7 @@
         "name": "We Hope You Enjoyed Your Time!",
         "overview": "We understand that hard choices had to be made and we may never be the same, but we hope you'll visit again!",
         "stillPath": "/2IBA5wRp0xtYhiAPfgsPA8jLsB2.jpg",
-        "voteAverage": 8
+        "voteAverage": 8.1
       }
     ],
     "2": []
@@ -151,7 +151,117 @@
     "imdbId": "tt33332385",
     "wikidataId": "Q136498700"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/yx0sfeYOoXol2fjT22SXo9YyviI.jpg",
+      "/6h23WrCtrojF92ZgU2MhWcyqBMy.jpg",
+      "/u6XtMg9Ai9siEbEs0UudPS3EaZY.jpg",
+      "/kvUKkSsWtK0LPqwq6bfs7QViw6I.jpg",
+      "/sQSnc1DMbaMWIKJRxCkbcMgCUnf.jpg",
+      "/u4QryIEBSU4eS4a9hOFvWxrrOPU.jpg",
+      "/zWfiOQw0tPD8e95DsDKYx7uS4Gw.jpg",
+      "/rlSJkuneCNhkHN1tjC1eEUG0yvk.jpg"
+    ],
+    "certification": "TV-MA",
+    "creators": [
+      "Katie Dippold"
+    ],
+    "directors": [],
+    "episodesCount": 10,
+    "homepage": "https://tv.apple.com/show/umc.cmc.1zzly0vah46bnvnwf0qkrjhh2",
+    "lastAirDate": "2026-06-16",
+    "networks": [
+      "Apple TV"
+    ],
+    "posters": [
+      "/5lcxWLVAEICkFpuAiV1aMy7ZZj3.jpg",
+      "/vKq8XEJKxQTHd2Bm5zZMFPUrke7.jpg",
+      "/bKJOGLnoTWlXLXPk0vO5y95FTOE.jpg",
+      "/cyUyNa7x3ZgomXUGT9mxK0Rko9r.jpg",
+      "/7HdUreTP4GNHf4LhgrxvLUVEK4r.jpg",
+      "/cPaCvcYZwcgX64SAymsTiQSg0Vr.jpg",
+      "/znm2nnmKCjgwxqhqyRNHJdufMhM.jpg",
+      "/dzFZDNP8ypAE0HgKeQjUECpxR5k.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 71116,
+        "posterPath": "/6dnUpv9ghx84pgxlMOb4uuJrWDs.jpg",
+        "title": "Castle Rock",
+        "type": "tv"
+      },
+      {
+        "id": 124364,
+        "posterPath": "/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
+        "title": "FROM",
+        "type": "tv"
+      },
+      {
+        "id": 68315,
+        "posterPath": "/iwDmsffJ5qYBxiGTPdwgIKTscKu.jpg",
+        "title": "The Mist",
+        "type": "tv"
+      },
+      {
+        "id": 285322,
+        "posterPath": "/vgLqqhMUbljp585qPp1EFCyJtcz.jpg",
+        "title": "Below",
+        "type": "tv"
+      },
+      {
+        "id": 50825,
+        "posterPath": "/2RHj62XneYMCRPAyQrEIrKVij12.jpg",
+        "title": "Sleepy Hollow",
+        "type": "tv"
+      },
+      {
+        "id": 291084,
+        "posterPath": "/gRf2g2iR8j2uMlClrNTaiHbrZ6c.jpg",
+        "title": "Best Medicine",
+        "type": "tv"
+      },
+      {
+        "id": 66556,
+        "posterPath": "/h84bOAmmxDa2qfOu6KWDOSEuwLq.jpg",
+        "title": "Wrecked",
+        "type": "tv"
+      },
+      {
+        "id": 86423,
+        "posterPath": "/zuxGfRKziGHPogipnEXXykdDmyT.jpg",
+        "title": "Locke & Key",
+        "type": "tv"
+      },
+      {
+        "id": 69470,
+        "posterPath": "/5rBjNm2sRubaXKBnU904NInFi7P.jpg",
+        "title": "Santa Clarita Diet",
+        "type": "tv"
+      },
+      {
+        "id": 39525,
+        "posterPath": "/2cUYCkmHEWsxaNiVTQnFqxyq5Ij.jpg",
+        "title": "Wilfred",
+        "type": "tv"
+      },
+      {
+        "id": 693,
+        "posterPath": "/4qeI51jDzH81PpUUNaJCBrfm7f6.jpg",
+        "title": "Desperate Housewives",
+        "type": "tv"
+      },
+      {
+        "id": 126118,
+        "posterPath": "/v7Oix3Zkhg3ftRxmLmyDBJc9ycp.jpg",
+        "title": "Chapelwaite",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 2,
+    "writers": []
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [
     {
@@ -168,7 +278,21 @@
     }
   ],
   "id": 270476,
-  "keywords": [],
+  "keywords": [
+    "mayor",
+    "island",
+    "fog",
+    "supernatural",
+    "curse",
+    "new england",
+    "curious",
+    "disturbed",
+    "folk horror",
+    "supernatural horror",
+    "fishing village",
+    "horror",
+    "comedy horror"
+  ],
   "languages": [
     {
       "code": "en",
@@ -210,8 +334,17 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Widow's Bay",
   "overview": "شهردار شهری در نیوانگلند، علیرغم هشدارهای محلی مبنی بر نفرین شدن آن، تصمیم می‌گیرد آن را به مقصد گردشگری بعدی تبدیل کند.",
-  "popularity": 26.5319,
+  "popularity": 33.4167,
   "posterPath": "/5lcxWLVAEICkFpuAiV1aMy7ZZj3.jpg",
+  "primaryTrailer": {
+    "key": "VcpYPxKeGAc",
+    "language": "en",
+    "name": "Official Teaser Trailer (The Sea Hag)",
+    "official": true,
+    "publishedAt": "2026-04-09T19:59:47.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 8,
   "regionGaps": {
     "AE": {
@@ -250,14 +383,14 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2026-04-28",
       "episodeCount": 10,
       "name": "Season 1",
       "overview": "Widow's Bay is a quaint island town 40 miles off the coast of New England. But something lurks beneath the surface. Mayor Tom Loftis is desperate to revive his struggling community. There's no Wi-Fi, spotty cellular reception and he must contend with superstitious locals who believe their island is cursed. He wants these people to respect him. They don't. They think he is soft and cowardly. And he is. But Loftis is determined to build a better future for his teenage son and turn the island into a tourist destination. Miraculously, he succeeds: tourists are finally coming. Unfortunately, the locals were right. After decades of calm, the old stories that seemed too ludicrous to be true start happening again.",
-      "posterPath": "/uaIC44NtUHcXnIZq00YvnCzG4ZZ.jpg",
+      "posterPath": "/oBUlAcW4Z8mtZdtIxBS1ZMFkr0R.jpg",
       "seasonNumber": 1
     },
     {
@@ -281,48 +414,69 @@
   "videos": [
     {
       "key": "KSudA2evH-Q",
+      "language": "en",
       "name": "Official Teaser Trailer (The Boogeyman)",
       "official": true,
+      "publishedAt": "2026-04-15T19:59:51.000Z",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "VcpYPxKeGAc",
+      "language": "en",
       "name": "Official Teaser Trailer (The Sea Hag)",
       "official": true,
+      "publishedAt": "2026-04-09T19:59:47.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "Nmc2RYm6PUE",
+      "language": "en",
       "name": "Official Teaser Trailer",
       "official": true,
+      "publishedAt": "2026-04-02T14:59:53.000Z",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "nPJKdSRXZfY",
+      "language": "en",
       "name": "Official Sneak Peek",
       "official": true,
+      "publishedAt": "2026-03-31T18:59:49.000Z",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "4JLAweJZrgg",
+      "language": "en",
       "name": "Official Sneak Peek - Welcome to Widow's Bay",
       "official": true,
+      "publishedAt": "2026-03-24T16:59:53.000Z",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "41f4xRSQV_g",
+      "language": "en",
       "name": "Official Sneak Peek",
       "official": true,
+      "publishedAt": "2026-02-04T00:44:47.000Z",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "AsJmgK7mq1w",
+      "language": "en",
       "name": "Date Announcement",
       "official": true,
+      "publishedAt": "2025-12-16T15:00:16.000Z",
+      "size": 1080,
       "type": "Teaser"
     }
   ],
-  "voteCount": 580,
+  "voteCount": 666,
   "watchProviders": {
     "AE": {
       "ads": [],
@@ -330,7 +484,7 @@
       "flatrate": [
         {
           "id": 350,
-          "logoPath": "/9icYBfYFcwgCbky5VdGUIKJ4C5i.png",
+          "logoPath": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png",
           "name": "Apple TV"
         }
       ],
@@ -344,12 +498,12 @@
       "flatrate": [
         {
           "id": 350,
-          "logoPath": "/9icYBfYFcwgCbky5VdGUIKJ4C5i.png",
+          "logoPath": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png",
           "name": "Apple TV"
         },
         {
           "id": 2243,
-          "logoPath": "/rerVCu9auZrgxTTiZu1criqrQzg.png",
+          "logoPath": "/giKLP7saeUA0WykEPRyZUcOVv92.png",
           "name": "Apple TV Amazon Channel"
         }
       ],
@@ -363,12 +517,12 @@
       "flatrate": [
         {
           "id": 350,
-          "logoPath": "/9icYBfYFcwgCbky5VdGUIKJ4C5i.png",
+          "logoPath": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png",
           "name": "Apple TV"
         },
         {
           "id": 2243,
-          "logoPath": "/rerVCu9auZrgxTTiZu1criqrQzg.png",
+          "logoPath": "/giKLP7saeUA0WykEPRyZUcOVv92.png",
           "name": "Apple TV Amazon Channel"
         }
       ],

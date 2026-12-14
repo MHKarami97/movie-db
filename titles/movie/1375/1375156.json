@@ -60,6 +60,24 @@
       "id": 42208,
       "name": "Gulshan Grover",
       "profilePath": "/hmGFOgCnYVUpeY1gTc0gx4QUCOF.jpg"
+    },
+    {
+      "character": "A A Faiz",
+      "id": 2241404,
+      "name": "Harish Chhabra",
+      "profilePath": null
+    },
+    {
+      "character": "I S Holkar",
+      "id": 1304413,
+      "name": "Smita Tambe",
+      "profilePath": "/o4lW8v4lOyAb4FWHQqaJvfT2QxL.jpg"
+    },
+    {
+      "character": "Sharif",
+      "id": 1418727,
+      "name": "Kavya Kumar",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -85,7 +103,115 @@
     "imdbId": "tt31806773",
     "wikidataId": "Q141781287"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/ncVecUcDZe1EOWtHaU2f8BFvbx4.jpg",
+      "/40p7DlH7VARV2NrW3dJAPa8gYmu.jpg",
+      "/gKXglEalCq75kWjlASXhUeRJocP.jpg",
+      "/anbi8KRsAe3FD5l7WwcnHiX6Ez8.jpg",
+      "/6jCGEsQICi9pUBrUJX1dTxwwTR.jpg",
+      "/ejiGuiCVapmPZtQpVApuuGQx2Yl.jpg",
+      "/67m3h67VYlOdScQT96IuHFRMTDw.jpg",
+      "/yLGb1DpxNn6W9k07sKZOxdEU999.jpg"
+    ],
+    "budget": 6994512,
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Aakash Kaushik"
+    ],
+    "networks": [],
+    "posters": [
+      "/tvICKypVlW7Iio4KVs7NousbSKi.jpg",
+      "/9jtOyn40vjcUY8u7YC3btgeHpqU.jpg",
+      "/mC1e8e9L42DKGeq4FMSEThuTTLC.jpg",
+      "/2FAQfpq0zTNf6MipzORRkJpD0Iu.jpg",
+      "/1GrS4YPIcXSSbsXbUbrcRw9IRJB.jpg",
+      "/qpVNXcA2DlIy1GBZxOKkNd6l2WW.jpg",
+      "/aOaN1BDiOul6NcBjD4mevvi2xTU.jpg",
+      "/hufyOcSrn0nQ5gVWwMNoitpATiF.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 27590,
+        "posterPath": "/8qHvL1w0NYemVeppB1UKlAd1pS0.jpg",
+        "title": "Gotcha!",
+        "type": "movie"
+      },
+      {
+        "id": 592834,
+        "posterPath": "/n2C6jRK9PtPIs99RQhKtqGlsnsO.jpg",
+        "title": "My Spy",
+        "type": "movie"
+      },
+      {
+        "id": 13534,
+        "posterPath": "/31pWUvnGn8ldxj4O95UuH1SOtLm.jpg",
+        "title": "How to Rob a Bank",
+        "type": "movie"
+      },
+      {
+        "id": 731738,
+        "posterPath": "/x54tAgLfS51fO5EcipNJJ9tfSRK.jpg",
+        "title": "The Paper Tigers",
+        "type": "movie"
+      },
+      {
+        "id": 1035259,
+        "posterPath": "/rwla9vqzrKVVKVKiOuROTIXGsxj.jpg",
+        "title": "The Naked Gun",
+        "type": "movie"
+      },
+      {
+        "id": 4327,
+        "posterPath": "/paDTaHGLxhacythNZCT86VPanm6.jpg",
+        "title": "Charlie's Angels",
+        "type": "movie"
+      },
+      {
+        "id": 24528,
+        "posterPath": "/qZTCweihd6H8IM2W1Bgk7M3HKrf.jpg",
+        "title": "Killer Bean Forever",
+        "type": "movie"
+      },
+      {
+        "id": 65215,
+        "posterPath": "/pgbMydwYuHlGcaASQMA963qpSH3.jpg",
+        "title": "Stewie Griffin: The Untold Story",
+        "type": "movie"
+      },
+      {
+        "id": 408648,
+        "posterPath": "/v3RP6pp6pfRdvch6QioeQvNdMJs.jpg",
+        "title": "Batman and Harley Quinn",
+        "type": "movie"
+      },
+      {
+        "id": 704239,
+        "posterPath": "/d9CTnTHip1RbVi2OQbA2LJJQAGI.jpg",
+        "title": "The Union",
+        "type": "movie"
+      },
+      {
+        "id": 936622,
+        "posterPath": "/ote8HmQOgmoAfqFaqVKsEdgD2q4.jpg",
+        "title": "Bade Miyan Chote Miyan",
+        "type": "movie"
+      },
+      {
+        "id": 457840,
+        "posterPath": "/82Z6LEnkewH40pv6fa2Ci1CkSnd.jpg",
+        "title": "Psych: The Movie",
+        "type": "movie"
+      }
+    ],
+    "revenue": 7047239,
+    "reviews": [],
+    "writers": [
+      "Aakash Kaushik"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -98,7 +224,9 @@
     }
   ],
   "id": 1375156,
-  "keywords": [],
+  "keywords": [
+    "spy comedy"
+  ],
   "languages": [
     {
       "code": "hi",
@@ -126,7 +254,7 @@
   "omdbCheckedAt": 1797133486846,
   "originalTitle": "उड़ता तीर",
   "overview": "An amnesiac Pakistani spy wakes up believing he is a patriotic Indian counter-terrorism officer.",
-  "popularity": 4.1849,
+  "popularity": 14.6406,
   "posterPath": "/tvICKypVlW7Iio4KVs7NousbSKi.jpg",
   "primaryTrailer": null,
   "rating": 6.4,
@@ -164,7 +292,7 @@
     }
   },
   "runtime": 137,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Deshbhakti yaad hai, par desh nahi.",
   "theatricalDate": "2026-10-23",

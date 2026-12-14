@@ -60,6 +60,48 @@
       "id": 4834247,
       "name": "Marlene Markt",
       "profilePath": null
+    },
+    {
+      "character": "Peter Lohr",
+      "id": 40564,
+      "name": "Andreas Windhuis",
+      "profilePath": null
+    },
+    {
+      "character": "Sabine Stortz",
+      "id": 3147567,
+      "name": "Malene Becker",
+      "profilePath": "/2tE8yoDr35nnYsPETN1Oa07njUQ.jpg"
+    },
+    {
+      "character": "Antonia Stortz",
+      "id": 4381682,
+      "name": "Rona Regjepi",
+      "profilePath": null
+    },
+    {
+      "character": "Club Member",
+      "id": 4503457,
+      "name": "Konstantin König",
+      "profilePath": null
+    },
+    {
+      "character": "Chef",
+      "id": 3593970,
+      "name": "Stefano Zarrella",
+      "profilePath": null
+    },
+    {
+      "character": "Heribert's Wife",
+      "id": 6225142,
+      "name": "Carolina Kuehr",
+      "profilePath": null
+    },
+    {
+      "character": "Young Heribert",
+      "id": 6225144,
+      "name": "Filip Igić",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -90,7 +132,108 @@
     "imdbId": "tt36586751",
     "wikidataId": "Q134487219"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/w7hqriNqhyGZb30mPDmBW6tFyMs.jpg",
+      "/vPecOr7eoHJe4DoJP9YFbkHPtvQ.jpg",
+      "/bSwGlriLk8gHesFUypbeJzEpu1G.jpg",
+      "/kLQ27Z04Wgz8LsmoSn8LxK9psPs.jpg",
+      "/tY4my9JXdLRwesaQVTy6x7gpI2O.jpg",
+      "/d5jxeHyyakMVj2nTQrOI5s419Zh.jpg",
+      "/1IUHH6qg8hP1Dcof5yVM7CMZnAC.jpg",
+      "/ba7iwmVyrSLW9m6GVBVh8rC45zt.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Marcus H. Rosenmüller"
+    ],
+    "networks": [],
+    "posters": [
+      "/vZqnXMNzEsHi1YYbuM4QNtc1bEV.jpg",
+      "/tFBLRIKJRpRqaV2kw95iaoirX1M.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 28059,
+        "posterPath": "/7PdRbG09K9JHYyOwwCSn3OdJb0N.jpg",
+        "title": "SubUrbia",
+        "type": "movie"
+      },
+      {
+        "id": 31175,
+        "posterPath": "/9Y2OQ7MFouzmVCMqqvZPLrzHF0F.jpg",
+        "title": "Soul Kitchen",
+        "type": "movie"
+      },
+      {
+        "id": 41496,
+        "posterPath": "/gHV1B2wNGahuMCH7ST3osXGs2Cf.jpg",
+        "title": "A Dog Year",
+        "type": "movie"
+      },
+      {
+        "id": 356298,
+        "posterPath": "/f8PuoewhI3qeROdfXSw2Utjf1On.jpg",
+        "title": "Don't Think Twice",
+        "type": "movie"
+      },
+      {
+        "id": 43609,
+        "posterPath": "/aO4tSR7YdVUhM7QyXMRlNWNYGcg.jpg",
+        "title": "My Own Love Song",
+        "type": "movie"
+      },
+      {
+        "id": 300686,
+        "posterPath": "/fmjyKrH64UPndnUEkTWOOHcT5xU.jpg",
+        "title": "Chloe and Theo",
+        "type": "movie"
+      },
+      {
+        "id": 664698,
+        "posterPath": "/m2p8j2qVJNV26GyoEF4GJOv0xQg.jpg",
+        "title": "Contra",
+        "type": "movie"
+      },
+      {
+        "id": 88057,
+        "posterPath": "/lRDn3rLSYPiLPurOOWYy3iCMFet.jpg",
+        "title": "A Beginner's Guide to Endings",
+        "type": "movie"
+      },
+      {
+        "id": 16056,
+        "posterPath": "/mkKSPO5CuYogooyUzRlNckoJTkd.jpg",
+        "title": "Winged Creatures",
+        "type": "movie"
+      },
+      {
+        "id": 1245859,
+        "posterPath": "/uF2qGFP5uL7UWk9h1xDZpWV2P8t.jpg",
+        "title": "Savage House",
+        "type": "movie"
+      },
+      {
+        "id": 406992,
+        "posterPath": "/aRHfKgRaLmnWInSRsaPcx4bWEzR.jpg",
+        "title": "Wild Oats",
+        "type": "movie"
+      },
+      {
+        "id": 52770,
+        "posterPath": "/xKjGI2AAg5UHaBvVVR7oI865Zth.jpg",
+        "title": "Things Change",
+        "type": "movie"
+      }
+    ],
+    "revenue": 21927663,
+    "reviews": [],
+    "writers": [
+      "Dietmar Jacobs",
+      "Moritz Netenjakob"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -103,16 +246,33 @@
     }
   ],
   "id": 1427838,
-  "keywords": [],
+  "keywords": [
+    "based on play or musical"
+  ],
   "languages": [
     {
       "code": "de",
       "name": "German"
     }
   ],
+  "omdb": {
+    "actors": [],
+    "country": "Germany",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt36586751",
+    "language": "German",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjlmNzczODItMTZlYy00NWMxLWIyZWEtYTU4N2M1NTdjM2FmXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "15 Jan 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Extrawurst",
   "overview": "At a tennis club in rural Germany, preparations for the summer party are led by Heribert. When a separate grill is suggested for Erol, the club's only Muslim member, tensions flare. What begins as a simple discussion quickly turns into a debate about societal and personal conflicts, threatening to tear the club apart.",
-  "popularity": 1.3422,
+  "popularity": 1.9116,
   "posterPath": "/vZqnXMNzEsHi1YYbuM4QNtc1bEV.jpg",
   "primaryTrailer": null,
   "rating": 6.5,
@@ -140,7 +300,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

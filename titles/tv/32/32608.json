@@ -60,6 +60,42 @@
       "id": 240256,
       "name": "Philip Coppens",
       "profilePath": "/eTmoHqDOeqhIBKivv0dxBtDf5TE.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 2022163,
+      "name": "Nick Pope",
+      "profilePath": "/XCQqVfg1Lt9AIa7TfKPpFeORqG.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 232368,
+      "name": "Mike Bara",
+      "profilePath": "/lutX3heCt93pcawNfrYBZKb918O.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 3280756,
+      "name": "Bill Birnes",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 1569552,
+      "name": "Hugh Newman",
+      "profilePath": "/84B1vQLKpr7FGvPTfGXxsXcpJRi.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 1028355,
+      "name": "Robert M. Schoch",
+      "profilePath": "/mpBacyGvy35S61qzPc4PucatjM9.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 2022836,
+      "name": "Nick Redfern",
+      "profilePath": "/fZtT2pQwQ7JlNZMPn7fbiQUakLt.jpg"
     }
   ],
   "companies": [
@@ -72,7 +108,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2010-04-20",
@@ -207,7 +243,75 @@
     "twitterId": "AncientAliens",
     "wikidataId": "Q2501910"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/vBk9KQW01pJJfn3wAL2MJgTMch1.jpg",
+      "/obqcjG9gDu8fnNkXEWI2HlJAb68.jpg",
+      "/pgPAuFAWH25ltTdYCvjoUw14Blw.jpg",
+      "/pwTXnCEx1EaFslnIW6sZGjbPKPF.jpg",
+      "/6dHdAzaxpB9VrkVLXb5NHFlhGlg.jpg",
+      "/yLzXkfBR0aYt00W3gboloVst98D.jpg",
+      "/l1zzrEo76CM4C2QHZ6nqzN04ekc.jpg",
+      "/i5K4wfSG3i7nQaIxPca6YbnhRca.jpg"
+    ],
+    "certification": "TV-PG",
+    "creators": [
+      "Kevin Burns"
+    ],
+    "directors": [],
+    "episodesCount": 291,
+    "homepage": "http://www.play.history.com/shows/ancient-aliens",
+    "lastAirDate": "2026-08-06",
+    "networks": [
+      "History"
+    ],
+    "posters": [
+      "/6X2hftdC8y78SKMSgfzeUItqaVq.jpg",
+      "/8yR1FK6z1Gx0pyvyXRJrvbxOyuU.jpg",
+      "/zKJmPUZMf0pDLI13zMeiDwak1Nh.jpg",
+      "/yINvRrVccd4UH2PRZOZakJtyDBj.jpg",
+      "/hTViOXo6pCGy6UeErdWO7S4qxr2.jpg",
+      "/m4dtnBKhQXlkLn940D0StVkImZt.jpg",
+      "/rmfmSy0LV36WrzeYuhUeImPycjr.jpg",
+      "/26ctBZoLVqoQ0qDqsKDD0agSZJg.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 113085,
+        "posterPath": "/lo2RNy38zs422CaOCUcuaqMmZdc.jpg",
+        "title": "History's Greatest Mysteries",
+        "type": "tv"
+      },
+      {
+        "id": 248795,
+        "posterPath": "/bVj14gwU0bDGTnBC7rA91l60AKh.jpg",
+        "title": "Files of the Unexplained",
+        "type": "tv"
+      },
+      {
+        "id": 114695,
+        "posterPath": "/EpDuYIK81YtCUT3gH2JDpyj8Qk.jpg",
+        "title": "Marvel Studios Legends",
+        "type": "tv"
+      },
+      {
+        "id": 6391,
+        "posterPath": "/kQNTlwTUEBmwwTYjU9OPgpL2QtN.jpg",
+        "title": "Breaking the Magician's Code: Magic's Biggest Secrets Finally Revealed",
+        "type": "tv"
+      },
+      {
+        "id": 231483,
+        "posterPath": "/aI22aHKtFHQ5r6AVu0uf7q9UUAn.jpg",
+        "title": "Live to 100: Secrets of the Blue Zones",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 22,
+    "writers": []
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [
     {
@@ -224,7 +328,13 @@
     }
   ],
   "id": 32608,
-  "keywords": [],
+  "keywords": [
+    "paranormal investigation",
+    "ancient aliens theory",
+    "ufo conspiracy",
+    "megalith",
+    "petroglyph"
+  ],
   "languages": [
     {
       "code": "en",
@@ -266,8 +376,17 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "Ancient Aliens",
   "overview": "در مورد ۷ عجایب جهان شنیده اید؟ گفته می شود تمامی آنها به دست بشریت ساخته شده است, اما آیا واقعاً اهرام مصر توسط بشر ساخته شده است؟ در دنیای ما خیلی از بنا ها و ساختار های بسیار قدیمی وجود دارد که تصور آنکه توسط بشر ساخته شده است بسیار دشوار می باشد. در این مستند جنجالی به بررسی تک تک این بنا ها خواهیم پرداخت و ثابت خواهیم کرد که آیا این نشانه های خارق العاده حقیقتاً ساخت بشریت است یا نیرویی فراتر یا به عبارتی موجودات بیگانه ای آنها را در زمان باستان بنا کرده اند…",
-  "popularity": 62.7528,
+  "popularity": 38.4637,
   "posterPath": "/6X2hftdC8y78SKMSgfzeUItqaVq.jpg",
+  "primaryTrailer": {
+    "key": "SLHoeKZmV1U",
+    "language": "en",
+    "name": "Ancient Aliens: History Will Change Forever | History",
+    "official": true,
+    "publishedAt": "2015-04-03T00:22:42.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7.1,
   "regionGaps": {
     "AE": {
@@ -306,7 +425,7 @@
     }
   },
   "runtime": 42,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2009-03-08",
@@ -505,18 +624,24 @@
   "videos": [
     {
       "key": "SLHoeKZmV1U",
+      "language": "en",
       "name": "Ancient Aliens: History Will Change Forever | History",
       "official": true,
+      "publishedAt": "2015-04-03T00:22:42.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "uoQb9vk7Hak",
+      "language": "en",
       "name": "Ancient Aliens DVD Trailer #1",
       "official": false,
+      "publishedAt": "2015-01-26T17:14:56.000Z",
+      "size": 720,
       "type": "Clip"
     }
   ],
-  "voteCount": 327,
+  "voteCount": 332,
   "watchProviders": {
     "AE": {
       "ads": [],

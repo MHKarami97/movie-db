@@ -60,6 +60,48 @@
       "id": 961825,
       "name": "Gonzalo Urtizberea",
       "profilePath": "/qVxJeohKi3Ig4bhZfYVoSFbeA7W.jpg"
+    },
+    {
+      "character": "Presentadora",
+      "id": 969603,
+      "name": "Eugenia Alonso",
+      "profilePath": "/kFr4K0EopeXDmbdjo6YfEsrUfPx.jpg"
+    },
+    {
+      "character": "Barman",
+      "id": 4030447,
+      "name": "Matías Okosi",
+      "profilePath": null
+    },
+    {
+      "character": "Amante",
+      "id": 3998394,
+      "name": "Pilar Viñes",
+      "profilePath": null
+    },
+    {
+      "character": "Gladys",
+      "id": 4201031,
+      "name": "Paula Rubinsztein",
+      "profilePath": "/dkEjTFVgDR0rsrHvafu8pu4xdde.jpg"
+    },
+    {
+      "character": "Cerrajero",
+      "id": 5428375,
+      "name": "Enrique Amido",
+      "profilePath": null
+    },
+    {
+      "character": "Madre niño",
+      "id": 2831756,
+      "name": "Clara Saccone",
+      "profilePath": null
+    },
+    {
+      "character": "Thiago",
+      "id": 4893239,
+      "name": "Tomas Limansky",
+      "profilePath": "/wMySd5T2W9OX7iA9Sqyjza9VEdF.jpg"
     }
   ],
   "companies": [
@@ -80,7 +122,108 @@
     "imdbId": "tt37027309",
     "wikidataId": "Q141507235"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/3eZQoaWm2cDE2QV02GUHUrWsxAC.jpg",
+      "/g2MCmJZ0esE2T0FLXjfdWwrDJUn.jpg",
+      "/bKqCNqVPTt3DHGb5JejI9yldnXw.jpg",
+      "/fv9BAXOrPJXEhycgWF3Qb8aczqe.jpg",
+      "/6efqLXwFNsGp1NjluJARSfiwe1o.jpg",
+      "/7PkFVqf2d6sIJLPKKjyyNssaLdy.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Hernán Goldfrid"
+    ],
+    "homepage": "https://www.netflix.com/title/82027563",
+    "networks": [],
+    "posters": [
+      "/2gJiHJYhPXQy4ovDD5ZvSjwYfMZ.jpg",
+      "/i1rUJxzppMe5IovOpOnUtAMX29J.jpg",
+      "/qxmBP7wZ38XLODU8shFFiPS7WcI.jpg",
+      "/gOur8pe57D42hdTUj4bWDrTNdiG.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 28059,
+        "posterPath": "/7PdRbG09K9JHYyOwwCSn3OdJb0N.jpg",
+        "title": "SubUrbia",
+        "type": "movie"
+      },
+      {
+        "id": 300686,
+        "posterPath": "/fmjyKrH64UPndnUEkTWOOHcT5xU.jpg",
+        "title": "Chloe and Theo",
+        "type": "movie"
+      },
+      {
+        "id": 673159,
+        "posterPath": "/y5QXP7qdwtPRiZy6cQTjRoaTXuW.jpg",
+        "title": "Hooking Up",
+        "type": "movie"
+      },
+      {
+        "id": 408537,
+        "posterPath": "/bH63pZizNIJoYCE6kkVoj1lzkK.jpg",
+        "title": "The Distinguished Citizen",
+        "type": "movie"
+      },
+      {
+        "id": 33227,
+        "posterPath": "/hTtUuXlfFyv3rUbgjs8BVaecjyc.jpg",
+        "title": "Tapas",
+        "type": "movie"
+      },
+      {
+        "id": 41496,
+        "posterPath": "/gHV1B2wNGahuMCH7ST3osXGs2Cf.jpg",
+        "title": "A Dog Year",
+        "type": "movie"
+      },
+      {
+        "id": 43609,
+        "posterPath": "/aO4tSR7YdVUhM7QyXMRlNWNYGcg.jpg",
+        "title": "My Own Love Song",
+        "type": "movie"
+      },
+      {
+        "id": 1446943,
+        "posterPath": "/5YxF7mW7vp6ETRYznnlkWIsauem.jpg",
+        "title": "The Dad Quest",
+        "type": "movie"
+      },
+      {
+        "id": 57157,
+        "posterPath": "/4tGMz5xUs9sk8X9B28G6UalHK1d.jpg",
+        "title": "Young Adult",
+        "type": "movie"
+      },
+      {
+        "id": 587990,
+        "posterPath": "/1KNFTnOhIqA8He6KjLxqOqUYUVW.jpg",
+        "title": "Litus",
+        "type": "movie"
+      },
+      {
+        "id": 69380,
+        "posterPath": "/ywVl0wEvf7JyaGX0pu6dW1J7qrF.jpg",
+        "title": "A Wonderful World",
+        "type": "movie"
+      },
+      {
+        "id": 1280684,
+        "posterPath": "/8iEAU6fKvqizHeHgd5NJ4LomZdO.jpg",
+        "title": "Corina",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Emanuel Diez"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -100,9 +243,32 @@
       "name": "Spanish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Ricardo Darín",
+      "Diego Peretti",
+      "Eugenia Alonso"
+    ],
+    "country": "Argentina",
+    "director": "Hernán Goldfrid",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt37027309",
+    "language": "Spanish",
+    "plot": "A renowned psychoanalyst, disillusioned with traditional therapy, begins to secretly intervene in his patients' lives, achieving remarkable results - until a creatively blocked writer enters his practice.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzc1MGZiNDktMmU4My00MDQyLWFhMTMtOGUxOGIwYjU2OTZjXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "released": "08 Oct 2026",
+    "writers": [
+      "Emanuel Diez"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Lo dejamos acá",
   "overview": "A psychoanalyst who's lost faith in traditional therapy crosses every boundary to help a blocked novelist in this cutting Argentine dark comedy.",
-  "popularity": 2.1652,
+  "popularity": 2.3134,
   "posterPath": "/2gJiHJYhPXQy4ovDD5ZvSjwYfMZ.jpg",
   "primaryTrailer": null,
   "rating": 7.4,
@@ -134,7 +300,7 @@
     }
   },
   "runtime": 97,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -142,7 +308,7 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 98,
+  "voteCount": 99,
   "watchProviders": {
     "AE": {
       "ads": [],

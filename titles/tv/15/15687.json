@@ -349,7 +349,106 @@
     "imdbId": "tt0356232",
     "wikidataId": "Q4579330"
   },
-  "fetchedAt": 1793990790150,
+  "extra": {
+    "backdrops": [
+      "/xW8Q52nNShRjOCQNaRJ6eapornw.jpg",
+      "/3p6O00IBqe379lpCrDyBDYyzax9.jpg",
+      "/jMX9lT5UwmsHGt8c0TvMcH0fH0M.jpg",
+      "/yXObF5sxkwH4TZ5N4YAkfdqx7OF.jpg",
+      "/2fVFDwP2CkeAiQbU8pRedsfsg5J.jpg"
+    ],
+    "creators": [
+      "Gert Eklund"
+    ],
+    "directors": [],
+    "episodesCount": 1521,
+    "homepage": "https://www.tv4.se/bingolotto",
+    "lastAirDate": "2026-11-08",
+    "networks": [
+      "TV4",
+      "Sjuan",
+      "TV4 Plus"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 2778,
+        "posterPath": "/4S36URhKU4sBL1gC2B5UxmTlZMl.jpg",
+        "title": "Wheel of Fortune",
+        "type": "tv"
+      },
+      {
+        "id": 2995,
+        "posterPath": "/132ZYuUqZ26Hw7LNMVfJ44RQotO.jpg",
+        "title": "MXC",
+        "type": "tv"
+      },
+      {
+        "id": 2912,
+        "posterPath": "/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
+        "title": "Jeopardy!",
+        "type": "tv"
+      },
+      {
+        "id": 4058,
+        "posterPath": "/qD0kfOEfrYlvcfQaMEZAjejVzGO.jpg",
+        "title": "Double Dare",
+        "type": "tv"
+      },
+      {
+        "id": 34921,
+        "posterPath": "/e4O9IXM3ZmuDsrEICslrwqCl7MT.jpg",
+        "title": "The Wiggles",
+        "type": "tv"
+      },
+      {
+        "id": 537,
+        "posterPath": "/c1Yv042okfvMdT1Ulwlat9Tj70B.jpg",
+        "title": "Hey Arnold!",
+        "type": "tv"
+      },
+      {
+        "id": 88754,
+        "posterPath": "/cS3fgG76OB4f9cjxdAaoB3l6aXR.jpg",
+        "title": "LEGO Masters",
+        "type": "tv"
+      },
+      {
+        "id": 7736,
+        "posterPath": "/vHL9EBFqyiT2d4oIxRxjwyg46dI.jpg",
+        "title": "Martha Speaks",
+        "type": "tv"
+      },
+      {
+        "id": 14759,
+        "posterPath": "/h8UHNBBnJwdXVtMIA5OAxJoXWid.jpg",
+        "title": "Yo Gabba Gabba!",
+        "type": "tv"
+      },
+      {
+        "id": 26663,
+        "posterPath": "/A9T7xSQFnlxFgZkqC4lmHYPXhq4.jpg",
+        "title": "What's My Line?",
+        "type": "tv"
+      },
+      {
+        "id": 33213,
+        "posterPath": "/xeO5PVG0JzeqejavT6azY7QV82p.jpg",
+        "title": "Shake It Up",
+        "type": "tv"
+      },
+      {
+        "id": 31934,
+        "posterPath": "/wpmda4k5Jb9Sq8TrRvaWeH6MjBS.jpg",
+        "title": "Solsidan",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 71,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -358,7 +457,9 @@
     }
   ],
   "id": 15687,
-  "keywords": [],
+  "keywords": [
+    "game show"
+  ],
   "languages": [
     {
       "code": "sv",
@@ -366,14 +467,6 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-11-01",
-    "episodeNumber": 11,
-    "id": 8085252,
-    "name": "Episode 11",
-    "overview": "",
-    "seasonNumber": 71
-  },
-  "nextEpisodeToAir": {
     "airDate": "2026-11-08",
     "episodeNumber": 12,
     "id": 8085253,
@@ -381,9 +474,37 @@
     "overview": "",
     "seasonNumber": 71
   },
+  "nextEpisodeToAir": null,
+  "omdb": {
+    "actors": [
+      "Leif 'Loket' Olsson",
+      "Lotta Engberg",
+      "Lasse Kronér"
+    ],
+    "country": "Sweden",
+    "fetchedAt": 1798050845600,
+    "genres": [
+      "Game-Show"
+    ],
+    "imdbId": "tt0356232",
+    "imdbRating": 3.6,
+    "imdbVotes": 161,
+    "language": "Swedish",
+    "plot": "\"BingoLotto\" is the most famous game show in Sweden. There's several ways to win prizes or money, the most obvious one is that you get bingo. When you get bingo you automatically win a standard sum of money, but you also get the c...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTJlMWQxOTItODA5ZC00NjFiLWE3NGEtN2YwMjQ5OTRiY2NjXkEyXkFqcGdeQXVyMTQzMjU1NjE@._V1_SX300.jpg",
+    "released": "16 Jan 1989",
+    "totalSeasons": "63",
+    "writers": [
+      "Gert Eklund"
+    ],
+    "year": "1989–"
+  },
+  "omdbCheckedAt": 1798050845600,
   "originalTitle": "Bingolotto",
   "overview": "Bingolotto is a Swedish highly popular primetime television game show lottery that was first broadcast 1989 on local TV and since 1991 nationwide on the Swedish network TV4. The show is a collaboration work between Swedish TV channel TV4, the Swedish lottery game company Folkspel and the Swedish sports life. The show premiered on 16 January 1989 on the local TV channel Kållevisionen with the highly popular Leif \"Loket\" Olsson as show host. Since the beginning, the show has give 14.25 billion Swedish crowns to the Swedish sports life centre.",
+  "popularity": 15.6188,
   "posterPath": "/oGSeRHGSTTgxtYJxSntGIeYZ3DL.jpg",
+  "primaryTrailer": null,
   "rating": 6.4,
   "regionGaps": {
     "AE": {
@@ -422,7 +543,7 @@
     }
   },
   "runtime": 120,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1991-10-19",
@@ -442,7 +563,7 @@
     },
     {
       "airDate": "1992-09-05",
-      "episodeCount": 36,
+      "episodeCount": 16,
       "name": "Season 3",
       "overview": "",
       "posterPath": null,
@@ -450,7 +571,7 @@
     },
     {
       "airDate": "1993-01-09",
-      "episodeCount": 36,
+      "episodeCount": 20,
       "name": "Season 4",
       "overview": "",
       "posterPath": null,
@@ -458,7 +579,7 @@
     },
     {
       "airDate": "1993-09-04",
-      "episodeCount": 39,
+      "episodeCount": 16,
       "name": "Season 5",
       "overview": "",
       "posterPath": null,
@@ -466,7 +587,7 @@
     },
     {
       "airDate": "1994-01-08",
-      "episodeCount": 38,
+      "episodeCount": 20,
       "name": "Season 6",
       "overview": "",
       "posterPath": null,
@@ -530,7 +651,7 @@
     },
     {
       "airDate": "1998-01-10",
-      "episodeCount": 22,
+      "episodeCount": 20,
       "name": "Season 14",
       "overview": "",
       "posterPath": null,

@@ -48,7 +48,103 @@
     "imdbId": "tt31433824",
     "wikidataId": "Q119343556"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/bnrqbZ3YNphDO748D8P8TKqCLEj.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 244,
+    "homepage": "https://www.tv-tokyo.co.jp/anime/pokedoko",
+    "lastAirDate": "2026-10-25",
+    "networks": [
+      "TV Tokyo",
+      "TV Aichi",
+      "TVQ",
+      "TV Osaka",
+      "TVh",
+      "TSC"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1636,
+        "posterPath": "/jjfTTjVYWyD6rGHVbnC44IrsJ7P.jpg",
+        "title": "Top of the Pops",
+        "type": "tv"
+      },
+      {
+        "id": 2778,
+        "posterPath": "/4S36URhKU4sBL1gC2B5UxmTlZMl.jpg",
+        "title": "Wheel of Fortune",
+        "type": "tv"
+      },
+      {
+        "id": 62,
+        "posterPath": "/A8pSOaknOrNCPRssEyRYsHCRLZ3.jpg",
+        "title": "The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 2024,
+        "posterPath": "/oHGpB5zv3CGar9Xhe1Trrv6uh03.jpg",
+        "title": "The People's Court",
+        "type": "tv"
+      },
+      {
+        "id": 249522,
+        "posterPath": "/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
+        "title": "Beast Games",
+        "type": "tv"
+      },
+      {
+        "id": 204082,
+        "posterPath": "/eAjXAgdjPMZH9Ugub7XYPowFoS1.jpg",
+        "title": "Squid Game: The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 82450,
+        "posterPath": "/ex0M3ZSdq0BjZzRJQz9CGss4aBn.jpg",
+        "title": "The Circle",
+        "type": "tv"
+      },
+      {
+        "id": 30810,
+        "posterPath": "/dZCnPXsQnRtK7meIDnHL9T4HkYo.jpg",
+        "title": "Pointless",
+        "type": "tv"
+      },
+      {
+        "id": 5583,
+        "posterPath": "/7K1IU6sf0w7TYqL8ao8dnEreQOB.jpg",
+        "title": "Wipeout",
+        "type": "tv"
+      },
+      {
+        "id": 39614,
+        "posterPath": "/dLfTwqgw948vgD1NbBVeyonhKN4.jpg",
+        "title": "The Voice UK",
+        "type": "tv"
+      },
+      {
+        "id": 1711,
+        "posterPath": "/b9Ki18BAlZqtU28THIgUkSfnq8T.jpg",
+        "title": "Strictly Come Dancing",
+        "type": "tv"
+      },
+      {
+        "id": 29173,
+        "posterPath": "/uzPQ3FvOtmMrvGsNnKPoIJuMJON.jpg",
+        "title": "House Hunters International",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -57,7 +153,9 @@
     }
   ],
   "id": 196267,
-  "keywords": [],
+  "keywords": [
+    "variety show"
+  ],
   "languages": [
     {
       "code": "ja",
@@ -65,18 +163,18 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-25",
-    "episodeNumber": 235,
-    "id": 7936938,
-    "name": "Episode 235",
+    "airDate": "2026-12-20",
+    "episodeNumber": 243,
+    "id": 7936946,
+    "name": "Episode 243",
     "overview": "",
     "seasonNumber": 1
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-01",
-    "episodeNumber": 236,
-    "id": 7936939,
-    "name": "Episode 236",
+    "airDate": "2027-01-03",
+    "episodeNumber": 244,
+    "id": 7936947,
+    "name": "Episode 244",
     "overview": "",
     "seasonNumber": 1
   },
@@ -95,8 +193,9 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "ポケモンとどこいく！？",
   "overview": "",
-  "popularity": 13.9009,
+  "popularity": 9.8153,
   "posterPath": "/v21T8T1xmoXjfywqwZg4v3UMSWY.jpg",
+  "primaryTrailer": null,
   "rating": 9,
   "regionGaps": {
     "AE": {
@@ -135,7 +234,7 @@
     }
   },
   "runtime": 25,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2022-04-03",

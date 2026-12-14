@@ -146,7 +146,7 @@
         "episodeNumber": 15,
         "name": "Episode 15",
         "overview": "The specialist subjects include the TV series Succession and the artist Jean-Michel Basquiat.",
-        "stillPath": null,
+        "stillPath": "/2g4EkgTL4GFXRADNojfDHiNcyI2.jpg",
         "voteAverage": 0
       },
       {
@@ -154,7 +154,39 @@
         "episodeNumber": 16,
         "name": "Episode 16",
         "overview": "The specialist subjects include The Hitchhiker’s Guide to the Galaxy and Brooklyn Nine-Nine.",
-        "stillPath": null,
+        "stillPath": "/gjSiZc60NhExN6FeqnpVDaD7zto.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-23",
+        "episodeNumber": 17,
+        "name": "Episode 17",
+        "overview": "Subjects include Marilyn Monroe, Katherine Mansfield and The Sopranos.",
+        "stillPath": "/qOe2CdnHVL1Zlv65zwI3dGizgCg.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-30",
+        "episodeNumber": 18,
+        "name": "Episode 18",
+        "overview": "Subjects include the musical Cabaret, King John and the wrestler Bret Hart.",
+        "stillPath": "/9blXG1kMdNbOFKhGX8a6iG3mMoD.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-07",
+        "episodeNumber": 19,
+        "name": "Episode 19",
+        "overview": "Subjects include England’s test cricket team under Duncan Fletcher and the TV sitcom Modern Family.",
+        "stillPath": "/lhK6WgHowKrrcp2qzAAubHqOKOc.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-14",
+        "episodeNumber": 20,
+        "name": "Episode 20",
+        "overview": "Subjects include Al Capone and the TV series Auf Wiedersehen, Pet.",
+        "stillPath": "/xRa5y1ZT4BDp3Xsyr2TTgtPr5iv.jpg",
         "voteAverage": 0
       }
     ]
@@ -163,7 +195,65 @@
     "imdbId": "tt0196269",
     "wikidataId": "Q370193"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/hFxxFhK6ooj9FHDmB7fGqYbfKty.jpg",
+      "/81fIwldO6FDoFzQyS0FkPSHlHXl.jpg",
+      "/2gqZ4ev5NsZe959X5D6lSginu0b.jpg"
+    ],
+    "certification": "NR",
+    "creators": [
+      "Bill Wright"
+    ],
+    "directors": [],
+    "episodesCount": 1163,
+    "homepage": "https://www.bbc.co.uk/programmes/b006mk1s",
+    "lastAirDate": "2026-10-19",
+    "networks": [
+      "BBC One",
+      "BBC Two"
+    ],
+    "posters": [
+      "/oHPMk8WUSPIdqa5Ss3SmsXWXWb5.jpg",
+      "/1CuyXvdlNGsNRaC62Q7Pp3hIIGt.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 2225,
+        "posterPath": "/oZ7fBwLRgKYyJcliFOfp03xv6Mk.jpg",
+        "title": "Who Wants to Be a Millionaire?",
+        "type": "tv"
+      },
+      {
+        "id": 82873,
+        "posterPath": "/sBix25bie9UQFzbarN51DpFO5ky.jpg",
+        "title": "The Kelly Clarkson Show",
+        "type": "tv"
+      },
+      {
+        "id": 64711,
+        "posterPath": "/qCSXMlSNtgqTkrAYzK9dWPS7hHR.jpg",
+        "title": "StarTalk with Neil deGrasse Tyson",
+        "type": "tv"
+      },
+      {
+        "id": 46732,
+        "posterPath": "/nwcFFwWc0CYKW95ytYQqtC5D3sa.jpg",
+        "title": "MTV Video Music Awards",
+        "type": "tv"
+      },
+      {
+        "id": 259383,
+        "posterPath": "/hLEfmXVsChXKRA8Kxb5J37IhDgr.jpg",
+        "title": "Cobra Kai: Inside the Dojo",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 49,
+    "writers": []
+  },
+  "fetchedAt": 1797885701552,
   "gapDays": null,
   "genres": [
     {
@@ -172,7 +262,10 @@
     }
   ],
   "id": 2621,
-  "keywords": [],
+  "keywords": [
+    "quiz",
+    "knowledge"
+  ],
   "languages": [
     {
       "code": "en",
@@ -180,21 +273,14 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-26",
-    "episodeNumber": 14,
-    "id": 7950204,
-    "name": "Episode 14",
-    "overview": "The specialist subjects are Creation Records, The X-Files, the Waterloo campaign and Gene Tierney.",
+    "airDate": "2026-12-14",
+    "episodeNumber": 20,
+    "id": 8172396,
+    "name": "Episode 20",
+    "overview": "Subjects include Al Capone and the TV series Auf Wiedersehen, Pet.",
     "seasonNumber": 53
   },
-  "nextEpisodeToAir": {
-    "airDate": "2026-11-02",
-    "episodeNumber": 15,
-    "id": 7994524,
-    "name": "Episode 15",
-    "overview": "The specialist subjects include the TV series Succession and the artist Jean-Michel Basquiat.",
-    "seasonNumber": 53
-  },
+  "nextEpisodeToAir": null,
   "omdb": {
     "actors": [
       "Magnus Magnusson",
@@ -219,9 +305,18 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Mastermind",
   "overview": "Mastermind is a British quiz show, well known for its challenging questions, intimidating setting and air of seriousness.\n\nDevised by Bill Wright, the basic format of Mastermind has never changed — four and in later contests five contestants face two rounds, one on a specialised subject of the contestant's choice, the other a general knowledge round. Wright drew inspiration from his experiences of being interrogated by the Gestapo during World War II.\n\nThe atmosphere is helped by Mastermind's famously ominous theme music, \"Approaching Menace\" by the British composer Neil Richardson. The quiz programme originated and was recorded in Manchester at studios such as New Broadcasting House and Granada Studios, before permanently moving to MediaCityUK in 2011.",
-  "popularity": 30.7069,
+  "popularity": 15.478,
   "posterPath": "/oHPMk8WUSPIdqa5Ss3SmsXWXWb5.jpg",
-  "rating": 5.7,
+  "primaryTrailer": {
+    "key": "5doaFfRiySw",
+    "language": "en",
+    "name": "BBC Mastermind",
+    "official": false,
+    "publishedAt": "2010-06-08T13:04:30.000Z",
+    "size": 480,
+    "type": "Trailer"
+  },
+  "rating": 5.5,
   "regionGaps": {
     "AE": {
       "digitalDate": "1972-09-11",
@@ -259,7 +354,7 @@
     }
   },
   "runtime": 30,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1976-01-01",
@@ -655,7 +750,7 @@
     },
     {
       "airDate": "2026-07-13",
-      "episodeCount": 16,
+      "episodeCount": 20,
       "name": "2026/27",
       "overview": "",
       "posterPath": null,
@@ -671,11 +766,14 @@
   "videos": [
     {
       "key": "5doaFfRiySw",
+      "language": "en",
       "name": "BBC Mastermind",
       "official": false,
+      "publishedAt": "2010-06-08T13:04:30.000Z",
+      "size": 480,
       "type": "Trailer"
     }
   ],
-  "voteCount": 12,
+  "voteCount": 13,
   "watchProviders": {}
 }

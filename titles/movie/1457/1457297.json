@@ -79,7 +79,96 @@
   "externalIds": {
     "imdbId": "tt37028552"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Anaïs  Aidoud"
+    ],
+    "networks": [],
+    "posters": [
+      "/8AfzRiw760UCyhc2uelLF5QVEvq.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 547590,
+        "posterPath": "/6LSJL2KHUAxSjDTWA5V5Cr7sNNd.jpg",
+        "title": "El Chicano",
+        "type": "movie"
+      },
+      {
+        "id": 764686,
+        "posterPath": "/ymHLBkyX7TpYyJLSIyHswrMjQgc.jpg",
+        "title": "The Divide",
+        "type": "movie"
+      },
+      {
+        "id": 895659,
+        "posterPath": "/t5UGtAsH24q3t9GQpj0A7t9HXY9.jpg",
+        "title": "The Passengers of the Night",
+        "type": "movie"
+      },
+      {
+        "id": 271919,
+        "posterPath": "/xVPxeYMU5mPbGfqF7Rs2ZmtGqbu.jpg",
+        "title": "The Cage",
+        "type": "movie"
+      },
+      {
+        "id": 63880,
+        "posterPath": "/zMsWl13cKCgCV6SAALtQTZEt5Ou.jpg",
+        "title": "Adieu Philippine",
+        "type": "movie"
+      },
+      {
+        "id": 44164,
+        "posterPath": "/7iRACW1bYueLZJ7CpyWMJgB1Ta4.jpg",
+        "title": "Chaos",
+        "type": "movie"
+      },
+      {
+        "id": 570137,
+        "posterPath": "/tMW0B2Hou4nXnZGCPkucRSgI3U0.jpg",
+        "title": "Brother",
+        "type": "movie"
+      },
+      {
+        "id": 467433,
+        "posterPath": "/4DwBNsU23aI3A83Mtpj2QDmmXAH.jpg",
+        "title": "A Question of Faith",
+        "type": "movie"
+      },
+      {
+        "id": 82040,
+        "posterPath": null,
+        "title": "Most",
+        "type": "movie"
+      },
+      {
+        "id": 32636,
+        "posterPath": "/sYkkHsqXyUcFoLbXt4WNwnRRpT1.jpg",
+        "title": "Vanya on 42nd Street",
+        "type": "movie"
+      },
+      {
+        "id": 295886,
+        "posterPath": "/z8Fg0EcHvNLjvASg0h1FbwvrIXe.jpg",
+        "title": "Brotherly Love",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Anaïs  Aidoud"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -95,9 +184,29 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Anaïs Aidoud",
+      "Nader Boussandel",
+      "Catherine Jacob"
+    ],
+    "country": "France",
+    "director": "Anaïs Aidoud",
+    "fetchedAt": 1797885795251,
+    "genres": [],
+    "imdbId": "tt37028552",
+    "language": "French",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTg4Njg1MjUwNl5BMl5BanBnXkFtZTYwODA0ODgz._V1_QL75_UX280_CR0,26,280,280_.jpg",
+    "released": "27 Aug 2026",
+    "writers": [
+      "Anaïs Aidoud"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Josèphe",
   "overview": "",
-  "popularity": 0.5981,
+  "popularity": 1.1218,
   "posterPath": "/8AfzRiw760UCyhc2uelLF5QVEvq.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -125,7 +234,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

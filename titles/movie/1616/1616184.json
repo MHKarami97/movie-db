@@ -66,7 +66,103 @@
     "imdbId": "tt39368062",
     "wikidataId": "Q139943298"
   },
-  "fetchedAt": 1793504874718,
+  "extra": {
+    "backdrops": [
+      "/lSWrowSCSbistjOc1WRqN8tT74U.jpg",
+      "/asDi2mtahbST3P0elHYZoB9qHTF.jpg",
+      "/2eRvEgP7XdPzdFdzLRVCddXcgr5.jpg",
+      "/rnuTRMNRNZHIMnftmb2exUoodrV.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Kilian Armando Friedrich"
+    ],
+    "networks": [],
+    "posters": [
+      "/rVw6rRn4vPaKDgUaxD0iZXXlXCg.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 406302,
+        "posterPath": "/vVJCCTcaHZ76ShDyzdJe4pCd5hJ.jpg",
+        "title": "Paula",
+        "type": "movie"
+      },
+      {
+        "id": 41240,
+        "posterPath": "/jYFwFOkHwWxaStR21UIgdb96Gzh.jpg",
+        "title": "Bastard Out of Carolina",
+        "type": "movie"
+      },
+      {
+        "id": 28932,
+        "posterPath": "/yiqQHB0vZg9O6z7VvAefV3fSPqX.jpg",
+        "title": "F.I.S.T.",
+        "type": "movie"
+      },
+      {
+        "id": 24186,
+        "posterPath": "/i7w5Q2HP3dI6UbN59l3ZL55weir.jpg",
+        "title": "The Safety of Objects",
+        "type": "movie"
+      },
+      {
+        "id": 20857,
+        "posterPath": "/9RMcwwnK8a9WCt8dVlwmtNsFCg3.jpg",
+        "title": "Hardball",
+        "type": "movie"
+      },
+      {
+        "id": 545237,
+        "posterPath": "/mSTrRgXGzu2t1jVhTexIqwSHlk7.jpg",
+        "title": "The Nest",
+        "type": "movie"
+      },
+      {
+        "id": 14882,
+        "posterPath": "/gHu64aEbNpkKM8Hh2NFDu45y3B6.jpg",
+        "title": "Hounddog",
+        "type": "movie"
+      },
+      {
+        "id": 15568,
+        "posterPath": "/gPmRGO7iwVRWNd0n5ePWLfSHeuH.jpg",
+        "title": "Gracie",
+        "type": "movie"
+      },
+      {
+        "id": 38557,
+        "posterPath": "/bXIlE2QVIarVug9wpyPIz2xiWxf.jpg",
+        "title": "The River",
+        "type": "movie"
+      },
+      {
+        "id": 184341,
+        "posterPath": "/rpAYkkc7ltnxnMXOZLPuI9A6cuB.jpg",
+        "title": "Hands of Stone",
+        "type": "movie"
+      },
+      {
+        "id": 430446,
+        "posterPath": "/oucoXiLsc07YryywgjddmU3YoDV.jpg",
+        "title": "Come Sunday",
+        "type": "movie"
+      },
+      {
+        "id": 1315657,
+        "posterPath": "/8Sxp3QIdamyoAfgLsUaGCQ1Z1ID.jpg",
+        "title": "Yellow Letters",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Kilian Armando Friedrich",
+      "Tünde Sautier",
+      "Daniel Kunz"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -96,9 +192,18 @@
   ],
   "originalTitle": "Ich verstehe Ihren Unmut",
   "overview": "Heike works at a cleaning company, where every day she has to handle her team’s struggles, the pressure of delivering a spotless job, and the need to keep clients and boss happy. When a powerful subcontractor threatens to withdraw his support if she does not provide more work for his team, Heike faces a difficult choice. To comply, she must sacrifice one of her own employees. As the pressure closes in, Heike must decide how far she is willing to go to meet the job’s ruthless demands.",
-  "popularity": 0.4567,
+  "popularity": 0.7917,
   "posterPath": "/rVw6rRn4vPaKDgUaxD0iZXXlXCg.jpg",
-  "rating": 7.7,
+  "primaryTrailer": {
+    "key": "UQV_rc0EQFU",
+    "language": "en",
+    "name": "I UNDERSTAND YOUR DISPLEASURE - Official Trailer",
+    "official": true,
+    "publishedAt": "2026-02-10",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 7.5,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -123,7 +228,7 @@
   },
   "releaseDates": {},
   "runtime": 93,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -133,11 +238,14 @@
   "videos": [
     {
       "key": "UQV_rc0EQFU",
+      "language": "en",
       "name": "I UNDERSTAND YOUR DISPLEASURE - Official Trailer",
       "official": true,
+      "publishedAt": "2026-02-10",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 5,
+  "voteCount": 7,
   "watchProviders": {}
 }

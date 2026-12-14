@@ -1,6 +1,91 @@
 {
   "backdropPath": null,
-  "cast": [],
+  "cast": [
+    {
+      "character": "Zach Booth",
+      "id": 6704833,
+      "name": "Josh Dinachi",
+      "profilePath": null
+    },
+    {
+      "character": "Ryan Savage",
+      "id": 5847614,
+      "name": "Zain Ali",
+      "profilePath": "/q1MgaDfe45W0JkoelnbZBM5tpcT.jpg"
+    },
+    {
+      "character": "Jonah Briggs",
+      "id": 6704834,
+      "name": "Alexander Popplewell",
+      "profilePath": null
+    },
+    {
+      "character": "Laurent Silas",
+      "id": 6704838,
+      "name": "Archie Ali",
+      "profilePath": null
+    },
+    {
+      "character": "Corbin Acheron",
+      "id": 5847617,
+      "name": "Nathan Hutchins",
+      "profilePath": null
+    },
+    {
+      "character": "Ava Stringer",
+      "id": 5875430,
+      "name": "Sharon Hall",
+      "profilePath": null
+    },
+    {
+      "character": "Amir Stringer",
+      "id": 3802439,
+      "name": "Haroon Rafiq",
+      "profilePath": null
+    },
+    {
+      "character": "Amara Stringer",
+      "id": 6704842,
+      "name": "Olaia Popplewell",
+      "profilePath": null
+    },
+    {
+      "character": "Ezra Allen",
+      "id": 6704836,
+      "name": "Alfie Gosnay",
+      "profilePath": null
+    },
+    {
+      "character": "Guy Allen",
+      "id": 4077009,
+      "name": "Joshua Johansson",
+      "profilePath": null
+    },
+    {
+      "character": "Hope Allen",
+      "id": 6704835,
+      "name": "Jennifer Popplewell",
+      "profilePath": null
+    },
+    {
+      "character": "Claudia Fraser",
+      "id": 6704839,
+      "name": "Corinne Potter",
+      "profilePath": null
+    },
+    {
+      "character": "The Lost Child",
+      "id": 6704840,
+      "name": "Atreus Popplewell",
+      "profilePath": null
+    },
+    {
+      "character": "Zach's Mother",
+      "id": 6704841,
+      "name": "Beverley Rendelle",
+      "profilePath": null
+    }
+  ],
   "companies": [
     {
       "id": 281833,
@@ -11,7 +96,96 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1795928521566,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Ayaan Agera"
+    ],
+    "networks": [],
+    "posters": [
+      "/9gpKhpQUQuPH121AWeEAQFMdGof.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 556867,
+        "posterPath": "/pMyCYtgfBmMisX3RFc5eH6zIV5Y.jpg",
+        "title": "Breaking News in Yuba County",
+        "type": "movie"
+      },
+      {
+        "id": 95755,
+        "posterPath": "/z7j98OiCC6v0gOXJ9VF5t2kV169.jpg",
+        "title": "Small Apartments",
+        "type": "movie"
+      },
+      {
+        "id": 893338,
+        "posterPath": "/k5WreZUBFqeR1Er4AAecffp6ay0.jpg",
+        "title": "Gatlopp: Hell of a Game",
+        "type": "movie"
+      },
+      {
+        "id": 259956,
+        "posterPath": "/h2V85AL6bt5jQi7rLHKy9CSLlFd.jpg",
+        "title": "About Alex",
+        "type": "movie"
+      },
+      {
+        "id": 172631,
+        "posterPath": "/RiUNV96HPP14OfB7ILEOe2Vj26.jpg",
+        "title": "Family Weekend",
+        "type": "movie"
+      },
+      {
+        "id": 1339206,
+        "posterPath": "/t45V9B1kSvwVpupWie1t9e1YWXe.jpg",
+        "title": "The Surrender",
+        "type": "movie"
+      },
+      {
+        "id": 30637,
+        "posterPath": "/kB6oIgGZOKblxwRS7105xdqvVtE.jpg",
+        "title": "Corridors of Blood",
+        "type": "movie"
+      },
+      {
+        "id": 67899,
+        "posterPath": "/x9Qi1B8cMUiRg5ouFV3lqX67eRJ.jpg",
+        "title": "Thick as Thieves",
+        "type": "movie"
+      },
+      {
+        "id": 216580,
+        "posterPath": "/bsPV6pXVDTAGbl4Tg4xWkm3Kkl.jpg",
+        "title": "Savaged",
+        "type": "movie"
+      },
+      {
+        "id": 929230,
+        "posterPath": "/eS9qM562NoUoqYlcUrOUzzDfQOx.jpg",
+        "title": "Onyx the Fortuitous and the Talisman of Souls",
+        "type": "movie"
+      },
+      {
+        "id": 419459,
+        "posterPath": "/p7RVsyi67S95RyNJjX99E1MaOsA.jpg",
+        "title": "Landline",
+        "type": "movie"
+      },
+      {
+        "id": 41009,
+        "posterPath": "/rZnWNxcIFNaTdshmkaFkmFkpQsB.jpg",
+        "title": "Perrier's Bounty",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Ayaan Agera"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -32,8 +206,9 @@
   "languages": [],
   "originalTitle": "Things We Never Shared",
   "overview": "The lives of a trio of influencers, two police officers, and a defeated private eye intertwine at the whim of an ominous figure.",
-  "popularity": 0.2216,
+  "popularity": 0.2006,
   "posterPath": "/9gpKhpQUQuPH121AWeEAQFMdGof.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -63,7 +238,7 @@
     }
   },
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "We want what we can't have.",
   "theatricalDate": "2027-12-03",

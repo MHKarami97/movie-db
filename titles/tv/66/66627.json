@@ -51,7 +51,103 @@
   "externalIds": {
     "wikidataId": "Q18214421"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/moiSuKfwAAZCUbWILwGADU3zXYJ.jpg",
+      "/cyIrP8Xsp3wbQgbyPS2cMkhwaGK.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 100,
+    "homepage": "http://www.france3.fr/emissions/meurtres-a",
+    "lastAirDate": "2026-11-14",
+    "networks": [
+      "France 3"
+    ],
+    "posters": [
+      "/s9PeUNaaemV7RUPGB8hx7NEc18m.jpg",
+      "/o5kFceKBBmJDN8TViClE04vqTJy.jpg",
+      "/A0Y9uFfPmZmxRSIDXqLKWObBtKs.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 925,
+        "posterPath": "/xfBM3mXae0OvaBt2i4yo47MLAtu.jpg",
+        "title": "77 Sunset Strip",
+        "type": "tv"
+      },
+      {
+        "id": 21728,
+        "posterPath": "/6bnJU1YmobWBNokjLruUsZ6cykC.jpg",
+        "title": "The Alfred Hitchcock Hour",
+        "type": "tv"
+      },
+      {
+        "id": 764,
+        "posterPath": "/pz7tsWxe0TTdfJnWPjZAEnrSl5M.jpg",
+        "title": "Midsomer Murders",
+        "type": "tv"
+      },
+      {
+        "id": 61511,
+        "posterPath": "/u8LUC3O1hiEDKP2SFZK68iYqMzl.jpg",
+        "title": "Father Brown",
+        "type": "tv"
+      },
+      {
+        "id": 3876,
+        "posterPath": "/xZT5YjP5ELKQu2ONZYKL8dAZmoF.jpg",
+        "title": "Dalziel and Pascoe",
+        "type": "tv"
+      },
+      {
+        "id": 2625,
+        "posterPath": "/5yhozeY2KgYXQQE9kfbiIyypYiI.jpg",
+        "title": "Diagnosis: Murder",
+        "type": "tv"
+      },
+      {
+        "id": 42456,
+        "posterPath": "/g8RNyYCCcFTciIZM4FVNPPnFqB0.jpg",
+        "title": "Navarro",
+        "type": "tv"
+      },
+      {
+        "id": 72879,
+        "posterPath": "/n6LIjlzlTFbowOik0EghVJUTysA.jpg",
+        "title": "Tomorrow Is Ours",
+        "type": "tv"
+      },
+      {
+        "id": 3572,
+        "posterPath": "/7F1eH97Bpi8zQbc172drbJCsOsG.jpg",
+        "title": "Kojak",
+        "type": "tv"
+      },
+      {
+        "id": 1340,
+        "posterPath": "/6lJ7GqQ4ebGTjzkG25AZIkuS1BH.jpg",
+        "title": "Banacek",
+        "type": "tv"
+      },
+      {
+        "id": 75944,
+        "posterPath": "/kTmUn0TS1TW1hFB7IGwZDpwFWaS.jpg",
+        "title": "Mosaic",
+        "type": "tv"
+      },
+      {
+        "id": 799,
+        "posterPath": "/mVmGmdfdWxVZ2vSbC8De0UG5QJW.jpg",
+        "title": "Sherlock Holmes",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 13,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -68,7 +164,9 @@
     }
   ],
   "id": 66627,
-  "keywords": [],
+  "keywords": [
+    "murder investigation"
+  ],
   "languages": [
     {
       "code": "fr",
@@ -76,18 +174,19 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-17",
-    "episodeNumber": 11,
-    "id": 7768980,
-    "name": "Episode 11",
+    "airDate": "2026-11-14",
+    "episodeNumber": 12,
+    "id": 6785889,
+    "name": "Episode 12",
     "overview": "",
     "seasonNumber": 13
   },
   "nextEpisodeToAir": null,
   "originalTitle": "Meurtres à...",
   "overview": "Murders in... is a collection of French-Belgian police TV movies taking place each time in a different French city and region.",
-  "popularity": 29.6939,
+  "popularity": 29.3689,
   "posterPath": "/s9PeUNaaemV7RUPGB8hx7NEc18m.jpg",
+  "primaryTrailer": null,
   "rating": 7.3,
   "regionGaps": {
     "AE": {
@@ -126,7 +225,7 @@
     }
   },
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2013-04-23",
@@ -248,11 +347,6 @@
           "id": 538,
           "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
           "name": "Plex"
-        },
-        {
-          "id": 2077,
-          "logoPath": "/1gC0K43JMyMtVpqczxvwBp0pkxn.png",
-          "name": "Plex Channel"
         }
       ],
       "buy": [],

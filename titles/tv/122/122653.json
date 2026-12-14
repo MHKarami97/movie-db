@@ -12,7 +12,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2021-04-05",
@@ -33,7 +33,101 @@
     "twitterId": "Gutfeldfox",
     "wikidataId": "Q20642687"
   },
-  "fetchedAt": 1793990790150,
+  "extra": {
+    "backdrops": [
+      "/bPnzBs4Ka1tZFCsZF3cPkzNjiLC.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 868,
+    "homepage": "https://www.foxnews.com/shows/gutfeld",
+    "lastAirDate": "2026-01-01",
+    "networks": [
+      "Fox News Channel"
+    ],
+    "posters": [
+      "/9zLuN3MfvTcABYYNJq5PkIG81S5.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 72025,
+        "posterPath": "/oGBUMBbBFlzFH41TADyFpkZbPWw.jpg",
+        "title": "The Jim Jefferies Show",
+        "type": "tv"
+      },
+      {
+        "id": 4787,
+        "posterPath": "/223LsiI29uOQpdN32QdeMTfmB5R.jpg",
+        "title": "Comedy Central Presents",
+        "type": "tv"
+      },
+      {
+        "id": 59717,
+        "posterPath": "/hpK5MsFa7k7RQdClvRglBo0wAoT.jpg",
+        "title": "Comedians in Cars Getting Coffee",
+        "type": "tv"
+      },
+      {
+        "id": 4573,
+        "posterPath": "/gJZ1rhLLFpatuAeylJoUI82DKC7.jpg",
+        "title": "Late Night with Conan O'Brien",
+        "type": "tv"
+      },
+      {
+        "id": 123149,
+        "posterPath": "/oCSvUr8oOtcWPq9wRZScwxbjKsi.jpg",
+        "title": "The Problem with Jon Stewart",
+        "type": "tv"
+      },
+      {
+        "id": 83519,
+        "posterPath": "/6seg6nQC3r2Cfpa877fRmGSqGiK.jpg",
+        "title": "Patriot Act with Hasan Minhaj",
+        "type": "tv"
+      },
+      {
+        "id": 77076,
+        "posterPath": "/xKcjHKJzaiMn1viUhMvQlYntQWL.jpg",
+        "title": "The Joel McHale Show with Joel McHale",
+        "type": "tv"
+      },
+      {
+        "id": 4419,
+        "posterPath": "/pbpoLLp4kvnYVfnEGiEhagpJuVZ.jpg",
+        "title": "Real Time with Bill Maher",
+        "type": "tv"
+      },
+      {
+        "id": 87058,
+        "posterPath": "/nbMIrXFKCNyuOTRN3TA7YlHtWw7.jpg",
+        "title": "This Time with Alan Partridge",
+        "type": "tv"
+      },
+      {
+        "id": 76178,
+        "posterPath": "/5dObN91CjQPUhgQoEMbpmLTtxc8.jpg",
+        "title": "My Next Guest Needs No Introduction with David Letterman",
+        "type": "tv"
+      },
+      {
+        "id": 1915,
+        "posterPath": "/uAYwC1jnIgwjaIAhy4SE9nnRgwN.jpg",
+        "title": "The Larry Sanders Show",
+        "type": "tv"
+      },
+      {
+        "id": 30072,
+        "posterPath": "/soXzI7IUQWHvFcG6pXgJX0DuRov.jpg",
+        "title": "The Fix",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 6,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -86,9 +180,10 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Gutfeld!",
   "overview": "Greg Gutfeld provides some insights into the latest events through parodies, panel discussions, and signature monologues. He also conducts interviews with newsmakers and media personalities.",
-  "popularity": 31.8569,
+  "popularity": 24.5812,
   "posterPath": "/9zLuN3MfvTcABYYNJq5PkIG81S5.jpg",
-  "rating": 5.4,
+  "primaryTrailer": null,
+  "rating": 5.5,
   "regionGaps": {
     "AE": {
       "digitalDate": "2021-04-05",
@@ -126,7 +221,7 @@
     }
   },
   "runtime": 42,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2021-04-05",
@@ -184,6 +279,6 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 14,
+  "voteCount": 16,
   "watchProviders": {}
 }

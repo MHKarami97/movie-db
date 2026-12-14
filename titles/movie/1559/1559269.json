@@ -11,7 +11,7 @@
       "character": "Sofia",
       "id": 1202689,
       "name": "Jessica Henwick",
-      "profilePath": "/hRrEqDIWlov1FvYRmBN2vLaAxyl.jpg"
+      "profilePath": "/ayMJbMeg68uJyirPKmcAtHYML8r.jpg"
     },
     {
       "character": "",
@@ -60,6 +60,24 @@
       "id": 4479540,
       "name": "Martina Avogadri",
       "profilePath": "/fmoXZ2vd6FBsZBYNrKbJbRZND5O.jpg"
+    },
+    {
+      "character": "Ffion",
+      "id": 3183057,
+      "name": "Ellie Moon",
+      "profilePath": "/o1VygqZgSOSynwimqw2vEq2Ou1a.jpg"
+    },
+    {
+      "character": "Richard",
+      "id": 2056690,
+      "name": "Owen Brazendale",
+      "profilePath": "/ccx0hAtHk8whfOMh7a6BMtU0MQR.jpg"
+    },
+    {
+      "character": "Oliver",
+      "id": 1726975,
+      "name": "Freddie Meredith",
+      "profilePath": "/xxr0mwQw70LIFpew6DM9b7uvxa0.jpg"
     }
   ],
   "companies": [
@@ -91,7 +109,7 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
@@ -99,7 +117,102 @@
     "imdbId": "tt38629979",
     "wikidataId": "Q136757569"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/4ZcJLbTuJ9qMFcC0xktZfXYGztq.jpg",
+      "/3mW1NS1INkcF8aY64I7hVyHws0I.jpg",
+      "/cl27SVIq72hjxfa0rXjZw63equq.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Jonathan Schey"
+    ],
+    "networks": [],
+    "posters": [
+      "/6odKHNxNoEeJrQHDfdLMPnsR4KX.jpg",
+      "/drBcCBZv8oYaqlKoFMoAKg17KVq.jpg",
+      "/vzYNl5q5AAx5NgwkRVFsJGlEDm7.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 28339,
+        "posterPath": "/sQPdz28o3LmEaknwwnKB8zqqIYF.jpg",
+        "title": "Hard to Die",
+        "type": "movie"
+      },
+      {
+        "id": 27590,
+        "posterPath": "/8qHvL1w0NYemVeppB1UKlAd1pS0.jpg",
+        "title": "Gotcha!",
+        "type": "movie"
+      },
+      {
+        "id": 11338,
+        "posterPath": "/voqfHibbZVtl9o6D2MRcdQmN42i.jpg",
+        "title": "Into the Night",
+        "type": "movie"
+      },
+      {
+        "id": 15313,
+        "posterPath": "/9X22sqQI5UAwajmSNH293avRtFr.jpg",
+        "title": "The Wrong Guy",
+        "type": "movie"
+      },
+      {
+        "id": 969926,
+        "posterPath": "/lWd3qpJAVcDNQEpphqDzjTwRgH2.jpg",
+        "title": "Jericho Ridge",
+        "type": "movie"
+      },
+      {
+        "id": 14550,
+        "posterPath": "/lBVjTP8Cb66GBabUBQaBUtV6OqD.jpg",
+        "title": "The Dream Team",
+        "type": "movie"
+      },
+      {
+        "id": 1094319,
+        "posterPath": "/c9f6mFZqkyz4AD0sxGmynE1pe0v.jpg",
+        "title": "The Best Man",
+        "type": "movie"
+      },
+      {
+        "id": 375846,
+        "posterPath": "/hlJSkTnCZsotjOJjAA5jrdckH0o.jpg",
+        "title": "Bad Sister",
+        "type": "movie"
+      },
+      {
+        "id": 14262,
+        "posterPath": "/kqEZ1CbxtrXtpAT1jeYfo52um3s.jpg",
+        "title": "Desperate Living",
+        "type": "movie"
+      },
+      {
+        "id": 916605,
+        "posterPath": "/bSqpOGzaKBdGkBLmcm1JJIVryYy.jpg",
+        "title": "The Infernal Machine",
+        "type": "movie"
+      },
+      {
+        "id": 44801,
+        "posterPath": "/48RNciPt5K9myWDPcfNhLWUYLgf.jpg",
+        "title": "Real Men",
+        "type": "movie"
+      },
+      {
+        "id": 19345,
+        "posterPath": "/iAlUN6XFuvSz1it58aH2cuEITrt.jpg",
+        "title": "Black Widow",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jonathan Schey"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -119,10 +232,37 @@
       "name": "English"
     }
   ],
-  "originalTitle": "Everybody Wants to F*ck Me",
+  "omdb": {
+    "actors": [
+      "Jessica Henwick",
+      "Taron Egerton",
+      "Mia McKenna-Bruce"
+    ],
+    "country": "United States, United Kingdom, France",
+    "director": "Jonathan Schey",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Comedy",
+      "Thriller"
+    ],
+    "imdbId": "tt38629979",
+    "language": "English",
+    "plot": "An original razor-sharp dark comedy thriller set in the world of modern dating in London.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjFlNjJhYjQtODZlMy00M2IyLWFmNGMtZWQ4ZTkwOTQ1MmQ4XkEyXkFqcGc@._V1_QL75_UY562_CR232,0,380,562_.jpg",
+    "released": "11 Sep 2026",
+    "rtScore": 63,
+    "runtimeMinutes": 97,
+    "writers": [
+      "Jonathan Schey"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
+  "originalTitle": "Everybody Wants to F*** Me",
   "overview": "Adam strives to present as a sensitive feminist but behind the facade he’s a serial womaniser. After a one night stand with a mysterious stranger leaves him suddenly irresistible, Adam’s dream quickly turns into a nightmare.",
-  "popularity": 1.5948,
+  "popularity": 2.1654,
   "posterPath": "/drBcCBZv8oYaqlKoFMoAKg17KVq.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -138,7 +278,7 @@
     "GB": {
       "digitalDate": null,
       "gapDays": null,
-      "theatricalDate": null
+      "theatricalDate": "2027-04-02"
     },
     "US": {
       "digitalDate": null,
@@ -146,13 +286,17 @@
       "theatricalDate": null
     }
   },
-  "releaseDates": {},
+  "releaseDates": {
+    "GB": {
+      "theatrical": "2027-04-02"
+    }
+  },
   "runtime": 97,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
-  "theatricalDate": null,
-  "title": "Everybody Wants to F*ck Me",
+  "theatricalDate": "2027-04-02",
+  "title": "Everybody Wants to F*** Me",
   "translations": {},
   "type": "movie",
   "videos": [],

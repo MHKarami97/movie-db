@@ -24,6 +24,12 @@
       "id": 452,
       "name": "Margo Martindale",
       "profilePath": "/6ANuYnZZJTuQLL4bbt8vH1qDYje.jpg"
+    },
+    {
+      "character": "Louisa Van Der Luyden",
+      "id": 36819,
+      "name": "Hayley Mills",
+      "profilePath": "/ktiKpWhBy1O4F9DtB1YxUf3uGA1.jpg"
     }
   ],
   "companies": [
@@ -36,7 +42,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2027-02-18",
@@ -112,7 +118,102 @@
     "imdbId": "tt36634723",
     "wikidataId": "Q136463396"
   },
-  "fetchedAt": 1794424086332,
+  "extra": {
+    "backdrops": [
+      "/i4WmZ1g980TlOOdjdca5oJHhm1V.jpg",
+      "/bIaVoVYj6Ufu25EV99DELiSxd3W.jpg",
+      "/weiSBuBuVmthrFNRk1QH0wLrJ75.jpg",
+      "/6kqe7Bwzx0Bk2udaVqiuWS2UGkW.jpg"
+    ],
+    "creators": [
+      "Emma Frost"
+    ],
+    "directors": [],
+    "episodesCount": 8,
+    "homepage": "https://www.netflix.com/title/81785430",
+    "networks": [
+      "Netflix"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 288672,
+        "posterPath": "/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
+        "title": "Pride and Prejudice",
+        "type": "tv"
+      },
+      {
+        "id": 203728,
+        "posterPath": "/uMbGo8zmkYngFL4M9dsbc7xrq9b.jpg",
+        "title": "Flowers in the Attic: The Origin",
+        "type": "tv"
+      },
+      {
+        "id": 8510,
+        "posterPath": "/tKXXoVHTY7ie7LJvZtNqr0PGZ2j.jpg",
+        "title": "Wuthering Heights",
+        "type": "tv"
+      },
+      {
+        "id": 36737,
+        "posterPath": "/oR5MdtO4409hNVctaKYKN9DNcY8.jpg",
+        "title": "Lady Chatterley",
+        "type": "tv"
+      },
+      {
+        "id": 13780,
+        "posterPath": "/hlBkKc9JGPszx9FjLnARad9yQA3.jpg",
+        "title": "The Thorn Birds",
+        "type": "tv"
+      },
+      {
+        "id": 13851,
+        "posterPath": "/rj6SOvMzH1KOILZBR8bkIqXztRO.jpg",
+        "title": "Jane Eyre",
+        "type": "tv"
+      },
+      {
+        "id": 1457,
+        "posterPath": "/rlqOyCEaZuKoYTI1vhZ0kVyCTV7.jpg",
+        "title": "Pride and Prejudice",
+        "type": "tv"
+      },
+      {
+        "id": 223313,
+        "posterPath": "/8nQmxCYvidrCMxYCPdhuls94cl9.jpg",
+        "title": "Obsession",
+        "type": "tv"
+      },
+      {
+        "id": 116761,
+        "posterPath": "/ebXgoq33gsIC3ULeX53gZKN86No.jpg",
+        "title": "Julia",
+        "type": "tv"
+      },
+      {
+        "id": 31917,
+        "posterPath": "/aUPbHiLS3hCHKjtLsncFa9g0viV.jpg",
+        "title": "Pretty Little Liars",
+        "type": "tv"
+      },
+      {
+        "id": 61865,
+        "posterPath": "/3d8XxE3qDLzeewtaC4DGamI6Ofa.jpg",
+        "title": "When Calls the Heart",
+        "type": "tv"
+      },
+      {
+        "id": 240667,
+        "posterPath": "/smBWt8rHCCavV88C5gQVjh0NUFa.jpg",
+        "title": "One Day",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [
     {
@@ -121,7 +222,17 @@
     }
   ],
   "id": 289730,
-  "keywords": [],
+  "keywords": [
+    "love triangle",
+    "new york city",
+    "based on novel or book",
+    "forbidden love",
+    "romance",
+    "miniseries",
+    "period drama",
+    "19th century",
+    "american gilded age"
+  ],
   "languages": [
     {
       "code": "en",
@@ -137,10 +248,32 @@
     "overview": "",
     "seasonNumber": 1
   },
+  "omdb": {
+    "actors": [
+      "Kristine Froseth",
+      "Margo Martindale",
+      "Camila Morrone"
+    ],
+    "country": "United States",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbId": "tt36634723",
+    "language": "English",
+    "plot": "A gripping love triangle unfolds amid glittering ballrooms and private chambers, as three young souls grapple with passion, obligation, and the eternal conflict between reason and desire.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BY2JiZmI5YTItOTllOS00OGE3LWEzMjktZDEyMDNkNGUyOGMxXkEyXkFqcGc@._V1_QL75_UY562_CR209,0,380,562_.jpg",
+    "released": "18 Feb 2027",
+    "writers": [],
+    "year": "2027–"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "The Age of Innocence",
   "overview": "A fresh take on Edith Wharton's classic novel of forbidden love in 19th century New York, The Age Of Innocence is a will-they/won't-they love triangle exploring themes of freedom, duty, identity and love in all its forms.",
-  "popularity": 1.8913,
+  "popularity": 2.5103,
   "posterPath": null,
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -179,7 +312,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2027-02-18",
@@ -190,7 +323,7 @@
       "seasonNumber": 1
     }
   ],
-  "status": "In Production",
+  "status": "Returning Series",
   "tagline": "",
   "theatricalDate": null,
   "title": "The Age of Innocence",

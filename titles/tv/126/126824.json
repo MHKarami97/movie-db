@@ -41,13 +41,18 @@
     {
       "id": 4859,
       "logoPath": "/wOF6aAYFE5BQryYyaMdQPqUWYwt.png",
-      "name": "Nickelodeon Animation Studio"
+      "name": "Nickelodeon Animation Studios"
+    },
+    {
+      "id": 142198,
+      "logoPath": "/p01DTJ87SKywfMdvTqwmAp5Fmh7.png",
+      "name": "Rough Draft Korea"
     }
   ],
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2021-07-09",
@@ -259,7 +264,7 @@
         "name": "Toilet Training",
         "overview": "After biting Squidward, Tinkle is sent to obedience training.",
         "stillPath": "/cdZR97b2iwqQymClfrFcappZOxM.jpg",
-        "voteAverage": 0
+        "voteAverage": 6
       },
       {
         "airDate": "2026-10-23",
@@ -276,15 +281,15 @@
         "episodeNumber": 1,
         "name": "Squidina and the Brain",
         "overview": "When Patrick leaves his brain at home, Squidina needs to work with it to find his body.",
-        "stillPath": null,
-        "voteAverage": 0
+        "stillPath": "/vdqcYzPC3rfN3zFveS37hgfwMIz.jpg",
+        "voteAverage": 8
       },
       {
         "airDate": "2026-10-30",
         "episodeNumber": 2,
         "name": "Day of the Snail",
         "overview": "When SpongeBob goes on a trip with his parents for a day, he asks Squidina to pet sit Gary.",
-        "stillPath": null,
+        "stillPath": "/59MObrf5mEgG8nWS0xjGOR6q1Fr.jpg",
         "voteAverage": 0
       },
       {
@@ -292,7 +297,7 @@
         "episodeNumber": 3,
         "name": "Vide OH-NO!",
         "overview": "After realizing they taped over Cecil's home videos, Patrick and Squidina time travel to retape their family's most important memories.",
-        "stillPath": null,
+        "stillPath": "/6v2IqUKLScOjMqcvnQIKPXILKm7.jpg",
         "voteAverage": 0
       },
       {
@@ -300,7 +305,7 @@
         "episodeNumber": 4,
         "name": "The Cool Uncle",
         "overview": "Cecil's brother Ricky takes Patrick out for a day to show him how to be \"cool\".",
-        "stillPath": null,
+        "stillPath": "/2q2tbWD6KAm8787pAfnLHVbBoxM.jpg",
         "voteAverage": 0
       },
       {
@@ -314,9 +319,9 @@
       {
         "airDate": "2026-11-13",
         "episodeNumber": 6,
-        "name": "A Stone-Age Star is Born",
+        "name": "A Stone Age Star is Born",
         "overview": "Patrick and Cave Pat switch places.",
-        "stillPath": null,
+        "stillPath": "/ajGPCqWGXkUlTfoCTokvDn178Ao.jpg",
         "voteAverage": 0
       },
       {
@@ -324,7 +329,7 @@
         "episodeNumber": 7,
         "name": "Game Over, Patrick",
         "overview": "Patrick, GrandPat, and Squidina get trapped inside a video game.",
-        "stillPath": null,
+        "stillPath": "/29YojVlRRZR5nqBjoWuF6oqPAva.jpg",
         "voteAverage": 0
       },
       {
@@ -332,28 +337,36 @@
         "episodeNumber": 8,
         "name": "This Old Coffee Pot",
         "overview": "After Cecil breaks his mustache, Patrick is left in charge of renovating the Star home.",
-        "stillPath": null,
+        "stillPath": "/9HmR4yoo1nBI279khBcDW3xqKlD.jpg",
         "voteAverage": 0
       },
       {
-        "airDate": null,
+        "airDate": "2026-11-27",
         "episodeNumber": 9,
-        "name": "Litter Jitters",
-        "overview": "The Stars are forced to clean up a highway.",
-        "stillPath": null,
+        "name": "Snowbound! A Star Family Christmas",
+        "overview": "Patrick and his family share Christmas stories while snowed in at home.",
+        "stillPath": "/hfZMcfgaoTG64TgPd9jTwaqul6z.jpg",
         "voteAverage": 0
       },
       {
         "airDate": null,
         "episodeNumber": 10,
-        "name": "GrandPat: The Documentary",
-        "overview": "Squidina films a documentary about GrandPat.",
-        "stillPath": null,
+        "name": "Litter Jitters",
+        "overview": "The Stars are forced to clean up a highway.",
+        "stillPath": "/nnY0TJJ6OPugjrrjrcPgHNATJq7.jpg",
         "voteAverage": 0
       },
       {
         "airDate": null,
         "episodeNumber": 11,
+        "name": "GrandPat: The Documentary",
+        "overview": "Squidina films a documentary about GrandPat.",
+        "stillPath": "/Asm7iUYXCeMpF6YRCSZioMXM5qI.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": null,
+        "episodeNumber": 12,
         "name": "When Life Gives You Lemons",
         "overview": "Patrick, GrandPat, and Cecil steal Granny Tentacles' lemons to start a lemonade business and face sour consequences.",
         "stillPath": "/rTes9sbmctDlGTpa8rOH0QN0HYd.jpg",
@@ -361,17 +374,9 @@
       },
       {
         "airDate": null,
-        "episodeNumber": 12,
+        "episodeNumber": 13,
         "name": "The Sound of Patrick",
         "overview": "In a behind-the-scenes documentary, the story of the Star family's rise and fall as a musical sensation is revealed.",
-        "stillPath": null,
-        "voteAverage": 0
-      },
-      {
-        "airDate": null,
-        "episodeNumber": 13,
-        "name": "Untitled Christmas Special",
-        "overview": "",
         "stillPath": null,
         "voteAverage": 0
       },
@@ -391,13 +396,126 @@
         "stillPath": null,
         "voteAverage": 0
       }
-    ]
+    ],
+    "7": []
   },
   "externalIds": {
     "imdbId": "tt12915960",
     "wikidataId": "Q103821269"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/kP7pCxfml6erWC9aB72ALtNawJq.jpg",
+      "/f05qLuV7W1jKhibrGQZffOdRkkC.jpg",
+      "/qDVywYh99cLMJ1NDDJ5piY6Nie3.jpg",
+      "/8LHkeJLLRP1mlER4mklD3nfAzrb.jpg",
+      "/wiELvm8PTueCDHyWbgAPb504Dg0.jpg",
+      "/q4ajLTG73fMgedWnkMjbZoLO5px.jpg",
+      "/gal6So3BPlPD46gxfmpNqW5rY.jpg",
+      "/d715IrH1iY83gSZ7qTf7EauHi8d.jpg"
+    ],
+    "certification": "TV-Y7",
+    "creators": [
+      "Luke Brookshier",
+      "Marc Ceccarelli",
+      "Andrew Goodman",
+      "Kaz",
+      "Mr. Lawrence",
+      "Vincent Waller"
+    ],
+    "directors": [],
+    "episodesCount": 166,
+    "homepage": "https://www.nick.com/shows/the-patrick-star-show",
+    "lastAirDate": "2026-11-27",
+    "networks": [
+      "Nickelodeon"
+    ],
+    "posters": [
+      "/44zbV1t35gxgcSN7sTlkUY85GC9.jpg",
+      "/gDppQ23n9uS163MK8yvjCZpodfX.jpg",
+      "/qHU3vkaiBx3Y8VALYWYtGio1AO6.jpg",
+      "/9kRWrCnJ6omEL8lZA76c8K52xAD.jpg",
+      "/yC0n5JtRmyzMxw5AV6CDAuYkMpL.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 37606,
+        "posterPath": "/VYnnyA2hyxi3VUPgCA71mMtt69.jpg",
+        "title": "The Amazing World of Gumball",
+        "type": "tv"
+      },
+      {
+        "id": 504,
+        "posterPath": "/u4YZhMms48mgP756hniUcw6PQPU.jpg",
+        "title": "The Ren & Stimpy Show",
+        "type": "tv"
+      },
+      {
+        "id": 32605,
+        "posterPath": "/bZWdejWhkgJmXjdQ70DjiJS7v7O.jpg",
+        "title": "The Looney Tunes Show",
+        "type": "tv"
+      },
+      {
+        "id": 291904,
+        "posterPath": "/wG6tRzXB8lTE03i7NaqwO04z5Oy.jpg",
+        "title": "The Wonderfully Weird World of Gumball",
+        "type": "tv"
+      },
+      {
+        "id": 232125,
+        "posterPath": "/3QfQYECgu6DX5UUWCBvv1Fl0BAJ.jpg",
+        "title": "I Am Groot",
+        "type": "tv"
+      },
+      {
+        "id": 1877,
+        "posterPath": "/g6TidT7be954rrzPPBTIXkSmfXj.jpg",
+        "title": "Phineas and Ferb",
+        "type": "tv"
+      },
+      {
+        "id": 1960,
+        "posterPath": "/ipzGJybXsUyqP78Wn6zC1XXbyRy.jpg",
+        "title": "Dave the Barbarian",
+        "type": "tv"
+      },
+      {
+        "id": 18352,
+        "posterPath": "/jBAXfUHvVTBCsCwP1xNG6B3bZ0d.jpg",
+        "title": "The Garfield Show",
+        "type": "tv"
+      },
+      {
+        "id": 6673,
+        "posterPath": "/8dpk0bjBgX93ZkQxEI1daNSj3OW.jpg",
+        "title": "The Marvelous Misadventures of Flapjack",
+        "type": "tv"
+      },
+      {
+        "id": 72705,
+        "posterPath": "/dKdcyyHUR5WTMnrbPdYN5y9xPVp.jpg",
+        "title": "Marvel's Spider-Man",
+        "type": "tv"
+      },
+      {
+        "id": 4274,
+        "posterPath": "/pApniCXhegDnhxQda7RcpG8gFP0.jpg",
+        "title": "Tom & Jerry Kids Show",
+        "type": "tv"
+      },
+      {
+        "id": 18828,
+        "posterPath": "/mzJSwX75Gjty8hZIEbqblPbEvkl.jpg",
+        "title": "T.U.F.F. Puppy",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 7,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -418,7 +536,12 @@
     }
   ],
   "id": 126824,
-  "keywords": [],
+  "keywords": [
+    "cartoon",
+    "absurd",
+    "hilarious",
+    "whimsical"
+  ],
   "languages": [
     {
       "code": "en",
@@ -426,21 +549,14 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-30",
-    "episodeNumber": 2,
-    "id": 7702268,
-    "name": "Day of the Snail",
-    "overview": "When SpongeBob goes on a trip with his parents for a day, he asks Squidina to pet sit Gary.",
+    "airDate": "2026-11-27",
+    "episodeNumber": 9,
+    "id": 7974453,
+    "name": "Snowbound! A Star Family Christmas",
+    "overview": "Patrick and his family share Christmas stories while snowed in at home.",
     "seasonNumber": 6
   },
-  "nextEpisodeToAir": {
-    "airDate": "2026-11-06",
-    "episodeNumber": 3,
-    "id": 7702271,
-    "name": "Vide OH-NO!",
-    "overview": "After realizing they taped over Cecil's home videos, Patrick and Squidina time travel to retape their family's most important memories.",
-    "seasonNumber": 6
-  },
+  "nextEpisodeToAir": null,
   "omdb": {
     "actors": [
       "Bill Fagerbakke",
@@ -469,9 +585,18 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "The Patrick Star Show",
   "overview": "Follow a younger Patrick Star living at home with his family, where he hosts his own variety show for the neighborhood from his television-turned-bedroom.",
-  "popularity": 53.9666,
+  "popularity": 32.1886,
   "posterPath": "/44zbV1t35gxgcSN7sTlkUY85GC9.jpg",
-  "rating": 5.8,
+  "primaryTrailer": {
+    "key": "vPrPoqUqBAY",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2021-06-16T21:33:25.000Z",
+    "size": 720,
+    "type": "Trailer"
+  },
+  "rating": 5.9,
   "regionGaps": {
     "AE": {
       "digitalDate": "2021-07-09",
@@ -509,7 +634,7 @@
     }
   },
   "runtime": 11,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2021-10-15",
@@ -566,6 +691,14 @@
       "overview": "",
       "posterPath": "/3LPIlNTyiuTfUYk70lmwFKDPkmE.jpg",
       "seasonNumber": 6
+    },
+    {
+      "airDate": null,
+      "episodeCount": 0,
+      "name": "Season 7",
+      "overview": "",
+      "posterPath": null,
+      "seasonNumber": 7
     }
   ],
   "status": "Returning Series",
@@ -577,24 +710,33 @@
   "videos": [
     {
       "key": "cQuOaTUCP74",
-      "name": "The Patrick Star Show Theme Song ⭐ | Nickelodeon Cartoon Universe",
+      "language": "en",
+      "name": "Theme Song",
       "official": true,
+      "publishedAt": "2021-07-03T12:59:49.000Z",
+      "size": 1080,
       "type": "Opening Credits"
     },
     {
       "key": "vPrPoqUqBAY",
-      "name": "The Patrick Star Show Trailer",
+      "language": "en",
+      "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2021-06-16T21:33:25.000Z",
+      "size": 720,
       "type": "Trailer"
     },
     {
       "key": "oANTXG7Kc5I",
-      "name": "The Patrick Star Show Teaser Trailer",
+      "language": "en",
+      "name": "Teaser Trailer",
       "official": true,
-      "type": "Trailer"
+      "publishedAt": "2021-05-26T22:00:54.000Z",
+      "size": 1080,
+      "type": "Teaser"
     }
   ],
-  "voteCount": 56,
+  "voteCount": 57,
   "watchProviders": {
     "AE": {
       "ads": [],
@@ -611,13 +753,7 @@
       "rent": []
     },
     "GB": {
-      "ads": [
-        {
-          "id": 333,
-          "logoPath": "/3qOFvgbW0uVNL8kIIAmWHzs9Oqp.png",
-          "name": "5"
-        }
-      ],
+      "ads": [],
       "buy": [
         {
           "id": 2,
@@ -733,11 +869,6 @@
         }
       ],
       "free": [
-        {
-          "id": 2616,
-          "logoPath": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
-          "name": "Paramount Plus Essential"
-        },
         {
           "id": 486,
           "logoPath": "/6qPtM96UZkt3Bu4ZFPsDeHFWUZ2.png",

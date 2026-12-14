@@ -18,14 +18,117 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-01-07",
   "externalIds": {
     "imdbId": "tt39132072"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/2Aq8LHxxaTqlcj9uqJSM9baiRBy.jpg",
+      "/b2qSURjTrHTJRKYEJ0gIKOACZdC.jpg",
+      "/1rlz1IHyJcmxW5agVzTgyL6TSC6.jpg",
+      "/mN4s7HocBhwfraYx7MVa7mS26XX.jpg",
+      "/1Zt6nwHpaR0x3KwNgPTcrddpMhu.jpg",
+      "/zSOJGRrM2eF5D10Oj4PyCNGkGF1.jpg",
+      "/xbm285EiYu7GjsWIRgd2tEzwdAy.jpg",
+      "/oMQX0rbrRyKZQe1A9INN82iR01G.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Nicholaus Goossen"
+    ],
+    "networks": [],
+    "posters": [
+      "/qPTc7XVWYHldMn7UmYvGXWXv4I9.jpg",
+      "/pQdTZngi3hIWxWHSNeFzhySyy7s.jpg",
+      "/6RWiGwDaCG6nrxC1ZQzWZ8A3wfH.jpg",
+      "/l49oqJK6Kz0axfpMuLcGWwWoT0q.jpg",
+      "/pEdr1XWYCx42ZcgfxLQWtJk0Cuz.jpg",
+      "/kqPm0RxS59wlBwnhPJIbtnVziSX.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 508933,
+        "posterPath": "/mTGuQL74RnxHvTUmBTIAR4h2xmL.jpg",
+        "title": "Ricky Gervais: Humanity",
+        "type": "movie"
+      },
+      {
+        "id": 1262852,
+        "posterPath": "/5ntu2EZsk1HDaV7OjhZJT7OumSt.jpg",
+        "title": "Jimmy Carr: Natural Born Killer",
+        "type": "movie"
+      },
+      {
+        "id": 1244705,
+        "posterPath": "/qiLCOoJoMrheVzbgrurjp57upf8.jpg",
+        "title": "Adam Sandler: Love You",
+        "type": "movie"
+      },
+      {
+        "id": 185574,
+        "posterPath": "/4roFbQgNik1M8oTN7anqihfNF2i.jpg",
+        "title": "Louis C.K.: Oh My God",
+        "type": "movie"
+      },
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 355178,
+        "posterPath": "/bZji0NPuue5QkO9K5ypvb4CoRnj.jpg",
+        "title": "Amy Schumer: Live at the Apollo",
+        "type": "movie"
+      },
+      {
+        "id": 1312150,
+        "posterPath": "/u54OhdSaaLBh02Y4Nf5cETkh8Ku.jpg",
+        "title": "Ricky Gervais: Mortality",
+        "type": "movie"
+      },
+      {
+        "id": 17159,
+        "posterPath": "/irVU3PHIdg36Rh8tSKnKCdmHLEO.jpg",
+        "title": "Eddie Murphy Raw",
+        "type": "movie"
+      },
+      {
+        "id": 1215439,
+        "posterPath": "/AfRIwykHu9taHgq9DHktdwVLmWC.jpg",
+        "title": "Dave Chappelle: The Dreamer",
+        "type": "movie"
+      },
+      {
+        "id": 624932,
+        "posterPath": "/onTLKNYvTQ7f86LQZEj6EAUmpjt.jpg",
+        "title": "Dave Chappelle: Sticks & Stones",
+        "type": "movie"
+      },
+      {
+        "id": 1417677,
+        "posterPath": "/vBdVi94tI9AH3oNgNtVuHc6vYu7.jpg",
+        "title": "Bill Burr: Drop Dead Years",
+        "type": "movie"
+      },
+      {
+        "id": 542694,
+        "posterPath": "/copmXyrJzSCyODgcchPgGAjssk7.jpg",
+        "title": "Bert Kreischer: Secret Time",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Marcello Hernández"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -34,7 +137,12 @@
     }
   ],
   "id": 1599078,
-  "keywords": [],
+  "keywords": [
+    "stand-up comedy",
+    "observational comedy",
+    "lighthearted",
+    "comedy special"
+  ],
   "languages": [
     {
       "code": "en",
@@ -45,10 +153,45 @@
       "name": "Spanish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Marcello Hernández",
+      "Isabel Cancela"
+    ],
+    "awards": "1 win total",
+    "country": "United States",
+    "director": "Nicholaus Goossen",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt39132072",
+    "imdbRating": 6.9,
+    "imdbVotes": 2423,
+    "plot": "Filmed in Miami, Hernández's special features his comedic take on his first-generation American upbringing before a local audience.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDI1NDM1ZjMtNWFkYi00NmJiLTk3MmUtMTg4YTYyNGM5NDYyXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "rated": "TV-14",
+    "released": "07 Jan 2026",
+    "runtimeMinutes": 64,
+    "writers": [
+      "Marcello Hernández"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Marcello Hernández: American Boy",
   "overview": "Filmed in Miami, Hernández's special features his comedic take on his first-generation American upbringing before a local audience.",
-  "popularity": 1.249,
+  "popularity": 1.3233,
   "posterPath": "/qPTc7XVWYHldMn7UmYvGXWXv4I9.jpg",
+  "primaryTrailer": {
+    "key": "SClwWBQvuRA",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-01-07",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7,
   "regionGaps": {
     "AE": {
@@ -78,7 +221,7 @@
     }
   },
   "runtime": 64,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -88,12 +231,15 @@
   "videos": [
     {
       "key": "SClwWBQvuRA",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-01-07",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 26,
+  "voteCount": 30,
   "watchProviders": {
     "AE": {
       "ads": [],

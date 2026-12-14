@@ -100,7 +100,107 @@
     "imdbId": "tt40435390",
     "wikidataId": "Q139109834"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/37LuuL6AFYr6vj0EOTpev9pJMi3.jpg",
+      "/le5cU364rE2V5tkuWrlgCWZkoMn.jpg",
+      "/l68onbphmJZcHX1oagyvBP4YnVt.jpg",
+      "/3qXAdj9d3GV59WwoOhP2nxWwdFD.jpg",
+      "/nbQJfK7yrAtYmDQOJwPzLbfBDjS.jpg",
+      "/2BQrS8Crin9qLUj0TAMY464zqCD.jpg",
+      "/9c3zc2b95BQu8LpUsPwu7wzTVXP.jpg",
+      "/vpQhqqqmCC9ZlJ0NnmLiDaRhqHc.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Vincent Garenq"
+    ],
+    "networks": [],
+    "posters": [
+      "/wqeBKg8ff7oCeaHmP16kNDrGaSc.jpg",
+      "/hyLDL5Hlysa9iV9uAwiJ5T0V6ou.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1000862,
+        "posterPath": "/haqfplSRnIwO8ha5tKOxwnG1sxP.jpg",
+        "title": "The Good Teacher",
+        "type": "movie"
+      },
+      {
+        "id": 2912,
+        "posterPath": "/An2gkXn5TATag9Adul2Zbq5Ndrv.jpg",
+        "title": "The Butcher",
+        "type": "movie"
+      },
+      {
+        "id": 283708,
+        "posterPath": "/wREvEplB0wUf9eGLVTWpCR4Dz8o.jpg",
+        "title": "Far from Men",
+        "type": "movie"
+      },
+      {
+        "id": 16876,
+        "posterPath": "/647kfvUPkDBXtIHQEhInJR2LUyX.jpg",
+        "title": "Bang Bang You're Dead",
+        "type": "movie"
+      },
+      {
+        "id": 25208,
+        "posterPath": "/xWjoiGvFZPXuBi93reGblvDHIax.jpg",
+        "title": "The Caveman's Valentine",
+        "type": "movie"
+      },
+      {
+        "id": 9944,
+        "posterPath": "/7B1HS0SqfJR1jbeHS6V0ZWdzLXP.jpg",
+        "title": "The Pelican Brief",
+        "type": "movie"
+      },
+      {
+        "id": 5511,
+        "posterPath": "/5Fa6o5nfUPEatQ9b3OwEvdEdR7T.jpg",
+        "title": "Le Samouraï",
+        "type": "movie"
+      },
+      {
+        "id": 17136,
+        "posterPath": "/i8jDpAWByVYaQZJXbsg8XqDOF5y.jpg",
+        "title": "The Woman in the Window",
+        "type": "movie"
+      },
+      {
+        "id": 108,
+        "posterPath": "/33wsWxzsNstI8N7dvuwzFmj1qBd.jpg",
+        "title": "Three Colors: Blue",
+        "type": "movie"
+      },
+      {
+        "id": 374465,
+        "posterPath": "/6MAAJJ51y2RUa1gvvVje4s0FB7W.jpg",
+        "title": "Things to Come",
+        "type": "movie"
+      },
+      {
+        "id": 5179,
+        "posterPath": "/lEZdKL17yneFK4dbbWPKcbkRbqM.jpg",
+        "title": "The Prime of Miss Jean Brodie",
+        "type": "movie"
+      },
+      {
+        "id": 78363,
+        "posterPath": "/uHBBHx7AXfk3tNhy3zYgF8DttYm.jpg",
+        "title": "My Little Princess",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Vincent Garenq",
+      "Alexis Abdelkrim Kebbas"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -109,7 +209,18 @@
     }
   ],
   "id": 1645368,
-  "keywords": [],
+  "keywords": [
+    "france",
+    "beheading",
+    "school teacher",
+    "terrorist attack",
+    "history teacher",
+    "brutal murder",
+    "student threatens teacher",
+    "islamic terrorism",
+    "based on real person",
+    "real-life drama"
+  ],
   "languages": [
     {
       "code": "fr",
@@ -140,10 +251,11 @@
     ]
   },
   "omdbCheckedAt": 1797217435345,
-  "originalTitle": "L'Abandon",
+  "originalTitle": "L'abandon",
   "overview": "Everyone knows the name of Samuel Paty, but few people really know his story. On October 16, 2020, Samuel Paty, professor of History-Geography, was murdered at the end of his college. In the light of investigations and trials, this film looks back on his last eleven days, and the gear that led to his tragic death.",
-  "popularity": 2.265,
+  "popularity": 4.1423,
   "posterPath": "/kfUKP5IgzgLQyQD1MDt99yq9Af0.jpg",
+  "primaryTrailer": null,
   "rating": 7.5,
   "regionGaps": {
     "AE": {
@@ -169,7 +281,7 @@
   },
   "releaseDates": {},
   "runtime": 100,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -177,6 +289,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 70,
+  "voteCount": 75,
   "watchProviders": {}
 }

@@ -81,7 +81,95 @@
   "externalIds": {
     "instagramId": "leavemealonefilm"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [],
+    "budget": 5000,
+    "creators": [],
+    "directors": [
+      "Dylan Craig"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 19092,
+        "posterPath": "/u23m3ILOMFRj0J7fKbmkioZPSqt.jpg",
+        "title": "Above the Rim",
+        "type": "movie"
+      },
+      {
+        "id": 848123,
+        "posterPath": "/ipn8khVVC4eToWiGf89WF9J5PJn.jpg",
+        "title": "Black Site",
+        "type": "movie"
+      },
+      {
+        "id": 879689,
+        "posterPath": "/mu7vmxuZGAUZCJ5jxqpmpk0CPFX.jpg",
+        "title": "Raging Grace",
+        "type": "movie"
+      },
+      {
+        "id": 46041,
+        "posterPath": "/hWC6UXgbQZ7HNWbsD95F8gIoll5.jpg",
+        "title": "The Quiller Memorandum",
+        "type": "movie"
+      },
+      {
+        "id": 1644,
+        "posterPath": "/whCG6TGm3h9AHBkfh5M0MnJ8zT0.jpg",
+        "title": "The Vanishing",
+        "type": "movie"
+      },
+      {
+        "id": 4959,
+        "posterPath": "/fneofXacvudxNUKyM61UtoilHRI.jpg",
+        "title": "The International",
+        "type": "movie"
+      },
+      {
+        "id": 999205,
+        "posterPath": "/8ZfKo5349nEssW0n2wqNf4vPtbZ.jpg",
+        "title": "Stowaway",
+        "type": "movie"
+      },
+      {
+        "id": 13252,
+        "posterPath": "/8KhDbFg9STRlvrOLvaQ7PjOo7XT.jpg",
+        "title": "Cleaner",
+        "type": "movie"
+      },
+      {
+        "id": 132137,
+        "posterPath": "/9VHFRTE8TWSL2ivZaVcUEu6ACc1.jpg",
+        "title": "Werewolf: The Beast Among Us",
+        "type": "movie"
+      },
+      {
+        "id": 1387382,
+        "posterPath": "/cbryTyaWdqrKpQCw6K7zm2jrB5v.jpg",
+        "title": "Hunting Season",
+        "type": "movie"
+      },
+      {
+        "id": 395458,
+        "posterPath": "/yqYwf0kPK2SaCWM80msl4nYK6U7.jpg",
+        "title": "Suburbicon",
+        "type": "movie"
+      },
+      {
+        "id": 862552,
+        "posterPath": "/1VtHaELqLMovl8EueBWHDtihhzF.jpg",
+        "title": "The Ritual Killer",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Dylan Craig"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -102,7 +190,12 @@
     }
   ],
   "id": 1308261,
-  "keywords": [],
+  "keywords": [
+    "sequel",
+    "second part",
+    "follow-up",
+    "part 2"
+  ],
   "languages": [
     {
       "code": "en",
@@ -111,7 +204,7 @@
   ],
   "originalTitle": "Leave Them Alone",
   "overview": "A feature-length sequel to Leave Me Alone (2022)",
-  "popularity": 0.5648,
+  "popularity": 0.8838,
   "posterPath": null,
   "primaryTrailer": null,
   "rating": 0,
@@ -143,7 +236,7 @@
     }
   },
   "runtime": 90,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "A new beginning.",
   "theatricalDate": null,

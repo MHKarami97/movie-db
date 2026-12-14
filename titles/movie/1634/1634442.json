@@ -61,14 +61,106 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt38711082"
   },
-  "fetchedAt": 1794946854500,
+  "extra": {
+    "backdrops": [
+      "/1YKJy6q6bbCpYjGgsAsA0Rr80mn.jpg",
+      "/6mr6ETbdjKfucsBacBGA1zpGhVQ.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Katie Boland"
+    ],
+    "networks": [],
+    "posters": [
+      "/wPVelEWS5gJs6Y73en7qHapVnkk.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 451156,
+        "posterPath": "/gKyvJ8u2US61pHR56C2DoVbwnu.jpg",
+        "title": "Infidelity in Suburbia",
+        "type": "movie"
+      },
+      {
+        "id": 1027497,
+        "posterPath": "/ra2UvHNvZ1oaneSa96I48G4sQ9N.jpg",
+        "title": "Hello",
+        "type": "movie"
+      },
+      {
+        "id": 328480,
+        "posterPath": "/7FP3ot6HCmer086DGZNPDCCaJEj.jpg",
+        "title": "Kept Woman",
+        "type": "movie"
+      },
+      {
+        "id": 951368,
+        "posterPath": "/2OOYNZLKjdX8Z5KNyz7zZnHmodJ.jpg",
+        "title": "Your Boyfriend Is Mine",
+        "type": "movie"
+      },
+      {
+        "id": 540880,
+        "posterPath": "/dqxaCN9NFe0epEjZY4QIpxhU9yQ.jpg",
+        "title": "A Sister's Secret",
+        "type": "movie"
+      },
+      {
+        "id": 665702,
+        "posterPath": "/xl2f13jqCdHdzVhL2d0Xn6L10WF.jpg",
+        "title": "Secrets at the Lake",
+        "type": "movie"
+      },
+      {
+        "id": 729269,
+        "posterPath": "/78FSyBCA8BVAK3FsO1s6mTanRz7.jpg",
+        "title": "Sleeping with Danger",
+        "type": "movie"
+      },
+      {
+        "id": 333658,
+        "posterPath": "/xj2wTGex2P9sEbMILBG9iOebc4A.jpg",
+        "title": "Seeds of Yesterday",
+        "type": "movie"
+      },
+      {
+        "id": 673228,
+        "posterPath": "/zk7fYRNr063kggg9Coy4zdHtaa0.jpg",
+        "title": "Is There a Killer in My Family?",
+        "type": "movie"
+      },
+      {
+        "id": 375846,
+        "posterPath": "/hlJSkTnCZsotjOJjAA5jrdckH0o.jpg",
+        "title": "Bad Sister",
+        "type": "movie"
+      },
+      {
+        "id": 43549,
+        "posterPath": "/zy6hJYii2PJfMRoUBlULhfuLsgL.jpg",
+        "title": "The Experiment",
+        "type": "movie"
+      },
+      {
+        "id": 673247,
+        "posterPath": "/mRCTWh1xd7BPorZmETnjzQVaj8W.jpg",
+        "title": "The Neighbor in the Window",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Katie Boland"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -88,10 +180,47 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Abigail Breslin",
+      "Landon Liboiron",
+      "Michael Eklund"
+    ],
+    "country": "Canada, United States",
+    "director": "Katie Boland",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Thriller"
+    ],
+    "imdbId": "tt38711082",
+    "imdbRating": 5,
+    "imdbVotes": 199,
+    "language": "English",
+    "plot": "A bride-to-be participates in a sleep study to earn money for her wedding, experiencing a vivid nightmare where she murders someone, only to later discover that the person she killed in her dream has mysteriously disappeared in re...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGVmZmZiMjgtMmRlZi00ODhiLTg3N2UtYzBkMGY3YmE3ODFkXkEyXkFqcGc@._V1_QL75_UY562_CR21,0,380,562_.jpg",
+    "rated": "TV-14",
+    "released": "21 Mar 2026",
+    "runtimeMinutes": 87,
+    "writers": [
+      "Katie Boland",
+      "Marissa Finch"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "I Killed Him in My Sleep",
   "overview": "Millennial Kelty Crawford struggles with financial strain, career uncertainty, and a wedding she can't afford. Desperate for money, Crawford enrolls in a sleep-study experiment that spirals into terror when she experiences a vivid, violent dream of a dying man, a bloody knife in her hand, and a voice accusing her of murder.",
-  "popularity": 1.205,
+  "popularity": 1.0965,
   "posterPath": "/wPVelEWS5gJs6Y73en7qHapVnkk.jpg",
+  "primaryTrailer": {
+    "key": "I4onYa5CLyU",
+    "language": "en",
+    "name": "I Killed Him in My Sleep | Official Trailer | Lifetime",
+    "official": true,
+    "publishedAt": "2026-03-03",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.8,
   "regionGaps": {
     "AE": {
@@ -121,7 +250,7 @@
     }
   },
   "runtime": 86,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -131,8 +260,11 @@
   "videos": [
     {
       "key": "I4onYa5CLyU",
+      "language": "en",
       "name": "I Killed Him in My Sleep | Official Trailer | Lifetime",
       "official": true,
+      "publishedAt": "2026-03-03",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

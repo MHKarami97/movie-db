@@ -33,7 +33,94 @@
     "instagramId": "kasukare_movie",
     "twitterId": "kasukare_movie"
   },
-  "fetchedAt": 1795031469102,
+  "extra": {
+    "backdrops": [
+      "/dLUnWpgGbeTyDV5PBfgcFuD3zQC.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Tatsuya Yamanishi"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 18872,
+        "posterPath": "/ri9sequtTo9K8I6AQoRbbBzU8F2.jpg",
+        "title": "Maborosi",
+        "type": "movie"
+      },
+      {
+        "id": 291351,
+        "posterPath": "/gmVGIEfzxupZUTer1Z5n80CHFnD.jpg",
+        "title": "The Sea of Trees",
+        "type": "movie"
+      },
+      {
+        "id": 615466,
+        "posterPath": "/4QIpIHoYdlt9ekD6mSIxe0FylpR.jpg",
+        "title": "All Together Now",
+        "type": "movie"
+      },
+      {
+        "id": 255413,
+        "posterPath": "/dl77aDfwqsaTTpyyzwRod5fbvxm.jpg",
+        "title": "anohana: The Flower We Saw That Day - The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 869886,
+        "posterPath": "/pJYlXxfnOXFQy0x2pP2hDUlmh11.jpg",
+        "title": "A Man",
+        "type": "movie"
+      },
+      {
+        "id": 392681,
+        "posterPath": "/eU4EJcA4w0Mo7GwA2W9GC236157.jpg",
+        "title": "Museum",
+        "type": "movie"
+      },
+      {
+        "id": 467433,
+        "posterPath": "/4DwBNsU23aI3A83Mtpj2QDmmXAH.jpg",
+        "title": "A Question of Faith",
+        "type": "movie"
+      },
+      {
+        "id": 31165,
+        "posterPath": "/2umd8KCnjamgEk9RpSUDQ9TltbW.jpg",
+        "title": "Inside I'm Dancing",
+        "type": "movie"
+      },
+      {
+        "id": 3777,
+        "posterPath": "/zaZFMNxJST0TtPd68yF7fNt1he8.jpg",
+        "title": "Throne of Blood",
+        "type": "movie"
+      },
+      {
+        "id": 940139,
+        "posterPath": "/79euHUJJtfgeGU63ef38KtNjXEn.jpg",
+        "title": "Here",
+        "type": "movie"
+      },
+      {
+        "id": 591629,
+        "posterPath": "/uGLbtsn1yzRMe8rTVN8jGo4naYf.jpg",
+        "title": "Lady Driver",
+        "type": "movie"
+      },
+      {
+        "id": 359171,
+        "posterPath": "/24bpPkmOTfgOAnKBpeIgFM6pD6x.jpg",
+        "title": "Orange",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -51,8 +138,9 @@
   ],
   "originalTitle": "かすかな彼を抱きしめて",
   "overview": "Seven years have passed since Kanami lost her husband Kosuke in a water-related accident. She encounters a young man Jun, who claims to have seen Kosuke's ghost. When Jun reveals something only Kosuke could have known, Kanami realizes that she still hasn't fully processed her husband's death, and heads with Jun to the town where Kosuke disappeared. A journey to confront the past begins.",
-  "popularity": 0.8437,
+  "popularity": 0.8686,
   "posterPath": "/9SRDPmA9XVeQ9bZyl1BCyvnatCq.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -78,8 +166,8 @@
   },
   "releaseDates": {},
   "runtime": 138,
-  "schemaVersion": 2,
-  "status": "Post Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "Goodbye, Absence",

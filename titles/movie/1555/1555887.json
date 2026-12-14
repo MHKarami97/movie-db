@@ -55,7 +55,97 @@
     "imdbId": "tt39551260",
     "wikidataId": "Q138482023"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/4Znv8q5is8IFIje2wVR4JDHFPcb.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Alberto Palmiero"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 110447,
+        "posterPath": "/basum4NDZlibx0Vbd3AKqIOFXYm.jpg",
+        "title": "Dormant Beauty",
+        "type": "movie"
+      },
+      {
+        "id": 184341,
+        "posterPath": "/rpAYkkc7ltnxnMXOZLPuI9A6cuB.jpg",
+        "title": "Hands of Stone",
+        "type": "movie"
+      },
+      {
+        "id": 692989,
+        "posterPath": "/lv8OxXYRQRfA08YJt6eatbPnzcT.jpg",
+        "title": "Lorelei",
+        "type": "movie"
+      },
+      {
+        "id": 1473635,
+        "posterPath": "/1o0FTRrtcPFboam4pZRbkwPnDTX.jpg",
+        "title": "Things We Don't Say",
+        "type": "movie"
+      },
+      {
+        "id": 1013869,
+        "posterPath": "/kdk0lLZdvtG3QbKYHp1chcIEGEV.jpg",
+        "title": "Finally Dawn",
+        "type": "movie"
+      },
+      {
+        "id": 41240,
+        "posterPath": "/jYFwFOkHwWxaStR21UIgdb96Gzh.jpg",
+        "title": "Bastard Out of Carolina",
+        "type": "movie"
+      },
+      {
+        "id": 571473,
+        "posterPath": "/4ogeHK6bHctmkJ4y2Bc1fAIEed9.jpg",
+        "title": "5 Is the Perfect Number",
+        "type": "movie"
+      },
+      {
+        "id": 14882,
+        "posterPath": "/gHu64aEbNpkKM8Hh2NFDu45y3B6.jpg",
+        "title": "Hounddog",
+        "type": "movie"
+      },
+      {
+        "id": 1143973,
+        "posterPath": "/eEfnSEjwoPahuhQkJA25Sh7ZBIX.jpg",
+        "title": "My Tennis Maestro",
+        "type": "movie"
+      },
+      {
+        "id": 266036,
+        "posterPath": "/zQTZkicfwDJnkDdcgh8sH2Dsvmw.jpg",
+        "title": "Misunderstood",
+        "type": "movie"
+      },
+      {
+        "id": 18219,
+        "posterPath": "/axdD8P7tBUp5cal0wZ1GemfQRBi.jpg",
+        "title": "Don't Tell",
+        "type": "movie"
+      },
+      {
+        "id": 1215798,
+        "posterPath": "/6iseyProRsPyu3rOCzsXDDnDGrl.jpg",
+        "title": "The Cut",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Alberto Palmiero",
+      "Davide de Rosa"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -71,10 +161,37 @@
       "name": "Italian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Alberto Palmiero",
+      "Francesco Di Grazia",
+      "Elena Fattore"
+    ],
+    "country": "Italy",
+    "director": "Alberto Palmiero",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "imdbId": "tt39551260",
+    "imdbVotes": 6,
+    "language": "Italian",
+    "poster": "https://m.media-amazon.com/images/M/MV5BM2U3Mjc0M2UtOGZlZi00NjgyLTk4ZWEtZjExZDU5ZWVlODU2XkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "24 Oct 2025",
+    "runtimeMinutes": 78,
+    "writers": [
+      "Alberto Palmiero",
+      "Davide De Rosa"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Tienimi presente",
   "overview": "Alberto, a disillusioned young director, is convinced that cinema has nothing left to offer him. But it is precisely by giving up on his dream that he discovers its deeper meaning.",
-  "popularity": 0.4919,
+  "popularity": 1.6603,
   "posterPath": "/i2Jh0vxBtwNmGumwicojwAJz8Qm.jpg",
+  "primaryTrailer": null,
   "rating": 4.4,
   "regionGaps": {
     "AE": {
@@ -100,7 +217,7 @@
   },
   "releaseDates": {},
   "runtime": 80,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

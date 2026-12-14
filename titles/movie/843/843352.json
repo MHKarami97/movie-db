@@ -60,6 +60,156 @@
       "id": 1016433,
       "name": "Kevin Porter",
       "profilePath": "/wEgU4DLvR3DNClIJPTXkcOc7D57.jpg"
+    },
+    {
+      "character": "Vanessa",
+      "id": 1003801,
+      "name": "Ciara Hanna",
+      "profilePath": "/o9ZXZiAOE5FAJuvQyPIgs9xeUVA.jpg"
+    },
+    {
+      "character": "Tek Boh",
+      "id": 1527565,
+      "name": "Mayling Ng",
+      "profilePath": "/ffQlGCqXcESQtOuRHX5sgINqYUq.jpg"
+    },
+    {
+      "character": "Sasha",
+      "id": 1441209,
+      "name": "Lola Blanc",
+      "profilePath": "/vOkE7XMsTHOQt1U11StSHCQawVP.jpg"
+    },
+    {
+      "character": "Commissioner Lewis",
+      "id": 94149,
+      "name": "Ron Roggé",
+      "profilePath": "/qzfx0IrtwxoQQHeU0cjMJeyHVR1.jpg"
+    },
+    {
+      "character": "April",
+      "id": 2887148,
+      "name": "Nicole Fong",
+      "profilePath": "/ubVqWZUimDKgxrZ5XaIPGYoAMYx.jpg"
+    },
+    {
+      "character": "Ashley",
+      "id": 4262617,
+      "name": "Jenna Frank",
+      "profilePath": "/y7O39zywqzUI4r3mJTKXG4OTD5K.jpg"
+    },
+    {
+      "character": "Marie Summers",
+      "id": 158360,
+      "name": "Lenore Zann",
+      "profilePath": "/qOuxxt2zybggVDl1NiQloVIVFNU.jpg"
+    },
+    {
+      "character": "Detective Baumont",
+      "id": 1168704,
+      "name": "Amy Johnston",
+      "profilePath": "/mZ35eWr4m2I4ufswUAwx7v0D8ZF.jpg"
+    },
+    {
+      "character": "Rebecca Reed",
+      "id": 52365,
+      "name": "Cerina Vincent",
+      "profilePath": "/cHo9jVK5zvGKf6EEHclV5hjj9WM.jpg"
+    },
+    {
+      "character": "Alvardo",
+      "id": 1485053,
+      "name": "Orion Acaba",
+      "profilePath": "/6liFVScStYWrIEtau7WhGFXfKsX.jpg"
+    },
+    {
+      "character": "Apoc Guard",
+      "id": 4383803,
+      "name": "John Jeffrey Arias",
+      "profilePath": null
+    },
+    {
+      "character": "Officer Lopez",
+      "id": 6442823,
+      "name": "Carlos Baca",
+      "profilePath": null
+    },
+    {
+      "character": "Lisa Ann",
+      "id": 1209358,
+      "name": "Alexa Cappiello",
+      "profilePath": null
+    },
+    {
+      "character": "Branson Smith",
+      "id": 1828083,
+      "name": "Ben Dukes",
+      "profilePath": "/d8BFGgYHuPkUebwzltfPHfj21bO.jpg"
+    },
+    {
+      "character": "Harrison",
+      "id": 145562,
+      "name": "Xango Henry",
+      "profilePath": null
+    },
+    {
+      "character": "Detective Bryant",
+      "id": 1110537,
+      "name": "Alfred Hsing",
+      "profilePath": "/b1cXnVypaxUzj7bq7GpyNAE6rCt.jpg"
+    },
+    {
+      "character": "Lee Han",
+      "id": 1456676,
+      "name": "Andrew Hwang",
+      "profilePath": "/zlBNvuYmYpE97T5Pt7Pyps0mwdA.jpg"
+    },
+    {
+      "character": "Cliff",
+      "id": 1588875,
+      "name": "Peter Jang",
+      "profilePath": null
+    },
+    {
+      "character": "Yoshi",
+      "id": 1273231,
+      "name": "Shyaam Karra",
+      "profilePath": "/aISze7M6P1dTaMt59FEa9BClyva.jpg"
+    },
+    {
+      "character": "Betsy Locke",
+      "id": 2399913,
+      "name": "Jade Kim",
+      "profilePath": null
+    },
+    {
+      "character": "Detective Nguyen",
+      "id": 2833175,
+      "name": "Ryan Klarenbach",
+      "profilePath": "/jTlEcc2PMuK3vbqO4cFcYPshxhY.jpg"
+    },
+    {
+      "character": "Officer Baca",
+      "id": 1495771,
+      "name": "Danny Parker-Lopes",
+      "profilePath": "/1fBS7uXVEhE27aO2zwoEv8spuGb.jpg"
+    },
+    {
+      "character": "Madeline",
+      "id": 1386995,
+      "name": "Amanda Lynne Shafer",
+      "profilePath": null
+    },
+    {
+      "character": "Newscaster",
+      "id": 1559540,
+      "name": "Katelyn Statton",
+      "profilePath": "/pFFQaHo1f0oJTfkot3LAAza30ej.jpg"
+    },
+    {
+      "character": "Apoc Lieutenant",
+      "id": 3335156,
+      "name": "DeMark Thompson",
+      "profilePath": "/dNl539j3R2BtRLeTwmKw2R8NAhO.jpg"
     }
   ],
   "companies": [
@@ -70,14 +220,14 @@
     },
     {
       "id": 139207,
-      "logoPath": null,
+      "logoPath": "/4tn2XFqV26sJms1CwOjCr7U6Wv1.png",
       "name": "Paradox House"
     }
   ],
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-09-22",
@@ -87,7 +237,133 @@
     "twitterId": "lotwhitedragon",
     "wikidataId": "Q117210014"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/iBfpVJCn2nKSkuWjv1Wp4GTiqoG.jpg",
+      "/e0iMTtSD9DvZ4NbN9dUFfpZQFNk.jpg",
+      "/3xiLFw1af1NtAxIcgLaGNVCJtFJ.jpg",
+      "/dYJfNrdyBZI5mBuxYtIe4ubsKb7.jpg",
+      "/t3fQNmjp8dSzXe7iYOTQ3hFuH9.jpg",
+      "/toZe1cNI5KlIsCSQcHrB5affO8D.jpg",
+      "/dWmn2AS5MIeu8QoLB5donbXzHw4.jpg",
+      "/smBftYjwUZiYpFQALwyZO7iHR98.jpg"
+    ],
+    "budget": 4500000,
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Aaron Schoenke"
+    ],
+    "homepage": "https://lotwhitedragon.com",
+    "networks": [],
+    "posters": [
+      "/k0L5ZQP4PjdNziVGvcOeaihXyCc.jpg",
+      "/yygzww0GACtCMmwhtPG1P01qSx5.jpg",
+      "/5JJRTM1mMuqnK4BJojMljm5Xpgj.jpg",
+      "/kaMEYF6bMuOO3z504EIm7P1zprT.jpg",
+      "/nYYZZ4eej8xBEH2UcY7jK7E4dDq.jpg",
+      "/sEHryTWU9GEfbSTEsQN1orkaJ89.jpg",
+      "/zBdQBQSuEXStm7ICeMGpXo3ECth.jpg",
+      "/rNQhm1TAWszaKXaoGOJhVnXTfiZ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 323027,
+        "posterPath": "/9EoqQuEZKmQIYjexoUbkxMcMCVr.jpg",
+        "title": "Justice League: Gods and Monsters",
+        "type": "movie"
+      },
+      {
+        "id": 297761,
+        "posterPath": "/sk3FZgh3sRrmr8vyhaitNobMcfh.jpg",
+        "title": "Suicide Squad",
+        "type": "movie"
+      },
+      {
+        "id": 464882,
+        "posterPath": "/yTbj8Kcp4WFwMRdEejnn55KIsfH.jpg",
+        "title": "Batman vs. Two-Face",
+        "type": "movie"
+      },
+      {
+        "id": 230896,
+        "posterPath": "/xCBBQMPxXsqIlZUAbpeSo1SVj6R.jpg",
+        "title": "Iron Man & Hulk: Heroes United",
+        "type": "movie"
+      },
+      {
+        "id": 141052,
+        "posterPath": "/eifGNCSDuxJeS1loAXil5bIGgvC.jpg",
+        "title": "Justice League",
+        "type": "movie"
+      },
+      {
+        "id": 1724,
+        "posterPath": "/gKzYx79y0AQTL4UAk1cBQJ3nvrm.jpg",
+        "title": "The Incredible Hulk",
+        "type": "movie"
+      },
+      {
+        "id": 118340,
+        "posterPath": "/r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg",
+        "title": "Guardians of the Galaxy",
+        "type": "movie"
+      },
+      {
+        "id": 1003596,
+        "posterPath": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+        "title": "Avengers: Doomsday",
+        "type": "movie"
+      },
+      {
+        "id": 284274,
+        "posterPath": "/CX7eRlaxFXiW3UGQBdQUoSVZRi.jpg",
+        "title": "Iron Man & Captain America: Heroes United",
+        "type": "movie"
+      },
+      {
+        "id": 284054,
+        "posterPath": "/uxzzxijgPIY7slzFvMotPv8wjKA.jpg",
+        "title": "Black Panther",
+        "type": "movie"
+      },
+      {
+        "id": 16068,
+        "posterPath": "/bIhOn8xKsOQGjiNCQ8sKoQyYmNa.jpg",
+        "title": "Babylon 5: The Legend of the Rangers - To Live and Die in Starlight",
+        "type": "movie"
+      },
+      {
+        "id": 283995,
+        "posterPath": "/y4MBh0EjBlMuOzv9axM4qJlmhzz.jpg",
+        "title": "Guardians of the Galaxy Vol. 2",
+        "type": "movie"
+      }
+    ],
+    "revenue": 643643,
+    "reviews": [
+      {
+        "author": "Chris Sawin",
+        "content": "*Legend of the White Dragon* is like *The Crow* of *Power Rangers* films, and you can feel it was trying to build toward a sequel or six if this proved successful. It is worth seeing as a sendoff for Jason David Frank, as his on-screen presence is still mesmerizing. Honestly, the best part of the film is the behind-the-scenes footage shown after the credits because you see Jason David Frank interacting with peers and being himself. You can understand why he’s so missed as an actor, a family man, and a person.\r\n\r\nhttps://bit.ly/JDFDragon",
+        "url": "https://www.themoviedb.org/review/6a8f6a771d581bd06d35de14"
+      },
+      {
+        "author": "Sierbahnn",
+        "content": "This is truly not a good movie.\r\n\r\nThere are multiple reasons why I think this. The first is that this is part two or three or maybe four in an ongoing saga that you are dropped into with the short exposition and then you're supposed to care about any of the characters or any of the things that are going on. The characters have very poorly established relationships but they act as if you're supposed to know who they are or why they are or what their stories are. The movie is trying to force recognition as a way to build the tension for a narrative that ultimately you as the audience member do not care about. The spectacle is not great either. The effect budget is relatively high so this could have looked good but since you have no stake and no understanding in what is actually going on on screen it's all empty visual noise. The next problem is that the actors are not very good and with a director this bad their performance comes out extremely flat and unconvincing. This is not how people talk and this is not how people behave. It shines through in every single scene throughout this movie.   \r\nIt is a visual spectacle but it has no substance behind it and while it probably wants four sequels and as many prequels to set this one narrative up it is not worth it and I wouldn't recommend anyone watching it unless they need to be a completionist when it comes to the power rangers which this clearly draws from. I'm not sure it is a worthy send-off of the actor portraying the main pr",
+        "url": "https://www.themoviedb.org/review/6ab507db8aa7c5b66664dcbb"
+      },
+      {
+        "author": "Zeus",
+        "content": "0/10 stars review ratings, too bad TMYB wont let me rate as ZEERO !! A total waste of time. \r\n\r\nIts a total dumpster. Cant even finish watching like more than 8 minutes through and through.  Right form the start the movie feels dry as a Sahara desert and not a single refreshing water on sight. Poor acting and you. feel like they are reading the script for one of a better word\r\n\r\nTrying so hard to fish for emotions of a wrong father from his family but it is so far from convincing.",
+        "url": "https://www.themoviedb.org/review/6ab8dc7622eac1ea483529af"
+      }
+    ],
+    "writers": [
+      "Alex Kellerman",
+      "Aaron Schoenke"
+    ]
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": 25,
   "genres": [
     {
@@ -97,10 +373,20 @@
     {
       "id": 14,
       "name": "Fantasy"
+    },
+    {
+      "id": 878,
+      "name": "Science Fiction"
     }
   ],
   "id": 843352,
-  "keywords": [],
+  "keywords": [
+    "superhero",
+    "redemption",
+    "fugitive",
+    "crowdfunded film",
+    "independent film"
+  ],
   "languages": [
     {
       "code": "en",
@@ -136,9 +422,18 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "Legend of the White Dragon",
   "overview": "Forced to hide in the shadows, fugitive hero Erik Reed must clear his name to reunite with his family. Standing in his way is a mysterious villain obsessed with destroying the White Dragon for good.",
-  "popularity": 11.2438,
+  "popularity": 3.3601,
   "posterPath": "/k0L5ZQP4PjdNziVGvcOeaihXyCc.jpg",
-  "rating": 6.5,
+  "primaryTrailer": {
+    "key": "TJ5bCaaGIx4",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-07-07T17:02:16.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 6.8,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -168,7 +463,7 @@
     }
   },
   "runtime": 97,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Legends never die.",
   "theatricalDate": "2026-08-28",
@@ -178,96 +473,141 @@
   "videos": [
     {
       "key": "8VuWeoFHi70",
+      "language": "en",
       "name": "Q&A with Jenna Frank",
       "official": true,
+      "publishedAt": "2026-09-29T17:20:53.000Z",
+      "size": 1080,
       "type": "Featurette"
     },
     {
       "key": "eqcTr34Y1Zw",
+      "language": "en",
       "name": "UK Trailer",
       "official": true,
+      "publishedAt": "2026-09-07T14:24:53.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "1iyMrYA4pBo",
+      "language": "en",
       "name": "This is what legends are made of.",
       "official": true,
+      "publishedAt": "2026-09-01T21:23:15.000Z",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "pXbjTv9sq9g",
+      "language": "en",
       "name": "BIG NEWS! Legend Of The White Dragon is coming to Digital September 22!",
       "official": true,
+      "publishedAt": "2026-08-31T18:39:57.000Z",
+      "size": 1080,
       "type": "Featurette"
     },
     {
       "key": "1kuCIcqv_sw",
+      "language": "en",
       "name": "Happy Power Rangers Day!",
       "official": true,
+      "publishedAt": "2026-08-28T21:00:18.000Z",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "T40arNVCAjA",
+      "language": "en",
       "name": "The wait is almost over. Legend Of The White Dragon hits theaters TOMORROW!",
       "official": true,
+      "publishedAt": "2026-08-27T19:21:54.000Z",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "qlyZZe0Dpjs",
+      "language": "en",
       "name": "Jenna R Frank has a special message for you.",
       "official": true,
+      "publishedAt": "2026-08-25T21:03:56.000Z",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "j6eEXn8T8xY",
+      "language": "en",
       "name": "ONE WEEK until the White Dragon rises.",
       "official": true,
+      "publishedAt": "2026-08-21T16:18:24.000Z",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "Vm9ZwNRxjFc",
+      "language": "en",
       "name": "Rachele Brooke Smith is Iris in Legend Of The White Dragon.",
       "official": true,
+      "publishedAt": "2026-08-20T15:26:52.000Z",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "uuLrpw7X440",
+      "language": "en",
       "name": "Suit up, power up, and fight as one.",
       "official": true,
+      "publishedAt": "2026-08-18T20:46:58.000Z",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "71yZRILWBk0",
+      "language": "en",
       "name": "\"Dragon Duel\"",
       "official": true,
+      "publishedAt": "2026-08-13T19:12:33.000Z",
+      "size": 1080,
       "type": "Clip"
     },
     {
       "key": "dOk_6eOjuzc",
+      "language": "en",
       "name": "The White Dragon rises.",
       "official": true,
+      "publishedAt": "2026-07-31T01:32:01.000Z",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "TJ5bCaaGIx4",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-07-07T17:02:16.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "SlfNKIN82zU",
+      "language": "en",
       "name": "Tomorrow, a legend rises. Legend of the White Dragon trailer drops TOMORROW.",
       "official": true,
+      "publishedAt": "2026-07-06T21:38:38.000Z",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "jfnmeXN66dY",
+      "language": "en",
       "name": "Teaser Trailer",
       "official": false,
+      "publishedAt": "2021-12-09T19:59:32.000Z",
+      "size": 2160,
       "type": "Trailer"
     }
   ],
-  "voteCount": 82,
+  "voteCount": 98,
   "watchProviders": {
     "GB": {
       "ads": [],
@@ -359,7 +699,18 @@
           "name": "Fandango At Home"
         }
       ],
-      "flatrate": [],
+      "flatrate": [
+        {
+          "id": 9,
+          "logoPath": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "id": 2100,
+          "logoPath": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
       "free": [],
       "link": "https://www.themoviedb.org/movie/843352-legend-of-the-white-dragon/watch?locale=US",
       "rent": [

@@ -30,6 +30,12 @@
       "id": 1229317,
       "name": "Bruno Tonioli",
       "profilePath": "/g9xF5GFIjB0iEHj61G5zuxH3wIS.jpg"
+    },
+    {
+      "character": "Announcer (voice)",
+      "id": 1248438,
+      "name": "Alan Dedicoat",
+      "profilePath": "/n7udn84Khfi8MZ0RTo0pbVAf659.jpg"
     }
   ],
   "companies": [
@@ -57,7 +63,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2005-06-01",
@@ -131,32 +137,40 @@
         "airDate": "2026-11-02",
         "episodeNumber": 9,
         "name": "Disney Night",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
+        "overview": "The remaining eight couples bring the magic of Disney to life through showstopping performances inspired by beloved Disney stories and their iconic stage adaptations. Cynthia Erivo guest judges.",
+        "stillPath": "/nh4YCjBxjCV8duk1AQljRKR639Y.jpg",
+        "voteAverage": 7
       },
       {
         "airDate": "2026-11-10",
         "episodeNumber": 10,
-        "name": "Grammys Night",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
+        "name": "Grammy Night",
+        "overview": "The remaining seven couples perform dances inspired by iconic Grammy-nominated and Grammy-winning artists, songs and unforgettable moments in music history.",
+        "stillPath": "/p3RhNSAYEIviz6Pr6vcxkWVHQa3.jpg",
+        "voteAverage": 8
       },
       {
         "airDate": "2026-11-17",
         "episodeNumber": 11,
         "name": "Semi-Finals",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
+        "overview": "The remaining couples perform one final ballroom dance style and one final Latin dance style in hopes of making it to the finale.",
+        "stillPath": "/AujuEUDDnGSpcOvARQbnHXUpsFy.jpg",
+        "voteAverage": 7
       },
       {
         "airDate": "2026-11-24",
         "episodeNumber": 12,
         "name": "Finale",
-        "overview": "",
-        "stillPath": null,
+        "overview": "The five remaining couples take on the most demanding finale yet as they compete for the coveted Len Goodman Mirrorball Trophy. Each couple performs three dances, all in hopes of taking home the trophy.",
+        "stillPath": "/zkRAKMen8XiuXSsdAtoEbKgOZHv.jpg",
+        "voteAverage": 9
+      },
+      {
+        "airDate": "2026-12-01",
+        "episodeNumber": 13,
+        "name": "Dancing with the Holidays",
+        "overview": "The ballroom comes alive with holiday magic as \"Dancing With the Stars\" celebrates the season with 12 all-new festive-themed routines, dazzling holiday decor and heartwarming moments with the cast.",
+        "stillPath": "/dv2sh1YQsPdao5jNawkTkpM00zJ.jpg",
         "voteAverage": 0
       }
     ]
@@ -168,7 +182,116 @@
     "twitterId": "DancingABC",
     "wikidataId": "Q2674710"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/oqmGopNcl4Lcbl6Ztgr9zNmIOCM.jpg",
+      "/r4ceAy8m4w9gheLWEgEgQnbYK85.jpg",
+      "/zx574JjeDSqd8gpkEi9AeU75adK.jpg",
+      "/goGVTxGJQL8MWUnhotT1yomIYRU.jpg",
+      "/rcJwa6JiwUYGiTztlxozGTzMl0N.jpg",
+      "/bHtLFnRUbKZEi1NnvEDMb1tVmG0.jpg",
+      "/vcYgSKLi8Wn8OHyQ0m3xZvUC7kb.jpg",
+      "/8MgEUwQ9vj2Pf1lCsWgeEfiWVxK.jpg"
+    ],
+    "certification": "TV-PG",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 524,
+    "homepage": "https://abc.com/shows/dancing-with-the-stars",
+    "lastAirDate": "2026-11-10",
+    "networks": [
+      "ABC",
+      "Disney+"
+    ],
+    "posters": [
+      "/jXZXEAR4SqPszw6SQ1waPmAd3U6.jpg",
+      "/iisHVZ6we56PE4BcV1csB46SbiG.jpg",
+      "/786E8N9aV3yLhyYDobFTmZimGAE.jpg",
+      "/xGIalfneavhfgWiE0uRXySTyAo4.jpg",
+      "/hgYQRDhAbJyFTLJaDaW6T7svuGd.jpg",
+      "/xoLzfI4HJtpp6a01zsJlBuxJEQt.jpg",
+      "/wQ3p2f6igdLAB3xU34kA6Q8YEYE.jpg",
+      "/dT2JLGVFijRnA9sJ5I0FLp8Etci.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 3976,
+        "posterPath": "/e4JAJ3UGBmAshXQG69uH9AgnZkp.jpg",
+        "title": "So You Think You Can Dance",
+        "type": "tv"
+      },
+      {
+        "id": 71957,
+        "posterPath": "/syR1jnNWkCBKVjPXA2FmCcdXxJI.jpg",
+        "title": "World of Dance",
+        "type": "tv"
+      },
+      {
+        "id": 82108,
+        "posterPath": "/peOOcVU2GxYTAMNGPAr5NkCxBGe.jpg",
+        "title": "Celebrity Family Feud",
+        "type": "tv"
+      },
+      {
+        "id": 204082,
+        "posterPath": "/eAjXAgdjPMZH9Ugub7XYPowFoS1.jpg",
+        "title": "Squid Game: The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 76912,
+        "posterPath": "/4LpkmwUrtLFoVoR0HqIXgweLfQT.jpg",
+        "title": "Celebrity Big Brother",
+        "type": "tv"
+      },
+      {
+        "id": 80079,
+        "posterPath": "/wGOxv5fCxdQ8pfyR2A2X7Vv0d4d.jpg",
+        "title": "American Idol",
+        "type": "tv"
+      },
+      {
+        "id": 517,
+        "posterPath": "/8dAOUHYn1R98IK6RiO243kLSwuV.jpg",
+        "title": "The Ultimate Fighter",
+        "type": "tv"
+      },
+      {
+        "id": 72095,
+        "posterPath": "/jJ7rgZSPSRKvZKITrC9moKZi72J.jpg",
+        "title": "Fear Factor",
+        "type": "tv"
+      },
+      {
+        "id": 41822,
+        "posterPath": "/z61ri5TRlMCdFLlcdOnyQt4OzAd.jpg",
+        "title": "Top Chef",
+        "type": "tv"
+      },
+      {
+        "id": 6582,
+        "posterPath": "/xFWYHXAXrVl1AD9WLOcl7ip3r3Y.jpg",
+        "title": "American Gladiators",
+        "type": "tv"
+      },
+      {
+        "id": 30957,
+        "posterPath": "/x1jq0atcQg6UkaZpco0kFL6QHuM.jpg",
+        "title": "The Amazing Race",
+        "type": "tv"
+      },
+      {
+        "id": 40290,
+        "posterPath": "/42gO1qCC6GPtHKNXvOdhunhzyS3.jpg",
+        "title": "MasterChef",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 35,
+    "writers": []
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -181,7 +304,12 @@
     }
   ],
   "id": 1508,
-  "keywords": [],
+  "keywords": [
+    "competition",
+    "celebrity",
+    "dance competition",
+    "admiring"
+  ],
   "languages": [
     {
       "code": "en",
@@ -189,21 +317,14 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-27",
-    "episodeNumber": 8,
-    "id": 7821663,
-    "name": "Horror Movie Night",
-    "overview": "It's a night of thrills, chills and killer choreography as the remaining couples hit the ballroom with performances inspired by legendary horror films;. Shirley Ballas serves as guest judge.",
+    "airDate": "2026-12-01",
+    "episodeNumber": 13,
+    "id": 8092360,
+    "name": "Dancing with the Holidays",
+    "overview": "The ballroom comes alive with holiday magic as \"Dancing With the Stars\" celebrates the season with 12 all-new festive-themed routines, dazzling holiday decor and heartwarming moments with the cast.",
     "seasonNumber": 35
   },
-  "nextEpisodeToAir": {
-    "airDate": "2026-11-02",
-    "episodeNumber": 9,
-    "id": 7821665,
-    "name": "Disney Night",
-    "overview": "",
-    "seasonNumber": 35
-  },
+  "nextEpisodeToAir": null,
   "omdb": {
     "actors": [
       "Carrie Ann Inaba",
@@ -229,8 +350,9 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "Dancing with the Stars",
   "overview": "The competition sees celebrities perform choreographed dance routines which are judged by a panel of renowned ballroom experts and voted on by viewers. Enjoy sizzling salsas, sambas and spray-tans as they vie for the coveted Mirrorball Trophy.",
-  "popularity": 123.6488,
+  "popularity": 63.3679,
   "posterPath": "/iisHVZ6we56PE4BcV1csB46SbiG.jpg",
+  "primaryTrailer": null,
   "rating": 6.2,
   "regionGaps": {
     "AE": {
@@ -269,7 +391,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2008-05-07",
@@ -553,7 +675,7 @@
     },
     {
       "airDate": "2026-09-15",
-      "episodeCount": 12,
+      "episodeCount": 13,
       "name": "Season 35",
       "overview": "",
       "posterPath": "/iisHVZ6we56PE4BcV1csB46SbiG.jpg",
@@ -567,17 +689,12 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 144,
+  "voteCount": 145,
   "watchProviders": {
     "US": {
       "ads": [],
       "buy": [],
       "flatrate": [
-        {
-          "id": 337,
-          "logoPath": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-          "name": "Disney Plus"
-        },
         {
           "id": 15,
           "logoPath": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",

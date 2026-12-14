@@ -26,7 +26,103 @@
     "imdbId": "tt39389929",
     "wikidataId": "Q138188863"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/qhSfXdkrIzwYsyQ3Z9ehFmO3zjy.jpg",
+      "/vpKmOm4EPFHZwEtDuL9CMq5pQcb.jpg"
+    ],
+    "certification": "PG-13",
+    "creators": [],
+    "directors": [
+      "Dominic Sivyer"
+    ],
+    "homepage": "https://www.netflix.com/title/81719673",
+    "networks": [],
+    "posters": [
+      "/kNUxCwH1NiHXv43l7926shJYCUS.jpg",
+      "/qhNThwc72GqihJhXaP29Af5hJ2A.jpg",
+      "/jgZWsr8W1raLdxzuznUJ0ExgNHz.jpg",
+      "/wrzvvqGmG5SZpzDVKoxHCZKCbFP.jpg",
+      "/2tTs9Mx2I7NHZYm4OFF3LKrENmG.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1018647,
+        "posterPath": "/384EXJadmQGmNMfB9nrGSBhCupO.jpg",
+        "title": "Capturing the Killer Nurse",
+        "type": "movie"
+      },
+      {
+        "id": 1115191,
+        "posterPath": "/2s6Pe9l2NJMFDiscCIx7DwjDJMT.jpg",
+        "title": "Poisoned: The Dirty Truth About Your Food",
+        "type": "movie"
+      },
+      {
+        "id": 1400382,
+        "posterPath": "/jq9BGaBpGmlrJJsFEMAVlfpLkYh.jpg",
+        "title": "Predators",
+        "type": "movie"
+      },
+      {
+        "id": 13364,
+        "posterPath": "/4FSBT712p6OwawSqLCkloNSqMaM.jpg",
+        "title": "Deliver Us from Evil",
+        "type": "movie"
+      },
+      {
+        "id": 575169,
+        "posterPath": "/ye4XXk8SZeQYhq1RsdMx3kyPHEA.jpg",
+        "title": "Dirty John: The Dirty Truth",
+        "type": "movie"
+      },
+      {
+        "id": 217316,
+        "posterPath": "/nIHvkb3M1B9TnaiaABsfTzmFMYP.jpg",
+        "title": "1",
+        "type": "movie"
+      },
+      {
+        "id": 369364,
+        "posterPath": "/iXwiT1dBrRxPpswddALB2kmqAmq.jpg",
+        "title": "A Girl in the River: The Price of Forgiveness",
+        "type": "movie"
+      },
+      {
+        "id": 377462,
+        "posterPath": "/nFmg2G4IJ0x9mALXkYFN8Gw0Dw5.jpg",
+        "title": "O.J.: Made in America",
+        "type": "movie"
+      },
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 1629369,
+        "posterPath": "/zoa2XatA43nKhF1kx8nVcVyH1M0.jpg",
+        "title": "The Truth and Tragedy of Moriah Wilson",
+        "type": "movie"
+      },
+      {
+        "id": 23044,
+        "posterPath": "/gcsx9hJdVmfkrcC6a0qcxF01jqQ.jpg",
+        "title": "The September Issue",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -39,17 +135,61 @@
     }
   ],
   "id": 1620991,
-  "keywords": [],
+  "keywords": [
+    "nurse",
+    "serial killer",
+    "true crime",
+    "life sentence",
+    "life imprisonment",
+    "infanticide",
+    "female serial killer"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Lucy Letby",
+      "Danielle Stonier",
+      "Sarah"
+    ],
+    "country": "United Kingdom",
+    "director": "Dominic Sivyer",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Documentary",
+      "Crime"
+    ],
+    "imdbId": "tt39389929",
+    "imdbRating": 5.5,
+    "imdbVotes": 4464,
+    "language": "English",
+    "plot": "Unseen footage and unheard insider accounts reveal the harrowing and divisive Case of Lucy Letby, the neonatal nurse convicted of fatally harming infants.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzAxM2ViM2QtZGM2YS00MDhlLWE5MmYtYTM3MWRkZTBiZDA3XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "rated": "TV-14",
+    "released": "04 Feb 2026",
+    "rtScore": 60,
+    "runtimeMinutes": 92,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "The Investigation of Lucy Letby",
   "overview": "An engaging and thought-provoking look at Lucy Letby, the former nurse serving life in prison after being convicted of the murders of seven infants and the attempted murders of seven others.",
-  "popularity": 1.296,
+  "popularity": 2.45,
   "posterPath": "/qhNThwc72GqihJhXaP29Af5hJ2A.jpg",
+  "primaryTrailer": {
+    "key": "x93eZD1F4vs",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-01-22",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.3,
   "regionGaps": {
     "AE": {
@@ -82,7 +222,7 @@
     }
   },
   "runtime": 95,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -92,12 +232,15 @@
   "videos": [
     {
       "key": "x93eZD1F4vs",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-01-22",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 79,
+  "voteCount": 82,
   "watchProviders": {
     "AE": {
       "ads": [],

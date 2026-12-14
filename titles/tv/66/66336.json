@@ -129,6 +129,22 @@
         "overview": "",
         "stillPath": null,
         "voteAverage": 0
+      },
+      {
+        "airDate": "2027-01-05",
+        "episodeNumber": 12,
+        "name": "Episode 12",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2027-01-12",
+        "episodeNumber": 13,
+        "name": "Episode 13",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
       }
     ]
   },
@@ -136,7 +152,98 @@
     "imdbId": "tt5516894",
     "wikidataId": "Q88863648"
   },
-  "fetchedAt": 1793554197690,
+  "extra": {
+    "backdrops": [
+      "/6PgtzWu6QQ0RJiJiulDwnpbBcPU.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 86,
+    "homepage": "http://www.daserste.de/unterhaltung/serie/die-kanzlei/index.html",
+    "lastAirDate": "2026-10-20",
+    "networks": [
+      "Das Erste"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 33155,
+        "posterPath": "/m0lZo55EY4Mxf5MdkYoVoIkOR8W.jpg",
+        "title": "Offspring",
+        "type": "tv"
+      },
+      {
+        "id": 5325,
+        "posterPath": "/vycEpFfopE9M6AjCEubMOnrYSKm.jpg",
+        "title": "Army Wives",
+        "type": "tv"
+      },
+      {
+        "id": 316830,
+        "posterPath": "/tJsS5oFvcKsJ3NdlTbuG7nyCDIK.jpg",
+        "title": "Seeking Persephone",
+        "type": "tv"
+      },
+      {
+        "id": 133908,
+        "posterPath": "/tOKUKERvfaOf7Dy2IAKT5HYYXJJ.jpg",
+        "title": "SkyMed",
+        "type": "tv"
+      },
+      {
+        "id": 21762,
+        "posterPath": "/9KjKLJrrUI1sU9bNsQaQ5H8kTyY.jpg",
+        "title": "Parenthood",
+        "type": "tv"
+      },
+      {
+        "id": 211564,
+        "posterPath": "/nYRnuQNR13nEYaXkOZaY0qIWl2K.jpg",
+        "title": "Sullivan's Crossing",
+        "type": "tv"
+      },
+      {
+        "id": 341,
+        "posterPath": "/u49srJvTHKlgdakN4SQzFysfBlu.jpg",
+        "title": "Brothers and Sisters",
+        "type": "tv"
+      },
+      {
+        "id": 95004,
+        "posterPath": "/l0u0L1ekz6VVBvbZDWM1XizNEes.jpg",
+        "title": "Tyler Perry's The Oval",
+        "type": "tv"
+      },
+      {
+        "id": 3828,
+        "posterPath": "/elvCmYxmwVzv2va3rLKponOJOfm.jpg",
+        "title": "Hill Street Blues",
+        "type": "tv"
+      },
+      {
+        "id": 39249,
+        "posterPath": "/jJrTBO049FLoPhDNB0YZTetkX87.jpg",
+        "title": "Wilsberg",
+        "type": "tv"
+      },
+      {
+        "id": 13436,
+        "posterPath": "/4yALWSK2sf02pHJvRi0QyFAljEx.jpg",
+        "title": "Roots: The Next Generations",
+        "type": "tv"
+      },
+      {
+        "id": 55029,
+        "posterPath": "/qKrnFOCrVZ5SRFqSY2t0QsPEHsS.jpg",
+        "title": "Cosita Linda",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 7,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -153,18 +260,18 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-27",
-    "episodeNumber": 5,
-    "id": 7860741,
-    "name": "Episode 5",
+    "airDate": "2026-12-08",
+    "episodeNumber": 11,
+    "id": 8044194,
+    "name": "Episode 11",
     "overview": "",
     "seasonNumber": 7
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-03",
-    "episodeNumber": 6,
-    "id": 7860743,
-    "name": "Episode 6",
+    "airDate": "2027-01-05",
+    "episodeNumber": 12,
+    "id": 8207515,
+    "name": "Episode 12",
     "overview": "",
     "seasonNumber": 7
   },
@@ -189,9 +296,10 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "Die Kanzlei",
   "overview": "",
-  "popularity": 15.6249,
+  "popularity": 10.3292,
   "posterPath": "/auY6zgq7OdFcptt9Zci1rJyU6zB.jpg",
-  "rating": 3.9,
+  "primaryTrailer": null,
+  "rating": 3.5,
   "regionGaps": {
     "AE": {
       "digitalDate": "2015-09-08",
@@ -229,7 +337,7 @@
     }
   },
   "runtime": 45,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2022-02-25",
@@ -289,7 +397,7 @@
     },
     {
       "airDate": "2026-09-29",
-      "episodeCount": 11,
+      "episodeCount": 13,
       "name": "Season 7",
       "overview": "",
       "posterPath": null,
@@ -303,6 +411,6 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 7,
+  "voteCount": 8,
   "watchProviders": {}
 }

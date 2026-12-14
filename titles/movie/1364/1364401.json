@@ -60,6 +60,48 @@
       "id": 968185,
       "name": "Marion Kerr",
       "profilePath": null
+    },
+    {
+      "character": "Corey",
+      "id": 3602246,
+      "name": "Barron Boedecker",
+      "profilePath": "/hjjfhnuuYZyaZIO0dn54XdUL4zC.jpg"
+    },
+    {
+      "character": "Harris",
+      "id": 6462162,
+      "name": "Michael Ray Vaughn",
+      "profilePath": null
+    },
+    {
+      "character": "Nurse",
+      "id": 2387419,
+      "name": "K. Steele",
+      "profilePath": "/sps2EZsaQkDpR0AKOTteBArXKCQ.jpg"
+    },
+    {
+      "character": "Pete Richardson",
+      "id": 154998,
+      "name": "Scott Peat",
+      "profilePath": "/nbBxgxOZ3M3sbbd83RfBn5CAidM.jpg"
+    },
+    {
+      "character": "Lily",
+      "id": 2285004,
+      "name": "Elisha Williams",
+      "profilePath": null
+    },
+    {
+      "character": "Officer Sherman",
+      "id": 4455901,
+      "name": "Landon L. Turner",
+      "profilePath": null
+    },
+    {
+      "character": "Nik Perleros",
+      "id": 1368489,
+      "name": "Jerry Shandy",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -100,7 +142,110 @@
     "imdbId": "tt32500181",
     "wikidataId": "Q130639338"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/8DmJ62mXjnlL16Fj9jrKJnqRA2c.jpg",
+      "/vBLVwTwtAquT9G6k2oBuj9wThA6.jpg",
+      "/4zVz8itkfZTBLqPjnD5doTV4Nug.jpg",
+      "/zsfyHOXzcFyAJIuNC7IERFbc2os.jpg",
+      "/d4rupEMoBhnN3PV0bPnrj5BmYBm.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Aaron Harvey"
+    ],
+    "networks": [],
+    "posters": [
+      "/pJmDaRNtiyuUZvfQpcSgcPlFCZB.jpg",
+      "/l9NTjlassidebSv9sAyaBQSSGEa.jpg",
+      "/oQR5xUZrdVaLscJlk4mFcy8DrXJ.jpg",
+      "/mPe7AqP6Qew67blqv2OyD3fl17q.jpg",
+      "/zoaUwkCiliwjC1t5eeJvMJ5qv45.jpg",
+      "/33D0eS8JaAZyB6MQZNsZTPRqmHK.jpg",
+      "/yI3wrGU3Vr119YMS9H7sGn6ZzKc.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 758935,
+        "posterPath": "/kWOXx85fcVm408Cpg0Tw5NhDA4f.jpg",
+        "title": "Blindfire",
+        "type": "movie"
+      },
+      {
+        "id": 395458,
+        "posterPath": "/yqYwf0kPK2SaCWM80msl4nYK6U7.jpg",
+        "title": "Suburbicon",
+        "type": "movie"
+      },
+      {
+        "id": 627076,
+        "posterPath": "/1XixAUZcBhdqxqkDAimbZQcLnHE.jpg",
+        "title": "Savage",
+        "type": "movie"
+      },
+      {
+        "id": 1020662,
+        "posterPath": "/3u1idRG0En5tilIhsgiHl9D06OL.jpg",
+        "title": "Inside Man",
+        "type": "movie"
+      },
+      {
+        "id": 1659087,
+        "posterPath": "/9ISjrhA38HpSSGtfiCk8lpziC3K.jpg",
+        "title": "180",
+        "type": "movie"
+      },
+      {
+        "id": 38850,
+        "posterPath": "/8DjMTNlipJjOVYewxKcWKvphp2i.jpg",
+        "title": "Stolen",
+        "type": "movie"
+      },
+      {
+        "id": 396774,
+        "posterPath": "/kho48mWJ5xuiLn5bpuIvO6ZP7ep.jpg",
+        "title": "Bomb City",
+        "type": "movie"
+      },
+      {
+        "id": 31618,
+        "posterPath": "/eilzKLdafTPGZTq9BhHlsjM70JG.jpg",
+        "title": "Betrayed",
+        "type": "movie"
+      },
+      {
+        "id": 20637,
+        "posterPath": "/gCaWBW6qQ0otWliRi0Gs4bAzgDX.jpg",
+        "title": "Panic",
+        "type": "movie"
+      },
+      {
+        "id": 29481,
+        "posterPath": "/ovJx3qRt83keSwZ8Cax1wyRc3Lb.jpg",
+        "title": "Stranger on the Third Floor",
+        "type": "movie"
+      },
+      {
+        "id": 774301,
+        "posterPath": "/sfCmTkVVtwoW4yNu1Cs4ZDtCTa5.jpg",
+        "title": "American Murderer",
+        "type": "movie"
+      },
+      {
+        "id": 79645,
+        "posterPath": "/4gZQqXBEbrUhzNoPP8cUqysdn9c.jpg",
+        "title": "The Grissom Gang",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jonathan Croom",
+      "Aaron Harvey"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": 0,
   "genres": [
     {
@@ -121,16 +266,50 @@
     }
   ],
   "id": 1364401,
-  "keywords": [],
+  "keywords": [
+    "working class",
+    "radio show host",
+    "hate speech"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Theo Rossi",
+      "Ron Perlman",
+      "Ronnie Gene Blevins"
+    ],
+    "country": "United States",
+    "director": "Aaron Harvey",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "imdbId": "tt32500181",
+    "imdbRating": 4.8,
+    "imdbVotes": 429,
+    "language": "English",
+    "plot": "A working-class man's life unravels after a home invasion, workplace troubles, and his best friend's death. Influenced by a radio host's rhetoric, he descends into violence to address what he perceives as injustice.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYTU3MGIwYjEtNmI0Ny00MTUwLTk3OWMtZTY2OTM0NGU4YmJlXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "released": "04 Sep 2026",
+    "rtScore": 100,
+    "runtimeMinutes": 109,
+    "writers": [
+      "Aaron Harvey",
+      "Jonathan Croom"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Come with Me",
   "overview": "Working-class Simon Ward's life unravels after a traumatic home invasion, mounting problems at work and the loss of his best friend. Falling under the influence of rhetoric-spewing radio host Dalton Kirby, Simon spirals into a violent attempt to correct the injustice he believes surrounds him.",
-  "popularity": 1.3523,
+  "popularity": 1.0719,
   "posterPath": "/pJmDaRNtiyuUZvfQpcSgcPlFCZB.jpg",
   "primaryTrailer": {
     "key": "Mrml6hR4XT4",
@@ -172,7 +351,7 @@
     }
   },
   "runtime": 109,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-09-04",

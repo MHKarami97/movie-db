@@ -12,7 +12,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2018-06-18",
@@ -424,7 +424,105 @@
     "imdbId": "tt8305258",
     "wikidataId": "Q55391147"
   },
-  "fetchedAt": 1793990790150,
+  "extra": {
+    "backdrops": [
+      "/f9y6v4AW5N52mleGutg0xleod5z.jpg"
+    ],
+    "certification": "TV-PG",
+    "creators": [
+      "Dave Noll",
+      "Cleve Keller"
+    ],
+    "directors": [],
+    "episodesCount": 590,
+    "homepage": "https://www.gsntv.com/america-says",
+    "lastAirDate": "2026-07-03",
+    "networks": [
+      "Game Show Network"
+    ],
+    "posters": [
+      "/cNZTNrWxc02moLzn3NYZqowyJdU.jpg",
+      "/zFqZCAR5QrV86oRJDBg1aSj4Lru.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 82108,
+        "posterPath": "/peOOcVU2GxYTAMNGPAr5NkCxBGe.jpg",
+        "title": "Celebrity Family Feud",
+        "type": "tv"
+      },
+      {
+        "id": 204082,
+        "posterPath": "/eAjXAgdjPMZH9Ugub7XYPowFoS1.jpg",
+        "title": "Squid Game: The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 1508,
+        "posterPath": "/iisHVZ6we56PE4BcV1csB46SbiG.jpg",
+        "title": "Dancing with the Stars",
+        "type": "tv"
+      },
+      {
+        "id": 2024,
+        "posterPath": "/oHGpB5zv3CGar9Xhe1Trrv6uh03.jpg",
+        "title": "The People's Court",
+        "type": "tv"
+      },
+      {
+        "id": 17562,
+        "posterPath": "/h153yXT3KeNBM7nzCjkfn8qIBr9.jpg",
+        "title": "Rob Dyrdek's Fantasy Factory",
+        "type": "tv"
+      },
+      {
+        "id": 55808,
+        "posterPath": "/lKJfeUQtCHJGELet0h0lCQkju5D.jpg",
+        "title": "Gogglebox",
+        "type": "tv"
+      },
+      {
+        "id": 1549,
+        "posterPath": "/nO1dO7DjG9A3FyiJWSMo0GoaKQW.jpg",
+        "title": "WWE Friday Night SmackDown",
+        "type": "tv"
+      },
+      {
+        "id": 72095,
+        "posterPath": "/jJ7rgZSPSRKvZKITrC9moKZi72J.jpg",
+        "title": "Fear Factor",
+        "type": "tv"
+      },
+      {
+        "id": 13859,
+        "posterPath": "/tYf5Sc83chWG2nBlo5xKdpBBwlI.jpg",
+        "title": "The Rifleman",
+        "type": "tv"
+      },
+      {
+        "id": 3976,
+        "posterPath": "/e4JAJ3UGBmAshXQG69uH9AgnZkp.jpg",
+        "title": "So You Think You Can Dance",
+        "type": "tv"
+      },
+      {
+        "id": 30957,
+        "posterPath": "/x1jq0atcQg6UkaZpco0kFL6QHuM.jpg",
+        "title": "The Amazing Race",
+        "type": "tv"
+      },
+      {
+        "id": 517,
+        "posterPath": "/8dAOUHYn1R98IK6RiO243kLSwuV.jpg",
+        "title": "The Ultimate Fighter",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 7,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -437,7 +535,9 @@
     }
   ],
   "id": 89491,
-  "keywords": [],
+  "keywords": [
+    "game show"
+  ],
   "languages": [
     {
       "code": "en",
@@ -478,8 +578,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "America Says",
   "overview": "In this family-friendly game show, two teams face off to guess Americans' responses to questions covering a variety of topics.",
-  "popularity": 24.2042,
+  "popularity": 13.9156,
   "posterPath": "/cNZTNrWxc02moLzn3NYZqowyJdU.jpg",
+  "primaryTrailer": null,
   "rating": 4.4,
   "regionGaps": {
     "AE": {
@@ -518,7 +619,7 @@
     }
   },
   "runtime": 25,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2018-06-18",
@@ -586,14 +687,20 @@
   "videos": [
     {
       "key": "rVNXpv3OLyc",
+      "language": "en",
       "name": "NEW Episodes of America Says Coming May 31! | Game Show Network",
       "official": true,
+      "publishedAt": "2021-04-26T18:00:11.000Z",
+      "size": 1080,
       "type": "Featurette"
     },
     {
       "key": "bAsqnxuqZ5Y",
+      "language": "en",
       "name": "Can They Win $15,000? | America Says | Game Show Network",
       "official": true,
+      "publishedAt": "2020-01-30T19:00:06.000Z",
+      "size": 1080,
       "type": "Clip"
     }
   ],

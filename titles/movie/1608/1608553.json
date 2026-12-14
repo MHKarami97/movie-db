@@ -30,6 +30,18 @@
       "id": 4268400,
       "name": "Esteban Buch",
       "profilePath": "/9a1ZiGf9WfIiIoIJWehGXYHdsgQ.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 1564943,
+      "name": "Juan Domingo Perón",
+      "profilePath": "/d2ZLUkB4F0sIBsDwnugX51tbCwD.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 1746330,
+      "name": "Eva Duarte de Perón",
+      "profilePath": "/4OhbeLWH2iXzD9EUBu7sxZOat2B.jpg"
     }
   ],
   "companies": [
@@ -49,7 +61,99 @@
   "externalIds": {
     "instagramId": "@huemulpelicula"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/fVacob4ZwM1xSEGMFvYcu7PqRsB.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Milton Ekman"
+    ],
+    "networks": [],
+    "posters": [
+      "/gR7jMgTUmSUVddN0K0cWNo9o5rB.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 63404,
+        "posterPath": "/zd6vScAUAp3blRMa2ZCsFY2SUNk.jpg",
+        "title": "American Pie: Revealed",
+        "type": "movie"
+      },
+      {
+        "id": 42189,
+        "posterPath": "/xzmEzbqIS52IhfN7InU2KsljY04.jpg",
+        "title": "Kevin Hart: Seriously Funny",
+        "type": "movie"
+      },
+      {
+        "id": 229296,
+        "posterPath": "/WxwzHNSumoYLP15QppvomGJJYr.jpg",
+        "title": "Justin Bieber's Believe",
+        "type": "movie"
+      },
+      {
+        "id": 473812,
+        "posterPath": "/1HsldceVUztgRztwp3pOaVRJVlp.jpg",
+        "title": "Jerry Before Seinfeld",
+        "type": "movie"
+      },
+      {
+        "id": 1515899,
+        "posterPath": "/zfFvltKHntGBupFuubx3r61v48e.jpg",
+        "title": "Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D)",
+        "type": "movie"
+      },
+      {
+        "id": 42314,
+        "posterPath": "/2iEgEoMP1S2YWKkYkwm8cgg2bBN.jpg",
+        "title": "Looking for Richard",
+        "type": "movie"
+      },
+      {
+        "id": 352197,
+        "posterPath": "/qAeaTynkC8WPgna0UTTnb0WGswq.jpg",
+        "title": "Heart of a Dog",
+        "type": "movie"
+      },
+      {
+        "id": 101267,
+        "posterPath": "/yPW5Lmptt7z8rCYtVYjkpyjI3SY.jpg",
+        "title": "Katy Perry: Part of Me",
+        "type": "movie"
+      },
+      {
+        "id": 617773,
+        "posterPath": "/aT5lsPynkYhDgFZH48jdNLobnZY.jpg",
+        "title": "Western Stars",
+        "type": "movie"
+      },
+      {
+        "id": 14348,
+        "posterPath": "/w37BFY3m4iGqg1dXCk1gbw2AJ5q.jpg",
+        "title": "An Evening with Kevin Smith",
+        "type": "movie"
+      },
+      {
+        "id": 40534,
+        "posterPath": "/gUgLeFsVDuOQdzZkLW4IRw0FICb.jpg",
+        "title": "Jonas Brothers: The Concert Experience",
+        "type": "movie"
+      },
+      {
+        "id": 47271,
+        "posterPath": "/djjobmdz3bUUL641d1pLgBevK02.jpg",
+        "title": "Roger Waters: The Wall - Live in Berlin",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Milton Ekman",
+      "Valentín Muro"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -62,7 +166,14 @@
     }
   ],
   "id": 1608553,
-  "keywords": [],
+  "keywords": [
+    "argentina",
+    "nuclear",
+    "atomic",
+    "perón",
+    "huemul",
+    "richter"
+  ],
   "languages": [
     {
       "code": "cs",
@@ -79,7 +190,9 @@
   ],
   "originalTitle": "Huemul",
   "overview": "",
+  "popularity": 0.5969,
   "posterPath": "/gR7jMgTUmSUVddN0K0cWNo9o5rB.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -105,7 +218,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,

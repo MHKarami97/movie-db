@@ -29,7 +29,7 @@
       "character": "Clotilde",
       "id": 147882,
       "name": "Maud Wyler",
-      "profilePath": "/mOOZU8SgmuMHTiPJjq8AbcEzcow.jpg"
+      "profilePath": null
     },
     {
       "character": "Hatice Duman",
@@ -60,6 +60,54 @@
       "id": 1607897,
       "name": "Nathalie Jeannet",
       "profilePath": null
+    },
+    {
+      "character": "Directeur technique Novaltech",
+      "id": 400612,
+      "name": "Xavier de Guillebon",
+      "profilePath": "/nJodWtr4S6Gzo8XdvE9EUzFN2a9.jpg"
+    },
+    {
+      "character": "Député Daguzan",
+      "id": 3259001,
+      "name": "Armand Eloi",
+      "profilePath": "/xRjbHoxZ0QPxtkFSc3G3pnqroKL.jpg"
+    },
+    {
+      "character": "Député Janssens",
+      "id": 1165767,
+      "name": "Pierre-Alain Chapuis",
+      "profilePath": "/b3yPnxuvtd818WmUlOUL8AHMiNB.jpg"
+    },
+    {
+      "character": "Doğuş",
+      "id": 6267225,
+      "name": "Doğuş Can Uyanıker",
+      "profilePath": null
+    },
+    {
+      "character": "Murat",
+      "id": 1890071,
+      "name": "Murat Subaşı",
+      "profilePath": "/rrCj01tmstp2bJ3o0qK4l1pdFMJ.jpg"
+    },
+    {
+      "character": "Marcel",
+      "id": 5927970,
+      "name": "Marcel Yildiz Adnan",
+      "profilePath": null
+    },
+    {
+      "character": "Anke Rivers",
+      "id": 2980335,
+      "name": "Dorit Oitzinger",
+      "profilePath": null
+    },
+    {
+      "character": "Inspector Pelletier",
+      "id": 6271396,
+      "name": "Nil Bosca",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -80,7 +128,97 @@
     "imdbId": "tt43338262",
     "wikidataId": "Q140770644"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/4UEkjCOlJF7dakUzK4radnx4zVg.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Hüseyin Aydın Gürsoy"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 852427,
+        "posterPath": "/6OimOLolZ94sy0KVmimRxqfxy8.jpg",
+        "title": "Kompromat",
+        "type": "movie"
+      },
+      {
+        "id": 1037827,
+        "posterPath": "/kMfzNO3lpATB5mxc8D06PR9T2nO.jpg",
+        "title": "Breaking Point",
+        "type": "movie"
+      },
+      {
+        "id": 1093995,
+        "posterPath": "/gKNxccXBO8lAyLIxE9R6kmVI3C2.jpg",
+        "title": "Chief of Station",
+        "type": "movie"
+      },
+      {
+        "id": 427348,
+        "posterPath": "/gbFYXClD52Axdvo5h9XRVLDsBY.jpg",
+        "title": "Carbone",
+        "type": "movie"
+      },
+      {
+        "id": 51071,
+        "posterPath": "/7YgPcsjIqEUfpFDNc2DZz15yzs4.jpg",
+        "title": "The Big Picture",
+        "type": "movie"
+      },
+      {
+        "id": 21382,
+        "posterPath": "/5nG8gVE1GmMdltOL4gHKlCWDXNc.jpg",
+        "title": "The Snake",
+        "type": "movie"
+      },
+      {
+        "id": 1418998,
+        "posterPath": "/Au9usXVhCfHlJA5yucz1UsRz3K1.jpg",
+        "title": "Karma",
+        "type": "movie"
+      },
+      {
+        "id": 1616419,
+        "posterPath": "/rVkMvD7CpBueGmNIz2uVgluhTjS.jpg",
+        "title": "The Good Lawyer",
+        "type": "movie"
+      },
+      {
+        "id": 788977,
+        "posterPath": "/zDRAA4UJWgQnSFxhJuefnwO74v5.jpg",
+        "title": "Cairo Conspiracy",
+        "type": "movie"
+      },
+      {
+        "id": 846956,
+        "posterPath": "/gMtIlf5hq9RwiUtq8dFdrX8aRGK.jpg",
+        "title": "Rogue Agent",
+        "type": "movie"
+      },
+      {
+        "id": 42690,
+        "posterPath": "/k9PsKtjPll2IynyfmZGtH1MiIFt.jpg",
+        "title": "Diabolically Yours",
+        "type": "movie"
+      },
+      {
+        "id": 1145725,
+        "posterPath": "/pYrmTaOnMgvS59OKSxkCSrhISoL.jpg",
+        "title": "Tyler Perry's Duplicity",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Hüseyin Aydın Gürsoy",
+      "Ludovic du Clary"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -100,9 +238,37 @@
       "name": "Turkish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Lionel Erdogan",
+      "Charles Berling",
+      "Metehan Aygun"
+    ],
+    "country": "France",
+    "director": "Hüseyin Aydin Gürsoy",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "imdbId": "tt43338262",
+    "imdbRating": 7.3,
+    "imdbVotes": 88,
+    "language": "French, Turkish",
+    "plot": "Mathieu, a driven lawyer who distanced himself from his Turkish roots to make partner at a top firm, is pulled into a corruption scandal when a young compatriot in need enters his life.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDM5YWM3YzItOTVjMC00ODAwLTk5MTQtNzEwY2RiZDQ3YWY4XkEyXkFqcGc@._V1_QL75_UY562_CR16,0,380,562_.jpg",
+    "released": "12 Aug 2026",
+    "runtimeMinutes": 92,
+    "writers": [
+      "Ludovic du Clary",
+      "Hüseyin Aydin Gürsoy"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Une affaire turque",
   "overview": "Mathieu distanced himself from his Turkish community to climb the social ladder. A determined lawyer, he works hard to become a partner at an influential Parisian law firm. When a young Turkish man in a precarious situation who needs help bursts into his life, Mathieu is drawn into a corruption scandal that threatens to destroy everything he has built.",
-  "popularity": 0.8604,
+  "popularity": 1.0585,
   "posterPath": "/9cW9EKM4QeXiGbsNyqzDFYf5UN2.jpg",
   "primaryTrailer": null,
   "rating": 6.9,
@@ -130,7 +296,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

@@ -122,7 +122,111 @@
     "imdbId": "tt5147074",
     "wikidataId": "Q16578293"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/kDV679vDedA72qxKrO4AG0YPrhd.jpg",
+      "/9SyIMyoNxIB9FZhMJyxQdMQA6T3.jpg",
+      "/iv0PcWPdgKRibuOxSOwnz1nX4h4.jpg",
+      "/b8uEhXJHSFXIYxwu6f8kkicoi7o.jpg",
+      "/lctrfGwcIfsPP1AnxWQ3eM646le.jpg",
+      "/sdEbjCvhdYZVItkWvADbjlLh4xu.jpg",
+      "/mbNdKKAXb0OzjE5yJXEQScbE7Oz.jpg",
+      "/8sKnmkCRtJY5Cra25EinvDCoJiD.jpg"
+    ],
+    "creators": [
+      "Javier Coronas",
+      "Dani Rodríguez"
+    ],
+    "directors": [],
+    "episodesCount": 588,
+    "homepage": "https://www.movistarplus.es/entretenimiento/ilustres-ignorantes/ficha?tipo=E&id=845381",
+    "lastAirDate": "2026-10-20",
+    "networks": [
+      "Movistar Plus"
+    ],
+    "posters": [
+      "/pNoD5laXvti3oxAe326klh0IHVp.jpg",
+      "/nhAyymybO20pMVVhB742REiSZih.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 4336,
+        "posterPath": "/xhshQ2WgAa5zyXqwRcxKMDwRBGd.jpg",
+        "title": "Drawn Together",
+        "type": "tv"
+      },
+      {
+        "id": 1795,
+        "posterPath": "/q8O8ElquAya9SugLNH6N5TWNE4h.jpg",
+        "title": "Jackass",
+        "type": "tv"
+      },
+      {
+        "id": 1568,
+        "posterPath": "/trOymv1SiVmMeWlCmV0EiOC6E6v.jpg",
+        "title": "'Til Death",
+        "type": "tv"
+      },
+      {
+        "id": 1772,
+        "posterPath": "/xFyuJN3vorUw1314UTNJ2AMATB3.jpg",
+        "title": "Kath & Kim",
+        "type": "tv"
+      },
+      {
+        "id": 129412,
+        "posterPath": "/6kel6DiavQEDOOMJQQoz21MrV5B.jpg",
+        "title": "Game Changer",
+        "type": "tv"
+      },
+      {
+        "id": 4415,
+        "posterPath": "/u5BZEJ9X6L24a1MUAun1SdkOFTn.jpg",
+        "title": "In Living Color",
+        "type": "tv"
+      },
+      {
+        "id": 2097,
+        "posterPath": "/tkYBiyme6bbQdx3rGaIhrfOXn8c.jpg",
+        "title": "Crank Yankers",
+        "type": "tv"
+      },
+      {
+        "id": 95074,
+        "posterPath": "/5PFq8lqBUqDiQPYakYsfKnugVKU.jpg",
+        "title": "Queer Eye: We're in Japan!",
+        "type": "tv"
+      },
+      {
+        "id": 5580,
+        "posterPath": "/jjBnTzDJzXnQ9PzwLHGFNp9ykMA.jpg",
+        "title": "The Man Show",
+        "type": "tv"
+      },
+      {
+        "id": 81704,
+        "posterPath": "/vPdb9qbALBzMETT8rdBLyGdSEe2.jpg",
+        "title": "Magic for Humans",
+        "type": "tv"
+      },
+      {
+        "id": 18011,
+        "posterPath": "/iFPQCS8RVEzLqsZY5ZwW8Tw4snF.jpg",
+        "title": "Vecinos",
+        "type": "tv"
+      },
+      {
+        "id": 10420,
+        "posterPath": "/7nBZbpqjImz5azIM91ZUaFjTdVR.jpg",
+        "title": "The Whitest Kids U' Know",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 20,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -143,21 +247,14 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-27",
-    "episodeNumber": 8,
-    "id": 7984556,
-    "name": "Episode 8",
+    "airDate": "2026-11-10",
+    "episodeNumber": 10,
+    "id": 7984558,
+    "name": "Episode 10",
     "overview": "",
     "seasonNumber": 20
   },
-  "nextEpisodeToAir": {
-    "airDate": "2026-11-03",
-    "episodeNumber": 9,
-    "id": 7984557,
-    "name": "Episode 9",
-    "overview": "",
-    "seasonNumber": 20
-  },
+  "nextEpisodeToAir": null,
   "omdb": {
     "actors": [
       "Javier Coronas",
@@ -181,8 +278,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Ilustres Ignorantes",
   "overview": "",
-  "popularity": 28.6424,
+  "popularity": 14.8649,
   "posterPath": "/Ahbds2odpMWYhPpgSU8j8OYvls8.jpg",
+  "primaryTrailer": null,
   "rating": 7.4,
   "regionGaps": {
     "AE": {
@@ -221,7 +319,7 @@
     }
   },
   "runtime": 25,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2016-09-12",

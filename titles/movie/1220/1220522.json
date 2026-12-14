@@ -60,6 +60,12 @@
       "id": 94567,
       "name": "Zarina Wahab",
       "profilePath": "/pPGjjhKIamcwKlxRjwN3r8OPhl5.jpg"
+    },
+    {
+      "character": "Chinni",
+      "id": 5123532,
+      "name": "Anam Kaur",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -85,7 +91,113 @@
     "imdbId": "tt30413898",
     "wikidataId": "Q123987197"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [
+      "/xiygh1obva8ieo7cxXmpLbA2e7K.jpg",
+      "/q8Qlpmp2my1IZV9EVebzvhhJPmy.jpg",
+      "/6hpihgLbpT4yardyWtI5N3QkWcD.jpg",
+      "/6lZ7E35X02iigzc2yRRMjsapnjM.jpg",
+      "/fIeXuq0k8Gju3lGLBYa2UTa7bBU.jpg",
+      "/8p9VMLw9Sb2Jnlsxg9kKrd5LJdE.jpg",
+      "/brtFwmInKRvPatWnmK5HmMRK0UX.jpg",
+      "/oRwg5mZw5WbMHzK8Os89WfsCwx3.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Shaneil Deo"
+    ],
+    "networks": [],
+    "posters": [
+      "/lbrnJY7E0a9xxgj2cotNp6YI4dz.jpg",
+      "/ePFcCSIPO6Fe0zed9xNvwEtPgc1.jpg",
+      "/sKebwp4EmvY6Q5NCJR6aptqIzJs.jpg",
+      "/tF4tkZkc1Jv06ddIQw1P2JZTtS.jpg",
+      "/7N7uRi2bJ5l8IUYMY0avwJhg05o.jpg",
+      "/xm5az3cMWHinrQnnxEHirrczvSo.jpg",
+      "/1NayJ9YP5M2MXtcI7wCfmAaGJ0I.jpg",
+      "/qt1NWCqF7v54zOttZ16PHtW9a2q.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 160139,
+        "posterPath": "/eiRx3hjU2eTUQsTx8PNn6P0L2IY.jpg",
+        "title": "Night Train to Lisbon",
+        "type": "movie"
+      },
+      {
+        "id": 522016,
+        "posterPath": "/xef9Ht77B2igqZv754HNdW8qZCk.jpg",
+        "title": "The 355",
+        "type": "movie"
+      },
+      {
+        "id": 404733,
+        "posterPath": "/a0hTRjis1cxwmjOuBaS7WdDG3dj.jpg",
+        "title": "Overdrive",
+        "type": "movie"
+      },
+      {
+        "id": 854467,
+        "posterPath": "/8y1rfKHot8DF0cQhGvKXtYsMjNx.jpg",
+        "title": "Indemnity",
+        "type": "movie"
+      },
+      {
+        "id": 1601243,
+        "posterPath": "/tsE3nySukwrfUjouz8vzvKTcXNC.jpg",
+        "title": "Oscar Shaw",
+        "type": "movie"
+      },
+      {
+        "id": 25915,
+        "posterPath": "/jxOBL7OKd0jSjgFkAupM0jdHSJh.jpg",
+        "title": "Shockproof",
+        "type": "movie"
+      },
+      {
+        "id": 37710,
+        "posterPath": "/vVmek9VTnsfpQTIFWtL9h4HhOIP.jpg",
+        "title": "The Tourist",
+        "type": "movie"
+      },
+      {
+        "id": 14979,
+        "posterPath": "/4TOJiqayrIZQGtmmGjM3d7lp5gM.jpg",
+        "title": "Thick as Thieves",
+        "type": "movie"
+      },
+      {
+        "id": 25266,
+        "posterPath": "/exEVWVE4WP6WktGGJFq2waVoKip.jpg",
+        "title": "Fear Is the Key",
+        "type": "movie"
+      },
+      {
+        "id": 1194915,
+        "posterPath": "/e2yVhbMkpi4JvvdIhvRpS0Muge7.jpg",
+        "title": "Saripodhaa Sanivaaram",
+        "type": "movie"
+      },
+      {
+        "id": 2207,
+        "posterPath": "/cBLqMVfTZpuKmMQKDLKusb93dbR.jpg",
+        "title": "16 Blocks",
+        "type": "movie"
+      },
+      {
+        "id": 112949,
+        "posterPath": "/2CbJ3HTb6SFbMeguYH52UQSHOwY.jpg",
+        "title": "Safe Haven",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Adivi Sesh",
+      "Shaneil Deo"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": null,
   "genres": [
     {
@@ -102,7 +214,10 @@
     }
   ],
   "id": 1220522,
-  "keywords": [],
+  "keywords": [
+    "betrayal",
+    "false imprisonment"
+  ],
   "languages": [
     {
       "code": "te",
@@ -139,7 +254,7 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "డెకాయిట్",
   "overview": "Betrayed by his better half, a man is convicted for a crime he didn't commit. Once free, he hunts her down in pursuit of vengeance, as their stories intertwine with a series of robberies.",
-  "popularity": 2.857,
+  "popularity": 3.6451,
   "posterPath": "/lbrnJY7E0a9xxgj2cotNp6YI4dz.jpg",
   "primaryTrailer": {
     "key": "ydQJCtIVnzw",
@@ -179,7 +294,7 @@
     }
   },
   "runtime": 150,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

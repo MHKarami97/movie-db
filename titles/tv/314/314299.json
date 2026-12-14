@@ -35,7 +35,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2025-08-20",
@@ -46,7 +46,7 @@
         "episodeNumber": 1,
         "name": "Back to GabbaLand",
         "overview": "Zyaire and Jaydan return for a new fun summer adventure in GabbaLand.",
-        "stillPath": null,
+        "stillPath": "/vJ126dScE9ipA0xvO5rYI3tyP3F.jpg",
         "voteAverage": 0
       },
       {
@@ -126,7 +126,107 @@
   "externalIds": {
     "imdbId": "tt36828453"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/cYxj2JtFukidQwHDVlfq6WpD23N.jpg",
+      "/jQAxGWSwNPvrM6PccLYPGsZX0cB.jpg"
+    ],
+    "certification": "TV-Y",
+    "creators": [
+      "Zyaire Powell",
+      "Jaydan Asprec"
+    ],
+    "directors": [],
+    "episodesCount": 17,
+    "homepage": "https://www.youtube.com/@ZyaireJaydanGabbaland",
+    "lastAirDate": "2025-08-20",
+    "networks": [
+      "YouTube"
+    ],
+    "posters": [
+      "/5x1kEBuAEfxsRXsvfZltgRbvazQ.jpg",
+      "/jyloiBVgfl9StEJzuAJzqs4UmTs.jpg",
+      "/6TWXGsVEaNZYzfHNWcNMZherY1z.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 44931,
+        "posterPath": "/4gxPU54vvA5ZGaICzwDXAQY5SvR.jpg",
+        "title": "Superbook",
+        "type": "tv"
+      },
+      {
+        "id": 2005,
+        "posterPath": "/c6GAZawF8ssx1v8zsunhDNsq8If.jpg",
+        "title": "The New Adventures of Winnie the Pooh",
+        "type": "tv"
+      },
+      {
+        "id": 63893,
+        "posterPath": "/36MwBWUBwWa61ndbSXGqz7dHYqF.jpg",
+        "title": "Peter Rabbit",
+        "type": "tv"
+      },
+      {
+        "id": 256953,
+        "posterPath": "/xqHt3vc3iKnnp2yuMP2Y4RAZF1Q.jpg",
+        "title": "Bluey Minisodes",
+        "type": "tv"
+      },
+      {
+        "id": 14759,
+        "posterPath": "/h8UHNBBnJwdXVtMIA5OAxJoXWid.jpg",
+        "title": "Yo Gabba Gabba!",
+        "type": "tv"
+      },
+      {
+        "id": 7736,
+        "posterPath": "/vHL9EBFqyiT2d4oIxRxjwyg46dI.jpg",
+        "title": "Martha Speaks",
+        "type": "tv"
+      },
+      {
+        "id": 64572,
+        "posterPath": "/9s8yTj7UzE45qMFr3BLHGDq7nwG.jpg",
+        "title": "Alvinnn!!! and The Chipmunks",
+        "type": "tv"
+      },
+      {
+        "id": 14766,
+        "posterPath": "/lJttSVfKx56a2wN2pg2yR4IHzwy.jpg",
+        "title": "Super Why!",
+        "type": "tv"
+      },
+      {
+        "id": 1830,
+        "posterPath": "/j9B9RmerM2b39s7xzW6g4vN5B1m.jpg",
+        "title": "Tiny Toon Adventures",
+        "type": "tv"
+      },
+      {
+        "id": 12947,
+        "posterPath": "/fXJV61A9N4nbN9b1K5ZYFuCUWVG.jpg",
+        "title": "The Flintstone Comedy Show",
+        "type": "tv"
+      },
+      {
+        "id": 35094,
+        "posterPath": "/7Nn1AZb6LJv0WedeK7o4yU6Aioh.jpg",
+        "title": "Wild Kratts",
+        "type": "tv"
+      },
+      {
+        "id": 109930,
+        "posterPath": "/b0f6YBKSm4CUuU52Awct79SYUjo.jpg",
+        "title": "The Wonderful World of Mickey Mouse",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 2,
+    "writers": []
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [
     {
@@ -143,7 +243,10 @@
     }
   ],
   "id": 314299,
-  "keywords": [],
+  "keywords": [
+    "family",
+    "educational"
+  ],
   "languages": [
     {
       "code": "en",
@@ -168,8 +271,17 @@
   },
   "originalTitle": "Zyaire & Jaydan GabbaLand",
   "overview": "Zyaire and Jaydan GabbaLand is a fun live-Animation program for young children. Join our host Zyaire Jaydan And Our New Host Jaliyah as They introduces us to friendly toy monsters in a magical land full of music, dance, and color.",
-  "popularity": 0.4639,
+  "popularity": 0.4096,
   "posterPath": "/6TWXGsVEaNZYzfHNWcNMZherY1z.jpg",
+  "primaryTrailer": {
+    "key": "TqvlZYwaqvk",
+    "language": "en",
+    "name": "Zyaire & Jaydan GabbaLand! - Season 2 Official Trailer | YouTube Originals",
+    "official": false,
+    "publishedAt": "2026-07-26T20:20:12.000Z",
+    "size": 2160,
+    "type": "Trailer"
+  },
   "rating": 10,
   "regionGaps": {
     "AE": {
@@ -208,7 +320,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2025-08-20",
@@ -235,27 +347,48 @@
   "type": "tv",
   "videos": [
     {
+      "key": "BO-YJC9uN4E",
+      "language": "en",
+      "name": "Zyaire & Jaydan GabbaLand | S2 E1 “Back to GabbaLand",
+      "official": false,
+      "publishedAt": "2026-09-21T05:19:03.000Z",
+      "size": 2160,
+      "type": "Clip"
+    },
+    {
       "key": "TqvlZYwaqvk",
+      "language": "en",
       "name": "Zyaire & Jaydan GabbaLand! - Season 2 Official Trailer | YouTube Originals",
       "official": false,
+      "publishedAt": "2026-07-26T20:20:12.000Z",
+      "size": 2160,
       "type": "Trailer"
     },
     {
       "key": "R0RD1EQFCMs",
+      "language": "en",
       "name": "Zyaire & Jaydan Gabba GabbaLand! — Season 1 Official Trailer | YouTube Originals",
       "official": false,
+      "publishedAt": "2026-02-17T12:52:40.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "1xwvreF5C7g",
+      "language": "en",
       "name": "Zyaire & Jaydan Gabba GabbaLand! -  The Gabba Forest | Early release Season 1 episode 1",
       "official": false,
+      "publishedAt": "2025-08-18T08:08:04.000Z",
+      "size": 1080,
       "type": "Clip"
     },
     {
       "key": "U8FdlqplzBM",
+      "language": "en",
       "name": "Zyaire & Jaydan GabbaLand! — Official Teaser I YouTube Original",
       "official": false,
+      "publishedAt": "2025-07-02T11:22:33.000Z",
+      "size": 1080,
       "type": "Teaser"
     }
   ],

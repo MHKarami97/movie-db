@@ -116,7 +116,113 @@
     "twitterId": "osomatsu_PR",
     "wikidataId": "Q22341701"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/kdTRIa25We8UDRNuBC9fhXRlHGY.jpg",
+      "/7jxlYQDMrRRZ7M6KQnhz57vFLo9.jpg",
+      "/qau8XgvFZ5LZhjeSsCub9dJGDFr.jpg",
+      "/nufBGEV5RcO0qRUTtrBjn278o0S.jpg",
+      "/grQhCG5PRY9zwbHEYKoXOLCj8MP.jpg",
+      "/w2DBHgCPFPvkAddnKZo7IPOnjsz.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 88,
+    "homepage": "https://osomatsusan.com",
+    "lastAirDate": "2026-06-13",
+    "networks": [
+      "HTB",
+      "TV Tokyo",
+      "TV Aichi",
+      "TVQ",
+      "TV Osaka",
+      "TSC"
+    ],
+    "posters": [
+      "/vEsmh6m9fUhJzGfLxUpliT3vqdh.jpg",
+      "/iR5Ggeh0A3kxyHFndrGfBO4qJy7.jpg",
+      "/uMgl5ELPyyMg5JMhipJUUwJ1roM.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 76139,
+        "posterPath": "/rH30uGDhLW0rnzDgPf5gXpeU2Q1.jpg",
+        "title": "Pop Team Epic",
+        "type": "tv"
+      },
+      {
+        "id": 56355,
+        "posterPath": "/kXNV13f4MiJZJ1oQqwsjetqbn2x.jpg",
+        "title": "Hayate the Combat Butler",
+        "type": "tv"
+      },
+      {
+        "id": 35138,
+        "posterPath": "/hiMKkopeJU4UB4OW3o4hpYS7CB8.jpg",
+        "title": "Hetalia",
+        "type": "tv"
+      },
+      {
+        "id": 709,
+        "posterPath": "/x5O2W1JulF0TM16HEITgVNML3KS.jpg",
+        "title": "Robot Chicken",
+        "type": "tv"
+      },
+      {
+        "id": 262657,
+        "posterPath": "/m4lklbc3fzGhTe8IxhVQ1JFV8et.jpg",
+        "title": "Shin Chan",
+        "type": "tv"
+      },
+      {
+        "id": 80462,
+        "posterPath": "/taElEb8RT6CTTTlj1eYiGPzro9X.jpg",
+        "title": "Chio's School Road",
+        "type": "tv"
+      },
+      {
+        "id": 97645,
+        "posterPath": "/nuBD4dlO7gfg4RhW0sS0pTeiYRc.jpg",
+        "title": "Solar Opposites",
+        "type": "tv"
+      },
+      {
+        "id": 96316,
+        "posterPath": "/6ZpDPUNtVw6UdJoStvVlRZ62yAi.jpg",
+        "title": "Rent-a-Girlfriend",
+        "type": "tv"
+      },
+      {
+        "id": 5921,
+        "posterPath": "/rbMgK2e5HuOMqHFqBMDMahU7h4S.jpg",
+        "title": "The Life & Times of Tim",
+        "type": "tv"
+      },
+      {
+        "id": 1434,
+        "posterPath": "/3PFsEuAiyLkWsP4GG6dIV37Q6gu.jpg",
+        "title": "Family Guy",
+        "type": "tv"
+      },
+      {
+        "id": 87478,
+        "posterPath": "/clts5tTaabf4KebibgFQwcyLSkx.jpg",
+        "title": "Isekai Quartet",
+        "type": "tv"
+      },
+      {
+        "id": 1795,
+        "posterPath": "/q8O8ElquAya9SugLNH6N5TWNE4h.jpg",
+        "title": "Jackass",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 4,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -129,7 +235,16 @@
     }
   ],
   "id": 71785,
-  "keywords": [],
+  "keywords": [
+    "slapstick comedy",
+    "parody",
+    "based on manga",
+    "eccentric family",
+    "anime",
+    "neet",
+    "brothers",
+    "gag comedy"
+  ],
   "languages": [
     {
       "code": "ja",
@@ -171,9 +286,18 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "おそ松さん",
   "overview": "The lives of the now 20-something NEET Matsuno sextuplets and the bizarre adventures they find themselves into in the modern day.",
-  "popularity": 64.0697,
+  "popularity": 52.4258,
   "posterPath": "/vEsmh6m9fUhJzGfLxUpliT3vqdh.jpg",
-  "rating": 6.6,
+  "primaryTrailer": {
+    "key": "wg3HCKbQkhY",
+    "language": "en",
+    "name": "Mr. Osomatsu - Official Trailer",
+    "official": true,
+    "publishedAt": "2017-10-05T21:51:09.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 6.7,
   "regionGaps": {
     "AE": {
       "digitalDate": "2015-10-05",
@@ -211,7 +335,7 @@
     }
   },
   "runtime": 25,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2016-01-29",
@@ -263,12 +387,15 @@
   "videos": [
     {
       "key": "wg3HCKbQkhY",
+      "language": "en",
       "name": "Mr. Osomatsu - Official Trailer",
       "official": true,
+      "publishedAt": "2017-10-05T21:51:09.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 29,
+  "voteCount": 32,
   "watchProviders": {
     "AE": {
       "ads": [],
@@ -281,7 +408,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/71785/watch?locale=AE",
+      "link": "https://www.themoviedb.org/tv/71785-oso-song-san/watch?locale=AE",
       "rent": []
     },
     "GB": {
@@ -300,7 +427,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/71785/watch?locale=GB",
+      "link": "https://www.themoviedb.org/tv/71785-oso-song-san/watch?locale=GB",
       "rent": []
     },
     "US": {
@@ -362,7 +489,7 @@
           "name": "Hoopla"
         }
       ],
-      "link": "https://www.themoviedb.org/tv/71785/watch?locale=US",
+      "link": "https://www.themoviedb.org/tv/71785-oso-song-san/watch?locale=US",
       "rent": []
     }
   }

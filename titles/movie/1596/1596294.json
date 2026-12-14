@@ -60,6 +60,36 @@
       "id": 1097577,
       "name": "Ted Sarandos",
       "profilePath": "/fvfYxA5ZsqfwbFGeXJhRIK7IF3F.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 10872,
+      "name": "Patton Oswalt",
+      "profilePath": "/ljQvjbPmcIAl205Lb2Mu4CW8WO7.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 1260038,
+      "name": "Ron Funches",
+      "profilePath": "/DtULMxPvAlOKfrwISxdEffIKlk.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 1123616,
+      "name": "Gary Gulman",
+      "profilePath": "/5NnfK5ujSNZzl1psTBtlbMDGg6W.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 1220694,
+      "name": "Mitchell Hurwitz",
+      "profilePath": "/uJXAEC6DZXpzuSwwyC496hvt4zR.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 34522,
+      "name": "Pam Brady",
+      "profilePath": "/eaEP8fYoHOag9sLnj25bUFtcCob.jpg"
     }
   ],
   "companies": [
@@ -80,7 +110,102 @@
     "imdbId": "tt39162810",
     "wikidataId": "Q137593648"
   },
-  "fetchedAt": 1796499933973,
+  "extra": {
+    "backdrops": [
+      "/toPLP3b8LfH7ix8w7dcrJ9mn5da.jpg",
+      "/xKaEvmX2qyv0mdVwbl6BVq9BMnx.jpg",
+      "/7aiDEHRdiee5CiPKkDdNyGinqbN.jpg",
+      "/63vWxaBe3FNHMXhP8wflpv17Vdv.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Judd Apatow",
+      "Neil Berkeley"
+    ],
+    "networks": [],
+    "posters": [
+      "/64vZphYwwBK3F6rPuH7zaMKnCac.jpg",
+      "/waH2eiMaEW987JUTWyrj4x4d63k.jpg",
+      "/kmWDmc4XZy0G34Mw2PiOeegFG7x.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1400780,
+        "posterPath": "/5AFbcDGT78cLZTyHTSDBohczjuO.jpg",
+        "title": "Come See Me in the Good Light",
+        "type": "movie"
+      },
+      {
+        "id": 493100,
+        "posterPath": "/ak9DZnzInl9oIUlXxsFsUd37ueh.jpg",
+        "title": "Robin Williams: Come Inside My Mind",
+        "type": "movie"
+      },
+      {
+        "id": 799375,
+        "posterPath": "/uOiJmotRM12wsgfwiEXsp3AErdU.jpg",
+        "title": "Stutz",
+        "type": "movie"
+      },
+      {
+        "id": 1723460,
+        "posterPath": "/9CmyFXKqQRVbGGxyJE6kp7fhrHa.jpg",
+        "title": "A Toxic Love Story",
+        "type": "movie"
+      },
+      {
+        "id": 1061671,
+        "posterPath": "/zkVnRwZWbrd55P3Tx7BZZQ1gU89.jpg",
+        "title": "Pamela, a love story",
+        "type": "movie"
+      },
+      {
+        "id": 565255,
+        "posterPath": "/2kQTN26M1IfK1M3rh3PKgSQmUF3.jpg",
+        "title": "Struggle: The Life and Lost Art of Szukalski",
+        "type": "movie"
+      },
+      {
+        "id": 1758536,
+        "posterPath": "/8MmN3JmgscGiAP3bUlrc2rLsGDq.jpg",
+        "title": "The Widower: 'Til Death Do Us Part",
+        "type": "movie"
+      },
+      {
+        "id": 508003,
+        "posterPath": "/bc5kAqhNfLitH7zMlLvLRbxV0xD.jpg",
+        "title": "McQueen",
+        "type": "movie"
+      },
+      {
+        "id": 574638,
+        "posterPath": "/ixxELBgYj9OH8hz0XCrcZOJpIx9.jpg",
+        "title": "Rolling Thunder Revue: A Bob Dylan Story by Martin Scorsese",
+        "type": "movie"
+      },
+      {
+        "id": 661845,
+        "posterPath": "/85yNzqsGBdqRclEZEW0BKRAcrR8.jpg",
+        "title": "Belushi",
+        "type": "movie"
+      },
+      {
+        "id": 1141228,
+        "posterPath": "/737TAAAXQZA4C4s3LJP6DJ6IieK.jpg",
+        "title": "Untold: Jake Paul the Problem Child",
+        "type": "movie"
+      },
+      {
+        "id": 1114590,
+        "posterPath": "/mybL2Hd3PvsY7Qyjf7W6BKsoECu.jpg",
+        "title": "Anna Nicole Smith: You Don't Know Me",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -96,10 +221,45 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Judd Apatow",
+      "Joel Bamford",
+      "Maria Bamford"
+    ],
+    "country": "United States",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Documentary",
+      "Biography",
+      "Comedy"
+    ],
+    "imdbId": "tt39162810",
+    "imdbVotes": 13,
+    "language": "English",
+    "metascore": 69,
+    "plot": "Comedian Maria Bamford weaves her mental health experiences into hilarious, uplifting comedy, showing how she channels personal vulnerability into artistic power through raw authenticity.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTk5M2NmOTEtNzg2ZS00YzZhLTg1MjMtMWY0ZjRiOWUxNGRhXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "22 Jan 2026",
+    "rtScore": 96,
+    "runtimeMinutes": 116,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Paralyzed by Hope: The Maria Bamford Story",
   "overview": "Blurring the line between performance and personal crisis, comedian Maria Bamford turns her mental health journey into material that’s riotously funny and ultimately inspiring. What emerges is a portrait of an artist transforming vulnerability into creative strength through honesty.",
-  "popularity": 1.301,
+  "popularity": 1.9234,
   "posterPath": "/waH2eiMaEW987JUTWyrj4x4d63k.jpg",
+  "primaryTrailer": {
+    "key": "36ZEt48kU7k",
+    "language": "en",
+    "name": "Paralyzed by Hope: The Maria Bamford Story | Official Trailer | Netflix",
+    "official": true,
+    "publishedAt": "2026-09-28",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 5.6,
   "regionGaps": {
     "AE": {
@@ -130,7 +290,7 @@
     }
   },
   "runtime": 116,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -140,8 +300,11 @@
   "videos": [
     {
       "key": "36ZEt48kU7k",
+      "language": "en",
       "name": "Paralyzed by Hope: The Maria Bamford Story | Official Trailer | Netflix",
       "official": true,
+      "publishedAt": "2026-09-28",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

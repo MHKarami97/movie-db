@@ -12,9 +12,51 @@
       "id": 2713724,
       "name": "Pedro Tófani",
       "profilePath": "/cEQLOQQFmCcmo7BPQKb7Ftsgrga.jpg"
+    },
+    {
+      "character": "",
+      "id": 6714941,
+      "name": "Catarina Romania Balbino",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6714943,
+      "name": "Isabela Romania Balbino",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 3445119,
+      "name": "Isabel Teixeira",
+      "profilePath": "/5sqQGwyi42cf2LxbqE5o1UcT9zD.jpg"
+    },
+    {
+      "character": "",
+      "id": 6439849,
+      "name": "Malu Alves",
+      "profilePath": "/exw0d8FZCYKAm8IXkLDLwVf5qRS.jpg"
+    },
+    {
+      "character": "",
+      "id": 5297214,
+      "name": "Zebu",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 2713726,
+      "name": "Renan Augusto",
+      "profilePath": "/miu2iyPlJBYnabzpxYg66Qv7MvY.jpg"
     }
   ],
-  "companies": [],
+  "companies": [
+    {
+      "id": 137249,
+      "logoPath": null,
+      "name": "UFO"
+    }
+  ],
   "countries": [
     {
       "code": "BR",
@@ -25,7 +67,103 @@
   "externalIds": {
     "imdbId": "tt43732472"
   },
-  "fetchedAt": 1796307586570,
+  "extra": {
+    "backdrops": [
+      "/xPUukLKoGhcV3zBWPKbBqtX9QuC.jpg",
+      "/bE7wMJyEdGEz1oeDWVE4sMry1OA.jpg",
+      "/oqUcoiZY5GYbXchOuAenBidS00d.jpg",
+      "/wPSYbtkZh6M78iQ1ZYBKxcVJTaL.jpg",
+      "/nVJyOxdbD676tfV7DwX5nw5H9TN.jpg",
+      "/fsqSvTisJVdH4YmP2UV1dvMOk4Y.jpg",
+      "/abB9PrWErAxIgLo6wRYjyzGGg0Q.jpg",
+      "/yLzBwxOv22ocYzByYGRGAvmPnHl.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Malu Alves"
+    ],
+    "networks": [],
+    "posters": [
+      "/ghE9zigAAC56uuuVtGOViRGxjZp.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 574638,
+        "posterPath": "/ixxELBgYj9OH8hz0XCrcZOJpIx9.jpg",
+        "title": "Rolling Thunder Revue: A Bob Dylan Story by Martin Scorsese",
+        "type": "movie"
+      },
+      {
+        "id": 1469239,
+        "posterPath": "/5aXoQYwaQ7JJVUWclHAEXJgiS2M.jpg",
+        "title": "Karol G: Tomorrow Was Beautiful",
+        "type": "movie"
+      },
+      {
+        "id": 1022256,
+        "posterPath": "/oMpsswJv8x4vnOnIKqs4xJs2Kn3.jpg",
+        "title": "Selena Gomez: My Mind & Me",
+        "type": "movie"
+      },
+      {
+        "id": 1265066,
+        "posterPath": "/5Gw8IEDvKpi3PR39huGVhcW9oS9.jpg",
+        "title": "The Beach Boys",
+        "type": "movie"
+      },
+      {
+        "id": 601169,
+        "posterPath": "/qbJx8lLgGxMeBbieyYGHKcVWpN.jpg",
+        "title": "Chasing Happiness",
+        "type": "movie"
+      },
+      {
+        "id": 360341,
+        "posterPath": "/bNx53hiIu5J8VsABlXwSP6pUhCh.jpg",
+        "title": "Keith Richards: Under the Influence",
+        "type": "movie"
+      },
+      {
+        "id": 797309,
+        "posterPath": "/wwMZiuoucmdVxZmj4HjYSLwAFJh.jpg",
+        "title": "Biggie: I Got a Story to Tell",
+        "type": "movie"
+      },
+      {
+        "id": 752939,
+        "posterPath": "/aSs7V3ryvxCSpcXcxf9NY8YBtGC.jpg",
+        "title": "Shawn Mendes: In Wonder",
+        "type": "movie"
+      },
+      {
+        "id": 625561,
+        "posterPath": "/oNOXntnRY7dFrgu1x6bQQmWBVdu.jpg",
+        "title": "Travis Scott: Look Mom I Can Fly",
+        "type": "movie"
+      },
+      {
+        "id": 962192,
+        "posterPath": "/jUVglxBw7KSkcVEhvfJs1eipPnk.jpg",
+        "title": "Halftime",
+        "type": "movie"
+      },
+      {
+        "id": 493106,
+        "posterPath": "/h0O3e35W0xnkEaL8iXYvqYkZrRB.jpg",
+        "title": "Matangi / Maya / M.I.A.",
+        "type": "movie"
+      },
+      {
+        "id": 46697,
+        "posterPath": "/bPgH9xOvGqMkH9pzZIrr3PCxrtC.jpg",
+        "title": "Hated: GG Allin and The Murder Junkies",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -38,18 +176,45 @@
     }
   ],
   "id": 1780359,
-  "keywords": [],
+  "keywords": [
+    "jão"
+  ],
   "languages": [
     {
       "code": "pt",
       "name": "Portuguese"
+    },
+    {
+      "code": "en",
+      "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Jão"
+    ],
+    "country": "Brazil",
+    "director": "Malu Alves, Pedro Tófani",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Documentary",
+      "Music"
+    ],
+    "imdbId": "tt43732472",
+    "language": "Portuguese",
+    "plot": "Follows Brazilian pop singer Jão through a break from public life and his return to the stage.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYmQ2NjQ5OWItZTQ5ZS00NmQ1LThmZWQtN2IwZjczNmQyNzczXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "released": "03 Dec 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Jão: Memórias Póstumas",
-  "overview": "",
-  "popularity": 1.6316,
+  "overview": "Surrounded by his closest friends, family and pets, Jão prepares for his return to the stage after a long break and the loss of his father.",
+  "popularity": 1.1058,
   "posterPath": "/zlFKybFTTuQJVHClDfvX4BLbypi.jpg",
-  "rating": 10,
+  "primaryTrailer": null,
+  "rating": 8.8,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -77,8 +242,8 @@
       "digital": "2026-12-03"
     }
   },
-  "runtime": null,
-  "schemaVersion": 2,
+  "runtime": 78,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -86,6 +251,59 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 1,
-  "watchProviders": {}
+  "voteCount": 4,
+  "watchProviders": {
+    "AE": {
+      "ads": [],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 8,
+          "logoPath": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1780359-jao-memorias-postumas/watch?locale=AE",
+      "rent": []
+    },
+    "GB": {
+      "ads": [],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 8,
+          "logoPath": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        },
+        {
+          "id": 1796,
+          "logoPath": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+          "name": "Netflix Standard with Ads"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1780359-jao-memorias-postumas/watch?locale=GB",
+      "rent": []
+    },
+    "US": {
+      "ads": [],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 8,
+          "logoPath": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        },
+        {
+          "id": 1796,
+          "logoPath": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+          "name": "Netflix Standard with Ads"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1780359-jao-memorias-postumas/watch?locale=US",
+      "rent": []
+    }
+  }
 }

@@ -11,7 +11,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2027-10-10",
@@ -30,7 +30,96 @@
   "externalIds": {
     "imdbId": "tt41698365"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [
+      "Vlad Sultanov"
+    ],
+    "directors": [
+      "Vlad Sultanov"
+    ],
+    "episodesCount": 1,
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1432,
+        "posterPath": "/vOdJETEueGgUqJR4UvwTdUoJhvO.jpg",
+        "title": "Veronica Mars",
+        "type": "tv"
+      },
+      {
+        "id": 89572,
+        "posterPath": "/cBXeSqUE4reXkGvs3lUls8M9J72.jpg",
+        "title": "Nancy Drew",
+        "type": "tv"
+      },
+      {
+        "id": 70485,
+        "posterPath": "/zZm3LidCf6Edv6yX3WMKo6KwICg.jpg",
+        "title": "Mr. Mercedes",
+        "type": "tv"
+      },
+      {
+        "id": 925,
+        "posterPath": "/xfBM3mXae0OvaBt2i4yo47MLAtu.jpg",
+        "title": "77 Sunset Strip",
+        "type": "tv"
+      },
+      {
+        "id": 111372,
+        "posterPath": "/rHfAk3vs2ZRBNFFzQyMKKKxD7js.jpg",
+        "title": "The Expecting",
+        "type": "tv"
+      },
+      {
+        "id": 233079,
+        "posterPath": "/6lFI03QZgXwGZLKtzUw4L8ZnyBv.jpg",
+        "title": "How to Get to Heaven from Belfast",
+        "type": "tv"
+      },
+      {
+        "id": 77493,
+        "posterPath": "/s3NOaMERvhLD88SLKYRUs7HmM1i.jpg",
+        "title": "Shakespeare & Hathaway - Private Investigators",
+        "type": "tv"
+      },
+      {
+        "id": 130273,
+        "posterPath": "/8jRoGLyOnTMyLhWajG0ye6KKw0h.jpg",
+        "title": "Annika",
+        "type": "tv"
+      },
+      {
+        "id": 298505,
+        "posterPath": "/f4R4YGeMQrXEu6jm3oAbSPeGC3M.jpg",
+        "title": "Coven Academy",
+        "type": "tv"
+      },
+      {
+        "id": 253372,
+        "posterPath": "/4MwXkOAMd9ObxdacasPFM32n9dZ.jpg",
+        "title": "The Institute",
+        "type": "tv"
+      },
+      {
+        "id": 21728,
+        "posterPath": "/6bnJU1YmobWBNokjLruUsZ6cykC.jpg",
+        "title": "The Alfred Hitchcock Hour",
+        "type": "tv"
+      },
+      {
+        "id": 80213,
+        "posterPath": "/9CaS2XFd0Db42grzzVBnWcSkrbg.jpg",
+        "title": "The Purge",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [
     {
@@ -52,8 +141,9 @@
   },
   "originalTitle": "Last Clue",
   "overview": "Two high school friends land what seem to be prestigious, life-changing internships. But the dream quickly turns into a nightmare when strange, catastrophic events begin to plague first one boy, then the other.",
-  "popularity": 0.1524,
+  "popularity": 0.0885,
   "posterPath": null,
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -92,7 +182,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2027-10-10",

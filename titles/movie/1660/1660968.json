@@ -14,7 +14,103 @@
   "externalIds": {
     "imdbId": "tt40224365"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/2GlpDWCq0iGEgbfrKv7deLAxpCa.jpg",
+      "/j7EqzJITcLPJiYkK5uux7JNd7ka.jpg"
+    ],
+    "certification": "PG-13",
+    "creators": [],
+    "directors": [
+      "Henry Stone"
+    ],
+    "homepage": "https://www.netflix.com/title/82011553",
+    "networks": [],
+    "posters": [
+      "/gNKrgtuYPR3XeZtdzbDOaZXxGd8.jpg",
+      "/wMtY15uo3bvPL8RKpXJawtMjNAe.jpg",
+      "/stGGSxZ4WthsxixuMNnVbHwedrK.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1215439,
+        "posterPath": "/AfRIwykHu9taHgq9DHktdwVLmWC.jpg",
+        "title": "Dave Chappelle: The Dreamer",
+        "type": "movie"
+      },
+      {
+        "id": 1262852,
+        "posterPath": "/5ntu2EZsk1HDaV7OjhZJT7OumSt.jpg",
+        "title": "Jimmy Carr: Natural Born Killer",
+        "type": "movie"
+      },
+      {
+        "id": 1601195,
+        "posterPath": "/534y0Pt72VEAUTV3THKpMxzCoB3.jpg",
+        "title": "Dave Chappelle: The Unstoppable...",
+        "type": "movie"
+      },
+      {
+        "id": 1244705,
+        "posterPath": "/qiLCOoJoMrheVzbgrurjp57upf8.jpg",
+        "title": "Adam Sandler: Love You",
+        "type": "movie"
+      },
+      {
+        "id": 624932,
+        "posterPath": "/onTLKNYvTQ7f86LQZEj6EAUmpjt.jpg",
+        "title": "Dave Chappelle: Sticks & Stones",
+        "type": "movie"
+      },
+      {
+        "id": 517596,
+        "posterPath": "/ykIpbOWvqx3Jz6oMFss5ldIVkfU.jpg",
+        "title": "Adam Sandler: 100% Fresh",
+        "type": "movie"
+      },
+      {
+        "id": 1195988,
+        "posterPath": "/hnSCLaB4phSI2B4I3ErUlQ1IGLN.jpg",
+        "title": "Matt Rife: Natural Selection",
+        "type": "movie"
+      },
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 17159,
+        "posterPath": "/irVU3PHIdg36Rh8tSKnKCdmHLEO.jpg",
+        "title": "Eddie Murphy Raw",
+        "type": "movie"
+      },
+      {
+        "id": 1417677,
+        "posterPath": "/vBdVi94tI9AH3oNgNtVuHc6vYu7.jpg",
+        "title": "Bill Burr: Drop Dead Years",
+        "type": "movie"
+      },
+      {
+        "id": 14540,
+        "posterPath": "/8HB4miftuPSJr7kCaS9MenC3PJt.jpg",
+        "title": "Jeff Dunham: Spark of Insanity",
+        "type": "movie"
+      },
+      {
+        "id": 191489,
+        "posterPath": "/3bjakdfXXzQ1M82vpqyQXH85lz0.jpg",
+        "title": "Bill Burr: You People Are All The Same",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Aaron Chen"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -23,7 +119,12 @@
     }
   ],
   "id": 1660968,
-  "keywords": [],
+  "keywords": [
+    "comedian",
+    "stand-up comedy",
+    "comedy show",
+    "australian comedian"
+  ],
   "languages": [
     {
       "code": "en",
@@ -32,9 +133,10 @@
   ],
   "originalTitle": "Aaron Chen: Funny Garden",
   "overview": "Aussie comic Aaron Chen riffs on the absurdities of life in the U.S., from New York City sidewalk riddles to unexpected news sources, with deadpan wit.",
-  "popularity": 0.5343,
+  "popularity": 0.5854,
   "posterPath": "/gNKrgtuYPR3XeZtdzbDOaZXxGd8.jpg",
-  "rating": 5.6,
+  "primaryTrailer": null,
+  "rating": 5.5,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -63,7 +165,7 @@
     }
   },
   "runtime": 46,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -71,6 +173,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 15,
+  "voteCount": 16,
   "watchProviders": {}
 }

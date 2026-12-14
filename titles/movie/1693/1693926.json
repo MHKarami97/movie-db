@@ -93,7 +93,98 @@
   "externalIds": {
     "imdbId": "tt45115208"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Ariel Feng",
+      "Petong Sakulchai"
+    ],
+    "networks": [],
+    "posters": [
+      "/5c1lx04kOBuWQOTNZD0EBZJmuWV.jpg",
+      "/r4nkbo2D4omEggxXBVE6709Z4i7.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 43549,
+        "posterPath": "/zy6hJYii2PJfMRoUBlULhfuLsgL.jpg",
+        "title": "The Experiment",
+        "type": "movie"
+      },
+      {
+        "id": 309581,
+        "posterPath": "/zGY41KlplvdPcUT0OeTu04ZPHke.jpg",
+        "title": "Lila & Eve",
+        "type": "movie"
+      },
+      {
+        "id": 1019404,
+        "posterPath": "/qgsjF2QmnCUi3GGsoAUyoOrvOgn.jpg",
+        "title": "The Wasp",
+        "type": "movie"
+      },
+      {
+        "id": 489243,
+        "posterPath": "/cx7CuTtcJvjZAP6ZFWoxylCXKFP.jpg",
+        "title": "The Hummingbird Project",
+        "type": "movie"
+      },
+      {
+        "id": 1145725,
+        "posterPath": "/pYrmTaOnMgvS59OKSxkCSrhISoL.jpg",
+        "title": "Tyler Perry's Duplicity",
+        "type": "movie"
+      },
+      {
+        "id": 20064,
+        "posterPath": "/8A9DICuchF1woO13mvUb9dmUIj8.jpg",
+        "title": "Little Boy Blue",
+        "type": "movie"
+      },
+      {
+        "id": 67530,
+        "posterPath": "/27iADagjEjBvO3Lg10QGmzVSpLf.jpg",
+        "title": "The Lords of Discipline",
+        "type": "movie"
+      },
+      {
+        "id": 916605,
+        "posterPath": "/bSqpOGzaKBdGkBLmcm1JJIVryYy.jpg",
+        "title": "The Infernal Machine",
+        "type": "movie"
+      },
+      {
+        "id": 423087,
+        "posterPath": "/wgHFllRwPp5CUVbWNmQGX6lRBWt.jpg",
+        "title": "6 Below: Miracle on the Mountain",
+        "type": "movie"
+      },
+      {
+        "id": 20637,
+        "posterPath": "/gCaWBW6qQ0otWliRi0Gs4bAzgDX.jpg",
+        "title": "Panic",
+        "type": "movie"
+      },
+      {
+        "id": 893086,
+        "posterPath": "/mXJ2xI7B0Z9WxDjyv18anPsOxeE.jpg",
+        "title": "The Good Neighbor",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Petong Sakulchai"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -106,17 +197,31 @@
     }
   ],
   "id": 1693926,
-  "keywords": [],
+  "keywords": [
+    "psychology",
+    "painter",
+    "killer",
+    "therapy"
+  ],
   "languages": [
     {
       "code": "th",
       "name": "Thai"
     }
   ],
-  "originalTitle": "Someone Special",
+  "originalTitle": "คนพิเศษ",
   "overview": "A man and a woman, living just a floor apart, are battling personal traumas. They are brought together by a twist of fate, kindling an unexpected relationship.",
-  "popularity": 0.6499,
+  "popularity": 1.3159,
   "posterPath": "/5c1lx04kOBuWQOTNZD0EBZJmuWV.jpg",
+  "primaryTrailer": {
+    "key": "fpp9QSiCaog",
+    "language": "en",
+    "name": "Someone Special คนพิเศษ | Teaser Trailer",
+    "official": false,
+    "publishedAt": "2026-11-06",
+    "size": 1080,
+    "type": "Teaser"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -146,14 +251,24 @@
     }
   },
   "runtime": 110,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "It will always cost you to find.",
   "theatricalDate": null,
   "title": "Someone Special",
   "translations": {},
   "type": "movie",
-  "videos": [],
+  "videos": [
+    {
+      "key": "fpp9QSiCaog",
+      "language": "en",
+      "name": "Someone Special คนพิเศษ | Teaser Trailer",
+      "official": false,
+      "publishedAt": "2026-11-06",
+      "size": 1080,
+      "type": "Teaser"
+    }
+  ],
   "voteCount": 0,
   "watchProviders": {}
 }

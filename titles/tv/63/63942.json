@@ -4,7 +4,7 @@
   "companies": [
     {
       "id": 68635,
-      "logoPath": null,
+      "logoPath": "/iq4dD3sJw93xopV6evlDjVSkGw4.png",
       "name": "iHQ"
     }
   ],
@@ -16,7 +16,99 @@
   ],
   "digitalDate": "2015-01-30",
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "이영식",
+      "Kim Dae-woong"
+    ],
+    "episodesCount": 555,
+    "homepage": "http://comedytv.ihq.co.kr/deliciousguys/",
+    "lastAirDate": "2026-01-30",
+    "networks": [
+      "Comedy TV"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 62481,
+        "posterPath": "/vY8Bep9K9oFSz0C9gnTVipfBciU.jpg",
+        "title": "Beat Bobby Flay",
+        "type": "tv"
+      },
+      {
+        "id": 11294,
+        "posterPath": "/10XpD4aEOExWcOg9bxCA28NNsMQ.jpg",
+        "title": "Kitchen Nightmares",
+        "type": "tv"
+      },
+      {
+        "id": 83118,
+        "posterPath": "/wnDIhtrXrzGMfrQt2CzAKZluNVr.jpg",
+        "title": "Gordon, Gino and Fred's Road Trip",
+        "type": "tv"
+      },
+      {
+        "id": 8519,
+        "posterPath": "/bIozzC2YvZPJMe7yTbyFr9Kbz74.jpg",
+        "title": "Man v. Food",
+        "type": "tv"
+      },
+      {
+        "id": 72568,
+        "posterPath": "/xczBVyTcwE9EMnEd2R0CefOLInG.jpg",
+        "title": "BTS: Bon Voyage",
+        "type": "tv"
+      },
+      {
+        "id": 3670,
+        "posterPath": "/xtEQVy408xsVw5ZX6Yu35pwJ1Ja.jpg",
+        "title": "Cops",
+        "type": "tv"
+      },
+      {
+        "id": 29173,
+        "posterPath": "/uzPQ3FvOtmMrvGsNnKPoIJuMJON.jpg",
+        "title": "House Hunters International",
+        "type": "tv"
+      },
+      {
+        "id": 18664,
+        "posterPath": "/9OkrZDHC23Q8xc2dKX0yVJDjnLt.jpg",
+        "title": "Cake Boss",
+        "type": "tv"
+      },
+      {
+        "id": 33665,
+        "posterPath": "/pOCKDH03m10eIjliYb9Q8KpRZZk.jpg",
+        "title": "The Great Food Truck Race",
+        "type": "tv"
+      },
+      {
+        "id": 17404,
+        "posterPath": "/x7g390tj73dtlGX3ajZrlQRcRpO.jpg",
+        "title": "Chopped",
+        "type": "tv"
+      },
+      {
+        "id": 90046,
+        "posterPath": "/jw4KDjNmpBnMd7fEjbz9qTUmKJS.jpg",
+        "title": "90 Day Fiancé: The Other Way",
+        "type": "tv"
+      },
+      {
+        "id": 214250,
+        "posterPath": "/hgd5qd1w6SsZzVcre4wJcZHn5HL.jpg",
+        "title": "Jinny's Kitchen",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 3,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -25,7 +117,9 @@
     }
   ],
   "id": 63942,
-  "keywords": [],
+  "keywords": [
+    "food"
+  ],
   "languages": [
     {
       "code": "ko",
@@ -43,8 +137,9 @@
   "nextEpisodeToAir": null,
   "originalTitle": "맛있는 녀석들",
   "overview": "Four comedians who are famous for their love of food visit restaurants all over Korea to try the popular menus.",
-  "popularity": 51.7969,
+  "popularity": 34.5654,
   "posterPath": "/c2a1brhbBrYkAu9JPSXAHG8h7rj.jpg",
+  "primaryTrailer": null,
   "rating": 6.2,
   "regionGaps": {
     "AE": {
@@ -83,7 +178,7 @@
     }
   },
   "runtime": 60,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2015-01-30",
@@ -130,7 +225,7 @@
       "buy": [],
       "flatrate": [],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/63942/watch?locale=US",
+      "link": "https://www.themoviedb.org/tv/63942-masissneun-nyeoseogdeul/watch?locale=US",
       "rent": []
     }
   }

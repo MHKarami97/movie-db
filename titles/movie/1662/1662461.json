@@ -5,7 +5,99 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Muhammad Abed Baryal"
+    ],
+    "homepage": "https://www.stage32.com/profile/1166444/about",
+    "networks": [],
+    "posters": [
+      "/ikyIMvfezh6QQFPPh0aCxSpwbAM.jpg",
+      "/94FVJ9aAUjM0qNIQGTvbcYLPfMx.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 23336,
+        "posterPath": "/3LuTqfAl8gfsoa27Mf0xoZfwKQA.jpg",
+        "title": "Why We Fight: Prelude to War",
+        "type": "movie"
+      },
+      {
+        "id": 428501,
+        "posterPath": "/c1RxAfjPsSWV1PxuxnJM9BXMTFP.jpg",
+        "title": "City of Ghosts",
+        "type": "movie"
+      },
+      {
+        "id": 1400789,
+        "posterPath": "/s1TC3QebWWWJ6CceqbBgAvJde8t.jpg",
+        "title": "2000 Meters to Andriivka",
+        "type": "movie"
+      },
+      {
+        "id": 84701,
+        "posterPath": "/8JmUoqqdHKfbMUcRKHdca5x6fIU.jpg",
+        "title": "The Battle of San Pietro",
+        "type": "movie"
+      },
+      {
+        "id": 21846,
+        "posterPath": "/mkLY0SC2cBF3lE6bv3W0V4muJ4Q.jpg",
+        "title": "Trinity and Beyond: The Atomic Bomb Movie",
+        "type": "movie"
+      },
+      {
+        "id": 449758,
+        "posterPath": "/2XlOc0kQGK9q7Xjq77FLBllppm8.jpg",
+        "title": "Five Came Back",
+        "type": "movie"
+      },
+      {
+        "id": 86990,
+        "posterPath": "/wgcAMb5BLKFANzTDfKwnxeH1kYA.jpg",
+        "title": "Let There Be Light",
+        "type": "movie"
+      },
+      {
+        "id": 695476,
+        "posterPath": "/7AIU4rH3ExBHQg92UHYxFYxP82M.jpg",
+        "title": "Father Soldier Son",
+        "type": "movie"
+      },
+      {
+        "id": 258514,
+        "posterPath": "/soGsCeYNpq2OcdUrB4th1h1wwd.jpg",
+        "title": "Van Gogh: Painted with Words",
+        "type": "movie"
+      },
+      {
+        "id": 1058616,
+        "posterPath": "/zIRp1IeuPh4GgqFCH3y0DQuY9xP.jpg",
+        "title": "20 Days in Mariupol",
+        "type": "movie"
+      },
+      {
+        "id": 543580,
+        "posterPath": "/yMGfJeTXUdIjOqjS0jJfjgYEuYC.jpg",
+        "title": "They Shall Not Grow Old",
+        "type": "movie"
+      },
+      {
+        "id": 263614,
+        "posterPath": "/b59YdJZyRUu04hnWdmmz4kPjbTF.jpg",
+        "title": "Virunga",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Volkan \"Walkie\" Durakcay",
+      "Nando Moul"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -22,7 +114,12 @@
     }
   ],
   "id": 1662461,
-  "keywords": [],
+  "keywords": [
+    "psychology",
+    "war",
+    "documentary",
+    "drama"
+  ],
   "languages": [
     {
       "code": "en",
@@ -31,8 +128,9 @@
   ],
   "originalTitle": "After We Are Born",
   "overview": "A New Psychological Documentary About Children",
-  "popularity": 0.2471,
+  "popularity": 0.1776,
   "posterPath": "/ikyIMvfezh6QQFPPh0aCxSpwbAM.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -62,7 +160,7 @@
     }
   },
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "Born to Change the World",
   "theatricalDate": null,

@@ -74,7 +74,98 @@
   "externalIds": {
     "imdbId": "tt33082153"
   },
-  "fetchedAt": 1796622231396,
+  "extra": {
+    "backdrops": [],
+    "certification": "PG",
+    "creators": [],
+    "directors": [
+      "Abby Pellien"
+    ],
+    "homepage": "https://traversecinemastudio.com/fossilist-cover-page",
+    "networks": [],
+    "posters": [
+      "/aZ79ccuihV3thJ3q61SORPbeLvz.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1255030,
+        "posterPath": "/j0CWLFH50qVjEbPZ1TowFxjOVFW.jpg",
+        "title": "Secrets of the Neanderthals",
+        "type": "movie"
+      },
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 961722,
+        "posterPath": "/cVdkjqmIipF2DCvDwt16BRv7e9o.jpg",
+        "title": "Sidney",
+        "type": "movie"
+      },
+      {
+        "id": 662389,
+        "posterPath": "/yPNoRmBz34QV3QA1nUIvlP0GJ4R.jpg",
+        "title": "Pompeii: Secrets of the Dead",
+        "type": "movie"
+      },
+      {
+        "id": 913823,
+        "posterPath": "/9smEX8UP84yb2GisLwyAyQKvCWS.jpg",
+        "title": "Fire of Love",
+        "type": "movie"
+      },
+      {
+        "id": 961651,
+        "posterPath": "/e2LLmI5wKIrWGAy9Of3yyWu7Szn.jpg",
+        "title": "Spider-Man: All Roads Lead to No Way Home",
+        "type": "movie"
+      },
+      {
+        "id": 147778,
+        "posterPath": "/kWEPPZKsF3OFNZgyEoFc56I3VOr.jpg",
+        "title": "Showrunners: The Art of Running a TV Show",
+        "type": "movie"
+      },
+      {
+        "id": 1015606,
+        "posterPath": "/vQGgvXjoMZf8x1m3BHsMxVXPyck.jpg",
+        "title": "Obi-Wan Kenobi: A Jedi's Return",
+        "type": "movie"
+      },
+      {
+        "id": 352197,
+        "posterPath": "/qAeaTynkC8WPgna0UTTnb0WGswq.jpg",
+        "title": "Heart of a Dog",
+        "type": "movie"
+      },
+      {
+        "id": 972545,
+        "posterPath": "/7DTWN79hsN5AZEhW8w4SOquSI4D.jpg",
+        "title": "Good Night Oppy",
+        "type": "movie"
+      },
+      {
+        "id": 26594,
+        "posterPath": "/yDpyYUrVAgyWYADeYbGY4vWKjZV.jpg",
+        "title": "The Secret",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Abby Pellien"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -83,12 +174,26 @@
     }
   ],
   "id": 1859904,
-  "keywords": [],
+  "keywords": [
+    "paleontology",
+    "paleontologist",
+    "dinosaur",
+    "science"
+  ],
   "languages": [],
   "originalTitle": "Fossilist",
   "overview": "Commercial fossil hunters seek validation from academic peers, as new discoveries force both sides to unite, protect paleontology's legacy, and usher in a golden age of dinosaur research.",
-  "popularity": 0.6931,
+  "popularity": 1.2911,
   "posterPath": "/aZ79ccuihV3thJ3q61SORPbeLvz.jpg",
+  "primaryTrailer": {
+    "key": "sLEEGzmwajs",
+    "language": "en",
+    "name": "Fossilist - Official Trailer | Who Owns the Dinosaurs?",
+    "official": false,
+    "publishedAt": "2024-09-26",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -118,7 +223,7 @@
     }
   },
   "runtime": 87,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "Who Owns the Dinosaurs?",
   "theatricalDate": "2027-04-01",
@@ -128,8 +233,11 @@
   "videos": [
     {
       "key": "sLEEGzmwajs",
+      "language": "en",
       "name": "Fossilist - Official Trailer | Who Owns the Dinosaurs?",
       "official": false,
+      "publishedAt": "2024-09-26",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

@@ -8,16 +8,16 @@
       "profilePath": "/oWwEkvNdcx4jECMOKykNm3ryxyv.jpg"
     },
     {
-      "character": "JP",
-      "id": 1592930,
-      "name": "Christian Hillborg",
-      "profilePath": "/vL48WfjEPequgRnVcLwCFkKVTN1.jpg"
-    },
-    {
       "character": "Anna",
       "id": 1068145,
       "name": "Jessica Grabowsky",
       "profilePath": "/s2umvd5MMgJ852aVkLVjmlwpqaz.jpg"
+    },
+    {
+      "character": "JP",
+      "id": 1592930,
+      "name": "Christian Hillborg",
+      "profilePath": "/vL48WfjEPequgRnVcLwCFkKVTN1.jpg"
     }
   ],
   "companies": [
@@ -69,7 +69,103 @@
   "externalIds": {
     "imdbId": "tt37265497"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/fK1ow66IZRzONspS1zICvGwBSMR.jpg",
+      "/tqbUZIVYxg227h1LgnIpjd1ax0y.jpg",
+      "/5TXPgd8w2yuiNWf91eGnyXGI002.jpg",
+      "/uPv1NYwBdooUpETPVmxvNoN4JSh.jpg",
+      "/liPRobt0X4CArSCblmVNOvqQ1jb.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Laura Hyppönen"
+    ],
+    "networks": [],
+    "posters": [
+      "/zIkF7TguyE8XfmbAPeWRxEmN5sf.jpg",
+      "/lqd7WfdWtPgLlXyG3mPcBdXlvQd.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 423087,
+        "posterPath": "/wgHFllRwPp5CUVbWNmQGX6lRBWt.jpg",
+        "title": "6 Below: Miracle on the Mountain",
+        "type": "movie"
+      },
+      {
+        "id": 46041,
+        "posterPath": "/hWC6UXgbQZ7HNWbsD95F8gIoll5.jpg",
+        "title": "The Quiller Memorandum",
+        "type": "movie"
+      },
+      {
+        "id": 302528,
+        "posterPath": "/x496Ip0weJYfsEX23eNyzG4MjXV.jpg",
+        "title": "Remember",
+        "type": "movie"
+      },
+      {
+        "id": 522016,
+        "posterPath": "/xef9Ht77B2igqZv754HNdW8qZCk.jpg",
+        "title": "The 355",
+        "type": "movie"
+      },
+      {
+        "id": 900409,
+        "posterPath": "/1ms0zRAMtbVq5XoIfrlcSj84g6G.jpg",
+        "title": "On Fire",
+        "type": "movie"
+      },
+      {
+        "id": 87496,
+        "posterPath": "/AvAyJbl7d0Gm0GRJlPPW8n4XrdT.jpg",
+        "title": "The Company You Keep",
+        "type": "movie"
+      },
+      {
+        "id": 565341,
+        "posterPath": "/dXkv8lkX9gdJyUxxrulJ2PWzidI.jpg",
+        "title": "The Sound of Silence",
+        "type": "movie"
+      },
+      {
+        "id": 1128547,
+        "posterPath": "/mnNYETN1kxmf3DbUSDTGGaUBEHs.jpg",
+        "title": "Islands",
+        "type": "movie"
+      },
+      {
+        "id": 492613,
+        "posterPath": "/9kX7Yew8IHsTtBsOcktA9BEjoNo.jpg",
+        "title": "The Parts You Lose",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 422619,
+        "posterPath": "/nTd0PBJkA1HLM9yImDnRZDzGAwb.jpg",
+        "title": "Jonathan",
+        "type": "movie"
+      },
+      {
+        "id": 328425,
+        "posterPath": "/kH3qLP8pn68Xq5XwvmPkCyaAU7W.jpg",
+        "title": "The Gift",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Laura Hyppönen"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -95,7 +191,9 @@
   ],
   "originalTitle": "Lex Julia",
   "overview": "Julia travels to her new friend Anna's private island and meets Anna's husband JP, whom she recognises from a past traumatic encounter.",
-  "posterPath": "/lqd7WfdWtPgLlXyG3mPcBdXlvQd.jpg",
+  "popularity": 1.5153,
+  "posterPath": "/zIkF7TguyE8XfmbAPeWRxEmN5sf.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -121,8 +219,8 @@
   },
   "releaseDates": {},
   "runtime": 97,
-  "schemaVersion": 2,
-  "status": "Post Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "Nothing happened. It's all in your head.",
   "theatricalDate": null,
   "title": "Lex Julia",

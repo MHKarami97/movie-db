@@ -60,6 +60,30 @@
       "id": 5426869,
       "name": "Matthew B. Mills",
       "profilePath": null
+    },
+    {
+      "character": "Jerry Anderson",
+      "id": 4702789,
+      "name": "Jordan Laesch",
+      "profilePath": null
+    },
+    {
+      "character": "Anne Wimbley",
+      "id": 3814816,
+      "name": "Lauren Birdsall",
+      "profilePath": null
+    },
+    {
+      "character": "Mary Thornton",
+      "id": 5426870,
+      "name": "Jessica Vara",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 21315,
+      "name": "Eric Roberts",
+      "profilePath": "/NiWg1TaUcal7xn1ZQeyA2dLd5F.jpg"
     }
   ],
   "companies": [
@@ -79,7 +103,100 @@
   "externalIds": {
     "imdbId": "tt8857166"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/tP0Jf7cnySUU23CghX9UtU3UC86.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Timothy A. Chey"
+    ],
+    "homepage": "http://christmasstoriesmovie.com/",
+    "networks": [],
+    "posters": [
+      "/cEbqciNUyoOhopWTvv8nFImjhVX.jpg",
+      "/dyyEUMXGMqMw8WH1MyiTmY3dOvY.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 366630,
+        "posterPath": "/xkr1V9MUR5nDmlp0GoIbUAz4puo.jpg",
+        "title": "The Bridge",
+        "type": "movie"
+      },
+      {
+        "id": 28914,
+        "posterPath": "/lr337XUyoOfjvExZGiG2Ke0mTmy.jpg",
+        "title": "Repeat Performance",
+        "type": "movie"
+      },
+      {
+        "id": 34025,
+        "posterPath": "/rPzxkRMb4WXL3hchssrr7pRtyEs.jpg",
+        "title": "Kisses",
+        "type": "movie"
+      },
+      {
+        "id": 891699,
+        "posterPath": "/nJCP1ZNTPKlZ7S0Kv3gbmuraAT4.jpg",
+        "title": "Silent Night",
+        "type": "movie"
+      },
+      {
+        "id": 13189,
+        "posterPath": "/m3T3iLdE6J5PrqvvP0XNHBvM2bm.jpg",
+        "title": "A Christmas Carol",
+        "type": "movie"
+      },
+      {
+        "id": 381615,
+        "posterPath": "/yaQ6wNAeHJaP2SBPn5XnEsQ9h4O.jpg",
+        "title": "The Bridge Part 2",
+        "type": "movie"
+      },
+      {
+        "id": 656968,
+        "posterPath": "/Aml2ZwT2Om8o0uLEx8w7jQF5Jzu.jpg",
+        "title": "FX's A Christmas Carol",
+        "type": "movie"
+      },
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 1116488,
+        "posterPath": "/f2YbkFMN27uqAWqmWZmfj3CE1tF.jpg",
+        "title": "The Shepherd",
+        "type": "movie"
+      },
+      {
+        "id": 262610,
+        "posterPath": "/uqUwD865PnyxEKXVdHrHEL6bRIj.jpg",
+        "title": "Flow",
+        "type": "movie"
+      },
+      {
+        "id": 21868,
+        "posterPath": "/kGsCpJcJj9JDsSLQRlfukNuZJgq.jpg",
+        "title": "Evelyn",
+        "type": "movie"
+      },
+      {
+        "id": 25842,
+        "posterPath": "/cvr7x3CjBMsHv2GptR0tcFddMSa.jpg",
+        "title": "A Christmas Carol",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Timothy A. Chey"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -88,7 +205,11 @@
     }
   ],
   "id": 1478111,
-  "keywords": [],
+  "keywords": [
+    "anthology",
+    "multiple storylines",
+    "christmas eve"
+  ],
   "languages": [
     {
       "code": "en",
@@ -97,7 +218,7 @@
   ],
   "originalTitle": "Christmas Eve",
   "overview": "An anthology of seven incredible true stories that happened on Christmas Eve around the world.",
-  "popularity": 0.6916,
+  "popularity": 0.8816,
   "posterPath": "/cEbqciNUyoOhopWTvv8nFImjhVX.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -129,7 +250,7 @@
     }
   },
   "runtime": 103,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "Something profound will happen on Christmas Eve",
   "theatricalDate": "2027-09-10",

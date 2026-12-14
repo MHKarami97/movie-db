@@ -60,6 +60,48 @@
       "id": 6730615,
       "name": "Josefina Lee",
       "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 3141015,
+      "name": "Pedro Maurizi",
+      "profilePath": "/uWZCUZKeBqVp8cUtTAKOD6W7tHx.jpg"
+    },
+    {
+      "character": "",
+      "id": 6236712,
+      "name": "Mora Peretti",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 3348919,
+      "name": "Luisina Arito",
+      "profilePath": "/as4mJEX1hKoAm0So4KoRvbb6zl8.jpg"
+    },
+    {
+      "character": "",
+      "id": 1787122,
+      "name": "Lautaro Bettoni",
+      "profilePath": "/fx2c6kZ6gBDCwH3gDnAPXclg2aB.jpg"
+    },
+    {
+      "character": "",
+      "id": 6730617,
+      "name": "Rodrigo Trip",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 2114682,
+      "name": "Demián Salomón",
+      "profilePath": "/g46etxsCXXYOUM1cLbonkg3R65R.jpg"
+    },
+    {
+      "character": "",
+      "id": 5907619,
+      "name": "Michelle Masson",
+      "profilePath": "/vk631E5rn3DLuSCvm4HegFxpkll.jpg"
     }
   ],
   "companies": [
@@ -79,35 +121,156 @@
       "name": "Film Factory"
     }
   ],
-  "countries": [],
+  "countries": [
+    {
+      "code": "ES",
+      "name": "Spain"
+    }
+  ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt48437210",
     "instagramId": "consumidorfinalpelicula"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/nLZSqhm6lzCKeGSp5ceDOeXCz5V.jpg",
+      "/omU9yPuDfhIkbkAnsICp1I6MDAr.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Hernán Goldfrid"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 596054,
+        "posterPath": "/9MaAzW8sERDcIEYORE7jzeCew3P.jpg",
+        "title": "Heroic Losers",
+        "type": "movie"
+      },
+      {
+        "id": 1312150,
+        "posterPath": "/u54OhdSaaLBh02Y4Nf5cETkh8Ku.jpg",
+        "title": "Ricky Gervais: Mortality",
+        "type": "movie"
+      },
+      {
+        "id": 162510,
+        "posterPath": "/qR34wM5e8tDuE1u5o1G8alP5AKo.jpg",
+        "title": "Strange Voyage",
+        "type": "movie"
+      },
+      {
+        "id": 15313,
+        "posterPath": "/9X22sqQI5UAwajmSNH293avRtFr.jpg",
+        "title": "The Wrong Guy",
+        "type": "movie"
+      },
+      {
+        "id": 1148713,
+        "posterPath": "/1IRKYqQXXleihbzaFXeDU1TdxKP.jpg",
+        "title": "The Courier",
+        "type": "movie"
+      },
+      {
+        "id": 1094319,
+        "posterPath": "/c9f6mFZqkyz4AD0sxGmynE1pe0v.jpg",
+        "title": "The Best Man",
+        "type": "movie"
+      },
+      {
+        "id": 624932,
+        "posterPath": "/onTLKNYvTQ7f86LQZEj6EAUmpjt.jpg",
+        "title": "Dave Chappelle: Sticks & Stones",
+        "type": "movie"
+      },
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 45523,
+        "posterPath": "/8mJMrrT4tkfZLMFvKQ0Hq6jlXbp.jpg",
+        "title": "Louis C.K.: Hilarious",
+        "type": "movie"
+      },
+      {
+        "id": 530584,
+        "posterPath": "/bKpgemSb72TJTqheccjyWvlTrCv.jpg",
+        "title": "Jim Gaffigan: Noble Ape",
+        "type": "movie"
+      },
+      {
+        "id": 508933,
+        "posterPath": "/mTGuQL74RnxHvTUmBTIAR4h2xmL.jpg",
+        "title": "Ricky Gervais: Humanity",
+        "type": "movie"
+      },
+      {
+        "id": 1417677,
+        "posterPath": "/vBdVi94tI9AH3oNgNtVuHc6vYu7.jpg",
+        "title": "Bill Burr: Drop Dead Years",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Patricio Vega"
+    ]
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
-      "id": 53,
-      "name": "Thriller"
-    },
-    {
       "id": 35,
       "name": "Comedy"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
     }
   ],
   "id": 1874411,
-  "keywords": [],
+  "keywords": [
+    "comedy thriller"
+  ],
   "languages": [
     {
       "code": "es",
       "name": "Spanish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Joaquín Furriel",
+      "Diego Peretti"
+    ],
+    "country": "Argentina",
+    "director": "Hernán Goldfrid",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Comedy",
+      "Thriller"
+    ],
+    "imdbId": "tt48437210",
+    "language": "Spanish",
+    "plot": "A separated father who wins radio contest prizes delivers an anti-system rant that a stranger uses in a commercial. When the ad executive refuses compensation, the father stalks him in a wildly escalating confrontation.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BN2Q1YzExZGItOGZkNC00NTI5LThjZDgtNmI2OTI3NGNiYjZjXkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+    "released": "18 Feb 2027",
+    "runtimeMinutes": 93,
+    "writers": [
+      "Patricio Vega"
+    ],
+    "year": "2027"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Consumidor Final",
   "overview": "Iván Recondo makes a living by taking advantage of promotions, discounts, free samples, and radio giveaways. When advertising executive Maxi Peralta appropriates his catchphrases for a multi-million-dollar ad campaign, Iván decides to claim what he considers his own. What begins as a dispute over recognition evolves into an increasingly personal and unsettling duel.",
-  "popularity": 0.629,
+  "popularity": 3.9366,
   "posterPath": "/2SRZXDxyhMvU34f437vgFwm6aBA.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -135,8 +298,8 @@
   },
   "releaseDates": {},
   "runtime": 93,
-  "schemaVersion": 3,
-  "status": "Planned",
+  "schemaVersion": 5,
+  "status": "Post Production",
   "tagline": "",
   "theatricalDate": null,
   "title": "Consumidor Final",

@@ -60,6 +60,36 @@
       "id": 1042232,
       "name": "An So-hee",
       "profilePath": "/phQLXdKnWggfiqlvUKj86Kq0T1q.jpg"
+    },
+    {
+      "character": "Downstair",
+      "id": 2885089,
+      "name": "Lee Soo-in",
+      "profilePath": "/xexWFlNimfM9JpFV9eKqnZI7b3L.jpg"
+    },
+    {
+      "character": "Art Student",
+      "id": 6103815,
+      "name": "Hwang Hye-rim",
+      "profilePath": null
+    },
+    {
+      "character": "Art Student",
+      "id": 6103816,
+      "name": "Kang Han-bi",
+      "profilePath": null
+    },
+    {
+      "character": "Art Student",
+      "id": 6368647,
+      "name": "Jin Seo-yi",
+      "profilePath": null
+    },
+    {
+      "character": "Art Student",
+      "id": 6368649,
+      "name": "Park Seo-jin",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -90,7 +120,107 @@
     "imdbId": "tt37962136",
     "wikidataId": "Q134588295"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/1o41rCxC1MQQtoclUgf6tsgSDas.jpg",
+      "/btcabMfY3Y64op4ZFtDnWDT8SrZ.jpg",
+      "/hSXFNpCDS1Rhi9ZuhGSKdWVzOOk.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Ha Jung-woo"
+    ],
+    "networks": [],
+    "posters": [
+      "/m4rRVt6DMRHMyXXekpiDAKJn4og.jpg",
+      "/5OPRdGgxRwI2HBLwzFADCVgg6dH.jpg",
+      "/ngpaE0ubhtSESmz9ccolHF2ocC9.jpg",
+      "/yBDHAOExdasqsfxTPxuiidpKNrY.jpg",
+      "/AK3v5SXupCyjGtnv15fV4vfDBd.jpg",
+      "/120vSVAbKB93F60Jd2EoIpQdO1d.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 34803,
+        "posterPath": "/oBCQYMJTqV3qLjrvZ5sTZUCBky7.jpg",
+        "title": "Death at a Funeral",
+        "type": "movie"
+      },
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 1662958,
+        "posterPath": "/7HDsSxJ4Vve54cNmpk7Qtmai77n.jpg",
+        "title": "Louis C.K.: Ridiculous",
+        "type": "movie"
+      },
+      {
+        "id": 1390300,
+        "posterPath": "/kZCauMzAt9eMAhLMopCqnFw1Q5k.jpg",
+        "title": "Over Your Dead Body",
+        "type": "movie"
+      },
+      {
+        "id": 28339,
+        "posterPath": "/sQPdz28o3LmEaknwwnKB8zqqIYF.jpg",
+        "title": "Hard to Die",
+        "type": "movie"
+      },
+      {
+        "id": 208134,
+        "posterPath": "/dDSMzBEaM0LYSy9Muo0zsCo77Vh.jpg",
+        "title": "Jackass Presents: Bad Grandpa",
+        "type": "movie"
+      },
+      {
+        "id": 17320,
+        "posterPath": "/djR3SWD7ZEs5lcrjUifaWVCG7eY.jpg",
+        "title": "The TV Set",
+        "type": "movie"
+      },
+      {
+        "id": 876825,
+        "posterPath": "/fTP28OF0SlRRyng0QX3ekzCPFgW.jpg",
+        "title": "I Love My Dad",
+        "type": "movie"
+      },
+      {
+        "id": 438424,
+        "posterPath": "/zGA4aQzypmHiAa1xmpCynwWFHcD.jpg",
+        "title": "A Bad Idea Gone Wrong",
+        "type": "movie"
+      },
+      {
+        "id": 683287,
+        "posterPath": "/3lOYicrgvA6982iVUpD9860qf7X.jpg",
+        "title": "Unbreakable Kimmy Schmidt: Kimmy vs. the Reverend",
+        "type": "movie"
+      },
+      {
+        "id": 554972,
+        "posterPath": "/csle64zkLObsdRoabreC6bBRxLI.jpg",
+        "title": "Unstoppable",
+        "type": "movie"
+      },
+      {
+        "id": 1368881,
+        "posterPath": "/kjR56Yv17pbjTVBTMjqepvcus4f.jpg",
+        "title": "Ladies First",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Ha Jung-woo",
+      "Seon Seung-yeon",
+      "Lee Cha-yeon"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -99,16 +229,42 @@
     }
   ],
   "id": 1400501,
-  "keywords": [],
+  "keywords": [
+    "remake",
+    "based on movie",
+    "inter-floor noise"
+  ],
   "languages": [
     {
       "code": "ko",
       "name": "Korean"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Ha Jung-woo",
+      "Kong Hyo-jin",
+      "Lee Hanee"
+    ],
+    "country": "South Korea",
+    "director": "Ha Jung-woo",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "imdbId": "tt37962136",
+    "language": "Korean",
+    "plot": "Follows two married couples who meet due to noise complaints between apartments and the confusion that ensues as they have dinner together.",
+    "writers": [
+      "Seung-yeon Seon"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "윗집 사람들",
   "overview": "Jung-ah and her husband Hyeon-soo suffer sleepless nights from the passionate couple upstairs, Su-kyeong and Mr. Kim. Hoping to ease tensions, Jung-ah invites them to dinner — but polite chatter soon unravels into raw, boundary-breaking honesty, exposing hidden cracks in relationships with biting wit and emotional precision.",
-  "popularity": 0.9867,
+  "popularity": 2.3112,
   "posterPath": "/m4rRVt6DMRHMyXXekpiDAKJn4og.jpg",
   "primaryTrailer": null,
   "rating": 5.9,
@@ -140,7 +296,7 @@
     }
   },
   "runtime": 108,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

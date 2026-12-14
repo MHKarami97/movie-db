@@ -60,6 +60,42 @@
       "id": 5345488,
       "name": "Jane Murphy",
       "profilePath": null
+    },
+    {
+      "character": "Tiffany",
+      "id": 5740508,
+      "name": "Inès Bally",
+      "profilePath": null
+    },
+    {
+      "character": "Victoria",
+      "id": 5740509,
+      "name": "Lucia Klein",
+      "profilePath": null
+    },
+    {
+      "character": "Pamela",
+      "id": 5035965,
+      "name": "Nya Bowman",
+      "profilePath": "/bpIlLnOi0IiOwPaAUpo8Buk3R64.jpg"
+    },
+    {
+      "character": "Cliff",
+      "id": 6084263,
+      "name": "Adam Underhill",
+      "profilePath": "/uaBnYqvKMbxpmbQ405CLJrPkoVw.jpg"
+    },
+    {
+      "character": "Police Officer",
+      "id": 1792202,
+      "name": "John De Luca",
+      "profilePath": "/3fiGFzBAK2ktYpiABUppHMfJ46x.jpg"
+    },
+    {
+      "character": "Bobby",
+      "id": 2121091,
+      "name": "Joaquin Montes",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -98,7 +134,102 @@
     "imdbId": "tt34383418",
     "wikidataId": "Q139382195"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/jEnNbhx1b9BbtTURxoKyNNEKzXk.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Ryan Polly",
+      "Matt Black"
+    ],
+    "networks": [],
+    "posters": [
+      "/4mNVblPF1tTRok3PINiQnZW7RMl.jpg",
+      "/20aId2abEgqGYJvVoase0QrC2Jk.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 23827,
+        "posterPath": "/tmclkEpjeo4Zu564gf3KrwIOuKw.jpg",
+        "title": "Paranormal Activity",
+        "type": "movie"
+      },
+      {
+        "id": 571384,
+        "posterPath": "/9jy9OzZi0Oy8Hdv603QWujbfCwx.jpg",
+        "title": "Come Play",
+        "type": "movie"
+      },
+      {
+        "id": 1480387,
+        "posterPath": "/2PFgFMnrdCPXWiZl1PUvky7Mo9D.jpg",
+        "title": "undertone",
+        "type": "movie"
+      },
+      {
+        "id": 1083381,
+        "posterPath": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
+        "title": "Backrooms",
+        "type": "movie"
+      },
+      {
+        "id": 1005776,
+        "posterPath": "/1bOMmFtnykBmvhFcx8zdXO6bCAa.jpg",
+        "title": "V/H/S/99",
+        "type": "movie"
+      },
+      {
+        "id": 1232546,
+        "posterPath": "/bLY5yN4MKVynZ2HMZWElTOGBgBe.jpg",
+        "title": "Until Dawn",
+        "type": "movie"
+      },
+      {
+        "id": 345911,
+        "posterPath": "/AjZXonSbqC3LdSr8xCUzMiQksrM.jpg",
+        "title": "Lights Out",
+        "type": "movie"
+      },
+      {
+        "id": 753453,
+        "posterPath": "/9fSogEkqDfJQTuGHsTFloQz3Tw8.jpg",
+        "title": "V/H/S/94",
+        "type": "movie"
+      },
+      {
+        "id": 609972,
+        "posterPath": "/wRy3SwJFE55iL2bfKqECzP2qyrd.jpg",
+        "title": "Paranormal Activity: Next of Kin",
+        "type": "movie"
+      },
+      {
+        "id": 359246,
+        "posterPath": "/xUSCQEbbAy3Lv6r00RfXtdxhRDX.jpg",
+        "title": "Hell House LLC",
+        "type": "movie"
+      },
+      {
+        "id": 882598,
+        "posterPath": "/aPqcQwu4VGEewPhagWNncDbJ9Xp.jpg",
+        "title": "Smile",
+        "type": "movie"
+      },
+      {
+        "id": 91586,
+        "posterPath": "/w5JjiB3O1CLDXbTJe1QpU5RHmlU.jpg",
+        "title": "Insidious: Chapter 2",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Ryan Polly",
+      "Matt Black"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -111,16 +242,50 @@
     }
   ],
   "id": 1381087,
-  "keywords": [],
+  "keywords": [
+    "supernatural",
+    "evil spirit",
+    "demon",
+    "creature feature",
+    "found footage",
+    "supernatural horror",
+    "based on short film",
+    "screenlife",
+    "horror"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Brittany O'Grady",
+      "Taz Skylar",
+      "Ines Høysæter Asserson"
+    ],
+    "country": "United States",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Horror"
+    ],
+    "imdbId": "tt34383418",
+    "language": "English",
+    "plot": "A demonic entity stalks moderators who block a horrific video, haunting every screen and feeding on fear until they release it beyond the digital world.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYTc0ZTFiOWYtMTQ5Mi00Nzg1LTgzYmMtN2NjNzFjN2ViZjk5XkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "12 Mar 2026",
+    "runtimeMinutes": 88,
+    "writers": [
+      "Matt Black",
+      "Ryan Polly"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Monitor",
   "overview": "A social media moderator unleashes a deadly terror when she refuses to publish a cryptic video.",
-  "popularity": 1.4387,
+  "popularity": 1.8677,
   "posterPath": "/4mNVblPF1tTRok3PINiQnZW7RMl.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -156,7 +321,7 @@
     }
   },
   "runtime": 88,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2027-04-16",

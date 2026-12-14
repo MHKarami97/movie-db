@@ -14,12 +14,6 @@
       "profilePath": "/mSZwJDYSITpeDzLDj8oDj92STkP.jpg"
     },
     {
-      "character": "Lubbock",
-      "id": 6461903,
-      "name": "Brandon Cherubin Worthington",
-      "profilePath": null
-    },
-    {
       "character": "Mine",
       "id": 6556402,
       "name": "Nana Kinomoto",
@@ -36,7 +30,90 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 131634,
+        "posterPath": "/lImKHDfExAulp16grYm8zD5eONE.jpg",
+        "title": "The Hunger Games: Mockingjay - Part 2",
+        "type": "movie"
+      },
+      {
+        "id": 299687,
+        "posterPath": "/4Dd79cz5qxKNoKWg1xsfrpOchEr.jpg",
+        "title": "The 5th Wave",
+        "type": "movie"
+      },
+      {
+        "id": 30972,
+        "posterPath": "/yoz8Enrv2gRdEfcozkpMh9Nr8JA.jpg",
+        "title": "The Brides of Fu Manchu",
+        "type": "movie"
+      },
+      {
+        "id": 28148,
+        "posterPath": "/6uUMJelRS3CGFehLyspQOS1R4z6.jpg",
+        "title": "Ninja III: The Domination",
+        "type": "movie"
+      },
+      {
+        "id": 20681,
+        "posterPath": "/zAVFOLcjqYoEDYBF7UPNY4DIV2I.jpg",
+        "title": "The Dogs of War",
+        "type": "movie"
+      },
+      {
+        "id": 262500,
+        "posterPath": "/dP5Fb6YRfzmCQtRbHOr2kO7tJW9.jpg",
+        "title": "Insurgent",
+        "type": "movie"
+      },
+      {
+        "id": 131631,
+        "posterPath": "/4FAA18ZIja70d1Tu5hr5cj2q1sB.jpg",
+        "title": "The Hunger Games: Mockingjay - Part 1",
+        "type": "movie"
+      },
+      {
+        "id": 1007401,
+        "posterPath": "/8wyOdQRVrpoUb2wMdGHykaD17GM.jpg",
+        "title": "Mortal Kombat Legends: Snow Blind",
+        "type": "movie"
+      },
+      {
+        "id": 1016414,
+        "posterPath": "/tdp4Ahg8BgpLqPFIi7LLMwqiDt.jpg",
+        "title": "Street Fighter: Assassin's Fist The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 33454,
+        "posterPath": "/yALSC7jqOsmMtfSPp6ThCuNGjiR.jpg",
+        "title": "Scaramouche",
+        "type": "movie"
+      },
+      {
+        "id": 24,
+        "posterPath": "/v7TaX8kXMXs5yFFGR41guUDNcnB.jpg",
+        "title": "Kill Bill: Vol. 1",
+        "type": "movie"
+      },
+      {
+        "id": 597891,
+        "posterPath": "/uJgdT1boTSP0dDIjdTgGleg71l4.jpg",
+        "title": "Kate",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [],
   "id": 1800223,
@@ -44,8 +121,9 @@
   "languages": [],
   "originalTitle": "AKAME GA KILL LIVE ACTION",
   "overview": "In a corrupt empire where power is bought with blood, a young warrior named Tatsumi discovers the brutal truth behind the capital's glittering facade. Recruited by Night Raid, a secret group of assassins fighting to overthrow the Empire, he joins Akame and her deadly comrades in a revolution that will test his loyalty, his courage, and his humanity.\r As the Empire unleashes its most powerful killers, Night Raid must decide how much they are willing to sacrifice to build a better world.\r Justice has a price. Revolution demands blood.",
-  "popularity": 0.5131,
+  "popularity": 0.4706,
   "posterPath": null,
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -75,7 +153,7 @@
     }
   },
   "runtime": 128,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,

@@ -114,7 +114,101 @@
     "imdbId": "tt39239726",
     "wikidataId": "Q140680798"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/dvmsh2jUR1SkyLNWCaoQOI2y6uG.jpg",
+      "/fWUT5EdHR8hrhQG9CugHo7QTgA7.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Marco Bechis"
+    ],
+    "networks": [],
+    "posters": [
+      "/2iX5Mf2xRLpL7X5ywYhEPmkzztV.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 316715,
+        "posterPath": "/6cu8bEgtpX6ITxmI4JmiiCjU4OG.jpg",
+        "title": "The Eichmann Show",
+        "type": "movie"
+      },
+      {
+        "id": 1123,
+        "posterPath": "/2sgujWX2yWH7REnDI35ZZXsqPiV.jpg",
+        "title": "Catch a Fire",
+        "type": "movie"
+      },
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 28023,
+        "posterPath": "/7Odm3v1TZuH2JogmJhvQYvCD2Gl.jpg",
+        "title": "Riot in Cell Block 11",
+        "type": "movie"
+      },
+      {
+        "id": 669666,
+        "posterPath": "/jNhATWlOG7uUWzZOETLfEbXUkw4.jpg",
+        "title": "Home",
+        "type": "movie"
+      },
+      {
+        "id": 1731,
+        "posterPath": "/wEs97E6NlySjkMEWsDYs0BhQ9Mw.jpg",
+        "title": "Helen",
+        "type": "movie"
+      },
+      {
+        "id": 28932,
+        "posterPath": "/yiqQHB0vZg9O6z7VvAefV3fSPqX.jpg",
+        "title": "F.I.S.T.",
+        "type": "movie"
+      },
+      {
+        "id": 46041,
+        "posterPath": "/hWC6UXgbQZ7HNWbsD95F8gIoll5.jpg",
+        "title": "The Quiller Memorandum",
+        "type": "movie"
+      },
+      {
+        "id": 1412795,
+        "posterPath": "/hkpxitZPz3cKQMl2g0MxzKQdtpP.jpg",
+        "title": "The Spiral",
+        "type": "movie"
+      },
+      {
+        "id": 1013869,
+        "posterPath": "/kdk0lLZdvtG3QbKYHp1chcIEGEV.jpg",
+        "title": "Finally Dawn",
+        "type": "movie"
+      },
+      {
+        "id": 68734,
+        "posterPath": "/m5gPWFZFIp4UJFABgWyLkbXv8GX.jpg",
+        "title": "Argo",
+        "type": "movie"
+      },
+      {
+        "id": 127560,
+        "posterPath": "/yuADLCxGCA5rFWk2QDXvX5plBrD.jpg",
+        "title": "The Railway Man",
+        "type": "movie"
+      }
+    ],
+    "revenue": 220046,
+    "reviews": [],
+    "writers": [
+      "Marco Bechis",
+      "Vijaya Bechis Boll"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -123,7 +217,11 @@
     }
   ],
   "id": 1597199,
-  "keywords": [],
+  "keywords": [
+    "political repression",
+    "testimony",
+    "dictadura militar argentina"
+  ],
   "languages": [
     {
       "code": "it",
@@ -138,10 +236,46 @@
       "name": "Spanish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Ana Celentano",
+      "Marcelo Chaparro",
+      "Paula Cohen"
+    ],
+    "awards": "1 nomination total",
+    "country": "Italy, Brazil",
+    "director": "Marco Bechis",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "imdbId": "tt39239726",
+    "language": "Italian, English",
+    "plot": "Follows Mariano Guerra, who returns to Argentina after 33 years in Italy to testify at the trial against the former military officers who kidnapped, tortured and enslaved him during the military dictatorship.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTJlZWRkNGQtYjExNi00ZDI3LWJiNmEtNWViMzQ4ZGRlZGRkXkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+    "released": "17 Sep 2026",
+    "runtimeMinutes": 104,
+    "writers": [
+      "Vijaya Bechis Boll",
+      "Marco Bechis"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Ritorno a Buenos Aires",
   "overview": "It follows Mariano Guerra as he returns to Argentina to testify against soldiers who tortured him during the dictatorship, focusing not on revenge but on his inner struggle with guilt, trauma, and the lasting psychological impact of violence kept largely off-screen.",
-  "popularity": 0.9277,
+  "popularity": 1.6169,
   "posterPath": "/2iX5Mf2xRLpL7X5ywYhEPmkzztV.jpg",
+  "primaryTrailer": {
+    "key": "dq71WaJEyZw",
+    "language": "en",
+    "name": "'Back To Buenos Aires': exclusive first trailer for Marco Bechis' Venice Competition title",
+    "official": false,
+    "publishedAt": "2026-08-10",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7.1,
   "regionGaps": {
     "AE": {
@@ -165,9 +299,13 @@
       "theatricalDate": null
     }
   },
-  "releaseDates": {},
+  "releaseDates": {
+    "CN": {
+      "premiere": "2026-12-06"
+    }
+  },
   "runtime": 104,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -177,8 +315,11 @@
   "videos": [
     {
       "key": "dq71WaJEyZw",
+      "language": "en",
       "name": "'Back To Buenos Aires': exclusive first trailer for Marco Bechis' Venice Competition title",
       "official": false,
+      "publishedAt": "2026-08-10",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

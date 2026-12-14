@@ -60,6 +60,24 @@
       "id": 1189477,
       "name": "Jazz Lintott",
       "profilePath": "/aiPC3PrHitvhunL3A3579q39y3f.jpg"
+    },
+    {
+      "character": "Shacar",
+      "id": 2122736,
+      "name": "Luke McGibney",
+      "profilePath": null
+    },
+    {
+      "character": "Ashpenaz",
+      "id": 232537,
+      "name": "Chandan Roy Sanyal",
+      "profilePath": "/2o94RaKbUOf0vlbmAbBDAIqp4qd.jpg"
+    },
+    {
+      "character": "Jeremiah",
+      "id": 3695477,
+      "name": "Roberto Zenca",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -86,15 +104,123 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
-  "digitalDate": null,
+  "digitalDate": "2026-11-03",
   "externalIds": {
     "imdbId": "tt37542993"
   },
-  "fetchedAt": 1793464384390,
-  "gapDays": null,
+  "extra": {
+    "backdrops": [
+      "/4EoROOIIvrOLarSmM3EcCVxtaDl.jpg",
+      "/6UU3mwyck6ERcDdZ217qtsH4dJG.jpg",
+      "/4zDqlHn5xXdb44UCkca1ymkGtYI.jpg",
+      "/6zSEAfAlwku2bpmQNUkeGtpI5uh.jpg",
+      "/2xQLTvQbJUJBDaor4QeTi8omuVz.jpg",
+      "/qnsXmtis6NLvbl4en1y2E9E6mu3.jpg",
+      "/pKCXY7v0j1uXvMztxl37J18J7vd.jpg",
+      "/wzvM8mlYdz0rPFzUb326m3Nmz2D.jpg"
+    ],
+    "certification": "PG-13",
+    "creators": [],
+    "directors": [
+      "Matthew Kooman",
+      "Daniel Kooman"
+    ],
+    "homepage": "https://daniel.movie/",
+    "networks": [],
+    "posters": [
+      "/leE7dixdbzHXUBJdQgW1fFHz0ru.jpg",
+      "/wOXpSTox0QxMf17ocXv4sHfOYLV.jpg",
+      "/niXAIlQXRMmqlNxkMkWQZzTI8oS.jpg",
+      "/p7JdafJRbwkJunNRLXZXIBcBJxB.jpg",
+      "/bUE803InRKE8ZzmWABY2hEGllFs.jpg",
+      "/yhlcGIByBcfOzrjTgvt69lJz55t.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 418533,
+        "posterPath": "/4FuSQ9klymXIppnfNUTBg9rOEPf.jpg",
+        "title": "Three Christs",
+        "type": "movie"
+      },
+      {
+        "id": 318850,
+        "posterPath": "/ubehK1ZnM0NQphchuaMeE4A1BZk.jpg",
+        "title": "The Young Messiah",
+        "type": "movie"
+      },
+      {
+        "id": 235260,
+        "posterPath": "/ayqHV0rHuAdMv8PS497W2OByGWk.jpg",
+        "title": "Son of God",
+        "type": "movie"
+      },
+      {
+        "id": 35716,
+        "posterPath": "/gHotfsC55DoT3Bl299GEfJV6sQc.jpg",
+        "title": "Preacher's Kid",
+        "type": "movie"
+      },
+      {
+        "id": 1084409,
+        "posterPath": "/oKsS2mUf87ClNjrruq8s0aXrDSb.jpg",
+        "title": "A Talent for Murder",
+        "type": "movie"
+      },
+      {
+        "id": 50875,
+        "posterPath": "/xFvN6OVYGwPokUnkZlKxd1coxbS.jpg",
+        "title": "Higher Ground",
+        "type": "movie"
+      },
+      {
+        "id": 715931,
+        "posterPath": "/AkdNXEquLf4GIkwh1dcSB7j0FTY.jpg",
+        "title": "Emancipation",
+        "type": "movie"
+      },
+      {
+        "id": 324284,
+        "posterPath": "/aj0pgKR4dWlRRb1Q05JGQtwxHbj.jpg",
+        "title": "Lamb",
+        "type": "movie"
+      },
+      {
+        "id": 40856,
+        "posterPath": "/m3QI2URUbrFfoUnNnORyCpY4y0g.jpg",
+        "title": "That Evening Sun",
+        "type": "movie"
+      },
+      {
+        "id": 15568,
+        "posterPath": "/gPmRGO7iwVRWNd0n5ePWLfSHeuH.jpg",
+        "title": "Gracie",
+        "type": "movie"
+      },
+      {
+        "id": 615,
+        "posterPath": "/v9f9MMrq2nGQrN7cHnQRmEq9lSE.jpg",
+        "title": "The Passion of the Christ",
+        "type": "movie"
+      },
+      {
+        "id": 520390,
+        "posterPath": "/9E9CB9YdhBl2q9tMqqXfKgf9hyP.jpg",
+        "title": "The Kindness of Strangers",
+        "type": "movie"
+      }
+    ],
+    "revenue": 6390359,
+    "reviews": [],
+    "writers": [
+      "Matthew Kooman",
+      "Daniel Kooman"
+    ]
+  },
+  "fetchedAt": 1797651064994,
+  "gapDays": 46,
   "genres": [
     {
       "id": 18,
@@ -102,7 +228,13 @@
     }
   ],
   "id": 1706702,
-  "keywords": [],
+  "keywords": [
+    "bible",
+    "based on myths, legends or folklore",
+    "christian propaganda",
+    "biblical",
+    "ai generated"
+  ],
   "languages": [
     {
       "code": "en",
@@ -131,9 +263,18 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "Daniel and the Fiery Furnace",
   "overview": "During the Jewish exile to Babylon, Daniel and his friends face trials as Babylon's armies conquer Jerusalem. Under King Nebuchadnezzar, they gain royal favor but make enemies. Their faith is tested at the fiery furnace.",
-  "popularity": 7.8239,
+  "popularity": 4.9081,
   "posterPath": "/leE7dixdbzHXUBJdQgW1fFHz0ru.jpg",
-  "rating": 6.7,
+  "primaryTrailer": {
+    "key": "hLhsAThjo4c",
+    "language": "en",
+    "name": "Daniel and the Fiery Furnace (2026)  - Official Movie Trailer",
+    "official": false,
+    "publishedAt": "2026-06-25",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 6.2,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -151,19 +292,21 @@
       "theatricalDate": null
     },
     "US": {
-      "digitalDate": null,
-      "gapDays": null,
+      "digitalDate": "2026-11-03",
+      "gapDays": 46,
       "theatricalDate": "2026-09-18"
     }
   },
   "releaseDates": {
     "US": {
+      "digital": "2026-11-03",
+      "physical": "2026-12-01",
       "premiere": "2026-09-17",
       "theatricalLimited": "2026-09-18"
     }
   },
   "runtime": 108,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Stand for the truth.",
   "theatricalDate": "2026-09-18",
@@ -172,12 +315,75 @@
   "type": "movie",
   "videos": [
     {
+      "key": "hLhsAThjo4c",
+      "language": "en",
+      "name": "Daniel and the Fiery Furnace (2026)  - Official Movie Trailer",
+      "official": false,
+      "publishedAt": "2026-06-25",
+      "size": 1080,
+      "type": "Trailer"
+    },
+    {
       "key": "FYm_sWSw6Eo",
+      "language": "en",
       "name": "DANIEL Movie Official Teaser | starring Mena Massoud & Elijah Alexander",
       "official": false,
+      "publishedAt": "2025-12-25",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 6,
-  "watchProviders": {}
+  "voteCount": 9,
+  "watchProviders": {
+    "US": {
+      "ads": [],
+      "buy": [
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        },
+        {
+          "id": 2,
+          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name": "Apple TV Store"
+        },
+        {
+          "id": 3,
+          "logoPath": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name": "Google Play Movies"
+        },
+        {
+          "id": 192,
+          "logoPath": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name": "YouTube"
+        },
+        {
+          "id": 7,
+          "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name": "Fandango At Home"
+        }
+      ],
+      "flatrate": [],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1706702-daniel-and-the-fiery-furnace/watch?locale=US",
+      "rent": [
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        },
+        {
+          "id": 2,
+          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name": "Apple TV Store"
+        },
+        {
+          "id": 7,
+          "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name": "Fandango At Home"
+        }
+      ]
+    }
+  }
 }

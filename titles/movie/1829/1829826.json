@@ -1,20 +1,176 @@
 {
-  "backdropPath": null,
-  "cast": [],
-  "companies": [],
-  "countries": [],
+  "backdropPath": "/cjs58GIHVll4xc9C8nOVkEmkbow.jpg",
+  "cast": [
+    {
+      "character": "Dom Juan",
+      "id": 6681474,
+      "name": "Pedro PS",
+      "profilePath": null
+    },
+    {
+      "character": "Rogério",
+      "id": 6681481,
+      "name": "Amaro Machado",
+      "profilePath": null
+    },
+    {
+      "character": "Kaya",
+      "id": 6681507,
+      "name": "Maísa C",
+      "profilePath": null
+    },
+    {
+      "character": "Madre Pérola",
+      "id": 6681515,
+      "name": "Anechaeff",
+      "profilePath": null
+    },
+    {
+      "character": "Enzo",
+      "id": 6688630,
+      "name": "Manu Dantas",
+      "profilePath": null
+    }
+  ],
+  "companies": [
+    {
+      "id": 320635,
+      "logoPath": null,
+      "name": "Projeto Teatro Nomade"
+    }
+  ],
+  "countries": [
+    {
+      "code": "BR",
+      "name": "Brazil"
+    }
+  ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1795066177082,
+  "extra": {
+    "backdrops": [
+      "/cjs58GIHVll4xc9C8nOVkEmkbow.jpg"
+    ],
+    "budget": 100,
+    "creators": [],
+    "directors": [
+      "Luisa Reis"
+    ],
+    "networks": [],
+    "posters": [
+      "/vBCnj9qt1knu3KPCNdzauugdo3T.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 167983,
+        "posterPath": "/kXpDufZOS9Ut3wxXOYGotwpsHzs.jpg",
+        "title": "Buddies",
+        "type": "movie"
+      },
+      {
+        "id": 253343,
+        "posterPath": "/ERyVa8Ch0kZm4Hu05rK7N7sFAu.jpg",
+        "title": "Dear Eleanor",
+        "type": "movie"
+      },
+      {
+        "id": 668461,
+        "posterPath": "/tfae1vtjzlE73DPJGlHq88sZKX3.jpg",
+        "title": "Slumberland",
+        "type": "movie"
+      },
+      {
+        "id": 25059,
+        "posterPath": "/kfYawa9SF9MQ3ae0TXAfhDLFGv7.jpg",
+        "title": "Homeward Bound II: Lost in San Francisco",
+        "type": "movie"
+      },
+      {
+        "id": 1153110,
+        "posterPath": "/260GDjmYf2A9W09RRo5FwUueQ3Y.jpg",
+        "title": "Bookworm",
+        "type": "movie"
+      },
+      {
+        "id": 50075,
+        "posterPath": "/841WLSvTRN3TQKxiUjD1TY9dc42.jpg",
+        "title": "The Black Pirate",
+        "type": "movie"
+      },
+      {
+        "id": 991494,
+        "posterPath": "/xJnOMMsFASxNiFnG7v3TNIQ3ife.jpg",
+        "title": "The SpongeBob Movie: Search for SquarePants",
+        "type": "movie"
+      },
+      {
+        "id": 25132,
+        "posterPath": "/mgVuriiCXK1cGoXzZD7kO9w28DF.jpg",
+        "title": "Shorts",
+        "type": "movie"
+      },
+      {
+        "id": 12310,
+        "posterPath": "/dm0ArEYWrrfyOkMUbKOE8ZnCc92.jpg",
+        "title": "The Four Musketeers",
+        "type": "movie"
+      },
+      {
+        "id": 13355,
+        "posterPath": "/t1xNRp1oqPAKxPJgJ1F90jvHMGr.jpg",
+        "title": "Scooby-Doo! Pirates Ahoy!",
+        "type": "movie"
+      },
+      {
+        "id": 621870,
+        "posterPath": "/qnO3aXSqkKCDw5cEVyNUDexI4NJ.jpg",
+        "title": "Secret Society of Second-Born Royals",
+        "type": "movie"
+      },
+      {
+        "id": 704264,
+        "posterPath": "/9NBBkdxH0TjQEBSN2AzeE1sgsF9.jpg",
+        "title": "Primal: Tales of Savagery",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Amaro Machado"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 35,
+      "name": "Comedy"
+    },
+    {
+      "id": 12,
+      "name": "Adventure"
+    }
+  ],
   "id": 1829826,
-  "keywords": [],
-  "languages": [],
+  "keywords": [
+    "peça",
+    "pirates"
+  ],
+  "languages": [
+    {
+      "code": "pt",
+      "name": "Portuguese"
+    }
+  ],
   "originalTitle": "Um conto de Piratas",
   "overview": "",
-  "popularity": 0.1507,
-  "posterPath": null,
+  "popularity": 0.3374,
+  "posterPath": "/vBCnj9qt1knu3KPCNdzauugdo3T.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -40,8 +196,8 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
-  "status": "Released",
+  "schemaVersion": 5,
+  "status": "In Production",
   "tagline": "",
   "theatricalDate": null,
   "title": "Um conto de Piratas",

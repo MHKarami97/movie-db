@@ -28,7 +28,97 @@
     "twitterId": "mujin_plz",
     "wikidataId": "Q114092111"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 238,
+    "lastAirDate": "2026-10-22",
+    "networks": [
+      "KBS2"
+    ],
+    "posters": [
+      "/ofABMllzstkOtrEy8LOX51kYkY3.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 82873,
+        "posterPath": "/sBix25bie9UQFzbarN51DpFO5ky.jpg",
+        "title": "The Kelly Clarkson Show",
+        "type": "tv"
+      },
+      {
+        "id": 2261,
+        "posterPath": "/uSvET5YUvHNDIeoCpErrbSmasFb.jpg",
+        "title": "The Tonight Show Starring Johnny Carson",
+        "type": "tv"
+      },
+      {
+        "id": 2225,
+        "posterPath": "/oZ7fBwLRgKYyJcliFOfp03xv6Mk.jpg",
+        "title": "Who Wants to Be a Millionaire?",
+        "type": "tv"
+      },
+      {
+        "id": 14544,
+        "posterPath": "/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+        "title": "Koffee with Karan",
+        "type": "tv"
+      },
+      {
+        "id": 9890,
+        "posterPath": "/uDkndfnwbEGeSY4YmZbTRg4U5RQ.jpg",
+        "title": "The Dick Cavett Show",
+        "type": "tv"
+      },
+      {
+        "id": 4020,
+        "posterPath": "/1v9PXvumKXZT9AKzNjqdAADNPKS.jpg",
+        "title": "8 Out of 10 Cats",
+        "type": "tv"
+      },
+      {
+        "id": 42021,
+        "posterPath": "/wEsDfVvYNsAgmJeynSQGuLKyhcJ.jpg",
+        "title": "Talking Dead",
+        "type": "tv"
+      },
+      {
+        "id": 68597,
+        "posterPath": "/zKahWiEtLRKC4lxeVPyPkNaTirO.jpg",
+        "title": "Martha & Snoop's Potluck Dinner Party",
+        "type": "tv"
+      },
+      {
+        "id": 64711,
+        "posterPath": "/qCSXMlSNtgqTkrAYzK9dWPS7hHR.jpg",
+        "title": "StarTalk with Neil deGrasse Tyson",
+        "type": "tv"
+      },
+      {
+        "id": 46732,
+        "posterPath": "/nwcFFwWc0CYKW95ytYQqtC5D3sa.jpg",
+        "title": "MTV Video Music Awards",
+        "type": "tv"
+      },
+      {
+        "id": 80865,
+        "posterPath": "/aauFzhjAGSemDpDBSmWDJpkeQiw.jpg",
+        "title": "13 Reasons Why: Beyond the Reasons",
+        "type": "tv"
+      },
+      {
+        "id": 3836,
+        "posterPath": "/fRXcgV3d0dexf7WFyNpPZcMmr2p.jpg",
+        "title": "At the Movies",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -37,7 +127,12 @@
     }
   ],
   "id": 195488,
-  "keywords": [],
+  "keywords": [
+    "talk show",
+    "variety show",
+    "live music",
+    "k-pop"
+  ],
   "languages": [
     {
       "code": "ko",
@@ -45,10 +140,10 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-27",
-    "episodeNumber": 239,
-    "id": 8022771,
-    "name": "AND2BLE's SEUNGEON",
+    "airDate": "2026-12-08",
+    "episodeNumber": 246,
+    "id": 8235268,
+    "name": "Mark Lee",
     "overview": "",
     "seasonNumber": 1
   },
@@ -72,8 +167,9 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "리무진서비스",
   "overview": "\"Lee Mujin Service\" is a high-quality live content in which MZ generation's representative singer-songwriter Lee Mu-jin, along with other artists, provides the best music service that catches the eyes and ears of music fans around the world.",
-  "popularity": 76.5059,
+  "popularity": 26.2935,
   "posterPath": "/ofABMllzstkOtrEy8LOX51kYkY3.jpg",
+  "primaryTrailer": null,
   "rating": 8.5,
   "regionGaps": {
     "AE": {
@@ -112,11 +208,11 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2022-02-22",
-      "episodeCount": 239,
+      "episodeCount": 246,
       "name": "Season 1",
       "overview": "",
       "posterPath": "/cistQvjLCsf5e7nL1bnkph6iqh0.jpg",

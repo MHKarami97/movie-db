@@ -27,11 +27,100 @@
       "name": "United States"
     }
   ],
-  "digitalDate": null,
+  "digitalDate": "2027-01-12",
   "externalIds": {
     "instagramId": "specialboymovie"
   },
-  "fetchedAt": 1796868487305,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Noah Findling"
+    ],
+    "networks": [],
+    "posters": [
+      "/y4GzXqBICZ9VQR9Oebk1XzTsENQ.jpg",
+      "/apSWhgq2jfWv6xYbgqiwuVXdkKS.jpg",
+      "/wfRCvpoUY1pFPKLw8981FSqCAHE.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 975088,
+        "posterPath": "/jwQJSMxMn4aIlgNzHIp8HRKIKcF.jpg",
+        "title": "Norm Macdonald: Nothing Special",
+        "type": "movie"
+      },
+      {
+        "id": 23618,
+        "posterPath": "/vjbEcW9OqWoXKr9e2KySG1WZlNS.jpg",
+        "title": "The Original Kings of Comedy",
+        "type": "movie"
+      },
+      {
+        "id": 20211,
+        "posterPath": "/omCkeQubfAtjJetFV2edOC3yhRB.jpg",
+        "title": "Robin Williams: Live on Broadway",
+        "type": "movie"
+      },
+      {
+        "id": 339927,
+        "posterPath": "/lFg4tx0jAYkgrcm1bPBlM0FbQvH.jpg",
+        "title": "Kevin Hart: What Now?",
+        "type": "movie"
+      },
+      {
+        "id": 22975,
+        "posterPath": "/zguG43yzPkiiNOyR9P1HglVNYOl.jpg",
+        "title": "Richard Pryor: Live in Concert",
+        "type": "movie"
+      },
+      {
+        "id": 367735,
+        "posterPath": "/pzM9t33T2YUA7vaCb2GxaDrlTW1.jpg",
+        "title": "John Mulaney: The Comeback Kid",
+        "type": "movie"
+      },
+      {
+        "id": 1214506,
+        "posterPath": "/1xbYcoEb9gqezNnLgjWcZI5Hlsl.jpg",
+        "title": "Will & Harper",
+        "type": "movie"
+      },
+      {
+        "id": 484413,
+        "posterPath": "/toIObnxSGDtY1AepgWnFLUCrLHu.jpg",
+        "title": "Judah Friedlander: America Is the Greatest Country in the United States",
+        "type": "movie"
+      },
+      {
+        "id": 13643,
+        "posterPath": "/m9fIvowFHpVjGn5OzFKudp2XJLD.jpg",
+        "title": "George Carlin: It's Bad for Ya!",
+        "type": "movie"
+      },
+      {
+        "id": 762511,
+        "posterPath": "/mGQBQTyVqbGWiAMLPNdRuyyjQKO.jpg",
+        "title": "Kevin Hart: Zero F**ks Given",
+        "type": "movie"
+      },
+      {
+        "id": 21921,
+        "posterPath": "/rgTgRmiMVbpWp9asrEvjj8Xdhwx.jpg",
+        "title": "Richard Pryor: Here and Now",
+        "type": "movie"
+      },
+      {
+        "id": 392891,
+        "posterPath": "/7oCDs7Wfz7CkcuhCiSialjkFdWJ.jpg",
+        "title": "Patton Oswalt: Talking for Clapping",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -44,12 +133,27 @@
     }
   ],
   "id": 1727381,
-  "keywords": [],
-  "languages": [],
-  "originalTitle": "Special Boy",
+  "keywords": [
+    "friendship",
+    "success",
+    "failure",
+    "road trip",
+    "stand-up comedy",
+    "fame",
+    "determination",
+    "aspiring comedian"
+  ],
+  "languages": [
+    {
+      "code": "en",
+      "name": "English"
+    }
+  ],
+  "originalTitle": "Jon Rudnitsky: Special Boy",
   "overview": "In 2015, Jon Rudnitsky landed his dream job as a cast member of Saturday Night Live. One season later, he was fired. Over the next decade, he toured comedy clubs and small venues across the country, trying to rebuild a career that never became what he imagined.  Special Boy is an intimate documentary about a comedian searching for what’s next after losing his dream job.",
-  "popularity": 0.852,
+  "popularity": 1.2357,
   "posterPath": "/y4GzXqBICZ9VQR9Oebk1XzTsENQ.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -68,18 +172,22 @@
       "theatricalDate": null
     },
     "US": {
-      "digitalDate": null,
+      "digitalDate": "2027-01-12",
       "gapDays": null,
       "theatricalDate": null
     }
   },
-  "releaseDates": {},
+  "releaseDates": {
+    "US": {
+      "digital": "2027-01-12"
+    }
+  },
   "runtime": 65,
-  "schemaVersion": 2,
-  "status": "Released",
+  "schemaVersion": 5,
+  "status": "In Production",
   "tagline": "Chasing your dream can be a nightmare.",
   "theatricalDate": null,
-  "title": "Special Boy",
+  "title": "Jon Rudnitsky: Special Boy",
   "translations": {},
   "type": "movie",
   "videos": [],

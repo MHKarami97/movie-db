@@ -60,6 +60,60 @@
       "id": 4889471,
       "name": "Sophie Lenglinger",
       "profilePath": "/4cbBOvc0hw3ILr7vjr7gEMruinx.jpg"
+    },
+    {
+      "character": "Roman",
+      "id": 1923447,
+      "name": "Barry John Kinsella",
+      "profilePath": "/9ld1S0A0cUeh0LGkfIehNfhrPsc.jpg"
+    },
+    {
+      "character": "Dr. Ryan",
+      "id": 4956519,
+      "name": "Cathal Ryan",
+      "profilePath": null
+    },
+    {
+      "character": "Man 1",
+      "id": 3935548,
+      "name": "Yeray Morillas",
+      "profilePath": "/8Gz5h5Hw69KFzBp7QyAygWqs37D.jpg"
+    },
+    {
+      "character": "Man 2",
+      "id": 2720166,
+      "name": "Ian Gerard Whyte",
+      "profilePath": "/2YBcEMozsTjO49Jt068pgDO9Njg.jpg"
+    },
+    {
+      "character": "Man 3",
+      "id": 119203,
+      "name": "Sébastien Peres",
+      "profilePath": null
+    },
+    {
+      "character": "Mary",
+      "id": 556446,
+      "name": "Elizabeth Moynihan",
+      "profilePath": "/sY9aUV5C35h0VM1GuUsZOo2cogh.jpg"
+    },
+    {
+      "character": "Male Resident",
+      "id": 6486544,
+      "name": "Benjamin Reilly",
+      "profilePath": null
+    },
+    {
+      "character": "Chair of Surgery",
+      "id": 63360,
+      "name": "Denis Conway",
+      "profilePath": "/egljQUHOL5l01bxgV28wctLaYtw.jpg"
+    },
+    {
+      "character": "Roger",
+      "id": 4183166,
+      "name": "Liam Bixby",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -115,7 +169,99 @@
     "imdbId": "tt36923931",
     "wikidataId": "Q141162720"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/zjz3uDBZdRcatvDA9SeiIO98Z7n.jpg",
+      "/lv9fl0ZhBe5a3bcWinMfjuyxGrs.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Roshan Sethi"
+    ],
+    "networks": [],
+    "posters": [
+      "/6ZKVnXLGVDErofPGDVHlo96oZUF.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 531503,
+        "posterPath": "/weAvkxl0dnPevIKD8fwHjiOi6tc.jpg",
+        "title": "Point Blank",
+        "type": "movie"
+      },
+      {
+        "id": 1482547,
+        "posterPath": "/cO7J0XSVKPlAjUCMWC7DVBn1Py2.jpg",
+        "title": "Zip Wire",
+        "type": "movie"
+      },
+      {
+        "id": 1472951,
+        "posterPath": "/8Cw8GF9wG63kF8pRRXwOx2kXGt.jpg",
+        "title": "Infiltrate",
+        "type": "movie"
+      },
+      {
+        "id": 1094319,
+        "posterPath": "/c9f6mFZqkyz4AD0sxGmynE1pe0v.jpg",
+        "title": "The Best Man",
+        "type": "movie"
+      },
+      {
+        "id": 931642,
+        "posterPath": "/gCOSDDyN0qA8rGoVwsZc72v3RuZ.jpg",
+        "title": "Lights Out",
+        "type": "movie"
+      },
+      {
+        "id": 58626,
+        "posterPath": "/tR88diuLaMMdxl9rBVdAKERzIjo.jpg",
+        "title": "The Hit List",
+        "type": "movie"
+      },
+      {
+        "id": 893228,
+        "posterPath": "/3rJDTaxBKLZ6XLvcVK7V20Eaj2d.jpg",
+        "title": "Section 8",
+        "type": "movie"
+      },
+      {
+        "id": 1093995,
+        "posterPath": "/gKNxccXBO8lAyLIxE9R6kmVI3C2.jpg",
+        "title": "Chief of Station",
+        "type": "movie"
+      },
+      {
+        "id": 1371151,
+        "posterPath": "/mMUVnkcx2VawTBJYnnnRN8fxJpb.jpg",
+        "title": "Off the Grid",
+        "type": "movie"
+      },
+      {
+        "id": 1024127,
+        "posterPath": "/x5AreOAgkTBzUSL58o4jsYortw2.jpg",
+        "title": "King of Killers",
+        "type": "movie"
+      },
+      {
+        "id": 969926,
+        "posterPath": "/lWd3qpJAVcDNQEpphqDzjTwRgH2.jpg",
+        "title": "Jericho Ridge",
+        "type": "movie"
+      },
+      {
+        "id": 763788,
+        "posterPath": "/8RqdjlPjyN59FnMkw5nnpaRXJde.jpg",
+        "title": "Dangerous",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Roshan Sethi"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -130,9 +276,35 @@
   "id": 1479429,
   "keywords": [],
   "languages": [],
+  "omdb": {
+    "actors": [
+      "Dónall Ó Héalaí",
+      "Martin Freeman",
+      "Michelle Yeoh"
+    ],
+    "country": "United States, Ireland",
+    "director": "Roshan Sethi",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "imdbId": "tt36923931",
+    "language": "English",
+    "plot": "A former surgeon is kidnapped and given an impossible choice.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDcxN2ViNTUtN2YwOC00ZDE2LWFhMGItZjAyZTEwOTAyYzJhXkEyXkFqcGc@._V1_QL75_UY562_CR317,0,380,562_.jpg",
+    "released": "12 Sep 2026",
+    "rtScore": 100,
+    "runtimeMinutes": 92,
+    "writers": [
+      "Roshan Sethi"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "The Surgeon",
   "overview": "A former surgeon is kidnapped and given an impossible choice.",
-  "popularity": 1.2224,
+  "popularity": 1.6001,
   "posterPath": "/6ZKVnXLGVDErofPGDVHlo96oZUF.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -164,7 +336,7 @@
     }
   },
   "runtime": 92,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2027-04-02",

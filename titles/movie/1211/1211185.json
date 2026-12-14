@@ -60,6 +60,12 @@
       "id": 4135659,
       "name": "Mahmoud Alsarraj",
       "profilePath": "/magRiR8FJsjp0n98hZkocl768te.jpg"
+    },
+    {
+      "character": "جعفر",
+      "id": 2536583,
+      "name": "Amr Al Qadi",
+      "profilePath": "/gQv8xBq5z2O9ent14RWzteEM4JL.jpg"
     }
   ],
   "companies": [
@@ -104,7 +110,106 @@
     "imdbId": "tt38947228",
     "wikidataId": "Q136802019"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [
+      "/bQ4LuUFN3mozUKGewYj4IkLhwL4.jpg",
+      "/cpuwE1yYj4oNJeWLMr5ijsMf8DG.jpg",
+      "/jrbyp4vJALb9LqsEaruJwiwKjhO.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Mohamed Diab"
+    ],
+    "networks": [],
+    "posters": [
+      "/nuirZxZMO0oPdsTsMtt8stnW9ff.jpg",
+      "/2KyN1WEBGLTjkbU5gdDo6BNTXuy.jpg",
+      "/tiB1wutSoUWpVTamWwzBGTBvcgB.jpg",
+      "/v1Vmwdm5IqIKgLL6lZi7Sq8N3Ed.jpg",
+      "/4jFOI6q9AcrKY6RUv9TU0SFkehe.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 848439,
+        "posterPath": "/kXAc1LaxL64udWr9SOAHQwOBEG0.jpg",
+        "title": "Firebrand",
+        "type": "movie"
+      },
+      {
+        "id": 17831,
+        "posterPath": "/mO8ezngn6ZYqpCQuhXUSEtDDwos.jpg",
+        "title": "A Tale of Two Cities",
+        "type": "movie"
+      },
+      {
+        "id": 47808,
+        "posterPath": "/uwt6dTKixLjkh2T3UGtfGh4yszO.jpg",
+        "title": "Sahara",
+        "type": "movie"
+      },
+      {
+        "id": 17186,
+        "posterPath": "/82dbqeFOA2iPhwWuciZItw1ELew.jpg",
+        "title": "Supercross",
+        "type": "movie"
+      },
+      {
+        "id": 96399,
+        "posterPath": "/7jgh0ej04j98q2NFpSZLlpDazUo.jpg",
+        "title": "For Greater Glory: The True Story of Cristiada",
+        "type": "movie"
+      },
+      {
+        "id": 495036,
+        "posterPath": "/Af8fw4yH1DCZGzQwPrAjIkIdv8h.jpg",
+        "title": "The Miniaturist",
+        "type": "movie"
+      },
+      {
+        "id": 4479,
+        "posterPath": "/ymNTn7ZKW7j1MUr9e3qmJZ7YavG.jpg",
+        "title": "Les Misérables",
+        "type": "movie"
+      },
+      {
+        "id": 18133,
+        "posterPath": "/1a2DKDIvz0JdV2wtGzlKWnCbGtb.jpg",
+        "title": "The Program",
+        "type": "movie"
+      },
+      {
+        "id": 951470,
+        "posterPath": "/5HruMN0vvl84AqD7sCDXFNO4RhP.jpg",
+        "title": "Silverton Siege",
+        "type": "movie"
+      },
+      {
+        "id": 256476,
+        "posterPath": "/csYgiUFoZ82OO9CfeqJd8g7e56K.jpg",
+        "title": "Walking with the Enemy",
+        "type": "movie"
+      },
+      {
+        "id": 4415,
+        "posterPath": "/3TOgmlIY8X3WjIjvU7Z0jqeNkyU.jpg",
+        "title": "Les Misérables",
+        "type": "movie"
+      },
+      {
+        "id": 27854,
+        "posterPath": "/uoNTHrpeOgIuWsC5Eucx5Sp483D.jpg",
+        "title": "For Whom the Bell Tolls",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Mohamed Diab",
+      "Sherine Diab",
+      "Khaled Diab"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": null,
   "genres": [
     {
@@ -132,9 +237,39 @@
       "name": "Arabic"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Mohamad Ramadan",
+      "Razane Jammal",
+      "Maged El-Kidwani"
+    ],
+    "country": "Egypt",
+    "director": "Mohamed Diab",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Action",
+      "Drama",
+      "History"
+    ],
+    "imdbId": "tt38947228",
+    "imdbRating": 7.2,
+    "imdbVotes": 1516,
+    "language": "Arabic",
+    "plot": "A slave in 19th Century Egypt revolts against his masters for equal rights for slaves to live freely.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMzRiZWMxYWItMmI3Zi00MjFjLThmOGUtMGIxYjk5MzRjMWZkXkEyXkFqcGc@._V1_QL75_UY562_CR21,0,380,562_.jpg",
+    "released": "13 May 2026",
+    "runtimeMinutes": 120,
+    "writers": [
+      "Khaled Diab",
+      "Mohamed Diab",
+      "Sheren Diab"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "أسد",
   "overview": "A slave in 19th Century Egypt revolts against his masters for equal rights for slaves to live freely.",
-  "popularity": 1.2404,
+  "popularity": 2.0201,
   "posterPath": "/jsm08DuftiIxPrnIXDm0SMD3m5M.jpg",
   "primaryTrailer": {
     "key": "0TQj1nC_ltk",
@@ -174,7 +309,7 @@
     }
   },
   "runtime": 135,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-05-21",

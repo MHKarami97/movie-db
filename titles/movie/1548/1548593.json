@@ -1,5 +1,5 @@
 {
-  "backdropPath": null,
+  "backdropPath": "/ma74qCnAqLDXPhenkJVSIDgqtUj.jpg",
   "cast": [
     {
       "character": "Ivan Katz",
@@ -60,6 +60,24 @@
       "id": 69197,
       "name": "Rabah Nait Oufella",
       "profilePath": "/smVi5iXcUz09ypPhfrO3xsEiXAn.jpg"
+    },
+    {
+      "character": "",
+      "id": 72949,
+      "name": "Brigitte Sy",
+      "profilePath": "/y4zwAMGkGzUAvpm5SCl3wl7Ox6c.jpg"
+    },
+    {
+      "character": "",
+      "id": 5583104,
+      "name": "Pauline Kieffer",
+      "profilePath": null
+    },
+    {
+      "character": "Croupier",
+      "id": 6005168,
+      "name": "Alexandre Silva Meira",
+      "profilePath": "/iZDrJhrFKmXlGR9PhYXIwGQ8rlg.jpg"
     }
   ],
   "companies": [
@@ -88,12 +106,113 @@
   "externalIds": {
     "imdbId": "tt38806474"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/ma74qCnAqLDXPhenkJVSIDgqtUj.jpg",
+      "/3kvuhSxk7pdo7HhCi2GvtaY4DqK.jpg",
+      "/4ZexObZgxqydb1V04lbAAphaE47.jpg",
+      "/dzzlxqugH5fvD2aXXYHTyMwlcyC.jpg",
+      "/1HhaHRs6gbs42AjUB7034YZeBzy.jpg",
+      "/hCIyyhR4GXiPBEADTfip15ipWR3.jpg",
+      "/jeYlVo5MapBprLA7YclReUfCfQD.jpg",
+      "/hcHyIwImeyI3WwAHDc1WP22sm0w.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Elie Wajeman"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 484901,
+        "posterPath": "/twl09U45ZiBjtwc8RTkTdnamPyL.jpg",
+        "title": "Close Enemies",
+        "type": "movie"
+      },
+      {
+        "id": 1193115,
+        "posterPath": "/buek3iQvMKdt0Ez4dCLsgY8EO9X.jpg",
+        "title": "Out of Control",
+        "type": "movie"
+      },
+      {
+        "id": 1502759,
+        "posterPath": "/b5keZSJLDEJMGNWrht1urXmqrW5.jpg",
+        "title": "Jupiter",
+        "type": "movie"
+      },
+      {
+        "id": 659988,
+        "posterPath": "/aHBlnHHV3x3GWMkWbgWxT0eLIyt.jpg",
+        "title": "Madeleine Collins",
+        "type": "movie"
+      },
+      {
+        "id": 999142,
+        "posterPath": "/h05EsRVWWrmLDlEsXhRIUWUSogH.jpg",
+        "title": "Rabia",
+        "type": "movie"
+      },
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 121793,
+        "posterPath": "/3vUOc5i1nDaP4gmTQ9rpEsUJOUi.jpg",
+        "title": "Capital",
+        "type": "movie"
+      },
+      {
+        "id": 77570,
+        "posterPath": "/z2xWjXdOs5J19fu4ZkRyoISZ162.jpg",
+        "title": "The Gypsy",
+        "type": "movie"
+      },
+      {
+        "id": 65887,
+        "posterPath": "/iU3vtffYpWR33nbcBHg2rpvvtnm.jpg",
+        "title": "The Horse",
+        "type": "movie"
+      },
+      {
+        "id": 925459,
+        "posterPath": "/4Yz7qqW2diUylxqs94E4uBFfhrP.jpg",
+        "title": "On the Edge",
+        "type": "movie"
+      },
+      {
+        "id": 712124,
+        "posterPath": "/stD3UNUIfqrLzyjzdop4pE0GArR.jpg",
+        "title": "The Night Doctor",
+        "type": "movie"
+      },
+      {
+        "id": 852427,
+        "posterPath": "/6OimOLolZ94sy0KVmimRxqfxy8.jpg",
+        "title": "Kompromat",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Elie Wajeman",
+      "Vincent Sornaga"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
       "id": 18,
       "name": "Drama"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
     }
   ],
   "id": 1548593,
@@ -106,8 +225,9 @@
   ],
   "originalTitle": "Le Joueur",
   "overview": "",
-  "popularity": 1.0824,
-  "posterPath": null,
+  "popularity": 1.1353,
+  "posterPath": "/s5KFSpzZXurM9a51Oh1s89Z3lLP.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -133,8 +253,8 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
-  "status": "Post Production",
+  "schemaVersion": 5,
+  "status": "In Production",
   "tagline": "",
   "theatricalDate": null,
   "title": "Le Joueur",

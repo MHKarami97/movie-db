@@ -20,21 +20,155 @@
         "overview": "Pilot Plot Line is unknown.",
         "stillPath": null,
         "voteAverage": 0
+      },
+      {
+        "airDate": null,
+        "episodeNumber": 2,
+        "name": "Episode 2",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": null,
+        "episodeNumber": 3,
+        "name": "Episode 3",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": null,
+        "episodeNumber": 4,
+        "name": "Episode 4",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": null,
+        "episodeNumber": 5,
+        "name": "Episode 5",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2027-06-04",
+        "episodeNumber": 6,
+        "name": "Episode 6",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
       }
     ]
   },
   "externalIds": {},
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [],
+    "creators": [
+      "Marcus Green"
+    ],
+    "directors": [],
+    "episodesCount": 6,
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 243875,
+        "posterPath": "/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg",
+        "title": "Georgie & Mandy's First Marriage",
+        "type": "tv"
+      },
+      {
+        "id": 2432,
+        "posterPath": "/dFMBPZvgbvhnpCW8YfYakNB2xrT.jpg",
+        "title": "Taken",
+        "type": "tv"
+      },
+      {
+        "id": 288672,
+        "posterPath": "/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
+        "title": "Pride and Prejudice",
+        "type": "tv"
+      },
+      {
+        "id": 80550,
+        "posterPath": "/xUXN3E67qVyTiftGptfhcmfDasW.jpg",
+        "title": "The Conners",
+        "type": "tv"
+      },
+      {
+        "id": 105971,
+        "posterPath": "/5mHus672nuinyaE0FtqvD0AddcY.jpg",
+        "title": "Star Wars: The Bad Batch",
+        "type": "tv"
+      },
+      {
+        "id": 80006,
+        "posterPath": "/tmB1PghtrIBbdrFAmRncuO1wQLQ.jpg",
+        "title": "Good Trouble",
+        "type": "tv"
+      },
+      {
+        "id": 1530,
+        "posterPath": "/2BGjuEKFtq43P3HeYSPWcX9E5et.jpg",
+        "title": "My Three Sons",
+        "type": "tv"
+      },
+      {
+        "id": 256585,
+        "posterPath": "/aQJZBIEWw91O9MbpUOBRcd5JvJl.jpg",
+        "title": "Little Disasters",
+        "type": "tv"
+      },
+      {
+        "id": 81131,
+        "posterPath": "/rbHkfnaFBcMx90GRBzjCL8MPozo.jpg",
+        "title": "Fosse/Verdon",
+        "type": "tv"
+      },
+      {
+        "id": 15632,
+        "posterPath": "/Qp4gvTc5Cp15VBdt77oXKQ54xF.jpg",
+        "title": "The Cleveland Show",
+        "type": "tv"
+      },
+      {
+        "id": 68018,
+        "posterPath": "/cEyPdB8KFolsfhXJYZHI9fIV86H.jpg",
+        "title": "The Blacklist: Redemption",
+        "type": "tv"
+      },
+      {
+        "id": 3484,
+        "posterPath": "/qOFp3vszwK8qQ24JvytgvalURUi.jpg",
+        "title": "Major Dad",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [],
   "id": 345583,
   "keywords": [],
   "languages": [],
   "lastEpisodeToAir": null,
-  "nextEpisodeToAir": null,
+  "nextEpisodeToAir": {
+    "airDate": "2027-06-04",
+    "episodeNumber": 6,
+    "id": 8256767,
+    "name": "Episode 6",
+    "overview": "",
+    "seasonNumber": 1
+  },
   "originalTitle": "The Misadventures of Solaris",
   "overview": "An all about Solaris Mini Series Spin off.",
-  "popularity": 0.7763,
+  "popularity": 0.2474,
   "posterPath": null,
   "primaryTrailer": null,
   "rating": 0,
@@ -62,18 +196,18 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": null,
-      "episodeCount": 1,
+      "episodeCount": 6,
       "name": "Season 1",
       "overview": "",
       "posterPath": null,
       "seasonNumber": 1
     }
   ],
-  "status": "Returning Series",
+  "status": "Ended",
   "tagline": "",
   "theatricalDate": null,
   "title": "The Misadventures of Solaris",

@@ -60,6 +60,30 @@
       "id": 2171278,
       "name": "Piotr Trojan",
       "profilePath": "/iHYHWVjVXjy0yIMeifs2ic8dbrd.jpg"
+    },
+    {
+      "character": "",
+      "id": 1624850,
+      "name": "Adam Bobik",
+      "profilePath": "/4jAe6jvU5NGiVYTc2queRYoRVN4.jpg"
+    },
+    {
+      "character": "",
+      "id": 3624343,
+      "name": "Szymon Kukla",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 4855138,
+      "name": "Kamil Pudlik",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 2371292,
+      "name": "Jan Kowalewski",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -92,7 +116,102 @@
     "instagramId": "wielkawarszawska_film",
     "wikidataId": "Q138795162"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/bTwRR2MvBlzDuaCrN5gMb4HkhxD.jpg",
+      "/9ZLuTzFeimGP8lPzyW4pteSziH5.jpg",
+      "/tB7PJNsR6HjgZeJUoxQMFCbmnxL.jpg"
+    ],
+    "certification": "PG-13",
+    "creators": [],
+    "directors": [
+      "Bartłomiej Ignaciuk"
+    ],
+    "networks": [],
+    "posters": [
+      "/6EW4VPViR8BtZgJuVN9cTybFtPe.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 247,
+        "posterPath": "/A6VzUPcADZGYdGHlVdWvpMNDF5d.jpg",
+        "title": "The Killing",
+        "type": "movie"
+      },
+      {
+        "id": 401743,
+        "posterPath": "/nRDu3SBQ1hFp2YeLhKa6WONKi3W.jpg",
+        "title": "The Most Hated Woman in America",
+        "type": "movie"
+      },
+      {
+        "id": 13641,
+        "posterPath": "/hx89b5sinoXmkMNyK1PUgwjWQX4.jpg",
+        "title": "The Air I Breathe",
+        "type": "movie"
+      },
+      {
+        "id": 97367,
+        "posterPath": "/vY5j2xQzMGWmxBuhQo0HfA4Lxqb.jpg",
+        "title": "The Place Beyond the Pines",
+        "type": "movie"
+      },
+      {
+        "id": 171337,
+        "posterPath": "/pSXguX0FmIvRr7r85uSZW96tLut.jpg",
+        "title": "Siberian Education",
+        "type": "movie"
+      },
+      {
+        "id": 1242686,
+        "posterPath": "/cAPIS05UGqsTwiu0Qjs0WlIUW1l.jpg",
+        "title": "Salvable",
+        "type": "movie"
+      },
+      {
+        "id": 18129,
+        "posterPath": "/zMpGfkiDIdg5bB7WGcAT3Fdrfpt.jpg",
+        "title": "The Grifters",
+        "type": "movie"
+      },
+      {
+        "id": 592128,
+        "posterPath": "/1BL0X6TKtKuYjd6CsZLzZvAYRlb.jpg",
+        "title": "Mob Town",
+        "type": "movie"
+      },
+      {
+        "id": 13369,
+        "posterPath": "/m6XxaRLltWox4C9pykjUILrlGp9.jpg",
+        "title": "Empire",
+        "type": "movie"
+      },
+      {
+        "id": 379,
+        "posterPath": "/mbFUr8hTOzrBCgAekAVRiXYgj2H.jpg",
+        "title": "Miller's Crossing",
+        "type": "movie"
+      },
+      {
+        "id": 8848,
+        "posterPath": "/bfXjFTytfFTdo9WeO7lYqzkHG7g.jpg",
+        "title": "The Bank Job",
+        "type": "movie"
+      },
+      {
+        "id": 627076,
+        "posterPath": "/1XixAUZcBhdqxqkDAimbZQcLnHE.jpg",
+        "title": "Savage",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Bartłomiej Ignaciuk",
+      "Jan Purzycki"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -109,7 +228,12 @@
     }
   ],
   "id": 1326522,
-  "keywords": [],
+  "keywords": [
+    "corruption",
+    "mafia",
+    "jockey",
+    "horse racing"
+  ],
   "languages": [
     {
       "code": "pl",
@@ -118,7 +242,7 @@
   ],
   "originalTitle": "Wielka Warszawska",
   "overview": "A young jockey Krzysiek dreams of competing in a prestigious race - the Great Warsaw Race. He enters the world of horse racing with the naivety of an enthusiastic newcomer. He quickly realizes though that the racetrack is a web of dependencies, powerful interests, and manipulated results. Krzysiek hopes he can change it. But in a world of corruption and dirty deals it's hard to remain unblemished.",
-  "popularity": 0.8072,
+  "popularity": 0.9232,
   "posterPath": "/6EW4VPViR8BtZgJuVN9cTybFtPe.jpg",
   "primaryTrailer": null,
   "rating": 7.2,
@@ -153,7 +277,7 @@
     }
   },
   "runtime": 110,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

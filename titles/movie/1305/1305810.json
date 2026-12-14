@@ -60,6 +60,24 @@
       "id": 1702808,
       "name": "Sabina Friedman-Seitz",
       "profilePath": "/wnDJCUn3BdU0Aq8CDHrzPu6Hp0u.jpg"
+    },
+    {
+      "character": "Intercom Voice (voice)",
+      "id": 21134,
+      "name": "John Slattery",
+      "profilePath": "/tm7g84OWD5gQRoyfG4hduBphP1j.jpg"
+    },
+    {
+      "character": "Newscaster",
+      "id": 31028,
+      "name": "Richard Schiff",
+      "profilePath": "/1kg1X6OWRuMdBBYqZLQ6UqMlEPC.jpg"
+    },
+    {
+      "character": "Scuba Diver #1",
+      "id": 8289,
+      "name": "Billy Crudup",
+      "profilePath": "/4kHvUUVFMW8GJTHJtoAiskqhcyO.jpg"
     }
   ],
   "companies": [
@@ -79,7 +97,97 @@
   "externalIds": {
     "imdbId": "tt32881124"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [],
+    "budget": 2000000,
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Will Atticus Parker"
+    ],
+    "homepage": "http://riverstyxproductions.com",
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 347548,
+        "posterPath": "/lz6G41YdOK1CO2qOkoBe6cudofb.jpg",
+        "title": "Containment",
+        "type": "movie"
+      },
+      {
+        "id": 31867,
+        "posterPath": "/1ZA5kEKuA6HgbyzZXXlyU4piNI.jpg",
+        "title": "Repo Men",
+        "type": "movie"
+      },
+      {
+        "id": 819876,
+        "posterPath": "/RAFYMC0NgK9In9aGY6k6wsIL8w.jpg",
+        "title": "Crimes of the Future",
+        "type": "movie"
+      },
+      {
+        "id": 539651,
+        "posterPath": "/uNHueGo5TYCTLzoGULse65GC32Q.jpg",
+        "title": "Don't Let Go",
+        "type": "movie"
+      },
+      {
+        "id": 1293167,
+        "posterPath": "/uk8pshFgFLbwRrGb7xxBKAh0qBA.jpg",
+        "title": "Exit Protocol",
+        "type": "movie"
+      },
+      {
+        "id": 1257009,
+        "posterPath": "/noujgznyJIaurEinZhcSVzTmkLo.jpg",
+        "title": "Primitive War",
+        "type": "movie"
+      },
+      {
+        "id": 932420,
+        "posterPath": "/h89INyaoH16CdlT7q7BtKikIFRy.jpg",
+        "title": "Code 8 Part II",
+        "type": "movie"
+      },
+      {
+        "id": 1141182,
+        "posterPath": "/dQdIj2OYELhLzECWONY932wGRxA.jpg",
+        "title": "Die Alone",
+        "type": "movie"
+      },
+      {
+        "id": 285923,
+        "posterPath": "/tvMBwJlmQTIQf5EBjHzzyE9tjcN.jpg",
+        "title": "Grindhouse",
+        "type": "movie"
+      },
+      {
+        "id": 715123,
+        "posterPath": "/bXLVZGgLgd7OwbfP6fC5GCfrxuD.jpg",
+        "title": "Books of Blood",
+        "type": "movie"
+      },
+      {
+        "id": 1293286,
+        "posterPath": "/O7REXWPANWXvX2jhQydHjAq2DV.jpg",
+        "title": "Gunslingers",
+        "type": "movie"
+      },
+      {
+        "id": 736485,
+        "posterPath": "/3UrOHqUlzdeXz4SLaQIETaRd2W.jpg",
+        "title": "Monster Hunters",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Will Atticus Parker"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -104,7 +212,18 @@
     }
   ],
   "id": 1305810,
-  "keywords": [],
+  "keywords": [
+    "dark comedy",
+    "antique",
+    "creature feature",
+    "murder mystery",
+    "antiquity",
+    "science fiction",
+    "horror",
+    "mystery",
+    "thriller",
+    "the auction"
+  ],
   "languages": [
     {
       "code": "en",
@@ -113,7 +232,7 @@
   ],
   "originalTitle": "The Auction",
   "overview": "The film is set at Aztec Corp., a company that auctions off ancient antiquities and semi-distinct wild exotic animals.",
-  "popularity": 0.9179,
+  "popularity": 0.8173,
   "posterPath": null,
   "primaryTrailer": null,
   "rating": 0,
@@ -145,7 +264,7 @@
     }
   },
   "runtime": 110,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "F**k Around And Find Out",
   "theatricalDate": "2027-08-01",

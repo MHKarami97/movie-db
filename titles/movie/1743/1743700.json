@@ -60,6 +60,24 @@
       "id": 1236387,
       "name": "Liza Huget",
       "profilePath": "/w0WwVG4zaqwx6RvaWZsyrY9IYiB.jpg"
+    },
+    {
+      "character": "Norman",
+      "id": 1356646,
+      "name": "Charles Jarman",
+      "profilePath": "/luiErSVjm42RvRZbqZQ6uKYztkW.jpg"
+    },
+    {
+      "character": "Eric",
+      "id": 140182,
+      "name": "Matthew MacCaull",
+      "profilePath": "/gXR34RaA4JohuzT4bjWbgWVNvIx.jpg"
+    },
+    {
+      "character": "Milton",
+      "id": 1874357,
+      "name": "John Murphy",
+      "profilePath": "/kRizKtn3RWdiKG9NoFynid62bLg.jpg"
     }
   ],
   "companies": [
@@ -82,7 +100,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     },
     {
       "code": "CA",
@@ -93,7 +111,106 @@
   "externalIds": {
     "imdbId": "tt43746311"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/JvsZ3KnT83xTAjy65vssJOxWRP.jpg",
+      "/82jW1kDEYa7UCkD9CNZbxEKXn0C.jpg",
+      "/c7QS1g0LwcLgEKZyoWO1felBpXd.jpg",
+      "/1SIdZ10vC3hbVnCrzefR657Pha2.jpg",
+      "/yJzOfkOnL7JtihqudnEsDYsk696.jpg"
+    ],
+    "collection": "Garage Sale Mysteries Collection",
+    "creators": [],
+    "directors": [
+      "Paula Elle"
+    ],
+    "homepage": "https://www.hallmarkchannel.com/garage-sale-mysteries-murder-takes-the-stage",
+    "networks": [],
+    "posters": [
+      "/qUKlHkyHXs3RCBPW3Kto9q722t8.jpg",
+      "/nsf24lXanpeZwHj4UHUFs4H7Jxb.jpg",
+      "/3iZFm5sX7z4jV3ad9f3AcsakggQ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 396390,
+        "posterPath": "/9SEBCZIriFD9sbCMEN7iNDMUN9B.jpg",
+        "title": "Garage Sale Mystery: The Novel Murders",
+        "type": "movie"
+      },
+      {
+        "id": 423671,
+        "posterPath": "/mhWeUkyX6uCfIyFh454gjOLpJWd.jpg",
+        "title": "Garage Sale Mystery: The Art of Murder",
+        "type": "movie"
+      },
+      {
+        "id": 793425,
+        "posterPath": "/5iMpl5atiDdG8GHZTAHPOhPDhGt.jpg",
+        "title": "Aurora Teagarden Mysteries: How to Con A Con",
+        "type": "movie"
+      },
+      {
+        "id": 494466,
+        "posterPath": "/bkNm43jTxBuv46SKUOtIS5enFpA.jpg",
+        "title": "Last Scene Alive: An Aurora Teagarden Mystery",
+        "type": "movie"
+      },
+      {
+        "id": 681638,
+        "posterPath": "/s0Jh029ZNtTmjEG8X4DUblFN8nl.jpg",
+        "title": "Aurora Teagarden Mysteries: Heist and Seek",
+        "type": "movie"
+      },
+      {
+        "id": 910765,
+        "posterPath": "/76U8bHFPFXgfsdqLNOuNOzTk5tA.jpg",
+        "title": "Aurora Teagarden Mysteries: Haunted By Murder",
+        "type": "movie"
+      },
+      {
+        "id": 741755,
+        "posterPath": "/mc5SHXpgl8D5R6AqMF4SvS46bSA.jpg",
+        "title": "Aurora Teagarden Mysteries: Reunited and It Feels So Deadly",
+        "type": "movie"
+      },
+      {
+        "id": 446865,
+        "posterPath": "/kyvLlETDaZ0t08eT7oCBKWGMhLN.jpg",
+        "title": "Hailey Dean Mysteries: Deadly Estate",
+        "type": "movie"
+      },
+      {
+        "id": 422842,
+        "posterPath": "/dMYCo0WGq3dmRQAxodGfVSi5MU.jpg",
+        "title": "Hailey Dean Mysteries: Murder, With Love",
+        "type": "movie"
+      },
+      {
+        "id": 221791,
+        "posterPath": "/AiPSRVR3tAsyWKmJnAyzbYC6u6C.jpg",
+        "title": "Garage Sale Mystery",
+        "type": "movie"
+      },
+      {
+        "id": 465286,
+        "posterPath": "/qlh35VkWmrJUnTGqMvvUnHVbIAK.jpg",
+        "title": "Garage Sale Mystery: The Beach Murder",
+        "type": "movie"
+      },
+      {
+        "id": 639289,
+        "posterPath": "/rkFB81pZF0iJLxM0Hd4LzOXcIaO.jpg",
+        "title": "Crossword Mysteries: Abracadaver",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Teena Booth"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -113,11 +230,40 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Lori Loughlin",
+      "Sarah Strange",
+      "Kevin O&apos;Grady"
+    ],
+    "country": "Canada",
+    "director": "Paula Elle",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Crime",
+      "Mystery"
+    ],
+    "imdbId": "tt43746311",
+    "imdbRating": 6.6,
+    "imdbVotes": 364,
+    "language": "English",
+    "plot": "One of the members of Jennifer Shannon's true-crime book club is murdered during the group's reenactment of the Lizzie Borden case.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYmM2YTg3ZDMtYmI2MC00MmVkLWE5MDItMzMxNThiNThmNjA1XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "rated": "TV-PG",
+    "released": "19 Sep 2026",
+    "writers": [
+      "Teena Booth",
+      "Suzi Weinert"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Garage Sale Mysteries: Murder Takes the Stage",
   "overview": "One of the members of Jennifer Shannon's true-crime book club is murdered during the group's reenactment of the Lizzie Borden case.",
-  "popularity": 1.4541,
+  "popularity": 2.2871,
   "posterPath": "/qUKlHkyHXs3RCBPW3Kto9q722t8.jpg",
-  "rating": 4.2,
+  "primaryTrailer": null,
+  "rating": 3.6,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -146,7 +292,7 @@
     }
   },
   "runtime": 84,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -154,7 +300,7 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 6,
+  "voteCount": 9,
   "watchProviders": {
     "US": {
       "ads": [],

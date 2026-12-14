@@ -60,6 +60,18 @@
       "id": 2790453,
       "name": "Fernando Vergara",
       "profilePath": null
+    },
+    {
+      "character": "Lorenzo",
+      "id": 6214044,
+      "name": "Gonzalo Tuama",
+      "profilePath": null
+    },
+    {
+      "character": "Karina",
+      "id": 6214047,
+      "name": "Ludmila Miol",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -85,7 +97,103 @@
     "imdbId": "tt39773309",
     "wikidataId": "Q138575710"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/2VMkpRFGCupBmAJlZiDzlAjxYL1.jpg",
+      "/eDRKNHgykw5XIW7rBw8J24aPBhy.jpg",
+      "/wFaW4VwcS1zqnCxMgY1kjHdppea.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Marcos Carnevale"
+    ],
+    "homepage": "https://www.netflix.com/title/81947520",
+    "networks": [],
+    "posters": [
+      "/lARMzlnHtusEnY8LrTmNID92CJo.jpg",
+      "/xk1OexNSjl5brgctoSLxZ0LM3pE.jpg",
+      "/iudhquEoiMQxFS5pyoAwsJaa18f.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 544415,
+        "posterPath": "/416Pzzz2xzkSEOdiGMz1EOrKcBm.jpg",
+        "title": "Tigertail",
+        "type": "movie"
+      },
+      {
+        "id": 669666,
+        "posterPath": "/jNhATWlOG7uUWzZOETLfEbXUkw4.jpg",
+        "title": "Home",
+        "type": "movie"
+      },
+      {
+        "id": 467433,
+        "posterPath": "/4DwBNsU23aI3A83Mtpj2QDmmXAH.jpg",
+        "title": "A Question of Faith",
+        "type": "movie"
+      },
+      {
+        "id": 1212271,
+        "posterPath": "/9XTM42IJST6lwPxtK2iUwNaFvCT.jpg",
+        "title": "Eleanor the Great",
+        "type": "movie"
+      },
+      {
+        "id": 615466,
+        "posterPath": "/4QIpIHoYdlt9ekD6mSIxe0FylpR.jpg",
+        "title": "All Together Now",
+        "type": "movie"
+      },
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 58251,
+        "posterPath": "/lnHRAJ5ucoIXDRCVxfdABpK60OS.jpg",
+        "title": "Daddy Longlegs",
+        "type": "movie"
+      },
+      {
+        "id": 24747,
+        "posterPath": "/wzbV4jsCWZqOEAmyjjGemLNZbK7.jpg",
+        "title": "Bobby Jones: Stroke of Genius",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 333367,
+        "posterPath": "/eCMOtpzERbm065R03t8XbD5oogn.jpg",
+        "title": "Sky",
+        "type": "movie"
+      },
+      {
+        "id": 159389,
+        "posterPath": "/3FF9YFuVvh5t393NxfME47wxqrZ.jpg",
+        "title": "TalhotBlond",
+        "type": "movie"
+      },
+      {
+        "id": 1233655,
+        "posterPath": "/s1SNVyTWWmvpWK439bOrRF9xywS.jpg",
+        "title": "Omaha",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Marcos Carnevale"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -101,9 +209,36 @@
       "name": "Spanish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Oscar Martínez",
+      "Matías Mayer",
+      "Inés Estévez"
+    ],
+    "country": "Argentina",
+    "director": "Marcos Carnevale",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt39773309",
+    "imdbRating": 5.9,
+    "imdbVotes": 676,
+    "language": "Spanish",
+    "plot": "Boris, a tour guide, must deal with his estranged father, who has been absent of his life for 28 years. A tale of reconciliation, forgiveness, and the healing of deep family wounds between a father and his son.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTI0NWRkZjgtZTIwZi00MzlmLWI1ZjEtOWRhZjE5OWRjMjg4XkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "rated": "TV-MA",
+    "released": "01 Apr 2026",
+    "runtimeMinutes": 100,
+    "writers": [
+      "Marcos Carnevale"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "El último gigante",
   "overview": "Follows Boris, a charismatic tour guide who unexpectedly reunites with his estranged father Julián. Their tense and emotional encounters explore past wounds and the possibility of forgiveness.",
-  "popularity": 1.7487,
+  "popularity": 1.9182,
   "posterPath": "/lARMzlnHtusEnY8LrTmNID92CJo.jpg",
   "primaryTrailer": null,
   "rating": 7.2,
@@ -135,7 +270,7 @@
     }
   },
   "runtime": 102,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

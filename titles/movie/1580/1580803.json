@@ -35,7 +35,7 @@
       "character": "Chano",
       "id": 2640145,
       "name": "Julián Cerati",
-      "profilePath": "/kEoyoelrx8dmAl0vqfDEuBhjHYT.jpg"
+      "profilePath": "/qvdfOgRPpV7O75DZ8hdbDKhuslW.jpg"
     },
     {
       "character": "Macarena",
@@ -60,6 +60,18 @@
       "id": 3107375,
       "name": "Víctor Tarazona",
       "profilePath": null
+    },
+    {
+      "character": "Marcelo",
+      "id": 3326564,
+      "name": "David Moncada Varela",
+      "profilePath": "/kOkkzmuUSPtIWjhbe2Hu2O2t8d9.jpg"
+    },
+    {
+      "character": "Alaska",
+      "id": 1864416,
+      "name": "Viviana Santos",
+      "profilePath": "/lSfeo5VV5xFwXgGPy2LaOR6AtP8.jpg"
     }
   ],
   "companies": [
@@ -84,7 +96,102 @@
   "externalIds": {
     "imdbId": "tt37762750"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/sSwxsbLD5jpGadBi0pPMzm7rTNS.jpg",
+      "/bthipb5SEMbCFkhejKMQwBlg3vf.jpg",
+      "/eWR2hyNzsggNRisHsgUdHNyaWIl.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Maria Gamboa"
+    ],
+    "homepage": "http://susanayelvira.com",
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1272149,
+        "posterPath": "/e5VR3nhLYG60znxaqU84wv4VSCb.jpg",
+        "title": "Bridget Jones: Mad About the Boy",
+        "type": "movie"
+      },
+      {
+        "id": 45225,
+        "posterPath": "/olQw61BotSq74LgpwQTn4qPYAk1.jpg",
+        "title": "The Big Picture",
+        "type": "movie"
+      },
+      {
+        "id": 1522689,
+        "posterPath": "/bryabj342aiJaPirbcxMdS6Tde6.jpg",
+        "title": "Why Did I Get Married Again?",
+        "type": "movie"
+      },
+      {
+        "id": 11557,
+        "posterPath": "/g2SL3XHJas7hebZ2hhTrYLpKToD.jpg",
+        "title": "St. Elmo's Fire",
+        "type": "movie"
+      },
+      {
+        "id": 80038,
+        "posterPath": "/cA6putv2ND8snBBa0t9WhlW1TfG.jpg",
+        "title": "Friends with Kids",
+        "type": "movie"
+      },
+      {
+        "id": 42383,
+        "posterPath": "/Avc51Le5NQbjbzE1PVmLFdi1nVs.jpg",
+        "title": "XX/XY",
+        "type": "movie"
+      },
+      {
+        "id": 936952,
+        "posterPath": "/kGENInUWI9tRVg4ae8XAVgAWpEi.jpg",
+        "title": "Sitting in Bars with Cake",
+        "type": "movie"
+      },
+      {
+        "id": 431093,
+        "posterPath": "/bZKpuVXmYu6gaprjfkOdvlvY5Z9.jpg",
+        "title": "Everybody Loves Somebody",
+        "type": "movie"
+      },
+      {
+        "id": 22512,
+        "posterPath": "/1j3TiCXSguHi3IGumXKpQymvUKH.jpg",
+        "title": "Sex, Shame & Tears",
+        "type": "movie"
+      },
+      {
+        "id": 988078,
+        "posterPath": "/3kULr3y7ZhdY3oCHKwwNT2hqys0.jpg",
+        "title": "Through My Window: Across the Sea",
+        "type": "movie"
+      },
+      {
+        "id": 515248,
+        "posterPath": "/h0nz5lIBXeUZChBNfwL08bLWQaU.jpg",
+        "title": "Someone Great",
+        "type": "movie"
+      },
+      {
+        "id": 825,
+        "posterPath": "/3neHR1oPnC0OpcYhLn0TEdSHoEp.jpg",
+        "title": "Playing by Heart",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Ana María Parra Vázquez",
+      "María Fernanda Moreno",
+      "Marcela Peláez",
+      "Valeria Gómez"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -101,17 +208,55 @@
     }
   ],
   "id": 1580803,
-  "keywords": [],
+  "keywords": [
+    "female friendship",
+    "wedding",
+    "spin off"
+  ],
   "languages": [
     {
       "code": "es",
       "name": "Spanish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Manuela González",
+      "Mabel Moreno",
+      "Claudio Cataño"
+    ],
+    "country": "Colombia",
+    "director": "Maria Gamboa",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "imdbId": "tt37762750",
+    "language": "Spanish",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODMzYjI3MTktNWNlZi00MGM3LWFiZjktYTUzM2JhNTMxNTk0XkEyXkFqcGc@._V1_SX300.jpg",
+    "writers": [
+      "Ana María Parra",
+      "Maria Fernanda Moreno",
+      "Marcela Pelaez"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Susana y Elvira: Sin plan B",
   "overview": "Susana and Elvira, two former best friends, reunite after two years apart to organize the celebrity wedding of the year.",
-  "popularity": 1.1799,
+  "popularity": 1.243,
   "posterPath": "/amqNq4a3cugpf48nfpZFJwnFzbb.jpg",
+  "primaryTrailer": {
+    "key": "zQd9gmm0khQ",
+    "language": "en",
+    "name": "Susana y Elvira - Sin plan B | Tráiler Oficial",
+    "official": false,
+    "publishedAt": "2026-04-07",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.8,
   "regionGaps": {
     "AE": {
@@ -137,7 +282,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Chick flicks ruined their lives. Now they're trapped in one.",
   "theatricalDate": null,
@@ -147,8 +292,11 @@
   "videos": [
     {
       "key": "zQd9gmm0khQ",
+      "language": "en",
       "name": "Susana y Elvira - Sin plan B | Tráiler Oficial",
       "official": false,
+      "publishedAt": "2026-04-07",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

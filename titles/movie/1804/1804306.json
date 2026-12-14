@@ -64,14 +64,108 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt38709666"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Awsim Amin",
+      "Teranee Fransha"
+    ],
+    "homepage": "http://ghostedmovie2026.com",
+    "networks": [],
+    "posters": [
+      "/xzMjSRC0DzPStS244WlDNZF1LT8.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1067714,
+        "posterPath": "/qPxONIm4sWHVMZd4nqgqlz5EwGK.jpg",
+        "title": "Unseen",
+        "type": "movie"
+      },
+      {
+        "id": 32051,
+        "posterPath": "/4ezD93ytLd8707j3Qvg53Mpz5ff.jpg",
+        "title": "Race with the Devil",
+        "type": "movie"
+      },
+      {
+        "id": 29778,
+        "posterPath": "/yo7FPlWRAevH0Pz60MHwGodg1NG.jpg",
+        "title": "Dracula Has Risen from the Grave",
+        "type": "movie"
+      },
+      {
+        "id": 355506,
+        "posterPath": "/dAEodQQODOtOlhiQQTW7n1eS9ft.jpg",
+        "title": "Siren",
+        "type": "movie"
+      },
+      {
+        "id": 551994,
+        "posterPath": "/aV9n5MyLZQsoXNfbZG5OOf16IkP.jpg",
+        "title": "The Shed",
+        "type": "movie"
+      },
+      {
+        "id": 292523,
+        "posterPath": "/4xEEqlG2vLQvd9s8ljUBHD1OPaK.jpg",
+        "title": "Whistle and I'll Come to You",
+        "type": "movie"
+      },
+      {
+        "id": 406052,
+        "posterPath": "/4FuJBCigOtMDd5NsvcjYkaDKEWa.jpg",
+        "title": "Mostly Ghostly 3: One Night in Doom House",
+        "type": "movie"
+      },
+      {
+        "id": 39890,
+        "posterPath": "/xdM3QYjzzjuMy0cqlDNfet1BQhL.jpg",
+        "title": "The City of the Dead",
+        "type": "movie"
+      },
+      {
+        "id": 16372,
+        "posterPath": "/idqvLBmlEHUITMnQ0EJ6Yb5TpVw.jpg",
+        "title": "The Innocents",
+        "type": "movie"
+      },
+      {
+        "id": 13581,
+        "posterPath": "/6bpPtLRMbfSkH0k6sLdJRIcEeq3.jpg",
+        "title": "Dead of Night",
+        "type": "movie"
+      },
+      {
+        "id": 623520,
+        "posterPath": "/r7U6HTvhFV6z9bvIyPydJeVI3Ao.jpg",
+        "title": "Z",
+        "type": "movie"
+      },
+      {
+        "id": 1314829,
+        "posterPath": "/g1v1ogfa8PCvcYJ1JSmrqbcHMAP.jpg",
+        "title": "Monkey’s Magic Merry Go Round",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Awsim Amin",
+      "Eijah Kelley",
+      "Teranee Fransha"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -84,7 +178,16 @@
     }
   ],
   "id": 1804306,
-  "keywords": [],
+  "keywords": [
+    "love",
+    "revenge",
+    "spirit",
+    "ghost",
+    "player",
+    "ghosted",
+    "horror",
+    "castrate"
+  ],
   "languages": [
     {
       "code": "en",
@@ -93,8 +196,9 @@
   ],
   "originalTitle": "Ghosted",
   "overview": "Councilman Jamie Blake is used to leaving women in the dust—charming on the first few dates, then gone without a trace. But when he “ghosts” Arnelle, he finds himself haunted in the most literal sense.",
-  "popularity": 0.6218,
+  "popularity": 0.7798,
   "posterPath": "/xzMjSRC0DzPStS244WlDNZF1LT8.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -124,7 +228,7 @@
     }
   },
   "runtime": 84,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": "2027-02-12",

@@ -102,7 +102,7 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     },
     {
       "code": "CA",
@@ -114,7 +114,101 @@
     "imdbId": "tt37897225",
     "wikidataId": "Q138880596"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/9NyHabsIT6aVdLKw7ZYsBn7Vw6R.jpg",
+      "/u2oe7YXLFPrdYR0P5vAs7hHy8ru.jpg",
+      "/dy6pTvzUz9phIxVXPfnAmQ1jH6M.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Martín Hodara"
+    ],
+    "networks": [],
+    "posters": [
+      "/A2BQeaMMq1ahD0sqFhnqs8VAwMo.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 65869,
+        "posterPath": "/sTexeAs91LXC3qp8SbI73pYsqVr.jpg",
+        "title": "Attraction",
+        "type": "movie"
+      },
+      {
+        "id": 1440098,
+        "posterPath": "/6rpvddXbaQPOi0fB2HKWbZ3uUSg.jpg",
+        "title": "Drawn Together",
+        "type": "movie"
+      },
+      {
+        "id": 1305717,
+        "posterPath": "/cgZjpqRQt9sk6XMCwZ3B1NPAaoy.jpg",
+        "title": "Hunting Grounds",
+        "type": "movie"
+      },
+      {
+        "id": 375846,
+        "posterPath": "/hlJSkTnCZsotjOJjAA5jrdckH0o.jpg",
+        "title": "Bad Sister",
+        "type": "movie"
+      },
+      {
+        "id": 652722,
+        "posterPath": "/vOF2dVniPoc2Y5yVG1F3GvbP4Y9.jpg",
+        "title": "In the Arms of an Assassin",
+        "type": "movie"
+      },
+      {
+        "id": 966822,
+        "posterPath": "/8uolIihwip3a0OtQ5gLhjSh8URA.jpg",
+        "title": "Unit 234",
+        "type": "movie"
+      },
+      {
+        "id": 56669,
+        "posterPath": "/gHQCFroGpj3Tj4PIU5qFu3ZnVVu.jpg",
+        "title": "Hider in the House",
+        "type": "movie"
+      },
+      {
+        "id": 531503,
+        "posterPath": "/weAvkxl0dnPevIKD8fwHjiOi6tc.jpg",
+        "title": "Point Blank",
+        "type": "movie"
+      },
+      {
+        "id": 73454,
+        "posterPath": "/nvU6uTwSpMpitM6mnuYXb1LgxxX.jpg",
+        "title": "X",
+        "type": "movie"
+      },
+      {
+        "id": 1093995,
+        "posterPath": "/gKNxccXBO8lAyLIxE9R6kmVI3C2.jpg",
+        "title": "Chief of Station",
+        "type": "movie"
+      },
+      {
+        "id": 127847,
+        "posterPath": "/tMbGH7QCDWlrBUy7202yh2hkbUz.jpg",
+        "title": "7 Boxes",
+        "type": "movie"
+      },
+      {
+        "id": 1371151,
+        "posterPath": "/mMUVnkcx2VawTBJYnnnRN8fxJpb.jpg",
+        "title": "Off the Grid",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Martín Hodara",
+      "César Sodero"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -127,17 +221,49 @@
     }
   ],
   "id": 1620996,
-  "keywords": [],
+  "keywords": [
+    "psychological thriller",
+    "online dating",
+    "romantic thriller"
+  ],
   "languages": [
     {
       "code": "es",
       "name": "Spanish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Luisana Lopilato",
+      "Fabian Novell",
+      "Pedro Merlo"
+    ],
+    "country": "Canada, United States, Argentina",
+    "director": "Martín Hodara",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Thriller"
+    ],
+    "imdbId": "tt37897225",
+    "imdbRating": 5.1,
+    "imdbVotes": 299,
+    "language": "Spanish",
+    "plot": "A reclusive Patagonian millionaire haunted by tragedy meets Lara through a dating app with a mysterious \"blue box.\" She pulls him from isolation, but an anonymous warning about her turns their romance into psychological manipulation.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZGZjYjM1MmUtYTc0Ny00OGRiLWE0MjEtMmMyOWQwYTVjZWI3XkEyXkFqcGc@._V1_QL75_UY562_CR2,0,380,562_.jpg",
+    "released": "17 Apr 2026",
+    "runtimeMinutes": 84,
+    "writers": [
+      "Martín Hodara",
+      "Cesar Sodero"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "La caja azul",
   "overview": "Pablo is a young, wealthy but solitary man traumatized by a fatal car accident. He meets Lara through a dating app tied to an exchange of the titular blue box. As their relationship grows, Lara draws Pablo out of his shell. But an anonymous warning alerts Pablo that Lara may not be all that she seems. What begins as an intimate connection gradually turns into a tense psychological game of cat and mouse, forcing Pablo to confront both his past and the true nature of the woman he is falling in love with.",
-  "popularity": 1.4077,
+  "popularity": 0.9538,
   "posterPath": "/dkIzjzfv7TbXqjbJKM51CZYORaR.jpg",
+  "primaryTrailer": null,
   "rating": 7.1,
   "regionGaps": {
     "AE": {
@@ -163,7 +289,7 @@
   },
   "releaseDates": {},
   "runtime": 84,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Every gift comes with a price.",
   "theatricalDate": null,
@@ -171,6 +297,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 37,
+  "voteCount": 39,
   "watchProviders": {}
 }

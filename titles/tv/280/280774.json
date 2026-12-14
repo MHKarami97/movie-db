@@ -278,7 +278,97 @@
     "imdbId": "tt35049313",
     "wikidataId": "Q131994007"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 39,
+    "homepage": "https://tv.nrk.no/serie/humoretaten/",
+    "lastAirDate": "2026-11-06",
+    "networks": [
+      "NRK1",
+      "NRK TV"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 3814,
+        "posterPath": "/x0yb77hjP0W5bRPJFL0FNMsd5uK.jpg",
+        "title": "All That",
+        "type": "tv"
+      },
+      {
+        "id": 2548,
+        "posterPath": null,
+        "title": "Second City Television",
+        "type": "tv"
+      },
+      {
+        "id": 9895,
+        "posterPath": "/abMymAYr5R1yVeNl9NZs3x27RoY.jpg",
+        "title": "Rowan & Martin's Laugh-In",
+        "type": "tv"
+      },
+      {
+        "id": 4153,
+        "posterPath": "/i2HPl3FFf38Ofg6Y0rkEcsthUZS.jpg",
+        "title": "Not the Nine O'Clock News",
+        "type": "tv"
+      },
+      {
+        "id": 2537,
+        "posterPath": "/v7qGNeI1lEFFTUCPUsxf5WMlist.jpg",
+        "title": "The Fast Show",
+        "type": "tv"
+      },
+      {
+        "id": 2799,
+        "posterPath": "/tz0k6pu7zwIPx7x87nKrWbOaGAk.jpg",
+        "title": "The Catherine Tate Show",
+        "type": "tv"
+      },
+      {
+        "id": 905,
+        "posterPath": "/AcWD8oqasrJCqhRrscVsscp9yL7.jpg",
+        "title": "French & Saunders",
+        "type": "tv"
+      },
+      {
+        "id": 27398,
+        "posterPath": "/3yk06yVkYwbCK7g07iLySU6MWxx.jpg",
+        "title": "Harry Enfield and Chums",
+        "type": "tv"
+      },
+      {
+        "id": 2852,
+        "posterPath": "/7TqlyrCZ5Pk2oQyj2QKI5slcsyQ.jpg",
+        "title": "That Mitchell and Webb Look",
+        "type": "tv"
+      },
+      {
+        "id": 33428,
+        "posterPath": "/lpMdJzQUD0gXafoFo5L92DNg9QU.jpg",
+        "title": "MAD",
+        "type": "tv"
+      },
+      {
+        "id": 3501,
+        "posterPath": "/gNpIKitxIioFlHU0JxOuEMLW4A9.jpg",
+        "title": "The Goodies",
+        "type": "tv"
+      },
+      {
+        "id": 1027,
+        "posterPath": "/dGd9pG4PGzpJbdbPEnFxKrJ24z8.jpg",
+        "title": "The Carol Burnett Show",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 5,
+    "writers": []
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [
     {
@@ -287,7 +377,10 @@
     }
   ],
   "id": 280774,
-  "keywords": [],
+  "keywords": [
+    "parody",
+    "sketch comedy"
+  ],
   "languages": [
     {
       "code": "no",
@@ -330,7 +423,7 @@
   "omdbCheckedAt": 1797133486846,
   "originalTitle": "Humoretaten",
   "overview": "A cast of star comedians joins forces to deliver sharp, fast-paced sketches that lampoon current events and the quirks of everyday life.",
-  "popularity": 3.8055,
+  "popularity": 2.8015,
   "posterPath": "/dLn6CXwVfQTntqQ3066ohAM6LpI.jpg",
   "primaryTrailer": null,
   "rating": 8.3,
@@ -371,7 +464,7 @@
     }
   },
   "runtime": 29,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2025-01-10",

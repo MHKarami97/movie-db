@@ -91,7 +91,110 @@
     "instagramId": "milkygalacticuniverse",
     "twitterId": "MGUJapan"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/wG2VyZvBjXwuZUvqK00UcUNIpCG.jpg",
+      "/dkPrTQYwnvVo4mjMQfx4aVmuwu8.jpg",
+      "/yjFeWaQmg2ociZ51ZBLkaepAlwG.jpg",
+      "/cS2mIeNwi3r9IpSw7VDJhzbTlM1.jpg",
+      "/xC6D5nauVLoJ8DzRgezjHgam3Zu.jpg",
+      "/qBDiCA73VwFOIVnHnGiLYRZuzuG.jpg",
+      "/aEQf76o2cDEpZKoLRXaHVnd2Tat.jpg",
+      "/gti6iu3AENQkiMlsMPKJO9hmg5k.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Yohei Kameyama"
+    ],
+    "homepage": "https://www.netflix.com/title/82703490",
+    "networks": [],
+    "posters": [
+      "/brQf6Odu4S6WzfVLuXLbOcbsOP2.jpg",
+      "/2PzHbEOfCaC2fS8uCfeylySnaUG.jpg",
+      "/6DzPFVFqp27g6s4C1cG7l5qrX77.jpg",
+      "/fWHanYzZJkuNlNqdsROxlEec2jb.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 42979,
+        "posterPath": "/xqMtRaf9n3ohdWhqHPEwmwklWW6.jpg",
+        "title": "Robot Chicken: Star Wars",
+        "type": "movie"
+      },
+      {
+        "id": 20986,
+        "posterPath": "/nNjFlv4mJlkGLzfnLoU68YSy9KH.jpg",
+        "title": "Gurren Lagann The Movie: Childhood's End",
+        "type": "movie"
+      },
+      {
+        "id": 109526,
+        "posterPath": "/50PA7q0cTbDwdzXGlRmpPPIRQWQ.jpg",
+        "title": "Crayon Shinchan the Movie: The Secret Treasure of Buri Buri Kingdom",
+        "type": "movie"
+      },
+      {
+        "id": 13981,
+        "posterPath": "/mxhr2e2Xky4cQ96NpI24xc2GUPn.jpg",
+        "title": "Appleseed: Ex Machina",
+        "type": "movie"
+      },
+      {
+        "id": 127544,
+        "posterPath": "/eBaUVUNAWSOg70TMl7o9K3qSgYO.jpg",
+        "title": "009 Re:Cyborg",
+        "type": "movie"
+      },
+      {
+        "id": 128871,
+        "posterPath": "/3NjKuVRkzHcW1enHw2RGJPT6Ej9.jpg",
+        "title": "Crayon Shinchan the Movie: The Great Adventure in Henderland",
+        "type": "movie"
+      },
+      {
+        "id": 269650,
+        "posterPath": "/yISvzOlV0x1D667oRcUBxxDR0LZ.jpg",
+        "title": "Appleseed Alpha",
+        "type": "movie"
+      },
+      {
+        "id": 154189,
+        "posterPath": "/3nMHUQ15bnxlgdKUl4HLb2p1gac.jpg",
+        "title": "Lupin the Third: Greatest Capers",
+        "type": "movie"
+      },
+      {
+        "id": 45295,
+        "posterPath": "/EoJdu7hyxu73lXKQQrnCxuLoXb.jpg",
+        "title": "Appleseed",
+        "type": "movie"
+      },
+      {
+        "id": 64202,
+        "posterPath": "/8YgqCWC9Vf9732oa4uUcQRR38GC.jpg",
+        "title": "Batman Beyond: The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 323027,
+        "posterPath": "/9EoqQuEZKmQIYjexoUbkxMcMCVr.jpg",
+        "title": "Justice League: Gods and Monsters",
+        "type": "movie"
+      },
+      {
+        "id": 1029119,
+        "posterPath": "/hjVIpMS8gOEaLB87kpgEOqdDCrk.jpg",
+        "title": "Minions & More Volume 1",
+        "type": "movie"
+      }
+    ],
+    "revenue": 3700000,
+    "reviews": [],
+    "writers": [
+      "Yohei Kameyama"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -116,7 +219,19 @@
     }
   ],
   "id": 1598785,
-  "keywords": [],
+  "keywords": [
+    "cyborg",
+    "space",
+    "community service",
+    "cyberpunk",
+    "compilation",
+    "runaway train",
+    "buddy comedy",
+    "edited from tv series",
+    "anime",
+    "trains",
+    "robots"
+  ],
   "languages": [
     {
       "code": "ja",
@@ -148,8 +263,17 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "銀河特急 ミルキー☆サブウェイ 各駅停車劇場行き",
   "overview": "Six delinquents are tasked with cleaning a train as part of a community service program. But when the train suddenly takes off, chaos ensues.",
-  "popularity": 2.8034,
+  "popularity": 3.9984,
   "posterPath": "/brQf6Odu4S6WzfVLuXLbOcbsOP2.jpg",
+  "primaryTrailer": {
+    "key": "5aYkjZYbWX8",
+    "language": "en",
+    "name": "Official Trailer [Subtitled]",
+    "official": true,
+    "publishedAt": "2026-05-19",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 8.6,
   "regionGaps": {
     "AE": {
@@ -179,7 +303,7 @@
     }
   },
   "runtime": 46,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -189,12 +313,15 @@
   "videos": [
     {
       "key": "5aYkjZYbWX8",
+      "language": "en",
       "name": "Official Trailer [Subtitled]",
       "official": true,
+      "publishedAt": "2026-05-19",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 47,
+  "voteCount": 53,
   "watchProviders": {
     "AE": {
       "ads": [],
@@ -207,7 +334,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/movie/1598785/watch?locale=AE",
+      "link": "https://www.themoviedb.org/movie/1598785-yin-he-te-ji-miruki-sabuuei-ge-yi-ting-che-ju-chang-xing-ki/watch?locale=AE",
       "rent": []
     },
     "GB": {
@@ -226,7 +353,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/movie/1598785/watch?locale=GB",
+      "link": "https://www.themoviedb.org/movie/1598785-yin-he-te-ji-miruki-sabuuei-ge-yi-ting-che-ju-chang-xing-ki/watch?locale=GB",
       "rent": []
     },
     "US": {
@@ -245,7 +372,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/movie/1598785/watch?locale=US",
+      "link": "https://www.themoviedb.org/movie/1598785-yin-he-te-ji-miruki-sabuuei-ge-yi-ting-che-ju-chang-xing-ki/watch?locale=US",
       "rent": []
     }
   }

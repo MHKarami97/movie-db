@@ -60,6 +60,48 @@
       "id": 5113278,
       "name": "Nina Filbrandt",
       "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 3888751,
+      "name": "Jannis Hain",
+      "profilePath": "/4XywsZvRMdgbfMwEUSAYQsIILro.jpg"
+    },
+    {
+      "character": "",
+      "id": 1631016,
+      "name": "Dominique Engelhardt",
+      "profilePath": "/ro9gBeUhT6Y9PvyrttuJ6coAdNq.jpg"
+    },
+    {
+      "character": "Eusèbe",
+      "id": 5113279,
+      "name": "Octave Gerbi",
+      "profilePath": null
+    },
+    {
+      "character": "Maître Bonnefoy",
+      "id": 1629370,
+      "name": "Franz Lang",
+      "profilePath": "/jKhOJxFmzfmKC1JDkDFQKt7ww4Z.jpg"
+    },
+    {
+      "character": "Jules",
+      "id": 5378508,
+      "name": "Gaspard Lacorne",
+      "profilePath": "/5fUswzevkR4xcgK0szs6HHQ8Eh.jpg"
+    },
+    {
+      "character": "Henriette",
+      "id": 64012,
+      "name": "Julie Fournier",
+      "profilePath": "/hWnU6Ac63XQU1yYQuncmNyGqmKW.jpg"
+    },
+    {
+      "character": "Jean",
+      "id": 5378510,
+      "name": "Paul Ducloux",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -109,7 +151,108 @@
     "imdbId": "tt36508034",
     "wikidataId": "Q109043201"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/jfffiMPu7xzFbsds9PIUARw7LiQ.jpg",
+      "/gcpJqXvolJSWoEX8tlPfT9HVOwL.jpg",
+      "/nWl7vLDaRvZFYSVuzPGOO0bWeCz.jpg",
+      "/7nBHyibM7De44600boC1qkL4aHo.jpg",
+      "/dxlmwgUOMEaYZ4ctr3QZGtyw7ST.jpg",
+      "/AgRBS93Zwwor6zPll0OBNKSc3Sk.jpg",
+      "/yTnobF9b8S42uY9H8YxiDt9bmEz.jpg"
+    ],
+    "collection": "Les Enfants de la Résistance - Saga",
+    "creators": [],
+    "directors": [
+      "Christophe Barratier"
+    ],
+    "homepage": "https://www.studiocanal.com/title/les-enfants-de-la-resistance-2025",
+    "networks": [],
+    "posters": [
+      "/imsxGd3NaNzdOSZuRCUxDSOU9zU.jpg",
+      "/axeBAp0OeFoS0xzfNYRswkQsj4o.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1437925,
+        "posterPath": "/f3yopLJXRBcPvgkfRji1jloDrxd.jpg",
+        "title": "Moulin",
+        "type": "movie"
+      },
+      {
+        "id": 74945,
+        "posterPath": "/nbHA54dGwlgJ1Fu3fNW3Y9qIOCU.jpg",
+        "title": "War of the Buttons",
+        "type": "movie"
+      },
+      {
+        "id": 1001435,
+        "posterPath": "/lQL0cZvAiAYPHf5hYizmvar1Wzg.jpg",
+        "title": "The Future Awaits",
+        "type": "movie"
+      },
+      {
+        "id": 1079244,
+        "posterPath": "/9WtImcI6k9XOcnPmSeN2Kzpf4ay.jpg",
+        "title": "Bonhoeffer: Pastor. Spy. Assassin",
+        "type": "movie"
+      },
+      {
+        "id": 4708,
+        "posterPath": "/hdlXGmBbfZuF46yVbsZnT2TRAnn.jpg",
+        "title": "Is Paris Burning?",
+        "type": "movie"
+      },
+      {
+        "id": 30432,
+        "posterPath": "/jWlDUuOi1GiCjauunAR2OuDDkst.jpg",
+        "title": "Army of Crime",
+        "type": "movie"
+      },
+      {
+        "id": 18229,
+        "posterPath": "/14s5iMOLt8EboZmnltXjB7g2sap.jpg",
+        "title": "Passage to Marseille",
+        "type": "movie"
+      },
+      {
+        "id": 9289,
+        "posterPath": "/5zmvEofdIlgXrQl9A7e5IOzlnFU.jpg",
+        "title": "The Longest Day",
+        "type": "movie"
+      },
+      {
+        "id": 587563,
+        "posterPath": "/9M8tTHbYFrGxCXxNMvAkvRbhtER.jpg",
+        "title": "Kensuke's Kingdom",
+        "type": "movie"
+      },
+      {
+        "id": 253239,
+        "posterPath": "/p4G0i0a5NJphxCrYOZIrcYlz15O.jpg",
+        "title": "Diplomacy",
+        "type": "movie"
+      },
+      {
+        "id": 842859,
+        "posterPath": "/9bcxbzKTE0bPQCHw5AvXo3in57m.jpg",
+        "title": "The Most Precious of Cargoes",
+        "type": "movie"
+      },
+      {
+        "id": 433694,
+        "posterPath": "/rmpykGuvJznJw4iY4hpVVn5ZDdh.jpg",
+        "title": "Sgt. Stubby: An American Hero",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Christophe Barratier",
+      "Stéphane Keller"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -130,16 +273,50 @@
     }
   ],
   "id": 1309400,
-  "keywords": [],
+  "keywords": [
+    "nazi",
+    "world war ii",
+    "based on comic",
+    "french resistance",
+    "nazi occupation",
+    "occupied france (1940-44)"
+  ],
   "languages": [
     {
       "code": "fr",
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Lucas Hector",
+      "Nina Filbrandt-Spalony",
+      "Octave Gerbi"
+    ],
+    "country": "France",
+    "director": "Christophe Barratier",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "History"
+    ],
+    "imdbId": "tt36508034",
+    "imdbVotes": 80,
+    "language": "French, German",
+    "plot": "During the German occupation in World War II, François, Eusèbe, and Lisa-three brave children-embark on a secret adventure: resisting the Nazis in the very heart of France.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZGNlYTRjZWYtY2U3Yi00ZWI1LThmZGYtOTgwNjIwYjM4MWFiXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "11 Feb 2026",
+    "runtimeMinutes": 101,
+    "writers": [
+      "Christophe Barratier",
+      "Vincent Dugomier",
+      "Benoît Ers"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Les Enfants de la Résistance",
   "overview": "During the German occupation of World War II, François, Eusèbe, and Lisa, three courageous children, embark on a secret adventure: resisting the Nazis in the heart of France. Through sabotage, hidden messages, and perilous escapes, they carry out clandestine actions right under the enemy's nose. Daring and friendship are their only weapons in the fight against injustice.",
-  "popularity": 2.1145,
+  "popularity": 1.1855,
   "posterPath": "/imsxGd3NaNzdOSZuRCUxDSOU9zU.jpg",
   "primaryTrailer": null,
   "rating": 6.4,
@@ -167,7 +344,7 @@
   },
   "releaseDates": {},
   "runtime": 99,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -175,6 +352,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 90,
+  "voteCount": 92,
   "watchProviders": {}
 }

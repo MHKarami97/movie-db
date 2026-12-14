@@ -34,7 +34,7 @@
     {
       "character": "Luo Peiwen",
       "id": 1844395,
-      "name": "Dai Lele",
+      "name": "Lele Dai",
       "profilePath": "/xaiH4RCXfG71uZHNqy8gHFjC4Tw.jpg"
     },
     {
@@ -59,7 +59,37 @@
       "character": "Lao Shao",
       "id": 1134976,
       "name": "Wang Xun",
-      "profilePath": "/gYT2J4xayWd8yaAqG5oGPDfu8ut.jpg"
+      "profilePath": "/QAVczyKtIeEQuKKsLEvu5M299C.jpg"
+    },
+    {
+      "character": "Yashua",
+      "id": 2029011,
+      "name": "Wang Chengsi",
+      "profilePath": "/nIZhWUvPfE7pTnKdlud8iFJdhqQ.jpg"
+    },
+    {
+      "character": "Mr. Yao",
+      "id": 4071374,
+      "name": "Li Sibo",
+      "profilePath": "/3TmdJTzUMPkjlL7ga4isQpr67BC.jpg"
+    },
+    {
+      "character": "Policeman B",
+      "id": 4595952,
+      "name": "Liu Dasuo",
+      "profilePath": "/nYXfpG9koZGaiiicU7tcE6PaYzQ.jpg"
+    },
+    {
+      "character": "Policeman A",
+      "id": 3910024,
+      "name": "Feng Man",
+      "profilePath": "/tncPBRSAfoLS2XbDPmF0WljTYKl.jpg"
+    },
+    {
+      "character": "Pharmacy Cashier",
+      "id": 3842465,
+      "name": "Haiyin Li",
+      "profilePath": "/5JXpLxl0pP9HWXBwtnp0IRVzUN2.jpg"
     }
   ],
   "companies": [
@@ -79,7 +109,104 @@
   "externalIds": {
     "imdbId": "tt39215355"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/a0ua4gW6Znjt11r2DQTapV5VaEz.jpg",
+      "/gbuCIddVf3HxTsePbmVXaQaAhzI.jpg",
+      "/3zKIpDFByuHzOnenr38RwjVnWKy.jpg"
+    ],
+    "collection": "Some Like It Hot Collection",
+    "creators": [],
+    "directors": [
+      "Dong Xu"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 43799,
+        "posterPath": "/gkasJPQy4DtYCtllr68AZjDrJLQ.jpg",
+        "title": "That Uncertain Feeling",
+        "type": "movie"
+      },
+      {
+        "id": 16899,
+        "posterPath": "/1VO09so985ZSbEj0JnuebHMqTip.jpg",
+        "title": "Easy Virtue",
+        "type": "movie"
+      },
+      {
+        "id": 24014,
+        "posterPath": "/yzBniSVhbXrGTRmyAH0k276NFzJ.jpg",
+        "title": "Let's Make Love",
+        "type": "movie"
+      },
+      {
+        "id": 1181678,
+        "posterPath": "/6PQJsmuvSMZQMmlJfTpjIkrizUh.jpg",
+        "title": "¿Quieres ser mi hijo?",
+        "type": "movie"
+      },
+      {
+        "id": 800301,
+        "posterPath": "/uJJYCo87r6qtsaTRENatoYuE9pI.jpg",
+        "title": "What's Love Got to Do with It?",
+        "type": "movie"
+      },
+      {
+        "id": 209406,
+        "posterPath": "/qw3cFdCxLOP4cENuhHemrVzwfOh.jpg",
+        "title": "The Right Kind of Wrong",
+        "type": "movie"
+      },
+      {
+        "id": 627103,
+        "posterPath": "/5NyNfNop1gOLapYUdCA2VwCwbvk.jpg",
+        "title": "Love, Weddings & Other Disasters",
+        "type": "movie"
+      },
+      {
+        "id": 30528,
+        "posterPath": "/qMAvEXDLLhIKJzCSiMUgn1ypsO4.jpg",
+        "title": "Bye Bye Love",
+        "type": "movie"
+      },
+      {
+        "id": 803104,
+        "posterPath": "/mpwXOeSSQdBjUpyQqf6YHYbSTFO.jpg",
+        "title": "Sex Appeal",
+        "type": "movie"
+      },
+      {
+        "id": 284298,
+        "posterPath": "/xVOjVAAuLIqu7xS4RC9vsxxwLqU.jpg",
+        "title": "Breakup Buddies",
+        "type": "movie"
+      },
+      {
+        "id": 843617,
+        "posterPath": "/eA94hAGntLm7Lfol5FQJNxd53Hw.jpg",
+        "title": "Players",
+        "type": "movie"
+      },
+      {
+        "id": 718840,
+        "posterPath": "/qVFfofTQCaoru8oiaOGW0G4YSwQ.jpg",
+        "title": "A Nice Girl Like You",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Wang Xiaoai",
+      "Dong Xu",
+      "周稷之",
+      "朱尔可",
+      "费达未",
+      "元春"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": 27,
   "genres": [
     {
@@ -100,13 +227,41 @@
     },
     {
       "code": "zh",
-      "name": "Mandarin"
+      "name": "Chinese"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Yang Xiao",
+      "Zhuo Tan",
+      "Lun Ai"
+    ],
+    "country": "China",
+    "director": "Dong Xu",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt39215355",
+    "imdbVotes": 30,
+    "language": "Mandarin",
+    "plot": "A middle-aged couple, Tian Shaoji and Shao Meizhen, who have been married for 15 years. They tries to rekindle their love, but with the help of their friends, their methods become increasingly outrageous.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDE1MmU2YmItMjRiOS00ZDc0LTg4NzMtNGRhODE0ZmYxMjVkXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "27 Dec 2025",
+    "runtimeMinutes": 98,
+    "writers": [
+      "Yuan Chun",
+      "Xiaoai Wang",
+      "Dong Xu"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "情圣3",
   "overview": "A man who believes his marriage is perfect faces a misunderstanding that erupts years of hidden conflicts, ultimately finding true marital harmony through self-change.",
-  "popularity": 1.0958,
+  "popularity": 3.1942,
   "posterPath": "/p3sdbpDWYdOkrSkAnNydcwH7cvJ.jpg",
+  "primaryTrailer": null,
   "rating": 5.1,
   "regionGaps": {
     "AE": {
@@ -138,7 +293,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2025-12-27",

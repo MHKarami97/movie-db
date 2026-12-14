@@ -18,7 +18,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2015-06-21",
@@ -30,7 +30,7 @@
         "name": "AFC Champions vs. NFC Champions",
         "overview": "Hosted by Steve Harvey, the competition heats up as champions of the American Football Conference and National Football Conference go head-to-head for the grand prize.",
         "stillPath": "/ilsR3IRZkHgtbI5l8VvUNZGHXvk.jpg",
-        "voteAverage": 8
+        "voteAverage": 4.5
       },
       {
         "airDate": "2026-07-16",
@@ -38,7 +38,7 @@
         "name": "Sheila E. vs. En Vogue and Lisa Lisa vs. Taylor Dayne",
         "overview": "Hosted by Steve Harvey, it’s a musical throwback, featuring singer-songwriter Sheila E. facing off against girl group En Vogue, followed by singers Lisa Lisa and Taylor Dayne who battle it out for their selected charities.",
         "stillPath": "/isGhRtkrtMuX9o7koDv0erdrD3i.jpg",
-        "voteAverage": 7
+        "voteAverage": 4
       },
       {
         "airDate": "2026-07-23",
@@ -46,7 +46,7 @@
         "name": "Dave Portnoy & Barstool Sports vs Cooper Flagg and Team USA Women's Hockey vs Team USA Men's Hockey",
         "overview": "",
         "stillPath": null,
-        "voteAverage": 7
+        "voteAverage": 4
       },
       {
         "airDate": "2026-07-30",
@@ -54,7 +54,7 @@
         "name": "2 Chainz vs Eric André and Zac Brown & Kendra Scott vs Mickey Guyton",
         "overview": "",
         "stillPath": null,
-        "voteAverage": 7
+        "voteAverage": 4
       },
       {
         "airDate": "2026-08-06",
@@ -70,13 +70,21 @@
         "name": "Nicole Byer vs. Margaret Cho and Kathy Hilton vs. Da Brat",
         "overview": "Celebrity contestants Nicole Byer, Margaret Cho, Kathy Hilton and Da Brat.",
         "stillPath": null,
-        "voteAverage": 7
+        "voteAverage": 4
       },
       {
         "airDate": "2026-08-20",
         "episodeNumber": 7,
         "name": "Bow Wow vs. Rickey Smiley and Steve Aoki vs. Joel Kim Booster",
         "overview": "Celebrity contestants Bow Wow, Rickey Smiley, Steve Aoki and Joel Kim Booster.",
+        "stillPath": null,
+        "voteAverage": 3.5
+      },
+      {
+        "airDate": "2026-12-03",
+        "episodeNumber": 8,
+        "name": "American Idol Men vs. American Idol Women",
+        "overview": "The best of \"American Idol\" alumni compete for their selected charities.",
         "stillPath": null,
         "voteAverage": 6
       }
@@ -89,7 +97,115 @@
     "twitterId": "FamilyFeudABC",
     "wikidataId": "Q5057729"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/zCHxV4Ldj4IwgzOITBQrKNnizru.jpg",
+      "/rpqxWgCWwkLhpr0pSwZvPRows1D.jpg",
+      "/6GHSdoKKr8rua9FcGULbSABcrUv.jpg",
+      "/bGJZAv80OfU0DVGBS0eIJVSv2h7.jpg",
+      "/gSh68lHlRLxD31IGILhZ5iW9xXm.jpg",
+      "/p6SFZRXOs1e5HKcZt5jP1plgxTu.jpg",
+      "/hGiG6dA3xKUkEkeefYCnvBi3bwh.jpg",
+      "/7VOr7A6kDqw0slh3CPGesavJ40t.jpg"
+    ],
+    "certification": "TV-PG",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 121,
+    "homepage": "https://abc.go.com/shows/celebrity-family-feud",
+    "lastAirDate": "2026-12-03",
+    "networks": [
+      "ABC"
+    ],
+    "posters": [
+      "/peOOcVU2GxYTAMNGPAr5NkCxBGe.jpg",
+      "/s9rThMHuQGN0iTNO3Ya6DcV98ku.jpg",
+      "/xMH0eIkUKenpHSxMrGFqLbHP9MQ.jpg",
+      "/kTQ8w1eDL2VQ9SbSgAF6Ar8j1dm.jpg",
+      "/8CLGzggiCs3ecn8CnRDk30lg9eU.jpg",
+      "/xKcY9b2XTS5cQmJ6DW4WsnyUdt5.jpg",
+      "/ylt6w9U9JVD4Ma5HMUeY9Z6csw5.jpg",
+      "/lh27yhtYscunVXG0ZhwNvmgSY7F.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 76912,
+        "posterPath": "/4LpkmwUrtLFoVoR0HqIXgweLfQT.jpg",
+        "title": "Celebrity Big Brother",
+        "type": "tv"
+      },
+      {
+        "id": 204082,
+        "posterPath": "/eAjXAgdjPMZH9Ugub7XYPowFoS1.jpg",
+        "title": "Squid Game: The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 1508,
+        "posterPath": "/iisHVZ6we56PE4BcV1csB46SbiG.jpg",
+        "title": "Dancing with the Stars",
+        "type": "tv"
+      },
+      {
+        "id": 40290,
+        "posterPath": "/42gO1qCC6GPtHKNXvOdhunhzyS3.jpg",
+        "title": "MasterChef",
+        "type": "tv"
+      },
+      {
+        "id": 18204,
+        "posterPath": "/815ZTqNbTgHAD4PLcJstErZQwKj.jpg",
+        "title": "The Real Housewives of New Jersey",
+        "type": "tv"
+      },
+      {
+        "id": 72095,
+        "posterPath": "/jJ7rgZSPSRKvZKITrC9moKZi72J.jpg",
+        "title": "Fear Factor",
+        "type": "tv"
+      },
+      {
+        "id": 32390,
+        "posterPath": "/8ktaCSlCgGDMFzgdYc1LYF6CiWq.jpg",
+        "title": "The Real Housewives of Beverly Hills",
+        "type": "tv"
+      },
+      {
+        "id": 41822,
+        "posterPath": "/z61ri5TRlMCdFLlcdOnyQt4OzAd.jpg",
+        "title": "Top Chef",
+        "type": "tv"
+      },
+      {
+        "id": 6582,
+        "posterPath": "/xFWYHXAXrVl1AD9WLOcl7ip3r3Y.jpg",
+        "title": "American Gladiators",
+        "type": "tv"
+      },
+      {
+        "id": 3976,
+        "posterPath": "/e4JAJ3UGBmAshXQG69uH9AgnZkp.jpg",
+        "title": "So You Think You Can Dance",
+        "type": "tv"
+      },
+      {
+        "id": 1549,
+        "posterPath": "/nO1dO7DjG9A3FyiJWSMo0GoaKQW.jpg",
+        "title": "WWE Friday Night SmackDown",
+        "type": "tv"
+      },
+      {
+        "id": 2024,
+        "posterPath": "/oHGpB5zv3CGar9Xhe1Trrv6uh03.jpg",
+        "title": "The People's Court",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 12,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -98,7 +214,10 @@
     }
   ],
   "id": 82108,
-  "keywords": [],
+  "keywords": [
+    "game show",
+    "celebrity"
+  ],
   "languages": [
     {
       "code": "en",
@@ -106,11 +225,11 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-08-20",
-    "episodeNumber": 7,
-    "id": 7687625,
-    "name": "Bow Wow vs. Rickey Smiley and Steve Aoki vs. Joel Kim Booster",
-    "overview": "Celebrity contestants Bow Wow, Rickey Smiley, Steve Aoki and Joel Kim Booster.",
+    "airDate": "2026-12-03",
+    "episodeNumber": 8,
+    "id": 8193023,
+    "name": "American Idol Men vs. American Idol Women",
+    "overview": "The best of \"American Idol\" alumni compete for their selected charities.",
     "seasonNumber": 12
   },
   "nextEpisodeToAir": null,
@@ -129,9 +248,10 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Celebrity Family Feud",
   "overview": "Celebrity Family Feud pits celebrities and their families against each other in a contest to name the most popular responses to survey-type questions posed to 100 people.",
-  "popularity": 42.8712,
+  "popularity": 18.8941,
   "posterPath": "/peOOcVU2GxYTAMNGPAr5NkCxBGe.jpg",
-  "rating": 7.7,
+  "primaryTrailer": null,
+  "rating": 7.4,
   "regionGaps": {
     "AE": {
       "digitalDate": "2015-06-21",
@@ -169,7 +289,7 @@
     }
   },
   "runtime": 42,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2015-06-21",
@@ -261,7 +381,7 @@
     },
     {
       "airDate": "2026-07-09",
-      "episodeCount": 7,
+      "episodeCount": 8,
       "name": "Season 12",
       "overview": "",
       "posterPath": null,
@@ -275,7 +395,7 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 45,
+  "voteCount": 47,
   "watchProviders": {
     "GB": {
       "ads": [],

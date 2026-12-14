@@ -60,6 +60,12 @@
       "id": 5241965,
       "name": "Petros Triandafyllopoulos",
       "profilePath": null
+    },
+    {
+      "character": "Elissavet",
+      "id": 1330421,
+      "name": "Mary Vidali",
+      "profilePath": "/1qlXTCXptcpJ8bGd8YoD7xGZwek.jpg"
     }
   ],
   "companies": [
@@ -79,7 +85,98 @@
   "externalIds": {
     "imdbId": "tt38985231"
   },
-  "fetchedAt": 1796307586570,
+  "extra": {
+    "backdrops": [
+      "/l7WCIvRxxx0GkprCTx6DvvPfX5O.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Yiannis Stravolaimos"
+    ],
+    "networks": [],
+    "posters": [
+      "/7XssbLErn7ulmWzaoodz7eKx1JA.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 782936,
+        "posterPath": "/3FPnDTlX0LsaU4VD5mc82BMbchA.jpg",
+        "title": "Nocebo",
+        "type": "movie"
+      },
+      {
+        "id": 999205,
+        "posterPath": "/8ZfKo5349nEssW0n2wqNf4vPtbZ.jpg",
+        "title": "Stowaway",
+        "type": "movie"
+      },
+      {
+        "id": 404733,
+        "posterPath": "/a0hTRjis1cxwmjOuBaS7WdDG3dj.jpg",
+        "title": "Overdrive",
+        "type": "movie"
+      },
+      {
+        "id": 916605,
+        "posterPath": "/bSqpOGzaKBdGkBLmcm1JJIVryYy.jpg",
+        "title": "The Infernal Machine",
+        "type": "movie"
+      },
+      {
+        "id": 27590,
+        "posterPath": "/8qHvL1w0NYemVeppB1UKlAd1pS0.jpg",
+        "title": "Gotcha!",
+        "type": "movie"
+      },
+      {
+        "id": 13252,
+        "posterPath": "/8KhDbFg9STRlvrOLvaQ7PjOo7XT.jpg",
+        "title": "Cleaner",
+        "type": "movie"
+      },
+      {
+        "id": 1000475,
+        "posterPath": "/bAKCbByXeZ9UyFKIR04ry4fCQX3.jpg",
+        "title": "River Wild",
+        "type": "movie"
+      },
+      {
+        "id": 695282,
+        "posterPath": "/16JXKkATNiSKouOhxyg9lkHBag9.jpg",
+        "title": "Take Back",
+        "type": "movie"
+      },
+      {
+        "id": 1172009,
+        "posterPath": "/kn28W24slBLyGr8ZIZnxNE5YZrY.jpg",
+        "title": "The Black Book",
+        "type": "movie"
+      },
+      {
+        "id": 71373,
+        "posterPath": "/y7SL4Tl0I2iv6sCZuKYNluTEtJz.jpg",
+        "title": "Black Rainbow",
+        "type": "movie"
+      },
+      {
+        "id": 862552,
+        "posterPath": "/1VtHaELqLMovl8EueBWHDtihhzF.jpg",
+        "title": "The Ritual Killer",
+        "type": "movie"
+      },
+      {
+        "id": 17131,
+        "posterPath": "/wMUEEEdqKWIN9BxcSFx3dlFb7i1.jpg",
+        "title": "The Glass Key",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Yiannis Stravolaimos"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -105,8 +202,9 @@
   ],
   "originalTitle": "Κατοχή",
   "overview": "Odysseas Zervas, a grieving painter plagued by visions, confronts a sinister figure who mirrors his fears. As reality dissolves, his family seeks help, while a monk races to save him from a spiritual force that claims both sanity and soul.",
-  "popularity": 0.6284,
+  "popularity": 0.9105,
   "posterPath": "/7XssbLErn7ulmWzaoodz7eKx1JA.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -132,8 +230,8 @@
   },
   "releaseDates": {},
   "runtime": 170,
-  "schemaVersion": 2,
-  "status": "Released",
+  "schemaVersion": 5,
+  "status": "Post Production",
   "tagline": "",
   "theatricalDate": null,
   "title": "POSSESSION: The Darkness Within",

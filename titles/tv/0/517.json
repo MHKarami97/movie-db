@@ -21,14 +21,14 @@
     },
     {
       "id": 224652,
-      "logoPath": null,
+      "logoPath": "/t9UwIe639kZwLUesxXe6myXSsGJ.png",
       "name": "Lionsgate Alternative Television"
     }
   ],
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2005-01-17",
@@ -147,7 +147,118 @@
     "twitterId": "UltimateFighter",
     "wikidataId": "Q2072393"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/n2sp8LcMza8lK83Q4BatOc4zgrM.jpg",
+      "/pbdOYoMXNy92KxaoAhrHYchV6Pg.jpg",
+      "/9Cfc267EbeQrtJSlSYv7jvGDUZd.jpg",
+      "/jGWGm5c7cK042VqozW79GF1xVFh.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [
+      "Dana White",
+      "Frank Fertitta III"
+    ],
+    "directors": [],
+    "episodesCount": 455,
+    "homepage": "https://www.paramountplus.com/shows/the-ultimate-fighter",
+    "lastAirDate": "2026-09-01",
+    "networks": [
+      "ESPN",
+      "Spike",
+      "ESPN2",
+      "FX",
+      "FS1",
+      "ESPN+",
+      "Paramount+",
+      "ESPN Deportes"
+    ],
+    "posters": [
+      "/8dAOUHYn1R98IK6RiO243kLSwuV.jpg",
+      "/k3NlkqDeYmKTsx7QIQWjXXo0DeW.jpg",
+      "/hq5bL4P0UQNUhMOecYalDJgvN6I.jpg",
+      "/xHiRPVTbDpqoNRjxWyrxKcijCS7.jpg",
+      "/l37MccICIs4qUfRlgLPS1XJpD1w.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1549,
+        "posterPath": "/nO1dO7DjG9A3FyiJWSMo0GoaKQW.jpg",
+        "title": "WWE Friday Night SmackDown",
+        "type": "tv"
+      },
+      {
+        "id": 6582,
+        "posterPath": "/xFWYHXAXrVl1AD9WLOcl7ip3r3Y.jpg",
+        "title": "American Gladiators",
+        "type": "tv"
+      },
+      {
+        "id": 3976,
+        "posterPath": "/e4JAJ3UGBmAshXQG69uH9AgnZkp.jpg",
+        "title": "So You Think You Can Dance",
+        "type": "tv"
+      },
+      {
+        "id": 71957,
+        "posterPath": "/syR1jnNWkCBKVjPXA2FmCcdXxJI.jpg",
+        "title": "World of Dance",
+        "type": "tv"
+      },
+      {
+        "id": 204082,
+        "posterPath": "/eAjXAgdjPMZH9Ugub7XYPowFoS1.jpg",
+        "title": "Squid Game: The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 41822,
+        "posterPath": "/z61ri5TRlMCdFLlcdOnyQt4OzAd.jpg",
+        "title": "Top Chef",
+        "type": "tv"
+      },
+      {
+        "id": 1508,
+        "posterPath": "/iisHVZ6we56PE4BcV1csB46SbiG.jpg",
+        "title": "Dancing with the Stars",
+        "type": "tv"
+      },
+      {
+        "id": 32390,
+        "posterPath": "/8ktaCSlCgGDMFzgdYc1LYF6CiWq.jpg",
+        "title": "The Real Housewives of Beverly Hills",
+        "type": "tv"
+      },
+      {
+        "id": 72095,
+        "posterPath": "/jJ7rgZSPSRKvZKITrC9moKZi72J.jpg",
+        "title": "Fear Factor",
+        "type": "tv"
+      },
+      {
+        "id": 17562,
+        "posterPath": "/h153yXT3KeNBM7nzCjkfn8qIBr9.jpg",
+        "title": "Rob Dyrdek's Fantasy Factory",
+        "type": "tv"
+      },
+      {
+        "id": 2024,
+        "posterPath": "/oHGpB5zv3CGar9Xhe1Trrv6uh03.jpg",
+        "title": "The People's Court",
+        "type": "tv"
+      },
+      {
+        "id": 210939,
+        "posterPath": "/dmZG1YVYLnRARzAZYFExJltQigy.jpg",
+        "title": "The Mole",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 34,
+    "writers": []
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -156,7 +267,11 @@
     }
   ],
   "id": 517,
-  "keywords": [],
+  "keywords": [
+    "mixed martial arts (mma)",
+    "professional sports",
+    "sports show"
+  ],
   "languages": [
     {
       "code": "es",
@@ -205,8 +320,9 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "The Ultimate Fighter",
   "overview": "The next generation of UFC stars are produced in an intense elimination tournament that separates the contenders from the pretenders.",
-  "popularity": 60.9256,
+  "popularity": 29.7928,
   "posterPath": "/8dAOUHYn1R98IK6RiO243kLSwuV.jpg",
+  "primaryTrailer": null,
   "rating": 6.6,
   "regionGaps": {
     "AE": {
@@ -245,7 +361,7 @@
     }
   },
   "runtime": 60,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2010-06-16",
@@ -537,8 +653,11 @@
   "videos": [
     {
       "key": "45Wz29nTe74",
+      "language": "en",
       "name": "The Ultimate Fighter: Through the Years",
       "official": false,
+      "publishedAt": "2020-12-27T14:00:02.000Z",
+      "size": 1080,
       "type": "Featurette"
     }
   ],

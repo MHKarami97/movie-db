@@ -5,7 +5,7 @@
       "character": "",
       "id": 1886352,
       "name": "Vivien Rujder",
-      "profilePath": "/uUpkcezKqVLkUCDESxSF3vONFbo.jpg"
+      "profilePath": "/g72IxcGE1jGM5Us5GV6pNdTdsBu.jpg"
     },
     {
       "character": "",
@@ -60,6 +60,30 @@
       "id": 2760585,
       "name": "Barna Bányai Kelemen",
       "profilePath": "/4OQ6m5ZGBGaAmQtiaFOdlHhdDK9.jpg"
+    },
+    {
+      "character": "",
+      "id": 1402483,
+      "name": "Mariann Falusi",
+      "profilePath": "/j75ULl7GWyIyM6gNdVeH3c6I4FQ.jpg"
+    },
+    {
+      "character": "",
+      "id": 4564894,
+      "name": "Andrea Szulák",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 4570123,
+      "name": "Várkonyi Andrea",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6006215,
+      "name": "Szabó Kimmel Gazsi",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -80,7 +104,99 @@
     "imdbId": "tt38508942",
     "wikidataId": "Q138546275"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/oBQ7OXN0FhFs0nt8hdVIaSnucWP.jpg",
+      "/ygk173VdQGCkMXEe5tuZ9GxLg36.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Dániel Tiszeker"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 74510,
+        "posterPath": "/jk7C5sIDHSGiJjBQz6bmPNP1WOF.jpg",
+        "title": "Kevin Hart: Laugh at My Pain",
+        "type": "movie"
+      },
+      {
+        "id": 444705,
+        "posterPath": "/lFGP9COk4X3sBqrkUpbQ78GdnZm.jpg",
+        "title": "Dave Chappelle: The Age of Spin",
+        "type": "movie"
+      },
+      {
+        "id": 699198,
+        "posterPath": "/xEgv1ZupccVoMQ2ZCEWuO4GdjI.jpg",
+        "title": "Jimmy O. Yang: Good Deal",
+        "type": "movie"
+      },
+      {
+        "id": 14244,
+        "posterPath": "/cIuIOVRl558GziBkX3GbpsVGaik.jpg",
+        "title": "Chris Rock: Kill the Messenger",
+        "type": "movie"
+      },
+      {
+        "id": 671652,
+        "posterPath": "/k3dWZYGa0Tq1mdOUrUXTF7i2n3z.jpg",
+        "title": "Taylor Tomlinson: Quarter-Life Crisis",
+        "type": "movie"
+      },
+      {
+        "id": 65215,
+        "posterPath": "/pgbMydwYuHlGcaASQMA963qpSH3.jpg",
+        "title": "Stewie Griffin: The Untold Story",
+        "type": "movie"
+      },
+      {
+        "id": 18391,
+        "posterPath": "/nREZhCfkUgl6XqMZAvd6DCbVj2c.jpg",
+        "title": "Easy Money",
+        "type": "movie"
+      },
+      {
+        "id": 101449,
+        "posterPath": "/weUy08h9xGNKutN608aqFWJDM9O.jpg",
+        "title": "Jim Gaffigan: Mr. Universe",
+        "type": "movie"
+      },
+      {
+        "id": 429801,
+        "posterPath": "/eOgTfgiIbrqVB9Ll0T5PtOD8RGb.jpg",
+        "title": "Gabriel Iglesias: I'm Sorry for What I Said When I Was Hungry",
+        "type": "movie"
+      },
+      {
+        "id": 220153,
+        "posterPath": "/ujAXTyuFXmPrfw1Jvt3iM37cHl9.jpg",
+        "title": "Iliza Shlesinger: War Paint",
+        "type": "movie"
+      },
+      {
+        "id": 230158,
+        "posterPath": "/rGkwXZEP1zLV6HBSbDBjxi8wXCH.jpg",
+        "title": "Aziz Ansari: Buried Alive",
+        "type": "movie"
+      },
+      {
+        "id": 931461,
+        "posterPath": "/9bUsa318eCnztKZlcG86s8xk9Rk.jpg",
+        "title": "American Dreamer",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Dubinyák Réka",
+      "Fanni Szántó",
+      "Adam Abraham"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -89,18 +205,56 @@
     }
   ],
   "id": 1555243,
-  "keywords": [],
+  "keywords": [
+    "hungarian",
+    "comedy"
+  ],
   "languages": [
     {
       "code": "hu",
       "name": "Hungarian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Anita Ábel",
+      "Barna Bányai Kelemen",
+      "Mariann Falusi"
+    ],
+    "country": "Hungary",
+    "director": "Dániel Tiszeker",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt38508942",
+    "imdbVotes": 73,
+    "plot": "Eszter is a successful actress who unexpectedly suffers an accident and suffers amnesia. It turns out that reality has been mixed up in her head: she believes that she lives in the nineties, is a hairdresser and is searching for t...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMWVkZTQyNzctMmIwZC00MTlmLTkyMTQtYWY3NzM4MjU4MDM5XkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "12 Feb 2026",
+    "runtimeMinutes": 93,
+    "writers": [
+      "Ádám Ábrahám",
+      "Réka Dubinyák",
+      "Juli Jakab"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Beléd estem",
   "overview": "Eszter is a successful actress who unexpectedly suffers an accident and suffers amnesia. It turns out that reality has been mixed up in her head: she believes that she lives in the nineties, is a hairdresser and is searching for the One.",
-  "popularity": 0.3659,
+  "popularity": 1.2113,
   "posterPath": "/UBgJSobonODDgbDUoGgEDprnsM.jpg",
-  "rating": 4.2,
+  "primaryTrailer": {
+    "key": "CJMpgxetaVQ",
+    "language": "en",
+    "name": "Beléd estem (12E) - #1 előzetes",
+    "official": true,
+    "publishedAt": "2025-09-29",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 4.3,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -129,7 +283,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-02-12",
@@ -139,11 +293,14 @@
   "videos": [
     {
       "key": "CJMpgxetaVQ",
+      "language": "en",
       "name": "Beléd estem (12E) - #1 előzetes",
       "official": true,
+      "publishedAt": "2025-09-29",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 5,
+  "voteCount": 6,
   "watchProviders": {}
 }

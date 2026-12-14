@@ -60,6 +60,60 @@
       "id": 4897977,
       "name": "Larissa Goyco",
       "profilePath": "/fho8IbevmbdTlMrTl3k229pvlOA.jpg"
+    },
+    {
+      "character": "Cuñada",
+      "id": 4052155,
+      "name": "Azucena Acevedo",
+      "profilePath": "/gpLH0NPv245LdI0igoW2cwZUtiZ.jpg"
+    },
+    {
+      "character": "Ricardo Alejandro",
+      "id": 5947336,
+      "name": "Casio Figueroa",
+      "profilePath": null
+    },
+    {
+      "character": "Doctor 2 ISSTE",
+      "id": 1120515,
+      "name": "José María Negri",
+      "profilePath": null
+    },
+    {
+      "character": "Doctor Fertilidad",
+      "id": 5322545,
+      "name": "Juan Pablo Olivares",
+      "profilePath": null
+    },
+    {
+      "character": "Abuelita Alejandra",
+      "id": 3291882,
+      "name": "Carmen Vera",
+      "profilePath": null
+    },
+    {
+      "character": "Enfermera 1",
+      "id": 6409731,
+      "name": "Mariela Rueda",
+      "profilePath": null
+    },
+    {
+      "character": "Enfermera 2",
+      "id": 4624284,
+      "name": "Coral Echeverría",
+      "profilePath": null
+    },
+    {
+      "character": "Reportera",
+      "id": 5718886,
+      "name": "Tessie Ortega",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 17687,
+      "name": "Mayra Sérbulo",
+      "profilePath": "/m4KqGu9SHxccOk2fLOPzuYLftB0.jpg"
     }
   ],
   "companies": [
@@ -89,7 +143,107 @@
     "imdbId": "tt33565722",
     "wikidataId": "Q140771576"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/jJ3SrQoGsCa6xMfbfgB19OazGwX.jpg",
+      "/zzDwLFyPPfQkPRENNWcVUPC0TLN.jpg",
+      "/msyDkq1hCEsaUcgoljtfUBC3dtS.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Maite Alberdi"
+    ],
+    "homepage": "https://www.netflix.com/title/81712344",
+    "networks": [],
+    "posters": [
+      "/kH2SrPtJY2GS8V3JuRc4QluNdlK.jpg",
+      "/4ALVUEb2PCIFDNCD88xTFJFCJ3q.jpg",
+      "/OP9GDVWBKdWW6xsrPw8bq1hEjQ.jpg",
+      "/1E3ambFp8mGs3NYN1MK89nklu76.jpg",
+      "/pe09ConOfPq8v2bfKBvv0M7HNgS.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 147778,
+        "posterPath": "/kWEPPZKsF3OFNZgyEoFc56I3VOr.jpg",
+        "title": "Showrunners: The Art of Running a TV Show",
+        "type": "movie"
+      },
+      {
+        "id": 14543,
+        "posterPath": "/fNG2JOskhQnttmAaj2knM5h59Io.jpg",
+        "title": "The Matrix Revisited",
+        "type": "movie"
+      },
+      {
+        "id": 603106,
+        "posterPath": "/dfxi1TZ5OwYMoz4OWjuQlcxI3VQ.jpg",
+        "title": "Capital in the Twenty-First Century",
+        "type": "movie"
+      },
+      {
+        "id": 1461714,
+        "posterPath": "/6KpfMouMavYr1UwTz6612YhYjbs.jpg",
+        "title": "My Mom Jayne",
+        "type": "movie"
+      },
+      {
+        "id": 575169,
+        "posterPath": "/ye4XXk8SZeQYhq1RsdMx3kyPHEA.jpg",
+        "title": "Dirty John: The Dirty Truth",
+        "type": "movie"
+      },
+      {
+        "id": 923632,
+        "posterPath": "/iLUSFjdavIf0SrP7ldoQ1xomQVC.jpg",
+        "title": "The Tinder Swindler",
+        "type": "movie"
+      },
+      {
+        "id": 13364,
+        "posterPath": "/4FSBT712p6OwawSqLCkloNSqMaM.jpg",
+        "title": "Deliver Us from Evil",
+        "type": "movie"
+      },
+      {
+        "id": 566228,
+        "posterPath": "/u21ImPnHHX2SFgkdHIjwlpEwRux.jpg",
+        "title": "The Inventor: Out for Blood in Silicon Valley",
+        "type": "movie"
+      },
+      {
+        "id": 788610,
+        "posterPath": "/eWNK3XH1W8cVDVLeysQ5snCMqxW.jpg",
+        "title": "Fake Famous",
+        "type": "movie"
+      },
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Julian Loyola",
+      "Esteban Student"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": 6,
   "genres": [
     {
@@ -98,18 +252,66 @@
     }
   ],
   "id": 1616131,
-  "keywords": [],
+  "keywords": [
+    "mexico",
+    "deceived husband",
+    "in-laws",
+    "motherhood",
+    "fake pregnancy",
+    "social pressure"
+  ],
   "languages": [
     {
       "code": "es",
       "name": "Spanish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Ana Celeste",
+      "Armando Espitia",
+      "Ángeles Cruz"
+    ],
+    "awards": "1 nomination total",
+    "country": "Mexico",
+    "director": "Maite Alberdi",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Documentary",
+      "Biography",
+      "Crime"
+    ],
+    "imdbId": "tt33565722",
+    "imdbRating": 6,
+    "imdbVotes": 957,
+    "language": "Spanish",
+    "plot": "Desperate to become a mother Alejandra fakes a pregnancy. The simple lie spirals into a months-long charade before her husband and family, trapping her in deception that pushes her to cross an irreversible line.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTgzYWY0ODItYjQzZC00ODg0LTgyZmUtMWZhZTQ3YTNlYmU3XkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "rated": "R",
+    "released": "13 Aug 2026",
+    "rtScore": 82,
+    "runtimeMinutes": 96,
+    "writers": [
+      "Julian Loyola",
+      "Esteban Student"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Un hijo propio",
   "overview": "Desperate for a baby and burdened by family and societal expectations, a woman fakes a pregnancy and gets tangled in a crime.",
-  "popularity": 1.7624,
+  "popularity": 2.8642,
   "posterPath": "/kH2SrPtJY2GS8V3JuRc4QluNdlK.jpg",
-  "rating": 8.6,
+  "primaryTrailer": {
+    "key": "8bggMB_AzEY",
+    "language": "en",
+    "name": "Official Trailer [Subtitled]",
+    "official": true,
+    "publishedAt": "2026-07-15",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 8.7,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -143,7 +345,7 @@
     }
   },
   "runtime": 96,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-08-07",
@@ -153,12 +355,15 @@
   "videos": [
     {
       "key": "8bggMB_AzEY",
+      "language": "en",
       "name": "Official Trailer [Subtitled]",
       "official": true,
+      "publishedAt": "2026-07-15",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 86,
+  "voteCount": 88,
   "watchProviders": {
     "AE": {
       "ads": [],

@@ -30,7 +30,100 @@
   "externalIds": {
     "imdbId": "tt50828463"
   },
-  "fetchedAt": 1795640243421,
+  "extra": {
+    "backdrops": [
+      "/d7iRfSCWnJZpB05wLEvedMMNDzA.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Ryan Polito"
+    ],
+    "homepage": "https://www.netflix.com/title/81735281",
+    "networks": [],
+    "posters": [
+      "/aqm45GsPV9G2tKJJivOaNOPYxIi.jpg",
+      "/fho1KwBlnQZjnup5LYNLxEGkGpn.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 74510,
+        "posterPath": "/jk7C5sIDHSGiJjBQz6bmPNP1WOF.jpg",
+        "title": "Kevin Hart: Laugh at My Pain",
+        "type": "movie"
+      },
+      {
+        "id": 590872,
+        "posterPath": "/cGGBMp1VD2LhfKsoQbFAoz4hFmv.jpg",
+        "title": "Nate Bargatze: The Tennessee Kid",
+        "type": "movie"
+      },
+      {
+        "id": 444705,
+        "posterPath": "/lFGP9COk4X3sBqrkUpbQ78GdnZm.jpg",
+        "title": "Dave Chappelle: The Age of Spin",
+        "type": "movie"
+      },
+      {
+        "id": 185744,
+        "posterPath": "/uG7J72qZo8fUht8wE6xzjhzVjVi.jpg",
+        "title": "Amy Schumer: Mostly Sex Stuff",
+        "type": "movie"
+      },
+      {
+        "id": 23319,
+        "posterPath": "/jffjpqXw6W9x6etUSYBkMPEQWRY.jpg",
+        "title": "Jerry Seinfeld: I'm Telling You for the Last Time",
+        "type": "movie"
+      },
+      {
+        "id": 444706,
+        "posterPath": "/jaHuxnzJy616w4Muv2NxZgQ9fUu.jpg",
+        "title": "Dave Chappelle: Deep in the Heart of Texas",
+        "type": "movie"
+      },
+      {
+        "id": 45523,
+        "posterPath": "/8mJMrrT4tkfZLMFvKQ0Hq6jlXbp.jpg",
+        "title": "Louis C.K.: Hilarious",
+        "type": "movie"
+      },
+      {
+        "id": 699198,
+        "posterPath": "/xEgv1ZupccVoMQ2ZCEWuO4GdjI.jpg",
+        "title": "Jimmy O. Yang: Good Deal",
+        "type": "movie"
+      },
+      {
+        "id": 289339,
+        "posterPath": "/ijpc2gcdK5xrBX8uMYefh2S5378.jpg",
+        "title": "Chelsea Peretti: One of the Greats",
+        "type": "movie"
+      },
+      {
+        "id": 573910,
+        "posterPath": "/lqQjWdZeh3lpCn5KgmiNZFU1ViX.jpg",
+        "title": "Ray Romano: Right Here, Around the Corner",
+        "type": "movie"
+      },
+      {
+        "id": 505159,
+        "posterPath": "/AdL5Vu9GcBlyC9T9bowojEOFs8X.jpg",
+        "title": "Chris Rock: Tamborine",
+        "type": "movie"
+      },
+      {
+        "id": 799573,
+        "posterPath": "/7X0FS5F5qyJK1nyxpIIlzYJtM1V.jpg",
+        "title": "Nate Bargatze: The Greatest Average American",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Nate Bargatze"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -39,18 +132,50 @@
     }
   ],
   "id": 1824177,
-  "keywords": [],
+  "keywords": [
+    "stand-up comedy",
+    "tv special",
+    "comedy special"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Nate Bargatze"
+    ],
+    "country": "United States",
+    "director": "Ryan Polito",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt50828463",
+    "language": "English",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGQ0MzM4NTMtOTNkOC00NDkwLTkyMTUtZmI5ZTlkYmVmYmFjXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "released": "24 Nov 2026",
+    "runtimeMinutes": 61,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Nate Bargatze: Good for Nathan",
   "overview": "Nate Bargatze brings his dry wit and deadpan charm to overzealous parking sensors, the walking politics of marriage and an unhinged family group chat.",
-  "popularity": 1.002,
-  "posterPath": "/fho1KwBlnQZjnup5LYNLxEGkGpn.jpg",
-  "rating": 0,
+  "popularity": 0.753,
+  "posterPath": "/aqm45GsPV9G2tKJJivOaNOPYxIi.jpg",
+  "primaryTrailer": {
+    "key": "E2MIEbkPonw",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-11-05",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 8.1,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -79,7 +204,7 @@
     }
   },
   "runtime": 61,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "A wandering mind is a funny thing",
   "theatricalDate": null,
@@ -89,12 +214,15 @@
   "videos": [
     {
       "key": "E2MIEbkPonw",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-11-05",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 0,
+  "voteCount": 8,
   "watchProviders": {
     "AE": {
       "ads": [],

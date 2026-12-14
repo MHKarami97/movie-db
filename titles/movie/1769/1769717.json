@@ -85,7 +85,96 @@
     "imdbId": "tt46023662",
     "instagramId": "mission_kageki_st"
   },
-  "fetchedAt": 1795286075847,
+  "extra": {
+    "backdrops": [
+      "/2bBakSsFpnu6W8IKg6B1RJuDNeU.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Yosuke Goto"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 26182,
+        "posterPath": "/7ChMr4aLGShMkuYcEFr7FLzjm5F.jpg",
+        "title": "The Big Store",
+        "type": "movie"
+      },
+      {
+        "id": 12268,
+        "posterPath": "/GGCch9LNAKwp4ZADAcNz1hd1dn.jpg",
+        "title": "The Pink Panther Strikes Again",
+        "type": "movie"
+      },
+      {
+        "id": 756187,
+        "posterPath": "/jJ07f8DTdeWnCKCwDzB4htLXKBN.jpg",
+        "title": "Sneakerella",
+        "type": "movie"
+      },
+      {
+        "id": 16378,
+        "posterPath": "/uZJ5r5mYH1uRYa6aW5JFpjHasrQ.jpg",
+        "title": "The Rutles: All You Need Is Cash",
+        "type": "movie"
+      },
+      {
+        "id": 119738,
+        "posterPath": "/lR1ssqRzslQx9WtTOKnfgqbNB1y.jpg",
+        "title": "Thunderstruck",
+        "type": "movie"
+      },
+      {
+        "id": 1449400,
+        "posterPath": "/76jjEatL53KYooIrDQK9wsk4rm1.jpg",
+        "title": "Reckless",
+        "type": "movie"
+      },
+      {
+        "id": 13913,
+        "posterPath": "/qj7owFXzCtIbZC51O8NwLe4Kde4.jpg",
+        "title": "Animal Crackers",
+        "type": "movie"
+      },
+      {
+        "id": 447185,
+        "posterPath": "/kAPfDZV7u51d4pDWtCFoPKcuFmk.jpg",
+        "title": "Psychic Kusuo",
+        "type": "movie"
+      },
+      {
+        "id": 1398050,
+        "posterPath": "/hHbzSzjJnmcq02l2razSScBEVBf.jpg",
+        "title": "Driver's Ed",
+        "type": "movie"
+      },
+      {
+        "id": 14008,
+        "posterPath": "/eKtznndgJoVG9S9UENc7kHqmhgM.jpg",
+        "title": "Cadet Kelly",
+        "type": "movie"
+      },
+      {
+        "id": 22025,
+        "posterPath": "/yDFAlS4KQsNBH7nRR2ktI5ADa5z.jpg",
+        "title": "Detroit Metal City",
+        "type": "movie"
+      },
+      {
+        "id": 76489,
+        "posterPath": "/b0nNQCL90RGTwjxLEFsFFLQZKNe.jpg",
+        "title": "The Three Stooges",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Hayashi Mori"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -94,17 +183,45 @@
     }
   ],
   "id": 1769717,
-  "keywords": [],
+  "keywords": [
+    "musical"
+  ],
   "languages": [
     {
       "code": "ja",
       "name": "Japanese"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Shunsuke Michieda",
+      "Shiori Kubo",
+      "Nagisa Shibuya"
+    ],
+    "country": "Japan",
+    "director": "Yôsuke Gotô",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt46023662",
+    "imdbRating": 4.4,
+    "imdbVotes": 8,
+    "language": "Japanese",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzY5YWE3OTYtOTRkMy00ZGIwLWFmODUtOTk4ZTE1ZjlkNTNkXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "released": "14 Sep 2026",
+    "runtimeMinutes": 127,
+    "writers": [
+      "Hayashi Mori"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "M.I.S.S.I.O.N. 歌劇な潜入捜査官",
   "overview": "Matsumi Kanata, a brilliant but antisocial Tokyo police detective, is tasked with a secret mission: infiltrate Tsubakino University of the Arts to identify the culprit behind a series of drone bombings. Because the institution was recently an all-women's university and remains predominantly female, Kanata is forced to disguise himself as a woman to blend in.  During his undercover assignment, he crosses paths with three distinct students: Haruna, the vocal department's star performer; Misuzu, who grows hostile after losing a musical role to Kanata; and Riko, who discovers his true identity but becomes his investigative partner.  As Kanata immerses himself in student life, he gets so swept up in rehearsals for the upcoming musical production that he begins neglecting his mission. Everything comes to a head on the day of the performance when a sudden dramatic turn forces Kanata to balance saving the musical with finally uncovering the bomber's true identity.",
-  "popularity": 1.6125,
+  "popularity": 1.4604,
   "posterPath": "/r7xJyiB1tinL6NlukwaurIHKMBD.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -130,7 +247,7 @@
   },
   "releaseDates": {},
   "runtime": 127,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

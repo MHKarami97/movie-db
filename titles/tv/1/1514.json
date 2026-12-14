@@ -59,6 +59,14 @@
         "overview": "",
         "stillPath": null,
         "voteAverage": 0
+      },
+      {
+        "airDate": "2026-10-29",
+        "episodeNumber": 2,
+        "name": "Episode 2",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
       }
     ]
   },
@@ -69,7 +77,106 @@
     "twitterId": "BBCTheOneShow",
     "wikidataId": "Q7755050"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/69TLqW1BeyP3bAPf18GpGqjTb00.jpg",
+      "/804zmL1j8p39afAu9BnhoNM6wCo.jpg",
+      "/vDwYxbJwIB9hCYZeSiweQCxTWNs.jpg",
+      "/1m3272Z1gOycFwJCM9hgFKfCiPZ.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 770,
+    "homepage": "http://www.bbc.co.uk/programmes/b007tcw7",
+    "lastAirDate": "2026-02-03",
+    "networks": [
+      "BBC One"
+    ],
+    "posters": [
+      "/7QpzCej3Lwrsnx5A8FePYsUCIzf.jpg",
+      "/qCOlMsNSMDF5ZSvyzLJnFCqehkZ.jpg",
+      "/nrIa5YJHE4TIvi0mVMRepsUdoGL.jpg",
+      "/4R65sAE7kFSgnOeqcYsFJS9NcAZ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 82873,
+        "posterPath": "/sBix25bie9UQFzbarN51DpFO5ky.jpg",
+        "title": "The Kelly Clarkson Show",
+        "type": "tv"
+      },
+      {
+        "id": 9890,
+        "posterPath": "/uDkndfnwbEGeSY4YmZbTRg4U5RQ.jpg",
+        "title": "The Dick Cavett Show",
+        "type": "tv"
+      },
+      {
+        "id": 2261,
+        "posterPath": "/uSvET5YUvHNDIeoCpErrbSmasFb.jpg",
+        "title": "The Tonight Show Starring Johnny Carson",
+        "type": "tv"
+      },
+      {
+        "id": 42021,
+        "posterPath": "/wEsDfVvYNsAgmJeynSQGuLKyhcJ.jpg",
+        "title": "Talking Dead",
+        "type": "tv"
+      },
+      {
+        "id": 14544,
+        "posterPath": "/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+        "title": "Koffee with Karan",
+        "type": "tv"
+      },
+      {
+        "id": 2225,
+        "posterPath": "/oZ7fBwLRgKYyJcliFOfp03xv6Mk.jpg",
+        "title": "Who Wants to Be a Millionaire?",
+        "type": "tv"
+      },
+      {
+        "id": 68597,
+        "posterPath": "/zKahWiEtLRKC4lxeVPyPkNaTirO.jpg",
+        "title": "Martha & Snoop's Potluck Dinner Party",
+        "type": "tv"
+      },
+      {
+        "id": 4020,
+        "posterPath": "/1v9PXvumKXZT9AKzNjqdAADNPKS.jpg",
+        "title": "8 Out of 10 Cats",
+        "type": "tv"
+      },
+      {
+        "id": 64711,
+        "posterPath": "/qCSXMlSNtgqTkrAYzK9dWPS7hHR.jpg",
+        "title": "StarTalk with Neil deGrasse Tyson",
+        "type": "tv"
+      },
+      {
+        "id": 80865,
+        "posterPath": "/aauFzhjAGSemDpDBSmWDJpkeQiw.jpg",
+        "title": "13 Reasons Why: Beyond the Reasons",
+        "type": "tv"
+      },
+      {
+        "id": 3836,
+        "posterPath": "/fRXcgV3d0dexf7WFyNpPZcMmr2p.jpg",
+        "title": "At the Movies",
+        "type": "tv"
+      },
+      {
+        "id": 46732,
+        "posterPath": "/nwcFFwWc0CYKW95ytYQqtC5D3sa.jpg",
+        "title": "MTV Video Music Awards",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 21,
+    "writers": []
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -86,10 +193,10 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-02-03",
-    "episodeNumber": 1,
-    "id": 7151471,
-    "name": "3/2/26",
+    "airDate": "2026-10-29",
+    "episodeNumber": 2,
+    "id": 8070592,
+    "name": "Episode 2",
     "overview": "",
     "seasonNumber": 21
   },
@@ -118,8 +225,9 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "The One Show",
   "overview": "A topical magazine-style daily television programme broadcast live on BBC One.",
-  "popularity": 99.566,
+  "popularity": 47.4731,
   "posterPath": "/7QpzCej3Lwrsnx5A8FePYsUCIzf.jpg",
+  "primaryTrailer": null,
   "rating": 4.3,
   "regionGaps": {
     "AE": {
@@ -158,7 +266,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2006-08-14",
@@ -322,7 +430,7 @@
     },
     {
       "airDate": "2026-02-03",
-      "episodeCount": 1,
+      "episodeCount": 2,
       "name": "2026",
       "overview": "",
       "posterPath": null,
@@ -341,7 +449,13 @@
     "GB": {
       "ads": [],
       "buy": [],
-      "flatrate": [],
+      "flatrate": [
+        {
+          "id": 38,
+          "logoPath": "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png",
+          "name": "BBC iPlayer"
+        }
+      ],
       "free": [
         {
           "id": 38,

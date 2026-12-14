@@ -47,7 +47,7 @@
       "character": "Self",
       "id": 13309,
       "name": "Oprah Winfrey",
-      "profilePath": "/nNpYieaDLxKZWw2FY9wsDkjwURu.jpg"
+      "profilePath": "/t5q2OgTlWFEUEcYtzJ5WMLGaRog.jpg"
     },
     {
       "character": "Self",
@@ -60,6 +60,12 @@
       "id": 2186569,
       "name": "Cristian Stelluti",
       "profilePath": "/aLV08v3mat3HOnCdqjubmqaKnqj.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 3775066,
+      "name": "Reid Hoffman",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -90,7 +96,111 @@
     "imdbId": "tt37107071",
     "wikidataId": "Q137357121"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/AfdVZEhR5y0oLaC1pDgFNecn8fw.jpg",
+      "/3nzR2f5tebjimTIF5JA4o1jUKw8.jpg",
+      "/ysnP6OJEi1JaV1TL3ipXnQxQPVt.jpg",
+      "/2sdzJxEYiZoGWPvu6IwRS1ZWyue.jpg",
+      "/9FiBg55RZSrxoLRWzw8wXDdO7GS.jpg",
+      "/iRwqKHV082EgPb1PIQG1OKpuZnU.jpg",
+      "/p7RPRK5Wn0QOekrGr87inANGh6c.jpg",
+      "/nKj5HjAa07g6jrSLz1zAWTS4p7c.jpg"
+    ],
+    "budget": 17000000,
+    "creators": [],
+    "directors": [
+      "Giuseppe Tornatore"
+    ],
+    "homepage": "https://www.brunellocucinelli.com/en/brunello-the-gracious-visionary.html",
+    "networks": [],
+    "posters": [
+      "/1PRhmkQoi1DHa38YcM35sB9a9m4.jpg",
+      "/t78agH4Zki9OpIGe44oBgXafqk.jpg",
+      "/mfHJJaDw7g0DCGZ18v4LafwAEIw.jpg",
+      "/6OCcUNdrJR197lZD6yYPu0MYtQL.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 913838,
+        "posterPath": "/xgTyGlmOYnDwUugITwd8MY5AQ5F.jpg",
+        "title": "All That Breathes",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 96821,
+        "posterPath": "/jrtCezCf08Kuk1I9D14vy3ZmfA4.jpg",
+        "title": "Caesar Must Die",
+        "type": "movie"
+      },
+      {
+        "id": 597965,
+        "posterPath": "/b2L91hIyRSpM59ArCCJk0U02XWv.jpg",
+        "title": "The Show Must Go On: The Queen + Adam Lambert Story",
+        "type": "movie"
+      },
+      {
+        "id": 173210,
+        "posterPath": "/xxc7xbBOFqZEE57q375UZu0JsqZ.jpg",
+        "title": "Downloaded",
+        "type": "movie"
+      },
+      {
+        "id": 66150,
+        "posterPath": "/g4Kze731McN2WkcN0OLwi1CMa8u.jpg",
+        "title": "Life in a Day",
+        "type": "movie"
+      },
+      {
+        "id": 26763,
+        "posterPath": "/cAld4WLIUOP2rxt79UlDqhS9HlM.jpg",
+        "title": "Burma VJ: Reporting from a Closed Country",
+        "type": "movie"
+      },
+      {
+        "id": 21925,
+        "posterPath": "/ljUamOgAyFoUcOAmVQdoYYwmqGh.jpg",
+        "title": "Naqoyqatsi",
+        "type": "movie"
+      },
+      {
+        "id": 574236,
+        "posterPath": "/sZd21f945K5aPZlJr8HPFCqfWVv.jpg",
+        "title": "Selfie",
+        "type": "movie"
+      },
+      {
+        "id": 787923,
+        "posterPath": "/p71YgDQk5sFHTqF3FBygLPmZEX5.jpg",
+        "title": "Marvel's Behind the Mask",
+        "type": "movie"
+      },
+      {
+        "id": 23676,
+        "posterPath": "/yxIKQ2MeZAYiZ5lbJyYrNmXf7Dy.jpg",
+        "title": "Ten Minutes Older: The Trumpet",
+        "type": "movie"
+      }
+    ],
+    "revenue": 1271207,
+    "reviews": [],
+    "writers": [
+      "Giuseppe Tornatore"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -103,17 +213,57 @@
     }
   ],
   "id": 1498729,
-  "keywords": [],
+  "keywords": [
+    "docudrama"
+  ],
   "languages": [
     {
       "code": "it",
       "name": "Italian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Marta Aguilar",
+      "Ramin Arani",
+      "Lorenzo Bachiorri"
+    ],
+    "country": "Italy",
+    "director": "Giuseppe Tornatore",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Documentary",
+      "Biography",
+      "History"
+    ],
+    "imdbId": "tt37107071",
+    "imdbRating": 7.2,
+    "imdbVotes": 47,
+    "language": "Italian",
+    "plot": "A farmer's son transforms into a fashion mogul, building a billion-dollar luxury empire while staying true to his humanistic values and commitment to ethical business practices and fine craftsmanship.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYTEzY2MxMjYtYmFlYi00OTJlLTk1ZjMtMzYxYTFhMjhhZTgwXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "rated": "PG-13",
+    "released": "24 Jul 2026",
+    "runtimeMinutes": 120,
+    "writers": [
+      "Giuseppe Tornatore"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Brunello - Il visionario garbato",
   "overview": "A farmer's son transforms into a fashion mogul, building a billion-dollar luxury empire while staying true to his humanistic values and commitment to ethical business practices and fine craftsmanship.",
-  "popularity": 1.0238,
+  "popularity": 0.9731,
   "posterPath": "/1PRhmkQoi1DHa38YcM35sB9a9m4.jpg",
+  "primaryTrailer": {
+    "key": "DUSK3uec9SA",
+    "language": "en",
+    "name": "Official Trailer [Subtitled]",
+    "official": true,
+    "publishedAt": "2026-06-09",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.1,
   "regionGaps": {
     "AE": {
@@ -146,7 +296,7 @@
     }
   },
   "runtime": 121,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-04-14",
@@ -156,18 +306,24 @@
   "videos": [
     {
       "key": "DUSK3uec9SA",
+      "language": "en",
       "name": "Official Trailer [Subtitled]",
       "official": true,
+      "publishedAt": "2026-06-09",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "JLa4t3VVyTU",
+      "language": "en",
       "name": "BRUNELLO: the Gracious Visionary",
       "official": false,
+      "publishedAt": "2025-12-13",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 7,
+  "voteCount": 8,
   "watchProviders": {
     "GB": {
       "ads": [],
@@ -244,6 +400,11 @@
           "id": 191,
           "logoPath": "/cltb8XKan9ierp23ItPmCOcVLRa.png",
           "name": "Kanopy"
+        },
+        {
+          "id": 212,
+          "logoPath": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png",
+          "name": "Hoopla"
         }
       ],
       "link": "https://www.themoviedb.org/movie/1498729-brunello-il-visionario-garbato/watch?locale=US",

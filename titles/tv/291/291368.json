@@ -11,7 +11,7 @@
       "character": "Roy",
       "id": 37625,
       "name": "Andrew Garfield",
-      "profilePath": "/mUzapkiUn2kp17yedwoeAa2rK8C.jpg"
+      "profilePath": "/5ydZ6TluPtxlz5G8nlWMB7SGmow.jpg"
     },
     {
       "character": "Lynette Chappell",
@@ -29,7 +29,7 @@
       "character": "Steve Wynn",
       "id": 15009,
       "name": "Justin Theroux",
-      "profilePath": "/6YuPMsLDMoD5BRkzWIjllwFFt5Y.jpg"
+      "profilePath": "/vnI9L0rXBAw1HeC0Q8hJGeJMGAW.jpg"
     },
     {
       "character": "David Neal",
@@ -60,6 +60,12 @@
       "id": 142294,
       "name": "Jason Butler Harner",
       "profilePath": "/wPvcdfh4RCjplX0zPLvxXdwgwQf.jpg"
+    },
+    {
+      "character": "",
+      "id": 1247016,
+      "name": "Wanda Opalinska",
+      "profilePath": "/eLGyl7X7scB77BV7ltsEmtTxghx.jpg"
     }
   ],
   "companies": [
@@ -85,14 +91,14 @@
     },
     {
       "id": 235615,
-      "logoPath": null,
+      "logoPath": "/ozzOJ8fwdsL4nPfdhFYILujCJxC.png",
       "name": "Another Hoffman Story Productions"
     }
   ],
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2027-04-15",
@@ -109,9 +115,100 @@
     ]
   },
   "externalIds": {
-    "imdbId": "tt23099476"
+    "imdbId": "tt23099476",
+    "wikidataId": "Q137798886"
   },
-  "fetchedAt": 1795151878286,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 1,
+    "homepage": "https://tv.apple.com/show/umc.cmc.3vnsiw2s3gdngsek3er298ig7",
+    "networks": [
+      "Apple TV"
+    ],
+    "posters": [
+      "/pQ2ZCQOhhssfmKb3MbZg0xJlJEW.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 86423,
+        "posterPath": "/zuxGfRKziGHPogipnEXXykdDmyT.jpg",
+        "title": "Locke & Key",
+        "type": "tv"
+      },
+      {
+        "id": 49157,
+        "posterPath": "/ba43f5KXfH01ipDmDR4lZSQyDkL.jpg",
+        "title": "Houdini",
+        "type": "tv"
+      },
+      {
+        "id": 81131,
+        "posterPath": "/rbHkfnaFBcMx90GRBzjCL8MPozo.jpg",
+        "title": "Fosse/Verdon",
+        "type": "tv"
+      },
+      {
+        "id": 117821,
+        "posterPath": "/rFlYeo84b5YtzNkN0IonN6ZCPic.jpg",
+        "title": "WeCrashed",
+        "type": "tv"
+      },
+      {
+        "id": 116761,
+        "posterPath": "/ebXgoq33gsIC3ULeX53gZKN86No.jpg",
+        "title": "Julia",
+        "type": "tv"
+      },
+      {
+        "id": 308007,
+        "posterPath": "/hiX70sXdvEPVE11QqmLuaX16gdh.jpg",
+        "title": "The Altruists",
+        "type": "tv"
+      },
+      {
+        "id": 80335,
+        "posterPath": "/6GTzd7ZeivgBOrIn45720nsq0TU.jpg",
+        "title": "Homecoming",
+        "type": "tv"
+      },
+      {
+        "id": 270734,
+        "posterPath": "/fqNT4hsPdA0999NEMuLVeja4Cm2.jpg",
+        "title": "Murdaugh: Death in the Family",
+        "type": "tv"
+      },
+      {
+        "id": 7704,
+        "posterPath": "/ibclBUwEjsvfi8hpdO2i9jdOMUI.jpg",
+        "title": "Legend of the Seeker",
+        "type": "tv"
+      },
+      {
+        "id": 244447,
+        "posterPath": "/iKL02GmejLCGBJr7XHU82vvqA1C.jpg",
+        "title": "The Hunting Wives",
+        "type": "tv"
+      },
+      {
+        "id": 33841,
+        "posterPath": "/keZqyr8EQLCjHejuZ3U4HAopxrY.jpg",
+        "title": "R. L. Stine's The Haunting Hour",
+        "type": "tv"
+      },
+      {
+        "id": 197434,
+        "posterPath": "/bmJkzDE6s0QYBGtpA4i2JLBco0j.jpg",
+        "title": "A Friend of the Family",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [
     {
@@ -120,7 +217,12 @@
     }
   ],
   "id": 291368,
-  "keywords": [],
+  "keywords": [
+    "miniseries",
+    "las vegas",
+    "magician",
+    "based on podcast"
+  ],
   "languages": [
     {
       "code": "en",
@@ -138,8 +240,9 @@
   },
   "originalTitle": "Wild Things",
   "overview": "Magic. Money. Massive tigers. Siegfried & Roy are world-famous entertainers who push illusions to the extreme, as much in their private lives as their Las Vegas shows-until one fateful night unleashes a tragic mystery. Inspired by a true story.",
-  "popularity": 3.0523,
+  "popularity": 2.8483,
   "posterPath": "/pQ2ZCQOhhssfmKb3MbZg0xJlJEW.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -178,7 +281,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2027-04-15",

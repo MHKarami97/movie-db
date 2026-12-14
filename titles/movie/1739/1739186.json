@@ -18,14 +18,107 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-08-25",
   "externalIds": {
     "imdbId": "tt43700434"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/eVOuDbCLElehZr1U5aZtK1yAU3f.jpg"
+    ],
+    "certification": "R",
+    "collection": "Untold Collection",
+    "creators": [],
+    "directors": [
+      "John Henion"
+    ],
+    "homepage": "https://www.netflix.com/title/82020375",
+    "networks": [],
+    "posters": [
+      "/A1n4bOedczRdAm3JRBmbg35deCD.jpg",
+      "/7XlLUFXMm8vZqOe4PhfQur0aiRh.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1461714,
+        "posterPath": "/6KpfMouMavYr1UwTz6612YhYjbs.jpg",
+        "title": "My Mom Jayne",
+        "type": "movie"
+      },
+      {
+        "id": 1400780,
+        "posterPath": "/5AFbcDGT78cLZTyHTSDBohczjuO.jpg",
+        "title": "Come See Me in the Good Light",
+        "type": "movie"
+      },
+      {
+        "id": 250700,
+        "posterPath": "/h7hdQt7zpCRlDU3EqeJR6IVqNZW.jpg",
+        "title": "The Battered Bastards of Baseball",
+        "type": "movie"
+      },
+      {
+        "id": 1723460,
+        "posterPath": "/bKrqQGLlIM8qjCjWhHTg6AhrlsY.jpg",
+        "title": "A Toxic Love Story",
+        "type": "movie"
+      },
+      {
+        "id": 672035,
+        "posterPath": "/tdYm50Tfvyp4jmv96WdCFLSlEJL.jpg",
+        "title": "You Cannot Kill David Arquette",
+        "type": "movie"
+      },
+      {
+        "id": 14271,
+        "posterPath": "/48AfKc79mpRcavpA5Hc7UW9Qqq6.jpg",
+        "title": "Beyond the Mat",
+        "type": "movie"
+      },
+      {
+        "id": 72680,
+        "posterPath": "/gffJgLXQJUGAhIodvzormubuLHU.jpg",
+        "title": "The Curse of the Dragon",
+        "type": "movie"
+      },
+      {
+        "id": 1684240,
+        "posterPath": "/d0pODTh6FOwn87iOeXGb7nKOdNT.jpg",
+        "title": "Jamie Vardy",
+        "type": "movie"
+      },
+      {
+        "id": 1040603,
+        "posterPath": "/yqI3XQ1nmvxFpBus1BescRrRBAj.jpg",
+        "title": "Orgasm Inc: The Story of OneTaste",
+        "type": "movie"
+      },
+      {
+        "id": 30586,
+        "posterPath": "/hh64yVsYNWjPGcIEKITp0f6Uqsu.jpg",
+        "title": "Biggie & Tupac",
+        "type": "movie"
+      },
+      {
+        "id": 448449,
+        "posterPath": "/1gDcXT1bNvSpFYeEXwqdCuKC5P1.jpg",
+        "title": "Whitney: Can I Be Me",
+        "type": "movie"
+      },
+      {
+        "id": 782973,
+        "posterPath": "/8zrgid8f6c2ODn2T94jKfopOF4C.jpg",
+        "title": "Tony Parker: The Final Shot",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -34,7 +127,11 @@
     }
   ],
   "id": 1739186,
-  "keywords": [],
+  "keywords": [
+    "american football",
+    "nfl (national football league)",
+    "sport"
+  ],
   "languages": [
     {
       "code": "en",
@@ -43,8 +140,17 @@
   ],
   "originalTitle": "Untold: The Testimony of Vince Young",
   "overview": "After delivering one of the greatest performances in Rose Bowl history, Texas Longhorns legend Vince Young was the NFL's next big thing, and for a while, he was. But a career riddled by injuries, conflict and sudden loss tells a far more complicated story than the highlight reels ever showed.",
-  "popularity": 0.6221,
+  "popularity": 0.6948,
   "posterPath": "/A1n4bOedczRdAm3JRBmbg35deCD.jpg",
+  "primaryTrailer": {
+    "key": "aVXvS3XzzHI",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-08-05",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.4,
   "regionGaps": {
     "AE": {
@@ -74,7 +180,7 @@
     }
   },
   "runtime": 78,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -84,12 +190,15 @@
   "videos": [
     {
       "key": "aVXvS3XzzHI",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-08-05",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 16,
+  "voteCount": 18,
   "watchProviders": {
     "AE": {
       "ads": [],

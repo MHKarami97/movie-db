@@ -33,7 +33,113 @@
     "instagramId": "youquizontheblock",
     "wikidataId": "Q56290182"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/4973pSLHAaQP9Gy2PC4JxUlAN1L.jpg",
+      "/fDSZ9s6QJfgDvqceTBLUFpNB71j.jpg",
+      "/mdwWttMyQyg6xFKiVVNuWvi0rYh.jpg",
+      "/7SV3xGIoRH3PIs9cXhy0kF4JDsn.jpg"
+    ],
+    "creators": [
+      "Kim Min-seok",
+      "Lee Eon-joo",
+      "Park Hee-yeon"
+    ],
+    "directors": [
+      "Kim Min-seok"
+    ],
+    "episodesCount": 373,
+    "homepage": "http://program.tving.com/tvn/youquizontheblock",
+    "lastAirDate": "2026-12-02",
+    "networks": [
+      "tvN"
+    ],
+    "posters": [
+      "/4zAQgKWGP2bJk11OKvwY1GCJjQR.jpg",
+      "/uUPlO9GTeCKAoUrELkbzYb6JoTv.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1554,
+        "posterPath": "/9zWVsauqP7GM9E1N9WDYVf9CWe3.jpg",
+        "title": "QI",
+        "type": "tv"
+      },
+      {
+        "id": 72649,
+        "posterPath": "/4uudasFgKCVQFNGqfanD6wEGVS1.jpg",
+        "title": "Hot Ones",
+        "type": "tv"
+      },
+      {
+        "id": 498,
+        "posterPath": "/fTBC5EpsgKmli9VQcJMtqQ08Qj4.jpg",
+        "title": "Late Show with David Letterman",
+        "type": "tv"
+      },
+      {
+        "id": 4020,
+        "posterPath": "/1v9PXvumKXZT9AKzNjqdAADNPKS.jpg",
+        "title": "8 Out of 10 Cats",
+        "type": "tv"
+      },
+      {
+        "id": 43323,
+        "posterPath": "/5undCFoglpvKYFmu404ve9mh6on.jpg",
+        "title": "Comedy Bang! Bang!",
+        "type": "tv"
+      },
+      {
+        "id": 2798,
+        "posterPath": "/pxoYF6XKKRE6jY0U4xaVVhneIh0.jpg",
+        "title": "Space Ghost Coast to Coast",
+        "type": "tv"
+      },
+      {
+        "id": 9890,
+        "posterPath": "/uDkndfnwbEGeSY4YmZbTRg4U5RQ.jpg",
+        "title": "The Dick Cavett Show",
+        "type": "tv"
+      },
+      {
+        "id": 63404,
+        "posterPath": "/3dD3EdDy3Br06YU6j40ddVH7EVW.jpg",
+        "title": "Taskmaster",
+        "type": "tv"
+      },
+      {
+        "id": 1220,
+        "posterPath": "/vrbqaBXB8AALynQzpWz6JdCPEJS.jpg",
+        "title": "The Graham Norton Show",
+        "type": "tv"
+      },
+      {
+        "id": 2261,
+        "posterPath": "/uSvET5YUvHNDIeoCpErrbSmasFb.jpg",
+        "title": "The Tonight Show Starring Johnny Carson",
+        "type": "tv"
+      },
+      {
+        "id": 3269,
+        "posterPath": "/bSUa3Jg437IJjjC2I785mQvMeQM.jpg",
+        "title": "Whose Line Is It Anyway?",
+        "type": "tv"
+      },
+      {
+        "id": 2299,
+        "posterPath": "/9I00u4M54u5tulUQT6qVFOZKMvt.jpg",
+        "title": "Nick Cannon Presents: Wild 'N Out",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 3,
+    "writers": [
+      "Lee Eon-joo",
+      "Lee Hyang-ran"
+    ]
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -46,7 +152,14 @@
     }
   ],
   "id": 81978,
-  "keywords": [],
+  "keywords": [
+    "talk show",
+    "quiz",
+    "prize money",
+    "variety show",
+    "talk",
+    "professional"
+  ],
   "languages": [
     {
       "code": "ko",
@@ -54,10 +167,10 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-09-23",
-    "episodeNumber": 361,
-    "id": 7846718,
-    "name": "Episode 361",
+    "airDate": "2026-12-02",
+    "episodeNumber": 371,
+    "id": 8216704,
+    "name": "Episode 371",
     "overview": "",
     "seasonNumber": 1
   },
@@ -81,8 +194,17 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "유 퀴즈 온 더 블럭",
   "overview": "Yoo Jae-suk and Jo Se-ho who enter ordinary people's everyday lives, chat with them, and give them surprise quizzes! The talk and quiz show program will spotlight these people's lives and aims to gift them a refreshing, different kind of day. Recently they're also inviting celebrities & professionals to the show.",
-  "popularity": 104.0086,
+  "popularity": 61.1014,
   "posterPath": "/4zAQgKWGP2bJk11OKvwY1GCJjQR.jpg",
+  "primaryTrailer": {
+    "key": "j2IOYzbzP3c",
+    "language": "en",
+    "name": "You Quiz on the Block | 劉在街頭 Promo (Subbed)",
+    "official": true,
+    "publishedAt": "2022-11-14T04:30:09.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 8.3,
   "regionGaps": {
     "AE": {
@@ -121,7 +243,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2019-04-09",
@@ -133,7 +255,7 @@
     },
     {
       "airDate": "2018-08-29",
-      "episodeCount": 361,
+      "episodeCount": 371,
       "name": "Season 1",
       "overview": "",
       "posterPath": "/mKzHtpp1lCvgrIMb3EPQ7Z2cQIS.jpg",
@@ -165,14 +287,20 @@
   "videos": [
     {
       "key": "j2IOYzbzP3c",
+      "language": "en",
       "name": "You Quiz on the Block | 劉在街頭 Promo (Subbed)",
       "official": true,
+      "publishedAt": "2022-11-14T04:30:09.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "D7G3eD2PKfk",
+      "language": "en",
       "name": "You Quiz on the Block | 劉在街頭 Teaser (Subbed)",
       "official": true,
+      "publishedAt": "2022-11-07T01:00:06.000Z",
+      "size": 1080,
       "type": "Teaser"
     }
   ],
@@ -189,7 +317,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/81978/watch?locale=GB",
+      "link": "https://www.themoviedb.org/tv/81978-yu-kwijeu-on-deo-beulleog/watch?locale=GB",
       "rent": []
     }
   }

@@ -1,20 +1,156 @@
 {
   "backdropPath": null,
   "cast": [],
-  "companies": [],
+  "companies": [
+    {
+      "id": 278087,
+      "logoPath": null,
+      "name": "ikidou."
+    }
+  ],
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1794895348514,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Tharathep Wisit-udonkarn"
+    ],
+    "networks": [],
+    "posters": [
+      "/ayb1BrssTag5pE6pnQm26DLPszI.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 206284,
+        "posterPath": "/1woGP3DCEyfPuifRPSkrwDanOQm.jpg",
+        "title": "Grace Unplugged",
+        "type": "movie"
+      },
+      {
+        "id": 440918,
+        "posterPath": "/8FF6jFKFbwrWWDEVVkGIZGL5mBU.jpg",
+        "title": "Teen Spirit",
+        "type": "movie"
+      },
+      {
+        "id": 300666,
+        "posterPath": "/1XQvhq0bM9Odwr1Nf1fY6QsWOMM.jpg",
+        "title": "Bravetown",
+        "type": "movie"
+      },
+      {
+        "id": 630566,
+        "posterPath": "/2YvT3pdGngzpbAuxamTz4ZlabnT.jpg",
+        "title": "Clouds",
+        "type": "movie"
+      },
+      {
+        "id": 286519,
+        "posterPath": "/jh2xStYNXhSK5JYFUApMEqgn0yT.jpg",
+        "title": "Boychoir",
+        "type": "movie"
+      },
+      {
+        "id": 86829,
+        "posterPath": "/cjiE3mMvDSYqVBh1iTmPs3RNY3x.jpg",
+        "title": "Inside Llewyn Davis",
+        "type": "movie"
+      },
+      {
+        "id": 1580,
+        "posterPath": "/9ar6rxLDB8kagAnXZKn6h9smscr.jpg",
+        "title": "Rope",
+        "type": "movie"
+      },
+      {
+        "id": 46992,
+        "posterPath": "/aE2NJH2sllQTmbpN6laKuM7NXYy.jpg",
+        "title": "Hilary and Jackie",
+        "type": "movie"
+      },
+      {
+        "id": 20967,
+        "posterPath": "/3GTmkUpCb1uL7psLYqAHyIyld51.jpg",
+        "title": "Thirty Two Short Films About Glenn Gould",
+        "type": "movie"
+      },
+      {
+        "id": 302528,
+        "posterPath": "/x496Ip0weJYfsEX23eNyzG4MjXV.jpg",
+        "title": "Remember",
+        "type": "movie"
+      },
+      {
+        "id": 46041,
+        "posterPath": "/hWC6UXgbQZ7HNWbsD95F8gIoll5.jpg",
+        "title": "The Quiller Memorandum",
+        "type": "movie"
+      },
+      {
+        "id": 9944,
+        "posterPath": "/7B1HS0SqfJR1jbeHS6V0ZWdzLXP.jpg",
+        "title": "The Pelican Brief",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Nattaphum Chainapong",
+      "Tharathep Wisit-udonkarn"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
+    },
+    {
+      "id": 10402,
+      "name": "Music"
+    }
+  ],
   "id": 1828031,
-  "keywords": [],
-  "languages": [],
-  "originalTitle": "practice makes perfect",
-  "overview": "",
-  "popularity": 0.4268,
-  "posterPath": null,
+  "keywords": [
+    "high school",
+    "scholarship",
+    "musician",
+    "violin",
+    "orchestra",
+    "revenge",
+    "thai",
+    "family",
+    "mother daughter relationship",
+    "friend relationship",
+    "college scholarship",
+    "school/college drama"
+  ],
+  "languages": [
+    {
+      "code": "th",
+      "name": "Thai"
+    },
+    {
+      "code": "en",
+      "name": "English"
+    },
+    {
+      "code": "ja",
+      "name": "Japanese"
+    }
+  ],
+  "originalTitle": "ความพยายาม... ไม่นำมาซึ่งความสำเร็จ",
+  "overview": "Plot TBA",
+  "popularity": 0.863,
+  "posterPath": "/ayb1BrssTag5pE6pnQm26DLPszI.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -39,10 +175,10 @@
     }
   },
   "releaseDates": {},
-  "runtime": null,
-  "schemaVersion": 2,
-  "status": "Released",
-  "tagline": "",
+  "runtime": 60,
+  "schemaVersion": 5,
+  "status": "Planned",
+  "tagline": "Where there's a will, there isn't always a way.",
   "theatricalDate": null,
   "title": "practice makes perfect",
   "translations": {},

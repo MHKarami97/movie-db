@@ -32,7 +32,7 @@
         "episodeNumber": 1,
         "name": "Episode 1",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/tTv6abl0noByH2CLC3zvgOtLrIn.jpg",
         "voteAverage": 8
       },
       {
@@ -40,7 +40,7 @@
         "episodeNumber": 2,
         "name": "Episode 2",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/prS0voveK8Zma6c1Hu5Mc3HY66f.jpg",
         "voteAverage": 0
       },
       {
@@ -57,7 +57,100 @@
     "imdbId": "tt0920505",
     "wikidataId": "Q28062681"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/eLTA2hVZu8uUIivIb8NyOkpmvz6.jpg",
+      "/7VND2TnmuiuHeprZgUHL1dp3ZP2.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 110,
+    "lastAirDate": "2026-09-20",
+    "networks": [
+      "ZDF"
+    ],
+    "posters": [
+      "/7qZxvsLIK3DE6iu7TBIY7GezlZx.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 33841,
+        "posterPath": "/keZqyr8EQLCjHejuZ3U4HAopxrY.jpg",
+        "title": "R. L. Stine's The Haunting Hour",
+        "type": "tv"
+      },
+      {
+        "id": 33155,
+        "posterPath": "/m0lZo55EY4Mxf5MdkYoVoIkOR8W.jpg",
+        "title": "Offspring",
+        "type": "tv"
+      },
+      {
+        "id": 4318,
+        "posterPath": "/jqRjJboIOcgMf5o2UZe84F1AzBt.jpg",
+        "title": "Night Gallery",
+        "type": "tv"
+      },
+      {
+        "id": 21762,
+        "posterPath": "/9KjKLJrrUI1sU9bNsQaQ5H8kTyY.jpg",
+        "title": "Parenthood",
+        "type": "tv"
+      },
+      {
+        "id": 881,
+        "posterPath": "/7Zm7epVFEovMEVLpM6FvrjhaNXn.jpg",
+        "title": "Days of Our Lives",
+        "type": "tv"
+      },
+      {
+        "id": 211564,
+        "posterPath": "/nYRnuQNR13nEYaXkOZaY0qIWl2K.jpg",
+        "title": "Sullivan's Crossing",
+        "type": "tv"
+      },
+      {
+        "id": 5273,
+        "posterPath": "/lmbBSG3jRVjxdovpdhOf2LF1voZ.jpg",
+        "title": "Alfred Hitchcock Presents",
+        "type": "tv"
+      },
+      {
+        "id": 2751,
+        "posterPath": "/ndCyWSRuAMHNEjtTrEsDue7D1Uq.jpg",
+        "title": "The New Alfred Hitchcock Presents",
+        "type": "tv"
+      },
+      {
+        "id": 223438,
+        "posterPath": "/ifQ5ffAI6KfywBcSGoGU1YWO3yC.jpg",
+        "title": "The Couple Next Door",
+        "type": "tv"
+      },
+      {
+        "id": 21728,
+        "posterPath": "/6bnJU1YmobWBNokjLruUsZ6cykC.jpg",
+        "title": "The Alfred Hitchcock Hour",
+        "type": "tv"
+      },
+      {
+        "id": 68780,
+        "posterPath": "/poQgqeiKzA50etdQoJxELMA6M4s.jpg",
+        "title": "Star",
+        "type": "tv"
+      },
+      {
+        "id": 95004,
+        "posterPath": "/l0u0L1ekz6VVBvbZDWM1XizNEes.jpg",
+        "title": "Tyler Perry's The Oval",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 23,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -66,7 +159,9 @@
     }
   ],
   "id": 61385,
-  "keywords": [],
+  "keywords": [
+    "anthology"
+  ],
   "languages": [
     {
       "code": "es",
@@ -108,8 +203,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Inga Lindström",
   "overview": "Series written by Christiane Sadlo about writer and journalist under the pseudonym \"Inga Lindström\" and her family. Characterized by impressive landscapes, all of which are shot on location in Sweden. Series has no continuous storyline, and each episode is filled with new characters.",
-  "popularity": 33.5083,
+  "popularity": 19.1746,
   "posterPath": "/p5UuP9hNwMPVS5JpPfu7bLjBjDn.jpg",
+  "primaryTrailer": null,
   "rating": 4.9,
   "regionGaps": {
     "AE": {
@@ -148,7 +244,7 @@
     }
   },
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2004-01-25",

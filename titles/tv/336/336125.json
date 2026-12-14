@@ -1,5 +1,5 @@
 {
-  "backdropPath": null,
+  "backdropPath": "/7FjcaFuuvXj7hhX64MATaGbaDFV.jpg",
   "cast": [
     {
       "character": "Conrad Henry",
@@ -38,32 +38,42 @@
       "profilePath": "/A8l9dWZH1oSBag58GfbFAT8wfB8.jpg"
     }
   ],
-  "companies": [],
-  "countries": [],
-  "digitalDate": null,
+  "companies": [
+    {
+      "id": 28523,
+      "logoPath": "/zzULw9w7d50BHR8fE30PZT3zJ1D.png",
+      "name": "Lionsgate Television"
+    },
+    {
+      "id": 85721,
+      "logoPath": "/21N5NeX4l90jcFjG29VBQGkJ6VY.png",
+      "name": "FOX Entertainment"
+    },
+    {
+      "id": 1785,
+      "logoPath": "/wT6aIkuQTNuq8XFoDGACK8EyR6w.png",
+      "name": "Likely Story"
+    },
+    {
+      "id": 10039,
+      "logoPath": "/b8w4LldQolMKiLZw4FQJBcXSDGI.png",
+      "name": "Anonymous Content"
+    }
+  ],
+  "countries": [
+    {
+      "code": "US",
+      "name": "United States"
+    }
+  ],
+  "digitalDate": "2027-02-09",
   "episodes": {
     "1": [
       {
         "airDate": "2027-02-09",
         "episodeNumber": 1,
         "name": "Episode 1",
-        "overview": "TBD Episode overview",
-        "stillPath": null,
-        "voteAverage": 0
-      },
-      {
-        "airDate": null,
-        "episodeNumber": 2,
-        "name": "TBD Episode 2",
-        "overview": "TBD Episode overview",
-        "stillPath": null,
-        "voteAverage": 0
-      },
-      {
-        "airDate": null,
-        "episodeNumber": 3,
-        "name": "TBD Episode 3",
-        "overview": "TBD episode overview",
+        "overview": "",
         "stillPath": null,
         "voteAverage": 0
       }
@@ -72,61 +82,219 @@
   "externalIds": {
     "imdbId": "tt39578491"
   },
-  "fetchedAt": 1794460914024,
+  "extra": {
+    "backdrops": [
+      "/7FjcaFuuvXj7hhX64MATaGbaDFV.jpg"
+    ],
+    "creators": [
+      "Stephen Fry"
+    ],
+    "directors": [],
+    "episodesCount": 1,
+    "networks": [
+      "FOX"
+    ],
+    "posters": [
+      "/9Tn1V7rU102XYqhtRr0uAwMvLJG.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 114922,
+        "posterPath": "/5MHtxPEfmN4b0rHzfEZRcm6v9WI.jpg",
+        "title": "Citadel",
+        "type": "tv"
+      },
+      {
+        "id": 4357,
+        "posterPath": "/1PnUBKbDR1F2w5qicblLg1QGTif.jpg",
+        "title": "Mission: Impossible",
+        "type": "tv"
+      },
+      {
+        "id": 129552,
+        "posterPath": "/4c5yUNcaff4W4aPrkXE6zr7papX.jpg",
+        "title": "The Night Agent",
+        "type": "tv"
+      },
+      {
+        "id": 262352,
+        "posterPath": "/3O2UgEszp1CVbL8p9XnKkFDkbk3.jpg",
+        "title": "The Assassin",
+        "type": "tv"
+      },
+      {
+        "id": 2928,
+        "posterPath": "/2gNO5CI1U46a7faNu5aJUEsFS6H.jpg",
+        "title": "The Hardy Boys / Nancy Drew Mysteries",
+        "type": "tv"
+      },
+      {
+        "id": 61859,
+        "posterPath": "/1MccRnw41qQjREuZkovqP2UX1i3.jpg",
+        "title": "The Night Manager",
+        "type": "tv"
+      },
+      {
+        "id": 758,
+        "posterPath": "/8dIJo5P3d1soSxKJvjkxDX1816H.jpg",
+        "title": "The Sweeney",
+        "type": "tv"
+      },
+      {
+        "id": 68006,
+        "posterPath": "/5TgdridU2w1pVsbQB2pt1xvazBX.jpg",
+        "title": "Taken",
+        "type": "tv"
+      },
+      {
+        "id": 9855,
+        "posterPath": "/wfhiGakYfjk8XeDKRpya9P4tNu9.jpg",
+        "title": "Police Story",
+        "type": "tv"
+      },
+      {
+        "id": 108978,
+        "posterPath": "/f1VCQIG2iCyOookdgOzwtUpwWC0.jpg",
+        "title": "Reacher",
+        "type": "tv"
+      },
+      {
+        "id": 157080,
+        "posterPath": "/qOitarv5B5ydsScN3dkJPipYPg3.jpg",
+        "title": "Treason",
+        "type": "tv"
+      },
+      {
+        "id": 225385,
+        "posterPath": "/srlsyEfIBz2MNWBndVc3opOaNGS.jpg",
+        "title": "Black Doves",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 9648,
+      "name": "Mystery"
+    },
+    {
+      "id": 10759,
+      "name": "Action & Adventure"
+    }
+  ],
   "id": 336125,
-  "keywords": [],
-  "languages": [],
+  "keywords": [
+    "washington dc, usa",
+    "spy thriller"
+  ],
+  "languages": [
+    {
+      "code": "en",
+      "name": "English"
+    }
+  ],
   "lastEpisodeToAir": null,
-  "nextEpisodeToAir": null,
+  "nextEpisodeToAir": {
+    "airDate": "2027-02-09",
+    "episodeNumber": 1,
+    "id": 7838721,
+    "name": "Episode 1",
+    "overview": "",
+    "seasonNumber": 1
+  },
   "originalTitle": "The Interrogator",
   "overview": "Follows former MI6 agent Conrad Henry and his elite team. When conventional methods fail, his quirky charm, intellect, and behavioral tactics lockpick the minds of dangerous criminals.",
-  "popularity": 2.7733,
-  "posterPath": null,
+  "popularity": 4.8807,
+  "posterPath": "/9Tn1V7rU102XYqhtRr0uAwMvLJG.jpg",
+  "primaryTrailer": {
+    "key": "iNqMIYl2Oeo",
+    "language": "en",
+    "name": "The Interrogator (FOX) Trailer HD - Stephen Fry, Jenna Elfman series",
+    "official": false,
+    "publishedAt": "2026-12-21T00:32:31.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
-      "digitalDate": null,
+      "digitalDate": "2027-02-09",
       "gapDays": null,
       "theatricalDate": null
     },
     "CN": {
-      "digitalDate": null,
+      "digitalDate": "2027-02-09",
       "gapDays": null,
       "theatricalDate": null
     },
     "GB": {
-      "digitalDate": null,
+      "digitalDate": "2027-02-09",
       "gapDays": null,
       "theatricalDate": null
     },
     "US": {
-      "digitalDate": null,
+      "digitalDate": "2027-02-09",
       "gapDays": null,
       "theatricalDate": null
     }
   },
-  "releaseDates": {},
+  "releaseDates": {
+    "AE": {
+      "tv": "2027-02-09"
+    },
+    "CN": {
+      "tv": "2027-02-09"
+    },
+    "GB": {
+      "tv": "2027-02-09"
+    },
+    "US": {
+      "tv": "2027-02-09"
+    }
+  },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
-      "airDate": null,
-      "episodeCount": 3,
+      "airDate": "2027-02-09",
+      "episodeCount": 1,
       "name": "Season 1",
       "overview": "",
-      "posterPath": null,
+      "posterPath": "/7cFf1kp808Z0HaI6ayXUS0WUrni.jpg",
       "seasonNumber": 1
     }
   ],
-  "status": "Returning Series",
+  "status": "In Production",
   "tagline": "",
   "theatricalDate": null,
   "title": "The Interrogator",
   "translations": {},
   "type": "tv",
-  "videos": [],
+  "videos": [
+    {
+      "key": "iNqMIYl2Oeo",
+      "language": "en",
+      "name": "The Interrogator (FOX) Trailer HD - Stephen Fry, Jenna Elfman series",
+      "official": false,
+      "publishedAt": "2026-12-21T00:32:31.000Z",
+      "size": 1080,
+      "type": "Trailer"
+    },
+    {
+      "key": "xc3g8szJsSc",
+      "language": "en",
+      "name": "The Interrogator FOX Trailer",
+      "official": false,
+      "publishedAt": "2026-12-04T11:26:13.000Z",
+      "size": 1080,
+      "type": "Trailer"
+    }
+  ],
   "voteCount": 0,
   "watchProviders": {}
 }

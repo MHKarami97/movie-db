@@ -30,15 +30,47 @@
       "id": 4135867,
       "name": "Kim Min-seol",
       "profilePath": "/nmVQUNZAWDOPKtNJR72NoVKQm4i.jpg"
+    },
+    {
+      "character": "",
+      "id": 1571617,
+      "name": "Yoon Jong-hoon",
+      "profilePath": "/oybVSOy97pnuAUe1SFvkq4j56sy.jpg"
     }
   ],
-  "companies": [],
+  "companies": [
+    {
+      "id": 145525,
+      "logoPath": "/f8wcXgdD6SkscnGY3DGygDC1bg7.png",
+      "name": "tvN"
+    },
+    {
+      "id": 86418,
+      "logoPath": "/vzzqRwqTin3iAAMw2JlrmVPNnPa.png",
+      "name": "Studio Dragon"
+    },
+    {
+      "id": 70599,
+      "logoPath": "/6BPMZOHO2nkp7i3NYpy4287Kl4Y.png",
+      "name": "Chorokbaem Media"
+    },
+    {
+      "id": 199265,
+      "logoPath": "/mv2yDqAgT1ea1eTXZMDr89zX95M.png",
+      "name": "CJ ENM Studios"
+    },
+    {
+      "id": 128404,
+      "logoPath": "/dP3usmr6di1jMPH738rvbxdkmSQ.png",
+      "name": "CJ ENM"
+    }
+  ],
   "countries": [],
   "digitalDate": null,
   "episodes": {
     "2": [
       {
-        "airDate": "2027-02-05",
+        "airDate": "2027-02-03",
         "episodeNumber": 1,
         "name": "Episode",
         "overview": "Episode 1 16",
@@ -48,25 +80,127 @@
     ]
   },
   "externalIds": {},
-  "fetchedAt": 1796205503106,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Kim Sung-yong",
+      "Lee Min-soo"
+    ],
+    "episodesCount": 1,
+    "networks": [],
+    "posters": [
+      "/jpPOuS18A3xnkssVLWzm9L1XaNo.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 153307,
+        "posterPath": "/4UsNYs4BiEy3hQd76fCmAOYIZ97.jpg",
+        "title": "Surfside Girls",
+        "type": "tv"
+      },
+      {
+        "id": 114547,
+        "posterPath": "/30MqitTOgIfeOhvwdMHkrM9p5mD.jpg",
+        "title": "Secrets of Sulphur Springs",
+        "type": "tv"
+      },
+      {
+        "id": 61617,
+        "posterPath": "/m3lU8n7WxzMecxKZcqhq5y5ESy.jpg",
+        "title": "Over the Garden Wall",
+        "type": "tv"
+      },
+      {
+        "id": 6005,
+        "posterPath": "/ctxdYzdqSlrfKrqEo3bLSrrMLSP.jpg",
+        "title": "Scooby-Doo and Scrappy-Doo",
+        "type": "tv"
+      },
+      {
+        "id": 5273,
+        "posterPath": "/lmbBSG3jRVjxdovpdhOf2LF1voZ.jpg",
+        "title": "Alfred Hitchcock Presents",
+        "type": "tv"
+      },
+      {
+        "id": 72027,
+        "posterPath": "/bEyovwWgUNML5ycWec1WhTU67yr.jpg",
+        "title": "Raven's Home",
+        "type": "tv"
+      },
+      {
+        "id": 236356,
+        "posterPath": "/wJpyuCzi9rYTC2pyw4lWds1DX3Q.jpg",
+        "title": "Family Matters",
+        "type": "tv"
+      },
+      {
+        "id": 95004,
+        "posterPath": "/l0u0L1ekz6VVBvbZDWM1XizNEes.jpg",
+        "title": "Tyler Perry's The Oval",
+        "type": "tv"
+      },
+      {
+        "id": 21728,
+        "posterPath": "/6bnJU1YmobWBNokjLruUsZ6cykC.jpg",
+        "title": "The Alfred Hitchcock Hour",
+        "type": "tv"
+      },
+      {
+        "id": 91962,
+        "posterPath": "/xqquBr7LURe9CWTbCkMnvXtsilu.jpg",
+        "title": "Emergence",
+        "type": "tv"
+      },
+      {
+        "id": 3216,
+        "posterPath": "/xayGSRT2GbcFTwNIqt6l355v29F.jpg",
+        "title": "Baretta",
+        "type": "tv"
+      },
+      {
+        "id": 91545,
+        "posterPath": "/8UhkwuaDFDarOO1GffY6XX6ZilP.jpg",
+        "title": "Young Wallander",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": [
+      "Park Hye-jin"
+    ]
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 10751,
+      "name": "Family"
+    },
+    {
+      "id": 9648,
+      "name": "Mystery"
+    }
+  ],
   "id": 344416,
   "keywords": [],
   "languages": [],
   "lastEpisodeToAir": null,
   "nextEpisodeToAir": {
-    "airDate": "2027-02-05",
+    "airDate": "2027-02-03",
     "episodeNumber": 1,
     "id": 8206644,
     "name": "Episode",
     "overview": "Episode 1 16",
     "seasonNumber": 2
   },
-  "originalTitle": "The First Man Seaosn 2",
-  "overview": "THe First Man S2",
-  "popularity": 1.2443,
-  "posterPath": null,
+  "originalTitle": "첫 번째 남자  시즌2",
+  "overview": "The First Man",
+  "popularity": 2.4435,
+  "posterPath": "/jpPOuS18A3xnkssVLWzm9L1XaNo.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -92,10 +226,10 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
-      "airDate": "2027-02-05",
+      "airDate": "2027-02-03",
       "episodeCount": 1,
       "name": "Season 2",
       "overview": "",
@@ -106,7 +240,7 @@
   "status": "Returning Series",
   "tagline": "",
   "theatricalDate": null,
-  "title": "The First Man Seaosn 2",
+  "title": "The First Man Season 2",
   "translations": {},
   "type": "tv",
   "videos": [],

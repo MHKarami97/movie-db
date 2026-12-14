@@ -88,7 +88,98 @@
     "imdbId": "tt38799523",
     "wikidataId": "Q141575637"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Frauke Finsterwalder"
+    ],
+    "networks": [],
+    "posters": [
+      "/as4CTLY1faXS1fbqHaQidzY6Jrc.jpg",
+      "/spZ8Eo3Gmv6wdHvGP8oCyfBtRsH.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 545237,
+        "posterPath": "/mSTrRgXGzu2t1jVhTexIqwSHlk7.jpg",
+        "title": "The Nest",
+        "type": "movie"
+      },
+      {
+        "id": 500245,
+        "posterPath": "/nR478Q3qVSQLMpUcHIjwHf4q5Mz.jpg",
+        "title": "The German Lesson",
+        "type": "movie"
+      },
+      {
+        "id": 307946,
+        "posterPath": "/8ufYyCJsID2ufc493ZkJocdkPCY.jpg",
+        "title": "I Smile Back",
+        "type": "movie"
+      },
+      {
+        "id": 565341,
+        "posterPath": "/dXkv8lkX9gdJyUxxrulJ2PWzidI.jpg",
+        "title": "The Sound of Silence",
+        "type": "movie"
+      },
+      {
+        "id": 1084409,
+        "posterPath": "/oKsS2mUf87ClNjrruq8s0aXrDSb.jpg",
+        "title": "A Talent for Murder",
+        "type": "movie"
+      },
+      {
+        "id": 565348,
+        "posterPath": "/y2nzyAsOufAhqEEhsr0ArTCQBPz.jpg",
+        "title": "Adopt a Highway",
+        "type": "movie"
+      },
+      {
+        "id": 520390,
+        "posterPath": "/9E9CB9YdhBl2q9tMqqXfKgf9hyP.jpg",
+        "title": "The Kindness of Strangers",
+        "type": "movie"
+      },
+      {
+        "id": 530956,
+        "posterPath": "/8xiV8j18GhWnnrfMGaDR0E5oOif.jpg",
+        "title": "All Day and a Night",
+        "type": "movie"
+      },
+      {
+        "id": 1045205,
+        "posterPath": "/2tcpYiiLFXsFqFWkEbINwzDAXKL.jpg",
+        "title": "Someday We'll Tell Each Other Everything",
+        "type": "movie"
+      },
+      {
+        "id": 997669,
+        "posterPath": "/Aa0wBvNVpawluKM8QRAVnP3QNbg.jpg",
+        "title": "My Neighbor Adolf",
+        "type": "movie"
+      },
+      {
+        "id": 552532,
+        "posterPath": "/j732HPX0HSPcYvKURAIIS5Ppvk1.jpg",
+        "title": "Charm City Kings",
+        "type": "movie"
+      },
+      {
+        "id": 493483,
+        "posterPath": "/7qmeZlLSBkQ34AtfeoaF7usnfRr.jpg",
+        "title": "In the Aisles",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Christian Kracht",
+      "Frauke Finsterwalder"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -104,9 +195,33 @@
       "name": "German"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Barbara Sukowa",
+      "Alexander Fehling",
+      "Luna Wedler"
+    ],
+    "country": "Germany, Switzerland, Austria",
+    "director": "Frauke Finsterwalder",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt38799523",
+    "language": "German",
+    "plot": "A writer sets off on a road trip through Switzerland with his drunk and terminally ill mother, after realizing his wealthy family members are the very worst kind of people.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTkwMzM3MDkyNF5BMl5BanBnXkFtZTcwNjA5NDgzNw@@._V1_QL75_UX280_CR0,27,280,280_.jpg",
+    "released": "24 Dec 2026",
+    "writers": [
+      "Frauke Finsterwalder",
+      "Christian Kracht"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Eurotrash",
   "overview": "A writer sets off on a road trip through Switzerland with his drunk and terminally ill mother, after realizing his wealthy family members are the very worst kind of people.",
-  "popularity": 1.4182,
+  "popularity": 2.6984,
   "posterPath": "/as4CTLY1faXS1fbqHaQidzY6Jrc.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -134,7 +249,7 @@
   },
   "releaseDates": {},
   "runtime": 95,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

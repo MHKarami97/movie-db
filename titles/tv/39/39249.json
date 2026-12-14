@@ -40,21 +40,107 @@
     }
   ],
   "digitalDate": "1995-02-20",
-  "episodes": {
-    "2": [],
-    "3": [],
-    "4": [],
-    "5": [],
-    "6": [],
-    "7": [],
-    "8": [],
-    "9": []
-  },
   "externalIds": {
     "imdbId": "tt0880565",
     "wikidataId": "Q179666"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/l9CJh1u4JtWGzNTNJgg6He2yrLL.jpg",
+      "/4D1BdSRc7tPv7yKt3rdk2j7t0Wo.jpg",
+      "/zBkoA1Lqh6oKwx538j4ANdQ81JX.jpg",
+      "/d3rtiFI4ReKynRmVTnyHMcAJjip.jpg"
+    ],
+    "creators": [
+      "Jürgen Kehrer"
+    ],
+    "directors": [],
+    "episodesCount": 93,
+    "homepage": "https://www.zdf.de/serien/wilsberg",
+    "lastAirDate": "2026-09-26",
+    "networks": [
+      "ZDF"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 37971,
+        "posterPath": "/mdgVarlF8LQgFFQMpUXTyb0EM9T.jpg",
+        "title": "The Old Fox",
+        "type": "tv"
+      },
+      {
+        "id": 3216,
+        "posterPath": "/xayGSRT2GbcFTwNIqt6l355v29F.jpg",
+        "title": "Baretta",
+        "type": "tv"
+      },
+      {
+        "id": 138181,
+        "posterPath": "/9lw4ZiZITgOy1bQIlv7cxGfNGqp.jpg",
+        "title": "The Tower",
+        "type": "tv"
+      },
+      {
+        "id": 3828,
+        "posterPath": "/elvCmYxmwVzv2va3rLKponOJOfm.jpg",
+        "title": "Hill Street Blues",
+        "type": "tv"
+      },
+      {
+        "id": 241549,
+        "posterPath": "/9oE2YKjY9mo7LVEUVm8NuaKFiEw.jpg",
+        "title": "Murder in a Small Town",
+        "type": "tv"
+      },
+      {
+        "id": 4583,
+        "posterPath": "/5HPuyO4V3rcoMgPZmgcdKJrdXUI.jpg",
+        "title": "Derrick",
+        "type": "tv"
+      },
+      {
+        "id": 925,
+        "posterPath": "/xfBM3mXae0OvaBt2i4yo47MLAtu.jpg",
+        "title": "77 Sunset Strip",
+        "type": "tv"
+      },
+      {
+        "id": 587,
+        "posterPath": "/wn1kkCGHJcUQ7C8umfQH9LL2zXR.jpg",
+        "title": "Barnaby Jones",
+        "type": "tv"
+      },
+      {
+        "id": 1059,
+        "posterPath": "/zcHUwD20mqMD4g8LKdpKD12QRhE.jpg",
+        "title": "T. J. Hooker",
+        "type": "tv"
+      },
+      {
+        "id": 3572,
+        "posterPath": "/7F1eH97Bpi8zQbc172drbJCsOsG.jpg",
+        "title": "Kojak",
+        "type": "tv"
+      },
+      {
+        "id": 19758,
+        "posterPath": "/1fiWiLPZnFfIF6s6dcEblG7u749.jpg",
+        "title": "SOKO Leipzig",
+        "type": "tv"
+      },
+      {
+        "id": 134375,
+        "posterPath": "/qH0BuRkZmP6sdi8R6tvlvwdBxmo.jpg",
+        "title": "The Endgame",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -82,7 +168,14 @@
     "overview": "A soccer buddy of Wilsberg’s friend Ekki Talkötter vanishes without a trace shortly before his wedding. The investigation leads to an alibi agency that professionally executes plans for people to disappear and start a new life.",
     "seasonNumber": 1
   },
-  "nextEpisodeToAir": null,
+  "nextEpisodeToAir": {
+    "airDate": "2027-01-08",
+    "episodeNumber": 92,
+    "id": 7425183,
+    "name": "Episode 92",
+    "overview": "An employee of a landscaping company is found beaten to death. Legal expert Dr. Tessa Tilker reveals that the man was, in fact, Jens Keller—an investigative journalist for a city magazine. Why had he gone undercover at the landscaping company? What was he investigating there, and did his inquiries ultimately cost him his life? Private investigator Georg Wilsberg is tasked with solving the murder of Jens Keller. To obtain inside information, he arranges for Merle—Anna Springer’s goddaughter—to secure an internship at the city magazine.",
+    "seasonNumber": 1
+  },
   "omdb": {
     "actors": [
       "Leonard Lansink",
@@ -106,8 +199,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Wilsberg",
   "overview": "Georg Wilsberg is an antiquarian in Münster. He used to be a lawyer but lost his license. Since then he has been working as a private detective. The always clammy Wilsberg urgently needs this income. In addition, he depends on the support of his friends, especially because of the car.",
-  "popularity": 26.9315,
+  "popularity": 16.9188,
   "posterPath": "/jJrTBO049FLoPhDNB0YZTetkX87.jpg",
+  "primaryTrailer": null,
   "rating": 7.8,
   "regionGaps": {
     "AE": {
@@ -146,7 +240,7 @@
     }
   },
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1995-02-20",
@@ -155,70 +249,6 @@
       "overview": "Georg Wilsberg is an antiquarian in Münster. He used to be a lawyer but lost his license. Since then he has been working as a private detective. The always clammy Wilsberg urgently needs this income. In addition, he depends on the support of his friends, especially because of the car.",
       "posterPath": "/3jyHs5nKKJffXZ0f2oj47oCY9cB.jpg",
       "seasonNumber": 1
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 2",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 2
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 3",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 3
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 4",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 4
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 5",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 5
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 6",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 6
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 7",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 7
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 8",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 8
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 9",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 9
     }
   ],
   "status": "Returning Series",

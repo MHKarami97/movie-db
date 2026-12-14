@@ -1,5 +1,5 @@
 {
-  "backdropPath": null,
+  "backdropPath": "/yAK5iUHjGn9nYsiQaIHEA8S9eOX.jpg",
   "cast": [],
   "companies": [],
   "countries": [],
@@ -7,16 +7,115 @@
   "externalIds": {
     "imdbId": "tt14199602"
   },
-  "fetchedAt": 1795640243421,
+  "extra": {
+    "backdrops": [
+      "/yAK5iUHjGn9nYsiQaIHEA8S9eOX.jpg",
+      "/pTZk2g8ANwExRkuBqqOE2qztbUM.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Maryanne Zéhil"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 547590,
+        "posterPath": "/6LSJL2KHUAxSjDTWA5V5Cr7sNNd.jpg",
+        "title": "El Chicano",
+        "type": "movie"
+      },
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 712120,
+        "posterPath": "/myPrG0yAJo3DhZpj8BeUTl7hwa6.jpg",
+        "title": "Red Soil",
+        "type": "movie"
+      },
+      {
+        "id": 852427,
+        "posterPath": "/6OimOLolZ94sy0KVmimRxqfxy8.jpg",
+        "title": "Kompromat",
+        "type": "movie"
+      },
+      {
+        "id": 544415,
+        "posterPath": "/416Pzzz2xzkSEOdiGMz1EOrKcBm.jpg",
+        "title": "Tigertail",
+        "type": "movie"
+      },
+      {
+        "id": 895659,
+        "posterPath": "/t5UGtAsH24q3t9GQpj0A7t9HXY9.jpg",
+        "title": "The Passengers of the Night",
+        "type": "movie"
+      },
+      {
+        "id": 14882,
+        "posterPath": "/gHu64aEbNpkKM8Hh2NFDu45y3B6.jpg",
+        "title": "Hounddog",
+        "type": "movie"
+      },
+      {
+        "id": 1507877,
+        "posterPath": "/xU8iyvhGQQIU9geuFxPbyNquhdX.jpg",
+        "title": "Another Day",
+        "type": "movie"
+      },
+      {
+        "id": 958244,
+        "posterPath": "/sZpYlLpxViYVtiPwz8pZICpnLMz.jpg",
+        "title": "Love According to Dalva",
+        "type": "movie"
+      },
+      {
+        "id": 44164,
+        "posterPath": "/7iRACW1bYueLZJ7CpyWMJgB1Ta4.jpg",
+        "title": "Chaos",
+        "type": "movie"
+      },
+      {
+        "id": 520390,
+        "posterPath": "/9E9CB9YdhBl2q9tMqqXfKgf9hyP.jpg",
+        "title": "The Kindness of Strangers",
+        "type": "movie"
+      },
+      {
+        "id": 253279,
+        "posterPath": "/2u9raM4MWJTtGVQ7MeYwfgGouRl.jpg",
+        "title": "The Trials of Cate McCall",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
   "id": 1809898,
   "keywords": [],
-  "languages": [],
+  "languages": [
+    {
+      "code": "fr",
+      "name": "French"
+    }
+  ],
   "originalTitle": "La dame blanche",
-  "overview": "",
-  "popularity": 0.4099,
+  "overview": "In 1975, when the civil war breaks in Lebanon, a mother decides to exile her two oldest daughters, one to Montréal, the other to France. The third will stay home with her brother and their nanny. Hoda, the Montréaler, returns to Lebanon in 1980, 1983, 1990 and today for, respectively, a wedding, an illness, a funeral and an inheritance.",
+  "popularity": 0.3063,
   "posterPath": "/tLJHaF45Ubj9sR1I7BpfPNYlogB.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -42,8 +141,8 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
-  "status": "Released",
+  "schemaVersion": 5,
+  "status": "In Production",
   "tagline": "",
   "theatricalDate": null,
   "title": "The Lady in White",

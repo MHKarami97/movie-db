@@ -84,7 +84,108 @@
     "imdbId": "tt17163876",
     "wikidataId": "Q111187312"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/k2yStztk0X68RfSkexEXg9DpqkD.jpg"
+    ],
+    "certification": "TV-PG",
+    "creators": [
+      "Kobe Mamoru"
+    ],
+    "directors": [
+      "Kobe Mamoru"
+    ],
+    "episodesCount": 232,
+    "homepage": "https://www.tv-tokyo.co.jp/anime/ninjala",
+    "lastAirDate": "2026-09-05",
+    "networks": [
+      "TV Tokyo",
+      "TV Aichi",
+      "TVQ",
+      "TV Osaka",
+      "TVh",
+      "TSC"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 31910,
+        "posterPath": "/kV27j3Nz4d5z8u6mN3EJw9RiLg2.jpg",
+        "title": "Naruto Shippūden",
+        "type": "tv"
+      },
+      {
+        "id": 70881,
+        "posterPath": "/e0B6i48kxdRkMcK4tR4YNfXGWOc.jpg",
+        "title": "Boruto: Naruto Next Generations",
+        "type": "tv"
+      },
+      {
+        "id": 46260,
+        "posterPath": "/xppeysfvDKVx775MFuH8Z9BlpMk.jpg",
+        "title": "Naruto",
+        "type": "tv"
+      },
+      {
+        "id": 62715,
+        "posterPath": "/qEUrbXJ2qt4Rg84Btlx4STOhgte.jpg",
+        "title": "Dragon Ball Super",
+        "type": "tv"
+      },
+      {
+        "id": 80020,
+        "posterPath": "/8jq6xv5c1WK7KAPOXCsodm8eUxp.jpg",
+        "title": "Super Dragon Ball Heroes",
+        "type": "tv"
+      },
+      {
+        "id": 34065,
+        "posterPath": "/1GpXrmDmQmRrsXLbMY8y0YaxHLL.jpg",
+        "title": "Black Cat",
+        "type": "tv"
+      },
+      {
+        "id": 37264,
+        "posterPath": "/2MhyFK76viQc94A8Qbld4Ld2lSj.jpg",
+        "title": "Birdy the Mighty: Decode",
+        "type": "tv"
+      },
+      {
+        "id": 154524,
+        "posterPath": "/zK82mkrePHoixlYzsr9mUPchBxX.jpg",
+        "title": "Urusei Yatsura",
+        "type": "tv"
+      },
+      {
+        "id": 45854,
+        "posterPath": "/lHOkQJs8oPvU5idZIcjzor7T4m3.jpg",
+        "title": "Yu-Gi-Oh! Zexal",
+        "type": "tv"
+      },
+      {
+        "id": 37858,
+        "posterPath": "/x7nYPOveHhINREhTtwBHot9ersB.jpg",
+        "title": "Fate/stay night",
+        "type": "tv"
+      },
+      {
+        "id": 12971,
+        "posterPath": "/tusvRAKTvKseubkfepvYkNHx5xH.jpg",
+        "title": "Dragon Ball Z",
+        "type": "tv"
+      },
+      {
+        "id": 46298,
+        "posterPath": "/i2EEr2uBvRlAwJ8d8zTG2Y19mIa.jpg",
+        "title": "Hunter x Hunter",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -101,7 +202,16 @@
     }
   ],
   "id": 152271,
-  "keywords": [],
+  "keywords": [
+    "alien",
+    "ninja",
+    "conspiracy",
+    "battle",
+    "based on video game",
+    "shinobi",
+    "anime",
+    "academy"
+  ],
   "languages": [
     {
       "code": "ja",
@@ -139,8 +249,17 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "ニンジャラ",
   "overview": "After years of experiments, three researchers finally create Ninja-Gum. This substance awakens dormant power within people descended from ninjas, but its creation isn’t without consequences and will lead them to the mysterious Ninjala Tournament.",
-  "popularity": 49.4125,
+  "popularity": 30.3657,
   "posterPath": "/2EkTiYPBvW3R1221Sk4436PkoHt.jpg",
+  "primaryTrailer": {
+    "key": "_wH_HDSoFh4",
+    "language": "en",
+    "name": "HIDIVE Preview",
+    "official": true,
+    "publishedAt": "2023-10-19T17:00:23.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7.7,
   "regionGaps": {
     "AE": {
@@ -179,7 +298,7 @@
     }
   },
   "runtime": 23,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2023-01-21",
@@ -207,8 +326,11 @@
   "videos": [
     {
       "key": "_wH_HDSoFh4",
+      "language": "en",
       "name": "HIDIVE Preview",
       "official": true,
+      "publishedAt": "2023-10-19T17:00:23.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
@@ -225,7 +347,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/152271/watch?locale=GB",
+      "link": "https://www.themoviedb.org/tv/152271-ninjiyara/watch?locale=GB",
       "rent": []
     },
     "US": {
@@ -244,7 +366,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/152271/watch?locale=US",
+      "link": "https://www.themoviedb.org/tv/152271-ninjiyara/watch?locale=US",
       "rent": []
     }
   }

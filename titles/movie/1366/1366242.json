@@ -84,7 +84,108 @@
     "imdbId": "tt33363428",
     "wikidataId": "Q140745393"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/8FJAKAcMHcjivv0uYAAGsA6DNJf.jpg",
+      "/4QTGs6HuerOCI2ChnA0Kyofchlh.jpg",
+      "/n8Cw3l17tLvRREFdIdrBpjQ6xNF.jpg",
+      "/72hxSVpfbKFqp9cTS6KPaXj16um.jpg",
+      "/AvzOMhJY0c3BXUtE6avl6OmYOBZ.jpg",
+      "/uwRxcC0bM7hP9JfKFLrJcGUGnxT.jpg",
+      "/9jal5DC0zMbxrGnDj9QWVQz99RJ.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Peter Webber"
+    ],
+    "networks": [],
+    "posters": [
+      "/1dNVUdMa40uyTXyOpParmvmYzNW.jpg",
+      "/3sqTMVyjRbBhcbxp5M3NLrHtleX.jpg",
+      "/pCX1Z82su9LJA5hSwZegR4TBGPF.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 733317,
+        "posterPath": "/sENLgxCVtZqCMQIeuLep8FmdInr.jpg",
+        "title": "Monsters of Man",
+        "type": "movie"
+      },
+      {
+        "id": 934194,
+        "posterPath": "/fmmRFQtsRrNOpmcfoxVIyE1LxxT.jpg",
+        "title": "Slash/Back",
+        "type": "movie"
+      },
+      {
+        "id": 290859,
+        "posterPath": "/vqzNJRH4YyquRiWxCCOH0aXggHI.jpg",
+        "title": "Terminator: Dark Fate",
+        "type": "movie"
+      },
+      {
+        "id": 411143,
+        "posterPath": "/qqYOlCee3X7cKg05EOQH1htcHmy.jpg",
+        "title": "Tau",
+        "type": "movie"
+      },
+      {
+        "id": 13059,
+        "posterPath": "/qRs8osQJZLItwQER2bzuuK9A0sp.jpg",
+        "title": "The Signal",
+        "type": "movie"
+      },
+      {
+        "id": 347548,
+        "posterPath": "/lz6G41YdOK1CO2qOkoBe6cudofb.jpg",
+        "title": "Containment",
+        "type": "movie"
+      },
+      {
+        "id": 736485,
+        "posterPath": "/3UrOHqUlzdeXz4SLaQIETaRd2W.jpg",
+        "title": "Monster Hunters",
+        "type": "movie"
+      },
+      {
+        "id": 1084199,
+        "posterPath": "/oCoTgC3UyWGfyQ9thE10ulWR7bn.jpg",
+        "title": "Companion",
+        "type": "movie"
+      },
+      {
+        "id": 1371151,
+        "posterPath": "/mMUVnkcx2VawTBJYnnnRN8fxJpb.jpg",
+        "title": "Off the Grid",
+        "type": "movie"
+      },
+      {
+        "id": 534,
+        "posterPath": "/gw6JhlekZgtKUFlDTezq3j5JEPK.jpg",
+        "title": "Terminator Salvation",
+        "type": "movie"
+      },
+      {
+        "id": 1141182,
+        "posterPath": "/dQdIj2OYELhLzECWONY932wGRxA.jpg",
+        "title": "Die Alone",
+        "type": "movie"
+      },
+      {
+        "id": 1001835,
+        "posterPath": "/tea2gDZPxw0wfKC2S2VRWHagtt4.jpg",
+        "title": "Wifelike",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Barry Hutchison",
+      "Alexander Gordon Smith"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -105,7 +206,11 @@
     }
   ],
   "id": 1366242,
-  "keywords": [],
+  "keywords": [
+    "artificial intelligence (a.i.)",
+    "drone",
+    "corporate retreat"
+  ],
   "languages": [
     {
       "code": "en",
@@ -136,8 +241,8 @@
   "omdbCheckedAt": 1797133486846,
   "originalTitle": "DRAGN",
   "overview": "During a team-building retreat in a remote forest, a group of colleagues unwittingly becomes the prey of a rogue AI-driven drone.",
-  "popularity": 3.6816,
-  "posterPath": "/sCfVHr5BUwwWETbaDJlEbYyUBrx.jpg",
+  "popularity": 1.5369,
+  "posterPath": "/1dNVUdMa40uyTXyOpParmvmYzNW.jpg",
   "primaryTrailer": {
     "key": "QPYGs7Mi47g",
     "language": "en",
@@ -147,7 +252,7 @@
     "size": 1080,
     "type": "Trailer"
   },
-  "rating": 5.6,
+  "rating": 5.2,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -180,7 +285,7 @@
     }
   },
   "runtime": 91,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -198,7 +303,7 @@
       "type": "Trailer"
     }
   ],
-  "voteCount": 10,
+  "voteCount": 14,
   "watchProviders": {
     "GB": {
       "ads": [

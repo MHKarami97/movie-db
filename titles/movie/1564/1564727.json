@@ -63,7 +63,23 @@
     "imdbId": "tt32985960",
     "wikidataId": "Q127607482"
   },
-  "fetchedAt": 1795373734473,
+  "extra": {
+    "backdrops": [],
+    "budget": 500000,
+    "creators": [],
+    "directors": [
+      "Noël Mitrani"
+    ],
+    "networks": [],
+    "posters": [
+      "/pdv5cMXfCnYfhbSgDg6CnnGxngM.jpg",
+      "/mosT7YuU9HmzSJ0lpCCaTEZDY1S.jpg"
+    ],
+    "recommendations": [],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [],
   "id": 1564727,
@@ -71,8 +87,9 @@
   "languages": [],
   "originalTitle": "Révolté",
   "overview": "",
-  "popularity": 0.4905,
+  "popularity": 0.7468,
   "posterPath": "/pdv5cMXfCnYfhbSgDg6CnnGxngM.jpg",
+  "primaryTrailer": null,
   "rating": 8.6,
   "regionGaps": {
     "AE": {
@@ -98,7 +115,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

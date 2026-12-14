@@ -58,14 +58,114 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-03-27",
   "externalIds": {
     "imdbId": "tt38641367"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/yPdJQsvLhnHZ65LSjo3o43Z8ogi.jpg",
+      "/ebdQmlv06ECl3gzs9vikFc0vGFu.jpg",
+      "/40o1zMq0tUFe6SxouttqxRxGnHD.jpg",
+      "/kvsgSpinmhy0YwcAKnMXIYNWrOx.jpg",
+      "/gQUCvRbCCBQ8U5ZCjY71lqL0EQQ.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Julio Torres"
+    ],
+    "homepage": "https://www.hbo.com/content/movies/color-theories-by-julio-torres",
+    "networks": [],
+    "posters": [
+      "/cnJeI6TqrIzMKt9r5VXxaj1YJqR.jpg",
+      "/eltLR7S19FykR5z3oDHeI0fGGWY.jpg",
+      "/esw2i010fQfFP1y43rXOoGPRV2E.jpg",
+      "/pvzhTfOGWD32t3roahWvOuqV4bd.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 14244,
+        "posterPath": "/cIuIOVRl558GziBkX3GbpsVGaik.jpg",
+        "title": "Chris Rock: Kill the Messenger",
+        "type": "movie"
+      },
+      {
+        "id": 699198,
+        "posterPath": "/xEgv1ZupccVoMQ2ZCEWuO4GdjI.jpg",
+        "title": "Jimmy O. Yang: Good Deal",
+        "type": "movie"
+      },
+      {
+        "id": 74510,
+        "posterPath": "/jk7C5sIDHSGiJjBQz6bmPNP1WOF.jpg",
+        "title": "Kevin Hart: Laugh at My Pain",
+        "type": "movie"
+      },
+      {
+        "id": 444706,
+        "posterPath": "/jaHuxnzJy616w4Muv2NxZgQ9fUu.jpg",
+        "title": "Dave Chappelle: Deep in the Heart of Texas",
+        "type": "movie"
+      },
+      {
+        "id": 444705,
+        "posterPath": "/lFGP9COk4X3sBqrkUpbQ78GdnZm.jpg",
+        "title": "Dave Chappelle: The Age of Spin",
+        "type": "movie"
+      },
+      {
+        "id": 14540,
+        "posterPath": "/8HB4miftuPSJr7kCaS9MenC3PJt.jpg",
+        "title": "Jeff Dunham: Spark of Insanity",
+        "type": "movie"
+      },
+      {
+        "id": 198307,
+        "posterPath": "/lbsiIdFER9HuAhcTsr6MvfwZyvc.jpg",
+        "title": "Ricky Gervais Live 2: Politics",
+        "type": "movie"
+      },
+      {
+        "id": 320996,
+        "posterPath": "/gXuT1R89O9Z07dI9dnEHm2lhODr.jpg",
+        "title": "Iliza Shlesinger: Freezing Hot",
+        "type": "movie"
+      },
+      {
+        "id": 27866,
+        "posterPath": "/xixDPGXhg9Kz93HspsDo1iHf5PO.jpg",
+        "title": "Kevin Hart: I'm a Grown Little Man",
+        "type": "movie"
+      },
+      {
+        "id": 494368,
+        "posterPath": "/3dLJ4kSwnMGlHlR6AxwWqTsKJFs.jpg",
+        "title": "Dave Chappelle: The Bird Revelation",
+        "type": "movie"
+      },
+      {
+        "id": 671652,
+        "posterPath": "/k3dWZYGa0Tq1mdOUrUXTF7i2n3z.jpg",
+        "title": "Taylor Tomlinson: Quarter-Life Crisis",
+        "type": "movie"
+      },
+      {
+        "id": 108930,
+        "posterPath": "/wY49QXYWm6tnVNPItjPxtQThAxv.jpg",
+        "title": "Jim Gaffigan: Beyond the Pale",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Julio Torres"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -74,17 +174,58 @@
     }
   ],
   "id": 1573688,
-  "keywords": [],
+  "keywords": [
+    "stand-up comedy",
+    "colors"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Julio Torres",
+      "Ian Edlund",
+      "Joe Rumrill"
+    ],
+    "awards": "2 nominations total",
+    "country": "United States",
+    "director": "Julio Torres",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt38641367",
+    "imdbRating": 7.4,
+    "imdbVotes": 300,
+    "language": "English",
+    "plot": "Torres blends stand-up, design and dream logic into a whimsical exploration of color, emotion and identity that is equal parts comedy, theater and art piece, using color as a way of explaining observed experiences.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjMyYzgwYmEtMzQ1MC00YzMwLTlkMGQtMzM5YWVmZjRkOTlkXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "rated": "TV-MA",
+    "released": "27 Mar 2026",
+    "rtScore": 100,
+    "runtimeMinutes": 72,
+    "writers": [
+      "Julio Torres"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Color Theories by Julio Torres. A Guide to Seeing the World",
   "overview": "Julio Torres takes the stage in NYC and invites the audience to see the people, places, and things around us through his kaleidoscopic lens. Blending stand-up, an interactive set, and live drawings, Julio explores the inherent traits, personalities, and emotions of particular colors.",
-  "popularity": 1.0889,
+  "popularity": 1.5308,
   "posterPath": "/cnJeI6TqrIzMKt9r5VXxaj1YJqR.jpg",
+  "primaryTrailer": {
+    "key": "9OOIiJRPIcU",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-03-11",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7.6,
   "regionGaps": {
     "AE": {
@@ -118,7 +259,7 @@
     }
   },
   "runtime": 72,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -128,8 +269,11 @@
   "videos": [
     {
       "key": "9OOIiJRPIcU",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-03-11",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

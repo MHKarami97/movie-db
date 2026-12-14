@@ -60,6 +60,30 @@
       "id": 6229239,
       "name": "Анна Яремчук-Бобало",
       "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6229241,
+      "name": "Артем Бочек",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6229242,
+      "name": "Валерія Миргородська",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 1997787,
+      "name": "Oleksandr Piskunov",
+      "profilePath": "/qr5J2lgULRywsG2dgnTAJwwZFfs.jpg"
+    },
+    {
+      "character": "",
+      "id": 2143448,
+      "name": "Yaroslav Bezkorovainyi",
+      "profilePath": "/anke8Q3iP0GFbfJglccGAxW3sqK.jpg"
     }
   ],
   "companies": [
@@ -79,7 +103,95 @@
   "externalIds": {
     "instagramId": "hatnyk_movie"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Valentyn Shpakov"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 22215,
+        "posterPath": "/b35rv11ebJdqCe5chVmSUZ0RIlX.jpg",
+        "title": "Chéri",
+        "type": "movie"
+      },
+      {
+        "id": 768520,
+        "posterPath": "/caCbdsdGHDJNMjSiA5X4mgIfe61.jpg",
+        "title": "A California Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 894686,
+        "posterPath": "/feSeUyEBWUrkfbk2jO0kPVayml2.jpg",
+        "title": "How to Please a Woman",
+        "type": "movie"
+      },
+      {
+        "id": 446131,
+        "posterPath": "/wTOfZevdHCrmjxj4oVUK6qKrAdJ.jpg",
+        "title": "Madame",
+        "type": "movie"
+      },
+      {
+        "id": 38031,
+        "posterPath": "/oBhnI8UZQzTkAH1LMEtrBUmfpjS.jpg",
+        "title": "You Will Meet a Tall Dark Stranger",
+        "type": "movie"
+      },
+      {
+        "id": 633657,
+        "posterPath": "/a0tSiNq9Ze4ucWFU6oRPd4OEGJr.jpg",
+        "title": "The Good House",
+        "type": "movie"
+      },
+      {
+        "id": 1238379,
+        "posterPath": "/2JYSb2qiOSkAdCuIRmXRWBecAAr.jpg",
+        "title": "The Best You Can",
+        "type": "movie"
+      },
+      {
+        "id": 14629,
+        "posterPath": "/eYHvcMeVjWPwATYI0VCdecMy2n3.jpg",
+        "title": "Woman on Top",
+        "type": "movie"
+      },
+      {
+        "id": 42010,
+        "posterPath": "/9iCEQxu53kJxwgB5ZYuHoGEVvOT.jpg",
+        "title": "Made in Heaven",
+        "type": "movie"
+      },
+      {
+        "id": 533550,
+        "posterPath": "/ucZnGl4GJoTuIoJV2cX74k0WfK3.jpg",
+        "title": "Breaking & Exiting",
+        "type": "movie"
+      },
+      {
+        "id": 882096,
+        "posterPath": "/rI1ikNMmbeMDZiDDVATYaOeFEHL.jpg",
+        "title": "A California Christmas: City Lights",
+        "type": "movie"
+      },
+      {
+        "id": 48130,
+        "posterPath": "/toHIsXqxaLuqyTBIfzsqoPKibZO.jpg",
+        "title": "Edges of the Lord",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "В’ячеслав Островцев",
+      "Ірина Петрик"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -109,8 +221,9 @@
   ],
   "originalTitle": "Хатник",
   "overview": "Ivanka, an owner of a small Kyiv caffee, faces debt and decides to sell her only piece of inheritance—her grandmother's house in a small town in the Poltavschynna region. Soon, the girl discovers that the house is inhabited by a house spirit named Roman, a young, seductive handsome man who will do anything to save the house from being sold.",
-  "popularity": 0.5057,
-  "posterPath": "/kuiTwSuwZdpH8tBpMDkI6pSMZvW.jpg",
+  "popularity": 0.8202,
+  "posterPath": "/h9PQXpKuNPCzMKG7D0Fq7l5NHQR.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -136,7 +249,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "Fall in love with your...",
   "theatricalDate": null,

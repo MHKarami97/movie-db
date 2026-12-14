@@ -24,6 +24,12 @@
       "id": 88817,
       "name": "J. D. Chakravarthi",
       "profilePath": "/4sRwxgggTEhsaJzwZRZbxbLRzUA.jpg"
+    },
+    {
+      "character": "",
+      "id": 6700981,
+      "name": "Nirmal",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -40,10 +46,105 @@
     }
   ],
   "digitalDate": null,
-  "externalIds": {},
-  "fetchedAt": 1795759991469,
+  "externalIds": {
+    "imdbId": "tt50545988"
+  },
+  "extra": {
+    "backdrops": [],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Rudra Atri"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 113294,
+        "posterPath": "/wrsIUs4esWv3oncNpRI4ERon4bF.jpg",
+        "title": "Fast Girls",
+        "type": "movie"
+      },
+      {
+        "id": 1212271,
+        "posterPath": "/9XTM42IJST6lwPxtK2iUwNaFvCT.jpg",
+        "title": "Eleanor the Great",
+        "type": "movie"
+      },
+      {
+        "id": 24747,
+        "posterPath": "/wzbV4jsCWZqOEAmyjjGemLNZbK7.jpg",
+        "title": "Bobby Jones: Stroke of Genius",
+        "type": "movie"
+      },
+      {
+        "id": 82631,
+        "posterPath": "/7Repugxu8BQXMYSGpzqRrBjFRna.jpg",
+        "title": "Won't Back Down",
+        "type": "movie"
+      },
+      {
+        "id": 46041,
+        "posterPath": "/hWC6UXgbQZ7HNWbsD95F8gIoll5.jpg",
+        "title": "The Quiller Memorandum",
+        "type": "movie"
+      },
+      {
+        "id": 19819,
+        "posterPath": "/tO71i4Ob64tchCRBB5MoqonPKAF.jpg",
+        "title": "Blue Chips",
+        "type": "movie"
+      },
+      {
+        "id": 18684,
+        "posterPath": "/9iyvjDZgbbMTgoAbsVk7B4GvTjR.jpg",
+        "title": "Kid Galahad",
+        "type": "movie"
+      },
+      {
+        "id": 467433,
+        "posterPath": "/4DwBNsU23aI3A83Mtpj2QDmmXAH.jpg",
+        "title": "A Question of Faith",
+        "type": "movie"
+      },
+      {
+        "id": 32636,
+        "posterPath": "/sYkkHsqXyUcFoLbXt4WNwnRRpT1.jpg",
+        "title": "Vanya on 42nd Street",
+        "type": "movie"
+      },
+      {
+        "id": 36521,
+        "posterPath": "/zm4RBWwImlnUctZmwDKjPHDnz14.jpg",
+        "title": "Plunder Road",
+        "type": "movie"
+      },
+      {
+        "id": 36342,
+        "posterPath": "/xA3lvN5YLQ6VHT7OGzMXgcumDQJ.jpg",
+        "title": "Each Dawn I Die",
+        "type": "movie"
+      },
+      {
+        "id": 30768,
+        "posterPath": "/uDuFMPcx64Tbd46CvPLjsxWoJrw.jpg",
+        "title": "The Christmas Shoes",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Rudra Atri"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
   "id": 1783023,
   "keywords": [],
   "languages": [
@@ -52,10 +153,32 @@
       "name": "Telugu"
     }
   ],
-  "originalTitle": "Pocket rockkets",
-  "overview": "A fun heist entertainer",
-  "popularity": 1.3778,
+  "omdb": {
+    "actors": [
+      "Srinivas Avasarala",
+      "J.D. Chakravarthi",
+      "Shriya Kontham"
+    ],
+    "country": "India",
+    "director": "Rudra Atri",
+    "fetchedAt": 1797885795251,
+    "genres": [],
+    "imdbId": "tt50545988",
+    "language": "Telugu",
+    "plot": "Two friends chasing financial freedom dive into the unpredictable world of gambling, revealing this contradiction along the way.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzAzMTAyZDMtMzViMy00NzI1LThmM2QtMDkzNzYyYWQ5NDI1XkEyXkFqcGc@._V1_QL75_UX280_CR0,0,280,280_.jpg",
+    "released": "11 Dec 2026",
+    "writers": [
+      "Rudra Atri"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
+  "originalTitle": "Pocket Rockkets",
+  "overview": "Two friends chasing financial freedom dive into the unpredictable world of gambling.",
+  "popularity": 2.2499,
   "posterPath": null,
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -76,16 +199,20 @@
     "US": {
       "digitalDate": null,
       "gapDays": null,
-      "theatricalDate": null
+      "theatricalDate": "2027-01-08"
     }
   },
-  "releaseDates": {},
-  "runtime": null,
-  "schemaVersion": 2,
+  "releaseDates": {
+    "US": {
+      "theatricalLimited": "2027-01-08"
+    }
+  },
+  "runtime": 140,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
-  "theatricalDate": null,
-  "title": "Pocket rockkets",
+  "theatricalDate": "2027-01-08",
+  "title": "Pocket Rockkets",
   "translations": {},
   "type": "movie",
   "videos": [],

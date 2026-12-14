@@ -60,6 +60,12 @@
       "id": 2967857,
       "name": "Manik Papneja",
       "profilePath": "/bjVqyExEk5n1qHLuOnbR8UbPLpY.jpg"
+    },
+    {
+      "character": "Nandini Rawat",
+      "id": 3834442,
+      "name": "Vidhushi Kaul",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -80,7 +86,105 @@
     "imdbId": "tt34498111",
     "wikidataId": "Q139900491"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/1PlzfxDUpslpJSVQND98otRkMMf.jpg",
+      "/kkRpcauZoBFKnH0Qsy7J5qtwBF5.jpg",
+      "/7Q7FB8Ib4xNvbVIpiXsngfKsgjZ.jpg",
+      "/oiLKliJ6jBmjkrVMCPn9iIc8BxB.jpg",
+      "/k6JJEE1N8soxeDotKk11RLNZqYf.jpg",
+      "/mCvLpoO1bauQTAzCex8Rg9P0hmZ.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Vivek Soni"
+    ],
+    "networks": [],
+    "posters": [
+      "/9lj4Zx43h9Fl7MN8LioAtUSe8vQ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1059073,
+        "posterPath": "/mEPi5ISa5RmzpzeDfwkhX0CcNsf.jpg",
+        "title": "Winter Spring Summer or Fall",
+        "type": "movie"
+      },
+      {
+        "id": 85654,
+        "posterPath": "/1lCi4gHuQmnqn5laJFYZZfaEW9F.jpg",
+        "title": "Fire with Fire",
+        "type": "movie"
+      },
+      {
+        "id": 1477317,
+        "posterPath": "/nLxu237EJAisFCYKK48hN9Plobx.jpg",
+        "title": "Your Fault: London",
+        "type": "movie"
+      },
+      {
+        "id": 1281195,
+        "posterPath": "/y23B9EnC0LDw8zMKlpXJauyLH7k.jpg",
+        "title": "Truly Naked",
+        "type": "movie"
+      },
+      {
+        "id": 584288,
+        "posterPath": "/48P3lTdsg19OfmrD5av0VJYcjLM.jpg",
+        "title": "Sylvie's Love",
+        "type": "movie"
+      },
+      {
+        "id": 763148,
+        "posterPath": "/dxWHyMY4HoXH8LiEhYlga2OtK5B.jpg",
+        "title": "Time Is Up",
+        "type": "movie"
+      },
+      {
+        "id": 724089,
+        "posterPath": "/x5o8cLZfEXMoZczTYWLrUo1P7UJ.jpg",
+        "title": "Gabriel's Inferno: Part II",
+        "type": "movie"
+      },
+      {
+        "id": 1241634,
+        "posterPath": "/hQBIsi3ZfBYEayMc3GhcEmJVkss.jpg",
+        "title": "Saiyaara",
+        "type": "movie"
+      },
+      {
+        "id": 610781,
+        "posterPath": "/nKOHCFfMsTSpLAIQKMwXotdEggs.jpg",
+        "title": "See You Soon",
+        "type": "movie"
+      },
+      {
+        "id": 337167,
+        "posterPath": "/jjPJ4s3DWZZvI4vw8Xfi4Vqa1Q8.jpg",
+        "title": "Fifty Shades Freed",
+        "type": "movie"
+      },
+      {
+        "id": 470610,
+        "posterPath": "/1ZViaX2oRnI0uM3Gf87Z7eCZ3hE.jpg",
+        "title": "Endless",
+        "type": "movie"
+      },
+      {
+        "id": 434203,
+        "posterPath": "/vySlYPqOrI5s8Nu6bzpGKQbotVy.jpg",
+        "title": "Newness",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Vivek Soni",
+      "Tushar Paranjape"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -93,7 +197,13 @@
     }
   ],
   "id": 1371023,
-  "keywords": [],
+  "keywords": [
+    "ambition",
+    "romance",
+    "coming of age",
+    "adulthood",
+    "college romance"
+  ],
   "languages": [
     {
       "code": "hi",
@@ -127,7 +237,7 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "चाँद मेरा दिल",
   "overview": "Aarav and Chandni's passionate college romance is struck by adulthood far too soon, forcing the two young lovers to balance their ambitions with responsibility and realize the evolved meaning of love.",
-  "popularity": 2.3002,
+  "popularity": 3.288,
   "posterPath": "/6JQD3eA3QDcC1sURMvSO543dZXv.jpg",
   "primaryTrailer": {
     "key": "8vox6xLFH5w",
@@ -138,7 +248,7 @@
     "size": 2160,
     "type": "Trailer"
   },
-  "rating": 5.4,
+  "rating": 5.2,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -173,7 +283,7 @@
     }
   },
   "runtime": 142,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "When love grows faster than life",
   "theatricalDate": null,
@@ -191,7 +301,7 @@
       "type": "Trailer"
     }
   ],
-  "voteCount": 12,
+  "voteCount": 13,
   "watchProviders": {
     "AE": {
       "ads": [],

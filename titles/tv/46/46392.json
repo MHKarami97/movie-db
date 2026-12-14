@@ -25,7 +25,110 @@
     "twitterId": "duema_anime",
     "wikidataId": "Q912997"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/1xlpfYGGFXOlYqQSUlFKEv4hqbt.jpg"
+    ],
+    "certification": "TV-Y7",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 920,
+    "homepage": "https://www.tv-tokyo.co.jp/anime/dm_win2",
+    "lastAirDate": "2026-02-27",
+    "networks": [
+      "TV Tokyo",
+      "YouTube",
+      "TV Aichi",
+      "Kids Station",
+      "TVQ",
+      "TV Osaka",
+      "TVh",
+      "TSC"
+    ],
+    "posters": [
+      "/t5ijeKzOukACRktUfbjuMIlqwfr.jpg",
+      "/bZEhSAooW0rWGhFisuwtvRZ2vSm.jpg",
+      "/ovQV4TtURHfuHEnoimTFwzFTDUr.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 902,
+        "posterPath": "/mM6c5ISlyKWtie2hGiZWo6hmlhU.jpg",
+        "title": "Yu-Gi-Oh! Duel Monsters",
+        "type": "tv"
+      },
+      {
+        "id": 35894,
+        "posterPath": "/cBcHLTG8UgtKi1i1iN0XVcRAB78.jpg",
+        "title": "Zatch Bell!",
+        "type": "tv"
+      },
+      {
+        "id": 34109,
+        "posterPath": "/tYSZCSW6wbHoS9aEijTv4xHgGbZ.jpg",
+        "title": "Bakugan Battle Brawlers",
+        "type": "tv"
+      },
+      {
+        "id": 98034,
+        "posterPath": "/7Qspx2eFX0uBSQLLlAKnYrjZgse.jpg",
+        "title": "Digimon Adventure:",
+        "type": "tv"
+      },
+      {
+        "id": 36406,
+        "posterPath": "/j2PBnjCSbWr9XtJttWYmCkhJ7zM.jpg",
+        "title": "Yu-Gi-Oh!",
+        "type": "tv"
+      },
+      {
+        "id": 34852,
+        "posterPath": "/nry8XaWoKiqVz5hLkBfeFkxUQEe.jpg",
+        "title": "The Law of Ueki",
+        "type": "tv"
+      },
+      {
+        "id": 87247,
+        "posterPath": "/lg6QqCdvZOZM7EWf9zFJL12EsKv.jpg",
+        "title": "Bakugan",
+        "type": "tv"
+      },
+      {
+        "id": 37851,
+        "posterPath": "/4jX2k06hM9p489ML1byyBQHEKl5.jpg",
+        "title": "Digimon Fusion",
+        "type": "tv"
+      },
+      {
+        "id": 157571,
+        "posterPath": "/u0vH3LAjFEp5q7HNo7EcoIbCyzp.jpg",
+        "title": "Helck",
+        "type": "tv"
+      },
+      {
+        "id": 31654,
+        "posterPath": "/vFJAiBNUlzEVa54mXgHGumr1z1s.jpg",
+        "title": "Digimon: Digital Monsters",
+        "type": "tv"
+      },
+      {
+        "id": 39980,
+        "posterPath": "/4QTKbEorKBdnrjf4K7UapqarMa2.jpg",
+        "title": "Digimon Data Squad",
+        "type": "tv"
+      },
+      {
+        "id": 45952,
+        "posterPath": "/eobAuhCJA8oRp814V67WhezVXtQ.jpg",
+        "title": "Hunter x Hunter",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 21,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -46,7 +149,23 @@
     }
   ],
   "id": 46392,
-  "keywords": [],
+  "keywords": [
+    "monster",
+    "card game",
+    "magic",
+    "friendship",
+    "parody",
+    "tournament",
+    "based on manga",
+    "shounen",
+    "anime",
+    "trading card game",
+    "kodomo",
+    "card battle",
+    "based on card game",
+    "monsters",
+    "rivals"
+  ],
   "languages": [
     {
       "code": "en",
@@ -91,8 +210,9 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "デュエル・マスターズ",
   "overview": "A mysterious organization is interested in fledging duelist Shobu Kirifuda's ability to bring Duel Master creatures to life. With the support of his friends, Shobu duels with passion, discipline, and heart as he strives to be like his father and become the next Kaijudo master.",
-  "popularity": 213.416,
+  "popularity": 91.5906,
   "posterPath": "/t5ijeKzOukACRktUfbjuMIlqwfr.jpg",
+  "primaryTrailer": null,
   "rating": 6.2,
   "regionGaps": {
     "AE": {
@@ -131,7 +251,7 @@
     }
   },
   "runtime": 24,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2022-05-08",
@@ -286,7 +406,7 @@
       "seasonNumber": 18
     },
     {
-      "airDate": "2022-09-03",
+      "airDate": "2022-09-04",
       "episodeCount": 29,
       "name": "Duel Masters WIN",
       "overview": "The new protagonist, Win Kirifuda, who lives in the quaint seaside town of Shirahama, who's a 12 years old who loves Duema!\n\nOne day, he was chosen by Jashin to be the vessel of the Darkness Civilization cards, the Abyss Royales leading into the Abyss of DUEMA! This leads to the D4, the strongest four-member team that dominates the world of Duema, and its leader, Prince Kaiser, involving themselves with Win and Jashin-kun.\n\nHow will the story go as we follow the start of Win's journey into the world of Duel Masters with his new partner Jashin-kun.",
@@ -341,7 +461,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/46392/watch?locale=GB",
+      "link": "https://www.themoviedb.org/tv/46392-deyueru-masutazu/watch?locale=GB",
       "rent": []
     },
     "US": {
@@ -377,7 +497,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/46392/watch?locale=US",
+      "link": "https://www.themoviedb.org/tv/46392-deyueru-masutazu/watch?locale=US",
       "rent": []
     }
   }

@@ -82,7 +82,100 @@
     "imdbId": "tt35933035",
     "wikidataId": "Q138552878"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/zzRcgny4YTEbyPsk6rDJIvocMsp.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Ryan Dewar"
+    ],
+    "homepage": "https://www.mylifetime.com/movies/murder-at-highland-manor",
+    "networks": [],
+    "posters": [
+      "/rsZpzA7Ssu9m3X3fCcEDxjPXFet.jpg",
+      "/xFvEbjlE9rRgZ5ezSex1fQZX2FK.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 328480,
+        "posterPath": "/7FP3ot6HCmer086DGZNPDCCaJEj.jpg",
+        "title": "Kept Woman",
+        "type": "movie"
+      },
+      {
+        "id": 910765,
+        "posterPath": "/76U8bHFPFXgfsdqLNOuNOzTk5tA.jpg",
+        "title": "Aurora Teagarden Mysteries: Haunted By Murder",
+        "type": "movie"
+      },
+      {
+        "id": 673228,
+        "posterPath": "/zk7fYRNr063kggg9Coy4zdHtaa0.jpg",
+        "title": "Is There a Killer in My Family?",
+        "type": "movie"
+      },
+      {
+        "id": 15360,
+        "posterPath": "/dij60cVBL39B5t1SdGQr33APksC.jpg",
+        "title": "The Night Stalker",
+        "type": "movie"
+      },
+      {
+        "id": 325078,
+        "posterPath": "/rqpbgbIlErLBO39Y2kpYCi39Xxa.jpg",
+        "title": "A Bone to Pick: An Aurora Teagarden Mystery",
+        "type": "movie"
+      },
+      {
+        "id": 1027497,
+        "posterPath": "/ra2UvHNvZ1oaneSa96I48G4sQ9N.jpg",
+        "title": "Hello",
+        "type": "movie"
+      },
+      {
+        "id": 455034,
+        "posterPath": "/5855wwOnhlfK2cBHwA46KCwVFva.jpg",
+        "title": "A Bundle of Trouble: An Aurora Teagarden Mystery",
+        "type": "movie"
+      },
+      {
+        "id": 661329,
+        "posterPath": "/p6XxEalyrxAaXEWrBP7ZUxq9sbS.jpg",
+        "title": "Riddled with Deceit: A Martha's Vineyard Mystery",
+        "type": "movie"
+      },
+      {
+        "id": 784410,
+        "posterPath": "/7AC6r7wgq8gToysiVSZYlRnB4Rs.jpg",
+        "title": "Crossword Mysteries: Riddle Me Dead",
+        "type": "movie"
+      },
+      {
+        "id": 110148,
+        "posterPath": "/rCv4dChKzqbnx86X2pOC15oHCwG.jpg",
+        "title": "Jesse Stone: Benefit of the Doubt",
+        "type": "movie"
+      },
+      {
+        "id": 28486,
+        "posterPath": "/fVC7KS1LSKJ18yGqk8a6CfGOCuY.jpg",
+        "title": "The Hound of the Baskervilles",
+        "type": "movie"
+      },
+      {
+        "id": 325071,
+        "posterPath": "/xANcH7loLZSJ7UIBgC8IOPLNDir.jpg",
+        "title": "Garage Sale Mystery: The Deadly Room",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Rachel Flynn"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -106,11 +199,42 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Brooke Burfitt",
+      "Megan Lockhurst",
+      "Paul Luebke"
+    ],
+    "country": "United Kingdom",
+    "director": "Ryan Dewar",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Thriller"
+    ],
+    "imdbId": "tt35933035",
+    "language": "English",
+    "plot": "American teacher, Kate, takes a job at a remote Scottish estate, but soon becomes entangled in a dark family mystery involving the previous tutor, a guarded teen, and a tragic death that may not be what it seems. Inspired by true ...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYmJiMzA3YTctOTBlMC00NDQ4LTg3NmMtMTMzYWFmMjkyODc4XkEyXkFqcGc@._V1_SX300.jpg",
+    "rated": "TV-14",
+    "released": "01 Mar 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Murder in the Highland Manor",
   "overview": "Kate takes a job as a live-in tutor at a secluded Scottish estate for a mother and daughter who’ve escaped domestic abuse. But when she discovers the previous au pair mysteriously disappeared, Kate becomes embroiled in the family’s deadly secrets.",
-  "popularity": 1.3003,
+  "popularity": 1.0575,
   "posterPath": "/rsZpzA7Ssu9m3X3fCcEDxjPXFet.jpg",
-  "rating": 5.1,
+  "primaryTrailer": {
+    "key": "3T11gQD2uRc",
+    "language": "en",
+    "name": "Trailer",
+    "official": false,
+    "publishedAt": "2026-02-25",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 4.8,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -139,7 +263,7 @@
     }
   },
   "runtime": 89,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -149,12 +273,15 @@
   "videos": [
     {
       "key": "3T11gQD2uRc",
+      "language": "en",
       "name": "Trailer",
       "official": false,
+      "publishedAt": "2026-02-25",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 5,
+  "voteCount": 6,
   "watchProviders": {
     "US": {
       "ads": [],

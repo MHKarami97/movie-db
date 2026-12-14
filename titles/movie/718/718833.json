@@ -60,6 +60,48 @@
       "id": 4602200,
       "name": "Gaurangi Vyas",
       "profilePath": null
+    },
+    {
+      "character": "Jhuma",
+      "id": 2584013,
+      "name": "Kasvi Sonkorison",
+      "profilePath": null
+    },
+    {
+      "character": "Imay",
+      "id": 4602202,
+      "name": "Avishek Lama",
+      "profilePath": null
+    },
+    {
+      "character": "Hussain",
+      "id": 4602204,
+      "name": "Aditya Bharakhda",
+      "profilePath": null
+    },
+    {
+      "character": "Meryak",
+      "id": 4602206,
+      "name": "Bhasker Pradhan",
+      "profilePath": null
+    },
+    {
+      "character": "Lakhpa",
+      "id": 4602207,
+      "name": "Biru Tamang",
+      "profilePath": null
+    },
+    {
+      "character": "John",
+      "id": 4602209,
+      "name": "Prabhat Pakhrin",
+      "profilePath": null
+    },
+    {
+      "character": "Rebecca",
+      "id": 4602212,
+      "name": "Dagi Ngomdir",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -79,7 +121,99 @@
   "externalIds": {
     "imdbId": "tt12574330"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/x7WIdVKmWpablnx6TJcrUprosAK.jpg",
+      "/8XPPKEgO7sJs0rP53h3kUPT1tTW.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Bhargav Saikia"
+    ],
+    "networks": [],
+    "posters": [
+      "/uSPA3uJrMQROnXZBOfuHTCuAoHf.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1339206,
+        "posterPath": "/t45V9B1kSvwVpupWie1t9e1YWXe.jpg",
+        "title": "The Surrender",
+        "type": "movie"
+      },
+      {
+        "id": 715123,
+        "posterPath": "/bXLVZGgLgd7OwbfP6fC5GCfrxuD.jpg",
+        "title": "Books of Blood",
+        "type": "movie"
+      },
+      {
+        "id": 392818,
+        "posterPath": "/b7DWSZeP9Rxbmoase8RaIg6I369.jpg",
+        "title": "The Transfiguration",
+        "type": "movie"
+      },
+      {
+        "id": 132137,
+        "posterPath": "/9VHFRTE8TWSL2ivZaVcUEu6ACc1.jpg",
+        "title": "Werewolf: The Beast Among Us",
+        "type": "movie"
+      },
+      {
+        "id": 354251,
+        "posterPath": "/ehXtB1jlMx8FBlsX9JLhSQkvlZp.jpg",
+        "title": "Southbound",
+        "type": "movie"
+      },
+      {
+        "id": 777620,
+        "posterPath": "/8NUM43rtQSt0chumXGJPvnYb01I.jpg",
+        "title": "Caged",
+        "type": "movie"
+      },
+      {
+        "id": 1081208,
+        "posterPath": "/kz6oqKyKCjmR8V1JdnF9brp9DSn.jpg",
+        "title": "The Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 1160003,
+        "posterPath": "/tfNFmBGBVF1biwOTBgFONAeCaDZ.jpg",
+        "title": "Night of the Hunted",
+        "type": "movie"
+      },
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 467615,
+        "posterPath": "/jS47NI9UqtO17TvW6KTjiAT5Fd.jpg",
+        "title": "The Curse of Buckout Road",
+        "type": "movie"
+      },
+      {
+        "id": 591273,
+        "posterPath": "/9J9Wy39ZjrVmfk7yMkulpcI5sy0.jpg",
+        "title": "Fear Street: 1994",
+        "type": "movie"
+      },
+      {
+        "id": 399894,
+        "posterPath": "/nHVRzCZe3uHyh3DXhhMT9VcNyoX.jpg",
+        "title": "Daylight's End",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Harsh Vaibhav"
+    ]
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -92,7 +226,11 @@
     }
   ],
   "id": 718833,
-  "keywords": [],
+  "keywords": [
+    "folk horror",
+    "independent film",
+    "fantasy"
+  ],
   "languages": [
     {
       "code": "en",
@@ -130,8 +268,17 @@
   "omdbCheckedAt": 1797133486846,
   "originalTitle": "बोक्सी",
   "overview": "Anahita, traumatised by the brutal disappearance of her mother, finds comfort in Shalini, her history teacher. On an unconventional school excursion to a mysterious prehistoric site, she confronts her terrifying destiny.",
-  "popularity": 4.4852,
+  "popularity": 3.0293,
   "posterPath": "/iHYu4aCDIjnt6aa5WmKZvmDPJvh.jpg",
+  "primaryTrailer": {
+    "key": "_WKwVQnoutg",
+    "language": "en",
+    "name": "Bokshi - Official Trailer | In Cinemas 4 December, 2026 | The Witches Are Coming",
+    "official": false,
+    "publishedAt": "2026-10-18T13:03:10.000Z",
+    "size": 2160,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -161,7 +308,7 @@
     }
   },
   "runtime": 142,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "A witch is born twice.",
   "theatricalDate": null,
@@ -171,20 +318,29 @@
   "videos": [
     {
       "key": "_WKwVQnoutg",
+      "language": "en",
       "name": "Bokshi - Official Trailer | In Cinemas 4 December, 2026 | The Witches Are Coming",
       "official": false,
+      "publishedAt": "2026-10-18T13:03:10.000Z",
+      "size": 2160,
       "type": "Trailer"
     },
     {
       "key": "AU4hlB0ZdOE",
+      "language": "en",
       "name": "Bokshi - Official Trailer - In Cinemas 9 October, 2026",
       "official": false,
+      "publishedAt": "2026-08-23T20:14:42.000Z",
+      "size": 2160,
       "type": "Trailer"
     },
     {
       "key": "2nKLfpXRuEM",
+      "language": "en",
       "name": "Bokshi – Official Teaser",
       "official": false,
+      "publishedAt": "2024-12-22T05:36:58.000Z",
+      "size": 2160,
       "type": "Teaser"
     }
   ],

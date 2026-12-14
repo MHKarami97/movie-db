@@ -60,6 +60,18 @@
       "id": 5292550,
       "name": "Paul Ryan",
       "profilePath": "/w6W7olGXkbtk0qimYCxf325iXUn.jpg"
+    },
+    {
+      "character": "Conspiracy Influencer",
+      "id": 5292563,
+      "name": "Sophie Ray",
+      "profilePath": null
+    },
+    {
+      "character": "Conspiracy Influencer",
+      "id": 4850968,
+      "name": "Dan Burgess",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -77,7 +89,100 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/8G3ZxlxWjqSLGlVKbg0Aym3bVWZ.jpg"
+    ],
+    "budget": 1613,
+    "creators": [],
+    "directors": [
+      "Kharis Dunsby"
+    ],
+    "networks": [],
+    "posters": [
+      "/fNexe9k9reQSDij3PilVv93S0f0.jpg",
+      "/uLWCJbqKlQ5rbBEQ7lsLCUMPOm9.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 543917,
+        "posterPath": "/u9UfbDVilnhT3fa82aTFs3O0TsA.jpg",
+        "title": "Bloodline",
+        "type": "movie"
+      },
+      {
+        "id": 628707,
+        "posterPath": "/vxo4qqrhz61SnAUtlHIbYPzZoBU.jpg",
+        "title": "Trick",
+        "type": "movie"
+      },
+      {
+        "id": 298250,
+        "posterPath": "/7RwHxhdUNS996JPFNB9a7CJtlwR.jpg",
+        "title": "Jigsaw",
+        "type": "movie"
+      },
+      {
+        "id": 176,
+        "posterPath": "/4da0TS3iQ1IzuyhDS8elgkmOfrN.jpg",
+        "title": "Saw",
+        "type": "movie"
+      },
+      {
+        "id": 9792,
+        "posterPath": "/2eJL1Ccr1FN3dm9OSDwyd8uaX1b.jpg",
+        "title": "The Hills Have Eyes",
+        "type": "movie"
+      },
+      {
+        "id": 1356236,
+        "posterPath": "/hBJdzKPeDaC96AzlrtMWBomYSZV.jpg",
+        "title": "Saint Catherine",
+        "type": "movie"
+      },
+      {
+        "id": 715123,
+        "posterPath": "/bXLVZGgLgd7OwbfP6fC5GCfrxuD.jpg",
+        "title": "Books of Blood",
+        "type": "movie"
+      },
+      {
+        "id": 215,
+        "posterPath": "/gTnaTysN8HsvVQqTRUh8m35mmUA.jpg",
+        "title": "Saw II",
+        "type": "movie"
+      },
+      {
+        "id": 1426297,
+        "posterPath": "/ixWeYfvXT9AbfM0QPb9kwbVLbLV.jpg",
+        "title": "Play Dead",
+        "type": "movie"
+      },
+      {
+        "id": 43947,
+        "posterPath": "/sD5mBllYcBR5sQTyR2VGYhpHf6B.jpg",
+        "title": "I Spit on Your Grave",
+        "type": "movie"
+      },
+      {
+        "id": 482325,
+        "posterPath": "/rVQgv1nvuq3TqVuxzQRSn9w3t6e.jpg",
+        "title": "Bunnyman Vengeance",
+        "type": "movie"
+      },
+      {
+        "id": 285923,
+        "posterPath": "/tvMBwJlmQTIQf5EBjHzzyE9tjcN.jpg",
+        "title": "Grindhouse",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Kharis Dunsby"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -95,7 +200,7 @@
   ],
   "originalTitle": "REEL",
   "overview": "After a late-night slasher screening, a group of horror-loving friends find themselves trapped in a terrifying game where slasher movie rules become reality. As eerie events unfold, they realize someone is rewriting the genre—forcing them to fight for survival in a film that’s still being written. The only way out? Break the rules before it’s too late.",
-  "popularity": 0.1511,
+  "popularity": 0.649,
   "posterPath": "/fNexe9k9reQSDij3PilVv93S0f0.jpg",
   "primaryTrailer": {
     "key": "5tOOKXD_hl0",
@@ -135,7 +240,7 @@
     }
   },
   "runtime": 60,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "Some tropes just need to be re-born",
   "theatricalDate": "2027-06-30",

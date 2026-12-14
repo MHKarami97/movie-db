@@ -74,7 +74,100 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1796307586570,
+  "extra": {
+    "backdrops": [
+      "/2ShGyIxcqmnn8QGKluVLunNjz5z.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Jack Carry On"
+    ],
+    "networks": [],
+    "posters": [
+      "/ebP2f9SX9VUnfhl9rL8lhzpJy4R.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 589594,
+        "posterPath": "/3zeEoWFqz5piolP0TQSIIsm6x8U.jpg",
+        "title": "Abduction",
+        "type": "movie"
+      },
+      {
+        "id": 782936,
+        "posterPath": "/3FPnDTlX0LsaU4VD5mc82BMbchA.jpg",
+        "title": "Nocebo",
+        "type": "movie"
+      },
+      {
+        "id": 522526,
+        "posterPath": "/zTYdMdMeMxkPxzLtbkP44HThIAW.jpg",
+        "title": "Mona Lisa and the Blood Moon",
+        "type": "movie"
+      },
+      {
+        "id": 1117321,
+        "posterPath": "/dfaN69DMjxGmhuoYkWFmsAYwBT0.jpg",
+        "title": "You'll Never Find Me",
+        "type": "movie"
+      },
+      {
+        "id": 24655,
+        "posterPath": "/gFM9yMrO4fQMiG440Lx6bazB517.jpg",
+        "title": "The Car",
+        "type": "movie"
+      },
+      {
+        "id": 1353117,
+        "posterPath": "/9rCBCm9cyI4JfLEhx3EncyncMR3.jpg",
+        "title": "Home Sweet Home: Rebirth",
+        "type": "movie"
+      },
+      {
+        "id": 1104771,
+        "posterPath": "/u1JUhyzjrQzsC3aewLRPjRsry1y.jpg",
+        "title": "My House",
+        "type": "movie"
+      },
+      {
+        "id": 740903,
+        "posterPath": "/jEuKhYfeS4dz0uQj1yTZ2Gl8yNH.jpg",
+        "title": "The Unhealer",
+        "type": "movie"
+      },
+      {
+        "id": 539651,
+        "posterPath": "/uNHueGo5TYCTLzoGULse65GC32Q.jpg",
+        "title": "Don't Let Go",
+        "type": "movie"
+      },
+      {
+        "id": 772973,
+        "posterPath": "/p1hH2FXEUHuY5kzm9bEBxEmdD8D.jpg",
+        "title": "The Inhabitant",
+        "type": "movie"
+      },
+      {
+        "id": 1251717,
+        "posterPath": "/shKGDGrwqmc9x2aTJcQszoXinq0.jpg",
+        "title": "Vicious",
+        "type": "movie"
+      },
+      {
+        "id": 40387,
+        "posterPath": "/uuWf1nMHYkKegwJB0iOzbPuiKkO.jpg",
+        "title": "Night Watch",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Ducky Duck",
+      "Jack Carry On",
+      "Hieu Vo"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -95,7 +188,9 @@
     }
   ],
   "id": 1689157,
-  "keywords": [],
+  "keywords": [
+    "jack carry on"
+  ],
   "languages": [
     {
       "code": "vi",
@@ -104,8 +199,17 @@
   ],
   "originalTitle": "Mẹ Mìn",
   "overview": "MẸ MÌN, a mysterious figure, has the power to grant people’s wishes—but every wish comes with a price.",
-  "popularity": 0.9783,
+  "popularity": 1.7894,
   "posterPath": "/ebP2f9SX9VUnfhl9rL8lhzpJy4R.jpg",
+  "primaryTrailer": {
+    "key": "XBKp2AWzqNY",
+    "language": "en",
+    "name": "MẸ MÌN | OFFICIAL TRAILER | SCĐB TỪ 18H NGÀY 25.11 & CẢ NGÀY 26.11 - CTKC 27.11.2026",
+    "official": false,
+    "publishedAt": "2026-11-14",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -131,7 +235,7 @@
   },
   "releaseDates": {},
   "runtime": 113,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -141,8 +245,11 @@
   "videos": [
     {
       "key": "XBKp2AWzqNY",
+      "language": "en",
       "name": "MẸ MÌN | OFFICIAL TRAILER | SCĐB TỪ 18H NGÀY 25.11 & CẢ NGÀY 26.11 - CTKC 27.11.2026",
       "official": false,
+      "publishedAt": "2026-11-14",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

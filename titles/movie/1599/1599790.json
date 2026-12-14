@@ -28,7 +28,100 @@
     "imdbId": "tt39215184",
     "wikidataId": "Q138299543"
   },
-  "fetchedAt": 1794677631424,
+  "extra": {
+    "backdrops": [
+      "/x3BWvMmeeiMTP4u7MWQ6Bsv0C6Z.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Viv Li"
+    ],
+    "networks": [],
+    "posters": [
+      "/3EkZxnl7nVcrN0vg9Su42rQZnlw.jpg",
+      "/efFNGFGYDjTc2qRhb4jZATk8Fj7.jpg",
+      "/ifEpXNMeQuXprUpdps6b68M4w0x.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1461714,
+        "posterPath": "/6KpfMouMavYr1UwTz6612YhYjbs.jpg",
+        "title": "My Mom Jayne",
+        "type": "movie"
+      },
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 603106,
+        "posterPath": "/dfxi1TZ5OwYMoz4OWjuQlcxI3VQ.jpg",
+        "title": "Capital in the Twenty-First Century",
+        "type": "movie"
+      },
+      {
+        "id": 130612,
+        "posterPath": "/xLH3mcp3OewTrJcTNALkT4jQVjW.jpg",
+        "title": "Harry Dean Stanton: Partly Fiction",
+        "type": "movie"
+      },
+      {
+        "id": 1620034,
+        "posterPath": "/5u8r3iMUVeVejv8G2PrRvlTbogC.jpg",
+        "title": "Marty, Life Is Short",
+        "type": "movie"
+      },
+      {
+        "id": 468213,
+        "posterPath": "/tx01l9cmbYWk1NmwkLb0VfY80GG.jpg",
+        "title": "Human Flow",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 14201,
+        "posterPath": "/rdzIiZmJ4lCSO48cNt3rViWk3CH.jpg",
+        "title": "The U.S. vs. John Lennon",
+        "type": "movie"
+      },
+      {
+        "id": 668800,
+        "posterPath": "/sHVeVCNhlY2asvoGsSMP5HOLbCI.jpg",
+        "title": "David Byrne's American Utopia",
+        "type": "movie"
+      },
+      {
+        "id": 13364,
+        "posterPath": "/4FSBT712p6OwawSqLCkloNSqMaM.jpg",
+        "title": "Deliver Us from Evil",
+        "type": "movie"
+      },
+      {
+        "id": 502157,
+        "posterPath": "/8hq5wonzDE2QMzbstevEkRJK0X6.jpg",
+        "title": "The Bill Murray Stories: Life Lessons Learned from a Mythical Man",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Viv Li"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -41,22 +134,19 @@
   "languages": [
     {
       "code": "zh",
-      "name": "Mandarin"
+      "name": "Chinese"
     },
     {
       "code": "en",
       "name": "English"
-    },
-    {
-      "code": "de",
-      "name": "German"
     }
   ],
   "originalTitle": "Two Mountains Weighing Down My Chest",
   "overview": "A Chinese misfit ricochets between Berlin’s alternative frenzy and Beijing’s family order, transforming cultural whiplash into an offbeat search for identity and a playful quest for belonging.",
-  "popularity": 0.5775,
+  "popularity": 0.4221,
   "posterPath": "/3EkZxnl7nVcrN0vg9Su42rQZnlw.jpg",
-  "rating": 10,
+  "primaryTrailer": null,
+  "rating": 0,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -85,7 +175,7 @@
     }
   },
   "runtime": 85,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -93,6 +183,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 1,
+  "voteCount": 0,
   "watchProviders": {}
 }

@@ -1,20 +1,137 @@
 {
   "backdropPath": null,
-  "cast": [],
-  "companies": [],
+  "cast": [
+    {
+      "character": "The Kid",
+      "id": 4210126,
+      "name": "Walter Beesley",
+      "profilePath": null
+    }
+  ],
+  "companies": [
+    {
+      "id": 256579,
+      "logoPath": null,
+      "name": "Harleywood Pictures"
+    }
+  ],
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1795981756507,
+  "extra": {
+    "backdrops": [],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Szófia Konieczka"
+    ],
+    "networks": [],
+    "posters": [
+      "/74RY9eETGqpTbTLJF1f23dLbB0X.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1130818,
+        "posterPath": "/itUAkQmihFmRxMYTa3AkvIzMCV4.jpg",
+        "title": "Sheroes",
+        "type": "movie"
+      },
+      {
+        "id": 62676,
+        "posterPath": "/1ytI3G3dT6j888ySOwYhpJHz8ED.jpg",
+        "title": "Limbo",
+        "type": "movie"
+      },
+      {
+        "id": 14041,
+        "posterPath": "/mmRTv1Ipg91Nxlvo7aj5dKt7UCA.jpg",
+        "title": "Civic Duty",
+        "type": "movie"
+      },
+      {
+        "id": 419459,
+        "posterPath": "/p7RVsyi67S95RyNJjX99E1MaOsA.jpg",
+        "title": "Landline",
+        "type": "movie"
+      },
+      {
+        "id": 1161617,
+        "posterPath": "/4PeJrEYkngzkksUCGHr1b6bEAa0.jpg",
+        "title": "Code 3",
+        "type": "movie"
+      },
+      {
+        "id": 77221,
+        "posterPath": "/9ikn974ObBFOnIre7JE4tDwQnGd.jpg",
+        "title": "Black Gold",
+        "type": "movie"
+      },
+      {
+        "id": 976720,
+        "posterPath": "/etvK8ni1adjXU8obDpdUxTTQT6n.jpg",
+        "title": "Vesper",
+        "type": "movie"
+      },
+      {
+        "id": 34482,
+        "posterPath": "/f8h9WF7l5vLWI6OU5nmIRKx6QJ0.jpg",
+        "title": "The Clique",
+        "type": "movie"
+      },
+      {
+        "id": 673159,
+        "posterPath": "/y5QXP7qdwtPRiZy6cQTjRoaTXuW.jpg",
+        "title": "Hooking Up",
+        "type": "movie"
+      },
+      {
+        "id": 4538,
+        "posterPath": "/oSW5OVXTulaIXcoNwJAp5YEKpbP.jpg",
+        "title": "The Darjeeling Limited",
+        "type": "movie"
+      },
+      {
+        "id": 18175,
+        "posterPath": "/1wZX3NitmlqBUhcHwByuyokUMRR.jpg",
+        "title": "The Art of Travel",
+        "type": "movie"
+      },
+      {
+        "id": 63510,
+        "posterPath": "/iId4ABGALLN6gF1OoYW8KGiG25V.jpg",
+        "title": "Jo Jo Dancer, Your Life Is Calling",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Szófia Konieczka"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 12,
+      "name": "Adventure"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 35,
+      "name": "Comedy"
+    }
+  ],
   "id": 1853511,
   "keywords": [],
   "languages": [],
   "originalTitle": "Call it Fate, Call it Karma",
-  "overview": "An adult fairytale about a twenty-something year old David,  a man with no direction in life. He spends his days being \"another cog in the machine\" as he describes it, going to his boring job to escape his boring life. On his way home one night, things change when he is forced into an unlikely fatherhood position when he almost runs over a young boy running away from his troubled household, forcing David into a position of unlikely fatherhood, as they embark from their quiet Massachusetts town to the windy city.",
-  "popularity": 0.1156,
-  "posterPath": null,
+  "overview": "An adult fairytale about a twenty-something year old David,  a man with no direction in life. He spends his days being \"another cog in the machine\" as he describes it, going to his boring job to escape his boring life. On his way home one night, things change when he is forced into an unlikely fatherhood position when he almost runs over a young boy running away from his troubled household,  and they embark from their quiet Massachusetts town to the windy city.",
+  "popularity": 0.042,
+  "posterPath": "/74RY9eETGqpTbTLJF1f23dLbB0X.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -38,10 +155,14 @@
       "theatricalDate": null
     }
   },
-  "releaseDates": {},
+  "releaseDates": {
+    "US": {
+      "premiere": "2027-12-10"
+    }
+  },
   "runtime": 131,
-  "schemaVersion": 2,
-  "status": "Released",
+  "schemaVersion": 5,
+  "status": "Planned",
   "tagline": "what's holding you back?",
   "theatricalDate": null,
   "title": "Call it Fate, Call it Karma",

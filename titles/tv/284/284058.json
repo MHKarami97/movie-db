@@ -1095,15 +1095,110 @@
     "instagramId": "rtl112vandaag",
     "wikidataId": "Q106952281"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/vbUG7T9gac2J13cHNkXh1AVO2Kc.jpg",
+      "/4VXJq78r0wXOEc7Gmw6kyqBewj2.jpg",
+      "/5XqasrWWhWvX6k7KQ3Dy7JWa44P.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 1435,
+    "lastAirDate": "2026-07-03",
+    "networks": [
+      "RTL 5"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 75219,
+        "posterPath": "/u6HuWWohheyzAj5PUn4rBd0eH92.jpg",
+        "title": "9-1-1",
+        "type": "tv"
+      },
+      {
+        "id": 1532,
+        "posterPath": "/aBj5oTi1uibVcXDoCJeKseJNY2d.jpg",
+        "title": "Starsky & Hutch",
+        "type": "tv"
+      },
+      {
+        "id": 3670,
+        "posterPath": "/xtEQVy408xsVw5ZX6Yu35pwJ1Ja.jpg",
+        "title": "Cops",
+        "type": "tv"
+      },
+      {
+        "id": 512,
+        "posterPath": "/rWQmgNLdyZGIL6Xuo9ImL0Kh6wt.jpg",
+        "title": "Third Watch",
+        "type": "tv"
+      },
+      {
+        "id": 5375,
+        "posterPath": "/or94yBr8bwDPYYY3n8OIu0Q32S3.jpg",
+        "title": "Emergency!",
+        "type": "tv"
+      },
+      {
+        "id": 10477,
+        "posterPath": "/7Cm3d7XZqwGnNEu9UI5pkLLPz1W.jpg",
+        "title": "Rescue 911",
+        "type": "tv"
+      },
+      {
+        "id": 70,
+        "posterPath": "/shWjVJtL7NBLcGiylwWwXLm9nlR.jpg",
+        "title": "This Hour Has 22 Minutes",
+        "type": "tv"
+      },
+      {
+        "id": 3719,
+        "posterPath": "/kniPe4BLIcj2WnErZcFeHo50q6B.jpg",
+        "title": "48 Hours",
+        "type": "tv"
+      },
+      {
+        "id": 3828,
+        "posterPath": "/elvCmYxmwVzv2va3rLKponOJOfm.jpg",
+        "title": "Hill Street Blues",
+        "type": "tv"
+      },
+      {
+        "id": 3968,
+        "posterPath": "/nP698ZfQ9OqCXnxhEPapa8QOgdX.jpg",
+        "title": "NewsRadio",
+        "type": "tv"
+      },
+      {
+        "id": 15621,
+        "posterPath": "/pOC3DmU47X98Sv5vaPnmgjG30eY.jpg",
+        "title": "The Newsroom",
+        "type": "tv"
+      },
+      {
+        "id": 888,
+        "posterPath": "/1BX1HZZqDoLDx9Ry4oET6dA9293.jpg",
+        "title": "Spider-Man",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 7,
+    "writers": []
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [],
   "id": 284058,
-  "keywords": [],
+  "keywords": [
+    "ambulance",
+    "brand"
+  ],
   "languages": [
     {
       "code": "nl",
-      "name": "Dutch"
+      "name": "Dutch; Flemish"
     }
   ],
   "lastEpisodeToAir": {
@@ -1139,8 +1234,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "112 Vandaag",
   "overview": "Reporters across the country go after the 112 calls of the past 24 hours. They report on the emergency calls that came in and how the police, fire brigade, ambulance, or rescue services subsequently responded.",
-  "popularity": 18.912,
+  "popularity": 21.632,
   "posterPath": "/7TLOTLJZREBDhYAKAkp3Dz8Rwym.jpg",
+  "primaryTrailer": null,
   "rating": 8,
   "regionGaps": {
     "AE": {
@@ -1179,7 +1275,7 @@
     }
   },
   "runtime": 25,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": null,

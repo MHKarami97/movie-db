@@ -80,6 +80,56 @@
         "overview": "",
         "stillPath": null,
         "voteAverage": 0
+      },
+      {
+        "airDate": "2026-10-04",
+        "episodeNumber": 9,
+        "name": "Episode 9",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-08",
+        "episodeNumber": 10,
+        "name": "Episode 10",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-22",
+        "episodeNumber": 11,
+        "name": "Episode 11",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-06",
+        "episodeNumber": 12,
+        "name": "Episode 12",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-13",
+        "episodeNumber": 13,
+        "name": "Episode 13",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      }
+    ],
+    "46": [
+      {
+        "airDate": "2027-01-10",
+        "episodeNumber": 1,
+        "name": "Episode 1",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
       }
     ]
   },
@@ -87,7 +137,104 @@
     "imdbId": "tt0135097",
     "wikidataId": "Q895859"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/FSp8tU6g8dGv1BkL5V01XcrX3p.jpg",
+      "/4xCN8xkStiGdh9tn1tuHKDG0jtX.jpg",
+      "/pkAS3BuIFboOfVQenFlSwRj8F4w.jpg",
+      "/mLTTwEE991nx7UwnVN0u1fDcubu.jpg"
+    ],
+    "certification": "NR",
+    "creators": [
+      "Peter Lustig"
+    ],
+    "directors": [],
+    "episodesCount": 477,
+    "homepage": "https://www.zdf.de/kinder/loewenzahn",
+    "lastAirDate": "2026-12-13",
+    "networks": [
+      "ZDF"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 537,
+        "posterPath": "/c1Yv042okfvMdT1Ulwlat9Tj70B.jpg",
+        "title": "Hey Arnold!",
+        "type": "tv"
+      },
+      {
+        "id": 10649,
+        "posterPath": "/emKpcFHWRosNoQQGyOU0lSn8yAM.jpg",
+        "title": "The Donna Reed Show",
+        "type": "tv"
+      },
+      {
+        "id": 34921,
+        "posterPath": "/e4O9IXM3ZmuDsrEICslrwqCl7MT.jpg",
+        "title": "The Wiggles",
+        "type": "tv"
+      },
+      {
+        "id": 543,
+        "posterPath": "/wcfbfActZ9VZ3anFqe3YYNWOHsG.jpg",
+        "title": "The Proud Family",
+        "type": "tv"
+      },
+      {
+        "id": 256953,
+        "posterPath": "/xqHt3vc3iKnnp2yuMP2Y4RAZF1Q.jpg",
+        "title": "Bluey Minisodes",
+        "type": "tv"
+      },
+      {
+        "id": 10118,
+        "posterPath": "/5uvDdhz7Fq2OceIbmmOVpk2cSwx.jpg",
+        "title": "Father Knows Best",
+        "type": "tv"
+      },
+      {
+        "id": 1777,
+        "posterPath": "/bS2ZDv7vVIuyWMOiMn9R6CF35jY.jpg",
+        "title": "Boy Meets World",
+        "type": "tv"
+      },
+      {
+        "id": 7736,
+        "posterPath": "/vHL9EBFqyiT2d4oIxRxjwyg46dI.jpg",
+        "title": "Martha Speaks",
+        "type": "tv"
+      },
+      {
+        "id": 2009,
+        "posterPath": "/2As5aMc84mtTurD2DfDLytNLhkh.jpg",
+        "title": "Rocket Power",
+        "type": "tv"
+      },
+      {
+        "id": 35094,
+        "posterPath": "/7Nn1AZb6LJv0WedeK7o4yU6Aioh.jpg",
+        "title": "Wild Kratts",
+        "type": "tv"
+      },
+      {
+        "id": 7714,
+        "posterPath": "/xZ9UnBNZGIiYaVtgSJmtPclQFNm.jpg",
+        "title": "True Jackson, VP",
+        "type": "tv"
+      },
+      {
+        "id": 95004,
+        "posterPath": "/l0u0L1ekz6VVBvbZDWM1XizNEes.jpg",
+        "title": "Tyler Perry's The Oval",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 46,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -96,7 +243,9 @@
     }
   ],
   "id": 46129,
-  "keywords": [],
+  "keywords": [
+    "education"
+  ],
   "languages": [
     {
       "code": "de",
@@ -104,14 +253,21 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-09-06",
-    "episodeNumber": 8,
-    "id": 7662263,
-    "name": "Episode 8",
+    "airDate": "2026-12-13",
+    "episodeNumber": 13,
+    "id": 8303421,
+    "name": "Episode 13",
     "overview": "",
     "seasonNumber": 45
   },
-  "nextEpisodeToAir": null,
+  "nextEpisodeToAir": {
+    "airDate": "2027-01-10",
+    "episodeNumber": 1,
+    "id": 8303425,
+    "name": "Episode 1",
+    "overview": "",
+    "seasonNumber": 46
+  },
   "omdb": {
     "actors": [
       "Guido Hammesfahr",
@@ -136,9 +292,10 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Löwenzahn",
   "overview": "Each 30 minute episode is dedicated to a separate issue or theme and consists mainly of related short featurettes, which explain, explore and educate how things of everyday life and even complex systems work. It spans a wide variety of topics from technology and industry to something as mundane as how the postal service works.",
-  "popularity": 32.0252,
+  "popularity": 22.4108,
   "posterPath": "/2qS4TNPkZycFHXQO1SpqISe6irV.jpg",
-  "rating": 7.8,
+  "primaryTrailer": null,
+  "rating": 7.9,
   "regionGaps": {
     "AE": {
       "digitalDate": "1981-03-24",
@@ -176,7 +333,7 @@
     }
   },
   "runtime": 30,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": null,
@@ -540,11 +697,19 @@
     },
     {
       "airDate": "2026-01-04",
-      "episodeCount": 8,
+      "episodeCount": 13,
       "name": "Season 45",
       "overview": "",
       "posterPath": null,
       "seasonNumber": 45
+    },
+    {
+      "airDate": "2027-01-10",
+      "episodeCount": 1,
+      "name": "Season 46",
+      "overview": "",
+      "posterPath": null,
+      "seasonNumber": 46
     }
   ],
   "status": "Returning Series",
@@ -554,6 +719,6 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 24,
+  "voteCount": 25,
   "watchProviders": {}
 }

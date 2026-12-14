@@ -36,14 +36,111 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2025-10-14",
   "externalIds": {
     "imdbId": "tt30807329"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/w2ADdZiVK9DK4IWgnZOP2hHkMrI.jpg",
+      "/4OqH3BbEWt9CeljrMJNBbgrZ4D7.jpg",
+      "/aWxrmIN4UT6zb7uVRqzx7DVplTO.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "John Baumgartner"
+    ],
+    "homepage": "http://www.beneaththelight.com",
+    "networks": [],
+    "posters": [
+      "/asqClWSo9J9h9q9u5aEFxoKj454.jpg",
+      "/gXnb1Ngu9w9tt3CMfmx9vU5IjUV.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1020696,
+        "posterPath": "/zeiwFQzyMNp6JBwCfSspG5ZcoLp.jpg",
+        "title": "Play Dead",
+        "type": "movie"
+      },
+      {
+        "id": 1117321,
+        "posterPath": "/dfaN69DMjxGmhuoYkWFmsAYwBT0.jpg",
+        "title": "You'll Never Find Me",
+        "type": "movie"
+      },
+      {
+        "id": 14397,
+        "posterPath": "/mxs3ox33B3IWs6jMAS3EZ0TckXm.jpg",
+        "title": "Whisper",
+        "type": "movie"
+      },
+      {
+        "id": 1241674,
+        "posterPath": "/aC892vhMsNwcIUX5UfrsTSy9IL9.jpg",
+        "title": "The Last Breath",
+        "type": "movie"
+      },
+      {
+        "id": 739901,
+        "posterPath": "/tDmWqD80zzxQZhgSzDEOW2llS0L.jpg",
+        "title": "The Possessed",
+        "type": "movie"
+      },
+      {
+        "id": 729713,
+        "posterPath": "/2830dGe0I5KNBf2VT9h4iKHZQIS.jpg",
+        "title": "Mom",
+        "type": "movie"
+      },
+      {
+        "id": 1162858,
+        "posterPath": "/kE6FV8Lc9Aqir6OlgaNgnbFcy9E.jpg",
+        "title": "The Other",
+        "type": "movie"
+      },
+      {
+        "id": 1251717,
+        "posterPath": "/shKGDGrwqmc9x2aTJcQszoXinq0.jpg",
+        "title": "Vicious",
+        "type": "movie"
+      },
+      {
+        "id": 1130276,
+        "posterPath": "/7AfBMebJS8mEtSV5ymdxEPpgvXb.jpg",
+        "title": "Succubus",
+        "type": "movie"
+      },
+      {
+        "id": 70199,
+        "posterPath": "/t98G6rq7UpGGiFdURecUDCiBqaT.jpg",
+        "title": "Dead of Winter",
+        "type": "movie"
+      },
+      {
+        "id": 849369,
+        "posterPath": "/3YBdvIrYlWGXAp2jJGNMbwXp7tZ.jpg",
+        "title": "Superhost",
+        "type": "movie"
+      },
+      {
+        "id": 979806,
+        "posterPath": "/3E3TAy3fSksFDJ4TS6maL9xNEgU.jpg",
+        "title": "Shades of Desire",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Cindy Davis Seng",
+      "John Baumgartner"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -65,8 +162,17 @@
   ],
   "originalTitle": "Beneath the Light",
   "overview": "A man with a haunted past takes a job repairing an abandoned lighthouse that's only reachable by boat. His feelings of isolation and uneasiness grow as he starts to see the strange apparition of a young girl that he somehow recognizes.",
-  "popularity": 0.9402,
+  "popularity": 0.6868,
   "posterPath": "/asqClWSo9J9h9q9u5aEFxoKj454.jpg",
+  "primaryTrailer": {
+    "key": "Z1roYyQZ51c",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2025-10-21",
+    "size": 2160,
+    "type": "Trailer"
+  },
   "rating": 5.5,
   "regionGaps": {
     "AE": {
@@ -100,7 +206,7 @@
     }
   },
   "runtime": 94,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -110,32 +216,47 @@
   "videos": [
     {
       "key": "GCWpOV3c6f4",
+      "language": "en",
       "name": "BTL - Making Of Deep Dive",
       "official": true,
+      "publishedAt": "2025-10-28",
+      "size": 1080,
       "type": "Behind the Scenes"
     },
     {
       "key": "Z1roYyQZ51c",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2025-10-21",
+      "size": 2160,
       "type": "Trailer"
     },
     {
       "key": "G5Vpuw3PVCI",
+      "language": "en",
       "name": "See what Audiences are RAVING!",
       "official": true,
+      "publishedAt": "2025-10-14",
+      "size": 1080,
       "type": "Featurette"
     },
     {
       "key": "yMmrbfDj5wA",
+      "language": "en",
       "name": "Behind the Scenes: The Cast",
       "official": true,
+      "publishedAt": "2025-07-22",
+      "size": 1080,
       "type": "Behind the Scenes"
     },
     {
       "key": "d2WtkcCNWD0",
+      "language": "en",
       "name": "Behind the Scenes: Real Ghosts",
       "official": true,
+      "publishedAt": "2025-07-15",
+      "size": 1080,
       "type": "Behind the Scenes"
     }
   ],

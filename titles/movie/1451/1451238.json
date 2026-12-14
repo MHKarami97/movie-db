@@ -50,7 +50,112 @@
     "instagramId": "dragthemovie",
     "wikidataId": "Q138035674"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/pY8W4m3JjSPa97aOYpbggMCKTJE.jpg",
+      "/rb54rwhOuiSq8yp3h45mjbZaE6H.jpg",
+      "/uqZUTFrUjfnWKpslGs3ww436w7q.jpg",
+      "/uihaSNnPdHLkI0qoiZRelaLi5kn.jpg",
+      "/qoFTBsviVBITxIM4C4YUXognUB4.jpg",
+      "/o5d6b1yitsiwojCbow8Az0Cb7Aa.jpg",
+      "/AhoynCXS4VRCWViU0i7HgdQ3YRc.jpg",
+      "/1HvrX9WKbDe64sXVkYmzd7wFnse.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Raviv Ullman",
+      "Greg Yagolnitzer"
+    ],
+    "homepage": "https://www.drag-the-movie.com",
+    "networks": [],
+    "posters": [
+      "/38jCspfdHx1VbJmMQc2NhOPibyo.jpg",
+      "/64Ny6F2RpcGociNnRqx27sESU8N.jpg",
+      "/pf7JUNM60Dg29TXTxb1WbIdhHef.jpg",
+      "/mdlMASLBJmkQlMw0KI0wKVgB47c.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1449400,
+        "posterPath": "/76jjEatL53KYooIrDQK9wsk4rm1.jpg",
+        "title": "Reckless",
+        "type": "movie"
+      },
+      {
+        "id": 1437511,
+        "posterPath": "/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+        "title": "How to Rob a Bank",
+        "type": "movie"
+      },
+      {
+        "id": 122930,
+        "posterPath": "/eOo4VUHU1qwrAS7xf8PqaMSHj0x.jpg",
+        "title": "Breathless",
+        "type": "movie"
+      },
+      {
+        "id": 345069,
+        "posterPath": "/qMUeUhmsKN4mwaXyfgUa4K6RO6D.jpg",
+        "title": "Crush the Skull",
+        "type": "movie"
+      },
+      {
+        "id": 27004,
+        "posterPath": "/e5B7nG6xREL6lNnS34ZoAvXbB9l.jpg",
+        "title": "Ca$h",
+        "type": "movie"
+      },
+      {
+        "id": 66489,
+        "posterPath": "/Aqrd6imY1SCtHAm5rTQB2pQIIG3.jpg",
+        "title": "Bad",
+        "type": "movie"
+      },
+      {
+        "id": 136400,
+        "posterPath": "/ptURGAFktibhk7DEAbMazlmNqWa.jpg",
+        "title": "2 Guns",
+        "type": "movie"
+      },
+      {
+        "id": 680,
+        "posterPath": "/vQWk5YBFWF4bZaofAbv0tShwBvQ.jpg",
+        "title": "Pulp Fiction",
+        "type": "movie"
+      },
+      {
+        "id": 27593,
+        "posterPath": "/phyNpVgqHmxn9tTXbljeyodTeVH.jpg",
+        "title": "Scotland, PA",
+        "type": "movie"
+      },
+      {
+        "id": 1146344,
+        "posterPath": "/u9ebASTgYomEuSeAIL1siPpJxiy.jpg",
+        "title": "Misdirection",
+        "type": "movie"
+      },
+      {
+        "id": 66195,
+        "posterPath": "/tYqk1u5d3eARg5gV8cF4RZFZKKQ.jpg",
+        "title": "The Perfect Host",
+        "type": "movie"
+      },
+      {
+        "id": 1530875,
+        "posterPath": "/4GJTUSjbCGynQo4PpTTNzzxYfBM.jpg",
+        "title": "All the Devils Are Here",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Raviv Ullman",
+      "Greg Yagolnitzer"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -71,16 +176,48 @@
     }
   ],
   "id": 1451238,
-  "keywords": [],
+  "keywords": [
+    "robbery",
+    "burglar",
+    "dark comedy",
+    "home invasion"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Lizzy Caplan",
+      "John Stamos",
+      "Lucy DeVito"
+    ],
+    "country": "United States",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Comedy",
+      "Horror",
+      "Thriller"
+    ],
+    "imdbId": "tt35893068",
+    "language": "English",
+    "plot": "Two burglars face disaster during a simple home heist when one suffers a back injury. As the clock ticks and pain sets in, their escape becomes increasingly chaotic before the owner's return.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDcxNDZmMTUtZjE1Ni00NmNkLWFjNmUtMTU2NDIzYjY4NTA0XkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "13 Mar 2026",
+    "rtScore": 95,
+    "runtimeMinutes": 86,
+    "writers": [
+      "Raviv Ullman",
+      "Greg Yagolnitzer"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Drag",
   "overview": "A routine robbery at a rural house turns into a nightmare for two amateur burglars when one of them throws their back out. Things spiral out of control as they try to make it out before the homeowner returns.",
-  "popularity": 1.2867,
+  "popularity": 2.1333,
   "posterPath": "/38jCspfdHx1VbJmMQc2NhOPibyo.jpg",
   "primaryTrailer": {
     "key": "c8nUxziusk4",
@@ -124,7 +261,7 @@
     }
   },
   "runtime": 86,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Better luck next crime.",
   "theatricalDate": "2027-01-29",

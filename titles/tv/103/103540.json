@@ -1,5 +1,5 @@
 {
-  "backdropPath": "/sAxx25ijwYQ8xsT56wu2IzvIRss.jpg",
+  "backdropPath": "/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
   "cast": [
     {
       "character": "Percy Jackson",
@@ -18,6 +18,24 @@
       "id": 2426324,
       "name": "Aryan Simhadri",
       "profilePath": "/sK32LsmxWLeLGqcN7WojSjVfMp5.jpg"
+    },
+    {
+      "character": "Luke Castellan",
+      "id": 2438219,
+      "name": "Charlie Bushnell",
+      "profilePath": "/msxgfKUvJsOb2ZxSbMdYzLcQAcM.jpg"
+    },
+    {
+      "character": "Thalia Grace",
+      "id": 1996906,
+      "name": "Tamara Smart",
+      "profilePath": "/nAtAApI6VJ6hlE8ND0qcrX4UoZv.jpg"
+    },
+    {
+      "character": "Nico di Angelo",
+      "id": 4901852,
+      "name": "Levi Chrisopulos",
+      "profilePath": "/nwH46MJddwyGKDcQaZtReohjp0S.jpg"
     }
   ],
   "companies": [
@@ -50,141 +68,75 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2023-12-19",
   "episodes": {
-    "2": [
-      {
-        "airDate": "2025-12-10",
-        "episodeNumber": 1,
-        "name": "I Play Dodgeball with Cannibals",
-        "overview": "Percy, Annabeth, and Tyson race to defend Camp Half-Blood from dangerous forces.",
-        "stillPath": "/dUNti4mQNig3MtC0BcpH5QPek8U.jpg",
-        "voteAverage": 5.8
-      },
-      {
-        "airDate": "2025-12-10",
-        "episodeNumber": 2,
-        "name": "Demon Pigeons Attack",
-        "overview": "Percy and Annabeth contend with a new activities director as they try to locate Grover.",
-        "stillPath": "/rYoocDNgP1Yfy9J80elvMtwkV0t.jpg",
-        "voteAverage": 5.6
-      },
-      {
-        "airDate": "2025-12-17",
-        "episodeNumber": 3,
-        "name": "We Board the Princess Andromeda",
-        "overview": "Aboard a cruise ship, our heroes struggle to differentiate friend from foe.",
-        "stillPath": "/t63IO1kDdiXe8NLzIz4oZKfGAfb.jpg",
-        "voteAverage": 5.4
-      },
-      {
-        "airDate": "2025-12-24",
-        "episodeNumber": 4,
-        "name": "Clarisse Blows Up Everything",
-        "overview": "Quests collide as our crew voyages into the perilous Sea of Monsters.",
-        "stillPath": "/Ud7fBs4GBUrnRuiqo7CNmBDzDY.jpg",
-        "voteAverage": 5.8
-      },
-      {
-        "airDate": "2025-12-31",
-        "episodeNumber": 5,
-        "name": "We Check In to C.C.'s Spa & Resort",
-        "overview": "Percy and Annabeth must confront their flaws at a resort sanctuary.",
-        "stillPath": "/2XYCq4DDoGk748Ce6UIHFKs5uzJ.jpg",
-        "voteAverage": 6.1
-      },
-      {
-        "airDate": "2026-01-07",
-        "episodeNumber": 6,
-        "name": "Nobody Gets the Fleece",
-        "overview": "Percy and Annabeth go undercover on an island to rescue their friends.",
-        "stillPath": "/m04SYhVZFYcIMj68gYmiLzs5Oay.jpg",
-        "voteAverage": 5.8
-      },
-      {
-        "airDate": "2026-01-14",
-        "episodeNumber": 7,
-        "name": "I Go Down with the Ship",
-        "overview": "With a friend in danger, our heroes must risk everything to continue their quest.",
-        "stillPath": "/8JDxxvWvuLci0RwX1RHpevdckhf.jpg",
-        "voteAverage": 5.9
-      },
-      {
-        "airDate": "2026-01-21",
-        "episodeNumber": 8,
-        "name": "The Fleece Works Its Magic Too Well",
-        "overview": "Our heroes race to save camp as Luke and Kronos’ army advances.",
-        "stillPath": "/uBjwyw6PQKyTdssZRhdTCzEx5Bu.jpg",
-        "voteAverage": 6.5
-      }
-    ],
     "3": [
       {
         "airDate": "2026-11-20",
         "episodeNumber": 1,
         "name": "My Rescue Operation Goes Very Wrong",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
+        "overview": "A demigod rescue mission goes terribly awry for Percy, Annabeth, Thalia, and Grover.",
+        "stillPath": "/w0rFJ0Ec7nERKduCKL386yDj30P.jpg",
+        "voteAverage": 7.7
       },
       {
         "airDate": "2026-11-20",
         "episodeNumber": 2,
         "name": "An Old Dead Friend Comes to Visit",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
+        "overview": "Thalia and Percy clash with a shared enemy and each other at Camp Half-Blood.",
+        "stillPath": "/gJkF1VYjeGjZdI1lOC75cg6jadH.jpg",
+        "voteAverage": 7.4
       },
       {
         "airDate": "2026-11-27",
         "episodeNumber": 3,
         "name": "I Learn How to Grow Zombies",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
+        "overview": "In the hunt for Annabeth, our quest team finds themselves hunted.",
+        "stillPath": "/80aEH4C27IXQmUy9o8iRafXR2Tx.jpg",
+        "voteAverage": 7.2
       },
       {
         "airDate": "2026-11-27",
         "episodeNumber": 4,
         "name": "We Visit the Junkyard of the Gods",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
+        "overview": "Lost in the Junkyard of the Gods, the quest team must fight their biggest foe yet.",
+        "stillPath": "/wRJcEOTSGYHMtmaHHPO2bNhndBR.jpg",
+        "voteAverage": 7.2
       },
       {
         "airDate": "2026-12-04",
         "episodeNumber": 5,
         "name": "I Have a Dam Problem",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
+        "overview": "Thalia and Percy must find common ground as they head up river.",
+        "stillPath": "/o9SOHR8OsSTF8iahmA2z4U7Lons.jpg",
+        "voteAverage": 6.7
       },
       {
         "airDate": "2026-12-04",
         "episodeNumber": 6,
         "name": "I Wrestle Santa's Evil Twin",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
+        "overview": "The quest divides our heroes as they arrive in San Francisco.",
+        "stillPath": "/jNF4K1nGXDpW6mCWKelJmcSJljs.jpg",
+        "voteAverage": 6.5
       },
       {
         "airDate": "2026-12-11",
         "episodeNumber": 7,
         "name": "I Put on a Few Million Extra Pounds",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
+        "overview": "Our heroes reach Mount Othrys knowing someone will fall under the weight of the Titan's curse.",
+        "stillPath": "/qbx3QvNU34xSWUyFwnsE008TGfa.jpg",
+        "voteAverage": 6.6
       },
       {
         "airDate": "2026-12-11",
         "episodeNumber": 8,
         "name": "The Gods Vote How to Kill Us",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
+        "overview": "The demigods take on their greatest opponent yet — their parents, the gods of Olympus.",
+        "stillPath": "/yzDQF94rTV8vHQeowDU2QN4TwvH.jpg",
+        "voteAverage": 6.9
       }
     ]
   },
@@ -194,7 +146,140 @@
     "twitterId": "PercySeries",
     "wikidataId": "Q96749211"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
+      "/sAxx25ijwYQ8xsT56wu2IzvIRss.jpg",
+      "/u521j5gnVbOdv4214MgLim64z3o.jpg",
+      "/nI8uQAU8KFXYIIRz6jdL0pmC3eL.jpg",
+      "/m2CJO1IFnoem4YEDxq9RdpPKGZT.jpg",
+      "/unF3qAzk9Bq7i2W2c6mvXUV2QQC.jpg",
+      "/awU2GVvOskn0BLy85gFFNvzAn0K.jpg",
+      "/n6V0WbgytbeXKoGoUjpHvh2GlbM.jpg"
+    ],
+    "certification": "TV-PG",
+    "creators": [
+      "Rick Riordan",
+      "Jonathan E. Steinberg"
+    ],
+    "directors": [],
+    "episodesCount": 24,
+    "homepage": "https://www.disneyplus.com/browse/entity-f1c31566-ec05-4d30-b23f-3177442233f4",
+    "lastAirDate": "2026-12-11",
+    "networks": [
+      "Hulu",
+      "Disney+"
+    ],
+    "posters": [
+      "/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
+      "/vDp8Wo07efdaPaLunOpZvCN6t7z.jpg",
+      "/c9loCTYWZpzYBTJBvE3DtRw4DBb.jpg",
+      "/pzWQI4e4ioNZZ7K4Cvvo8LoLG3U.jpg",
+      "/zuTtdlf5yz26qHGwe5AqFIcPPmu.jpg",
+      "/5VsMCC0haAwFd8D6mFm9RNn1Sg7.jpg",
+      "/ia2RRScDR0X7Elw6S49u3peLJTx.jpg",
+      "/cYLXKFn7Wv8PL2nFqIYo4DkddVm.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 25406,
+        "posterPath": "/pYXkdXyqnmKFf01Yi6MkbfMczhv.jpg",
+        "title": "Jason and the Argonauts",
+        "type": "tv"
+      },
+      {
+        "id": 9687,
+        "posterPath": "/wCiQ7XySqnz9X1REtDNZRGLfhpe.jpg",
+        "title": "The Odyssey",
+        "type": "tv"
+      },
+      {
+        "id": 111837,
+        "posterPath": "/lw4n5CBlLR62nogy46FyJaIFziH.jpg",
+        "title": "Willow",
+        "type": "tv"
+      },
+      {
+        "id": 202879,
+        "posterPath": "/srQbJhLRKoAwRrNN5ga7webPHbC.jpg",
+        "title": "Star Wars: Skeleton Crew",
+        "type": "tv"
+      },
+      {
+        "id": 67466,
+        "posterPath": "/hnHEhbzh0F7kN3Ah1lzRjtQuW16.jpg",
+        "title": "Marvel's Runaways",
+        "type": "tv"
+      },
+      {
+        "id": 47054,
+        "posterPath": "/bmdlBu7y0pZq3KZwtFFHzWPEsbP.jpg",
+        "title": "Atlantis",
+        "type": "tv"
+      },
+      {
+        "id": 241388,
+        "posterPath": "/yuOfb1MgnaGPa4guzV0n1IFYVGN.jpg",
+        "title": "Eyes of Wakanda",
+        "type": "tv"
+      },
+      {
+        "id": 896,
+        "posterPath": "/iCpCsyJ1CYLQOp4y52ctrAco9oj.jpg",
+        "title": "The Lost World",
+        "type": "tv"
+      },
+      {
+        "id": 128113,
+        "posterPath": "/oyleYabGfn6c50bIo4M3c7ogrfL.jpg",
+        "title": "The Winchesters",
+        "type": "tv"
+      },
+      {
+        "id": 80986,
+        "posterPath": "/JJxVsQPPiuLcArALotMHsCubeo.jpg",
+        "title": "DC's Stargirl",
+        "type": "tv"
+      },
+      {
+        "id": 98178,
+        "posterPath": "/3R5V6R3t1ZVtU2ZpTQT21GNgceb.jpg",
+        "title": "Amazing Stories",
+        "type": "tv"
+      },
+      {
+        "id": 64432,
+        "posterPath": "/A66dZN98BPEYeFQAhNdNCIXa57d.jpg",
+        "title": "The Magicians",
+        "type": "tv"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Ruairí",
+        "content": "A promising adaptation of a franchise that was let down movie-wise. The bold casting choices make for interesting dynamics and Jason Mantzoukas (Mr. D/Dionysus) does not disappoint! This series is a surprising fresh start from Disney.",
+        "url": "https://www.themoviedb.org/review/660ad453d6dbba014a6f0203"
+      },
+      {
+        "author": "TkA",
+        "content": "**Bad.**\r\n\r\nWhat a disappointing start. No desire to watch this anymore. It's pretty clear that this series is on par with the train wrecks disney has been doling out for the last decade. Another outing in a long line of wastes of time where they dropped the ball on casting, realism, pumped up cringe, or ditching the story or changing it to fill a checklist.\r\n\r\nHope is now lost for this series too. But you can now set your watch and expect disney will keep doling out disasters. The track record is clear after what they've done to other things, like Doctor Who, Star Wars, etc. Disney was once great, but it's now in the gutter.\r\n\r\nLike another user said, this makes the movies looks good.",
+        "url": "https://www.themoviedb.org/review/6a6be0bde5da52c6a46cd9a0"
+      },
+      {
+        "author": "maxpjones",
+        "content": "This is the Percy Jackson adaptation worthy of Rick Riordan's novels that the Logan Lerman films from the early 2010s never were. \r\n\r\nThe major characters are perfectly cast, with the previously-unknown Walker Scobell in the lead as Jackson being as endearing a young-adult blockbuster franchise star as greats like Daniel Radcliffe's Harry Potter or Elijah Wood's Frodo Baggins. Scobell nails the hot-headedness, ADHD, childlike aspects of Jackson mixed with the sincere heroism, bravery, and passionate commitment to protecting his loved ones and doing what's right. \r\n\r\nWhile there's love for the Lerman version of the character of my generation, he was simply too old to carry that franchise, as was the supporting cast like Alexandra Daddario's Annabeth. Disney's casting of actors closer to 12 for the initial \"Lightning Thief\" season allows them to age with the series, like they're meant to given the source material, an effect that endears us to these characters as we watch them grow that worked for Harry Potter and the Tom Holland Spider-Men, and works for this show. \r\n\r\nLeah Jeffries as Annabeth is arguably even more of a star than Scobell as Jackson. Jeffries and the superior writing of the character make her a far more endearing secondary protagonist slash love interest than the Daddario version was. I dislike that they left out the romantic aspect of the relationship between her and Percy in season 1, but season 2 makes up for this by incorporating that aspect into the show a",
+        "url": "https://www.themoviedb.org/review/6ab837405f39ed5a4797bba3"
+      },
+      {
+        "author": "papercut777",
+        "content": "season one is baffling low. some high momwnts but overall hard to get through. season two was very good. hopefully season three keeps that consistency",
+        "url": "https://www.themoviedb.org/review/6add5d7133eb9fd64ae1c176"
+      }
+    ],
+    "seasonsCount": 3,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -215,7 +300,17 @@
     }
   ],
   "id": 103540,
-  "keywords": [],
+  "keywords": [
+    "based on novel or book",
+    "monster",
+    "greek mythology",
+    "god",
+    "friends",
+    "camp",
+    "demigod",
+    "based on young adult novel",
+    "awestruck"
+  ],
   "languages": [
     {
       "code": "en",
@@ -223,21 +318,14 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-01-21",
+    "airDate": "2026-12-11",
     "episodeNumber": 8,
-    "id": 6714517,
-    "name": "The Fleece Works Its Magic Too Well",
-    "overview": "Our heroes race to save camp as Luke and Kronos’ army advances.",
-    "seasonNumber": 2
-  },
-  "nextEpisodeToAir": {
-    "airDate": "2026-11-20",
-    "episodeNumber": 1,
-    "id": 7582836,
-    "name": "My Rescue Operation Goes Very Wrong",
-    "overview": "",
+    "id": 7585964,
+    "name": "The Gods Vote How to Kill Us",
+    "overview": "The demigods take on their greatest opponent yet — their parents, the gods of Olympus.",
     "seasonNumber": 3
   },
+  "nextEpisodeToAir": null,
   "omdb": {
     "actors": [
       "Walker Scobell",
@@ -265,8 +353,17 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "Percy Jackson and the Olympians",
   "overview": "پرسی جکسون و المپ‌ نشینان؛ سریالی فانتزی بر اساس مجموعه رُمانهایی به همین نام محصول شبکه دیزنی پلاس است. داستان یک پسر بچه ۱۲ ساله نیمه خدای امروزی به‌نام پرسی جکسون را روایت می‌کند که به‌تازگی با قدرت‌های ماورالطبیعی خود آشنا شده و کنار آمده است، اما زئوس، خدای آسمان او را متهم به دزدین سلاح صاعقه، قدرتمندترین سلاح در دنیا می‌کند. اکنون پرسی جکسون باید در سراسر آمریکا برای یافتن دزد صاعقه سفر کند تا نظم را به المپوس بازگرداند و جلوی شروع یک جنگ تازه را بگیرد…",
-  "popularity": 93.5449,
-  "posterPath": "/bd5ZIqiz1PRiLC7FLexzVBf8qu1.jpg",
+  "popularity": 53.5319,
+  "posterPath": "/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
+  "primaryTrailer": {
+    "key": "yT1ng2tiwLA",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2025-11-06T16:04:54.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7.3,
   "regionGaps": {
     "AE": {
@@ -305,14 +402,14 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2023-12-19",
       "episodeCount": 8,
       "name": "Season 1",
       "overview": "Percy Jackson, the demigod son of Poseidon, is accused of stealing Zeus's lightning bolt. Percy embarks on an adventure with his friends Annabeth Chase and Grover Underwood to uncover the truth and rescue his mother from the Underworld.",
-      "posterPath": "/c9loCTYWZpzYBTJBvE3DtRw4DBb.jpg",
+      "posterPath": "/ia2RRScDR0X7Elw6S49u3peLJTx.jpg",
       "seasonNumber": 1
     },
     {
@@ -320,7 +417,7 @@
       "episodeCount": 8,
       "name": "Season 2",
       "overview": "After Camp Half-Blood's protective border is breached, Percy Jackson embarks on an epic odyssey into the Sea of Monsters in search of his best friend, the satyr Grover Underwood, and the one thing that may save the camp — the legendary Golden Fleece. Aided by demigods Annabeth Chase and Clarisse La Rue, along with his cyclops half-brother Tyson, Percy's survival becomes the key to preventing Luke and the Titan Kronos from bringing down Camp Half-Blood — and, ultimately, Olympus.",
-      "posterPath": "/wz1D7aiL6RZex6MKv4luS24TEYr.jpg",
+      "posterPath": "/bd5ZIqiz1PRiLC7FLexzVBf8qu1.jpg",
       "seasonNumber": 2
     },
     {
@@ -328,12 +425,12 @@
       "episodeCount": 8,
       "name": "Season 3",
       "overview": "The stakes are higher than ever before as Percy is faced with the sudden disappearance of Annabeth and the impending Great Prophecy provided by the Oracle of Delphi, dictating the fate of Olympus. As foretold by the Oracle of Delphi, one demigod child of the \"Big Three\" is fated to raise Olympus to new heights or bring it crashing into ruin, with their own life hanging in the balance.",
-      "posterPath": "/ctky7tmSsXLK1kazt67Ik9Ii8QR.jpg",
+      "posterPath": "/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
       "seasonNumber": 3
     }
   ],
   "status": "Returning Series",
-  "tagline": "The Sea of Monsters is calling.",
+  "tagline": "A Titan's curse. A hero's destiny.",
   "theatricalDate": null,
   "title": "Percy Jackson and the Olympians",
   "translations": {
@@ -344,54 +441,78 @@
   "videos": [
     {
       "key": "yT1ng2tiwLA",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2025-11-06T16:04:54.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "csg7xc3pw0I",
+      "language": "en",
       "name": "Book to Screen Featurette",
       "official": true,
+      "publishedAt": "2023-12-19T21:30:12.000Z",
+      "size": 1080,
       "type": "Behind the Scenes"
     },
     {
       "key": "GURN_Z_sDLs",
+      "language": "en",
       "name": "Behind the Story Featurette",
       "official": true,
+      "publishedAt": "2023-12-19T16:00:13.000Z",
+      "size": 1080,
       "type": "Featurette"
     },
     {
       "key": "bYpMoHJsP-g",
+      "language": "en",
       "name": "Electrifying World Premiere",
       "official": true,
+      "publishedAt": "2023-12-15T23:30:11.000Z",
+      "size": 1080,
       "type": "Featurette"
     },
     {
       "key": "X8bke1sT6Lo",
+      "language": "en",
       "name": "Finding Percy Jackson Featurette",
       "official": true,
+      "publishedAt": "2023-12-15T21:00:13.000Z",
+      "size": 1080,
       "type": "Behind the Scenes"
     },
     {
       "key": "YbBAb0FxDbU",
+      "language": "en",
       "name": "Official Hulu Trailer",
       "official": true,
+      "publishedAt": "2023-12-14T00:38:36.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "bzHMAXqFFvc",
+      "language": "en",
       "name": "Teaser",
       "official": true,
+      "publishedAt": "2023-09-19T16:00:09.000Z",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "Y3gF6Duh_z0",
+      "language": "en",
       "name": "Teaser",
       "official": true,
+      "publishedAt": "2022-09-10T23:42:44.000Z",
+      "size": 1080,
       "type": "Teaser"
     }
   ],
-  "voteCount": 866,
+  "voteCount": 922,
   "watchProviders": {
     "AE": {
       "ads": [],
@@ -444,6 +565,11 @@
           "id": 337,
           "logoPath": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
           "name": "Disney Plus"
+        },
+        {
+          "id": 15,
+          "logoPath": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "name": "Hulu"
         },
         {
           "id": 1796,

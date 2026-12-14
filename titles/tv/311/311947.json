@@ -54,6 +54,12 @@
       "id": 17606,
       "name": "Imogen Poots",
       "profilePath": "/7uMFX0ecPZT2tc8L5DFFNbUckc9.jpg"
+    },
+    {
+      "character": "Dave Powers",
+      "id": 6449004,
+      "name": "Joshua Reid",
+      "profilePath": "/kWST3udwN4XZVmu7y3JC4D3id0s.jpg"
     }
   ],
   "companies": [
@@ -142,7 +148,109 @@
     "imdbId": "tt30292738",
     "wikidataId": "Q136702513"
   },
-  "fetchedAt": 1796387313629,
+  "extra": {
+    "backdrops": [
+      "/nnGghQqogfHQnkKYHqBE0RRe8hv.jpg",
+      "/7ZwfJpSsZ5ymIhjysiOo1CoJTE1.jpg",
+      "/smnHg929CZoBCiamSnurejvzmy4.jpg",
+      "/2DESoNQWh12QYUGo9wHqU1U9Et1.jpg",
+      "/luUfGXBXN6OPFuwLmP79AznGh1l.jpg",
+      "/bt3nGWyTsL2CCU8PNFjmtaPyVDu.jpg",
+      "/9aaBUB45hh1jlmyl2H4ISg6VjrE.jpg",
+      "/pNO8enP6eU7bCLtzT1SYwJCiHpp.jpg"
+    ],
+    "creators": [
+      "Sam Shaw",
+      "Eric Roth"
+    ],
+    "directors": [],
+    "episodesCount": 8,
+    "homepage": "https://www.netflix.com/title/81444527",
+    "networks": [
+      "Netflix"
+    ],
+    "posters": [
+      "/j7WwV3nKewoS3Iq8WHguhCV7VVK.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 120911,
+        "posterPath": "/xyFAzP7RKK8cARCSalIZ9A9T0jV.jpg",
+        "title": "The Terminal List",
+        "type": "tv"
+      },
+      {
+        "id": 256711,
+        "posterPath": "/tXN1uatHjXMHS3y3phXS5DDG0dd.jpg",
+        "title": "The Rainmaker",
+        "type": "tv"
+      },
+      {
+        "id": 44037,
+        "posterPath": "/1Q8m6nI5m66DjnQ5V661anWqpVu.jpg",
+        "title": "The Hollow Crown",
+        "type": "tv"
+      },
+      {
+        "id": 294607,
+        "posterPath": "/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+        "title": "Trinity",
+        "type": "tv"
+      },
+      {
+        "id": 57276,
+        "posterPath": "/AehTUycX0VSvCkOOkZzurLnjHsS.jpg",
+        "title": "TURN: Washington's Spies",
+        "type": "tv"
+      },
+      {
+        "id": 116761,
+        "posterPath": "/ebXgoq33gsIC3ULeX53gZKN86No.jpg",
+        "title": "Julia",
+        "type": "tv"
+      },
+      {
+        "id": 208942,
+        "posterPath": "/aBU2mlyZT5BzvCkXXUewH7wfhkK.jpg",
+        "title": "A Gentleman in Moscow",
+        "type": "tv"
+      },
+      {
+        "id": 130464,
+        "posterPath": "/tc5c5X1ZbJx5guaQUo1Xqt24S8z.jpg",
+        "title": "Tell Me Lies",
+        "type": "tv"
+      },
+      {
+        "id": 85950,
+        "posterPath": "/aI0KQTi3YgXZfI5gxfK6A8lP39U.jpg",
+        "title": "Pearson",
+        "type": "tv"
+      },
+      {
+        "id": 63333,
+        "posterPath": "/8eJf0hxgIhE6QSxbtuNCekTddy1.jpg",
+        "title": "The Last Kingdom",
+        "type": "tv"
+      },
+      {
+        "id": 47665,
+        "posterPath": "/mZcSwrDdw6cdOVgXm496DgwrQcQ.jpg",
+        "title": "Black Sails",
+        "type": "tv"
+      },
+      {
+        "id": 126308,
+        "posterPath": "/7O4iVfOMQmdCSxhOg1WnzG1AgYT.jpg",
+        "title": "Shōgun",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [
     {
@@ -155,7 +263,13 @@
     }
   ],
   "id": 311947,
-  "keywords": [],
+  "keywords": [
+    "based on novel or book",
+    "patriarch",
+    "family drama",
+    "historical drama",
+    "1930s"
+  ],
   "languages": [
     {
       "code": "en",
@@ -173,8 +287,9 @@
   },
   "originalTitle": "Kennedy",
   "overview": "Long before a Kennedy lived in the White House, Joe Sr., his wife Rose, and their nine children begin to capture the attention of a nation in the 1930s. Follow the titular brood through the romances and rivalries that molded them — and American culture's very DNA.",
-  "popularity": 4.8124,
-  "posterPath": null,
+  "popularity": 4.9541,
+  "posterPath": "/j7WwV3nKewoS3Iq8WHguhCV7VVK.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -213,7 +328,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2027-03-25",
@@ -233,8 +348,11 @@
   "videos": [
     {
       "key": "c7ajLOTAgyc",
+      "language": "en",
       "name": "First Look",
       "official": true,
+      "publishedAt": "2026-12-03T18:00:00.000Z",
+      "size": 1080,
       "type": "Teaser"
     }
   ],

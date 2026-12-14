@@ -11,7 +11,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "1975-01-06",
@@ -1071,7 +1071,83 @@
     "imdbId": "tt0072506",
     "wikidataId": "Q825946"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/dGLkz4vPwqsXoe6Nh9L2MOWWW0.jpg",
+      "/zHxeLWKeWGM2NFGLumsbb1LNcW6.jpg",
+      "/vgfM2beyPyOpairO54Jb72IihMA.jpg",
+      "/5p7rnqat3Tdt8xSUhu110bIpvuu.jpg",
+      "/uDuWvGGDpkkefeCjkDMsqguqHUp.jpg",
+      "/tMt5juqetdivrarG1vResZKGcUJ.jpg",
+      "/slpFpG9UBarBnX7VLVuqBCkE3DN.jpg",
+      "/pRjGWuPYYd4x1O2fvPCTjChflEH.jpg"
+    ],
+    "certification": "TV-PG",
+    "creators": [
+      "William F. Baker"
+    ],
+    "directors": [],
+    "episodesCount": 476,
+    "homepage": "https://www.goodmorningamerica.com/",
+    "lastAirDate": "2026-03-23",
+    "networks": [
+      "ABC"
+    ],
+    "posters": [
+      "/axm2r80XQQD8EAKLVJ02n53NP5z.jpg",
+      "/wdOM9rgDzsntzqgRJLRiQYzvhBV.jpg",
+      "/oxLO2ROvzS6oGNFaweV745wynP8.jpg",
+      "/5hpxnNIlMKmnO4pFeuU9uy8ZWwb.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 7967,
+        "posterPath": "/nm4ubPrrnksdaD9EAvqzClfGlFo.jpg",
+        "title": "The Rachel Maddow Show",
+        "type": "tv"
+      },
+      {
+        "id": 651,
+        "posterPath": "/d0wn9btLfygVREA4Fp6Y6HdzqYF.jpg",
+        "title": "60 Minutes",
+        "type": "tv"
+      },
+      {
+        "id": 2261,
+        "posterPath": "/uSvET5YUvHNDIeoCpErrbSmasFb.jpg",
+        "title": "The Tonight Show Starring Johnny Carson",
+        "type": "tv"
+      },
+      {
+        "id": 1738,
+        "posterPath": "/cRqVCZPAzaerPv4ysDrXdkyXZ8M.jpg",
+        "title": "60 Minutes Australia",
+        "type": "tv"
+      },
+      {
+        "id": 9890,
+        "posterPath": "/uDkndfnwbEGeSY4YmZbTRg4U5RQ.jpg",
+        "title": "The Dick Cavett Show",
+        "type": "tv"
+      },
+      {
+        "id": 4020,
+        "posterPath": "/1v9PXvumKXZT9AKzNjqdAADNPKS.jpg",
+        "title": "8 Out of 10 Cats",
+        "type": "tv"
+      },
+      {
+        "id": 98069,
+        "posterPath": "/kaCjmS5tyAcfCrcdKuqxQ1CwvZ9.jpg",
+        "title": "Crisis Aftermath",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 52,
+    "writers": []
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -1084,7 +1160,10 @@
     }
   ],
   "id": 556,
-  "keywords": [],
+  "keywords": [
+    "morning show",
+    "current affairs"
+  ],
   "languages": [
     {
       "code": "en",
@@ -1128,9 +1207,18 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "Good Morning America",
   "overview": "Good Morning America is a daily American television show on the ABC television network. The program features news, interviews, weather forecasts, special-interest stories, and segments such as \"Pop News\" and \"Play of the Day\". It is produced by ABC News and broadcasts from the Times Square Studios in New York City.",
-  "popularity": 42.1413,
+  "popularity": 21.2557,
   "posterPath": "/axm2r80XQQD8EAKLVJ02n53NP5z.jpg",
-  "rating": 4.9,
+  "primaryTrailer": {
+    "key": "dLIb4TNFH0E",
+    "language": "en",
+    "name": "ABC News \"Good Morning America\" \"Good Morning Sunshine\" promo",
+    "official": false,
+    "publishedAt": "2020-02-11T17:16:17.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 5,
   "regionGaps": {
     "AE": {
       "digitalDate": "1975-01-06",
@@ -1168,7 +1256,7 @@
     }
   },
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1975-01-06",
@@ -1596,31 +1684,14 @@
   "videos": [
     {
       "key": "dLIb4TNFH0E",
+      "language": "en",
       "name": "ABC News \"Good Morning America\" \"Good Morning Sunshine\" promo",
       "official": false,
+      "publishedAt": "2020-02-11T17:16:17.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 26,
-  "watchProviders": {
-    "US": {
-      "ads": [],
-      "buy": [],
-      "flatrate": [
-        {
-          "id": 337,
-          "logoPath": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-          "name": "Disney Plus"
-        },
-        {
-          "id": 15,
-          "logoPath": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
-          "name": "Hulu"
-        }
-      ],
-      "free": [],
-      "link": "https://www.themoviedb.org/tv/556-good-morning-america/watch?locale=US",
-      "rent": []
-    }
-  }
+  "voteCount": 27,
+  "watchProviders": {}
 }

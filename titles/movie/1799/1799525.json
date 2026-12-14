@@ -1,36 +1,175 @@
 {
-  "backdropPath": null,
+  "backdropPath": "/vtupAXiKWG7BrKuwQe66AlWMGD0.jpg",
   "cast": [
     {
-      "character": "",
+      "character": "Abbie",
       "id": 1355149,
       "name": "Rebecca Dalton",
       "profilePath": "/dTsw3WJImhlgsajfzQvkIxqyYD7.jpg"
     },
     {
-      "character": "",
+      "character": "Sam",
       "id": 2911070,
       "name": "Jinesea Bianca Lewis",
       "profilePath": "/pytcM50Kd3c0XRsXdWI6KyBrygy.jpg"
     },
     {
-      "character": "",
+      "character": "Wes",
       "id": 6554579,
       "name": "Nicolas Nondono",
       "profilePath": null
     },
     {
-      "character": "",
+      "character": "David",
       "id": 1646611,
       "name": "Dennis Andres",
       "profilePath": "/482s0WO3Os7ibLok2AMML2nbHfx.jpg"
+    },
+    {
+      "character": "Lila",
+      "id": 4345532,
+      "name": "Isabella Astbury",
+      "profilePath": "/39pa18Q8BAAQQZVfXJQksHCRBPp.jpg"
+    },
+    {
+      "character": "Beth",
+      "id": 2681080,
+      "name": "Holly Bridges",
+      "profilePath": null
+    },
+    {
+      "character": "Hostess",
+      "id": 4646862,
+      "name": "Savannah Bangoura",
+      "profilePath": "/3BLcLoOXNqyPH8mtpRLu4z4OYM.jpg"
     }
   ],
-  "companies": [],
-  "countries": [],
+  "companies": [
+    {
+      "id": 5225,
+      "logoPath": "/3oajd9v7Zxw7QvnnyhK5TFjDcFB.png",
+      "name": "Johnson Production Group"
+    },
+    {
+      "id": 266872,
+      "logoPath": "/xiBTudkHBBRWOsAoP0y5A6klyQE.png",
+      "name": "Studio TF1 America"
+    },
+    {
+      "id": 147599,
+      "logoPath": "/nYmzOvmQT8li5qZAUdRblaL5LsU.png",
+      "name": "Fireside Pictures"
+    }
+  ],
+  "countries": [
+    {
+      "code": "CA",
+      "name": "Canada"
+    },
+    {
+      "code": "US",
+      "name": "United States"
+    }
+  ],
   "digitalDate": null,
-  "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "externalIds": {
+    "imdbId": "tt50414173"
+  },
+  "extra": {
+    "backdrops": [
+      "/vtupAXiKWG7BrKuwQe66AlWMGD0.jpg",
+      "/i1pKFW9Yu5iatHRU2fVXyhtylys.jpg",
+      "/9BWNTxtjnI10muuTYLL7vVrZrh1.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Stefan Brogren"
+    ],
+    "networks": [],
+    "posters": [
+      "/o0fOAjsHrgOValL9GQvDmystcWh.jpg",
+      "/tlBijitmfdnzc1NAJaPsqIEOyDh.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 971503,
+        "posterPath": "/d6ncfmoJksPy7ApH587XOmHcN5x.jpg",
+        "title": "A Merry Christmas Wish",
+        "type": "movie"
+      },
+      {
+        "id": 795980,
+        "posterPath": "/50dVUPdEI1qWhiTnIWN3NIZqftn.jpg",
+        "title": "As Luck Would Have It",
+        "type": "movie"
+      },
+      {
+        "id": 1026941,
+        "posterPath": "/oxA95knlryWfwtR52kb7sKGNSsy.jpg",
+        "title": "Christmas at the Drive-In",
+        "type": "movie"
+      },
+      {
+        "id": 881853,
+        "posterPath": "/rKaJoJlrrxn1lTVoukWtysjyIjn.jpg",
+        "title": "The Enchanted Christmas Cake",
+        "type": "movie"
+      },
+      {
+        "id": 299578,
+        "posterPath": "/2RxFyWQqExYSyWsKrHqrOojIEm6.jpg",
+        "title": "A Cookie Cutter Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 961769,
+        "posterPath": "/mmVZsiEYIN4AtRUCSJSIAZ8idjM.jpg",
+        "title": "Catering Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 525452,
+        "posterPath": "/wQvrNB7XnC8rHP8tbHyiPCjEYqK.jpg",
+        "title": "Marrying Mr. Darcy",
+        "type": "movie"
+      },
+      {
+        "id": 1012669,
+        "posterPath": "/xO9hRWjxEGVzwC14QwD28SlYQOM.jpg",
+        "title": "A Prince in Paradise",
+        "type": "movie"
+      },
+      {
+        "id": 1142767,
+        "posterPath": "/uXjZ75x4hoR3FaSnGfot1PKQasV.jpg",
+        "title": "Bringing Christmas Home",
+        "type": "movie"
+      },
+      {
+        "id": 878424,
+        "posterPath": "/rNvfIcaYjQjczvW6o3qdB7W4vz.jpg",
+        "title": "A Kindhearted Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 1175674,
+        "posterPath": "/p3uZr6keOKa3P5iRdIHeozactwi.jpg",
+        "title": "Coupled Up for Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 149032,
+        "posterPath": "/hBrnbTriZlPpWdWCC3rjlBUbVG7.jpg",
+        "title": "The Mistle-Tones",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Erica Deutschman"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -49,10 +188,33 @@
   "id": 1799525,
   "keywords": [],
   "languages": [],
-  "originalTitle": "An Inseparable Christmas",
+  "omdb": {
+    "actors": [
+      "Dennis Andres",
+      "Isabella Astbury",
+      "Savannah Bangoura"
+    ],
+    "country": "United States",
+    "director": "Stefan Brogren",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt50414173",
+    "language": "English",
+    "plot": "Free-spirited traveler Abbie (Dalton) returns home for Christmas, where her lifelong best friend Sam (Lewis) books a holiday walking tour of their hometown. Led by Abbie's former travel crush Wes (Londono) and joined by Sam's rece...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjA0Y2NkZmMtYjFkMC00NWI1LWE3YmQtYzczMDhkMTlmODM3XkEyXkFqcGc@._V1_QL75_UY562_CR200,0,380,562_.jpg",
+    "rated": "TV-PG",
+    "released": "12 Dec 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
+  "originalTitle": "A Very Merry Detour",
   "overview": "Two lifelong friends embark on a hometown holiday walking tour that leads to unexpected romantic possibilities with a former travel crush and a recently divorced neighbor.",
-  "popularity": 1.5014,
-  "posterPath": null,
+  "popularity": 2.7569,
+  "posterPath": "/tlBijitmfdnzc1NAJaPsqIEOyDh.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -82,14 +244,81 @@
     }
   },
   "runtime": 88,
-  "schemaVersion": 2,
-  "status": "In Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
-  "title": "An Inseparable Christmas",
+  "title": "A Very Merry Detour",
   "translations": {},
   "type": "movie",
   "videos": [],
   "voteCount": 0,
-  "watchProviders": {}
+  "watchProviders": {
+    "US": {
+      "ads": [
+        {
+          "id": 2383,
+          "logoPath": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name": "Philo"
+        },
+        {
+          "id": 157,
+          "logoPath": "/qZrPlzjZWFHSmvE3bQdRlFGy8iW.png",
+          "name": "Lifetime"
+        }
+      ],
+      "buy": [
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        },
+        {
+          "id": 3,
+          "logoPath": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name": "Google Play Movies"
+        },
+        {
+          "id": 192,
+          "logoPath": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name": "YouTube"
+        },
+        {
+          "id": 7,
+          "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name": "Fandango At Home"
+        }
+      ],
+      "flatrate": [],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1799525-a-very-merry-detour/watch?locale=US",
+      "rent": [
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        },
+        {
+          "id": 3,
+          "logoPath": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name": "Google Play Movies"
+        },
+        {
+          "id": 192,
+          "logoPath": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name": "YouTube"
+        },
+        {
+          "id": 7,
+          "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name": "Fandango At Home"
+        },
+        {
+          "id": 538,
+          "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "name": "Plex"
+        }
+      ]
+    }
+  }
 }

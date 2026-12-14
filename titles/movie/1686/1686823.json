@@ -60,6 +60,18 @@
       "id": 25088,
       "name": "Andy Lucas",
       "profilePath": "/xodUSb8grJigq2bqwA4JcWyZmvI.jpg"
+    },
+    {
+      "character": "Greek Man",
+      "id": 2478022,
+      "name": "Pavlos Kourtidis",
+      "profilePath": "/zX4fWcLEcVt6Qwk2uUCScWDfsjg.jpg"
+    },
+    {
+      "character": "Officiant",
+      "id": 1926268,
+      "name": "Dimitris Petropoulos",
+      "profilePath": "/yBnEFCtfBsKZrb23u8lkVLFJEAZ.jpg"
     }
   ],
   "companies": [],
@@ -73,7 +85,103 @@
   "externalIds": {
     "imdbId": "tt42277791"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/9xwbiFbQjQByrNYYYoA7Ew7Mw8g.jpg",
+      "/2Rqo9SmdbRuieHz7aYMff8b1wsL.jpg",
+      "/wPc3A0zg7kGDf9Ziowt69oWEoF6.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Maclain Nelson"
+    ],
+    "homepage": "https://www.hallmarkchannel.com/the-greek-aisle",
+    "networks": [],
+    "posters": [
+      "/fPJXkiAoW07NUGd9GSb93JKeI71.jpg",
+      "/vz41GzcezZdtDaEkb8QSkxhzkBl.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 795980,
+        "posterPath": "/50dVUPdEI1qWhiTnIWN3NIZqftn.jpg",
+        "title": "As Luck Would Have It",
+        "type": "movie"
+      },
+      {
+        "id": 690211,
+        "posterPath": "/pBe7UPnqfEsMesPqx4j3pHmfYJr.jpg",
+        "title": "Love on Harbor Island",
+        "type": "movie"
+      },
+      {
+        "id": 315134,
+        "posterPath": "/9ozs4hUFvbnh24XG86JMWKrQz7P.jpg",
+        "title": "Surprised by Love",
+        "type": "movie"
+      },
+      {
+        "id": 971503,
+        "posterPath": "/d6ncfmoJksPy7ApH587XOmHcN5x.jpg",
+        "title": "A Merry Christmas Wish",
+        "type": "movie"
+      },
+      {
+        "id": 932430,
+        "posterPath": "/zVgRfuBvsFTU4mFvDt1Qlqo1CRo.jpg",
+        "title": "Prom Pact",
+        "type": "movie"
+      },
+      {
+        "id": 609063,
+        "posterPath": "/80Skb80PWIO752HoyWEAwBBDQnN.jpg",
+        "title": "Sister of the Bride",
+        "type": "movie"
+      },
+      {
+        "id": 809340,
+        "posterPath": "/oz71mRn4UeiE7wr7KV5mUwsncA3.jpg",
+        "title": "Her Pen Pal",
+        "type": "movie"
+      },
+      {
+        "id": 1012669,
+        "posterPath": "/xO9hRWjxEGVzwC14QwD28SlYQOM.jpg",
+        "title": "A Prince in Paradise",
+        "type": "movie"
+      },
+      {
+        "id": 800301,
+        "posterPath": "/uJJYCo87r6qtsaTRENatoYuE9pI.jpg",
+        "title": "What's Love Got to Do with It?",
+        "type": "movie"
+      },
+      {
+        "id": 317118,
+        "posterPath": "/kgC8KPpl8z2EhKtc5eY2svyGHTB.jpg",
+        "title": "I Do, I Do, I Do",
+        "type": "movie"
+      },
+      {
+        "id": 463252,
+        "posterPath": "/tnrjUwRVzKriT3dKHRVQutfzYH3.jpg",
+        "title": "My Favorite Wedding",
+        "type": "movie"
+      },
+      {
+        "id": 961769,
+        "posterPath": "/mmVZsiEYIN4AtRUCSJSIAZ8idjM.jpg",
+        "title": "Catering Christmas",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Betsy Sullenger",
+      "Maclain Nelson"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -97,9 +205,28 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Nikki DeLoach",
+      "Apostolis Totsikas"
+    ],
+    "country": "Canada",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Romance"
+    ],
+    "imdbId": "tt42277791",
+    "language": "English",
+    "plot": "When Georgia travels to the Greek island of Corfu to finalize an inheritance, she unexpectedly discovers that marrying her handsome co-inheritor is the only way to meet the requirements.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMmQ2MDY1YmUtZTAyYS00ZTRkLWExOGYtNDM0NGUyZGE1OGJiXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "released": "06 Jun 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "The Greek Aisle",
   "overview": "When Georgia travels to the Greek island of Corfu to finalize an inheritance, she unexpectedly discovers that marrying her handsome co-inheritor is the only way to meet the requirements.",
-  "popularity": 1.056,
+  "popularity": 1.1628,
   "posterPath": "/fPJXkiAoW07NUGd9GSb93JKeI71.jpg",
   "primaryTrailer": {
     "key": "LdvQ2grh2S8",
@@ -139,7 +266,7 @@
     }
   },
   "runtime": 88,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

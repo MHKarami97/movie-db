@@ -1,5 +1,5 @@
 {
-  "backdropPath": null,
+  "backdropPath": "/um7sdTFaPlvbWdefAHsio4PmQ3L.jpg",
   "cast": [
     {
       "character": "Self",
@@ -12,14 +12,107 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-11-03",
   "externalIds": {
     "imdbId": "tt46068179"
   },
-  "fetchedAt": 1793819640448,
+  "extra": {
+    "backdrops": [
+      "/um7sdTFaPlvbWdefAHsio4PmQ3L.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Kiki Tyson"
+    ],
+    "homepage": "https://www.netflix.com/title/82055986",
+    "networks": [],
+    "posters": [
+      "/uaeL5BLgmGhIZXfViBsLSnvYB4i.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 17159,
+        "posterPath": "/irVU3PHIdg36Rh8tSKnKCdmHLEO.jpg",
+        "title": "Eddie Murphy Raw",
+        "type": "movie"
+      },
+      {
+        "id": 1244705,
+        "posterPath": "/qiLCOoJoMrheVzbgrurjp57upf8.jpg",
+        "title": "Adam Sandler: Love You",
+        "type": "movie"
+      },
+      {
+        "id": 459295,
+        "posterPath": "/bvTyPBdS4tiJ4Nv2zPnT9kAjSoD.jpg",
+        "title": "Sarah Silverman: A Speck of Dust",
+        "type": "movie"
+      },
+      {
+        "id": 355178,
+        "posterPath": "/bZji0NPuue5QkO9K5ypvb4CoRnj.jpg",
+        "title": "Amy Schumer: Live at the Apollo",
+        "type": "movie"
+      },
+      {
+        "id": 191489,
+        "posterPath": "/3bjakdfXXzQ1M82vpqyQXH85lz0.jpg",
+        "title": "Bill Burr: You People Are All The Same",
+        "type": "movie"
+      },
+      {
+        "id": 508933,
+        "posterPath": "/mTGuQL74RnxHvTUmBTIAR4h2xmL.jpg",
+        "title": "Ricky Gervais: Humanity",
+        "type": "movie"
+      },
+      {
+        "id": 185574,
+        "posterPath": "/4roFbQgNik1M8oTN7anqihfNF2i.jpg",
+        "title": "Louis C.K.: Oh My God",
+        "type": "movie"
+      },
+      {
+        "id": 1215439,
+        "posterPath": "/AfRIwykHu9taHgq9DHktdwVLmWC.jpg",
+        "title": "Dave Chappelle: The Dreamer",
+        "type": "movie"
+      },
+      {
+        "id": 904263,
+        "posterPath": "/i0JKuE6hyWw3bwEY3Yi7BYPh7dy.jpg",
+        "title": "Jimmy Carr: His Dark Material",
+        "type": "movie"
+      },
+      {
+        "id": 879540,
+        "posterPath": "/lSK4iExkkVnrA8iPxZwbs8IfnUy.jpg",
+        "title": "Dave Chappelle: The Closer",
+        "type": "movie"
+      },
+      {
+        "id": 624932,
+        "posterPath": "/onTLKNYvTQ7f86LQZEj6EAUmpjt.jpg",
+        "title": "Dave Chappelle: Sticks & Stones",
+        "type": "movie"
+      },
+      {
+        "id": 1262852,
+        "posterPath": "/5ntu2EZsk1HDaV7OjhZJT7OumSt.jpg",
+        "title": "Jimmy Carr: Natural Born Killer",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Mike Tyson"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -28,18 +121,40 @@
     }
   ],
   "id": 1804941,
-  "keywords": [],
+  "keywords": [
+    "stand-up comedy"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Mike Tyson"
+    ],
+    "country": "United States",
+    "director": "Kiki Tyson",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt46068179",
+    "language": "English",
+    "plot": "The former heavyweight champion returns to the stage for a raw one-man show, turning his wildest life stories into comedy gold at Seminole Hard Rock Hotel and Casino.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjY5M2Q2MGYtYTgxZi00YzNlLWExZDgtMGI3N2EyZWQyM2E4XkEyXkFqcGdeQXRyYW5zY29kZS13b3JrZmxvdw@@._V1_QL75_UX1000_CR0,0,1000,563_.jpg",
+    "released": "03 Nov 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Mike Tyson: Return of the Mike",
   "overview": "The former heavyweight champion returns to the stage for a raw one-man show, turning his wildest life stories into comedy gold at Seminole Hard Rock Hotel and Casino.",
-  "popularity": 0.8639,
+  "popularity": 0.9229,
   "posterPath": "/uaeL5BLgmGhIZXfViBsLSnvYB4i.jpg",
-  "rating": 5,
+  "primaryTrailer": null,
+  "rating": 4.9,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -68,7 +183,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -78,12 +193,15 @@
   "videos": [
     {
       "key": "hL6gzwnOx7A",
+      "language": "en",
       "name": "Sneak Peek",
       "official": true,
+      "publishedAt": "2026-10-22",
+      "size": 1080,
       "type": "Clip"
     }
   ],
-  "voteCount": 1,
+  "voteCount": 5,
   "watchProviders": {
     "AE": {
       "ads": [],

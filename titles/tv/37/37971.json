@@ -1,5 +1,5 @@
 {
-  "backdropPath": "/eBoBenOIiQA9i9pkoZ25poBgCg9.jpg",
+  "backdropPath": "/hObJ1fsL05wtJpEkatXFSTNcyjj.jpg",
   "cast": [
     {
       "character": "Caspar Bergmann",
@@ -112,7 +112,100 @@
     "imdbId": "tt0075474",
     "wikidataId": "Q687483"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/hObJ1fsL05wtJpEkatXFSTNcyjj.jpg"
+    ],
+    "certification": "NR",
+    "creators": [
+      "Helmut Ringelmann"
+    ],
+    "directors": [],
+    "episodesCount": 483,
+    "lastAirDate": "2026-05-22",
+    "networks": [
+      "ZDF"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 3828,
+        "posterPath": "/elvCmYxmwVzv2va3rLKponOJOfm.jpg",
+        "title": "Hill Street Blues",
+        "type": "tv"
+      },
+      {
+        "id": 3216,
+        "posterPath": "/xayGSRT2GbcFTwNIqt6l355v29F.jpg",
+        "title": "Baretta",
+        "type": "tv"
+      },
+      {
+        "id": 19758,
+        "posterPath": "/1fiWiLPZnFfIF6s6dcEblG7u749.jpg",
+        "title": "SOKO Leipzig",
+        "type": "tv"
+      },
+      {
+        "id": 3572,
+        "posterPath": "/7F1eH97Bpi8zQbc172drbJCsOsG.jpg",
+        "title": "Kojak",
+        "type": "tv"
+      },
+      {
+        "id": 1059,
+        "posterPath": "/zcHUwD20mqMD4g8LKdpKD12QRhE.jpg",
+        "title": "T. J. Hooker",
+        "type": "tv"
+      },
+      {
+        "id": 39249,
+        "posterPath": "/jJrTBO049FLoPhDNB0YZTetkX87.jpg",
+        "title": "Wilsberg",
+        "type": "tv"
+      },
+      {
+        "id": 925,
+        "posterPath": "/xfBM3mXae0OvaBt2i4yo47MLAtu.jpg",
+        "title": "77 Sunset Strip",
+        "type": "tv"
+      },
+      {
+        "id": 241549,
+        "posterPath": "/9oE2YKjY9mo7LVEUVm8NuaKFiEw.jpg",
+        "title": "Murder in a Small Town",
+        "type": "tv"
+      },
+      {
+        "id": 45194,
+        "posterPath": "/tvozcbojiCAHIFar7kdaGfwSWew.jpg",
+        "title": "Dragnet",
+        "type": "tv"
+      },
+      {
+        "id": 587,
+        "posterPath": "/wn1kkCGHJcUQ7C8umfQH9LL2zXR.jpg",
+        "title": "Barnaby Jones",
+        "type": "tv"
+      },
+      {
+        "id": 120317,
+        "posterPath": "/r9hE4eF8IGbcoyl419Nfllkv6Ag.jpg",
+        "title": "Grace",
+        "type": "tv"
+      },
+      {
+        "id": 3034,
+        "posterPath": "/yh43TKi9himQWhzrlWBxV8WjsFn.jpg",
+        "title": "Scene of the Crime",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 55,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -125,7 +218,9 @@
     }
   ],
   "id": 37971,
-  "keywords": [],
+  "keywords": [
+    "suspenseful"
+  ],
   "languages": [
     {
       "code": "de",
@@ -165,9 +260,10 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "Der Alte",
   "overview": "A police department, lead by an older, experienced detective solve crimes together.",
-  "popularity": 89.9391,
+  "popularity": 49.0777,
   "posterPath": "/mdgVarlF8LQgFFQMpUXTyb0EM9T.jpg",
-  "rating": 6.3,
+  "primaryTrailer": null,
+  "rating": 6.1,
   "regionGaps": {
     "AE": {
       "digitalDate": "1977-04-11",
@@ -205,7 +301,7 @@
     }
   },
   "runtime": 60,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1977-04-11",
@@ -655,6 +751,6 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 20,
+  "voteCount": 21,
   "watchProviders": {}
 }

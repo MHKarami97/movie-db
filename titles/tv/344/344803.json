@@ -6,6 +6,16 @@
       "id": 5822,
       "logoPath": "/qyTbRgCyU9NLKvKaiQVbadtr7RY.png",
       "name": "Toei Company"
+    },
+    {
+      "id": 9300,
+      "logoPath": "/9sSD1XufVCJWAadNiC9Mwu994VD.png",
+      "name": "TV Asahi"
+    },
+    {
+      "id": 164768,
+      "logoPath": null,
+      "name": "Toei Agency"
     }
   ],
   "countries": [
@@ -14,11 +24,11 @@
       "name": "Japan"
     }
   ],
-  "digitalDate": "2027-02-07",
+  "digitalDate": "2027-02-21",
   "episodes": {
     "1": [
       {
-        "airDate": "2027-02-07",
+        "airDate": "2027-02-21",
         "episodeNumber": 1,
         "name": "Episode 1",
         "overview": "First episode of Mesiaga-Lade. Plot TBA.",
@@ -28,11 +38,101 @@
     ]
   },
   "externalIds": {},
-  "fetchedAt": 1796691946649,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 1,
+    "homepage": "https://www.tv-asahi.co.jp/RED/mesiagalade/",
+    "networks": [
+      "tv asahi"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 62273,
+        "posterPath": "/eAQHqcJXP0FBzXvQkIV5g5ZueZb.jpg",
+        "title": "Food Wars! Shokugeki no Soma",
+        "type": "tv"
+      },
+      {
+        "id": 9907,
+        "posterPath": "/4H5diUE5bKp9dxcisJ3wbZzvAg7.jpg",
+        "title": "Chowder",
+        "type": "tv"
+      },
+      {
+        "id": 25080,
+        "posterPath": "/WUngFmcOcGKMeyTSuhxr00sUbs.jpg",
+        "title": "Cooking Master Boy",
+        "type": "tv"
+      },
+      {
+        "id": 1530,
+        "posterPath": "/2BGjuEKFtq43P3HeYSPWcX9E5et.jpg",
+        "title": "My Three Sons",
+        "type": "tv"
+      },
+      {
+        "id": 75,
+        "posterPath": "/ulm7wLxyxDNO8kEe12oTM5efWfb.jpg",
+        "title": "Two Guys and a Girl",
+        "type": "tv"
+      },
+      {
+        "id": 2898,
+        "posterPath": "/beaMCxE00CGMSk6MVCcvhZkwqSV.jpg",
+        "title": "Small Wonder",
+        "type": "tv"
+      },
+      {
+        "id": 74440,
+        "posterPath": "/9Dm1SEh8Wxt8LNNg02exHQ595zg.jpg",
+        "title": "Harley Quinn",
+        "type": "tv"
+      },
+      {
+        "id": 37437,
+        "posterPath": "/8H4aVnkpueXv9EEZUI6G3thU9Lh.jpg",
+        "title": "Heaven's Lost Property",
+        "type": "tv"
+      },
+      {
+        "id": 38867,
+        "posterPath": "/lcQMvn9ZptPd3dxn0a17viRfi7Y.jpg",
+        "title": "Lab Rats",
+        "type": "tv"
+      },
+      {
+        "id": 99583,
+        "posterPath": "/gsvZYRnpcYJoefRlFWFKx9o0P4H.jpg",
+        "title": "Danger Force",
+        "type": "tv"
+      },
+      {
+        "id": 67040,
+        "posterPath": "/7EHM9vaAWBBWgBJnQapYKjGIVHt.jpg",
+        "title": "Speechless",
+        "type": "tv"
+      },
+      {
+        "id": 5660,
+        "posterPath": "/xpPxC7496rOx5TFnOShYNZscPuv.jpg",
+        "title": "Mobile Suit Gundam ZZ",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [],
   "id": 344803,
-  "keywords": [],
+  "keywords": [
+    "project r.e.d."
+  ],
   "languages": [
     {
       "code": "ja",
@@ -41,7 +141,7 @@
   ],
   "lastEpisodeToAir": null,
   "nextEpisodeToAir": {
-    "airDate": "2027-02-07",
+    "airDate": "2027-02-21",
     "episodeNumber": 1,
     "id": 8223056,
     "name": "Episode 1",
@@ -49,51 +149,60 @@
     "seasonNumber": 1
   },
   "originalTitle": "鉄火ノ超理人 メシアガレイド",
-  "overview": "Third Project R.E.D. series, featuring the theme of \"cooking\" and \"swords\", the series will depict the adventures of a cooking hero. Plot TBA.",
-  "popularity": 0.5302,
-  "posterPath": "/5Crgw3Iy5ajH0D5AccLQ8dmFLfs.jpg",
+  "overview": "Project R.E.D.'s third installment is a combination of cooking and swords! A new era of cooking heroes is born!! Plot TBA.",
+  "popularity": 1.8827,
+  "posterPath": "/vGE7YR3zGQJ70ExGlTerVFjASTn.jpg",
+  "primaryTrailer": {
+    "key": "56XSvZziogU",
+    "language": "en",
+    "name": "TEKKA SUPERCHEF MESIAGA-LADE│Teaser Trailer",
+    "official": true,
+    "publishedAt": "2026-12-06T01:05:09.000Z",
+    "size": 1080,
+    "type": "Teaser"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
-      "digitalDate": "2027-02-07",
+      "digitalDate": "2027-02-21",
       "gapDays": null,
       "theatricalDate": null
     },
     "CN": {
-      "digitalDate": "2027-02-07",
+      "digitalDate": "2027-02-21",
       "gapDays": null,
       "theatricalDate": null
     },
     "GB": {
-      "digitalDate": "2027-02-07",
+      "digitalDate": "2027-02-21",
       "gapDays": null,
       "theatricalDate": null
     },
     "US": {
-      "digitalDate": "2027-02-07",
+      "digitalDate": "2027-02-21",
       "gapDays": null,
       "theatricalDate": null
     }
   },
   "releaseDates": {
     "AE": {
-      "tv": "2027-02-07"
+      "tv": "2027-02-21"
     },
     "CN": {
-      "tv": "2027-02-07"
+      "tv": "2027-02-21"
     },
     "GB": {
-      "tv": "2027-02-07"
+      "tv": "2027-02-21"
     },
     "US": {
-      "tv": "2027-02-07"
+      "tv": "2027-02-21"
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
-      "airDate": "2027-02-07",
+      "airDate": "2027-02-21",
       "episodeCount": 1,
       "name": "Season 1",
       "overview": "",
@@ -102,7 +211,7 @@
     }
   ],
   "status": "Returning Series",
-  "tagline": "I can't take my eyes off it!",
+  "tagline": "Go ahead, dig in!",
   "theatricalDate": null,
   "title": "Tekka Superchef Mesiaga-Lade",
   "translations": {},
@@ -110,8 +219,11 @@
   "videos": [
     {
       "key": "56XSvZziogU",
+      "language": "en",
       "name": "TEKKA SUPERCHEF MESIAGA-LADE│Teaser Trailer",
       "official": true,
+      "publishedAt": "2026-12-06T01:05:09.000Z",
+      "size": 1080,
       "type": "Teaser"
     }
   ],

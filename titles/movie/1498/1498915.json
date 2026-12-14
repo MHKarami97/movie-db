@@ -68,7 +68,107 @@
     "imdbId": "tt39368030",
     "wikidataId": "Q138012468"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/rxqC1iE9Io09mlU0NIWJiLRaoRd.jpg",
+      "/7zGs7JbEz3KXjEfKegxpVY6MKW3.jpg",
+      "/jXtsN11WRmNRrzYSeKgPVxWDTJI.jpg",
+      "/aHHzp5453eHWo9W6FLmKFf0nqqc.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Hong Sang-soo"
+    ],
+    "networks": [],
+    "posters": [
+      "/18Ba4BbB9AgDVBTAPw0DNXSJXTr.jpg",
+      "/jd0yZjGapIykrzkXVUkB3kAMYvI.jpg",
+      "/nTK1YDWt7AV7Y7OjdsbL8CLcvGa.jpg",
+      "/9Yrt6Ymr6sBwQMqi4uiwot7Ig7s.jpg",
+      "/oErrmP7UvRv9LdbM5Wd7pMWA9hR.jpg",
+      "/9f9ePJ21x4pMVHuvfEswQvmqC8o.jpg",
+      "/13khGiDp6vKm1u8VxAM88o7mOWN.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 69557,
+        "posterPath": "/5llEDfwte6SnAd2grP065N95yeo.jpg",
+        "title": "The Pumpkin Eater",
+        "type": "movie"
+      },
+      {
+        "id": 544415,
+        "posterPath": "/416Pzzz2xzkSEOdiGMz1EOrKcBm.jpg",
+        "title": "Tigertail",
+        "type": "movie"
+      },
+      {
+        "id": 829503,
+        "posterPath": "/xP1GXV1gms9b5BpHZP7S8qs8FO.jpg",
+        "title": "Gigi & Nate",
+        "type": "movie"
+      },
+      {
+        "id": 333367,
+        "posterPath": "/eCMOtpzERbm065R03t8XbD5oogn.jpg",
+        "title": "Sky",
+        "type": "movie"
+      },
+      {
+        "id": 669666,
+        "posterPath": "/jNhATWlOG7uUWzZOETLfEbXUkw4.jpg",
+        "title": "Home",
+        "type": "movie"
+      },
+      {
+        "id": 29989,
+        "posterPath": "/lRKQ0CXJF1cIO1kc2XqdWptbaAX.jpg",
+        "title": "Skin",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 45806,
+        "posterPath": "/4GavXEdItxmP51soWRPPMVRQweV.jpg",
+        "title": "Nothing Personal",
+        "type": "movie"
+      },
+      {
+        "id": 25062,
+        "posterPath": "/5psrZNVZ9E6Eck7OtpO47A8zTbQ.jpg",
+        "title": "A Taste of Honey",
+        "type": "movie"
+      },
+      {
+        "id": 1212271,
+        "posterPath": "/9XTM42IJST6lwPxtK2iUwNaFvCT.jpg",
+        "title": "Eleanor the Great",
+        "type": "movie"
+      },
+      {
+        "id": 499255,
+        "posterPath": "/22fPEFs3fdJnJuMDBinHaOwnRFx.jpg",
+        "title": "Grass",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Hong Sang-soo"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -84,10 +184,42 @@
       "name": "Korean"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Park Mi-so",
+      "Song Seon-mi",
+      "Cho Yun-hee"
+    ],
+    "country": "South Korea",
+    "director": "Hong Sang-soo",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt39368030",
+    "imdbVotes": 9,
+    "language": "Korean",
+    "plot": "After completing an indie film, an actress struggles to recall details from her three press interviews when asked to recreate them during her acting class.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYTBlMGQwYmYtZWRlZi00ZTMzLThkYjgtMjkwMzczZTllZDg3XkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "18 Feb 2026",
+    "runtimeMinutes": 84,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "그녀가 돌아온 날",
   "overview": "​Having stepped back from acting after marriage and a subsequent divorce, actress Bae Jeongsu returns to the profession with a role in an independent film. As the film’s release approaches, she takes part in a series of press interviews, only to discover later, when asked to revisit those moments in her acting class, that she cannot clearly recall what was said.",
-  "popularity": 2.2223,
+  "popularity": 2.2611,
   "posterPath": "/18Ba4BbB9AgDVBTAPw0DNXSJXTr.jpg",
+  "primaryTrailer": {
+    "key": "WiMrnzGfDPY",
+    "language": "en",
+    "name": "Official Trailer [Subtitled]",
+    "official": true,
+    "publishedAt": "2026-11-12",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 5.9,
   "regionGaps": {
     "AE": {
@@ -108,7 +240,7 @@
     "US": {
       "digitalDate": null,
       "gapDays": null,
-      "theatricalDate": "2026-12-18"
+      "theatricalDate": "2026-12-15"
     }
   },
   "releaseDates": {
@@ -117,25 +249,37 @@
     },
     "US": {
       "premiere": "2026-10-06",
-      "theatricalLimited": "2026-12-18"
+      "theatricalLimited": "2026-12-15"
     }
   },
   "runtime": 85,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
-  "theatricalDate": "2026-12-18",
+  "theatricalDate": "2026-12-15",
   "title": "The Day She Returns",
   "translations": {},
   "type": "movie",
   "videos": [
     {
+      "key": "WiMrnzGfDPY",
+      "language": "en",
+      "name": "Official Trailer [Subtitled]",
+      "official": true,
+      "publishedAt": "2026-11-12",
+      "size": 1080,
+      "type": "Trailer"
+    },
+    {
       "key": "-o39M6N24Dk",
+      "language": "en",
       "name": "Trailer",
       "official": true,
+      "publishedAt": "2026-09-10",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 7,
+  "voteCount": 8,
   "watchProviders": {}
 }

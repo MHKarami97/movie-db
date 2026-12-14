@@ -60,6 +60,24 @@
       "id": 3381890,
       "name": "Marvin Maddicks Jr.",
       "profilePath": "/9p3vzAF7L86sNgthsW3JhfP008S.jpg"
+    },
+    {
+      "character": "Michael",
+      "id": 3672754,
+      "name": "BJ Mezek",
+      "profilePath": "/omkBBi2jKKV0FwiM4TyHIPDIxEd.jpg"
+    },
+    {
+      "character": "Jonah",
+      "id": 1580713,
+      "name": "Dave Shecter",
+      "profilePath": null
+    },
+    {
+      "character": "Daria",
+      "id": 5383212,
+      "name": "Tiffany White",
+      "profilePath": null
     }
   ],
   "companies": [],
@@ -68,7 +86,97 @@
   "externalIds": {
     "imdbId": "tt43588531"
   },
-  "fetchedAt": 1793591562658,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Steven M. Smith"
+    ],
+    "networks": [],
+    "posters": [
+      "/jSP7WbSrAGyiHfC9UL1evisHl6F.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 823855,
+        "posterPath": "/m6bUeV4mczG3z2YXXr5XDKPsQzv.jpg",
+        "title": "I Am All Girls",
+        "type": "movie"
+      },
+      {
+        "id": 216580,
+        "posterPath": "/bsPV6pXVDTAGbl4Tg4xWkm3Kkl.jpg",
+        "title": "Savaged",
+        "type": "movie"
+      },
+      {
+        "id": 10093,
+        "posterPath": "/ywBeNqMJKBowfwrv274blsVXCB5.jpg",
+        "title": "The Return",
+        "type": "movie"
+      },
+      {
+        "id": 1339206,
+        "posterPath": "/t45V9B1kSvwVpupWie1t9e1YWXe.jpg",
+        "title": "The Surrender",
+        "type": "movie"
+      },
+      {
+        "id": 15714,
+        "posterPath": "/4kIewQvMV3tE1OQcUnbpsXVcJPj.jpg",
+        "title": "Like Minds",
+        "type": "movie"
+      },
+      {
+        "id": 9411,
+        "posterPath": "/sWGqNkWVr6JWL4grHFFGV3datuQ.jpg",
+        "title": "Fallen",
+        "type": "movie"
+      },
+      {
+        "id": 1644,
+        "posterPath": "/whCG6TGm3h9AHBkfh5M0MnJ8zT0.jpg",
+        "title": "The Vanishing",
+        "type": "movie"
+      },
+      {
+        "id": 1104771,
+        "posterPath": "/u1JUhyzjrQzsC3aewLRPjRsry1y.jpg",
+        "title": "My House",
+        "type": "movie"
+      },
+      {
+        "id": 777620,
+        "posterPath": "/8NUM43rtQSt0chumXGJPvnYb01I.jpg",
+        "title": "Caged",
+        "type": "movie"
+      },
+      {
+        "id": 496274,
+        "posterPath": "/uQtYfyldOV3mPzclKr0K90FTS0n.jpg",
+        "title": "The Thinning: New World Order",
+        "type": "movie"
+      },
+      {
+        "id": 1075519,
+        "posterPath": "/kNQ9Z3TQ5vU5fvwuHqZvLooFcCI.jpg",
+        "title": "The Locksmith",
+        "type": "movie"
+      },
+      {
+        "id": 782936,
+        "posterPath": "/3FPnDTlX0LsaU4VD5mc82BMbchA.jpg",
+        "title": "Nocebo",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Steven M. Smith",
+      "Christopher Jolley"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -93,8 +201,9 @@
   "languages": [],
   "originalTitle": "Remote Viewing",
   "overview": "A disabled psychic who visualizes murder victims' final moments in remote viewing sessions must solve a 20-year-old cold case whilst unsuspectedly allowing unwanted entities from Hell to enter her home.",
-  "popularity": 0.8357,
+  "popularity": 0.9029,
   "posterPath": "/jSP7WbSrAGyiHfC9UL1evisHl6F.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -118,9 +227,13 @@
       "theatricalDate": null
     }
   },
-  "releaseDates": {},
+  "releaseDates": {
+    "GB": {
+      "premiere": "2027-01-23"
+    }
+  },
   "runtime": 82,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,

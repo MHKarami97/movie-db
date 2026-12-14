@@ -44,13 +44,45 @@
       "profilePath": "/7FCpn2bij9wRUWVR6lPXQbuXkET.jpg"
     }
   ],
-  "companies": [],
-  "countries": [],
+  "companies": [
+    {
+      "id": 5123,
+      "logoPath": "/vkNtfMgiOdBYc6hECG9i6WQnvFs.png",
+      "name": "Miso Film"
+    }
+  ],
+  "countries": [
+    {
+      "code": "DK",
+      "name": "Denmark"
+    }
+  ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt40389343"
   },
-  "fetchedAt": 1794261012106,
+  "extra": {
+    "backdrops": [
+      "/rsiACXBPwn4LEPqPiHXwuZ93pDV.jpg",
+      "/svo6OHY0Nvdkp2XIjS7B8DciV7L.jpg",
+      "/oAaDgxBKPwwh76XZDa2MwwX6Gmg.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "William Sehested Høeg"
+    ],
+    "networks": [],
+    "posters": [
+      "/5NdPBzZTHViyfqdxO0jpa7VjWDZ.jpg"
+    ],
+    "recommendations": [],
+    "reviews": [],
+    "writers": [
+      "William Sehested Høeg",
+      "Oscar Dyekjær Giese"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [],
   "id": 1762643,
@@ -61,10 +93,34 @@
       "name": "Danish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Emma Sehested Høeg",
+      "Dulfi Al-Jabouri",
+      "Lotte Andersen"
+    ],
+    "country": "Denmark",
+    "director": "William Sehested Høeg",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt40389343",
+    "language": "Danish",
+    "plot": "Stine is the mother of Otto who is struggling in his elementary school class. She soon mobilizes the parents' group and tries to get the school system to intervene. The good intentions, however, develop into a power struggle. Alli...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOGVjNGJkMWItYTQ1Ny00MzE5LWI3MjItNWEwMzEwYzQzODgyXkEyXkFqcGc@._V1_QL75_UX374_.jpg",
+    "writers": [
+      "Oscar Dyekjær Giese",
+      "William Sehested Høeg"
+    ],
+    "year": "2027"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Drengestreger",
   "overview": "",
-  "popularity": 1.2716,
-  "posterPath": null,
+  "popularity": 3.0077,
+  "posterPath": "/5NdPBzZTHViyfqdxO0jpa7VjWDZ.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -90,7 +146,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": null,

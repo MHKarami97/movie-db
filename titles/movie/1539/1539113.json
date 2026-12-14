@@ -5,7 +5,7 @@
       "character": "Leon",
       "id": 4590782,
       "name": "Tommy Walton",
-      "profilePath": "/26t7AKZW8Fgz9wrz4miLbD2wp60.jpg"
+      "profilePath": "/4rSuISQVr0ZFroTDGAH8HPUWZo6.jpg"
     },
     {
       "character": "The Voice",
@@ -22,8 +22,101 @@
     }
   ],
   "digitalDate": "2026-09-07",
-  "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "externalIds": {
+    "imdbId": "tt42369043"
+  },
+  "extra": {
+    "backdrops": [
+      "/5QljQqDQLRw0y19zMI6Mkn0CEX2.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Steve Looker"
+    ],
+    "networks": [],
+    "posters": [
+      "/qFpUA65ll19wkfJPKZN2NwxakP.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1492640,
+        "posterPath": "/39aMkR8Y5vhCG9dTkjiqRl8AVqp.jpg",
+        "title": "UNABOMBER",
+        "type": "movie"
+      },
+      {
+        "id": 1242265,
+        "posterPath": "/oMFdQE5hMJ9JjhNORegwTo0GKmh.jpg",
+        "title": "Fuze",
+        "type": "movie"
+      },
+      {
+        "id": 1020662,
+        "posterPath": "/3u1idRG0En5tilIhsgiHl9D06OL.jpg",
+        "title": "Inside Man",
+        "type": "movie"
+      },
+      {
+        "id": 31692,
+        "posterPath": "/oiKWmtkGVOHR9Z49qZkkDkCeKyO.jpg",
+        "title": "The Public Eye",
+        "type": "movie"
+      },
+      {
+        "id": 9882,
+        "posterPath": "/8CbmUVbiJ2VNiwVRnpI3GLLHOhV.jpg",
+        "title": "The Siege",
+        "type": "movie"
+      },
+      {
+        "id": 22314,
+        "posterPath": "/mYteXffai9mmShyGCa4nPhfGCLQ.jpg",
+        "title": "In Too Deep",
+        "type": "movie"
+      },
+      {
+        "id": 32080,
+        "posterPath": "/xmpzuTWUEiVPsRz7kKXijNISUNq.jpg",
+        "title": "The Seven-Ups",
+        "type": "movie"
+      },
+      {
+        "id": 854467,
+        "posterPath": "/8y1rfKHot8DF0cQhGvKXtYsMjNx.jpg",
+        "title": "Indemnity",
+        "type": "movie"
+      },
+      {
+        "id": 4959,
+        "posterPath": "/fneofXacvudxNUKyM61UtoilHRI.jpg",
+        "title": "The International",
+        "type": "movie"
+      },
+      {
+        "id": 976734,
+        "posterPath": "/hhiR6uUbTYYvKoACkdAIQPS5c6f.jpg",
+        "title": "Canary Black",
+        "type": "movie"
+      },
+      {
+        "id": 14576,
+        "posterPath": "/2uK217wp1SSFgbIcwDaPrzlLd7X.jpg",
+        "title": "Shade",
+        "type": "movie"
+      },
+      {
+        "id": 457962,
+        "posterPath": "/bQHhpTHiys0CZRrdDRKvXBmM5KL.jpg",
+        "title": "Shimmer Lake",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Steve Looker"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -40,7 +133,15 @@
     }
   ],
   "id": 1539113,
-  "keywords": [],
+  "keywords": [
+    "police",
+    "bomb",
+    "twist",
+    "bomb squad",
+    "bomb threat",
+    "plot twist",
+    "thriller"
+  ],
   "languages": [
     {
       "code": "en",
@@ -49,8 +150,17 @@
   ],
   "originalTitle": "Ignition",
   "overview": "A real-time psychological thriller about bomb disposal officer Leon Colter. A routine call turns deadly when a device triggers a countdown, drawing him into a sadistic game led by a voice that knows his secrets.",
-  "popularity": 0.5173,
+  "popularity": 1.078,
   "posterPath": "/qFpUA65ll19wkfJPKZN2NwxakP.jpg",
+  "primaryTrailer": {
+    "key": "HWmHQTPq-3A",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-08-17",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 4.8,
   "regionGaps": {
     "AE": {
@@ -81,7 +191,7 @@
     }
   },
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Time is running out.",
   "theatricalDate": null,
@@ -91,15 +201,24 @@
   "videos": [
     {
       "key": "HWmHQTPq-3A",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-08-17",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
   "voteCount": 5,
   "watchProviders": {
     "GB": {
-      "ads": [],
+      "ads": [
+        {
+          "id": 538,
+          "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "name": "Plex"
+        }
+      ],
       "buy": [
         {
           "id": 2,
@@ -117,7 +236,18 @@
           "name": "Amazon Video"
         }
       ],
-      "flatrate": [],
+      "flatrate": [
+        {
+          "id": 9,
+          "logoPath": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "id": 2100,
+          "logoPath": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
       "free": [],
       "link": "https://www.themoviedb.org/movie/1539113-ignition/watch?locale=GB",
       "rent": [
@@ -139,7 +269,13 @@
       ]
     },
     "US": {
-      "ads": [],
+      "ads": [
+        {
+          "id": 538,
+          "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "name": "Plex"
+        }
+      ],
       "buy": [
         {
           "id": 10,
@@ -157,7 +293,18 @@
           "name": "Fandango At Home"
         }
       ],
-      "flatrate": [],
+      "flatrate": [
+        {
+          "id": 9,
+          "logoPath": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "id": 2100,
+          "logoPath": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
       "free": [],
       "link": "https://www.themoviedb.org/movie/1539113-ignition/watch?locale=US",
       "rent": [

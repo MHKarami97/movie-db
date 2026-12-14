@@ -5,20 +5,20 @@
       "character": "Self - Host",
       "id": 1215489,
       "name": "Ted Allen",
-      "profilePath": "/mZ04c1SXP1DPlY4fF6waFzCDi4c.jpg"
+      "profilePath": "/ifWWdt48ELzmG4c4M4tvmno0fzx.jpg"
     }
   ],
   "companies": [
     {
       "id": 132602,
-      "logoPath": null,
+      "logoPath": "/spp1xTIffCjjDOVPoMU5W3IqQwE.png",
       "name": "Notional"
     }
   ],
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2009-01-13",
@@ -94,7 +94,120 @@
     "imdbId": "tt1353281",
     "wikidataId": "Q5104849"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/t9cRI8CKYWlLFhdZF020UIpCim4.jpg",
+      "/dqhJeg2ZGcLDUKsJEVS9gPzSw3Z.jpg",
+      "/cWLKvie1KcflUZ7xBrDSDZX13Di.jpg",
+      "/kj7PtSPdlG73ANqoOHe91pgsTov.jpg",
+      "/nKHddoANV2mk5lSiwKqpx0yv1Ow.jpg",
+      "/63uPvT4cB2Nvx7dqi0BvES2itTU.jpg",
+      "/vx0giWelcOCnKrlzxdmPe6q7bYD.jpg",
+      "/osZ8iOKgB5qC7brnOrcxaF66WHl.jpg"
+    ],
+    "certification": "TV-G",
+    "creators": [
+      "Michael Krupat",
+      "Dave Noll",
+      "Linda Lea"
+    ],
+    "directors": [
+      "Michael Pearlman"
+    ],
+    "episodesCount": 817,
+    "homepage": "http://www.foodnetwork.com/shows/chopped.html",
+    "lastAirDate": "2026-05-06",
+    "networks": [
+      "Food Network"
+    ],
+    "posters": [
+      "/x7g390tj73dtlGX3ajZrlQRcRpO.jpg",
+      "/vdUMk1ISJXUkBJ8dDGUaap6ZM7R.jpg",
+      "/mmrdm37XT0OdhpxvSnhYDAkfo3f.jpg",
+      "/oCZoLvufgNAOYmY0aDHDIFsUDno.jpg",
+      "/1Y2K9qCVNcO34KTPX2CFc9xPJKO.jpg",
+      "/7mQneDBsl8f6DDceH7llw2A5JDb.jpg",
+      "/pHh7tumJFBPMpWcw0NiDuTKRB3o.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 4360,
+        "posterPath": "/qHTuJ9LvGlLImr7n8Rg0KaTxG9L.jpg",
+        "title": "Iron Chef America",
+        "type": "tv"
+      },
+      {
+        "id": 57755,
+        "posterPath": "/eF6jXEiUcUtwrg3k4aI7qSTVJpR.jpg",
+        "title": "MasterChef Junior",
+        "type": "tv"
+      },
+      {
+        "id": 16395,
+        "posterPath": "/m5akdtbWznF8KpOewKyKw0C36s1.jpg",
+        "title": "MasterChef Australia",
+        "type": "tv"
+      },
+      {
+        "id": 4594,
+        "posterPath": "/jQup2R8XqIVQxFDv4CfcZXazJe0.jpg",
+        "title": "Iron Chef",
+        "type": "tv"
+      },
+      {
+        "id": 57022,
+        "posterPath": "/huKbyh21JtJZq1gzcA7RvdZmDUI.jpg",
+        "title": "Cutthroat Kitchen",
+        "type": "tv"
+      },
+      {
+        "id": 30745,
+        "posterPath": "/tzbSNgNrquLhXpR0M0jihkEFM0m.jpg",
+        "title": "My Kitchen Rules",
+        "type": "tv"
+      },
+      {
+        "id": 129500,
+        "posterPath": "/wurkEbwnhkCeJiPJcCrDZThRx6j.jpg",
+        "title": "Next Level Chef",
+        "type": "tv"
+      },
+      {
+        "id": 62481,
+        "posterPath": "/vY8Bep9K9oFSz0C9gnTVipfBciU.jpg",
+        "title": "Beat Bobby Flay",
+        "type": "tv"
+      },
+      {
+        "id": 84216,
+        "posterPath": "/hJ6ODwOzGMquw2pCcuhve7D6tkg.jpg",
+        "title": "The Final Table",
+        "type": "tv"
+      },
+      {
+        "id": 62,
+        "posterPath": "/A8pSOaknOrNCPRssEyRYsHCRLZ3.jpg",
+        "title": "The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 254514,
+        "posterPath": "/yHBttKi9pU9A1FdAKL1CMACBzIp.jpg",
+        "title": "Harry Potter: Wizards of Baking",
+        "type": "tv"
+      },
+      {
+        "id": 204082,
+        "posterPath": "/eAjXAgdjPMZH9Ugub7XYPowFoS1.jpg",
+        "title": "Squid Game: The Challenge",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 64,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -103,7 +216,9 @@
     }
   ],
   "id": 17404,
-  "keywords": [],
+  "keywords": [
+    "cooking competition"
+  ],
   "languages": [
     {
       "code": "en",
@@ -147,9 +262,18 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "Chopped",
   "overview": "A high energy, fast paced cooking competition that challenges four up-and-coming chefs to turn a selection of everyday ingredients into an extraordinary three-course meal. After each course, a contestant gets “chopped” by our panel of esteemed culinary luminaries until the last man or woman left standing claims victory.",
-  "popularity": 58.5785,
+  "popularity": 33.1582,
   "posterPath": "/x7g390tj73dtlGX3ajZrlQRcRpO.jpg",
-  "rating": 6.5,
+  "primaryTrailer": {
+    "key": "_zAJxNldNw8",
+    "language": "en",
+    "name": "Food Network \"Chopped\" Promo",
+    "official": false,
+    "publishedAt": "2011-04-08T17:22:30.000Z",
+    "size": 720,
+    "type": "Trailer"
+  },
+  "rating": 6.4,
   "regionGaps": {
     "AE": {
       "digitalDate": "2009-01-13",
@@ -187,7 +311,7 @@
     }
   },
   "runtime": 60,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2012-07-22",
@@ -719,12 +843,15 @@
   "videos": [
     {
       "key": "_zAJxNldNw8",
+      "language": "en",
       "name": "Food Network \"Chopped\" Promo",
       "official": false,
+      "publishedAt": "2011-04-08T17:22:30.000Z",
+      "size": 720,
       "type": "Trailer"
     }
   ],
-  "voteCount": 67,
+  "voteCount": 69,
   "watchProviders": {
     "AE": {
       "ads": [],

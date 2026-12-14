@@ -44,7 +44,108 @@
     "imdbId": "tt0205678",
     "wikidataId": "Q2122312"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/18meLlRgXkIsDqMoPeXSCHlnGDA.jpg",
+      "/cKY9r7bFEcphdI6nzXq0rgWM9dS.jpg",
+      "/bQYKZJqqKmGO6OxHQNYdfJTMtEZ.jpg",
+      "/bGDy5qbfHz5jannz9eOxxpskP6K.jpg"
+    ],
+    "certification": "NR",
+    "creators": [
+      "Ranga Yogeshwar"
+    ],
+    "directors": [],
+    "episodesCount": 685,
+    "homepage": "https://www.quarks.de",
+    "lastAirDate": "2026-04-23",
+    "networks": [
+      "WDR Fernsehen"
+    ],
+    "posters": [
+      "/3yfcWfWGnRQ4EAJKxpUdRRb47Hz.jpg",
+      "/lgogihYrGNFmLvsgeDFN9Ad90V5.jpg",
+      "/e39epS4PSIGZdD8YU9xZL5PN00S.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1966,
+        "posterPath": "/uX8pic7asQBdnwMB9QjPvTsn1Dw.jpg",
+        "title": "Horizon",
+        "type": "tv"
+      },
+      {
+        "id": 1056,
+        "posterPath": "/3TAO5VgSyICVTL5Hvv6L4V12nig.jpg",
+        "title": "Doctor Who Confidential",
+        "type": "tv"
+      },
+      {
+        "id": 7038,
+        "posterPath": "/A6lSTF5Inf01qZkOaR8q50y7uiD.jpg",
+        "title": "Top Gear",
+        "type": "tv"
+      },
+      {
+        "id": 4994,
+        "posterPath": "/8R9gswhn3Cpul7dmjMpLv4aPYrK.jpg",
+        "title": "Biography",
+        "type": "tv"
+      },
+      {
+        "id": 86951,
+        "posterPath": "/mIU9T1FUd9nVYuKgUb0MA0io6Gk.jpg",
+        "title": "Leaving Neverland",
+        "type": "tv"
+      },
+      {
+        "id": 19215,
+        "posterPath": "/A7ipomak3AXCgQuhJR8fUMLFfdV.jpg",
+        "title": "Baseball",
+        "type": "tv"
+      },
+      {
+        "id": 1749,
+        "posterPath": "/jO3DKZyiEWQsEE6ji7IXwobDnl8.jpg",
+        "title": "How It's Made",
+        "type": "tv"
+      },
+      {
+        "id": 1292,
+        "posterPath": "/kH4NDOUagtj0J5hau95QGBcy4FQ.jpg",
+        "title": "How Do They Do It?",
+        "type": "tv"
+      },
+      {
+        "id": 110818,
+        "posterPath": "/guk68CC6hiDKtHm8LUB9tnHXCHc.jpg",
+        "title": "Earth at Night in Colour",
+        "type": "tv"
+      },
+      {
+        "id": 60744,
+        "posterPath": "/u4l4CGzNoukLjXgvgnSladOc8Xq.jpg",
+        "title": "America's Book of Secrets",
+        "type": "tv"
+      },
+      {
+        "id": 137646,
+        "posterPath": "/dTUzqX7Ude2JskIBQVgldRLEaaS.jpg",
+        "title": "Animal",
+        "type": "tv"
+      },
+      {
+        "id": 137735,
+        "posterPath": "/bcwuOg24gPxnOOpTAr6xw8epDZg.jpg",
+        "title": "The Reluctant Traveller with Eugene Levy",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -53,7 +154,10 @@
     }
   ],
   "id": 46813,
-  "keywords": [],
+  "keywords": [
+    "gesundheit",
+    "wissenschaft"
+  ],
   "languages": [
     {
       "code": "de",
@@ -91,8 +195,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Quarks",
   "overview": "",
-  "popularity": 46.8688,
+  "popularity": 32.5619,
   "posterPath": "/3yfcWfWGnRQ4EAJKxpUdRRb47Hz.jpg",
+  "primaryTrailer": null,
   "rating": 9.4,
   "regionGaps": {
     "AE": {
@@ -131,7 +236,7 @@
     }
   },
   "runtime": 45,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1993-04-14",

@@ -60,6 +60,24 @@
       "id": 580662,
       "name": "Tulasi",
       "profilePath": "/oETAXn9y9YZ6yvCZFvzOcHBImr0.jpg"
+    },
+    {
+      "character": "Kanakaraju's Father",
+      "id": 1045391,
+      "name": "Chinna",
+      "profilePath": null
+    },
+    {
+      "character": "Kanakaraju's Brother",
+      "id": 1298494,
+      "name": "Srinivas Avasarala",
+      "profilePath": "/y7gdtDJqvwPrWKLVmDbE9BtPdOY.jpg"
+    },
+    {
+      "character": "Karri Seenu",
+      "id": 1838566,
+      "name": "Temper Vamsi",
+      "profilePath": "/7QmDysL95O4LFocakRIZeE2Np9Q.jpg"
     }
   ],
   "companies": [
@@ -85,7 +103,99 @@
     "imdbId": "tt32474264",
     "wikidataId": "Q140577306"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/qMcVNK71eq1oWWbAt62ZLEkEQnO.jpg",
+      "/4kbgVaP6O7p1eIPhJIqPb3A1omM.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Merlapaka Gandhi"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1130818,
+        "posterPath": "/itUAkQmihFmRxMYTa3AkvIzMCV4.jpg",
+        "title": "Sheroes",
+        "type": "movie"
+      },
+      {
+        "id": 591237,
+        "posterPath": "/uGILkFnRrpdiNtDaHeekGZSn5o5.jpg",
+        "title": "Bulletproof 2",
+        "type": "movie"
+      },
+      {
+        "id": 539517,
+        "posterPath": "/tZIMe2pYug1cS9e7AZnd1bTTidM.jpg",
+        "title": "Constantine: City of Demons - The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 1353117,
+        "posterPath": "/9rCBCm9cyI4JfLEhx3EncyncMR3.jpg",
+        "title": "Home Sweet Home: Rebirth",
+        "type": "movie"
+      },
+      {
+        "id": 574284,
+        "posterPath": "/36zt0v54vRmgn1Zgvlfw0azQK9h.jpg",
+        "title": "Harpoon",
+        "type": "movie"
+      },
+      {
+        "id": 1312833,
+        "posterPath": "/janjdSMrTRGtPrI1p9uOX66jv7x.jpg",
+        "title": "A Knight's War",
+        "type": "movie"
+      },
+      {
+        "id": 929230,
+        "posterPath": "/eS9qM562NoUoqYlcUrOUzzDfQOx.jpg",
+        "title": "Onyx the Fortuitous and the Talisman of Souls",
+        "type": "movie"
+      },
+      {
+        "id": 33152,
+        "posterPath": "/udHRTgyZa1Fh2ryrUbInDviJl6T.jpg",
+        "title": "Who Is Cletis Tout?",
+        "type": "movie"
+      },
+      {
+        "id": 22476,
+        "posterPath": "/xIjmllDEP8UvH8eDZOtsTI3jigO.jpg",
+        "title": "Infestation",
+        "type": "movie"
+      },
+      {
+        "id": 59917,
+        "posterPath": "/tW30OfbGhe2uFBw4cr6tKsZwCcl.jpg",
+        "title": "Cotton Comes to Harlem",
+        "type": "movie"
+      },
+      {
+        "id": 580629,
+        "posterPath": "/b52nqFj5XrBNA7MhqcnENvFsHtx.jpg",
+        "title": "Get Duked!",
+        "type": "movie"
+      },
+      {
+        "id": 70448,
+        "posterPath": "/wagAu4QicH7BqYUg1olO3k0p8O3.jpg",
+        "title": "All About Evil",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Merlapaka Gandhi",
+      "Sheik Dawood G."
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": 28,
   "genres": [
     {
@@ -113,9 +223,29 @@
       "name": "Korean"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Varun Tej",
+      "Satya",
+      "Ritika Nayak"
+    ],
+    "country": "India",
+    "director": "Merlapaka Gandhi",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Comedy",
+      "Horror"
+    ],
+    "imdbId": "tt32474264",
+    "language": "Telugu",
+    "poster": "https://m.media-amazon.com/images/M/MV5BM2Q3NzY4MGQtYzMwMy00YTg2LWI1MGItYjU4ODI5YTNhYmFlXkEyXkFqcGc@._V1_SX300.jpg",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "కొరియన్ కనకరాజు",
   "overview": "Possessed by a Korean spirit, Kanakaraju must navigate his new supernatural identity to protect his family and solve the spirit's murder.",
-  "popularity": 1.7954,
+  "popularity": 3.222,
   "posterPath": "/cl35nsSE0zDvIrvFewLtM748SBf.jpg",
   "primaryTrailer": {
     "key": "kq0X2owCVKw",
@@ -159,7 +289,7 @@
     }
   },
   "runtime": 165,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-08-07",

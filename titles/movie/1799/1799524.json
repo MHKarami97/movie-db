@@ -1,5 +1,5 @@
 {
-  "backdropPath": null,
+  "backdropPath": "/8CTBptUc3m5iGIYx7CKw2pdwRTa.jpg",
   "cast": [
     {
       "character": "",
@@ -17,8 +17,105 @@
   "companies": [],
   "countries": [],
   "digitalDate": null,
-  "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "externalIds": {
+    "imdbId": "tt50414162"
+  },
+  "extra": {
+    "backdrops": [
+      "/8CTBptUc3m5iGIYx7CKw2pdwRTa.jpg",
+      "/ptU1i3PIlJQkjoqiCfdoF15VuQQ.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Traci Hays"
+    ],
+    "networks": [],
+    "posters": [
+      "/2MEm4Q8GJpdBaflca3K859jpu6w.jpg",
+      "/w1ODWCjKpnsO9qJnsdu4awKJwF0.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 795980,
+        "posterPath": "/50dVUPdEI1qWhiTnIWN3NIZqftn.jpg",
+        "title": "As Luck Would Have It",
+        "type": "movie"
+      },
+      {
+        "id": 525452,
+        "posterPath": "/wQvrNB7XnC8rHP8tbHyiPCjEYqK.jpg",
+        "title": "Marrying Mr. Darcy",
+        "type": "movie"
+      },
+      {
+        "id": 971503,
+        "posterPath": "/d6ncfmoJksPy7ApH587XOmHcN5x.jpg",
+        "title": "A Merry Christmas Wish",
+        "type": "movie"
+      },
+      {
+        "id": 1012669,
+        "posterPath": "/xO9hRWjxEGVzwC14QwD28SlYQOM.jpg",
+        "title": "A Prince in Paradise",
+        "type": "movie"
+      },
+      {
+        "id": 1026941,
+        "posterPath": "/oxA95knlryWfwtR52kb7sKGNSsy.jpg",
+        "title": "Christmas at the Drive-In",
+        "type": "movie"
+      },
+      {
+        "id": 881853,
+        "posterPath": "/rKaJoJlrrxn1lTVoukWtysjyIjn.jpg",
+        "title": "The Enchanted Christmas Cake",
+        "type": "movie"
+      },
+      {
+        "id": 961769,
+        "posterPath": "/mmVZsiEYIN4AtRUCSJSIAZ8idjM.jpg",
+        "title": "Catering Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 932430,
+        "posterPath": "/zVgRfuBvsFTU4mFvDt1Qlqo1CRo.jpg",
+        "title": "Prom Pact",
+        "type": "movie"
+      },
+      {
+        "id": 809340,
+        "posterPath": "/oz71mRn4UeiE7wr7KV5mUwsncA3.jpg",
+        "title": "Her Pen Pal",
+        "type": "movie"
+      },
+      {
+        "id": 878424,
+        "posterPath": "/rNvfIcaYjQjczvW6o3qdB7W4vz.jpg",
+        "title": "A Kindhearted Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 1142767,
+        "posterPath": "/uXjZ75x4hoR3FaSnGfot1PKQasV.jpg",
+        "title": "Bringing Christmas Home",
+        "type": "movie"
+      },
+      {
+        "id": 298317,
+        "posterPath": "/ffNqpSglkigE2eIVFGSXUYihFCN.jpg",
+        "title": "My Boyfriends' Dogs",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Cecilia Franco",
+      "W. Stewart",
+      "David Zanardi"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -42,10 +139,35 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Cristián de la Fuente",
+      "Patrick Keleher"
+    ],
+    "country": "United States",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt50414162",
+    "language": "English",
+    "plot": "In a sudden change of Christmas plans, Judy (Fisher), a widowed sociology professor specializing in relationships, heads to Mexico to meet the in-laws and diffuse the familial tension caused by her son (Patrick Keleher) and new da...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTg5NDRjODQtN2RmMy00YmEwLThmNDYtZTQ2NWMyNWNkOTc5XkEyXkFqcGc@._V1_QL75_UY562_CR45,0,380,562_.jpg",
+    "rated": "TV-PG",
+    "released": "12 Dec 2026",
+    "writers": [
+      "Cecilia Franco",
+      "W. Stewart",
+      "David Zanardi"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Mistletoe in Mexico",
   "overview": "A widowed sociology professor travels to Mexico following her son's surprise elopement and falls for the bride's godfather, a tech CEO who moonlights as a Lucha Libre wrestler.",
-  "popularity": 2.0202,
-  "posterPath": null,
+  "popularity": 1.8057,
+  "posterPath": "/2MEm4Q8GJpdBaflca3K859jpu6w.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -75,8 +197,8 @@
     }
   },
   "runtime": 88,
-  "schemaVersion": 2,
-  "status": "Post Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "Mistletoe in Mexico",
@@ -84,5 +206,57 @@
   "type": "movie",
   "videos": [],
   "voteCount": 0,
-  "watchProviders": {}
+  "watchProviders": {
+    "US": {
+      "ads": [
+        {
+          "id": 2383,
+          "logoPath": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name": "Philo"
+        }
+      ],
+      "buy": [
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        },
+        {
+          "id": 3,
+          "logoPath": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name": "Google Play Movies"
+        },
+        {
+          "id": 7,
+          "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name": "Fandango At Home"
+        }
+      ],
+      "flatrate": [],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1799524-mistletoe-in-mexico/watch?locale=US",
+      "rent": [
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        },
+        {
+          "id": 3,
+          "logoPath": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name": "Google Play Movies"
+        },
+        {
+          "id": 7,
+          "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name": "Fandango At Home"
+        },
+        {
+          "id": 538,
+          "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "name": "Plex"
+        }
+      ]
+    }
+  }
 }

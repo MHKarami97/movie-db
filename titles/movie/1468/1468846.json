@@ -60,6 +60,12 @@
       "id": 4836318,
       "name": "Lancelot Courcieras",
       "profilePath": "/1fkaEJ0M0vjtFYZItwGNka41WNy.jpg"
+    },
+    {
+      "character": "Mélissa",
+      "id": 3267291,
+      "name": "Maëva Gonzalez",
+      "profilePath": "/hFm3Y8TLnmzwJiMyzxQOSJaStaY.jpg"
     }
   ],
   "companies": [
@@ -119,7 +125,107 @@
     "imdbId": "tt37799273",
     "wikidataId": "Q139470942"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/jySTVXi8UDajVgYh01KavKtY4YJ.jpg",
+      "/vuLRfjY1j6qLpw2pe9CgiBfzhdj.jpg",
+      "/840dgv29JqR6W74ZeeM43vjlsoC.jpg",
+      "/acTXFEv4UAaJWUCDZXxQcOXVUTc.jpg",
+      "/fjUSLw9LeulpefroThS9isVhXV4.jpg",
+      "/2gtdQEPjoHZC8XFc0k1xk0J7aJo.jpg",
+      "/wDI9ui8JHWnyLdF7dk4vcoFXOaS.jpg",
+      "/vHZfRgmC93WXe0Uq4J3OxrneZLe.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Marion Le Corroller"
+    ],
+    "networks": [],
+    "posters": [
+      "/aVTRq10oAjb88cT8ohbLgEyUh89.jpg",
+      "/oNz8p0nEFzt4KxDF2x9KUpwDjZ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1189205,
+        "posterPath": "/dgKnID0LCGlAb5TXi8WKVTRnPaX.jpg",
+        "title": "Blood and Snow",
+        "type": "movie"
+      },
+      {
+        "id": 628866,
+        "posterPath": "/rK2gW2kOIC5hG3JjVB81vU9v8gC.jpg",
+        "title": "The Return",
+        "type": "movie"
+      },
+      {
+        "id": 715123,
+        "posterPath": "/bXLVZGgLgd7OwbfP6fC5GCfrxuD.jpg",
+        "title": "Books of Blood",
+        "type": "movie"
+      },
+      {
+        "id": 736485,
+        "posterPath": "/3UrOHqUlzdeXz4SLaQIETaRd2W.jpg",
+        "title": "Monster Hunters",
+        "type": "movie"
+      },
+      {
+        "id": 13059,
+        "posterPath": "/qRs8osQJZLItwQER2bzuuK9A0sp.jpg",
+        "title": "The Signal",
+        "type": "movie"
+      },
+      {
+        "id": 846778,
+        "posterPath": "/uNzgeMetu9l4q9NDw7gtiUFwPOJ.jpg",
+        "title": "Margaux",
+        "type": "movie"
+      },
+      {
+        "id": 347548,
+        "posterPath": "/lz6G41YdOK1CO2qOkoBe6cudofb.jpg",
+        "title": "Containment",
+        "type": "movie"
+      },
+      {
+        "id": 1320330,
+        "posterPath": "/zqeFM6cjHjYmgjqJExjt1NPBPdd.jpg",
+        "title": "Year 10",
+        "type": "movie"
+      },
+      {
+        "id": 1141182,
+        "posterPath": "/dQdIj2OYELhLzECWONY932wGRxA.jpg",
+        "title": "Die Alone",
+        "type": "movie"
+      },
+      {
+        "id": 30694,
+        "posterPath": "/nhQwgcIDD5XcKWLMLyrgqY4bFZd.jpg",
+        "title": "The Resurrected",
+        "type": "movie"
+      },
+      {
+        "id": 446827,
+        "posterPath": "/sMqyMjzqMi8Nd57iITmzi1fE5rP.jpg",
+        "title": "Prodigy",
+        "type": "movie"
+      },
+      {
+        "id": 354251,
+        "posterPath": "/ehXtB1jlMx8FBlsX9JLhSQkvlZp.jpg",
+        "title": "Southbound",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Marion Le Corroller",
+      "Thomas Pujol"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -166,7 +272,7 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Sanguine",
   "overview": "A young medical intern struggles to survive the pressures of a competitive emergency department, but when patients her age arrive with mysterious symptoms, she begins experiencing disturbing physical transformations of her own.",
-  "popularity": 3.0924,
+  "popularity": 3.0919,
   "posterPath": "/oNz8p0nEFzt4KxDF2x9KUpwDjZ.jpg",
   "primaryTrailer": null,
   "rating": 5.5,
@@ -194,7 +300,7 @@
   },
   "releaseDates": {},
   "runtime": 103,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

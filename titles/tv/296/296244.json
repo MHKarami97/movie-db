@@ -5,7 +5,7 @@
       "character": "Russell Lee Washington Jr.",
       "id": 2231,
       "name": "Samuel L. Jackson",
-      "profilePath": "/AiAYAqwpM5xmiFrAIeQvUXDCVvo.jpg"
+      "profilePath": "/qdfRtvPCj51C9Uy5VEgjgj69JyV.jpg"
     },
     {
       "character": "Teddy",
@@ -20,16 +20,16 @@
       "profilePath": "/nxsuGKOCMt76OetH6J0txStYGjY.jpg"
     },
     {
-      "character": "London",
-      "id": 3591923,
-      "name": "Lilah Pate",
-      "profilePath": "/3b7iVk86SRKrOL0FETBUVf6AKIl.jpg"
-    },
-    {
       "character": "Avery",
       "id": 3721582,
       "name": "Savanna Gann",
       "profilePath": "/blu3hhK2fV0XOjcm4Lq7d7LsG0Z.jpg"
+    },
+    {
+      "character": "London",
+      "id": 3591923,
+      "name": "Lilah Pate",
+      "profilePath": "/3b7iVk86SRKrOL0FETBUVf6AKIl.jpg"
     }
   ],
   "companies": [
@@ -57,7 +57,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-12-18",
@@ -66,18 +66,18 @@
       {
         "airDate": "2026-12-18",
         "episodeNumber": 1,
-        "name": "Episode 1",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
+        "name": "Life's a Bitch. And That Bitch Has Teeth",
+        "overview": "Broke and on the run, Lee calls on his old partner Dwight.",
+        "stillPath": "/kNd5RsOX391IcW7vxLMtr5MlCrv.jpg",
+        "voteAverage": 9.2
       },
       {
         "airDate": "2026-12-18",
         "episodeNumber": 2,
-        "name": "Episode 2",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
+        "name": "You Gotta Give a Little to Get a Little",
+        "overview": "Lee settles into Frisco with an angle and finds an unlikely partner.",
+        "stillPath": "/vNQ3BvguOYa1l1QNz237fLZIoCf.jpg",
+        "voteAverage": 9.3
       },
       {
         "airDate": "2026-12-25",
@@ -130,9 +130,119 @@
     ]
   },
   "externalIds": {
-    "imdbId": "tt37196475"
+    "imdbId": "tt37196475",
+    "wikidataId": "Q139592499"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/pupHNLmRPcfUVHKPTwxZcLfDGDN.jpg",
+      "/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+      "/6MG430e13pF7hGfI2ke0Luw4sP4.jpg",
+      "/fSJJuNTQIk9K4M37jYOvmzZa2FH.jpg",
+      "/6XqgGafxytktuDAdVBmDpJxzEnT.jpg",
+      "/hHYhmgTI3xG983sdR7JFmcSQ2Q7.jpg",
+      "/2idXEhu769M7ohOT6Hh7Y0km6D8.jpg"
+    ],
+    "certification": "TV-MA",
+    "creators": [
+      "Taylor Sheridan"
+    ],
+    "directors": [],
+    "episodesCount": 8,
+    "homepage": "https://www.paramountplus.com/shows/frisco-king",
+    "lastAirDate": "2026-12-18",
+    "networks": [
+      "Paramount+"
+    ],
+    "posters": [
+      "/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "/rwHlXNKcFVK9uMzIQSzjqcZbGtd.jpg",
+      "/jQTZo5Hvfg7ADPbV6nyqxPuSKR9.jpg",
+      "/tymfrugjOjWkviFZpdWNNpaceIP.jpg",
+      "/os92rN7yuta5okrQGldDIfWDJHk.jpg",
+      "/kBWZ7avaq9AIFOSTh0h23dTwX3r.jpg",
+      "/psxrQYcKy9TLGa45EXiZnyUTFrf.jpg",
+      "/mvRoY83EjWRaYHHfbeCNViNbWmU.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 255570,
+        "posterPath": "/75BwofwAZbf6GlhP2m6NPpP3bW2.jpg",
+        "title": "This City Is Ours",
+        "type": "tv"
+      },
+      {
+        "id": 76231,
+        "posterPath": "/510A0upV9WRAynEgs1E2B3eBxi5.jpg",
+        "title": "Mayans M.C.",
+        "type": "tv"
+      },
+      {
+        "id": 64836,
+        "posterPath": "/qnXx9TMHCfOHgEZ5vv76pPmIwTS.jpg",
+        "title": "Good Behavior",
+        "type": "tv"
+      },
+      {
+        "id": 64199,
+        "posterPath": "/nNpcea9lLHI4iv8QpOIvHveVnT9.jpg",
+        "title": "Sneaky Pete",
+        "type": "tv"
+      },
+      {
+        "id": 1409,
+        "posterPath": "/yPLkf4EiCkR0NOvMfmpHMA2zfN3.jpg",
+        "title": "Sons of Anarchy",
+        "type": "tv"
+      },
+      {
+        "id": 60626,
+        "posterPath": "/pAfTOb7lHvRlTa86jw99nM8iU3K.jpg",
+        "title": "From Dusk Till Dawn: The Series",
+        "type": "tv"
+      },
+      {
+        "id": 153312,
+        "posterPath": "/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+        "title": "Tulsa King",
+        "type": "tv"
+      },
+      {
+        "id": 201877,
+        "posterPath": "/n0sgBHsLs0dgC1uYXtxvbZ8eywP.jpg",
+        "title": "Walker Independence",
+        "type": "tv"
+      },
+      {
+        "id": 101591,
+        "posterPath": "/5gUlUufL3fom30qxKawwlWuD7kC.jpg",
+        "title": "BMF",
+        "type": "tv"
+      },
+      {
+        "id": 89393,
+        "posterPath": "/BOTITv548LYGB4xRD3rHfbwkqm.jpg",
+        "title": "9-1-1: Lone Star",
+        "type": "tv"
+      },
+      {
+        "id": 253391,
+        "posterPath": "/uSSzKMBWVxcXDrgBf2sFngOPjhg.jpg",
+        "title": "Sheriff Country",
+        "type": "tv"
+      },
+      {
+        "id": 3764,
+        "posterPath": "/xty7kinvhVH3RzMdjNQSpJj2pEm.jpg",
+        "title": "Hustle",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [
     {
@@ -149,19 +259,31 @@
     }
   ],
   "id": 296244,
-  "keywords": [],
+  "keywords": [
+    "texas",
+    "hitman",
+    "spin off",
+    "ex-con"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
-  "lastEpisodeToAir": null,
-  "nextEpisodeToAir": {
+  "lastEpisodeToAir": {
     "airDate": "2026-12-18",
-    "episodeNumber": 1,
-    "id": 6388614,
-    "name": "Episode 1",
+    "episodeNumber": 2,
+    "id": 6982743,
+    "name": "You Gotta Give a Little to Get a Little",
+    "overview": "Lee settles into Frisco with an angle and finds an unlikely partner.",
+    "seasonNumber": 1
+  },
+  "nextEpisodeToAir": {
+    "airDate": "2026-12-25",
+    "episodeNumber": 3,
+    "id": 6982744,
+    "name": "Episode 3",
     "overview": "",
     "seasonNumber": 1
   },
@@ -185,9 +307,18 @@
   "omdbCheckedAt": 1797133486846,
   "originalTitle": "Frisco King",
   "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-  "popularity": 8.4051,
+  "popularity": 82.9421,
   "posterPath": "/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-  "rating": 0,
+  "primaryTrailer": {
+    "key": "wAFHBHXUzWE",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-11-18T16:00:04.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 8.4,
   "regionGaps": {
     "AE": {
       "digitalDate": "2026-12-18",
@@ -225,7 +356,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2026-12-18",
@@ -236,20 +367,119 @@
       "seasonNumber": 1
     }
   ],
-  "status": "In Production",
-  "tagline": "Small town. Big hustle.",
+  "status": "Returning Series",
+  "tagline": "All hail the new king.",
   "theatricalDate": null,
   "title": "Frisco King",
   "translations": {},
   "type": "tv",
   "videos": [
     {
+      "key": "s3EPaBCzwXM",
+      "language": "en",
+      "name": "Final Trailer",
+      "official": true,
+      "publishedAt": "2026-12-11T17:00:02.000Z",
+      "size": 1080,
+      "type": "Trailer"
+    },
+    {
+      "key": "3x2CbgmYOUc",
+      "language": "en",
+      "name": "Blending In",
+      "official": true,
+      "publishedAt": "2026-12-04T19:46:24.000Z",
+      "size": 1080,
+      "type": "Clip"
+    },
+    {
+      "key": "wAFHBHXUzWE",
+      "language": "en",
+      "name": "Official Trailer",
+      "official": true,
+      "publishedAt": "2026-11-18T16:00:04.000Z",
+      "size": 1080,
+      "type": "Trailer"
+    },
+    {
       "key": "RHYQYYm5jLM",
+      "language": "en",
       "name": "Official Teaser",
       "official": true,
+      "publishedAt": "2026-10-15T15:00:04.000Z",
+      "size": 1080,
       "type": "Teaser"
     }
   ],
-  "voteCount": 0,
-  "watchProviders": {}
+  "voteCount": 13,
+  "watchProviders": {
+    "GB": {
+      "ads": [],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 531,
+          "logoPath": "/pkx3klJlwW5JdtaulvDx6hDNtch.png",
+          "name": "Paramount Plus"
+        },
+        {
+          "id": 582,
+          "logoPath": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+          "name": "Paramount+ Amazon Channel"
+        },
+        {
+          "id": 1853,
+          "logoPath": "/xu4LyKTwasTbta1Z0qWtZG48yZ3.png",
+          "name": "Paramount Plus Apple TV channel"
+        },
+        {
+          "id": 2303,
+          "logoPath": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+          "name": "Paramount Plus Premium"
+        },
+        {
+          "id": 2304,
+          "logoPath": "/ylBHMFuVsJqQ8JUzmfmPsEn97Ez.png",
+          "name": "Paramount Plus Basic with Ads"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/tv/296244-frisco-king/watch?locale=GB",
+      "rent": []
+    },
+    "US": {
+      "ads": [],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 2303,
+          "logoPath": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+          "name": "Paramount Plus Premium"
+        },
+        {
+          "id": 2616,
+          "logoPath": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+          "name": "Paramount Plus Essential"
+        },
+        {
+          "id": 1853,
+          "logoPath": "/xu4LyKTwasTbta1Z0qWtZG48yZ3.png",
+          "name": "Paramount Plus Apple TV channel"
+        },
+        {
+          "id": 582,
+          "logoPath": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+          "name": "Paramount+ Amazon Channel"
+        },
+        {
+          "id": 633,
+          "logoPath": "/tnZCMxbcKdxuVmjxefyXCaip7q3.png",
+          "name": "Paramount+ Roku Premium Channel"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/tv/296244-frisco-king/watch?locale=US",
+      "rent": []
+    }
+  }
 }

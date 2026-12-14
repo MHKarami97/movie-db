@@ -1,13 +1,88 @@
 {
   "backdropPath": null,
-  "cast": [],
+  "cast": [
+    {
+      "character": "",
+      "id": 5704572,
+      "name": "Clarence Adams",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 5042617,
+      "name": "Penny Aphrodite",
+      "profilePath": "/qSWfLuDZDae1Pbqb9CVv5lDXFZi.jpg"
+    },
+    {
+      "character": "",
+      "id": 4869781,
+      "name": "Armand Arekian",
+      "profilePath": "/ogDOlr50gU0AwQVW7eKYZaosnSN.jpg"
+    },
+    {
+      "character": "",
+      "id": 2913512,
+      "name": "Angel Nichole Bradford",
+      "profilePath": "/gtQixhATt7MwZy4kRm9keqG3HbV.jpg"
+    },
+    {
+      "character": "",
+      "id": 3326216,
+      "name": "Paul Bradford",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 4825802,
+      "name": "Joel Casser",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 3326207,
+      "name": "Kellen DeRuy",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 4991410,
+      "name": "Ken Fec",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 1737694,
+      "name": "Austin Galante",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6584881,
+      "name": "Stephen Ginter-Clay",
+      "profilePath": null
+    }
+  ],
   "companies": [],
   "countries": [],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt36425810"
   },
-  "fetchedAt": 1795845173112,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Bobby Canipe Jr."
+    ],
+    "networks": [],
+    "posters": [
+      "/jBiXkK36a7lvgEnoJHkMrvCC4Vp.jpg"
+    ],
+    "recommendations": [],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [],
   "id": 1850259,
@@ -15,8 +90,9 @@
   "languages": [],
   "originalTitle": "Ouija Slumber Party",
   "overview": "",
-  "popularity": 0.1915,
-  "posterPath": null,
+  "popularity": 0.6853,
+  "posterPath": "/jBiXkK36a7lvgEnoJHkMrvCC4Vp.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -40,10 +116,14 @@
       "theatricalDate": null
     }
   },
-  "releaseDates": {},
+  "releaseDates": {
+    "US": {
+      "physical": "2027-02-02"
+    }
+  },
   "runtime": null,
-  "schemaVersion": 2,
-  "status": "Released",
+  "schemaVersion": 5,
+  "status": "In Production",
   "tagline": "",
   "theatricalDate": null,
   "title": "Ouija Slumber Party",

@@ -62,7 +62,102 @@
     "facebookId": "profile.php",
     "instagramId": "m1.muzikosapdovanojimai"
   },
-  "fetchedAt": 1796868487305,
+  "extra": {
+    "backdrops": [],
+    "certification": "TV-G",
+    "creators": [
+      "Gediminas Jaunius"
+    ],
+    "directors": [],
+    "episodesCount": 6,
+    "homepage": "https://m-1.15min.lt/apdovanojimai/",
+    "lastAirDate": "2026-12-09",
+    "networks": [
+      "YouTube",
+      "LNK"
+    ],
+    "posters": [
+      "/kAXUvwCia6UlEBIirkGvvoFV1EA.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 2778,
+        "posterPath": "/4S36URhKU4sBL1gC2B5UxmTlZMl.jpg",
+        "title": "Wheel of Fortune",
+        "type": "tv"
+      },
+      {
+        "id": 61789,
+        "posterPath": "/uUrQfZHcnaSwmW7ZtkLEQ1lmpYl.jpg",
+        "title": "Alaskan Bush People",
+        "type": "tv"
+      },
+      {
+        "id": 6326,
+        "posterPath": "/mRtOuQZmfyCKyjeBlcsY2hXNmV9.jpg",
+        "title": "Dog Whisperer",
+        "type": "tv"
+      },
+      {
+        "id": 18664,
+        "posterPath": "/9OkrZDHC23Q8xc2dKX0yVJDjnLt.jpg",
+        "title": "Cake Boss",
+        "type": "tv"
+      },
+      {
+        "id": 1508,
+        "posterPath": "/iisHVZ6we56PE4BcV1csB46SbiG.jpg",
+        "title": "Dancing with the Stars",
+        "type": "tv"
+      },
+      {
+        "id": 88754,
+        "posterPath": "/cS3fgG76OB4f9cjxdAaoB3l6aXR.jpg",
+        "title": "LEGO Masters",
+        "type": "tv"
+      },
+      {
+        "id": 2912,
+        "posterPath": "/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
+        "title": "Jeopardy!",
+        "type": "tv"
+      },
+      {
+        "id": 59271,
+        "posterPath": "/5bdfv6JnbMWBvolFYS8kTq7pn1W.jpg",
+        "title": "Extreme Cheapskates",
+        "type": "tv"
+      },
+      {
+        "id": 133723,
+        "posterPath": "/tEHHfzqHnfNJUp4L30wQeYl2xRo.jpg",
+        "title": "Harry Potter: Hogwarts Tournament of Houses",
+        "type": "tv"
+      },
+      {
+        "id": 363,
+        "posterPath": "/7P72UBzxHyjLoI1NMMj9O1Fl6mr.jpg",
+        "title": "Legends of the Hidden Temple",
+        "type": "tv"
+      },
+      {
+        "id": 45,
+        "posterPath": "/aqM6QnuhSXzjHlKbXyKUqxaGiWu.jpg",
+        "title": "Top Gear",
+        "type": "tv"
+      },
+      {
+        "id": 55808,
+        "posterPath": "/lKJfeUQtCHJGELet0h0lCQkju5D.jpg",
+        "title": "Gogglebox",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 3,
+    "writers": []
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [
     {
@@ -79,7 +174,12 @@
     }
   ],
   "id": 300703,
-  "keywords": [],
+  "keywords": [
+    "radio",
+    "lithuania",
+    "m1 apdovanojimai",
+    "kaunas , lithuania"
+  ],
   "languages": [
     {
       "code": "lt",
@@ -104,8 +204,17 @@
   },
   "originalTitle": "M1 Muzikos apdovanojimai",
   "overview": "M1 celebrates 35 years of music and on the occasion of its birthday, we invite you to an impressive music event - the national M1 Music Awards! These are awards that will combine the legendary history and present of M1, live music and the most unexpected musical duets.",
-  "popularity": 1.1292,
+  "popularity": 3.4051,
   "posterPath": "/qqXgbByIUM0XV7mL60nPd7efjGq.jpg",
+  "primaryTrailer": {
+    "key": "u32pDOjMGUc",
+    "language": "en",
+    "name": "M1 muzikos apdovanojimai 2026 | ANONSAS",
+    "official": false,
+    "publishedAt": "2026-10-12T08:56:35.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -144,7 +253,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2025-12-03",
@@ -180,14 +289,20 @@
   "videos": [
     {
       "key": "u32pDOjMGUc",
+      "language": "en",
       "name": "M1 muzikos apdovanojimai 2026 | ANONSAS",
       "official": false,
+      "publishedAt": "2026-10-12T08:56:35.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "nw26X4CgOkM",
+      "language": "en",
       "name": "Kam įteiktas pirmasis M1 MUZIKOS APDOVANOJIMŲ apdovanojimas?",
       "official": false,
+      "publishedAt": "2025-06-16T07:00:49.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

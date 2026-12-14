@@ -8,25 +8,25 @@
       "profilePath": "/fbtKs2bKR339Gwudq3aOFO5UmuS.jpg"
     },
     {
-      "character": "",
+      "character": "Padre di Luca",
       "id": 56843,
       "name": "Valerio Mastandrea",
       "profilePath": "/tE7JkSuyv2N8vtEN0YypsCAxW9B.jpg"
     },
     {
-      "character": "",
+      "character": "Madre di Luca",
       "id": 1822183,
       "name": "Simona Senzacqua",
       "profilePath": "/nAB3OCRC3twWIFyKSiTLvQS94fM.jpg"
     },
     {
-      "character": "",
+      "character": "Madre Marta Gaia",
       "id": 1507975,
       "name": "Roberta Mattei",
       "profilePath": "/oEXmUHiTtKVmwQUrWLCdXRWqQZx.jpg"
     },
     {
-      "character": "",
+      "character": "Marta Gaia",
       "id": 6101259,
       "name": "Gaia Merlonghi",
       "profilePath": null
@@ -60,7 +60,101 @@
     "imdbId": "tt40071725",
     "wikidataId": "Q141191689"
   },
-  "fetchedAt": 1793504874718,
+  "extra": {
+    "backdrops": [
+      "/1j1nQ4bE2mdBFaQo1RsxGjeBCtn.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Edoardo Gabbriellini"
+    ],
+    "networks": [],
+    "posters": [
+      "/kKu3wGJCAvRZKNEnJEEB5DctYnh.jpg",
+      "/mWuU1slQJfS51mOgqdGkDGpz7Op.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 24653,
+        "posterPath": "/2ubdrvMHcRTFzkUdmSIuvupLqRS.jpg",
+        "title": "The Consequences of Love",
+        "type": "movie"
+      },
+      {
+        "id": 1412795,
+        "posterPath": "/hkpxitZPz3cKQMl2g0MxzKQdtpP.jpg",
+        "title": "The Spiral",
+        "type": "movie"
+      },
+      {
+        "id": 893086,
+        "posterPath": "/mXJ2xI7B0Z9WxDjyv18anPsOxeE.jpg",
+        "title": "The Good Neighbor",
+        "type": "movie"
+      },
+      {
+        "id": 58086,
+        "posterPath": "/3kQuN96Wf3MrJYv6TghGaepYTgZ.jpg",
+        "title": "The Past Is a Foreign Land",
+        "type": "movie"
+      },
+      {
+        "id": 1192174,
+        "posterPath": "/ns0qUI7Y8cK5g6XSvRHmNANAN99.jpg",
+        "title": "The Negotiator",
+        "type": "movie"
+      },
+      {
+        "id": 595743,
+        "posterPath": "/6Y9fl8tD1xtyUrOHV2MkCYTpzgi.jpg",
+        "title": "SAS: Red Notice",
+        "type": "movie"
+      },
+      {
+        "id": 571473,
+        "posterPath": "/4ogeHK6bHctmkJ4y2Bc1fAIEed9.jpg",
+        "title": "5 Is the Perfect Number",
+        "type": "movie"
+      },
+      {
+        "id": 20064,
+        "posterPath": "/8A9DICuchF1woO13mvUb9dmUIj8.jpg",
+        "title": "Little Boy Blue",
+        "type": "movie"
+      },
+      {
+        "id": 67530,
+        "posterPath": "/27iADagjEjBvO3Lg10QGmzVSpLf.jpg",
+        "title": "The Lords of Discipline",
+        "type": "movie"
+      },
+      {
+        "id": 19052,
+        "posterPath": "/sHbII8OHz2uoyOpPAVYe0LIJcdN.jpg",
+        "title": "Light It Up",
+        "type": "movie"
+      },
+      {
+        "id": 309581,
+        "posterPath": "/zGY41KlplvdPcUT0OeTu04ZPHke.jpg",
+        "title": "Lila & Eve",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Edoardo Gabbriellini",
+      "Damiano D'Innocenzo",
+      "Fabio D'Innocenzo"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -82,9 +176,10 @@
   ],
   "originalTitle": "La città dei vivi",
   "overview": "Luca is twenty-three years old. He lives with an adoptive family who loves him. He moves between the suburbs and the city center with his friends and has a girlfriend with whom he shares a love that is young, yet significant for them both. Luca is searching for his path at an age when everything still feels possible and, at the same time, already lost; in this pursuit, he leads a double life. One night, after a seemingly chance encounter, the trajectory of Luca’s life is shattered, colliding with blind and senseless violence.",
-  "popularity": 0.9573,
+  "popularity": 0.7051,
   "posterPath": "/kKu3wGJCAvRZKNEnJEEB5DctYnh.jpg",
-  "rating": 6.2,
+  "primaryTrailer": null,
+  "rating": 6.4,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -109,7 +204,7 @@
   },
   "releaseDates": {},
   "runtime": 103,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -117,6 +212,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 19,
+  "voteCount": 21,
   "watchProviders": {}
 }

@@ -37,7 +37,94 @@
   "externalIds": {
     "imdbId": "tt49026334"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Pavel Štingl"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 21925,
+        "posterPath": "/ljUamOgAyFoUcOAmVQdoYYwmqGh.jpg",
+        "title": "Naqoyqatsi",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 961722,
+        "posterPath": "/cVdkjqmIipF2DCvDwt16BRv7e9o.jpg",
+        "title": "Sidney",
+        "type": "movie"
+      },
+      {
+        "id": 119415,
+        "posterPath": "/xNuOybVO3fFrGenvhJxrpfslF2i.jpg",
+        "title": "Roman Polanski: A Film Memoir",
+        "type": "movie"
+      },
+      {
+        "id": 450945,
+        "posterPath": "/96ScsrVx2tAlWuiZYgqwcuGYdYK.jpg",
+        "title": "I Am Heath Ledger",
+        "type": "movie"
+      },
+      {
+        "id": 1246596,
+        "posterPath": "/3clopfmZ8x6s1reWC6fxgXkysZz.jpg",
+        "title": "The Walking Dead: The Return",
+        "type": "movie"
+      },
+      {
+        "id": 84309,
+        "posterPath": "/6CbjWJpB4TowXNXykRoUzqvyfVH.jpg",
+        "title": "Marina Abramović: The Artist Is Present",
+        "type": "movie"
+      },
+      {
+        "id": 1620034,
+        "posterPath": "/z4QdUukg4FnbcwM6qeP6ZCoQZhf.jpg",
+        "title": "Marty, Life Is Short",
+        "type": "movie"
+      },
+      {
+        "id": 173210,
+        "posterPath": "/xxc7xbBOFqZEE57q375UZu0JsqZ.jpg",
+        "title": "Downloaded",
+        "type": "movie"
+      },
+      {
+        "id": 936643,
+        "posterPath": "/pQOLNPHe4rwXl3RpKNa0VWjYNLR.jpg",
+        "title": "Marvel Studios Assembled: The Making of Hawkeye",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Pavel Štingl"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -53,10 +140,41 @@
       "name": "Czech"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Iveta Hlubucková",
+      "Vít Malota",
+      "Agáta Mašková"
+    ],
+    "country": "Czech Republic",
+    "director": "Pavel Stingl",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Documentary"
+    ],
+    "imdbId": "tt49026334",
+    "language": "Czech",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZmUwNmVmZTEtZTVlYi00MWU4LTg1ZTMtYjEwMGZhOTJhM2QzXkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "released": "28 Oct 2026",
+    "writers": [
+      "Pavel Stingl"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Jaroslav Seifert v rytmu bezčasí",
   "overview": "It took five years to complete director Pavel Štingl’s documentary film Jaroslav Seifert v rytmu bezčasí, about the only Czech to have been awarded the Nobel Prize in Literature. Often referred to by the public and critics as “the most beloved poet,” he captivated people not “only” with his verses, but also with his principles, which made him a moral icon of the Czech nation in the 20th century. The film is the very first feature-length feature film about Seifert. It showcases not only chapters of Seifert’s work but also the story of the entire past century as seen through the literary world, the poet’s bohemian circles, and the literary cafés and wine bars as they evolved through times both good and bad.",
-  "popularity": 0.7178,
+  "popularity": 0.5994,
   "posterPath": null,
+  "primaryTrailer": {
+    "key": "rZO-JmzwEAE",
+    "language": "en",
+    "name": "Jaroslav Seifert v rytmu bezčasí (2026) HD trailer",
+    "official": false,
+    "publishedAt": "2026-09-20",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -82,7 +200,7 @@
   },
   "releaseDates": {},
   "runtime": 94,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -92,8 +210,11 @@
   "videos": [
     {
       "key": "rZO-JmzwEAE",
+      "language": "en",
       "name": "Jaroslav Seifert v rytmu bezčasí (2026) HD trailer",
       "official": false,
+      "publishedAt": "2026-09-20",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

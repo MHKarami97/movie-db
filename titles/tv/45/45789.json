@@ -39,11 +39,119 @@
     }
   ],
   "digitalDate": "2005-09-26",
+  "episodes": {
+    "23": [
+      {
+        "airDate": "2026-11-03",
+        "episodeNumber": 1,
+        "name": "Episode 1",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      }
+    ]
+  },
   "externalIds": {
     "imdbId": "tt0479846",
     "wikidataId": "Q25128"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/kGxPVyra9Lvf5tPmTXnMEBpwOip.jpg",
+      "/3o1xbo67WWn58Dk9Oobrf8LECOM.jpg",
+      "/6ajD14knzRgqSzwAMRA0DdJ9ZmK.jpg",
+      "/iOtupVto0UuL2Aiyljsro8CXZvQ.jpg"
+    ],
+    "certification": "NR",
+    "creators": [
+      "Bea Schmidt"
+    ],
+    "directors": [],
+    "episodesCount": 4563,
+    "lastAirDate": "2026-11-03",
+    "networks": [
+      "Das Erste"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 3437,
+        "posterPath": "/bYOQJm7O7cEPvkcMp3VI6TSP6Eg.jpg",
+        "title": "Hotel",
+        "type": "tv"
+      },
+      {
+        "id": 881,
+        "posterPath": "/7Zm7epVFEovMEVLpM6FvrjhaNXn.jpg",
+        "title": "Days of Our Lives",
+        "type": "tv"
+      },
+      {
+        "id": 1054,
+        "posterPath": "/5h58tbqpUhpdiQR1i4FawKWOidh.jpg",
+        "title": "The Young and the Restless",
+        "type": "tv"
+      },
+      {
+        "id": 236921,
+        "posterPath": "/a48aACCBQIvoRTRN2lVinCwqZ8Y.jpg",
+        "title": "Vuelve a mí",
+        "type": "tv"
+      },
+      {
+        "id": 21762,
+        "posterPath": "/9KjKLJrrUI1sU9bNsQaQ5H8kTyY.jpg",
+        "title": "Parenthood",
+        "type": "tv"
+      },
+      {
+        "id": 2822,
+        "posterPath": "/i6gZ7fVpLBK3l5FkxCzMtEtT7Bz.jpg",
+        "title": "Felicity",
+        "type": "tv"
+      },
+      {
+        "id": 341,
+        "posterPath": "/u49srJvTHKlgdakN4SQzFysfBlu.jpg",
+        "title": "Brothers and Sisters",
+        "type": "tv"
+      },
+      {
+        "id": 875,
+        "posterPath": "/kH9Tckw1g5awe8kPPnMKDoxr5AC.jpg",
+        "title": "Guiding Light",
+        "type": "tv"
+      },
+      {
+        "id": 55029,
+        "posterPath": "/qKrnFOCrVZ5SRFqSY2t0QsPEHsS.jpg",
+        "title": "Cosita Linda",
+        "type": "tv"
+      },
+      {
+        "id": 78508,
+        "posterPath": "/vhyrWHKmviYvIAGZ5gW6Tw9n9ih.jpg",
+        "title": "DRUCK",
+        "type": "tv"
+      },
+      {
+        "id": 33155,
+        "posterPath": "/m0lZo55EY4Mxf5MdkYoVoIkOR8W.jpg",
+        "title": "Offspring",
+        "type": "tv"
+      },
+      {
+        "id": 70837,
+        "posterPath": "/5CD8MfminpPROOHoiIWguujmu2S.jpg",
+        "title": "Charité",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 23,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -56,7 +164,15 @@
     }
   ],
   "id": 45789,
-  "keywords": [],
+  "keywords": [
+    "germany",
+    "hotel",
+    "mountain",
+    "europe",
+    "small town",
+    "love",
+    "telenovela"
+  ],
   "languages": [
     {
       "code": "de",
@@ -64,12 +180,12 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-02-03",
-    "episodeNumber": 50,
-    "id": 7010105,
-    "name": "Episode 4535",
+    "airDate": "2026-11-03",
+    "episodeNumber": 1,
+    "id": 8155824,
+    "name": "Episode 1",
     "overview": "",
-    "seasonNumber": 22
+    "seasonNumber": 23
   },
   "nextEpisodeToAir": null,
   "omdb": {
@@ -95,8 +211,9 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "Sturm der Liebe",
   "overview": "These are the stories of relationships taking place in the fictional five-star hotel Fürstenhof, located in Feldkirchen-Westerham near Rosenheim with the plot revolving around members of the family room area, the hotel owners, and employees.",
-  "popularity": 382.3717,
+  "popularity": 127.6223,
   "posterPath": "/jfFNydakwvbeACEwSd2Gh8UWtba.jpg",
+  "primaryTrailer": null,
   "rating": 6,
   "regionGaps": {
     "AE": {
@@ -135,7 +252,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2005-09-26",
@@ -307,11 +424,19 @@
     },
     {
       "airDate": "2025-10-28",
-      "episodeCount": 50,
+      "episodeCount": 73,
       "name": "Season 22",
       "overview": "",
       "posterPath": "/3aMgu2uNb0t4FG9j1BGRVpSIooF.jpg",
       "seasonNumber": 22
+    },
+    {
+      "airDate": "2026-11-03",
+      "episodeCount": 1,
+      "name": "Season 23",
+      "overview": "",
+      "posterPath": "/zgQeEXG6Z5nYWW9uEMBCGMC9zbP.jpg",
+      "seasonNumber": 23
     }
   ],
   "status": "Returning Series",

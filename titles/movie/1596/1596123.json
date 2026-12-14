@@ -60,7 +60,103 @@
   "externalIds": {
     "imdbId": "tt39181657"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/d0Vjkvm2XqoiI9k90T9kXctHopI.jpg",
+      "/7r3wV5D7IKJZW8jrZWZkr6CU3au.jpg",
+      "/sroDLq7FfsqhzYp59iIwf3E3ASK.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Dave Lambert"
+    ],
+    "homepage": "https://www.bbc.co.uk/programmes/m002mh8j",
+    "networks": [],
+    "posters": [
+      "/yneohsr1nklrkVR2rb896vLFjiO.jpg",
+      "/v5VOb7aPfHOvDFytz6wGiQgKx2B.jpg",
+      "/sWJpHxNHhV3iCkKof7ilxIfYHYu.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 457840,
+        "posterPath": "/82Z6LEnkewH40pv6fa2Ci1CkSnd.jpg",
+        "title": "Psych: The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 530584,
+        "posterPath": "/bKpgemSb72TJTqheccjyWvlTrCv.jpg",
+        "title": "Jim Gaffigan: Noble Ape",
+        "type": "movie"
+      },
+      {
+        "id": 1312150,
+        "posterPath": "/u54OhdSaaLBh02Y4Nf5cETkh8Ku.jpg",
+        "title": "Ricky Gervais: Mortality",
+        "type": "movie"
+      },
+      {
+        "id": 33871,
+        "posterPath": "/59GoXODSKpd3yMXgM4xXlNmf7jq.jpg",
+        "title": "Merry Christmas, Drake & Josh",
+        "type": "movie"
+      },
+      {
+        "id": 505159,
+        "posterPath": "/AdL5Vu9GcBlyC9T9bowojEOFs8X.jpg",
+        "title": "Chris Rock: Tamborine",
+        "type": "movie"
+      },
+      {
+        "id": 566565,
+        "posterPath": "/rCAZcvvbHtI9M3EQ2qGXTjdBrLQ.jpg",
+        "title": "Click & Collect",
+        "type": "movie"
+      },
+      {
+        "id": 1417677,
+        "posterPath": "/vBdVi94tI9AH3oNgNtVuHc6vYu7.jpg",
+        "title": "Bill Burr: Drop Dead Years",
+        "type": "movie"
+      },
+      {
+        "id": 217720,
+        "posterPath": "/fta1ZO9uLsFPgEMPDcgUf2PFxKI.jpg",
+        "title": "The Trailer Park Boys Xmas Special",
+        "type": "movie"
+      },
+      {
+        "id": 45523,
+        "posterPath": "/8mJMrrT4tkfZLMFvKQ0Hq6jlXbp.jpg",
+        "title": "Louis C.K.: Hilarious",
+        "type": "movie"
+      },
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 624932,
+        "posterPath": "/onTLKNYvTQ7f86LQZEj6EAUmpjt.jpg",
+        "title": "Dave Chappelle: Sticks & Stones",
+        "type": "movie"
+      },
+      {
+        "id": 590872,
+        "posterPath": "/cGGBMp1VD2LhfKsoQbFAoz4hFmv.jpg",
+        "title": "Nate Bargatze: The Tennessee Kid",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Andy Milligan"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -73,17 +169,54 @@
     }
   ],
   "id": 1596123,
-  "keywords": [],
+  "keywords": [
+    "comedy"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Guz Khan",
+      "Morgana Robinson",
+      "Sophia Hussain"
+    ],
+    "country": "United Kingdom",
+    "director": "Dave Lambert",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt39181657",
+    "imdbRating": 4.4,
+    "imdbVotes": 667,
+    "language": "English",
+    "plot": "The Farooqis have an unforgettable Christmas when a surprise bonus leads to a Lapland holiday, but things go downhill fast after a disastrous discovery.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYTFmMDRhNDktZGJhZi00MGQ3LTg2YWMtOWE4YzhjN2ZmNDVkXkEyXkFqcGc@._V1_QL75_UX380_CR0,5,380,562_.jpg",
+    "released": "16 Dec 2025",
+    "runtimeMinutes": 58,
+    "writers": [
+      "Andy Milligan"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Stuffed",
   "overview": "The Farooqis have an unforgettable Christmas when a surprise bonus leads to a Lapland holiday, but things go downhill fast after a disastrous discovery.",
-  "popularity": 0.6973,
+  "popularity": 1.4768,
   "posterPath": "/yneohsr1nklrkVR2rb896vLFjiO.jpg",
+  "primaryTrailer": {
+    "key": "Futhef-dmxY",
+    "language": "en",
+    "name": "Stuffed with Guz Khan comes to iPlayer this Christmas - BBC",
+    "official": true,
+    "publishedAt": "2025-11-28",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6,
   "regionGaps": {
     "AE": {
@@ -114,7 +247,7 @@
     }
   },
   "runtime": 59,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -124,8 +257,11 @@
   "videos": [
     {
       "key": "Futhef-dmxY",
+      "language": "en",
       "name": "Stuffed with Guz Khan comes to iPlayer this Christmas - BBC",
       "official": true,
+      "publishedAt": "2025-11-28",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

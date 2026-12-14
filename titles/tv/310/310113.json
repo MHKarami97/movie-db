@@ -17,7 +17,7 @@
       "character": "Taylor",
       "id": 2897867,
       "name": "Ryder Allen",
-      "profilePath": "/tvENQYq7MirqLCkxZSXUJ5YA2DS.jpg"
+      "profilePath": "/oT9mMODxuePEMSPj3wbrk7KD4ib.jpg"
     },
     {
       "character": "",
@@ -48,7 +48,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2027-02-17",
@@ -84,16 +84,122 @@
     "imdbId": "tt37350717",
     "wikidataId": "Q135649141"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/uu8q1Zj2RWi9C1Lr3bFbuBb3WiY.jpg",
+      "/hnnq5wqzamTQDS1GNsM8c4PBRX8.jpg"
+    ],
+    "creators": [
+      "Jon Favreau"
+    ],
+    "directors": [],
+    "episodesCount": 3,
+    "networks": [
+      "Disney+"
+    ],
+    "posters": [
+      "/2dIJFgUeT0IAJ4naW6BJCAnOqXr.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 64572,
+        "posterPath": "/9s8yTj7UzE45qMFr3BLHGDq7nwG.jpg",
+        "title": "Alvinnn!!! and The Chipmunks",
+        "type": "tv"
+      },
+      {
+        "id": 65763,
+        "posterPath": "/AdROLFTm3nSnqcmkhPabqdRuETZ.jpg",
+        "title": "New Looney Tunes",
+        "type": "tv"
+      },
+      {
+        "id": 2530,
+        "posterPath": "/1V2PSez4pNZ9a4Bbomm7KZiQJ44.jpg",
+        "title": "Mr. Bean: The Animated Series",
+        "type": "tv"
+      },
+      {
+        "id": 2005,
+        "posterPath": "/c6GAZawF8ssx1v8zsunhDNsq8If.jpg",
+        "title": "The New Adventures of Winnie the Pooh",
+        "type": "tv"
+      },
+      {
+        "id": 63893,
+        "posterPath": "/36MwBWUBwWa61ndbSXGqz7dHYqF.jpg",
+        "title": "Peter Rabbit",
+        "type": "tv"
+      },
+      {
+        "id": 80587,
+        "posterPath": "/buRk2Vrz8UhF5nZUOADSRZLEU1f.jpg",
+        "title": "Big City Greens",
+        "type": "tv"
+      },
+      {
+        "id": 64198,
+        "posterPath": "/5DzjYIdgoePjMlmS7RCyUYWhpIK.jpg",
+        "title": "Blaze and the Monster Machines",
+        "type": "tv"
+      },
+      {
+        "id": 1025,
+        "posterPath": "/cAMWBJyYynFWxJNrIvVnHlN2e9P.jpg",
+        "title": "The Bullwinkle Show",
+        "type": "tv"
+      },
+      {
+        "id": 44931,
+        "posterPath": "/4gxPU54vvA5ZGaICzwDXAQY5SvR.jpg",
+        "title": "Superbook",
+        "type": "tv"
+      },
+      {
+        "id": 4429,
+        "posterPath": "/sn9PTOwI6ktLHZcysCrP8cqOw1b.jpg",
+        "title": "Timon and Pumbaa",
+        "type": "tv"
+      },
+      {
+        "id": 1458,
+        "posterPath": "/ep0ol2okz8IB8T0LxhfJMXvJ3Mk.jpg",
+        "title": "Franklin",
+        "type": "tv"
+      },
+      {
+        "id": 32605,
+        "posterPath": "/bZWdejWhkgJmXjdQ70DjiJS7v7O.jpg",
+        "title": "The Looney Tunes Show",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [
     {
       "id": 10751,
       "name": "Family"
+    },
+    {
+      "id": 16,
+      "name": "Animation"
+    },
+    {
+      "id": 35,
+      "name": "Comedy"
     }
   ],
   "id": 310113,
-  "keywords": [],
+  "keywords": [
+    "earthquake",
+    "miniseries",
+    "live action and animation"
+  ],
   "languages": [
     {
       "code": "en",
@@ -129,8 +235,9 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Oswald",
   "overview": "When an earthquake releases Walt Disney's creation, Oswald, who has been hidden away since the 1920s, a middle school boy and his friends try to help the cartoon rabbit navigate his way through the modern world.",
-  "popularity": 2.7969,
+  "popularity": 5.1846,
   "posterPath": "/2dIJFgUeT0IAJ4naW6BJCAnOqXr.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -169,7 +276,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2027-02-17",

@@ -353,7 +353,107 @@
     "imdbId": "tt5323298",
     "wikidataId": "Q21065536"
   },
-  "fetchedAt": 1796307586570,
+  "extra": {
+    "backdrops": [
+      "/ojKki5HusCHPrsU2Li7zof0NgD9.jpg",
+      "/gjgD2JMdIvlckv741LIMGgQTuxd.jpg",
+      "/i0vAc2gLKdS6g3KpyYKmo2m4MXN.jpg",
+      "/fb0Cjo08dywbqV13CpxZGt8A2Y9.jpg",
+      "/w7RWvsWcKIKUSc3p7RdCEazzRkk.jpg"
+    ],
+    "creators": [
+      "Ekta Kapoor"
+    ],
+    "directors": [],
+    "episodesCount": 513,
+    "homepage": "https://www.colorstv.com/uk/shows/naagin-6/",
+    "lastAirDate": "2026-05-03",
+    "networks": [
+      "VOOT",
+      "Colors"
+    ],
+    "posters": [
+      "/r76GlGdzE5OCq3LRx1niR8IEli0.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 203555,
+        "posterPath": "/ntbfqgORC8JRRWQ5pQ56psC2Wot.jpg",
+        "title": "The Imperfects",
+        "type": "tv"
+      },
+      {
+        "id": 76479,
+        "posterPath": "/in1R2dDc421JxsoRWaIIAqVI2KE.jpg",
+        "title": "The Boys",
+        "type": "tv"
+      },
+      {
+        "id": 4579,
+        "posterPath": "/93fLFB8HfKAhVKF968Dl03ITwOX.jpg",
+        "title": "The Champions",
+        "type": "tv"
+      },
+      {
+        "id": 2275,
+        "posterPath": "/3V3XrXk1DSp1z0qsGOZRI1K2acd.jpg",
+        "title": "The Bionic Woman",
+        "type": "tv"
+      },
+      {
+        "id": 1824,
+        "posterPath": "/uvPvl5KAzHoWXSKPsTRP1sHpCo.jpg",
+        "title": "Captain N: The Game Master",
+        "type": "tv"
+      },
+      {
+        "id": 210,
+        "posterPath": "/a0nMOwNZXyJrMTPoaCzJJZeT0Yl.jpg",
+        "title": "The Man from U.N.C.L.E.",
+        "type": "tv"
+      },
+      {
+        "id": 3454,
+        "posterPath": "/9JYXvIo0Cr1HAATz8hl8kyNQ76O.jpg",
+        "title": "Stingray",
+        "type": "tv"
+      },
+      {
+        "id": 90228,
+        "posterPath": "/oWVohNsxkxA3u92EzRo8fTuXIS0.jpg",
+        "title": "Dune: Prophecy",
+        "type": "tv"
+      },
+      {
+        "id": 31867,
+        "posterPath": "/vz4L9y20g9nfM0eQSHQRGimGDKo.jpg",
+        "title": "The Green Hornet",
+        "type": "tv"
+      },
+      {
+        "id": 63007,
+        "posterPath": "/y3llxLK0DgkaOMGpjeqBe5qhIDy.jpg",
+        "title": "Gamer's Guide to Pretty Much Everything",
+        "type": "tv"
+      },
+      {
+        "id": 4162,
+        "posterPath": "/cVzAKWY9qqfukr7zhTZ0cWfKt9g.jpg",
+        "title": "Jack of All Trades",
+        "type": "tv"
+      },
+      {
+        "id": 3345,
+        "posterPath": "/ljbqDwgOoqYvQ6WRnuLr8QleEkH.jpg",
+        "title": "Land of the Giants",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 7,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -370,7 +470,9 @@
     }
   ],
   "id": 76791,
-  "keywords": [],
+  "keywords": [
+    "snake"
+  ],
   "languages": [
     {
       "code": "hi",
@@ -410,8 +512,17 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "नागिन",
   "overview": "A miraculous shape-shifting snake has the power to become a human. She can be anybody she wants: a wife, a seductress, a mistress, a damsel in distress: all in the name of revenge.",
-  "popularity": 30.9681,
+  "popularity": 34.8643,
   "posterPath": "/r76GlGdzE5OCq3LRx1niR8IEli0.jpg",
+  "primaryTrailer": {
+    "key": "gnjDH0qsD9c",
+    "language": "en",
+    "name": "Naagin 5 | नागिन 5 | Who Will Win This Battle Of Love? | Promo",
+    "official": false,
+    "publishedAt": "2020-08-12T13:58:25.000Z",
+    "size": 360,
+    "type": "Trailer"
+  },
   "rating": 3.1,
   "regionGaps": {
     "AE": {
@@ -450,7 +561,7 @@
     }
   },
   "runtime": 45,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2015-10-25",
@@ -518,14 +629,20 @@
   "videos": [
     {
       "key": "gnjDH0qsD9c",
+      "language": "en",
       "name": "Naagin 5 | नागिन 5 | Who Will Win This Battle Of Love? | Promo",
       "official": false,
+      "publishedAt": "2020-08-12T13:58:25.000Z",
+      "size": 360,
       "type": "Trailer"
     },
     {
       "key": "AquQRUM0PyE",
+      "language": "en",
       "name": "Naagin 5 | नागिन 5 | Love Story Of A Vengeful Naagin!",
       "official": false,
+      "publishedAt": "2020-08-07T11:39:48.000Z",
+      "size": 360,
       "type": "Trailer"
     }
   ],

@@ -32,7 +32,7 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2005-01-10",
@@ -173,7 +173,102 @@
     "imdbId": "tt0820392",
     "wikidataId": "Q819428"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/p6OBqwbQTTxv7xdvjueHVZ8gLK5.jpg",
+      "/oniNKYLHR0M5y7i4V1K1FhpCl7G.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 1444,
+    "homepage": "https://www.channel4.com/programmes/come-dine-with-me",
+    "lastAirDate": "2026-03-06",
+    "networks": [
+      "Channel 4"
+    ],
+    "posters": [
+      "/enFfviWZwnIKn9DhyMa7cXqKx6Q.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 62481,
+        "posterPath": "/vY8Bep9K9oFSz0C9gnTVipfBciU.jpg",
+        "title": "Beat Bobby Flay",
+        "type": "tv"
+      },
+      {
+        "id": 17404,
+        "posterPath": "/x7g390tj73dtlGX3ajZrlQRcRpO.jpg",
+        "title": "Chopped",
+        "type": "tv"
+      },
+      {
+        "id": 4360,
+        "posterPath": "/qHTuJ9LvGlLImr7n8Rg0KaTxG9L.jpg",
+        "title": "Iron Chef America",
+        "type": "tv"
+      },
+      {
+        "id": 106978,
+        "posterPath": "/97TlFTlUOMcqOeY8XXHw5N1LcLL.jpg",
+        "title": "Selena + Chef",
+        "type": "tv"
+      },
+      {
+        "id": 16395,
+        "posterPath": "/m5akdtbWznF8KpOewKyKw0C36s1.jpg",
+        "title": "MasterChef Australia",
+        "type": "tv"
+      },
+      {
+        "id": 57755,
+        "posterPath": "/eF6jXEiUcUtwrg3k4aI7qSTVJpR.jpg",
+        "title": "MasterChef Junior",
+        "type": "tv"
+      },
+      {
+        "id": 30745,
+        "posterPath": "/tzbSNgNrquLhXpR0M0jihkEFM0m.jpg",
+        "title": "My Kitchen Rules",
+        "type": "tv"
+      },
+      {
+        "id": 57022,
+        "posterPath": "/huKbyh21JtJZq1gzcA7RvdZmDUI.jpg",
+        "title": "Cutthroat Kitchen",
+        "type": "tv"
+      },
+      {
+        "id": 4594,
+        "posterPath": "/jQup2R8XqIVQxFDv4CfcZXazJe0.jpg",
+        "title": "Iron Chef",
+        "type": "tv"
+      },
+      {
+        "id": 129500,
+        "posterPath": "/wurkEbwnhkCeJiPJcCrDZThRx6j.jpg",
+        "title": "Next Level Chef",
+        "type": "tv"
+      },
+      {
+        "id": 236298,
+        "posterPath": "/xlxfOdtYHIhM9QVFT31bvmwitkb.jpg",
+        "title": "Selena + Chef: Home for the Holidays",
+        "type": "tv"
+      },
+      {
+        "id": 249522,
+        "posterPath": "/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
+        "title": "Beast Games",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 51,
+    "writers": []
+  },
+  "fetchedAt": 1797885701552,
   "gapDays": null,
   "genres": [
     {
@@ -182,7 +277,11 @@
     }
   ],
   "id": 2637,
-  "keywords": [],
+  "keywords": [
+    "cooking",
+    "food",
+    "cooking competition"
+  ],
   "languages": [
     {
       "code": "en",
@@ -222,8 +321,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Come Dine with Me",
   "overview": "Amateur chefs compete against each other by hosting a dinner party for the other contestants. Each competitor then rates the host's performance with the winner winning a £1,000 cash prize. An element of comedy is added to the show through comedian Dave Lamb, who provides a dry and \"bitingly sarcastic\" narration.",
-  "popularity": 37.1357,
+  "popularity": 30.5504,
   "posterPath": "/enFfviWZwnIKn9DhyMa7cXqKx6Q.jpg",
+  "primaryTrailer": null,
   "rating": 5.2,
   "regionGaps": {
     "AE": {
@@ -262,7 +362,7 @@
     }
   },
   "runtime": 30,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2012-01-02",

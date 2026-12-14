@@ -33,7 +33,7 @@
         "voteAverage": 0
       },
       {
-        "airDate": null,
+        "airDate": "2027-01-14",
         "episodeNumber": 2,
         "name": "Unfortunate Finds",
         "overview": "Hidden cash sparks a bitter legal battle, a dream home turns out to be crawling with snakes, and a multimillion-dollar Viking treasure lands its finders behind bars; in these cases, striking it rich is only the start of trouble.",
@@ -41,7 +41,7 @@
         "voteAverage": 0
       },
       {
-        "airDate": null,
+        "airDate": "2027-01-21",
         "episodeNumber": 3,
         "name": "Most Explosive Finds",
         "overview": "Some discoveries really do make an impact. From a live World War II bomb that explodes during an attempt to disarm it, to deadly chemical weapons buried beneath a neighborhood, and a volcanic eruption that wipes an entire city off the map, we revisit some of our most explosive finds.",
@@ -49,7 +49,7 @@
         "voteAverage": 0
       },
       {
-        "airDate": null,
+        "airDate": "2027-01-28",
         "episodeNumber": 4,
         "name": "Lost Treasures",
         "overview": "Whether it's a possible Jackson Pollock bought for $5, an ultra-rare Bugatti gathering dust in a garage, or a fortune in gold hidden beneath a kitchen floor, incredible treasures can turn up where you least expect them.",
@@ -57,7 +57,7 @@
         "voteAverage": 0
       },
       {
-        "airDate": null,
+        "airDate": "2027-02-04",
         "episodeNumber": 5,
         "name": "Episode 5",
         "overview": "",
@@ -65,7 +65,7 @@
         "voteAverage": 0
       },
       {
-        "airDate": null,
+        "airDate": "2027-02-11",
         "episodeNumber": 6,
         "name": "Episode 6",
         "overview": "",
@@ -73,7 +73,7 @@
         "voteAverage": 0
       },
       {
-        "airDate": null,
+        "airDate": "2027-02-18",
         "episodeNumber": 7,
         "name": "Episode 7",
         "overview": "",
@@ -85,7 +85,103 @@
   "externalIds": {
     "imdbId": "tt31596474"
   },
-  "fetchedAt": 1795811653654,
+  "extra": {
+    "backdrops": [
+      "/AiSepms3TJ4VRuBJHui3bbZdptb.jpg",
+      "/wWyXlPb1BlXufLwLktx2FmmKaZA.jpg",
+      "/yPFs9saoIBfoDMxAxCdpy25vCYi.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 35,
+    "homepage": "https://www.history.com/shows/mysteries-unearthed-with-danny-trejo",
+    "lastAirDate": "2026-05-07",
+    "networks": [
+      "History"
+    ],
+    "posters": [
+      "/1750IyM9T78eMnnqdyISIcIoYP.jpg",
+      "/7rSwx5gRbxtiSHlyN2EarAQbL62.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1478,
+        "posterPath": "/63tzS2P1B7FQD8MJFoKmvUYK9hz.jpg",
+        "title": "The F Word",
+        "type": "tv"
+      },
+      {
+        "id": 102905,
+        "posterPath": "/3wY1EwinwrtpNZCwFmpDHZ5ISaK.jpg",
+        "title": "History 101",
+        "type": "tv"
+      },
+      {
+        "id": 40971,
+        "posterPath": "/44LifGcFC0n1vsuyU0rcNWc8Gx8.jpg",
+        "title": "The Dead Files",
+        "type": "tv"
+      },
+      {
+        "id": 83247,
+        "posterPath": "/35sVWjQKLdJpxtTuHI79pW4e5IC.jpg",
+        "title": "Haunted",
+        "type": "tv"
+      },
+      {
+        "id": 126929,
+        "posterPath": "/65Bs500TJ84QcgLQNBGmoWHtlna.jpg",
+        "title": "Welcome to Wrexham",
+        "type": "tv"
+      },
+      {
+        "id": 69763,
+        "posterPath": "/zkKBSwq8ViK88rNT1QSzQaaA4vu.jpg",
+        "title": "Mind Field",
+        "type": "tv"
+      },
+      {
+        "id": 83181,
+        "posterPath": "/15ZXGHIk3nFBqCRCEKVHMO7oINI.jpg",
+        "title": "Eli Roth's History of Horror",
+        "type": "tv"
+      },
+      {
+        "id": 105763,
+        "posterPath": "/rNLd1pJZiDMWtuy09Agy1Aggurz.jpg",
+        "title": "The New York Times Presents",
+        "type": "tv"
+      },
+      {
+        "id": 68430,
+        "posterPath": "/2I2KNf7jZhtkuVVTCqdIgGiNmlI.jpg",
+        "title": "Live PD",
+        "type": "tv"
+      },
+      {
+        "id": 101137,
+        "posterPath": "/qrdhQ2jVx8Ewu33ahp7HbhT1hHn.jpg",
+        "title": "Cursed Films",
+        "type": "tv"
+      },
+      {
+        "id": 83109,
+        "posterPath": "/ljXTw77h4IENaB228rimG1NV3n8.jpg",
+        "title": "Medal of Honor",
+        "type": "tv"
+      },
+      {
+        "id": 12940,
+        "posterPath": "/3u3XqybD6Fu9dyOMJn2nBN9qzs8.jpg",
+        "title": "Hard Knocks",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 3,
+    "writers": []
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [
     {
@@ -98,7 +194,9 @@
     }
   ],
   "id": 277573,
-  "keywords": [],
+  "keywords": [
+    "history"
+  ],
   "languages": [
     {
       "code": "en",
@@ -144,8 +242,17 @@
   "omdbCheckedAt": 1797133486846,
   "originalTitle": "Mysteries Unearthed with Danny Trejo",
   "overview": "From dangerous explosives and deadly curses that put everyday people at risk, to treasures found in the unlikeliest of ways, each episode digs into the people, the places and historical significance of these discoveries. And sometimes just being in the right place at the right time can make history…because nothing stays hidden forever.",
-  "popularity": 5.6022,
+  "popularity": 4.5692,
   "posterPath": "/1750IyM9T78eMnnqdyISIcIoYP.jpg",
+  "primaryTrailer": {
+    "key": "wUSzCsAh9cE",
+    "language": "en",
+    "name": "New Series \"Mysteries Unearthed with Danny Trejo\" | The HISTORY Channel",
+    "official": true,
+    "publishedAt": "2024-12-03T17:16:45.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 8.2,
   "regionGaps": {
     "AE": {
@@ -184,7 +291,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2024-12-06",
@@ -220,8 +327,11 @@
   "videos": [
     {
       "key": "wUSzCsAh9cE",
+      "language": "en",
       "name": "New Series \"Mysteries Unearthed with Danny Trejo\" | The HISTORY Channel",
       "official": true,
+      "publishedAt": "2024-12-03T17:16:45.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
@@ -294,11 +404,6 @@
       ],
       "flatrate": [
         {
-          "id": 9,
-          "logoPath": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
-          "name": "Amazon Prime Video"
-        },
-        {
           "id": 337,
           "logoPath": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
           "name": "Disney Plus"
@@ -322,11 +427,6 @@
           "id": 2073,
           "logoPath": "/3JjNZuoqjepX0LrRAIHXpuKTblR.png",
           "name": "HISTORY Vault Amazon Channel"
-        },
-        {
-          "id": 2100,
-          "logoPath": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
-          "name": "Amazon Prime Video with Ads"
         },
         {
           "id": 155,

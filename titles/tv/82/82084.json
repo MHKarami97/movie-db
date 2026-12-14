@@ -117,7 +117,7 @@
         "episodeNumber": 12,
         "name": "Episode 12",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/qnrbkv5q7uHXtPWrr5haNwryjO.jpg",
         "voteAverage": 0
       },
       {
@@ -295,6 +295,38 @@
         "overview": "",
         "stillPath": null,
         "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-15",
+        "episodeNumber": 35,
+        "name": "Episode 35",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-22",
+        "episodeNumber": 36,
+        "name": "Episode 36",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-14",
+        "episodeNumber": 37,
+        "name": "Episode 37",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-20",
+        "episodeNumber": 38,
+        "name": "Episode 38",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
       }
     ]
   },
@@ -302,7 +334,99 @@
     "imdbId": "tt1308439",
     "wikidataId": "Q135973"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [
+      "Guido Knopp"
+    ],
+    "directors": [],
+    "episodesCount": 997,
+    "lastAirDate": "2026-12-14",
+    "networks": [
+      "ZDF"
+    ],
+    "posters": [
+      "/rtsU46R6uFU94r5fSOdyChv2JnF.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 4498,
+        "posterPath": "/7P7vi7RIn5qthQAZrOBIu8zA3pg.jpg",
+        "title": "Top Gear",
+        "type": "tv"
+      },
+      {
+        "id": 1181,
+        "posterPath": "/lEnbc7LXmutB4am7XovZDPd5esT.jpg",
+        "title": "American Experience",
+        "type": "tv"
+      },
+      {
+        "id": 38122,
+        "posterPath": "/iJsBQRZoEehX8biph7XkkFjtoM2.jpg",
+        "title": "Mysteries at the Museum",
+        "type": "tv"
+      },
+      {
+        "id": 4994,
+        "posterPath": "/8R9gswhn3Cpul7dmjMpLv4aPYrK.jpg",
+        "title": "Biography",
+        "type": "tv"
+      },
+      {
+        "id": 19215,
+        "posterPath": "/A7ipomak3AXCgQuhJR8fUMLFfdV.jpg",
+        "title": "Baseball",
+        "type": "tv"
+      },
+      {
+        "id": 1292,
+        "posterPath": "/kH4NDOUagtj0J5hau95QGBcy4FQ.jpg",
+        "title": "How Do They Do It?",
+        "type": "tv"
+      },
+      {
+        "id": 15069,
+        "posterPath": "/orhckEZ9DR4uqsMwHDwKFtQ2jNw.jpg",
+        "title": "American Masters",
+        "type": "tv"
+      },
+      {
+        "id": 137735,
+        "posterPath": "/bcwuOg24gPxnOOpTAr6xw8epDZg.jpg",
+        "title": "The Reluctant Traveller with Eugene Levy",
+        "type": "tv"
+      },
+      {
+        "id": 90832,
+        "posterPath": "/sYtKqlqfdyR0noZAR6Npv1Bcpmr.jpg",
+        "title": "The Movies",
+        "type": "tv"
+      },
+      {
+        "id": 110818,
+        "posterPath": "/guk68CC6hiDKtHm8LUB9tnHXCHc.jpg",
+        "title": "Earth at Night in Colour",
+        "type": "tv"
+      },
+      {
+        "id": 127700,
+        "posterPath": "/l9x6xh4KCgwMk9PYiosXXFGwI3a.jpg",
+        "title": "Welcome to Earth",
+        "type": "tv"
+      },
+      {
+        "id": 1966,
+        "posterPath": "/uX8pic7asQBdnwMB9QjPvTsn1Dw.jpg",
+        "title": "Horizon",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 27,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -319,24 +443,44 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-25",
-    "episodeNumber": 33,
-    "id": 8008023,
-    "name": "Episode 33",
+    "airDate": "2026-12-20",
+    "episodeNumber": 38,
+    "id": 8298313,
+    "name": "Episode 38",
     "overview": "",
     "seasonNumber": 27
   },
-  "nextEpisodeToAir": {
-    "airDate": "2026-11-01",
-    "episodeNumber": 34,
-    "id": 8038754,
-    "name": "Episode 34",
-    "overview": "",
-    "seasonNumber": 27
+  "nextEpisodeToAir": null,
+  "omdb": {
+    "actors": [
+      "Nick Benjamin",
+      "Guido Knopp",
+      "Isaak Dentler"
+    ],
+    "country": "Germany",
+    "fetchedAt": 1797697535229,
+    "genres": [
+      "Documentary",
+      "Drama",
+      "History"
+    ],
+    "imdbId": "tt1308439",
+    "imdbRating": 6.8,
+    "imdbVotes": 76,
+    "language": "German",
+    "plot": "Follow the tale of important people in German history. Watch as they go in depth about why they think the way they do, and how they came to make the choices they did in their life time. Watch them as they are forced to choose thei...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDBmMjJiNGYtMWRmZi00YjU0LWI2NmEtOGFmM2RhMzEzNDIzXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "29 Oct 2000",
+    "totalSeasons": "20",
+    "writers": [],
+    "year": "2000–2023"
   },
+  "omdbCheckedAt": 1797697535229,
   "originalTitle": "Terra X History",
   "overview": "The spectrum of topics ranges from political history with a focus on contemporary history (especially National Socialism and post-war history) to cultural history and social history. In addition, ZDF-History also regularly deals with pre-modern history, art and cultural history.",
+  "popularity": 26.4748,
   "posterPath": "/cD58smsoRqHaC31mz44NU9srI3s.jpg",
+  "primaryTrailer": null,
   "rating": 6.8,
   "regionGaps": {
     "AE": {
@@ -375,7 +519,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2000-10-29",
@@ -587,10 +731,10 @@
     },
     {
       "airDate": "2026-01-04",
-      "episodeCount": 34,
+      "episodeCount": 38,
       "name": "Season 27",
       "overview": "",
-      "posterPath": null,
+      "posterPath": "/mnfI1xqJ8QAkrxOpaqyDoi4D3Cs.jpg",
       "seasonNumber": 27
     }
   ],

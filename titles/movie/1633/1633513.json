@@ -60,6 +60,12 @@
       "id": 6197898,
       "name": "Valentina Rivas",
       "profilePath": null
+    },
+    {
+      "character": "Nick",
+      "id": 3700921,
+      "name": "Christian Shupe",
+      "profilePath": "/8DbbgEPD5kgSuNtoyEWfenlVQzP.jpg"
     }
   ],
   "companies": [
@@ -82,14 +88,107 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt39398549"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/1k90jWj7L1DV28U7pTRKTgfpAUY.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Damián Romay"
+    ],
+    "homepage": "https://www.mylifetime.com/movies/to-catch-a-cheater",
+    "networks": [],
+    "posters": [
+      "/vvqp5VrA8bhb9aAPGv8V3ovLQ1Y.jpg",
+      "/bPLwMvOjc6ObYG8UngzctX2KJQx.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 328480,
+        "posterPath": "/7FP3ot6HCmer086DGZNPDCCaJEj.jpg",
+        "title": "Kept Woman",
+        "type": "movie"
+      },
+      {
+        "id": 1027497,
+        "posterPath": "/ra2UvHNvZ1oaneSa96I48G4sQ9N.jpg",
+        "title": "Hello",
+        "type": "movie"
+      },
+      {
+        "id": 673228,
+        "posterPath": "/zk7fYRNr063kggg9Coy4zdHtaa0.jpg",
+        "title": "Is There a Killer in My Family?",
+        "type": "movie"
+      },
+      {
+        "id": 665702,
+        "posterPath": "/xl2f13jqCdHdzVhL2d0Xn6L10WF.jpg",
+        "title": "Secrets at the Lake",
+        "type": "movie"
+      },
+      {
+        "id": 910765,
+        "posterPath": "/76U8bHFPFXgfsdqLNOuNOzTk5tA.jpg",
+        "title": "Aurora Teagarden Mysteries: Haunted By Murder",
+        "type": "movie"
+      },
+      {
+        "id": 540880,
+        "posterPath": "/dqxaCN9NFe0epEjZY4QIpxhU9yQ.jpg",
+        "title": "A Sister's Secret",
+        "type": "movie"
+      },
+      {
+        "id": 793425,
+        "posterPath": "/5iMpl5atiDdG8GHZTAHPOhPDhGt.jpg",
+        "title": "Aurora Teagarden Mysteries: How to Con A Con",
+        "type": "movie"
+      },
+      {
+        "id": 661329,
+        "posterPath": "/p6XxEalyrxAaXEWrBP7ZUxq9sbS.jpg",
+        "title": "Riddled with Deceit: A Martha's Vineyard Mystery",
+        "type": "movie"
+      },
+      {
+        "id": 606462,
+        "posterPath": "/zzrV6Zf06GmQuNxtHOzmJImtYjx.jpg",
+        "title": "Mystery 101: Playing Dead",
+        "type": "movie"
+      },
+      {
+        "id": 325071,
+        "posterPath": "/xANcH7loLZSJ7UIBgC8IOPLNDir.jpg",
+        "title": "Garage Sale Mystery: The Deadly Room",
+        "type": "movie"
+      },
+      {
+        "id": 396390,
+        "posterPath": "/9SEBCZIriFD9sbCMEN7iNDMUN9B.jpg",
+        "title": "Garage Sale Mystery: The Novel Murders",
+        "type": "movie"
+      },
+      {
+        "id": 333658,
+        "posterPath": "/xj2wTGex2P9sEbMILBG9iOebc4A.jpg",
+        "title": "Seeds of Yesterday",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Rachel Morton"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -113,11 +212,35 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Kate Watson",
+      "Philip Boyd",
+      "Sheila Leason"
+    ],
+    "country": "United States",
+    "director": "Damián Romay",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Thriller"
+    ],
+    "imdbId": "tt39398549",
+    "imdbVotes": 31,
+    "language": "English",
+    "plot": "When her teenage daughter dies under mysterious circumstances, a mother's search for truth unravels a chain of lies and betrayal among her closest friends, forcing her to confront evil in her own circle.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTQzNTVmN2UtZmFlNi00ZjFiLTk3NjctODVmYTc4ZmQ4YTQyXkEyXkFqcGc@._V1_SX300.jpg",
+    "rated": "TV-14",
+    "released": "15 Feb 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "To Catch a Cheater",
   "overview": "When her teenage daughter dies under mysterious circumstances, a mother's search for truth unravels a chain of lies and betrayal among her closest friends, forcing her to confront evil in her own circle.",
-  "popularity": 1.3758,
+  "popularity": 0.8561,
   "posterPath": "/bPLwMvOjc6ObYG8UngzctX2KJQx.jpg",
-  "rating": 7.1,
+  "primaryTrailer": null,
+  "rating": 6.6,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -146,7 +269,7 @@
     }
   },
   "runtime": 87,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -154,7 +277,7 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 5,
+  "voteCount": 7,
   "watchProviders": {
     "US": {
       "ads": [],

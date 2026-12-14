@@ -60,6 +60,24 @@
       "id": 4067732,
       "name": "Roberto Hoyo",
       "profilePath": "/dvG8p39AULv1WVtw80um7vtUHac.jpg"
+    },
+    {
+      "character": "Peris",
+      "id": 1118611,
+      "name": "Carles Sanjaime",
+      "profilePath": "/haPErI3TqtI02oTRn1B8lYO1cKv.jpg"
+    },
+    {
+      "character": "Pare Esteban",
+      "id": 1061972,
+      "name": "Juan Carlos Garés",
+      "profilePath": null
+    },
+    {
+      "character": "Empar",
+      "id": 1954334,
+      "name": "Mamen García",
+      "profilePath": "/k7eXYq7CxP1I2PSVGXt4EfM14RQ.jpg"
     }
   ],
   "companies": [
@@ -84,7 +102,100 @@
   "externalIds": {
     "imdbId": "tt36151377"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/bT1GVyqPk0Y0FlZf0xqYR2jo3fW.jpg",
+      "/jkEq6PoEt1uxSShV7gAo4fxny92.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Claudia Pinto Emperador"
+    ],
+    "networks": [],
+    "posters": [
+      "/maYJaT2WQP70B6Yw93Z0vkeSTJ5.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 24109,
+        "posterPath": "/obBXkCU29eRzbVX5erjrAxugOpN.jpg",
+        "title": "Fun with Dick and Jane",
+        "type": "movie"
+      },
+      {
+        "id": 1471345,
+        "posterPath": "/21WlZtv1GZgiD2qAVHOkg63LRmU.jpg",
+        "title": "Homo Argentum",
+        "type": "movie"
+      },
+      {
+        "id": 75473,
+        "posterPath": "/aHn4Ed0Q6w7uK1h6z5OJAFq8w49.jpg",
+        "title": "A King in Havana",
+        "type": "movie"
+      },
+      {
+        "id": 865140,
+        "posterPath": "/gNObb3Q1P2yO2Z14bs6AXx0cWVy.jpg",
+        "title": "Chilangolandia",
+        "type": "movie"
+      },
+      {
+        "id": 732310,
+        "posterPath": "/4Q5OBXE0JDeyU11bYeHC08cQuE.jpg",
+        "title": "Switched",
+        "type": "movie"
+      },
+      {
+        "id": 375794,
+        "posterPath": "/6HfyXfIEywLa2HvcswKi44dDKxL.jpg",
+        "title": "No manches, Frida",
+        "type": "movie"
+      },
+      {
+        "id": 1662958,
+        "posterPath": "/7HDsSxJ4Vve54cNmpk7Qtmai77n.jpg",
+        "title": "Louis C.K.: Ridiculous",
+        "type": "movie"
+      },
+      {
+        "id": 12151,
+        "posterPath": "/fA3f8bsXoVbIALq4EdiAwptF1ws.jpg",
+        "title": "Ruthless People",
+        "type": "movie"
+      },
+      {
+        "id": 17159,
+        "posterPath": "/irVU3PHIdg36Rh8tSKnKCdmHLEO.jpg",
+        "title": "Eddie Murphy Raw",
+        "type": "movie"
+      },
+      {
+        "id": 8491,
+        "posterPath": "/xhjZPqqefyZQawSCnVUmCwkpaIw.jpg",
+        "title": "Weekend at Bernie's",
+        "type": "movie"
+      },
+      {
+        "id": 1312150,
+        "posterPath": "/u54OhdSaaLBh02Y4Nf5cETkh8Ku.jpg",
+        "title": "Ricky Gervais: Mortality",
+        "type": "movie"
+      },
+      {
+        "id": 696000,
+        "posterPath": "/qvAymJkltRoaxvievYiJfXGusD3.jpg",
+        "title": "Jerry Seinfeld: 23 Hours to Kill",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Claudia Pinto Emperador",
+      "Luis Moreno"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -93,7 +204,10 @@
     }
   ],
   "id": 1447881,
-  "keywords": [],
+  "keywords": [
+    "dark comedy",
+    "dead body"
+  ],
   "languages": [
     {
       "code": "es",
@@ -102,7 +216,7 @@
   ],
   "originalTitle": "Morir no siempre sale bien",
   "overview": "Rosario's husband and brother are out of work after being unfairly dismissed. To pay off their debts, they decide to kidnap their boss's body and demand a ransom. But Inés, the wealthy wife of the deceased, and her children have other plans. Despite belonging to completely different worlds, the two families will be forced to exchange much more than a body.",
-  "popularity": 0.6644,
+  "popularity": 0.4281,
   "posterPath": "/vKIi2b3YHdqYw6Sv4McybisYKpg.jpg",
   "primaryTrailer": null,
   "rating": 5.8,
@@ -130,7 +244,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

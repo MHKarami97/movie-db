@@ -5,7 +5,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "1985-05-11",
@@ -17,7 +17,7 @@
         "name": "Saturday Night's Main Event XLIII",
         "overview": "Cody Rhodes vs. Jacob Fatu\n\nWWE Women's Tag Team Championship Match: Rhea Ripley & IYO SKY (c) vs. Liv Morgan & Roxanne Perez  Undisputed WWE Title No. 1 Contender's Fatal 4-Way Match: Randy Orton vs. Trick Williams vs. Damian Priest vs. Sami Zayn\n\nAJ Styles vs. Shinsuke Nakamura",
         "stillPath": "/crKCChmXzjIbW5MgFzoMcTS2XPV.jpg",
-        "voteAverage": 10
+        "voteAverage": 7.3
       },
       {
         "airDate": "2026-05-23",
@@ -33,15 +33,25 @@
         "name": "Saturday Night's Main Event XLV",
         "overview": "Undisputed WWE Champion CM Punk joins forces with Cody Rhodes against Gunther and Sami Zayn, Danhausen competes in his first match at Madison Square Garden as he takes on JD McDonagh in a No Disqualification Match, and WWE Women's Tag Team Champions Paige and Brie Bella defend their title against Lainey Reid and Fallon Henley of Fatal Influence.",
         "stillPath": "/obhdvtut3FMnVrC71M8nJ9aX2Ia.jpg",
-        "voteAverage": 8.5
+        "voteAverage": 6.3
       },
       {
         "airDate": "2026-09-06",
         "episodeNumber": 4,
         "name": "Sunday Night's Main Event",
-        "overview": "",
+        "overview": "The first edition of the Saturday Night's Main Event series to be held on a Sunday as well as the first held during Labor Day weekend. It featured the in-ring debut of rapper Lil Yachty. The event also featured a performance of the song \"Backwards\" by Quavo, an unreleased track off his album Qrömelife. The event's date was originally planned for Money in the Bank in New Orleans, Louisiana before it was rescheduled to October 10.",
         "stillPath": "/5xZsmZBEA1c6LUH6LlMeLTu3Oaf.jpg",
-        "voteAverage": 9
+        "voteAverage": 5.5
+      }
+    ],
+    "15": [
+      {
+        "airDate": "2027-03-06",
+        "episodeNumber": 1,
+        "name": "Episode 1",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
       }
     ]
   },
@@ -49,7 +59,109 @@
     "imdbId": "tt0775405",
     "wikidataId": "Q1783207"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/6ym81JEYN9u5K3P66yijXbAHii.jpg",
+      "/vwbtKSb81M0Du8KMtD80We3LdjN.jpg",
+      "/i3JVjdjTdg44zS5dXnwfDqPSadJ.jpg"
+    ],
+    "certification": "TV-PG",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 51,
+    "homepage": "http://www.wwe.com/shows/snme",
+    "lastAirDate": "2026-09-06",
+    "networks": [
+      "NBC",
+      "FOX"
+    ],
+    "posters": [
+      "/fHC5OJt0lQEGqRYA9noy4u7xgVH.jpg",
+      "/vG1ORAaghrGgf9LC45bNTeUYMu8.jpg",
+      "/obIRmQAvgqzGAnfys27hGPjyXC7.jpg",
+      "/7IAaegq1Rad5cR3KqGh6MDKxm3U.jpg",
+      "/8Zn6lTXfi5cbRXUhq5UjdNBx4W.jpg",
+      "/prKJW50M3bH3dc6Mt7Cg0cmAVPk.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 126997,
+        "posterPath": "/itLcy79zMVU9K4OTU4h8I61nPJi.jpg",
+        "title": "All Elite Wrestling: Rampage",
+        "type": "tv"
+      },
+      {
+        "id": 4638,
+        "posterPath": "/jpyxrPBjIaJ2UgYSl5RmjkMb8Jg.jpg",
+        "title": "TNA iMPACT!",
+        "type": "tv"
+      },
+      {
+        "id": 95004,
+        "posterPath": "/l0u0L1ekz6VVBvbZDWM1XizNEes.jpg",
+        "title": "Tyler Perry's The Oval",
+        "type": "tv"
+      },
+      {
+        "id": 99121,
+        "posterPath": "/9uW1W9q0zKPzPdRwIcL3eCDJsfw.jpg",
+        "title": "Walker",
+        "type": "tv"
+      },
+      {
+        "id": 11129,
+        "posterPath": "/dweZx97UEDy6UTivtf404qdPyei.jpg",
+        "title": "S.W.A.T.",
+        "type": "tv"
+      },
+      {
+        "id": 67466,
+        "posterPath": "/hnHEhbzh0F7kN3Ah1lzRjtQuW16.jpg",
+        "title": "Marvel's Runaways",
+        "type": "tv"
+      },
+      {
+        "id": 13859,
+        "posterPath": "/tYf5Sc83chWG2nBlo5xKdpBBwlI.jpg",
+        "title": "The Rifleman",
+        "type": "tv"
+      },
+      {
+        "id": 13837,
+        "posterPath": "/mYgwFT8JXW6J5YTs8DuzDDOKXlS.jpg",
+        "title": "Wanted: Dead or Alive",
+        "type": "tv"
+      },
+      {
+        "id": 1465,
+        "posterPath": "/5wCJ8Rt9PA1j6jzzmUQg0EjsxwV.jpg",
+        "title": "Danger Man",
+        "type": "tv"
+      },
+      {
+        "id": 10360,
+        "posterPath": "/bk1J1bvfBVbvchK3RFSpHO9eXcg.jpg",
+        "title": "The New Avengers",
+        "type": "tv"
+      },
+      {
+        "id": 758,
+        "posterPath": "/8dIJo5P3d1soSxKJvjkxDX1816H.jpg",
+        "title": "The Sweeney",
+        "type": "tv"
+      },
+      {
+        "id": 2966,
+        "posterPath": "/he4iKKlgXnT7kPAjvYFeREiHPmj.jpg",
+        "title": "Crime Story",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 15,
+    "writers": []
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -66,7 +178,13 @@
     }
   ],
   "id": 477,
-  "keywords": [],
+  "keywords": [
+    "wrestling",
+    "sports entertainment",
+    "wrestling match",
+    "professional wrestling",
+    "sport"
+  ],
   "languages": [
     {
       "code": "en",
@@ -78,10 +196,17 @@
     "episodeNumber": 4,
     "id": 7682326,
     "name": "Sunday Night's Main Event",
-    "overview": "",
+    "overview": "The first edition of the Saturday Night's Main Event series to be held on a Sunday as well as the first held during Labor Day weekend. It featured the in-ring debut of rapper Lil Yachty. The event also featured a performance of the song \"Backwards\" by Quavo, an unreleased track off his album Qrömelife. The event's date was originally planned for Money in the Bank in New Orleans, Louisiana before it was rescheduled to October 10.",
     "seasonNumber": 14
   },
-  "nextEpisodeToAir": null,
+  "nextEpisodeToAir": {
+    "airDate": "2027-03-06",
+    "episodeNumber": 1,
+    "id": 8265208,
+    "name": "Episode 1",
+    "overview": "",
+    "seasonNumber": 15
+  },
   "omdb": {
     "actors": [
       "John Cena",
@@ -106,8 +231,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "WWE Saturday Night's Main Event",
   "overview": "A professional wrestling television program produced by the World Wrestling Federation banner on NBC airing in place of Saturday Night Live. The series was made up entirely of star vs. star bouts in a time when weekly programming consisted primarily of established stars dominating enhancement talent.",
-  "popularity": 28.1851,
+  "popularity": 15.1426,
   "posterPath": "/fHC5OJt0lQEGqRYA9noy4u7xgVH.jpg",
+  "primaryTrailer": null,
   "rating": 8.3,
   "regionGaps": {
     "AE": {
@@ -146,7 +272,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1985-05-11",
@@ -259,6 +385,14 @@
       "overview": "",
       "posterPath": null,
       "seasonNumber": 14
+    },
+    {
+      "airDate": "2027-03-06",
+      "episodeCount": 1,
+      "name": "2027",
+      "overview": "",
+      "posterPath": null,
+      "seasonNumber": 15
     }
   ],
   "status": "Returning Series",
@@ -270,12 +404,15 @@
   "videos": [
     {
       "key": "rDWalFmERhY",
+      "language": "en",
       "name": "Hulk Hogan & Randy Savage join forces: Saturday Night's",
       "official": true,
+      "publishedAt": "2012-05-09T01:51:31.000Z",
+      "size": 720,
       "type": "Clip"
     }
   ],
-  "voteCount": 46,
+  "voteCount": 47,
   "watchProviders": {
     "AE": {
       "ads": [

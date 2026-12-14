@@ -42,19 +42,25 @@
       "id": 3435046,
       "name": "Margaret Brennan",
       "profilePath": "/l50qsBCZS2AdXaT7cIcz8lYHStq.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 6660416,
+      "name": "Theodore Koop",
+      "profilePath": null
     }
   ],
   "companies": [
     {
       "id": 55052,
-      "logoPath": null,
+      "logoPath": "/bGq971NQVlCGHvRBB2PxUIqbhjs.png",
       "name": "CBS News Productions"
     }
   ],
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "1954-11-07",
@@ -93,7 +99,99 @@
     "imdbId": "tt0361178",
     "wikidataId": "Q1655894"
   },
-  "fetchedAt": 1794677631424,
+  "extra": {
+    "backdrops": [
+      "/bcOQi7jYd4XZpQ1JMbZ24p5iI6W.jpg",
+      "/6f2AwSFR3vn2kHpWHsFECCVYD6Z.jpg",
+      "/evyqpCph86fosAKGLRa4fWygKeF.jpg",
+      "/kNfR1q4eSyi4K5bFSHX05LBu128.jpg",
+      "/zq6MUApDfVjgPvco2hgnr7oLb0q.jpg",
+      "/29hbRZjtZfIuXb4zy7gtJxtVP0N.jpg",
+      "/j5mNNMkIXIIZfxlldGm4If7vFXd.jpg",
+      "/sEE38uJT0b4vQvC7UieUWM7E7P2.jpg"
+    ],
+    "certification": "NR",
+    "creators": [
+      "Frank Stanton"
+    ],
+    "directors": [],
+    "episodesCount": 1003,
+    "homepage": "http://www.cbsnews.com/face-the-nation/",
+    "lastAirDate": "2026-01-11",
+    "networks": [
+      "CBS"
+    ],
+    "posters": [
+      "/mr2qyL0T9sAjWcov9eckTkhSkvM.jpg",
+      "/fWa7ZzkPT9FauzGuAi8NHPCH325.jpg",
+      "/hcdtAOD59cw5xaZR7fRN9Zyi1St.jpg",
+      "/qRvJdXA4VhoI0kGYYomurDlCuRX.jpg",
+      "/q0RZ8mFg9MHBsMfqESTvhS5WkiT.jpg",
+      "/ynaTJHsIHNngnJIRRH8r5Rteb8w.jpg",
+      "/Ag6Qdk87obcGyL9udRqTlc5Bnlk.jpg",
+      "/s2CXKWvaR1JIHqfL1Mo4c943mwZ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 4026,
+        "posterPath": "/gwZg0jXns5LNo8wUosZOThmOCRl.jpg",
+        "title": "CBS News Sunday Morning",
+        "type": "tv"
+      },
+      {
+        "id": 82873,
+        "posterPath": "/sBix25bie9UQFzbarN51DpFO5ky.jpg",
+        "title": "The Kelly Clarkson Show",
+        "type": "tv"
+      },
+      {
+        "id": 3231,
+        "posterPath": "/ftMUYGMA45FEAlRVMnYDuYdvWN2.jpg",
+        "title": "Match of the Day 2",
+        "type": "tv"
+      },
+      {
+        "id": 224,
+        "posterPath": "/tVFCu0jE9m5QHmHM4rzEFGs1kUI.jpg",
+        "title": "Match of the Day",
+        "type": "tv"
+      },
+      {
+        "id": 2225,
+        "posterPath": "/oZ7fBwLRgKYyJcliFOfp03xv6Mk.jpg",
+        "title": "Who Wants to Be a Millionaire?",
+        "type": "tv"
+      },
+      {
+        "id": 64711,
+        "posterPath": "/qCSXMlSNtgqTkrAYzK9dWPS7hHR.jpg",
+        "title": "StarTalk with Neil deGrasse Tyson",
+        "type": "tv"
+      },
+      {
+        "id": 704,
+        "posterPath": "/5vND6n2S47U80S6Zbxyslk1RUm5.jpg",
+        "title": "SportsCenter",
+        "type": "tv"
+      },
+      {
+        "id": 46732,
+        "posterPath": "/nwcFFwWc0CYKW95ytYQqtC5D3sa.jpg",
+        "title": "MTV Video Music Awards",
+        "type": "tv"
+      },
+      {
+        "id": 259383,
+        "posterPath": "/hLEfmXVsChXKRA8Kxb5J37IhDgr.jpg",
+        "title": "Cobra Kai: Inside the Dojo",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 74,
+    "writers": []
+  },
+  "fetchedAt": 1797885701552,
   "gapDays": null,
   "genres": [
     {
@@ -106,7 +204,9 @@
     }
   ],
   "id": 2667,
-  "keywords": [],
+  "keywords": [
+    "morning show"
+  ],
   "languages": [
     {
       "code": "en",
@@ -153,8 +253,9 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "Face the Nation",
   "overview": "Face The Nation with Margaret Brennan is an American Sunday morning political interview show, which premiered on the CBS television network. It is one of the longest-running news programs in television history, having debuted in 1954.",
-  "popularity": 73.6469,
-  "posterPath": "/qRvJdXA4VhoI0kGYYomurDlCuRX.jpg",
+  "popularity": 33.4684,
+  "posterPath": "/mr2qyL0T9sAjWcov9eckTkhSkvM.jpg",
+  "primaryTrailer": null,
   "rating": 8.3,
   "regionGaps": {
     "AE": {
@@ -193,7 +294,7 @@
     }
   },
   "runtime": 24,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1954-11-07",

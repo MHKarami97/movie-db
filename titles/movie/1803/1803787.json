@@ -30,7 +30,99 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/oPAZfPTCda5RH16mDR5g7hB51C.jpg"
+    ],
+    "budget": 3,
+    "creators": [],
+    "directors": [
+      "TheFlaspide"
+    ],
+    "networks": [],
+    "posters": [
+      "/97twwhlPQgG7LkHBeb0gO7Gchaq.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 666750,
+        "posterPath": "/qs6gz6atyQcAvqC6qZaslOjliUG.jpg",
+        "title": "Dragonheart: Vengeance",
+        "type": "movie"
+      },
+      {
+        "id": 527400,
+        "posterPath": "/vwa0DgR2tHMouIDTJWje2k7Pp30.jpg",
+        "title": "Come Away",
+        "type": "movie"
+      },
+      {
+        "id": 346687,
+        "posterPath": "/krupbFlSTnnKIjpRryrg2CTdeIL.jpg",
+        "title": "The Water Man",
+        "type": "movie"
+      },
+      {
+        "id": 451644,
+        "posterPath": "/21awrY48uEiDOyLYALcuMgE5G7W.jpg",
+        "title": "Dragonheart: Battle for the Heartfire",
+        "type": "movie"
+      },
+      {
+        "id": 49051,
+        "posterPath": "/yHA9Fc37VmpUA5UncTxxo3rTGVA.jpg",
+        "title": "The Hobbit: An Unexpected Journey",
+        "type": "movie"
+      },
+      {
+        "id": 830027,
+        "posterPath": "/uXq56XNfgRgBdCW65K6goiMUr3o.jpg",
+        "title": "A Fairy Tale After All",
+        "type": "movie"
+      },
+      {
+        "id": 123,
+        "posterPath": "/9DWamUNW6OV5U4iGvbXmAD1SHCS.jpg",
+        "title": "The Lord of the Rings",
+        "type": "movie"
+      },
+      {
+        "id": 122917,
+        "posterPath": "/xT98tLqatZPQApyRmlPL12LtiWp.jpg",
+        "title": "The Hobbit: The Battle of the Five Armies",
+        "type": "movie"
+      },
+      {
+        "id": 81005,
+        "posterPath": "/9jSI7saUX9Qz0JLh19jX2ulEwL7.jpg",
+        "title": "Jack the Giant Slayer",
+        "type": "movie"
+      },
+      {
+        "id": 57158,
+        "posterPath": "/xQYiXsheRCDBA39DOrmaw1aSpbk.jpg",
+        "title": "The Hobbit: The Desolation of Smaug",
+        "type": "movie"
+      },
+      {
+        "id": 743227,
+        "posterPath": "/9juXj68arIv7A20X7FAiJlJGSJd.jpg",
+        "title": "Wish Upon a Unicorn",
+        "type": "movie"
+      },
+      {
+        "id": 120,
+        "posterPath": "/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg",
+        "title": "The Lord of the Rings: The Fellowship of the Ring",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "TheFlaspide"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -46,9 +138,10 @@
   "keywords": [],
   "languages": [],
   "originalTitle": "The Lord of The Rings: The Dread Of The Monster",
-  "overview": "In the peaceful Shire, a restless hobbit named Tobin Bramblefoot dreams of a world beyond the familiar hills of his home. When the wizard Gandalf arrives seeking the elusive creature Gollum, Tobin must confront his greatest fear: leaving behind the only life he has ever known.  Journeying into the darkening lands of Middle earth, Tobin and Gandalf uncover the growing influence of Sauron and the terrible secrets surrounding the One Ring. Their pursuit leads them into the corrupted forests of the East, where ancient evils stir, unlikely allies emerge, and the boundaries between hunter and hunted begin to blur. Joined by the Elven warrior Legolas and the ancient Ent Harrowroot, the company faces dangers that threaten far more than their own survival.",
-  "popularity": 0.2625,
+  "overview": "In the peaceful hills of the Shire, a restless Hobbit named Tobin Bramblefoot dreams of exploring the world beyond his homeland. When Gandalf the Grey arrives with troubling news of Gollum, Tobin is offered a chance to venture into the unknown, though leaving behind the life he knows proves difficult.  Their search takes them across the eastern lands of Middle-earth and into forgotten forests where ancient secrets lie hidden. As the shadow of Sauron begins to stir, Tobin uncovers a mysterious presence connected to Gollum and finds himself drawn toward a darkness he never expected.  What begins as a hunt for a lost creature becomes a journey that tests Tobin’s courage, revealing that even the smallest Hobbit can be caught in the shadow of a much greater evil.",
+  "popularity": 0.2931,
   "posterPath": "/97twwhlPQgG7LkHBeb0gO7Gchaq.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -78,7 +171,7 @@
     }
   },
   "runtime": 189,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "One hunt. One Ring. A shadow rising.",
   "theatricalDate": "2027-12-08",
@@ -88,8 +181,11 @@
   "videos": [
     {
       "key": "F6ZHUk_dyQE",
+      "language": "en",
       "name": "LOTR CLIP",
       "official": false,
+      "publishedAt": "2026-10-22",
+      "size": 1080,
       "type": "Clip"
     }
   ],

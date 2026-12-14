@@ -60,12 +60,54 @@
       "id": 1619067,
       "name": "Eddy de Pretto",
       "profilePath": "/u9QsnoTOdhsncZV6xnX8skn6vR7.jpg"
+    },
+    {
+      "character": "Philippe Lemaire",
+      "id": 1333330,
+      "name": "Yoann Blanc",
+      "profilePath": "/mBed4TQcWd3xhugRUk1yaVNJNP5.jpg"
+    },
+    {
+      "character": "François Binet",
+      "id": 228718,
+      "name": "Arthur Mazet",
+      "profilePath": "/Aj9vGFKgCDBgGjhylVxC848rF6v.jpg"
+    },
+    {
+      "character": "Father Clavier",
+      "id": 1945695,
+      "name": "Yan Tual",
+      "profilePath": "/znQALzXKje5aRUiZXEYfAaW8jKP.jpg"
+    },
+    {
+      "character": "Jacques Léauté",
+      "id": 3224241,
+      "name": "François Rousseau",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 4800046,
+      "name": "Hélène Delahodde",
+      "profilePath": null
+    },
+    {
+      "character": "Gardien Chef Prison Troyes",
+      "id": 2483735,
+      "name": "Etienne Guillou-Kervern",
+      "profilePath": "/hbNAiy6lw4yKb1oA5hFvSANVP6b.jpg"
+    },
+    {
+      "character": "Naphtal Rosenberg",
+      "id": 2498549,
+      "name": "Philippe Gray",
+      "profilePath": "/mtFDrc1TrRgCagFxl7v1pRrPw2T.jpg"
     }
   ],
   "companies": [
     {
       "id": 216664,
-      "logoPath": null,
+      "logoPath": "/hGeizSsGRh000jX6tCV5LieYb7D.png",
       "name": "Pan Cinéma"
     },
     {
@@ -97,9 +139,100 @@
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt40244744",
-    "instagramId": "pan_distribution"
+    "instagramId": "pan_distribution",
+    "wikidataId": "Q142388186"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Pierre Godeau"
+    ],
+    "networks": [],
+    "posters": [
+      "/qC7eT1JXsggtpgI26o967dpIUJP.jpg",
+      "/8VuT0xUXF8CblFq0jh5f44jn7m1.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 14415,
+        "posterPath": "/nSA2iRp6BxhqDPzJsdk6CXALgjr.jpg",
+        "title": "Séraphine",
+        "type": "movie"
+      },
+      {
+        "id": 785980,
+        "posterPath": "/fiAymbgADFKnJMu1NSJhLOvb4SM.jpg",
+        "title": "The Colors of Fire",
+        "type": "movie"
+      },
+      {
+        "id": 1318864,
+        "posterPath": "/4JvPjkH0OXm6K1IFcjl2kk8gerC.jpg",
+        "title": "A Man of His Time",
+        "type": "movie"
+      },
+      {
+        "id": 966086,
+        "posterPath": "/qubYjXgPN4vbnONUNQLCMtVC8Vg.jpg",
+        "title": "Flo",
+        "type": "movie"
+      },
+      {
+        "id": 17460,
+        "posterPath": "/cMhgXisVDyoOGaXzFe0x1SAifF4.jpg",
+        "title": "Blame It on Fidel!",
+        "type": "movie"
+      },
+      {
+        "id": 63639,
+        "posterPath": "/sbEinEvaz0mWcjbGqAx2764R1Ys.jpg",
+        "title": "A Month in the Country",
+        "type": "movie"
+      },
+      {
+        "id": 943822,
+        "posterPath": "/x3PIk93PTbxT88ohfeb26L1VpZw.jpg",
+        "title": "Prizefighter: The Life of Jem Belcher",
+        "type": "movie"
+      },
+      {
+        "id": 763144,
+        "posterPath": "/co1GhkWdgt2J0LRTEJjHntkMrj3.jpg",
+        "title": "The Last Rifleman",
+        "type": "movie"
+      },
+      {
+        "id": 245700,
+        "posterPath": "/rnVhl1PFSOoW5c6UhZJZt5TV98p.jpg",
+        "title": "Mr. Turner",
+        "type": "movie"
+      },
+      {
+        "id": 670243,
+        "posterPath": "/7PnzcmLH5j4gek0Z8OT3uTilAQT.jpg",
+        "title": "Farewell, Mr. Haffmann",
+        "type": "movie"
+      },
+      {
+        "id": 862557,
+        "posterPath": "/e8Dx470lSbIL7OFj7TkFsWAONR5.jpg",
+        "title": "The Hill",
+        "type": "movie"
+      },
+      {
+        "id": 76609,
+        "posterPath": "/5HF02jsytCLnQxGKYbJoznJcKPT.jpg",
+        "title": "Rebellion",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Pierre Godeau"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -121,8 +254,9 @@
   ],
   "originalTitle": "Badinter",
   "overview": "Biopic about the famous French lawyer and politician, Robert Badinter.",
-  "popularity": 1.5177,
-  "posterPath": "/8VuT0xUXF8CblFq0jh5f44jn7m1.jpg",
+  "popularity": 1.132,
+  "posterPath": "/viPZWX6Zm0PIlTDKAudNjkSgyYk.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -148,7 +282,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Planned",
   "tagline": "",
   "theatricalDate": null,

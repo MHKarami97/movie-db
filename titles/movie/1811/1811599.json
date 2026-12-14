@@ -1,5 +1,5 @@
 {
-  "backdropPath": "/u4KtIySbavQYUxGHjjV3zT0H17c.jpg",
+  "backdropPath": "/6bmg6cWBM6PzHM3ibeLDCNskABq.jpg",
   "cast": [
     {
       "character": "Self",
@@ -34,8 +34,103 @@
     }
   ],
   "digitalDate": "2026-11-27",
-  "externalIds": {},
-  "fetchedAt": 1793819640448,
+  "externalIds": {
+    "imdbId": "tt50307351"
+  },
+  "extra": {
+    "backdrops": [
+      "/6bmg6cWBM6PzHM3ibeLDCNskABq.jpg",
+      "/u4KtIySbavQYUxGHjjV3zT0H17c.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Lucy Wilcox"
+    ],
+    "homepage": "https://www.netflix.com/tr-en/title/82046214",
+    "networks": [],
+    "posters": [
+      "/1EfhxWfgf5y1xEjzUcQYfpWLb0g.jpg",
+      "/wAffyCmjFZOI3uvmVvpg7Lz8Yn5.jpg",
+      "/qr58wyh4P4n2eoygAVSXvlCxvf4.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 8940,
+        "posterPath": "/ektR7eqmndjaYlYPciy4tJfrgh7.jpg",
+        "title": "Tyson",
+        "type": "movie"
+      },
+      {
+        "id": 432976,
+        "posterPath": "/x5azMi1KvZWbBbfjmGqpHNGqjH.jpg",
+        "title": "Icarus",
+        "type": "movie"
+      },
+      {
+        "id": 782973,
+        "posterPath": "/8zrgid8f6c2ODn2T94jKfopOF4C.jpg",
+        "title": "Tony Parker: The Final Shot",
+        "type": "movie"
+      },
+      {
+        "id": 1400780,
+        "posterPath": "/5AFbcDGT78cLZTyHTSDBohczjuO.jpg",
+        "title": "Come See Me in the Good Light",
+        "type": "movie"
+      },
+      {
+        "id": 466485,
+        "posterPath": "/xYMVSRk2n4WpzKMw7V6mKz4Psoh.jpg",
+        "title": "Conor McGregor: Notorious",
+        "type": "movie"
+      },
+      {
+        "id": 1114590,
+        "posterPath": "/mybL2Hd3PvsY7Qyjf7W6BKsoECu.jpg",
+        "title": "Anna Nicole Smith: You Don't Know Me",
+        "type": "movie"
+      },
+      {
+        "id": 1022256,
+        "posterPath": "/oMpsswJv8x4vnOnIKqs4xJs2Kn3.jpg",
+        "title": "Selena Gomez: My Mind & Me",
+        "type": "movie"
+      },
+      {
+        "id": 797309,
+        "posterPath": "/wwMZiuoucmdVxZmj4HjYSLwAFJh.jpg",
+        "title": "Biggie: I Got a Story to Tell",
+        "type": "movie"
+      },
+      {
+        "id": 1723460,
+        "posterPath": "/bKrqQGLlIM8qjCjWhHTg6AhrlsY.jpg",
+        "title": "A Toxic Love Story",
+        "type": "movie"
+      },
+      {
+        "id": 1684240,
+        "posterPath": "/d0pODTh6FOwn87iOeXGb7nKOdNT.jpg",
+        "title": "Jamie Vardy",
+        "type": "movie"
+      },
+      {
+        "id": 752939,
+        "posterPath": "/aSs7V3ryvxCSpcXcxf9NY8YBtGC.jpg",
+        "title": "Shawn Mendes: In Wonder",
+        "type": "movie"
+      },
+      {
+        "id": 21710,
+        "posterPath": "/26KoTqt7297hMcyU98hzlENhZJc.jpg",
+        "title": "Fuck",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -48,18 +143,57 @@
     }
   ],
   "id": 1811599,
-  "keywords": [],
+  "keywords": [
+    "boxing",
+    "documentary"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Tyson Fury",
+      "Paris Fury",
+      "John Fury"
+    ],
+    "country": "United Kingdom, United States",
+    "director": "Lucy Wilcox",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Documentary",
+      "Biography",
+      "Sport"
+    ],
+    "imdbId": "tt50307351",
+    "imdbRating": 7.5,
+    "imdbVotes": 503,
+    "language": "English",
+    "plot": "Go behind the scenes with Tyson, Paris, and John Fury for an intimate look at the boxer's journey—his climb to the top, his struggles, and his path back. A raw, personal portrait of the Gypsy King like you've never seen.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjY2ZjY3OTgtOTg4MC00NTU1LThmODAtZmRhMjFmZDFiNzk1XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "rated": "TV-MA",
+    "released": "27 Nov 2026",
+    "runtimeMinutes": 103,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Tyson Fury",
   "overview": "Discover the man beneath the Fury in this feature length documentary from Lucy Wilcox. With exclusive access to Paris, Tyson and John Fury, this film charts the rise, fall and redemption of the one and only Gypsy King.",
-  "popularity": 3.6627,
-  "posterPath": "/wAffyCmjFZOI3uvmVvpg7Lz8Yn5.jpg",
-  "rating": 0,
+  "popularity": 3.2519,
+  "posterPath": "/1EfhxWfgf5y1xEjzUcQYfpWLb0g.jpg",
+  "primaryTrailer": {
+    "key": "jb01qWUn62A",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-10-29",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 7.3,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -90,9 +224,9 @@
       "digital": "2026-11-27"
     }
   },
-  "runtime": 90,
-  "schemaVersion": 2,
-  "status": "In Production",
+  "runtime": 103,
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "Tyson Fury",
@@ -101,11 +235,67 @@
   "videos": [
     {
       "key": "jb01qWUn62A",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-10-29",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 0,
-  "watchProviders": {}
+  "voteCount": 8,
+  "watchProviders": {
+    "AE": {
+      "ads": [],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 8,
+          "logoPath": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1811599-tyson-fury/watch?locale=AE",
+      "rent": []
+    },
+    "GB": {
+      "ads": [],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 8,
+          "logoPath": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        },
+        {
+          "id": 1796,
+          "logoPath": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+          "name": "Netflix Standard with Ads"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1811599-tyson-fury/watch?locale=GB",
+      "rent": []
+    },
+    "US": {
+      "ads": [],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 8,
+          "logoPath": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        },
+        {
+          "id": 1796,
+          "logoPath": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+          "name": "Netflix Standard with Ads"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1811599-tyson-fury/watch?locale=US",
+      "rent": []
+    }
+  }
 }

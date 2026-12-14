@@ -303,7 +303,107 @@
     "imdbId": "tt1502749",
     "wikidataId": "Q1498075"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/gzqOVv4s5IZEK61y2bckbgisJP3.jpg",
+      "/pF0Y7r4bwDeo61QdWujS3qyhOiJ.jpg",
+      "/e9NdPGWULjNOfwUjYZ3QXBVdgOU.jpg"
+    ],
+    "creators": [
+      "Danny Carvalho",
+      "Peter Faherty",
+      "Chris Gepp"
+    ],
+    "directors": [],
+    "episodesCount": 1407,
+    "homepage": "https://www.itv.com/watch/the-chase/1a7842",
+    "lastAirDate": "2026-11-27",
+    "networks": [
+      "ITV1"
+    ],
+    "posters": [
+      "/rPg5T51DAHn7tANKgOVtMG5JQdN.jpg",
+      "/fWUniKH0uRjommow4AF47NGcPt3.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 2912,
+        "posterPath": "/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
+        "title": "Jeopardy!",
+        "type": "tv"
+      },
+      {
+        "id": 2778,
+        "posterPath": "/4S36URhKU4sBL1gC2B5UxmTlZMl.jpg",
+        "title": "Wheel of Fortune",
+        "type": "tv"
+      },
+      {
+        "id": 3863,
+        "posterPath": "/dMQxcOLpq0D6TEOZCotxZ3zZv81.jpg",
+        "title": "Countdown",
+        "type": "tv"
+      },
+      {
+        "id": 30810,
+        "posterPath": "/dZCnPXsQnRtK7meIDnHL9T4HkYo.jpg",
+        "title": "Pointless",
+        "type": "tv"
+      },
+      {
+        "id": 2051,
+        "posterPath": "/7MSqORrf1RZsmLUTQ2XoEJEtzt5.jpg",
+        "title": "The Price Is Right",
+        "type": "tv"
+      },
+      {
+        "id": 249522,
+        "posterPath": "/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
+        "title": "Beast Games",
+        "type": "tv"
+      },
+      {
+        "id": 204082,
+        "posterPath": "/eAjXAgdjPMZH9Ugub7XYPowFoS1.jpg",
+        "title": "Squid Game: The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 5583,
+        "posterPath": "/7K1IU6sf0w7TYqL8ao8dnEreQOB.jpg",
+        "title": "Wipeout",
+        "type": "tv"
+      },
+      {
+        "id": 62,
+        "posterPath": "/A8pSOaknOrNCPRssEyRYsHCRLZ3.jpg",
+        "title": "The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 55089,
+        "posterPath": "/upsSj24N6lfI3qFkk4UmmxtX38x.jpg",
+        "title": "Who Wants to Be a Millionaire?",
+        "type": "tv"
+      },
+      {
+        "id": 16358,
+        "posterPath": "/vl5zPBbtqFoMJ1LBHirCTdaFLhj.jpg",
+        "title": "Total Wipeout",
+        "type": "tv"
+      },
+      {
+        "id": 82450,
+        "posterPath": "/ex0M3ZSdq0BjZzRJQz9CGss4aBn.jpg",
+        "title": "The Circle",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 18,
+    "writers": []
+  },
+  "fetchedAt": 1797885701552,
   "gapDays": null,
   "genres": [
     {
@@ -312,7 +412,12 @@
     }
   ],
   "id": 21502,
-  "keywords": [],
+  "keywords": [
+    "game show",
+    "genius",
+    "quiz",
+    "trivia"
+  ],
   "languages": [
     {
       "code": "en",
@@ -320,12 +425,12 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2025-10-01",
-    "episodeNumber": 44,
-    "id": 6577322,
-    "name": "Denise, Bertie, Amanda and Paul",
-    "overview": "Bradley Walsh hosts as Denise from Middlesex, Bertie from Buckinghamshire, Amanda from Merseyside and Paul from Northumberland face one of the country's finest quiz brains.",
-    "seasonNumber": 17
+    "airDate": "2026-12-04",
+    "episodeNumber": 142,
+    "id": 8181958,
+    "name": "Episode 142",
+    "overview": "Sam, Georgia, Hannah and Phil work together in the hope that as a team they can take down one of the country's finest quiz brains. Bradley Walsh hosts.",
+    "seasonNumber": 18
   },
   "nextEpisodeToAir": null,
   "omdb": {
@@ -351,8 +456,9 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "The Chase",
   "overview": "The Chase isn’t just a quiz… it’s a race, where the players must ensure they stay one step ahead of ‘The Chaser’, a ruthless quiz genius determined to stop them winning at all costs.",
-  "popularity": 60.9112,
+  "popularity": 30.5559,
   "posterPath": "/rPg5T51DAHn7tANKgOVtMG5JQdN.jpg",
+  "primaryTrailer": null,
   "rating": 6.5,
   "regionGaps": {
     "AE": {
@@ -391,7 +497,7 @@
     }
   },
   "runtime": 45,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": null,
@@ -539,7 +645,7 @@
     },
     {
       "airDate": "2025-08-25",
-      "episodeCount": 3,
+      "episodeCount": 10,
       "name": "Series 18",
       "overview": "",
       "posterPath": null,
@@ -555,20 +661,29 @@
   "videos": [
     {
       "key": "p_h_ToDKWEw",
+      "language": "en",
       "name": "The Chase UK 2018 Intro",
       "official": false,
+      "publishedAt": "2018-11-24T14:31:45.000Z",
+      "size": 1080,
       "type": "Opening Credits"
     },
     {
       "key": "lgwJWhD0sNM",
+      "language": "en",
       "name": "The Chase Outtakes | Bradley’s Funniest Moments",
       "official": false,
+      "publishedAt": "2017-12-17T19:40:00.000Z",
+      "size": 1080,
       "type": "Bloopers"
     },
     {
       "key": "cjsWIHuVnwM",
+      "language": "en",
       "name": "The Chase Behind the Scenes",
       "official": false,
+      "publishedAt": "2016-11-21T00:36:49.000Z",
+      "size": 1080,
       "type": "Behind the Scenes"
     }
   ],

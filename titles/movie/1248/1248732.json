@@ -88,7 +88,99 @@
     "imdbId": "tt36107132",
     "wikidataId": "Q140536869"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [
+      "/jIaYmfMeEvhL8EYo0w5DwRNNvvn.jpg",
+      "/kvWJW3RmMLqJKSfD1fQwEGSi3RL.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Dmitry Vlaskin"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 97666,
+        "posterPath": "/aboB73RjkfM3oqxTad0lF9JRLGw.jpg",
+        "title": "What a Mess!",
+        "type": "movie"
+      },
+      {
+        "id": 27004,
+        "posterPath": "/e5B7nG6xREL6lNnS34ZoAvXbB9l.jpg",
+        "title": "Ca$h",
+        "type": "movie"
+      },
+      {
+        "id": 1004096,
+        "posterPath": "/8wGPQIMhyB1hfGbURsbqezObvS1.jpg",
+        "title": "Son of a Rich 2",
+        "type": "movie"
+      },
+      {
+        "id": 52939,
+        "posterPath": "/9rwAT3ABCqjE6CNmFrr5ly7gQNr.jpg",
+        "title": "Three Heroes and the Shamakhan Queen",
+        "type": "movie"
+      },
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 9448,
+        "posterPath": "/aYDC6E9wi6vUmqnJtHsYJfMhFo2.jpg",
+        "title": "The Big Hit",
+        "type": "movie"
+      },
+      {
+        "id": 862551,
+        "posterPath": "/bkjPoisqAavXUvtoirxTEcLLQyI.jpg",
+        "title": "Me Time",
+        "type": "movie"
+      },
+      {
+        "id": 1312150,
+        "posterPath": "/u54OhdSaaLBh02Y4Nf5cETkh8Ku.jpg",
+        "title": "Ricky Gervais: Mortality",
+        "type": "movie"
+      },
+      {
+        "id": 876825,
+        "posterPath": "/fTP28OF0SlRRyng0QX3ekzCPFgW.jpg",
+        "title": "I Love My Dad",
+        "type": "movie"
+      },
+      {
+        "id": 57776,
+        "posterPath": "/jj490LF9fyLrOHMJELIIJArw2xj.jpg",
+        "title": "There's Good Weather in Deribasovskaya, Or It's Raining Again in Brighton Beach",
+        "type": "movie"
+      },
+      {
+        "id": 133790,
+        "posterPath": "/AtzfH2YCWVjyk3XjQqzLtUuZXEG.jpg",
+        "title": "Clear History",
+        "type": "movie"
+      },
+      {
+        "id": 624932,
+        "posterPath": "/onTLKNYvTQ7f86LQZEj6EAUmpjt.jpg",
+        "title": "Dave Chappelle: Sticks & Stones",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Anna Davydova",
+      "Evgeny Grigoryev",
+      "Svetlana Shteba"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": null,
   "genres": [
     {
@@ -108,9 +200,34 @@
       "name": "Russian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Yulia Snigir",
+      "Pavel Derevyanko",
+      "Tatyana Orlova"
+    ],
+    "country": "Russia",
+    "director": "Dmitriy Vlaskin",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Comedy",
+      "Family"
+    ],
+    "imdbId": "tt36107132",
+    "language": "Russian",
+    "plot": "Millionaire Georgiy celebrates his birthday all alone. Not being quite sober, he demands that his faithful assistant Ilya organize a real family for him by the morning. Imagine Georgiy's amazement when he wakes up surrounded by hi...",
+    "released": "04 Dec 2025",
+    "writers": [
+      "Anna Davydova",
+      "Evgeniy Grigorev",
+      "Svetlana Shteba"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Семьянин",
   "overview": "Millionaire Georgiy celebrates his birthday all alone. Not being quite sober, he demands that his faithful assistant Ilya organize a real family for him by the morning. Imagine Georgiy's amazement when he wakes up surrounded by his wife, son and daughter, who claim that he has always had them. Their words are confirmed by documents, family photos, employees, partners and even Georgiy's own mother. Now he has to learn how to be a husband and father, and in this matter, money will not solve all the problems.",
-  "popularity": 1.0361,
+  "popularity": 1.0238,
   "posterPath": "/vtCpiTJDTXTTj2DX55auda7qREE.jpg",
   "primaryTrailer": null,
   "rating": 5.8,
@@ -138,7 +255,7 @@
   },
   "releaseDates": {},
   "runtime": 98,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

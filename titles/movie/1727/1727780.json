@@ -54,7 +54,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     },
     {
       "code": "MX",
@@ -66,7 +66,102 @@
     "imdbId": "tt28638842",
     "instagramId": "borderline_movie"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/t5iMyppJhIdjPQDAWIWoilO5iYf.jpg",
+      "/wPSOPYy2fV62GjeXpVdKyweZGZu.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Ryan Jordan"
+    ],
+    "homepage": "https://www.watchborderline.com",
+    "networks": [],
+    "posters": [
+      "/sAA2mjpYJFAKydtzG4P4aHC4mZk.jpg",
+      "/6I6Zqn0pNO8ArgX4uQI2pIdptXm.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1480,
+        "posterPath": "/1pvRgmfBaoMczIJBOi9gCOZ4FMC.jpg",
+        "title": "Touch of Evil",
+        "type": "movie"
+      },
+      {
+        "id": 22021,
+        "posterPath": "/sN00Cvlahl6JLC2TAUBL0jZOqD3.jpg",
+        "title": "Coffy",
+        "type": "movie"
+      },
+      {
+        "id": 33673,
+        "posterPath": "/mB5vCfHE7ootyK96F3IVhLSaJzP.jpg",
+        "title": "His Kind of Woman",
+        "type": "movie"
+      },
+      {
+        "id": 1279493,
+        "posterPath": "/5y3ku1fN3CvuogIUnMszjr9zDRM.jpg",
+        "title": "The Get Out",
+        "type": "movie"
+      },
+      {
+        "id": 9702,
+        "posterPath": "/8t9ojZ7fyn5iTqKCVjGvJ6nMacN.jpg",
+        "title": "Bound by Honor",
+        "type": "movie"
+      },
+      {
+        "id": 400535,
+        "posterPath": "/OdD7A0LgLXPjqzmfcEl9sTYVPo.jpg",
+        "title": "Sicario: Day of the Soldado",
+        "type": "movie"
+      },
+      {
+        "id": 20762,
+        "posterPath": "/7vfzvhPMNauUXrVxVOPEfpOsful.jpg",
+        "title": "The Substitute",
+        "type": "movie"
+      },
+      {
+        "id": 245916,
+        "posterPath": "/8gaNZiKZHvKCqMDByY00dUIV0YC.jpg",
+        "title": "Kill the Messenger",
+        "type": "movie"
+      },
+      {
+        "id": 9455,
+        "posterPath": "/1Eg34AuZG1jtAvdM8xGHW5jiwCF.jpg",
+        "title": "The Corruptor",
+        "type": "movie"
+      },
+      {
+        "id": 6977,
+        "posterPath": "/6d5XOczc226jECq0LIX0siKtgHR.jpg",
+        "title": "No Country for Old Men",
+        "type": "movie"
+      },
+      {
+        "id": 325173,
+        "posterPath": "/pzE3dfnmiNqjqLygS4HbMADFKa8.jpg",
+        "title": "Close Range",
+        "type": "movie"
+      },
+      {
+        "id": 1054867,
+        "posterPath": "/lbBWwxBht4JFP5PsuJ5onpMqugW.jpg",
+        "title": "One Battle After Another",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jeff Cohen"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": 0,
   "genres": [
     {
@@ -75,7 +170,20 @@
     }
   ],
   "id": 1727780,
-  "keywords": [],
+  "keywords": [
+    "mexico",
+    "washington dc, usa",
+    "government",
+    "immigration",
+    "conspiracy",
+    "virginia",
+    "illegal",
+    "political thriller",
+    "independent film",
+    "gang members",
+    "indie film",
+    "baltimore"
+  ],
   "languages": [
     {
       "code": "en",
@@ -86,11 +194,45 @@
       "name": "Latin"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Oscar Alejandro",
+      "Marcus Jean Pirae",
+      "Michael-Eoin Stanney"
+    ],
+    "country": "United States",
+    "director": "Ryan Jordan",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "imdbId": "tt28638842",
+    "language": "Spanish, English",
+    "plot": "A group of ex-US military join forces with political operatives to seed cities with abducted Mexican gang members, expecting criminal chaos to ensue in order to gain support for radical political agendas.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMzcyNTM1NDctYjg5OS00YzRlLTlkOTctNTUyYjkxNTNjOWFhXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "released": "17 Jul 2026",
+    "runtimeMinutes": 95,
+    "writers": [
+      "Jeffrey Ronald Cohen"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Borderline",
   "overview": "Convinced they are our secret saviors, rogue U.S. operatives abduct Mexican gang members and seed them across major American cities, unleashing criminal chaos, swaying voters by playing on nativist prejudices, and forcing law enforcement into a race to expose the plot as the escalating carnage threatens democracy itself.",
-  "popularity": 1.6575,
+  "popularity": 4.4861,
   "posterPath": "/sAA2mjpYJFAKydtzG4P4aHC4mZk.jpg",
-  "rating": 6,
+  "primaryTrailer": {
+    "key": "BGRbXKc64Jk",
+    "language": "en",
+    "name": "BORDERLINE - Official Trailer (2026)",
+    "official": false,
+    "publishedAt": "2026-07-17",
+    "size": 720,
+    "type": "Trailer"
+  },
+  "rating": 6.1,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -120,7 +262,7 @@
     }
   },
   "runtime": 94,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-07-17",
@@ -130,18 +272,24 @@
   "videos": [
     {
       "key": "BGRbXKc64Jk",
+      "language": "en",
       "name": "BORDERLINE - Official Trailer (2026)",
       "official": false,
+      "publishedAt": "2026-07-17",
+      "size": 720,
       "type": "Trailer"
     },
     {
       "key": "ORHBgSvX_24",
+      "language": "en",
       "name": "Borderline - Official Trailer | Starring Samara Weaving and Ray Nicholson | In theaters March 14",
       "official": true,
+      "publishedAt": "2025-02-13",
+      "size": 1080,
       "type": "Bloopers"
     }
   ],
-  "voteCount": 16,
+  "voteCount": 19,
   "watchProviders": {
     "US": {
       "ads": [],
@@ -172,7 +320,18 @@
           "name": "Fandango At Home"
         }
       ],
-      "flatrate": [],
+      "flatrate": [
+        {
+          "id": 9,
+          "logoPath": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "id": 2100,
+          "logoPath": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
       "free": [
         {
           "id": 191,

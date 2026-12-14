@@ -60,6 +60,12 @@
       "id": 4212057,
       "name": "Rogelio Nieto",
       "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 3698446,
+      "name": "Hugo Villalvazo",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -90,7 +96,101 @@
     "imdbId": "tt11866682",
     "wikidataId": "Q141560847"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/8fN4YSYUOAlYmUcqzGCuztaXms6.jpg",
+      "/b2xKcMJyQyYKyBiNbERw18qQDmm.jpg",
+      "/kD1AlUTGa5LPAotDYzjtKxQ7bYL.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Rob Schneider"
+    ],
+    "networks": [],
+    "posters": [
+      "/oUXPcwD1EWS6veCaZK6wKrXcgP9.jpg",
+      "/ueIkf1QS8yy88CyX1TniCLd18Aj.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 908762,
+        "posterPath": "/7l9qEWdSzki33Q3SKD1d5uvJBEo.jpg",
+        "title": "My Fake Boyfriend",
+        "type": "movie"
+      },
+      {
+        "id": 810873,
+        "posterPath": "/bfZPNzAwUQZ6FZQi1d136KLr3wl.jpg",
+        "title": "Single All the Way",
+        "type": "movie"
+      },
+      {
+        "id": 14197,
+        "posterPath": "/2cJWaUNdyNpd86CzdU6jUnbfxMq.jpg",
+        "title": "My Sassy Girl",
+        "type": "movie"
+      },
+      {
+        "id": 24014,
+        "posterPath": "/yzBniSVhbXrGTRmyAH0k276NFzJ.jpg",
+        "title": "Let's Make Love",
+        "type": "movie"
+      },
+      {
+        "id": 936960,
+        "posterPath": "/26RZloFHUyc0GTsybmnUPpSCPHb.jpg",
+        "title": "Christmas with You",
+        "type": "movie"
+      },
+      {
+        "id": 35122,
+        "posterPath": "/bOWEOuOi6AHKYHmlUi5vqK4t0J5.jpg",
+        "title": "Splendor",
+        "type": "movie"
+      },
+      {
+        "id": 1181678,
+        "posterPath": "/6PQJsmuvSMZQMmlJfTpjIkrizUh.jpg",
+        "title": "¿Quieres ser mi hijo?",
+        "type": "movie"
+      },
+      {
+        "id": 27437,
+        "posterPath": "/eeBn5yhOBMBq2qQ9x2xQHyP1ZJk.jpg",
+        "title": "The Bachelor and the Bobby-Soxer",
+        "type": "movie"
+      },
+      {
+        "id": 623926,
+        "posterPath": "/b8FLPdjw1r9EbLhmUSfkCn68cGt.jpg",
+        "title": "The Wedding Unplanner",
+        "type": "movie"
+      },
+      {
+        "id": 523773,
+        "posterPath": "/vdSSmzYKqViKH7mkQwgOVSALrOO.jpg",
+        "title": "Little Italy",
+        "type": "movie"
+      },
+      {
+        "id": 21055,
+        "posterPath": "/tIO6jd2stGtM6pLvX8Jm85efw9Q.jpg",
+        "title": "All Over the Guy",
+        "type": "movie"
+      },
+      {
+        "id": 627103,
+        "posterPath": "/5NyNfNop1gOLapYUdCA2VwCwbvk.jpg",
+        "title": "Love, Weddings & Other Disasters",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Patricia Schneider"
+    ]
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -103,7 +203,10 @@
     }
   ],
   "id": 772506,
-  "keywords": [],
+  "keywords": [
+    "lgbt",
+    "gay theme"
+  ],
   "languages": [
     {
       "code": "es",
@@ -112,9 +215,18 @@
   ],
   "originalTitle": "Amor es amor",
   "overview": "Enrique Juarez is an up-and-coming Mexican Telenovela actor on the verge of becoming a leading man, that has to hide his true self in order to achieve stardom.",
-  "popularity": 1.0065,
+  "popularity": 1.2441,
   "posterPath": "/ueIkf1QS8yy88CyX1TniCLd18Aj.jpg",
-  "rating": 7.6,
+  "primaryTrailer": {
+    "key": "AlE1gH-qkZA",
+    "language": "en",
+    "name": "Love is love | Official Trailer New HULU",
+    "official": true,
+    "publishedAt": "2026-08-03T17:02:44.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 7.3,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -143,7 +255,7 @@
     }
   },
   "runtime": 91,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -153,12 +265,15 @@
   "videos": [
     {
       "key": "AlE1gH-qkZA",
+      "language": "en",
       "name": "Love is love | Official Trailer New HULU",
       "official": true,
+      "publishedAt": "2026-08-03T17:02:44.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 25,
+  "voteCount": 26,
   "watchProviders": {
     "US": {
       "ads": [],

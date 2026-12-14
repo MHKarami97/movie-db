@@ -60,6 +60,42 @@
       "id": 1309115,
       "name": "Christoffer Nordenrot",
       "profilePath": "/5y26GFOtYSeIvJQMjDXXxd3f9uy.jpg"
+    },
+    {
+      "character": "Jörgen",
+      "id": 1309119,
+      "name": "Magnus Sundberg",
+      "profilePath": "/60QHwu7VG7XbgbIF1Mf3LLU3n3e.jpg"
+    },
+    {
+      "character": "Receptionist",
+      "id": 3054170,
+      "name": "Hampus Nessvold",
+      "profilePath": "/5xAOWZk06xSJCRZGd7plKQ2T1IF.jpg"
+    },
+    {
+      "character": "Aron",
+      "id": 3054135,
+      "name": "Babak Yousefi",
+      "profilePath": "/l38BQt5naoAMANbv6MHXxygE9jb.jpg"
+    },
+    {
+      "character": "Isabelle",
+      "id": 4298824,
+      "name": "Khanya Bjurenstedt Waern",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6444283,
+      "name": "Eskil Fridfors",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6251573,
+      "name": "Christopher Lindkvist",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -95,7 +131,101 @@
     "imdbId": "tt33477936",
     "wikidataId": "Q130324647"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/8t69EwGUzpgbYmVAolMmKm7pm2g.jpg",
+      "/1DlIUUu6ilhxu83cPdAHwT4d8YD.jpg"
+    ],
+    "collection": "Sune (samling)",
+    "creators": [],
+    "directors": [
+      "Ted Kjellsson"
+    ],
+    "homepage": "https://press.nordiskfilm.se/post/inspelningen-av-hakan-brakan-003-har-startat",
+    "networks": [],
+    "posters": [
+      "/kcJM4pDA4y3huF0MG9G1O23O4xB.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 592689,
+        "posterPath": "/lelNkBnjIi4N1uQBV2TnODgS9UT.jpg",
+        "title": "Marvel Rising: Playing with Fire",
+        "type": "movie"
+      },
+      {
+        "id": 13064,
+        "posterPath": "/4TPCzvOoQmmParPjgHCiqqiVYIJ.jpg",
+        "title": "Airborne",
+        "type": "movie"
+      },
+      {
+        "id": 43960,
+        "posterPath": "/iU1jCuzySjhgMYqT86NIVI6fSaX.jpg",
+        "title": "Drake & Josh Go Hollywood",
+        "type": "movie"
+      },
+      {
+        "id": 26266,
+        "posterPath": "/kIH7SSDDLgqShwtPo78WkIRSd1G.jpg",
+        "title": "Spymate",
+        "type": "movie"
+      },
+      {
+        "id": 25132,
+        "posterPath": "/mgVuriiCXK1cGoXzZD7kO9w28DF.jpg",
+        "title": "Shorts",
+        "type": "movie"
+      },
+      {
+        "id": 283564,
+        "posterPath": "/ApN2lteDsoIU5dDHJXeqVD13vpd.jpg",
+        "title": "SlugTerra: Return of the Elementals",
+        "type": "movie"
+      },
+      {
+        "id": 54007,
+        "posterPath": "/srnvpaAg83sfYr82meDe6k1nDd.jpg",
+        "title": "Star Kid",
+        "type": "movie"
+      },
+      {
+        "id": 592834,
+        "posterPath": "/n2C6jRK9PtPIs99RQhKtqGlsnsO.jpg",
+        "title": "My Spy",
+        "type": "movie"
+      },
+      {
+        "id": 408648,
+        "posterPath": "/v3RP6pp6pfRdvch6QioeQvNdMJs.jpg",
+        "title": "Batman and Harley Quinn",
+        "type": "movie"
+      },
+      {
+        "id": 322456,
+        "posterPath": "/g3EP0qrVY9k08OABBsLQMHzA0nG.jpg",
+        "title": "LEGO DC Comics Super Heroes: Justice League vs. Bizarro League",
+        "type": "movie"
+      },
+      {
+        "id": 743227,
+        "posterPath": "/9juXj68arIv7A20X7FAiJlJGSJd.jpg",
+        "title": "Wish Upon a Unicorn",
+        "type": "movie"
+      },
+      {
+        "id": 11891,
+        "posterPath": "/gVsZ1hsJ9g11oCCav4N8ccp9bRw.jpg",
+        "title": "Kung Pow: Enter the Fist",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Thobias Hoffmén"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -121,7 +251,7 @@
   ],
   "originalTitle": "Håkan Bråkan 003",
   "overview": "Håkan is about to lose his best friend and gets the idea to find an old action actor for a comeback. If there is more movies made by him they will keep on playing together. But what if Håkans best friend has other interest in life?",
-  "popularity": 0.6433,
+  "popularity": 0.5208,
   "posterPath": "/kcJM4pDA4y3huF0MG9G1O23O4xB.jpg",
   "primaryTrailer": {
     "key": "gQVtLwTOFPQ",
@@ -157,7 +287,7 @@
   },
   "releaseDates": {},
   "runtime": 95,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

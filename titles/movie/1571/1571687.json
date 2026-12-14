@@ -30,6 +30,12 @@
       "id": 97085,
       "name": "Stéphane De Groodt",
       "profilePath": "/vAuunKZ0QGlB6CP4o4Xjgax5vq5.jpg"
+    },
+    {
+      "character": "German soldier",
+      "id": 6745423,
+      "name": "Mathieu Dellanoy",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -89,7 +95,103 @@
     "imdbId": "tt44687714",
     "wikidataId": "Q141451755"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/g5uItJJHrsE7PYdyrVp80jN0lFb.jpg",
+      "/oqC4PRYBqnxNrF1pGZpnN0XOp84.jpg",
+      "/6bZRiTf7EEUvuITohT6qOyK3it2.jpg",
+      "/xXCj57PCETY9i0jAbH3IjhFQ4rZ.jpg",
+      "/vGG8DMQDRqRz2c554GQ5nKD0m4D.jpg",
+      "/voSCyCUdKe6NaD3My09rbS4aiwN.jpg",
+      "/zUmAJhzpXYO4TsBcAwKinHVBDuQ.jpg",
+      "/4QdBQuFiHVdil4HbL5tfIDkfZ8d.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Eric Barbier"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 53423,
+        "posterPath": "/lxn5foteeZbDGIEfSahW4UMxnTC.jpg",
+        "title": "Shoulder Arms",
+        "type": "movie"
+      },
+      {
+        "id": 21335,
+        "posterPath": "/zLAYzMNOos506tcKYXxIDvupY5S.jpg",
+        "title": "Oh! What a Lovely War",
+        "type": "movie"
+      },
+      {
+        "id": 72664,
+        "posterPath": "/f3C4gZ9uZdsJzWUJYcMXlRQZ8WT.jpg",
+        "title": "The Vultures",
+        "type": "movie"
+      },
+      {
+        "id": 93289,
+        "posterPath": "/clSsWDMsUJ49ptNkhJ0yLWyPXlU.jpg",
+        "title": "Now Where Did the Seventh Company Get to?",
+        "type": "movie"
+      },
+      {
+        "id": 683556,
+        "posterPath": "/nQqLA58PeF0ofPzq36lNUFRSzCa.jpg",
+        "title": "We Go In at Dawn",
+        "type": "movie"
+      },
+      {
+        "id": 392142,
+        "posterPath": "/kegrl8KAkQerucZMsbG66afFeDD.jpg",
+        "title": "Max & Leon",
+        "type": "movie"
+      },
+      {
+        "id": 61231,
+        "posterPath": "/yzxXoVFrINPbPYzawE2RXtcmVBB.jpg",
+        "title": "Atlantic Wall",
+        "type": "movie"
+      },
+      {
+        "id": 401306,
+        "posterPath": "/6df3QdLZc5xCOvGekKn5gzPYNiY.jpg",
+        "title": "The Seventh Company Has Been Found",
+        "type": "movie"
+      },
+      {
+        "id": 29601,
+        "posterPath": "/s5LTBVEVGVKEIMg5FKp1im733P5.jpg",
+        "title": "Buck Privates",
+        "type": "movie"
+      },
+      {
+        "id": 3513,
+        "posterPath": "/sBeI7TeJzVw103iacL03v7Y5mCX.jpg",
+        "title": "Legionnaire",
+        "type": "movie"
+      },
+      {
+        "id": 36283,
+        "posterPath": "/2bRQyZgdC7RFVKUeHsjtmQc7o2.jpg",
+        "title": "What Did You Do in the War, Daddy?",
+        "type": "movie"
+      },
+      {
+        "id": 11589,
+        "posterPath": "/hleMxFKSC42yT0TClS4G29HV11n.jpg",
+        "title": "Kelly's Heroes",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Eric Barbier"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -106,7 +208,14 @@
     }
   ],
   "id": 1571687,
-  "keywords": [],
+  "keywords": [
+    "world war i",
+    "soldier",
+    "trenches",
+    "1910s",
+    "french army",
+    "trench warfare"
+  ],
   "languages": [
     {
       "code": "fr",
@@ -114,10 +223,19 @@
     }
   ],
   "originalTitle": "Justin le Juste",
-  "overview": "France, World War I. Justin (Alban Ivanov), an illiterate peasant farmer is enrolled in French army. Knowing nothing of the World or the War, Justin finds himself on the front without understanding why he must kill men he’s never met. Naïve and open minded, Justin will cross the path of a German pilot and a Senegalese soldier, escape a prisoner camp and start a mutiny to prevent his fellow comrades to risk their lives. Through his journey Justin will question the absurdity of war, make lifetime friends and inspire many…",
-  "popularity": 0.9207,
+  "overview": "France, World War I. Justin, an illiterate peasant farmer is enrolled in French army. Knowing nothing of the World or the War, Justin finds himself on the front without understanding why he must kill men he’s never met. Naïve and open minded, he will cross the path of a German pilot and a Senegalese soldier.",
+  "popularity": 0.93,
   "posterPath": "/cqBdLH05sEjtNKEet4LqJt4iEEC.jpg",
-  "rating": 7.9,
+  "primaryTrailer": {
+    "key": "oWiOGl4wkJE",
+    "language": "en",
+    "name": "My Very First World War / Justin le juste (2026) - Trailer (English Subs)",
+    "official": true,
+    "publishedAt": "2026-08-07",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 7.8,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -142,7 +260,7 @@
   },
   "releaseDates": {},
   "runtime": 110,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -152,11 +270,14 @@
   "videos": [
     {
       "key": "oWiOGl4wkJE",
+      "language": "en",
       "name": "My Very First World War / Justin le juste (2026) - Trailer (English Subs)",
       "official": true,
+      "publishedAt": "2026-08-07",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 7,
+  "voteCount": 8,
   "watchProviders": {}
 }

@@ -69,7 +69,98 @@
     "imdbId": "tt44935524",
     "instagramId": "karenneko2026"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/96b7nJKbqNuQ1O8tip08PZhvPuI.jpg",
+      "/fyT0p5gakr1kF72kUw2Cg74D9d6.jpg",
+      "/qkk8DsNcftGwRoJB2ooE060zmKS.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Wang I-fan"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1185528,
+        "posterPath": "/fUCFEGFlMIFet9ja72JDAeG1he8.jpg",
+        "title": "Legends of the Condor Heroes: The Gallants",
+        "type": "movie"
+      },
+      {
+        "id": 228968,
+        "posterPath": "/6JAb9jQa4sONkutfqfR3I7LFpGd.jpg",
+        "title": "Kidnapping Mr. Heineken",
+        "type": "movie"
+      },
+      {
+        "id": 854467,
+        "posterPath": "/8y1rfKHot8DF0cQhGvKXtYsMjNx.jpg",
+        "title": "Indemnity",
+        "type": "movie"
+      },
+      {
+        "id": 751820,
+        "posterPath": "/ikRoKb433FgJtd6KvdQGrMuUwKM.jpg",
+        "title": "Caught in Time",
+        "type": "movie"
+      },
+      {
+        "id": 749395,
+        "posterPath": "/irV5m9TNccLSluETdX2KNy6noGp.jpg",
+        "title": "Agatha and the Midnight Murders",
+        "type": "movie"
+      },
+      {
+        "id": 13534,
+        "posterPath": "/31pWUvnGn8ldxj4O95UuH1SOtLm.jpg",
+        "title": "How to Rob a Bank",
+        "type": "movie"
+      },
+      {
+        "id": 1601243,
+        "posterPath": "/tsE3nySukwrfUjouz8vzvKTcXNC.jpg",
+        "title": "Oscar Shaw",
+        "type": "movie"
+      },
+      {
+        "id": 98344,
+        "posterPath": "/xDgmCasmrbzPDyJO4Ngg01YsIIv.jpg",
+        "title": "Warriors of the Rainbow: Seediq Bale - Part 1: The Sun Flag",
+        "type": "movie"
+      },
+      {
+        "id": 290864,
+        "posterPath": "/myZQ4WocOQQCXNGVJkHeeJ1jTEj.jpg",
+        "title": "Kung Fu Jungle",
+        "type": "movie"
+      },
+      {
+        "id": 457837,
+        "posterPath": "/ooC6al3vhhECG998ZivkAZUdgst.jpg",
+        "title": "Brotherhood of Blades II: The Infernal Battlefield",
+        "type": "movie"
+      },
+      {
+        "id": 574894,
+        "posterPath": "/dGHJUVtn9ij8M3RbC3YdhSQ1Wgs.jpg",
+        "title": "The Big Shot",
+        "type": "movie"
+      },
+      {
+        "id": 589612,
+        "posterPath": "/cK5D0ss2LLSZtOZKvgOVTcCdXIE.jpg",
+        "title": "A Call to Spy",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Wang I-fan"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -97,9 +188,35 @@
       "name": "Chinese"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Ning Han",
+      "Sôta Fukushi",
+      "Guan-Zhi Huang"
+    ],
+    "country": "Taiwan",
+    "director": "I.-Fan Wang",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Action",
+      "Crime",
+      "History"
+    ],
+    "imdbId": "tt44935524",
+    "language": "Min Nan, Japanese",
+    "plot": "A series of brutal murders targeting police officers unfolds, with all evidence pointing to a mysterious scarred woman who was known only as \"The Scar-faced Cat\". Police officer SHIMIZU Sho is assigned to track down the Scar-faced...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDQzZDAxM2QtYjg5OS00MDVhLTk0NGMtM2VmNTQwMGE0MjFmXkEyXkFqcGc@._V1_QL75_UY562_CR8,0,380,562_.jpg",
+    "released": "08 Oct 2026",
+    "runtimeMinutes": 108,
+    "writers": [
+      "I.-Fan Wang"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "花臉貓：修羅道",
   "overview": "A vengeful Taiwanese maiko breaks out of prison to kill every Japanese cop who raped her, only to realize it was the person closest to her who first put her through hell.",
-  "popularity": 0.821,
+  "popularity": 3.0956,
   "posterPath": "/yk39FvF0Lrj6C39rSSU7p4zt3lb.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -127,7 +244,7 @@
   },
   "releaseDates": {},
   "runtime": 102,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

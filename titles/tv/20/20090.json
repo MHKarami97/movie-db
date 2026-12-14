@@ -2,12 +2,6 @@
   "backdropPath": "/yAursiuwJv0zbU0sdjephjKTeEU.jpg",
   "cast": [
     {
-      "character": "Programleder",
-      "id": 219530,
-      "name": "Bård Tufte Johansen",
-      "profilePath": "/2ipKQyRc0KQoIJy2b6TE5RqJRzC.jpg"
-    },
-    {
       "character": "Lagleder",
       "id": 3142817,
       "name": "Kristine Grændsen",
@@ -18,6 +12,12 @@
       "id": 1247676,
       "name": "Johan Golden",
       "profilePath": "/mUaRdqzZ9JInGgk4JxLqFM8wgrt.jpg"
+    },
+    {
+      "character": "Programleder",
+      "id": 1911397,
+      "name": "Christian Mikkelsen",
+      "profilePath": "/fxE4TkpAgmxxE38plZsloNM6yfd.jpg"
     }
   ],
   "companies": [
@@ -219,7 +219,7 @@
         "episodeNumber": 8,
         "name": "Episode 8",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/nAt8lvRdvkcM7AAeUqOYZvepaRI.jpg",
         "voteAverage": 0
       },
       {
@@ -227,7 +227,7 @@
         "episodeNumber": 9,
         "name": "Episode 9",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/usbD6KWIZPU0qoDJuV1zN3JhHx7.jpg",
         "voteAverage": 0
       },
       {
@@ -235,7 +235,7 @@
         "episodeNumber": 10,
         "name": "Episode 10",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/joyf4MB67sISqQdpDTEE4nKVyod.jpg",
         "voteAverage": 0
       },
       {
@@ -243,7 +243,7 @@
         "episodeNumber": 11,
         "name": "Episode 11",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/lqrBnyZPE1RXqyysllNBiF5WRAj.jpg",
         "voteAverage": 0
       },
       {
@@ -251,7 +251,7 @@
         "episodeNumber": 12,
         "name": "Episode 12",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/6ugERcAnigX95gGMTu3P3TaWyHl.jpg",
         "voteAverage": 0
       },
       {
@@ -259,13 +259,15 @@
         "episodeNumber": 13,
         "name": "Episode 13",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/lv1KhxH2F9oOnWwaI74OrzFlff5.jpg",
         "voteAverage": 0
-      },
+      }
+    ],
+    "56": [
       {
-        "airDate": "2026-12-18",
-        "episodeNumber": 14,
-        "name": "Episode 14",
+        "airDate": "2027-01-08",
+        "episodeNumber": 1,
+        "name": "Episode 1",
         "overview": "",
         "stillPath": null,
         "voteAverage": 0
@@ -277,7 +279,97 @@
     "instagramId": "nyttpaanytt",
     "wikidataId": "Q1758643"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 811,
+    "homepage": "https://tv.nrk.no/serie/nytt-paa-nytt",
+    "lastAirDate": "2026-12-11",
+    "networks": [
+      "NRK1",
+      "NRK TV"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 11089,
+        "posterPath": "/gewfnFndT4mgtgR3zPrGLsBTdZE.jpg",
+        "title": "Mock the Week",
+        "type": "tv"
+      },
+      {
+        "id": 2759,
+        "posterPath": "/8BbXIZRuzxtkzWuCuJEEkLzYC4a.jpg",
+        "title": "The Day Today",
+        "type": "tv"
+      },
+      {
+        "id": 2040,
+        "posterPath": "/3t6nGVtQfuT12AfdpNDOLyZsuFe.jpg",
+        "title": "Spitting Image",
+        "type": "tv"
+      },
+      {
+        "id": 3814,
+        "posterPath": "/x0yb77hjP0W5bRPJFL0FNMsd5uK.jpg",
+        "title": "All That",
+        "type": "tv"
+      },
+      {
+        "id": 812,
+        "posterPath": "/oixTcPTjuI4lM11Mkok1KcWNZFp.jpg",
+        "title": "Harry Hill's TV Burp",
+        "type": "tv"
+      },
+      {
+        "id": 6056,
+        "posterPath": "/xHFmn2FDQE4hlKCbnYE9dVBSiQC.jpg",
+        "title": "The New Statesman",
+        "type": "tv"
+      },
+      {
+        "id": 4153,
+        "posterPath": "/i2HPl3FFf38Ofg6Y0rkEcsthUZS.jpg",
+        "title": "Not the Nine O'Clock News",
+        "type": "tv"
+      },
+      {
+        "id": 33922,
+        "posterPath": "/pfaxCP6YqlFHCL3QytnTanwRTL5.jpg",
+        "title": "Portlandia",
+        "type": "tv"
+      },
+      {
+        "id": 11894,
+        "posterPath": "/cXxh8emuJhYIDV82vXEZ2sC6lHX.jpg",
+        "title": "The Naked Truth",
+        "type": "tv"
+      },
+      {
+        "id": 2299,
+        "posterPath": "/9I00u4M54u5tulUQT6qVFOZKMvt.jpg",
+        "title": "Nick Cannon Presents: Wild 'N Out",
+        "type": "tv"
+      },
+      {
+        "id": 4415,
+        "posterPath": "/u5BZEJ9X6L24a1MUAun1SdkOFTn.jpg",
+        "title": "In Living Color",
+        "type": "tv"
+      },
+      {
+        "id": 1073,
+        "posterPath": "/koh80SEzUnqVt9p7rkyNN4eB7pz.jpg",
+        "title": "I'm Alan Partridge",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 56,
+    "writers": []
+  },
+  "fetchedAt": 1797885701552,
   "gapDays": null,
   "genres": [
     {
@@ -286,7 +378,15 @@
     }
   ],
   "id": 20090,
-  "keywords": [],
+  "keywords": [
+    "political humor",
+    "news satire",
+    "media satire",
+    "norwegian celebrity",
+    "komiprisen",
+    "gullruten",
+    "norwegian comedy"
+  ],
   "languages": [
     {
       "code": "no",
@@ -294,20 +394,20 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-30",
-    "episodeNumber": 7,
-    "id": 7757654,
-    "name": "Episode 7",
+    "airDate": "2026-12-11",
+    "episodeNumber": 13,
+    "id": 7757661,
+    "name": "Episode 13",
     "overview": "",
     "seasonNumber": 55
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-06",
-    "episodeNumber": 8,
-    "id": 7757655,
-    "name": "Episode 8",
+    "airDate": "2027-01-08",
+    "episodeNumber": 1,
+    "id": 8170885,
+    "name": "Episode 1",
     "overview": "",
-    "seasonNumber": 55
+    "seasonNumber": 56
   },
   "omdb": {
     "actors": [
@@ -332,8 +432,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Nytt på nytt",
   "overview": "Nytt på nytt is a Norwegian version of the British comedy programme Have I Got News for You, by the production company Hat Trick Productions. The programme is aired weekly on Friday nights. The show is a competition between two panels, where one panelist is permanent, and the other is a guest. The goal is to solve several tasks. The element of competition is largely ignored in favour of the witty remarks and the banter between panelists. The scores are generally overlooked, and have only a brief mention at the end of the show. The host is Bård Tufte Johansen with permanent panelists Kristine Grændsen and Johan Golden. Grændsen replaced Isalill Simonsen Kolpus from the spring of 2026. Since the start in the spring of 1999, it has grown to become the most popular weekly show on Norwegian television, with more than a million viewers every week.",
-  "popularity": 34.6513,
+  "popularity": 28.44,
   "posterPath": "/flXTPa5WEWJ5aRBt78IrIiz87cD.jpg",
+  "primaryTrailer": null,
   "rating": 7,
   "regionGaps": {
     "AE": {
@@ -372,7 +473,7 @@
     }
   },
   "runtime": 30,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2014-12-26",
@@ -816,11 +917,19 @@
     },
     {
       "airDate": "2026-09-18",
-      "episodeCount": 14,
+      "episodeCount": 13,
       "name": "Season 55",
       "overview": "",
       "posterPath": "/flXTPa5WEWJ5aRBt78IrIiz87cD.jpg",
       "seasonNumber": 55
+    },
+    {
+      "airDate": "2027-01-08",
+      "episodeCount": 1,
+      "name": "Season 56",
+      "overview": "",
+      "posterPath": null,
+      "seasonNumber": 56
     }
   ],
   "status": "Returning Series",

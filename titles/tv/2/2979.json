@@ -96,7 +96,7 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2002-01-21",
@@ -167,7 +167,109 @@
     "twitterId": "Cyberchase",
     "wikidataId": "Q2576777"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/eKQbV04jCq5GUrDmTyUfgY44oea.jpg",
+      "/bnNHUKQx6LzRgaiOt7hu0zPeb6j.jpg",
+      "/QWycGsx093lppZ7Qwr8EgVCDDn.jpg"
+    ],
+    "certification": "TV-Y",
+    "creators": [
+      "Sandra Sheppard"
+    ],
+    "directors": [],
+    "episodesCount": 156,
+    "homepage": "http://pbskids.org/cyberchase/",
+    "lastAirDate": "2026-08-22",
+    "networks": [
+      "CBC Television",
+      "PBS Kids",
+      "Nickelodeon"
+    ],
+    "posters": [
+      "/rNBxZw1GqLkt8FB9TL9p9jSEBl8.jpg",
+      "/naqzl0iJWvjO4NSFlUCfsJtqJCQ.jpg",
+      "/8kkGiOYNl5qWJOqHjGD3XvyVS6W.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 3744,
+        "posterPath": "/1RYFmB5LkdTGdEAK5YMIoRbXGQ2.jpg",
+        "title": "Buzz Lightyear of Star Command",
+        "type": "tv"
+      },
+      {
+        "id": 1824,
+        "posterPath": "/uvPvl5KAzHoWXSKPsTRP1sHpCo.jpg",
+        "title": "Captain N: The Game Master",
+        "type": "tv"
+      },
+      {
+        "id": 66837,
+        "posterPath": "/wmY6axhpMkZJhLY4agymOlZ2xHx.jpg",
+        "title": "LEGO Star Wars: The Freemaker Adventures",
+        "type": "tv"
+      },
+      {
+        "id": 225320,
+        "posterPath": "/3wYCKJ5LPq083oyGiL8hYW8SmW8.jpg",
+        "title": "LEGO DREAMZzz",
+        "type": "tv"
+      },
+      {
+        "id": 478,
+        "posterPath": "/dYHburcl1LKnUQrmB7BOUpOiHx.jpg",
+        "title": "Captain Planet and the Planeteers",
+        "type": "tv"
+      },
+      {
+        "id": 2129,
+        "posterPath": "/iSPhSejcTf0uLNtltk7Thx8w75Z.jpg",
+        "title": "The Adventures of Jimmy Neutron: Boy Genius",
+        "type": "tv"
+      },
+      {
+        "id": 32388,
+        "posterPath": "/iJfBAzPNojxE3LTcUhrev7TR0eH.jpg",
+        "title": "Ben & Holly's Little Kingdom",
+        "type": "tv"
+      },
+      {
+        "id": 77606,
+        "posterPath": "/mUVZHkJPKDYgDy1dbDdi0Esj9eB.jpg",
+        "title": "The Boss Baby: Back in Business",
+        "type": "tv"
+      },
+      {
+        "id": 3303,
+        "posterPath": "/hD2ciSqTHxnvF0MQbJdMBmi6XM4.jpg",
+        "title": "Space Ghost and Dino Boy",
+        "type": "tv"
+      },
+      {
+        "id": 2164,
+        "posterPath": "/nkY0h3WxWWKIxrcpUJdziMV3IN3.jpg",
+        "title": "The Marvel Super Heroes",
+        "type": "tv"
+      },
+      {
+        "id": 7248,
+        "posterPath": "/3A70wxUpplD4V3IcL8WmNFBgAbV.jpg",
+        "title": "The Magic School Bus",
+        "type": "tv"
+      },
+      {
+        "id": 6673,
+        "posterPath": "/8dpk0bjBgX93ZkQxEI1daNSj3OW.jpg",
+        "title": "The Marvelous Misadventures of Flapjack",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 16,
+    "writers": []
+  },
+  "fetchedAt": 1797885701552,
   "gapDays": null,
   "genres": [
     {
@@ -196,7 +298,9 @@
     }
   ],
   "id": 2979,
-  "keywords": [],
+  "keywords": [
+    "educational"
+  ],
   "languages": [
     {
       "code": "en",
@@ -241,8 +345,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Cyberchase",
   "overview": "The series takes place in Cyberspace, a virtual world, and chronicles the adventures of three children, Jackie, Inez, and Matt, as they use math and problem solving skills to save Cyberspace and its leader, Motherboard, from The Hacker, the villain.",
-  "popularity": 35.9184,
+  "popularity": 28.6661,
   "posterPath": "/rNBxZw1GqLkt8FB9TL9p9jSEBl8.jpg",
+  "primaryTrailer": null,
   "rating": 7.6,
   "regionGaps": {
     "AE": {
@@ -281,7 +386,7 @@
     }
   },
   "runtime": 24,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": null,
@@ -427,7 +532,7 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 38,
+  "voteCount": 39,
   "watchProviders": {
     "GB": {
       "ads": [],
@@ -474,6 +579,11 @@
       ],
       "flatrate": [
         {
+          "id": 9,
+          "logoPath": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
           "id": 2528,
           "logoPath": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png",
           "name": "YouTube TV"
@@ -482,6 +592,11 @@
           "id": 293,
           "logoPath": "/wCW3oITUn8OBRWhivavESRrYp7b.png",
           "name": "PBS Kids Amazon Channel"
+        },
+        {
+          "id": 2100,
+          "logoPath": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
         }
       ],
       "free": [

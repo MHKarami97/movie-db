@@ -240,7 +240,108 @@
     "imdbId": "tt22529708",
     "wikidataId": "Q114016635"
   },
-  "fetchedAt": 1796770576791,
+  "extra": {
+    "backdrops": [
+      "/ffAaWfqo6WcGNj2d2J2KzfWEp6C.jpg",
+      "/wwlozI68uwHWB2YPtYPIFV5vWGh.jpg",
+      "/GiKbI3jN8FJHidPd7IxzwTvimq.jpg",
+      "/gu9Y6LJ4vyxvb9Q0WinkNbkLpG1.jpg",
+      "/jdlec8jiCqu5gs6YRIo0m0RAWuz.jpg",
+      "/aUNFFAlJ3wmnrfptJHzaLnBj4K.jpg",
+      "/mxbKy3rao82SeU56r5Cwa0Blo1Q.jpg",
+      "/iPoaG4WFwikn4godCgNEp83oMIx.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 130,
+    "homepage": "https://www.tv2.no/forraeder",
+    "lastAirDate": "2026-10-02",
+    "networks": [
+      "TV 2 Direkte",
+      "TV 2 Play"
+    ],
+    "posters": [
+      "/25LbfbecYhBYa0PkK2g997P7kPK.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 2778,
+        "posterPath": "/4S36URhKU4sBL1gC2B5UxmTlZMl.jpg",
+        "title": "Wheel of Fortune",
+        "type": "tv"
+      },
+      {
+        "id": 3863,
+        "posterPath": "/dMQxcOLpq0D6TEOZCotxZ3zZv81.jpg",
+        "title": "Countdown",
+        "type": "tv"
+      },
+      {
+        "id": 249522,
+        "posterPath": "/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
+        "title": "Beast Games",
+        "type": "tv"
+      },
+      {
+        "id": 82450,
+        "posterPath": "/ex0M3ZSdq0BjZzRJQz9CGss4aBn.jpg",
+        "title": "The Circle",
+        "type": "tv"
+      },
+      {
+        "id": 33665,
+        "posterPath": "/pOCKDH03m10eIjliYb9Q8KpRZZk.jpg",
+        "title": "The Great Food Truck Race",
+        "type": "tv"
+      },
+      {
+        "id": 21502,
+        "posterPath": "/rPg5T51DAHn7tANKgOVtMG5JQdN.jpg",
+        "title": "The Chase",
+        "type": "tv"
+      },
+      {
+        "id": 69886,
+        "posterPath": "/fTyEg49HD4ekxdgYtcIL9pw2gfB.jpg",
+        "title": "Ultimate Beastmaster",
+        "type": "tv"
+      },
+      {
+        "id": 2912,
+        "posterPath": "/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
+        "title": "Jeopardy!",
+        "type": "tv"
+      },
+      {
+        "id": 16358,
+        "posterPath": "/vl5zPBbtqFoMJ1LBHirCTdaFLhj.jpg",
+        "title": "Total Wipeout",
+        "type": "tv"
+      },
+      {
+        "id": 5583,
+        "posterPath": "/7K1IU6sf0w7TYqL8ao8dnEreQOB.jpg",
+        "title": "Wipeout",
+        "type": "tv"
+      },
+      {
+        "id": 286940,
+        "posterPath": "/5padVOGD7QxyFLlTAWdCFY2FQf1.jpg",
+        "title": "Wonka's The Golden Ticket",
+        "type": "tv"
+      },
+      {
+        "id": 30810,
+        "posterPath": "/dZCnPXsQnRtK7meIDnHL9T4HkYo.jpg",
+        "title": "Pointless",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 7,
+    "writers": []
+  },
+  "fetchedAt": 1797885701552,
   "gapDays": null,
   "genres": [
     {
@@ -249,7 +350,22 @@
     }
   ],
   "id": 208458,
-  "keywords": [],
+  "keywords": [
+    "secret identity",
+    "traitor",
+    "round table",
+    "game show",
+    "deception",
+    "murder",
+    "betrayal",
+    "conspiracy",
+    "voting",
+    "trust",
+    "strategy",
+    "hidden identity",
+    "murder mystery",
+    "reality competition"
+  ],
   "languages": [
     {
       "code": "no",
@@ -296,8 +412,9 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "Forræder",
   "overview": "20 players in a grand game of trust. Three are assigned the role of traitor and eliminate the others. The loyal must uncover the traitors before it's too late.",
-  "popularity": 11.4206,
+  "popularity": 9.1692,
   "posterPath": "/oRpQRfInqVCIHU0r3RTR57nnlBF.jpg",
+  "primaryTrailer": null,
   "rating": 6.2,
   "regionGaps": {
     "AE": {
@@ -336,7 +453,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2022-09-09",

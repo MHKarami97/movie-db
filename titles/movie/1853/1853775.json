@@ -56,20 +56,162 @@
       "profilePath": null
     }
   ],
-  "companies": [],
-  "countries": [],
+  "companies": [
+    {
+      "id": 198586,
+      "logoPath": null,
+      "name": "FruitBird Films"
+    }
+  ],
+  "countries": [
+    {
+      "code": "US",
+      "name": "United States"
+    }
+  ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1796017306225,
+  "extra": {
+    "backdrops": [],
+    "budget": 8000,
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Anthonee Smith"
+    ],
+    "networks": [],
+    "posters": [
+      "/tCkj6Iv4mODWsP0G8raqtQQRKdH.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 138038,
+        "posterPath": "/9CMRe7lE9bZxgz9cEwkPHmF8yc3.jpg",
+        "title": "Girl vs. Monster",
+        "type": "movie"
+      },
+      {
+        "id": 26509,
+        "posterPath": "/wUjoDOY3SnPePgYmsfE8f25wHS3.jpg",
+        "title": "The Bed Sitting Room",
+        "type": "movie"
+      },
+      {
+        "id": 302960,
+        "posterPath": "/gwyT0ljh8mVViwO6N5p4ACcIsW5.jpg",
+        "title": "Scooby-Doo! Moon Monster Madness",
+        "type": "movie"
+      },
+      {
+        "id": 627661,
+        "posterPath": "/fIhtLxiBhGHiSXSVJ1FzUrAuKCo.jpg",
+        "title": "Cranston Academy: Monster Zone",
+        "type": "movie"
+      },
+      {
+        "id": 1359227,
+        "posterPath": "/s3qM33JHOntz2D7o6FGRf5yuI1v.jpg",
+        "title": "LEGO Marvel Avengers: Mission Demolition",
+        "type": "movie"
+      },
+      {
+        "id": 57789,
+        "posterPath": "/pJZF7RqItBs05TcnRh7ux3sTeAb.jpg",
+        "title": "Double, Double, Toil and Trouble",
+        "type": "movie"
+      },
+      {
+        "id": 10960,
+        "posterPath": "/bkvLzCLdVme61llHl5yWgC09NUT.jpg",
+        "title": "Project: ALF",
+        "type": "movie"
+      },
+      {
+        "id": 10785,
+        "posterPath": "/rm2w8dEhOGDuckB6i0Spz9lTzpR.jpg",
+        "title": "The Thing from Another World",
+        "type": "movie"
+      },
+      {
+        "id": 472983,
+        "posterPath": "/lYy5EBxl8cwpyejcy85LgSdf34m.jpg",
+        "title": "Invader Zim: Enter the Florpus",
+        "type": "movie"
+      },
+      {
+        "id": 65215,
+        "posterPath": "/pgbMydwYuHlGcaASQMA963qpSH3.jpg",
+        "title": "Stewie Griffin: The Untold Story",
+        "type": "movie"
+      },
+      {
+        "id": 207680,
+        "posterPath": "/2YC1JNgGGHrCXDT83UCpdcWLFmV.jpg",
+        "title": "Return to... Return to Nuke 'Em High aka Vol. 2",
+        "type": "movie"
+      },
+      {
+        "id": 14248,
+        "posterPath": "/mI4SPs0bZQm7bGVZKToC8KUsTd.jpg",
+        "title": "Igor",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Anthonee Smith",
+      "Kenneth Vigil",
+      "Robert V. Velasquez"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comedy"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 27,
+      "name": "Horror"
+    },
+    {
+      "id": 878,
+      "name": "Science Fiction"
+    },
+    {
+      "id": 9648,
+      "name": "Mystery"
+    }
+  ],
   "id": 1853775,
-  "keywords": [],
+  "keywords": [
+    "monster",
+    "dark comedy",
+    "conspiracy theory",
+    "ufo",
+    "slasher",
+    "breakup",
+    "black comedy"
+  ],
   "languages": [],
   "originalTitle": "The Seventh Season",
   "overview": "After experiencing an encounter with a UFO, Pat Gimlin runs away to the wilderness, to discover if there is really something out there.",
-  "popularity": 0.4598,
-  "posterPath": null,
+  "popularity": 0.3713,
+  "posterPath": "/tCkj6Iv4mODWsP0G8raqtQQRKdH.jpg",
+  "primaryTrailer": {
+    "key": "45xOXJYHZx4",
+    "language": "en",
+    "name": "The Seventh Season (Official Trailer)",
+    "official": false,
+    "publishedAt": "2026-11-29",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -90,19 +232,51 @@
     "US": {
       "digitalDate": null,
       "gapDays": null,
-      "theatricalDate": null
+      "theatricalDate": "2027-03-12"
     }
   },
-  "releaseDates": {},
+  "releaseDates": {
+    "US": {
+      "theatrical": "2027-03-12"
+    }
+  },
   "runtime": 102,
-  "schemaVersion": 2,
-  "status": "Released",
+  "schemaVersion": 5,
+  "status": "In Production",
   "tagline": "What will he discover first? Himself or Sasquatch.",
-  "theatricalDate": null,
+  "theatricalDate": "2027-03-12",
   "title": "The Seventh Season",
   "translations": {},
   "type": "movie",
-  "videos": [],
+  "videos": [
+    {
+      "key": "45xOXJYHZx4",
+      "language": "en",
+      "name": "The Seventh Season (Official Trailer)",
+      "official": false,
+      "publishedAt": "2026-11-29",
+      "size": 1080,
+      "type": "Trailer"
+    },
+    {
+      "key": "RRwMaIccqm8",
+      "language": "en",
+      "name": "Something's Out There",
+      "official": false,
+      "publishedAt": "2026-11-29",
+      "size": 1080,
+      "type": "Teaser"
+    },
+    {
+      "key": "tv1sP0rbdDE",
+      "language": "en",
+      "name": "Be Careful What You're Looking FOR",
+      "official": false,
+      "publishedAt": "2026-11-29",
+      "size": 1080,
+      "type": "Teaser"
+    }
+  ],
   "voteCount": 0,
   "watchProviders": {}
 }

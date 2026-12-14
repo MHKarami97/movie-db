@@ -11,7 +11,97 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "budget": 500,
+    "creators": [],
+    "directors": [
+      "Noor Ali"
+    ],
+    "networks": [],
+    "posters": [
+      "/gstRe7Bq3JyrkelED7o6r3hMxOT.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 808023,
+        "posterPath": "/vXHzO26mJaOt4VO7ZFiM6No5ScT.jpg",
+        "title": "The Virtuoso",
+        "type": "movie"
+      },
+      {
+        "id": 37342,
+        "posterPath": "/ttiI7okdfXITHGLS2E9aijKGhOy.jpg",
+        "title": "Maniac",
+        "type": "movie"
+      },
+      {
+        "id": 1530875,
+        "posterPath": "/4GJTUSjbCGynQo4PpTTNzzxYfBM.jpg",
+        "title": "All the Devils Are Here",
+        "type": "movie"
+      },
+      {
+        "id": 899294,
+        "posterPath": "/5NpXoAi3nEQkEgLO09nmotPfyNa.jpg",
+        "title": "Frank and Penelope",
+        "type": "movie"
+      },
+      {
+        "id": 1059345,
+        "posterPath": "/jSR06FpV1H36OmW0jfEmvG73l2r.jpg",
+        "title": "Cult Killer",
+        "type": "movie"
+      },
+      {
+        "id": 1138749,
+        "posterPath": "/ajb1rMiorchfRemYHZCkbV9DBg6.jpg",
+        "title": "The Island",
+        "type": "movie"
+      },
+      {
+        "id": 1180906,
+        "posterPath": "/6MpAklfzhbIqonqt54MyGciDTjS.jpg",
+        "title": "Desert Dawn",
+        "type": "movie"
+      },
+      {
+        "id": 15714,
+        "posterPath": "/4kIewQvMV3tE1OQcUnbpsXVcJPj.jpg",
+        "title": "Like Minds",
+        "type": "movie"
+      },
+      {
+        "id": 1024627,
+        "posterPath": "/uj6BjK7OXSCDhg0AjC2duL34vwQ.jpg",
+        "title": "The System",
+        "type": "movie"
+      },
+      {
+        "id": 695282,
+        "posterPath": "/16JXKkATNiSKouOhxyg9lkHBag9.jpg",
+        "title": "Take Back",
+        "type": "movie"
+      },
+      {
+        "id": 13252,
+        "posterPath": "/8KhDbFg9STRlvrOLvaQ7PjOo7XT.jpg",
+        "title": "Cleaner",
+        "type": "movie"
+      },
+      {
+        "id": 32080,
+        "posterPath": "/xmpzuTWUEiVPsRz7kKXijNISUNq.jpg",
+        "title": "The Seven-Ups",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Noor Ali"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -32,12 +122,15 @@
     }
   ],
   "id": 1803281,
-  "keywords": [],
+  "keywords": [
+    "loki"
+  ],
   "languages": [],
   "originalTitle": "Loki: Venture into the absurd",
   "overview": "Detective Loki has to venture into the absurd town of Meadow, a colorless town where he and his partner Jake are called to investigate a ritualistic triple homicide. As they question the town’s strange inhabitants and uncover its darker secrets, the two detectives find themselves falling deeper into a place where everyone seems to be hiding something and the deeper they dig, the less the murders resemble the work of a mere man, but something far older and more sinister wearing the shape of one.",
-  "popularity": 0.1374,
+  "popularity": 0.2894,
   "posterPath": "/gstRe7Bq3JyrkelED7o6r3hMxOT.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -63,7 +156,7 @@
   },
   "releaseDates": {},
   "runtime": 70,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "Take off your mask.",
   "theatricalDate": null,

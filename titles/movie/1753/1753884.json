@@ -9,9 +9,9 @@
     },
     {
       "character": "",
-      "id": 2672015,
+      "id": 1804991,
       "name": "Bisola Aiyeola",
-      "profilePath": "/zPkZOKFY3TW4e6mb2hyN6tnyoPH.jpg"
+      "profilePath": null
     },
     {
       "character": "",
@@ -60,13 +60,113 @@
       "id": 3766465,
       "name": "Ronke Oshodi Oke",
       "profilePath": "/zcN9Et5ZTZY76Xe94YW2QZy3E3D.jpg"
+    },
+    {
+      "character": "",
+      "id": 1304825,
+      "name": "Antar Laniyan",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 4939097,
+      "name": "Wumi Toriola",
+      "profilePath": "/5ezn6yjyzDZukItIV0CxuFHfPjF.jpg"
     }
   ],
   "companies": [],
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1795759991469,
+  "extra": {
+    "backdrops": [],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Funke Akindele"
+    ],
+    "networks": [],
+    "posters": [
+      "/wrbg0vWOZNuGT1E6PLSdzFkHlte.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 46041,
+        "posterPath": "/hWC6UXgbQZ7HNWbsD95F8gIoll5.jpg",
+        "title": "The Quiller Memorandum",
+        "type": "movie"
+      },
+      {
+        "id": 785522,
+        "posterPath": "/e8yxFPOvNmhlfUXBqiNvvpMI4t5.jpg",
+        "title": "Skater Girl",
+        "type": "movie"
+      },
+      {
+        "id": 178146,
+        "posterPath": "/AuLuO1pEy8yAYTIROv0uH6cuXa9.jpg",
+        "title": "The Lady Vanishes",
+        "type": "movie"
+      },
+      {
+        "id": 591629,
+        "posterPath": "/uGLbtsn1yzRMe8rTVN8jGo4naYf.jpg",
+        "title": "Lady Driver",
+        "type": "movie"
+      },
+      {
+        "id": 940139,
+        "posterPath": "/79euHUJJtfgeGU63ef38KtNjXEn.jpg",
+        "title": "Here",
+        "type": "movie"
+      },
+      {
+        "id": 422619,
+        "posterPath": "/nTd0PBJkA1HLM9yImDnRZDzGAwb.jpg",
+        "title": "Jonathan",
+        "type": "movie"
+      },
+      {
+        "id": 30071,
+        "posterPath": "/zUDxfnWLq73rQaa8YSHBDGx96ZS.jpg",
+        "title": "Where the Red Fern Grows",
+        "type": "movie"
+      },
+      {
+        "id": 467433,
+        "posterPath": "/4DwBNsU23aI3A83Mtpj2QDmmXAH.jpg",
+        "title": "A Question of Faith",
+        "type": "movie"
+      },
+      {
+        "id": 83686,
+        "posterPath": "/aJtPLZS7tlpiQl6pEr8H42K565x.jpg",
+        "title": "The Words",
+        "type": "movie"
+      },
+      {
+        "id": 985617,
+        "posterPath": "/rTEYxSDo9aJTTbM0zuMMLgzJcUJ.jpg",
+        "title": "Reality",
+        "type": "movie"
+      },
+      {
+        "id": 36342,
+        "posterPath": "/xA3lvN5YLQ6VHT7OGzMXgcumDQJ.jpg",
+        "title": "Each Dawn I Die",
+        "type": "movie"
+      },
+      {
+        "id": 10056,
+        "posterPath": "/tS5jUpIGmvJV7BSHMjYN62TsXNs.jpg",
+        "title": "Killer's Kiss",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -80,11 +180,17 @@
   ],
   "id": 1753884,
   "keywords": [],
-  "languages": [],
+  "languages": [
+    {
+      "code": "en",
+      "name": "English"
+    }
+  ],
   "originalTitle": "The Four: No One Fights Alone",
   "overview": "Shifting from her usual comedic angles to an emotionally charged, character-driven drama, the narrative revolves around Esosa and three fiercely loyal women. When a high-stakes crisis threatens the future of a young man they collectively love, their courage, faith, and mutual bonds are pushed to unimaginable limits.",
-  "popularity": 0.7617,
+  "popularity": 2.021,
   "posterPath": "/wrbg0vWOZNuGT1E6PLSdzFkHlte.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -105,19 +211,22 @@
     "US": {
       "digitalDate": null,
       "gapDays": null,
-      "theatricalDate": null
+      "theatricalDate": "2026-12-04"
     }
   },
   "releaseDates": {
     "GB": {
       "theatrical": "2026-12-02"
+    },
+    "US": {
+      "theatricalLimited": "2026-12-04"
     }
   },
-  "runtime": null,
-  "schemaVersion": 2,
-  "status": "In Production",
+  "runtime": 135,
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
-  "theatricalDate": "2026-12-02",
+  "theatricalDate": "2026-12-04",
   "title": "The Four: No One Fights Alone",
   "translations": {},
   "type": "movie",

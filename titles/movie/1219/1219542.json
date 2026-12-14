@@ -60,6 +60,30 @@
       "id": 3060538,
       "name": "Pascal Buchsbaum",
       "profilePath": null
+    },
+    {
+      "character": "Joseph Saito Hadden",
+      "id": 1917917,
+      "name": "Simon Kluth",
+      "profilePath": "/tk4Iwjm5z3G4bQRebSOpGopx6f0.jpg"
+    },
+    {
+      "character": "Olin",
+      "id": 585494,
+      "name": "Jannik Schümann",
+      "profilePath": "/qKh7JAht5TkX6O8anAxDWEHzuh2.jpg"
+    },
+    {
+      "character": "Anne",
+      "id": 3346813,
+      "name": "Amal Keller",
+      "profilePath": "/mz7wz765AdVnW5DWaKZSKooC8gh.jpg"
+    },
+    {
+      "character": "Barbara Jefferson",
+      "id": 5229037,
+      "name": "Florentine Behrend",
+      "profilePath": "/rYS22Xb8Q4vxO5vf0CZWZCTqZ9T.jpg"
     }
   ],
   "companies": [
@@ -90,7 +114,105 @@
     "imdbId": "tt38908928",
     "wikidataId": "Q124629091"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [
+      "/xIdshPSkYOPOwE3KZ54VM9LEsvM.jpg",
+      "/zcXU2AvaewbNC1nj13KaygpIrDg.jpg",
+      "/csZPdRPmrWlYIxhhzXrbpcouilH.jpg",
+      "/qEvTmS5MuM9XlDXNUWKIcfowrPm.jpg",
+      "/nB4bgjeFWvh764eZhgOnvbOrZeR.jpg",
+      "/9ijiVchXOSPLeTJ70XuJQ5q7CWp.jpg",
+      "/Qmrs8ojmm7JJobXZLPaezSgdSF.jpg",
+      "/AvhruR0jr59qpdCwUrQ9bqCVN6i.jpg"
+    ],
+    "collection": "Die drei ??? Collection",
+    "creators": [],
+    "directors": [
+      "Tim Dünschede"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 28479,
+        "posterPath": "/n0Gf1z98KXdiGIKczOSRZUQb6p3.jpg",
+        "title": "The Three Investigators in The Secret of Terror Castle",
+        "type": "movie"
+      },
+      {
+        "id": 9520,
+        "posterPath": "/mLTON0o7tEk37UQMcnIWpngq1ZK.jpg",
+        "title": "The Thief Lord",
+        "type": "movie"
+      },
+      {
+        "id": 35703,
+        "posterPath": "/vTeilhjA4cZOZWFxBxh5arrv0hk.jpg",
+        "title": "Holiday in the Sun",
+        "type": "movie"
+      },
+      {
+        "id": 9340,
+        "posterPath": "/eBU7gCjTCj9n2LTxvCSIXXOvHkD.jpg",
+        "title": "The Goonies",
+        "type": "movie"
+      },
+      {
+        "id": 422742,
+        "posterPath": "/pkJEkOOr1qn5HLGGhkJ0bTTPVET.jpg",
+        "title": "Jim Button and Luke the Engine Driver",
+        "type": "movie"
+      },
+      {
+        "id": 941488,
+        "posterPath": "/6LgOh25OtKckq5reV4Nx9jUGT59.jpg",
+        "title": "The Three Investigators and the Dragon's Legacy",
+        "type": "movie"
+      },
+      {
+        "id": 26612,
+        "posterPath": "/mIj8UjP9qYxQd1pLeudjmrV3PFv.jpg",
+        "title": "Treasure Island",
+        "type": "movie"
+      },
+      {
+        "id": 1219537,
+        "posterPath": "/jPPJxIreUdG1AS71xlrwHZTK8u2.jpg",
+        "title": "The Three Investigators and the Carpathian Dog",
+        "type": "movie"
+      },
+      {
+        "id": 675594,
+        "posterPath": "/vzZxIosViM1H4d7MN93Jmqzwl3h.jpg",
+        "title": "Carmen Sandiego: To Steal or Not to Steal",
+        "type": "movie"
+      },
+      {
+        "id": 616180,
+        "posterPath": "/ySWayaStxjpTXuwyRdKrPkicBFI.jpg",
+        "title": "Jim Button and the Wild 13",
+        "type": "movie"
+      },
+      {
+        "id": 25132,
+        "posterPath": "/mgVuriiCXK1cGoXzZD7kO9w28DF.jpg",
+        "title": "Shorts",
+        "type": "movie"
+      },
+      {
+        "id": 1108427,
+        "posterPath": "/gaet1xQ2nxrG0V1Ep9T20ZMNEIC.jpg",
+        "title": "Moana",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Anıl Kizilbuga",
+      "Tim Dünschede"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": null,
   "genres": [
     {
@@ -107,7 +229,11 @@
     }
   ],
   "id": 1219542,
-  "keywords": [],
+  "keywords": [
+    "island",
+    "lost treasure",
+    "young detective"
+  ],
   "languages": [
     {
       "code": "de",
@@ -116,7 +242,7 @@
   ],
   "originalTitle": "Die drei ??? – Toteninsel",
   "overview": "The three investigators want to go on a road trip during their vacation, but just as they are about to set off, the phone rings and an unknown caller hands the trio of detectives their latest case: the archaeologists belonging to the secret society Sphinx are carrying out illegal excavations and selling the stolen art treasures. Their next target is the supposedly cursed island of Makatao.",
-  "popularity": 0.6943,
+  "popularity": 0.6461,
   "posterPath": "/cQy8PqmhwRKuSmyb9eFdUe55B9V.jpg",
   "primaryTrailer": null,
   "rating": 6.5,
@@ -144,7 +270,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

@@ -5,7 +5,96 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/nFaPRczFaZy1rEWzEou3oUqjKuB.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Paul Beck"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 858064,
+        "posterPath": "/mluarGbxZjgvhe5bteR7P24HHAw.jpg",
+        "title": "Night of the Animated Dead",
+        "type": "movie"
+      },
+      {
+        "id": 795522,
+        "posterPath": "/9uERhKRCtgDztLsx5Pg36j61rqC.jpg",
+        "title": "The Spine of Night",
+        "type": "movie"
+      },
+      {
+        "id": 166747,
+        "posterPath": "/7Md8yd6mIwyizwUT738ATaysuYI.jpg",
+        "title": "Monster High: Friday Night Frights",
+        "type": "movie"
+      },
+      {
+        "id": 285923,
+        "posterPath": "/tvMBwJlmQTIQf5EBjHzzyE9tjcN.jpg",
+        "title": "Grindhouse",
+        "type": "movie"
+      },
+      {
+        "id": 543917,
+        "posterPath": "/u9UfbDVilnhT3fa82aTFs3O0TsA.jpg",
+        "title": "Bloodline",
+        "type": "movie"
+      },
+      {
+        "id": 1027385,
+        "posterPath": "/xkRhMw0tBpDtg28bytxN2hrhyri.jpg",
+        "title": "Dangerous Game: The Legacy Murders",
+        "type": "movie"
+      },
+      {
+        "id": 19185,
+        "posterPath": "/7WkSCClUvcAq8JNEp4pM4A9hiDU.jpg",
+        "title": "Night of the Living Dead",
+        "type": "movie"
+      },
+      {
+        "id": 791348,
+        "posterPath": "/nKLa8IginSnGQAAsr1kzIqiDmkf.jpg",
+        "title": "DC Showcase - Constantine: The House of Mystery",
+        "type": "movie"
+      },
+      {
+        "id": 192911,
+        "posterPath": "/3KA0yZofchZkCVKx6KPF4a4BE6t.jpg",
+        "title": "Monster High: Scaris City of Frights",
+        "type": "movie"
+      },
+      {
+        "id": 814889,
+        "posterPath": "/3EpZ2ksjijmdr8BhISP03PYzNFW.jpg",
+        "title": "Never Let Go",
+        "type": "movie"
+      },
+      {
+        "id": 1426297,
+        "posterPath": "/ixWeYfvXT9AbfM0QPb9kwbVLbLV.jpg",
+        "title": "Play Dead",
+        "type": "movie"
+      },
+      {
+        "id": 13186,
+        "posterPath": "/iQ37ygxcpJNZp1XdHMantumylmw.jpg",
+        "title": "Wrong Turn 2: Dead End",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Kim Henkel"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -18,7 +107,10 @@
     }
   ],
   "id": 1754838,
-  "keywords": [],
+  "keywords": [
+    "gruesome",
+    "extreme violence"
+  ],
   "languages": [
     {
       "code": "en",
@@ -27,8 +119,9 @@
   ],
   "originalTitle": "The Texas Chainsaw Massacre",
   "overview": "A Hand-animated, rotoscoped adaptation of the original 1974 horror classic. Plot TBA.",
-  "popularity": 0.5058,
+  "popularity": 0.3857,
   "posterPath": null,
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -58,7 +151,7 @@
     }
   },
   "runtime": 83,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "WHO WILL SURVIVE AND WHAT WILL BE LEFT OF THEM?",
   "theatricalDate": "2027-08-19",

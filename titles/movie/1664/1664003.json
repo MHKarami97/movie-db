@@ -46,7 +46,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     },
     {
       "code": "CA",
@@ -57,31 +57,154 @@
   "externalIds": {
     "imdbId": "tt41975820"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/aZY17mncsi7zM8IcvucdxgnbM1C.jpg",
+      "/9aJ5oSuweKu8MoeWsN2Tv5o4GBS.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Matt Johnson"
+    ],
+    "homepage": "https://www.netflix.com/title/82055929",
+    "networks": [],
+    "posters": [
+      "/lVdlQbkpnETCZXN76UwQzMiJH6m.jpg",
+      "/yd4doNcdnT9Sy488nX8oOD9yCc8.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 17159,
+        "posterPath": "/irVU3PHIdg36Rh8tSKnKCdmHLEO.jpg",
+        "title": "Eddie Murphy Raw",
+        "type": "movie"
+      },
+      {
+        "id": 508933,
+        "posterPath": "/mTGuQL74RnxHvTUmBTIAR4h2xmL.jpg",
+        "title": "Ricky Gervais: Humanity",
+        "type": "movie"
+      },
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 1244705,
+        "posterPath": "/qiLCOoJoMrheVzbgrurjp57upf8.jpg",
+        "title": "Adam Sandler: Love You",
+        "type": "movie"
+      },
+      {
+        "id": 624932,
+        "posterPath": "/onTLKNYvTQ7f86LQZEj6EAUmpjt.jpg",
+        "title": "Dave Chappelle: Sticks & Stones",
+        "type": "movie"
+      },
+      {
+        "id": 973164,
+        "posterPath": "/ry2HDP5KyEV3R7htXlFAeQbbXgf.jpg",
+        "title": "Ricky Gervais: SuperNature",
+        "type": "movie"
+      },
+      {
+        "id": 1312150,
+        "posterPath": "/u54OhdSaaLBh02Y4Nf5cETkh8Ku.jpg",
+        "title": "Ricky Gervais: Mortality",
+        "type": "movie"
+      },
+      {
+        "id": 879540,
+        "posterPath": "/lSK4iExkkVnrA8iPxZwbs8IfnUy.jpg",
+        "title": "Dave Chappelle: The Closer",
+        "type": "movie"
+      },
+      {
+        "id": 459295,
+        "posterPath": "/bvTyPBdS4tiJ4Nv2zPnT9kAjSoD.jpg",
+        "title": "Sarah Silverman: A Speck of Dust",
+        "type": "movie"
+      },
+      {
+        "id": 1662958,
+        "posterPath": "/7HDsSxJ4Vve54cNmpk7Qtmai77n.jpg",
+        "title": "Louis C.K.: Ridiculous",
+        "type": "movie"
+      },
+      {
+        "id": 1208476,
+        "posterPath": "/i4fbnHXE7qW6AT41xv9XLekvJeZ.jpg",
+        "title": "Ricky Gervais: Armageddon",
+        "type": "movie"
+      },
+      {
+        "id": 1262852,
+        "posterPath": "/5ntu2EZsk1HDaV7OjhZJT7OumSt.jpg",
+        "title": "Jimmy Carr: Natural Born Killer",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Stavros Halkias"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
       "id": 35,
       "name": "Comedy"
-    },
-    {
-      "id": 10770,
-      "name": "TV Movie"
     }
   ],
   "id": 1664003,
-  "keywords": [],
+  "keywords": [
+    "stand-up comedy",
+    "comedy special"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Stavros Halkias"
+    ],
+    "country": "United States",
+    "director": "Matt Johnson",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Documentary",
+      "Comedy"
+    ],
+    "imdbId": "tt41975820",
+    "plot": "Stavros Halkias returns for his second Netflix special, Uncle Stav, bringing his signature charm with added wisdom from becoming an uncle. H",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDcyYzY0MWQtNGFjZi00NTQxLWEwZTUtMjUxNGVkNjA2ZTQ2XkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "released": "08 Sep 2026",
+    "runtimeMinutes": 60,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Stavros Halkias: Uncle Stav",
   "overview": "In this unruly set, Stavros Halkias imagines becoming a \"dirtbag\" uncle, roasts the health care system and warns of the risks of living your best life.",
-  "popularity": 1.3104,
+  "popularity": 1.543,
   "posterPath": "/lVdlQbkpnETCZXN76UwQzMiJH6m.jpg",
-  "rating": 7,
+  "primaryTrailer": {
+    "key": "6mGcxHF7b6k",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-08-27",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 6.4,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -110,7 +233,7 @@
     }
   },
   "runtime": 64,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -120,18 +243,24 @@
   "videos": [
     {
       "key": "dgUuKm7JoWA",
+      "language": "en",
       "name": "Teaser",
       "official": false,
+      "publishedAt": "2026-09-03",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "6mGcxHF7b6k",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-08-27",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 11,
+  "voteCount": 14,
   "watchProviders": {
     "AE": {
       "ads": [],

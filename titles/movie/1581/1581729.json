@@ -12,14 +12,108 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2025-12-02",
   "externalIds": {
     "imdbId": "tt38873883"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/6lMnIh1QMtrPeQmt6Os8Xo84DVr.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Erik Griffin"
+    ],
+    "homepage": "https://www.netflix.com/title/82132941",
+    "networks": [],
+    "posters": [
+      "/dMmT1IWPEJSSLaklHZi7XyrTVyM.jpg",
+      "/wV2Xq1boSaHCh3RG1AHNNMhmWRV.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1195988,
+        "posterPath": "/hnSCLaB4phSI2B4I3ErUlQ1IGLN.jpg",
+        "title": "Matt Rife: Natural Selection",
+        "type": "movie"
+      },
+      {
+        "id": 624932,
+        "posterPath": "/onTLKNYvTQ7f86LQZEj6EAUmpjt.jpg",
+        "title": "Dave Chappelle: Sticks & Stones",
+        "type": "movie"
+      },
+      {
+        "id": 17159,
+        "posterPath": "/irVU3PHIdg36Rh8tSKnKCdmHLEO.jpg",
+        "title": "Eddie Murphy Raw",
+        "type": "movie"
+      },
+      {
+        "id": 542694,
+        "posterPath": "/copmXyrJzSCyODgcchPgGAjssk7.jpg",
+        "title": "Bert Kreischer: Secret Time",
+        "type": "movie"
+      },
+      {
+        "id": 1244705,
+        "posterPath": "/qiLCOoJoMrheVzbgrurjp57upf8.jpg",
+        "title": "Adam Sandler: Love You",
+        "type": "movie"
+      },
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 1208476,
+        "posterPath": "/i4fbnHXE7qW6AT41xv9XLekvJeZ.jpg",
+        "title": "Ricky Gervais: Armageddon",
+        "type": "movie"
+      },
+      {
+        "id": 459295,
+        "posterPath": "/bvTyPBdS4tiJ4Nv2zPnT9kAjSoD.jpg",
+        "title": "Sarah Silverman: A Speck of Dust",
+        "type": "movie"
+      },
+      {
+        "id": 517596,
+        "posterPath": "/ykIpbOWvqx3Jz6oMFss5ldIVkfU.jpg",
+        "title": "Adam Sandler: 100% Fresh",
+        "type": "movie"
+      },
+      {
+        "id": 1662958,
+        "posterPath": "/7HDsSxJ4Vve54cNmpk7Qtmai77n.jpg",
+        "title": "Louis C.K.: Ridiculous",
+        "type": "movie"
+      },
+      {
+        "id": 355178,
+        "posterPath": "/bZji0NPuue5QkO9K5ypvb4CoRnj.jpg",
+        "title": "Amy Schumer: Live at the Apollo",
+        "type": "movie"
+      },
+      {
+        "id": 198306,
+        "posterPath": "/zaMDxdza6goInr1dnKdRRhIn6Aq.jpg",
+        "title": "Ricky Gervais Live: Animals",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Matt Rife"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -28,17 +122,54 @@
     }
   ],
   "id": 1581729,
-  "keywords": [],
+  "keywords": [
+    "stand-up comedy",
+    "stand-up comedian"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Matt Rife"
+    ],
+    "country": "United States",
+    "director": "Erik Griffin",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt38873883",
+    "imdbRating": 6.5,
+    "imdbVotes": 1076,
+    "language": "English",
+    "plot": "Who is on Matt Rife's naughty or nice list? Find out as the comedian shares his thoughts on gifts, holiday traditions, and more.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTIwZjEwZmQtZjZmZi00YmY5LWFjZTAtY2I1ZDlmMjM5NjFmXkEyXkFqcGc@._V1_QL75_UY562_CR22,0,380,562_.jpg",
+    "rated": "TV-MA",
+    "released": "02 Dec 2025",
+    "runtimeMinutes": 58,
+    "writers": [
+      "Matt Rife"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Matt Rife: Unwrapped - A Christmas Crowd Work Special",
   "overview": "From gifts gone wrong to family tradition fails, Matt Rife turns an unpredictable audience into an unscripted holiday special.",
-  "popularity": 0.8918,
+  "popularity": 0.8253,
   "posterPath": "/dMmT1IWPEJSSLaklHZi7XyrTVyM.jpg",
+  "primaryTrailer": {
+    "key": "H6EY0Ct3bvw",
+    "language": "en",
+    "name": "UNWRAPPED CHRISTMAS SPECIAL | Matt Rife",
+    "official": false,
+    "publishedAt": "2025-12-02",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.4,
   "regionGaps": {
     "AE": {
@@ -71,7 +202,7 @@
     }
   },
   "runtime": 58,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -81,12 +212,15 @@
   "videos": [
     {
       "key": "H6EY0Ct3bvw",
+      "language": "en",
       "name": "UNWRAPPED CHRISTMAS SPECIAL | Matt Rife",
       "official": false,
+      "publishedAt": "2025-12-02",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 16,
+  "voteCount": 17,
   "watchProviders": {
     "AE": {
       "ads": [],

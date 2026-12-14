@@ -85,7 +85,101 @@
     "imdbId": "tt8601738",
     "wikidataId": "Q131612507"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/fzp6cjq1cZ3mylxaJihHuwHANrE.jpg",
+      "/4AqHRR3VKWCecASakkTSxomqka6.jpg",
+      "/pvjDqlB4rKbQuvpszXaaWXFhqoU.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Ted Evans"
+    ],
+    "networks": [],
+    "posters": [
+      "/j9RCAQwz2NPCt89M9xMCooOYtDJ.jpg",
+      "/4MvOgYyWE26TOCJ58FqiGffsSmD.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1338972,
+        "posterPath": "/kIwc4DgHpAQwEKBB6bPEsCRHnNB.jpg",
+        "title": "Pitfall",
+        "type": "movie"
+      },
+      {
+        "id": 527261,
+        "posterPath": "/k6zhpMq1D18PfO2DEauqF9CTTnb.jpg",
+        "title": "The Silence",
+        "type": "movie"
+      },
+      {
+        "id": 1212742,
+        "posterPath": "/5vqK1wbrgmUvqHn6yPt9b6qT9iL.jpg",
+        "title": "The Rule of Jenny Pen",
+        "type": "movie"
+      },
+      {
+        "id": 893086,
+        "posterPath": "/mXJ2xI7B0Z9WxDjyv18anPsOxeE.jpg",
+        "title": "The Good Neighbor",
+        "type": "movie"
+      },
+      {
+        "id": 733156,
+        "posterPath": "/rYCVKmkl1l9tbcCvrDSMERsRpmE.jpg",
+        "title": "Sightless",
+        "type": "movie"
+      },
+      {
+        "id": 376570,
+        "posterPath": "/tyqD4C2vVKrvP3FkFK0GS9IWbTo.jpg",
+        "title": "Hush",
+        "type": "movie"
+      },
+      {
+        "id": 1123278,
+        "posterPath": "/36o8ancoKDKW1sstzMi0YYkQkpU.jpg",
+        "title": "Lazareth",
+        "type": "movie"
+      },
+      {
+        "id": 38150,
+        "posterPath": "/pk6cnJFCZ5mmDKOKESVeXM0j71T.jpg",
+        "title": "Heartless",
+        "type": "movie"
+      },
+      {
+        "id": 9785,
+        "posterPath": "/vSJloUNJSKWJzQ4RbxBFKOA2p2m.jpg",
+        "title": "The Invisible",
+        "type": "movie"
+      },
+      {
+        "id": 56092,
+        "posterPath": "/7U2pwwzvCb0XPIjDcM5Gn9dfrCu.jpg",
+        "title": "Twisted Nerve",
+        "type": "movie"
+      },
+      {
+        "id": 882059,
+        "posterPath": "/25JskXmchcYwj3jHRmcPm738MpB.jpg",
+        "title": "Boy Kills World",
+        "type": "movie"
+      },
+      {
+        "id": 257117,
+        "posterPath": "/sbLeLo1cfJW2ySXslEA6G7y0vb0.jpg",
+        "title": "Blood Punch",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Ted Evans"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -94,7 +188,10 @@
     }
   ],
   "id": 1379418,
-  "keywords": [],
+  "keywords": [
+    "deaf",
+    "based on short film"
+  ],
   "languages": [
     {
       "code": "en",
@@ -103,7 +200,7 @@
   ],
   "originalTitle": "Retreat",
   "overview": "In an isolated deaf community, cracks begin to appear in Matt’s seemingly idyllic world when the arrival of enigmatic outsider Eva forces him to question the realities of his identity. Is Matt prepared to discover what lies beneath the surface of his supposedly utopian community and the costs demanded to maintain it?",
-  "popularity": 0.6176,
+  "popularity": 0.5246,
   "posterPath": "/j9RCAQwz2NPCt89M9xMCooOYtDJ.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -139,7 +236,7 @@
     }
   },
   "runtime": 108,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "The world's first deaf thriller.",
   "theatricalDate": "2027-02-12",

@@ -2543,7 +2543,47 @@
     "twitterId": "jornalnacional",
     "wikidataId": "Q18317"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/m9lBl3aEn2nGt8qHQYL2sIJbvcB.jpg",
+      "/meWAnliwwbNAwzgE8aVJpZlHWux.jpg",
+      "/nNToNE3s7vxvwR6RL8fq3oTaFMc.jpg",
+      "/ngmekOxfGjiTtNbWM5T5U4WvzlS.jpg",
+      "/iZRfmN2p4kUJpWzLuo1cWU678ct.jpg",
+      "/nh0yF0myJNUBpAmXCkJvvLmRkKM.jpg",
+      "/8D0hn7n0xDrPUp5uog2dUR8WNb3.jpg",
+      "/tvu0WzzGYZUxPiFG8EBZePWjJ0e.jpg"
+    ],
+    "creators": [
+      "Armando Nogueira"
+    ],
+    "directors": [],
+    "episodesCount": 11371,
+    "homepage": "http://jornalnacional.globo.com/",
+    "lastAirDate": "2026-10-24",
+    "networks": [
+      "TV Globo"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 651,
+        "posterPath": "/d0wn9btLfygVREA4Fp6Y6HdzqYF.jpg",
+        "title": "60 Minutes",
+        "type": "tv"
+      },
+      {
+        "id": 1738,
+        "posterPath": "/cRqVCZPAzaerPv4ysDrXdkyXZ8M.jpg",
+        "title": "60 Minutes Australia",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 58,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -2560,18 +2600,18 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-30",
-    "episodeNumber": 260,
-    "id": 7197369,
-    "name": "Episode 260",
+    "airDate": "2026-12-19",
+    "episodeNumber": 303,
+    "id": 7197416,
+    "name": "Episode 303",
     "overview": "",
     "seasonNumber": 58
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-10-31",
-    "episodeNumber": 261,
-    "id": 7197370,
-    "name": "Episode 261",
+    "airDate": "2026-12-21",
+    "episodeNumber": 304,
+    "id": 7197417,
+    "name": "Episode 304",
     "overview": "",
     "seasonNumber": 58
   },
@@ -2600,8 +2640,9 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "Jornal Nacional",
   "overview": "Jornal Nacional is a Brazilian Emmy-winning primetime news program aired by Rede Globo since September 1, 1969. It was the first news program broadcast live by a television network throughout Brazil.",
-  "popularity": 81.5546,
+  "popularity": 113.4289,
   "posterPath": "/g0x9tcHp8SV8UH4yq40g5zu6phu.jpg",
+  "primaryTrailer": null,
   "rating": 7,
   "regionGaps": {
     "AE": {
@@ -2640,7 +2681,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1969-09-01",

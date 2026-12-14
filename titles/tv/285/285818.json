@@ -60,6 +60,18 @@
       "id": 1057990,
       "name": "Yui Ogura",
       "profilePath": "/vUuyLWde2CEd5G0oqeEzzFE6qqA.jpg"
+    },
+    {
+      "character": "Yui Rorikawa (voice)",
+      "id": 1072776,
+      "name": "Ayana Taketatsu",
+      "profilePath": "/7p9BhK5EZtHvXWhFa1WejhoNst3.jpg"
+    },
+    {
+      "character": "Ryoko Reizen (voice)",
+      "id": 1123401,
+      "name": "Yu Kobayashi",
+      "profilePath": "/p3OKrnliz2C8ub14Pn5pN3T8Q9B.jpg"
     }
   ],
   "companies": [
@@ -93,6 +105,80 @@
     {
       "code": "JP",
       "name": "Japan"
+    }
+  ],
+  "crew": [
+    {
+      "id": 3370855,
+      "job": "Producer",
+      "name": "Yutaka Suwa",
+      "profilePath": "/e0NWxfCpDfPBuvcWjFPTiP1FrMz.jpg"
+    },
+    {
+      "id": 5928979,
+      "job": "Producer",
+      "name": "Kaya Igarashi",
+      "profilePath": null
+    },
+    {
+      "id": 3531822,
+      "job": "Producer",
+      "name": "Tsutomu Tachibana",
+      "profilePath": null
+    },
+    {
+      "id": 3375557,
+      "job": "Producer",
+      "name": "Nobuhiko Kurosu",
+      "profilePath": null
+    },
+    {
+      "id": 2102828,
+      "job": "Producer",
+      "name": "Fumihiro Ozawa",
+      "profilePath": null
+    },
+    {
+      "id": 1535742,
+      "job": "Executive Producer",
+      "name": "Tsuneo Takechi",
+      "profilePath": null
+    },
+    {
+      "id": 3353287,
+      "job": "Executive Producer",
+      "name": "Emiko Iijima",
+      "profilePath": null
+    },
+    {
+      "id": 2393577,
+      "job": "Executive Producer",
+      "name": "Shin Furukawa",
+      "profilePath": null
+    },
+    {
+      "id": 5549182,
+      "job": "Executive Producer",
+      "name": "Tsutomu Kato",
+      "profilePath": null
+    },
+    {
+      "id": 2018339,
+      "job": "Director of Photography",
+      "name": "Shigeki Asakawa",
+      "profilePath": "/lKAIPnLquPnKJ1X1JjCAGmAnSnr.jpg"
+    },
+    {
+      "id": 1182783,
+      "job": "Editor",
+      "name": "Masato Yoshitake",
+      "profilePath": null
+    },
+    {
+      "id": 3499800,
+      "job": "Original Music Composer",
+      "name": "Shuhei Mutsuki",
+      "profilePath": "/bcyOeyDrIYwDpAYbqFUddeQqzAA.jpg"
     }
   ],
   "digitalDate": "2026-04-05",
@@ -194,14 +280,117 @@
         "stillPath": "/qPfxBPTGH8QuUr1acuYdHORH4YN.jpg",
         "voteAverage": 8
       }
-    ]
+    ],
+    "2": []
   },
   "externalIds": {
     "imdbId": "tt37729351",
     "twitterId": "Kanan_Choroi",
     "wikidataId": "Q133873393"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/mCJWUo6Np2y5daruzt7fhh5TiIA.jpg",
+      "/n66qRDYmZ2fmyAC9IFzcSZULAAN.jpg",
+      "/2TKWbaExKNf7lzcajTcTZ6wErys.jpg",
+      "/cd6t2N7woyt1HUkpAnxJnntBDfL.jpg",
+      "/ivvNPySFYbMOplZrfjWDjLLxt2h.jpg",
+      "/t5SDcaf6tQN734q611lxoHv1z6o.jpg",
+      "/RbYYTcOMbVl0S5ee85pBBm9zwk.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 12,
+    "homepage": "https://kanachoro-anime.com",
+    "lastAirDate": "2026-06-21",
+    "networks": [
+      "TOKYO MX",
+      "BS11"
+    ],
+    "posters": [
+      "/dtHxVfPw44U1FqODiIu3LTC2x0x.jpg",
+      "/sNZ9C1wFlWcdq0UiWAVN4ziERMr.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 194774,
+        "posterPath": "/gozUDZOZZq19vcnnP95eU5MINoa.jpg",
+        "title": "Vermeil in Gold",
+        "type": "tv"
+      },
+      {
+        "id": 42786,
+        "posterPath": "/fNT2SVbYfHQ1UyRIrHqbOUuXEWF.jpg",
+        "title": "Ah My Buddha!!",
+        "type": "tv"
+      },
+      {
+        "id": 61423,
+        "posterPath": "/a3tXVmSvkMRu9OyJhAfxt0zIE7r.jpg",
+        "title": "When Supernatural Battles Became Commonplace",
+        "type": "tv"
+      },
+      {
+        "id": 233408,
+        "posterPath": "/6qtqmilWKwgbcz7l31aTvj7Edmu.jpg",
+        "title": "After-school Hanako-kun",
+        "type": "tv"
+      },
+      {
+        "id": 34742,
+        "posterPath": "/vsWNCisRhrBbUaTR56qCk6pLsEn.jpg",
+        "title": "To Love Ru",
+        "type": "tv"
+      },
+      {
+        "id": 38112,
+        "posterPath": "/zAdiOfxntBDbY3GSr17Q8vUQxE6.jpg",
+        "title": "The Qwaser of Stigmata",
+        "type": "tv"
+      },
+      {
+        "id": 87432,
+        "posterPath": "/4D9vJBLHl8VMnZVLS71DYSFBKIc.jpg",
+        "title": "We Never Learn: BOKUBEN",
+        "type": "tv"
+      },
+      {
+        "id": 134742,
+        "posterPath": "/xf3k3EZzGWCpO68LWFgI8boryw5.jpg",
+        "title": "CLASSROOM FOR HEROES",
+        "type": "tv"
+      },
+      {
+        "id": 95269,
+        "posterPath": "/h1X1G8Q9Ba9Vy1YIgXHduenP8nv.jpg",
+        "title": "Toilet-Bound Hanako-kun",
+        "type": "tv"
+      },
+      {
+        "id": 38806,
+        "posterPath": "/xXXzkVXra7sbf8m9T12KLWYNAXM.jpg",
+        "title": "Kemonozume",
+        "type": "tv"
+      },
+      {
+        "id": 96120,
+        "posterPath": "/myqtIeEhLxtU5eOfv0tjRhoLod8.jpg",
+        "title": "SUPER HxEROS",
+        "type": "tv"
+      },
+      {
+        "id": 60833,
+        "posterPath": "/4mJpMjdghHo4LfvmP1q1mubkEvl.jpg",
+        "title": "The Irregular at Magic High School",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 2,
+    "writers": []
+  },
+  "fetchedAt": 1798305258650,
   "gapDays": null,
   "genres": [
     {
@@ -218,7 +407,15 @@
     }
   ],
   "id": 285818,
-  "keywords": [],
+  "keywords": [
+    "supernatural",
+    "romcom",
+    "school",
+    "based on manga",
+    "ecchi",
+    "shounen",
+    "anime"
+  ],
   "languages": [
     {
       "code": "ja",
@@ -234,10 +431,36 @@
     "seasonNumber": 1
   },
   "nextEpisodeToAir": null,
+  "omdb": {
+    "actors": [],
+    "country": "Japan",
+    "fetchedAt": 1798305319622,
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Romance"
+    ],
+    "imdbId": "tt37729351",
+    "language": "Japanese",
+    "totalSeasons": "1",
+    "writers": [],
+    "year": "2026–"
+  },
+  "omdbCheckedAt": 1798305319622,
   "originalTitle": "カナン様はあくまでチョロい",
   "overview": "Kanan the “Gourmet Devil” has descended upon the human world with one goal: to gorge herself on youthful souls. Her first target is high schooler Youji Kyougi—except her plan backfires horribly! Instead of her meal, he’s now her…boyfriend?! Even though she’s lived for thousands of years, Kanan has never known love! Can a devil survive the dangers of dates, hand-holding, and her very first romance?",
+  "popularity": 15.4436,
   "posterPath": "/dtHxVfPw44U1FqODiIu3LTC2x0x.jpg",
-  "rating": 7.1,
+  "primaryTrailer": {
+    "key": "y6whkkkv6kU",
+    "language": "en",
+    "name": "Official Trailer [Subtitled]",
+    "official": true,
+    "publishedAt": "2026-03-24T16:01:28.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 7.2,
   "regionGaps": {
     "AE": {
       "digitalDate": "2026-04-05",
@@ -275,7 +498,7 @@
     }
   },
   "runtime": 24,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2026-04-05",
@@ -284,6 +507,14 @@
       "overview": "",
       "posterPath": "/sNZ9C1wFlWcdq0UiWAVN4ziERMr.jpg",
       "seasonNumber": 1
+    },
+    {
+      "airDate": null,
+      "episodeCount": 0,
+      "name": "2 EASY",
+      "overview": "",
+      "posterPath": "/bC6q8KFAxwvYkIuQN1jkKW8o2V7.jpg",
+      "seasonNumber": 2
     }
   ],
   "status": "Returning Series",
@@ -295,12 +526,15 @@
   "videos": [
     {
       "key": "y6whkkkv6kU",
+      "language": "en",
       "name": "Official Trailer [Subtitled]",
       "official": true,
+      "publishedAt": "2026-03-24T16:01:28.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 19,
+  "voteCount": 22,
   "watchProviders": {
     "AE": {
       "ads": [],
@@ -313,7 +547,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/285818/watch?locale=AE",
+      "link": "https://www.themoviedb.org/tv/285818-kanan-yang-haakumadechiyoroi/watch?locale=AE",
       "rent": []
     },
     "GB": {
@@ -338,7 +572,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/285818/watch?locale=GB",
+      "link": "https://www.themoviedb.org/tv/285818-kanan-yang-haakumadechiyoroi/watch?locale=GB",
       "rent": []
     },
     "US": {
@@ -373,7 +607,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/285818/watch?locale=US",
+      "link": "https://www.themoviedb.org/tv/285818-kanan-yang-haakumadechiyoroi/watch?locale=US",
       "rent": []
     }
   }

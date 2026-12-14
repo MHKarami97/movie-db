@@ -36,14 +36,108 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2025-12-01",
   "externalIds": {
     "imdbId": "tt38588187"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/5PHVwLWEQrXxoklvV7Ja75pY09L.jpg",
+      "/xczEESRAXiOKynGO77jMfbg3DXm.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Gabe Torres"
+    ],
+    "networks": [],
+    "posters": [
+      "/oCTU4hO9TT4SGJfDYqlzsyQoIln.jpg",
+      "/9xavnPnl69h0cibdegIfZgSXGSu.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 1723460,
+        "posterPath": "/9CmyFXKqQRVbGGxyJE6kp7fhrHa.jpg",
+        "title": "A Toxic Love Story",
+        "type": "movie"
+      },
+      {
+        "id": 115189,
+        "posterPath": "/n1piaZaulT4iV1YUouCox1Syzck.jpg",
+        "title": "Louis Theroux: Twilight of the Porn Stars",
+        "type": "movie"
+      },
+      {
+        "id": 1758536,
+        "posterPath": "/8MmN3JmgscGiAP3bUlrc2rLsGDq.jpg",
+        "title": "The Widower: 'Til Death Do Us Part",
+        "type": "movie"
+      },
+      {
+        "id": 464593,
+        "posterPath": "/7uZdJrpFDrsUddy5mG17lDBNxGx.jpg",
+        "title": "Earth: One Amazing Day",
+        "type": "movie"
+      },
+      {
+        "id": 53367,
+        "posterPath": "/71HnWfOoUwHAlBzPHG5HYxPSmsE.jpg",
+        "title": "Charlie: The Life and Art of Charles Chaplin",
+        "type": "movie"
+      },
+      {
+        "id": 373441,
+        "posterPath": "/ng7aABnVoUp9dUHv92E3Uo5nqul.jpg",
+        "title": "Jim: The James Foley Story",
+        "type": "movie"
+      },
+      {
+        "id": 380808,
+        "posterPath": "/xwQVkRJGCH59jGNPR78Aw8wzyZg.jpg",
+        "title": "Zero Days",
+        "type": "movie"
+      },
+      {
+        "id": 17171,
+        "posterPath": "/ffVOu6srqlCfppp69sKfnydt27T.jpg",
+        "title": "The Assassination of Jesse James: Death of an Outlaw",
+        "type": "movie"
+      },
+      {
+        "id": 17244,
+        "posterPath": "/5Ku4Sn0piPBSm24CC2B5CI3VMuN.jpg",
+        "title": "Behind the Planet of the Apes",
+        "type": "movie"
+      },
+      {
+        "id": 69480,
+        "posterPath": "/eTjP19ezcIb2fMLOgjWheBVcGV.jpg",
+        "title": "Tabloid",
+        "type": "movie"
+      },
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Maria Berry",
+      "David Paulides"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -52,17 +146,55 @@
     }
   ],
   "id": 1558396,
-  "keywords": [],
+  "keywords": [
+    "bigfoot"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Robert Alley",
+      "Connie Brinker",
+      "Tim Burchett"
+    ],
+    "country": "United States",
+    "director": "Gabe Torres",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Documentary"
+    ],
+    "imdbId": "tt38588187",
+    "imdbRating": 7.5,
+    "imdbVotes": 356,
+    "language": "English",
+    "plot": "Explores the mystery surrounding the creature, blending advanced science and storytelling, featuring evidence that challenges perceptions between folklore and reality, by Dave Paulides.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzNjM2JiNTgtNjI0My00ZWQwLWFiM2ItODUwZGM3YTZiZTU1XkEyXkFqcGc@._V1_QL75_UY562_CR21,0,380,562_.jpg",
+    "released": "01 Dec 2025",
+    "runtimeMinutes": 98,
+    "writers": [
+      "Maria Berry",
+      "David Paulides"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "American Sasquatch: Man, Myth or Monster",
   "overview": "American Sasquatch: Man, Myth, or Monster takes audiences on a groundbreaking investigation into one of the world's greatest mysteries. Created by former police detective and best-selling author of the Missing 411 series, Dave Paulides, the film combines cutting-edge science with gripping storytelling - from quantum physics and advanced DNA analysis to the insights of PhD researchers and respected institutions. With startling evidence that blurs the line between folklore and reality, viewers are invited to confront compelling facts that may forever change how we see the legendary hairy biped.",
-  "popularity": 0.6678,
+  "popularity": 0.5965,
   "posterPath": "/oCTU4hO9TT4SGJfDYqlzsyQoIln.jpg",
+  "primaryTrailer": {
+    "key": "mluzEIM469Y",
+    "language": "en",
+    "name": "American Sasquatch- Man, Myth or Monster- Trailer,",
+    "official": false,
+    "publishedAt": "2025-10-06",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7.6,
   "regionGaps": {
     "AE": {
@@ -92,7 +224,7 @@
     }
   },
   "runtime": 98,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -102,8 +234,11 @@
   "videos": [
     {
       "key": "mluzEIM469Y",
+      "language": "en",
       "name": "American Sasquatch- Man, Myth or Monster- Trailer,",
       "official": false,
+      "publishedAt": "2025-10-06",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

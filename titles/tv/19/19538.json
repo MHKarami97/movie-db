@@ -466,7 +466,109 @@
     "twitterId": "showdavida",
     "wikidataId": "Q2591483"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/b8VGbwQNwV0YYq8A8ixKEZ6sJaQ.jpg",
+      "/jmtjaqdHbDRqdFsZDbzLHavE5VY.jpg",
+      "/3KXeEjafIF8sdbyPuqQDn4twYhm.jpg",
+      "/wDJFZKrkNyQ0YSt72tBk7xYRGzQ.jpg",
+      "/ddheao5imCoTaKAzOtNCTyCFjIL.jpg",
+      "/yRsqwI2OtmIhIYgw6DnDq78dy5N.jpg",
+      "/vCzhRoojzsl7ZVRWV796afl8pJC.jpg",
+      "/1YMmWgCCiZXQi8zR1OkF7GBnLwj.jpg"
+    ],
+    "creators": [
+      "Walter Clark",
+      "Mauro Borja Lopes",
+      "Boni"
+    ],
+    "directors": [],
+    "episodesCount": 2786,
+    "homepage": "https://g1.globo.com/fantastico/",
+    "lastAirDate": "2026-10-25",
+    "networks": [
+      "TV Globo"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 4384,
+        "posterPath": "/9hlfC6LHVRJ2ekIWYG8FTttIYmQ.jpg",
+        "title": "Frontline",
+        "type": "tv"
+      },
+      {
+        "id": 2035,
+        "posterPath": "/7PeIlDjm9KviwuXMmvc7w5RGGNm.jpg",
+        "title": "20/20",
+        "type": "tv"
+      },
+      {
+        "id": 3719,
+        "posterPath": "/kniPe4BLIcj2WnErZcFeHo50q6B.jpg",
+        "title": "48 Hours",
+        "type": "tv"
+      },
+      {
+        "id": 48552,
+        "posterPath": "/iyUbcAWYcCt6qoKNiqNQkrnUrwF.jpg",
+        "title": "VICE",
+        "type": "tv"
+      },
+      {
+        "id": 78,
+        "posterPath": "/xj9zonhdomfBpEhZQmAON5u3CiB.jpg",
+        "title": "Dateline",
+        "type": "tv"
+      },
+      {
+        "id": 79746,
+        "posterPath": "/4iiV2Fh4EA5of5B9Wtgllu0WDWA.jpg",
+        "title": "Explained",
+        "type": "tv"
+      },
+      {
+        "id": 105763,
+        "posterPath": "/rNLd1pJZiDMWtuy09Agy1Aggurz.jpg",
+        "title": "The New York Times Presents",
+        "type": "tv"
+      },
+      {
+        "id": 113085,
+        "posterPath": "/lo2RNy38zs422CaOCUcuaqMmZdc.jpg",
+        "title": "History's Greatest Mysteries",
+        "type": "tv"
+      },
+      {
+        "id": 1056,
+        "posterPath": "/3TAO5VgSyICVTL5Hvv6L4V12nig.jpg",
+        "title": "Doctor Who Confidential",
+        "type": "tv"
+      },
+      {
+        "id": 38122,
+        "posterPath": "/iJsBQRZoEehX8biph7XkkFjtoM2.jpg",
+        "title": "Mysteries at the Museum",
+        "type": "tv"
+      },
+      {
+        "id": 83247,
+        "posterPath": "/35sVWjQKLdJpxtTuHI79pW4e5IC.jpg",
+        "title": "Haunted",
+        "type": "tv"
+      },
+      {
+        "id": 62168,
+        "posterPath": "/muHEJ1WXKcos0LF4TsOOrV41D9Q.jpg",
+        "title": "Homicide Hunter: Lt Joe Kenda",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 54,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -479,7 +581,13 @@
     }
   ],
   "id": 19538,
-  "keywords": [],
+  "keywords": [
+    "interview",
+    "news report",
+    "investigative journalism",
+    "news broadcaster",
+    "jornalism"
+  ],
   "languages": [
     {
       "code": "pt",
@@ -487,18 +595,18 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-25",
-    "episodeNumber": 43,
-    "id": 7260610,
-    "name": "Episode 43",
+    "airDate": "2026-12-13",
+    "episodeNumber": 50,
+    "id": 7260619,
+    "name": "Episode 50",
     "overview": "",
     "seasonNumber": 54
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-01",
-    "episodeNumber": 44,
-    "id": 7260611,
-    "name": "Episode 44",
+    "airDate": "2026-12-20",
+    "episodeNumber": 51,
+    "id": 7260620,
+    "name": "Episode 51",
     "overview": "",
     "seasonNumber": 54
   },
@@ -528,8 +636,9 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "Fantástico",
   "overview": "'Fantástico' is a journalistic program shown on Sundays, presented by Poliana Abritta and Maju Coutinho. Every week, he presents special reports, shows and various paintings.",
-  "popularity": 61.0861,
+  "popularity": 88.8635,
   "posterPath": "/8N6BBpC561JHXULRzGzFzJGBV14.jpg",
+  "primaryTrailer": null,
   "rating": 8.4,
   "regionGaps": {
     "AE": {
@@ -568,7 +677,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1973-08-05",

@@ -59,7 +59,25 @@
       "character": "",
       "id": 83266,
       "name": "Cezary Pazura",
-      "profilePath": "/rkOI9n6zhTKqZXbFWJnyD4RvKGA.jpg"
+      "profilePath": "/l1XAe6DKyAUXzqSgErl3BDeSF8r.jpg"
+    },
+    {
+      "character": "",
+      "id": 136642,
+      "name": "Sebastian Stankiewicz",
+      "profilePath": "/hLN0Ca09KwQOFLZLPIEzgTIbqqg.jpg"
+    },
+    {
+      "character": "",
+      "id": 1139026,
+      "name": "Bohdan Łazuka",
+      "profilePath": "/xk0rNLFgMz4ZUjjhJ5LHPGCvZRa.jpg"
+    },
+    {
+      "character": "",
+      "id": 1140894,
+      "name": "Grzegorz Heromiński",
+      "profilePath": "/ugqMN6nEt8GLQ1dmkijyY9nXaVZ.jpg"
     }
   ],
   "companies": [
@@ -100,7 +118,101 @@
     "facebookId": "dalej.jazda",
     "imdbId": "tt39371145"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/bL78ni6mUTBOUhtXPu2Im5FfNmE.jpg"
+    ],
+    "collection": "Dalej jazda! - Kolekcja",
+    "creators": [],
+    "directors": [
+      "Mariusz Kuczewski"
+    ],
+    "networks": [],
+    "posters": [
+      "/p09wrcxC0jlaSFEo2B6ktaOg5os.jpg",
+      "/aoMEQbYMfFx8i8rHKFdLrVRXyDV.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 800301,
+        "posterPath": "/uJJYCo87r6qtsaTRENatoYuE9pI.jpg",
+        "title": "What's Love Got to Do with It?",
+        "type": "movie"
+      },
+      {
+        "id": 627103,
+        "posterPath": "/5NyNfNop1gOLapYUdCA2VwCwbvk.jpg",
+        "title": "Love, Weddings & Other Disasters",
+        "type": "movie"
+      },
+      {
+        "id": 982939,
+        "posterPath": "/aalVJiTZ72CBy5FcdrkCzKeQ1rq.jpg",
+        "title": "Heart Parade",
+        "type": "movie"
+      },
+      {
+        "id": 344123,
+        "posterPath": "/sBdSYs5IVVigcoFPImFopbQO9c4.jpg",
+        "title": "Perfect Match",
+        "type": "movie"
+      },
+      {
+        "id": 36515,
+        "posterPath": "/fEKnwl4m8DRn7MkAqWIt6RN2y67.jpg",
+        "title": "The Prince & Me 4: The Elephant Adventure",
+        "type": "movie"
+      },
+      {
+        "id": 523773,
+        "posterPath": "/vdSSmzYKqViKH7mkQwgOVSALrOO.jpg",
+        "title": "Little Italy",
+        "type": "movie"
+      },
+      {
+        "id": 11003,
+        "posterPath": "/zVvyTrcZQb7kC2DPDzyo25WcxXp.jpg",
+        "title": "The Wedding Singer",
+        "type": "movie"
+      },
+      {
+        "id": 14845,
+        "posterPath": "/dg5kX6v4xbGL0FtNyELGb7wDt9b.jpg",
+        "title": "Gray Matters",
+        "type": "movie"
+      },
+      {
+        "id": 1323475,
+        "posterPath": "/a66w2eVNFHMgevJlw0d6f4TTrrD.jpg",
+        "title": "Champagne Problems",
+        "type": "movie"
+      },
+      {
+        "id": 615904,
+        "posterPath": "/ko1JVbGj4bT8IhCWqjBQ6ZtF2t.jpg",
+        "title": "Marry Me",
+        "type": "movie"
+      },
+      {
+        "id": 28289,
+        "posterPath": "/oabi6jdkxP3KHMNywKn6nQeDzQZ.jpg",
+        "title": "Cactus Flower",
+        "type": "movie"
+      },
+      {
+        "id": 166879,
+        "posterPath": "/quw2cNXialcL4PIirf38w98d7Si.jpg",
+        "title": "One Small Hitch",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Mariusz Kuczewski",
+      "Marcin Baczyński"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -113,17 +225,47 @@
     }
   ],
   "id": 1575690,
-  "keywords": [],
+  "keywords": [
+    "wedding",
+    "old people"
+  ],
   "languages": [
     {
       "code": "pl",
       "name": "Polish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Mariusz Drezek",
+      "Bartlomiej Firlet",
+      "Marian Opania"
+    ],
+    "country": "Poland",
+    "director": "Mariusz Kuczewski",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt39371145",
+    "imdbVotes": 19,
+    "language": "Polish",
+    "plot": "Senior couple Joziek and Ela Gugulak plan to marry after decades together. When the bride vanishes, wedding prep becomes a journey through family history, testing their love while younger relatives face romantic challenges of thei...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTk4Yjc4ZDUtYjg4Zi00YzczLTlkMmUtNjQzNzg0NmQ5ZDAyXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "06 Feb 2026",
+    "runtimeMinutes": 103,
+    "writers": [
+      "Marcin Baczynski",
+      "Mariusz Kuczewski"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Dalej jazda! 2",
   "overview": "Senior couple Józef and Elżbieta Gugulak plan to marry after decades together. When the bride vanishes, wedding prep becomes a journey through family history, testing their love while younger relatives face romantic challenges of their own.",
-  "popularity": 0.7257,
+  "popularity": 1.0377,
   "posterPath": "/p09wrcxC0jlaSFEo2B6ktaOg5os.jpg",
+  "primaryTrailer": null,
   "rating": 5.8,
   "regionGaps": {
     "AE": {
@@ -153,7 +295,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

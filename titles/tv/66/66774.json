@@ -4,7 +4,7 @@
   "companies": [
     {
       "id": 58398,
-      "logoPath": null,
+      "logoPath": "/nufnUKVvkggBbeTA5BjjcN6d6os.png",
       "name": "Disney Digital Network"
     },
     {
@@ -16,7 +16,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2010-09-26",
@@ -27,7 +27,106 @@
     "twitterId": "erbofhistory",
     "wikidataId": "Q1058740"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/1yF4JnCSSB3AG3pdxkAPnUh12Ws.jpg"
+    ],
+    "certification": "NR",
+    "creators": [
+      "Lloyd Ahlquist",
+      "Peter Shukoff"
+    ],
+    "directors": [],
+    "episodesCount": 91,
+    "homepage": "https://www.erbofhistory.com",
+    "lastAirDate": "2026-08-21",
+    "networks": [
+      "YouTube"
+    ],
+    "posters": [
+      "/4qXok4hvDCdzyp4JoJ82WByHToh.jpg",
+      "/wMWzfXixr1NuRGICemcH4zCiwIR.jpg",
+      "/msKBkISk9vGP3AykHV6OXHluw5R.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1892,
+        "posterPath": "/fJXzwxCVr2TEkhhKRKcih9o5DYK.jpg",
+        "title": "The Fresh Prince of Bel-Air",
+        "type": "tv"
+      },
+      {
+        "id": 255,
+        "posterPath": "/dVlsQzfxewEdHpu7SiVUpRAVNyU.jpg",
+        "title": "Hi Hi Puffy AmiYumi",
+        "type": "tv"
+      },
+      {
+        "id": 11089,
+        "posterPath": "/gewfnFndT4mgtgR3zPrGLsBTdZE.jpg",
+        "title": "Mock the Week",
+        "type": "tv"
+      },
+      {
+        "id": 2299,
+        "posterPath": "/9I00u4M54u5tulUQT6qVFOZKMvt.jpg",
+        "title": "Nick Cannon Presents: Wild 'N Out",
+        "type": "tv"
+      },
+      {
+        "id": 107124,
+        "posterPath": "/wmPZzLov9OhiknK4jW4qE6mgvHf.jpg",
+        "title": "Animaniacs",
+        "type": "tv"
+      },
+      {
+        "id": 9907,
+        "posterPath": "/4H5diUE5bKp9dxcisJ3wbZzvAg7.jpg",
+        "title": "Chowder",
+        "type": "tv"
+      },
+      {
+        "id": 17572,
+        "posterPath": "/fkkpMA6EBCxwVP7niDeJVlRACp3.jpg",
+        "title": "Kick Buttowski: Suburban Daredevil",
+        "type": "tv"
+      },
+      {
+        "id": 245,
+        "posterPath": "/uPtzc6MbPxeFdIO55Kd6QiiEIdH.jpg",
+        "title": "The Brittas Empire",
+        "type": "tv"
+      },
+      {
+        "id": 2455,
+        "posterPath": "/jxfsNMQxlgsoUoLOTF4CB6s5gxO.jpg",
+        "title": "Coach",
+        "type": "tv"
+      },
+      {
+        "id": 981,
+        "posterPath": "/l2ovIZjDq2PelProVtBXmK2SkkY.jpg",
+        "title": "The Danny Thomas Show",
+        "type": "tv"
+      },
+      {
+        "id": 75,
+        "posterPath": "/ulm7wLxyxDNO8kEe12oTM5efWfb.jpg",
+        "title": "Two Guys and a Girl",
+        "type": "tv"
+      },
+      {
+        "id": 2567,
+        "posterPath": "/beKLNtsDRR6EmNCKp7KOTdztL4j.jpg",
+        "title": "Hercules",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 7,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -36,7 +135,12 @@
     }
   ],
   "id": 66774,
-  "keywords": [],
+  "keywords": [
+    "pop culture",
+    "historical figure",
+    "battle",
+    "rap"
+  ],
   "languages": [
     {
       "code": "en",
@@ -79,8 +183,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Epic Rap Battles of History",
   "overview": "Pitting notable historical and pop culture figures, real and fictional, against one another in a rap battle format.",
-  "popularity": 30.3689,
+  "popularity": 15.1468,
   "posterPath": "/4qXok4hvDCdzyp4JoJ82WByHToh.jpg",
+  "primaryTrailer": null,
   "rating": 7.2,
   "regionGaps": {
     "AE": {
@@ -119,7 +224,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2010-11-10",
@@ -193,6 +298,6 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 42,
+  "voteCount": 45,
   "watchProviders": {}
 }

@@ -29,7 +29,94 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Felix Kruis"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 12649,
+        "posterPath": "/dHSIXGVmLHsPeWdfyVe8J1eZCFS.jpg",
+        "title": "The Mouse That Roared",
+        "type": "movie"
+      },
+      {
+        "id": 14244,
+        "posterPath": "/cIuIOVRl558GziBkX3GbpsVGaik.jpg",
+        "title": "Chris Rock: Kill the Messenger",
+        "type": "movie"
+      },
+      {
+        "id": 306943,
+        "posterPath": "/44jotbmLRwHSIcd4wVAYCVmli8D.jpg",
+        "title": "The Outcasts",
+        "type": "movie"
+      },
+      {
+        "id": 1341138,
+        "posterPath": "/uhx4YjT9YbSxrKVE7GWJdjI412J.jpg",
+        "title": "Spa Weekend",
+        "type": "movie"
+      },
+      {
+        "id": 18809,
+        "posterPath": "/lQCwcT9M0h1DcHMjEWBK3zL6s2G.jpg",
+        "title": "How to Irritate People",
+        "type": "movie"
+      },
+      {
+        "id": 444705,
+        "posterPath": "/lFGP9COk4X3sBqrkUpbQ78GdnZm.jpg",
+        "title": "Dave Chappelle: The Age of Spin",
+        "type": "movie"
+      },
+      {
+        "id": 119738,
+        "posterPath": "/lR1ssqRzslQx9WtTOKnfgqbNB1y.jpg",
+        "title": "Thunderstruck",
+        "type": "movie"
+      },
+      {
+        "id": 505159,
+        "posterPath": "/AdL5Vu9GcBlyC9T9bowojEOFs8X.jpg",
+        "title": "Chris Rock: Tamborine",
+        "type": "movie"
+      },
+      {
+        "id": 28333,
+        "posterPath": "/c15TotHYrXPZSzjZCBfbup3fz4V.jpg",
+        "title": "The Ladies Man",
+        "type": "movie"
+      },
+      {
+        "id": 74510,
+        "posterPath": "/jk7C5sIDHSGiJjBQz6bmPNP1WOF.jpg",
+        "title": "Kevin Hart: Laugh at My Pain",
+        "type": "movie"
+      },
+      {
+        "id": 444706,
+        "posterPath": "/jaHuxnzJy616w4Muv2NxZgQ9fUu.jpg",
+        "title": "Dave Chappelle: Deep in the Heart of Texas",
+        "type": "movie"
+      },
+      {
+        "id": 220153,
+        "posterPath": "/ujAXTyuFXmPrfw1Jvt3iM37cHl9.jpg",
+        "title": "Iliza Shlesinger: War Paint",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Felix Kruis"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -38,7 +125,9 @@
     }
   ],
   "id": 1808459,
-  "keywords": [],
+  "keywords": [
+    "satire"
+  ],
   "languages": [
     {
       "code": "de",
@@ -47,8 +136,9 @@
   ],
   "originalTitle": "Philipp Lahm",
   "overview": "An anti-biopic, an essayistic satire on the spirit of life in Germany during the 2000s and 2010s, a grotesque take on the “normal state of affairs,” a ruthless analysis of the Merkel era, and much more - Philipp Lahm beyond soccer.",
-  "popularity": 0.2101,
+  "popularity": 0.251,
   "posterPath": null,
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -74,7 +164,7 @@
   },
   "releaseDates": {},
   "runtime": 81,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": null,

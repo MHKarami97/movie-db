@@ -9,7 +9,7 @@
     },
     {
       "id": 142529,
-      "logoPath": null,
+      "logoPath": "/ghNBahQNFjRWaczIf6iGYrMjpaK.png",
       "name": "Fox Studios Australia"
     }
   ],
@@ -20,7 +20,7 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2012-04-15",
@@ -171,7 +171,111 @@
     "twitterId": "TheVoiceAU",
     "wikidataId": "Q3282955"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/4aMloZsGvZaLegsZrKsoQzeYGGJ.jpg",
+      "/uuDksT6JDTnuKhLguFUxjU5z2o2.jpg",
+      "/pJ5jINfsVuNMHmuFrxXr5aAbvL1.jpg",
+      "/sjmrwVdhUEz7apAzKXQ5u5mDpLi.jpg",
+      "/mCNacutElZha0eIXvVGvBrpW2DT.jpg",
+      "/AmyRppGpO3U5SDNVjumkF92Bl2x.jpg",
+      "/wCLvNepPaapHsJLKHRcX2Kq1oIA.jpg"
+    ],
+    "certification": "NR",
+    "creators": [
+      "John de Mol"
+    ],
+    "directors": [],
+    "episodesCount": 276,
+    "homepage": "http://www.thevoice.com.au",
+    "lastAirDate": "2026-09-27",
+    "networks": [
+      "Seven Network"
+    ],
+    "posters": [
+      "/t79aBTcPC4vEeeDMv8cWE9tnVwe.jpg",
+      "/fNkkTZyUYZQTzu91Lif6SFrnLl7.jpg",
+      "/2vvRsGbPbVefByM2h8cdYKLLK2x.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 37678,
+        "posterPath": "/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
+        "title": "The Voice",
+        "type": "tv"
+      },
+      {
+        "id": 80079,
+        "posterPath": "/wGOxv5fCxdQ8pfyR2A2X7Vv0d4d.jpg",
+        "title": "American Idol",
+        "type": "tv"
+      },
+      {
+        "id": 35268,
+        "posterPath": "/cWMV3cY96ieuimjP7pdAnOUKDI7.jpg",
+        "title": "The Glee Project",
+        "type": "tv"
+      },
+      {
+        "id": 84910,
+        "posterPath": "/sT0TpxenCsghbRZ7NiEJg2ubzZx.jpg",
+        "title": "The Masked Singer",
+        "type": "tv"
+      },
+      {
+        "id": 1508,
+        "posterPath": "/iisHVZ6we56PE4BcV1csB46SbiG.jpg",
+        "title": "Dancing with the Stars",
+        "type": "tv"
+      },
+      {
+        "id": 204082,
+        "posterPath": "/eAjXAgdjPMZH9Ugub7XYPowFoS1.jpg",
+        "title": "Squid Game: The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 62,
+        "posterPath": "/A8pSOaknOrNCPRssEyRYsHCRLZ3.jpg",
+        "title": "The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 71957,
+        "posterPath": "/syR1jnNWkCBKVjPXA2FmCcdXxJI.jpg",
+        "title": "World of Dance",
+        "type": "tv"
+      },
+      {
+        "id": 249522,
+        "posterPath": "/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
+        "title": "Beast Games",
+        "type": "tv"
+      },
+      {
+        "id": 30810,
+        "posterPath": "/dZCnPXsQnRtK7meIDnHL9T4HkYo.jpg",
+        "title": "Pointless",
+        "type": "tv"
+      },
+      {
+        "id": 17404,
+        "posterPath": "/x7g390tj73dtlGX3ajZrlQRcRpO.jpg",
+        "title": "Chopped",
+        "type": "tv"
+      },
+      {
+        "id": 16358,
+        "posterPath": "/vl5zPBbtqFoMJ1LBHirCTdaFLhj.jpg",
+        "title": "Total Wipeout",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 15,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -180,7 +284,14 @@
     }
   ],
   "id": 39845,
-  "keywords": [],
+  "keywords": [
+    "competition",
+    "music competition",
+    "talent show",
+    "singing competition",
+    "reality tv",
+    "music"
+  ],
   "languages": [
     {
       "code": "en",
@@ -221,9 +332,18 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "The Voice",
   "overview": "Contestants compete in a singing competition that focuses on the quality of their voice.",
-  "popularity": 31.1074,
+  "popularity": 18.6279,
   "posterPath": "/t79aBTcPC4vEeeDMv8cWE9tnVwe.jpg",
-  "rating": 5.6,
+  "primaryTrailer": {
+    "key": "DvjQaRy5pes",
+    "language": "en",
+    "name": "The Voice Australia 2024 | Official Trailer",
+    "official": false,
+    "publishedAt": "2024-05-26T09:30:03.000Z",
+    "size": 2160,
+    "type": "Trailer"
+  },
+  "rating": 5.7,
   "regionGaps": {
     "AE": {
       "digitalDate": "2012-04-15",
@@ -261,7 +381,7 @@
     }
   },
   "runtime": 60,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2012-04-15",
@@ -393,17 +513,23 @@
   "videos": [
     {
       "key": "13T8oF6wrIE",
+      "language": "en",
       "name": "The Voice Australia Promo | 2024",
       "official": true,
+      "publishedAt": "2024-07-30T06:21:35.000Z",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "DvjQaRy5pes",
+      "language": "en",
       "name": "The Voice Australia 2024 | Official Trailer",
       "official": false,
+      "publishedAt": "2024-05-26T09:30:03.000Z",
+      "size": 2160,
       "type": "Trailer"
     }
   ],
-  "voteCount": 28,
+  "voteCount": 29,
   "watchProviders": {}
 }

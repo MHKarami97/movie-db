@@ -2,7 +2,7 @@
   "backdropPath": null,
   "cast": [
     {
-      "character": "",
+      "character": "Mark",
       "id": 562730,
       "name": "Danila Kozlovsky",
       "profilePath": "/6uHj234Xiu8DW8x2hFX1uWq4LxV.jpg"
@@ -16,13 +16,13 @@
     {
       "character": "",
       "id": 97369,
-      "name": "Aleksandr Robak",
+      "name": "Alexander Robak",
       "profilePath": "/a1eLJv6F91FYPRRfmBam27KOnjj.jpg"
     },
     {
       "character": "",
       "id": 142504,
-      "name": "Aleksandr Yatsenko",
+      "name": "Alexander Yatsenko",
       "profilePath": "/awGoyTiJ5aYI3wuOXMIY62o8Pmf.jpg"
     },
     {
@@ -60,6 +60,90 @@
       "id": 5097269,
       "name": "Viktoria Mokerova",
       "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6048885,
+      "name": "Zlata Gulyuk",
+      "profilePath": "/uJRmZ4o6ifc5GOT6Pronxhc7GoS.jpg"
+    },
+    {
+      "character": "",
+      "id": 6048859,
+      "name": "Alena Grigoryeva",
+      "profilePath": "/39GGbaV5V44N1xvhypIYKOG5YGF.jpg"
+    },
+    {
+      "character": "",
+      "id": 6048880,
+      "name": "Yasin Krasov",
+      "profilePath": "/mmOAfR8XJc7Lic6Vz65Q0cfBOyt.jpg"
+    },
+    {
+      "character": "",
+      "id": 6048879,
+      "name": "Darya Nosenko",
+      "profilePath": "/zAbDhn4T8Oa86kuN3mcahGG0V7D.jpg"
+    },
+    {
+      "character": "",
+      "id": 6048875,
+      "name": "Svetlana Dzyubak",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6048874,
+      "name": "Milana Shkuro",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6498290,
+      "name": "Mikhail Aprelev",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6048878,
+      "name": "Eseniya Poltavskaya",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6498291,
+      "name": "Alexander Shkuro",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6116315,
+      "name": "Ulyana Nazarova",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6498292,
+      "name": "Olga Kubitskaya",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6498293,
+      "name": "Anastasia Litvinova",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 2335858,
+      "name": "Ariel Lasker",
+      "profilePath": "/yvREEPZwbZw9XTbNy1WYwjr2y9d.jpg"
+    },
+    {
+      "character": "",
+      "id": 5629504,
+      "name": "Laura Grishina",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -84,7 +168,95 @@
   "externalIds": {
     "imdbId": "tt40789662"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Gennadiy Ostrovskiy",
+      "Viktoria Mokerova"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 610781,
+        "posterPath": "/nKOHCFfMsTSpLAIQKMwXotdEggs.jpg",
+        "title": "See You Soon",
+        "type": "movie"
+      },
+      {
+        "id": 434203,
+        "posterPath": "/vySlYPqOrI5s8Nu6bzpGKQbotVy.jpg",
+        "title": "Newness",
+        "type": "movie"
+      },
+      {
+        "id": 763148,
+        "posterPath": "/dxWHyMY4HoXH8LiEhYlga2OtK5B.jpg",
+        "title": "Time Is Up",
+        "type": "movie"
+      },
+      {
+        "id": 7515,
+        "posterPath": "/zvNHklUZcrwdN8xpL7Vsqedru5l.jpg",
+        "title": "London",
+        "type": "movie"
+      },
+      {
+        "id": 57575,
+        "posterPath": "/yARMwDXPi5fjcDkWuBApfXQhb2s.jpg",
+        "title": "The Last Time I Saw Paris",
+        "type": "movie"
+      },
+      {
+        "id": 341174,
+        "posterPath": "/w3qa274gvca9t8pkUoG8nfQgTU3.jpg",
+        "title": "Fifty Shades Darker",
+        "type": "movie"
+      },
+      {
+        "id": 42634,
+        "posterPath": "/i0r0HPm4PEPNZL93lwE1fCGvL0b.jpg",
+        "title": "Petulia",
+        "type": "movie"
+      },
+      {
+        "id": 565391,
+        "posterPath": "/7YVxf3nUxrJ2xX4SU7Efp7LqPZ5.jpg",
+        "title": "The Tomorrow Man",
+        "type": "movie"
+      },
+      {
+        "id": 550524,
+        "posterPath": "/o4Gc5quiCBtiW6mgkPvDWKAiFVs.jpg",
+        "title": "Monday",
+        "type": "movie"
+      },
+      {
+        "id": 337167,
+        "posterPath": "/jjPJ4s3DWZZvI4vw8Xfi4Vqa1Q8.jpg",
+        "title": "Fifty Shades Freed",
+        "type": "movie"
+      },
+      {
+        "id": 24461,
+        "posterPath": "/kpVKZeMaTf6twAQycbccbeFjBDE.jpg",
+        "title": "Asylum",
+        "type": "movie"
+      },
+      {
+        "id": 1267217,
+        "posterPath": "/kcREsnVDEFFXmt5GuPwyGqyDuDJ.jpg",
+        "title": "Sugar Baby",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Gennadiy Ostrovskiy"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -104,10 +276,36 @@
       "name": "Russian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Grigorieva Alyona",
+      "Paulina Andreeva",
+      "Vasant Balan"
+    ],
+    "country": "Russia",
+    "director": "Viktoria Mokerova, Gennadiy Ostrovskiy",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "imdbId": "tt40789662",
+    "language": "Russian",
+    "plot": "Successful St. Petersburg restaurateur Mark lives in a whirlwind of vibrant events and social adventures: parties, tastings, boisterous gatherings, beautiful girlfriends and cheerful friends with their own crushes, romances, and b...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYWU5MjRhOTUtZTkxYS00MjkxLWEyOTMtMWRjMTYzODQwZTc3XkEyXkFqcGc@._V1_QL75_UY562_CR232,0,380,562_.jpg",
+    "released": "08 Apr 2026",
+    "writers": [
+      "Gennadiy Ostrovskiy"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Вся эта любовь",
   "overview": "Successful St. Petersburg restaurateur Mark lives in a whirlwind of vibrant events and social adventures: parties, tastings, boisterous gatherings, beautiful girlfriends and cheerful friends with their own crushes, romances, and betrayals. But one day, Mark will have to make a choice: a world of fleeting desires and thrills or a feeling that happens only once and lasts forever.",
-  "popularity": 0.9176,
+  "popularity": 1.931,
   "posterPath": "/tYWYxEHE1qwb4kg8VnvNGCCKWoZ.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -133,7 +331,7 @@
   },
   "releaseDates": {},
   "runtime": 100,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

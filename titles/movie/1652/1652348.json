@@ -18,6 +18,60 @@
       "id": 25389,
       "name": "Peter Bryant",
       "profilePath": "/enc6Lz5tsntLpWGjbzMgOk1DHvv.jpg"
+    },
+    {
+      "character": "Pam",
+      "id": 62716,
+      "name": "BJ Harrison",
+      "profilePath": "/gIJmpKIo5yC94SYnyqM82LWE8oG.jpg"
+    },
+    {
+      "character": "Megan",
+      "id": 1515477,
+      "name": "Karis Cameron",
+      "profilePath": "/ejZsNmrxfHwBLo02L0olIOU0Ft4.jpg"
+    },
+    {
+      "character": "Mikey",
+      "id": 1829296,
+      "name": "Nicholas Holmes",
+      "profilePath": "/7G7F6Yqk6VXv4xmL6yoMSF6gKyM.jpg"
+    },
+    {
+      "character": "Kylie",
+      "id": 1778590,
+      "name": "Sarah Surh",
+      "profilePath": "/jw4gYtPCGclWF7x264UteYo7JfC.jpg"
+    },
+    {
+      "character": "Lissette",
+      "id": 6593442,
+      "name": "Kate Craven",
+      "profilePath": null
+    },
+    {
+      "character": "Mark",
+      "id": 2386657,
+      "name": "Chris Wood",
+      "profilePath": "/pmOmQQvis6O6zCOgU7pIpoDijzu.jpg"
+    },
+    {
+      "character": "Young Megan",
+      "id": 2347145,
+      "name": "Ellexis Wejr",
+      "profilePath": "/uV5m7M3LxZfSX4bSGrAV1L95rR8.jpg"
+    },
+    {
+      "character": "Young Mikey",
+      "id": 4999753,
+      "name": "Benjamin Holmes",
+      "profilePath": null
+    },
+    {
+      "character": "Delivery Driver",
+      "id": 2572603,
+      "name": "Harry Tamacas Perla",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -27,9 +81,24 @@
       "name": "Candy Rock Entertainment"
     },
     {
-      "id": 180934,
-      "logoPath": "/dTBkfIQZvImcftJvp5ckAYog6w6.png",
-      "name": "Great American Media"
+      "id": 313480,
+      "logoPath": "/fbPLNGItFZ6edFWfRduLsG8fsyN.png",
+      "name": "Happy Accidents"
+    },
+    {
+      "id": 198113,
+      "logoPath": "/yBRwEqqy6cQxkjfM335uFRcSx20.png",
+      "name": "Syrup Studios"
+    },
+    {
+      "id": 316609,
+      "logoPath": null,
+      "name": "More Productions"
+    },
+    {
+      "id": 6345,
+      "logoPath": "/pctomojbRLZNdYB0muFoZiaYdPI.png",
+      "name": "Lighthouse Pictures"
     }
   ],
   "countries": [
@@ -39,14 +108,112 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt46668520"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/z1nGGXUSzEVyJWM74iubV8yEcth.jpg",
+      "/gYq8WWq8729wu43i5R4ISrqsqdE.jpg",
+      "/jj3IPkcoy0h1K7YuJNaX2LDGkzC.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Paula Elle"
+    ],
+    "homepage": "https://www.greatamericanfamily.com/movie/one-more-christmas/",
+    "networks": [],
+    "posters": [
+      "/yE6Lu2zi3MDQqwJP1Q9lFX6cS8x.jpg",
+      "/yB1MIyN51d8gCczQXcsEnrnsGBM.jpg",
+      "/iGpp7qNVsmMA2thRwrkoGaJAqKa.jpg",
+      "/ucGR1kLz5Dn050jea1K26JilfMR.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 971503,
+        "posterPath": "/d6ncfmoJksPy7ApH587XOmHcN5x.jpg",
+        "title": "A Merry Christmas Wish",
+        "type": "movie"
+      },
+      {
+        "id": 881853,
+        "posterPath": "/rKaJoJlrrxn1lTVoukWtysjyIjn.jpg",
+        "title": "The Enchanted Christmas Cake",
+        "type": "movie"
+      },
+      {
+        "id": 961769,
+        "posterPath": "/mmVZsiEYIN4AtRUCSJSIAZ8idjM.jpg",
+        "title": "Catering Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 1175674,
+        "posterPath": "/p3uZr6keOKa3P5iRdIHeozactwi.jpg",
+        "title": "Coupled Up for Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 878424,
+        "posterPath": "/rNvfIcaYjQjczvW6o3qdB7W4vz.jpg",
+        "title": "A Kindhearted Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 746034,
+        "posterPath": "/7VyM9eU0MoP4KA81meqt7UJoZAP.jpg",
+        "title": "Never Kiss a Man in a Christmas Sweater",
+        "type": "movie"
+      },
+      {
+        "id": 551603,
+        "posterPath": "/dSsJ68MHxtmnMOIaqafPm9SvfDa.jpg",
+        "title": "My Christmas Inn",
+        "type": "movie"
+      },
+      {
+        "id": 630921,
+        "posterPath": "/ulLuMX7E9ddrTeLga0SiohrFGwT.jpg",
+        "title": "Christmas in Evergreen: Tidings of Joy",
+        "type": "movie"
+      },
+      {
+        "id": 630915,
+        "posterPath": "/fBf66qLun33OVdzjSOnQYJNWP1r.jpg",
+        "title": "Check Inn to Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 149032,
+        "posterPath": "/hBrnbTriZlPpWdWCC3rjlBUbVG7.jpg",
+        "title": "The Mistle-Tones",
+        "type": "movie"
+      },
+      {
+        "id": 1026941,
+        "posterPath": "/oxA95knlryWfwtR52kb7sKGNSsy.jpg",
+        "title": "Christmas at the Drive-In",
+        "type": "movie"
+      },
+      {
+        "id": 746056,
+        "posterPath": "/i2Q7WtmhXlDp8rDwTdmKBxiIMTZ.jpg",
+        "title": "A Glenbrooke Christmas",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Taylor Kalupa",
+      "Masey McLain"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -63,17 +230,55 @@
     }
   ],
   "id": 1652348,
-  "keywords": [],
+  "keywords": [
+    "christmas"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Chris Wood",
+      "Candace Cameron Bure",
+      "Jonathan Scarfe"
+    ],
+    "country": "United States",
+    "director": "Paula Elle, Alton Glass",
+    "fetchedAt": 1797614176621,
+    "genres": [
+      "Romance"
+    ],
+    "imdbId": "tt46668520",
+    "imdbRating": 5.7,
+    "imdbVotes": 8,
+    "language": "English",
+    "plot": "After five years, divorced parents Anna (Cameron Bure) and James (Scarfe) reunite with their adult children for Christmas, only to find an unexpected ice storm may give their love story a second chance.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTYxNzFlOTAtNmI2ZS00OTczLWIxNzItZjhkYzY2NTA0MzBiXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "released": "08 Oct 2026",
+    "writers": [
+      "Taylor Kalupa",
+      "Masey McLain"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797614176621,
   "originalTitle": "A Second Chance Christmas",
   "overview": "Anna and James Campbell have been divorced for five years, their once-happy union now a carefully managed truce for the sake of their children. When their daughter invites the entire family to meet her serious boyfriend over Christmas at her grandparents’ rustic Smoky Mountain cabin, the former couple reluctantly agrees. Arriving a day early to avoid awkwardness, Anna is surprised to find James has the same idea. But when the worst ice storm in a decade traps them in the mountains with no way out, the exes are forced to confront the history they share – and the possibility that their story may not be finished after all.",
+  "popularity": 3.0219,
   "posterPath": "/yE6Lu2zi3MDQqwJP1Q9lFX6cS8x.jpg",
-  "rating": 0,
+  "primaryTrailer": {
+    "key": "3tQlvE8Cu7I",
+    "language": "en",
+    "name": "A Second Chance Christmas | Trailer | Premieres Sat. October 10 on Great American Family",
+    "official": true,
+    "publishedAt": "2026-10-02",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 9.2,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -101,8 +306,8 @@
       "tv": "2026-10-10"
     }
   },
-  "runtime": 84,
-  "schemaVersion": 2,
+  "runtime": 88,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -112,12 +317,15 @@
   "videos": [
     {
       "key": "3tQlvE8Cu7I",
+      "language": "en",
       "name": "A Second Chance Christmas | Trailer | Premieres Sat. October 10 on Great American Family",
       "official": true,
+      "publishedAt": "2026-10-02",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 0,
+  "voteCount": 5,
   "watchProviders": {
     "US": {
       "ads": [],
@@ -127,6 +335,11 @@
           "id": 257,
           "logoPath": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
           "name": "fuboTV"
+        },
+        {
+          "id": 2383,
+          "logoPath": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name": "Philo"
         },
         {
           "id": 278,

@@ -60,6 +60,30 @@
       "id": 3347373,
       "name": "Gennaro Apicella",
       "profilePath": null
+    },
+    {
+      "character": "Teresa",
+      "id": 5247413,
+      "name": "Maria Giulia Toscano",
+      "profilePath": null
+    },
+    {
+      "character": "Marita",
+      "id": 1510657,
+      "name": "Lidia Liberman",
+      "profilePath": "/tYmOX70CcKyUEN1Op7aklAt24EN.jpg"
+    },
+    {
+      "character": "Enzo",
+      "id": 69490,
+      "name": "Giuseppe Sanfelice",
+      "profilePath": "/wpNlNFZGg7djMexELaOMnyr2yaG.jpg"
+    },
+    {
+      "character": "",
+      "id": 4421227,
+      "name": "Carola Cummo",
+      "profilePath": "/vAhPEhcMOdkvdZhGF5xLjimYbb6.jpg"
     }
   ],
   "companies": [
@@ -100,7 +124,106 @@
     "imdbId": "tt34625288",
     "wikidataId": "Q136649447"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/eoZGgOb3zbTZXKPbOx5cS6DZYwV.jpg",
+      "/kNRiSuoeJqcJwzTACxl9w6byZ4V.jpg",
+      "/p4AUFnWDI05n4VcooT6uNTDnI2L.jpg"
+    ],
+    "budget": 5000000,
+    "creators": [],
+    "directors": [
+      "Andrea De Sica"
+    ],
+    "networks": [],
+    "posters": [
+      "/64AKGI7sK4L2wXefbW3gpiER8NB.jpg",
+      "/lAxrqKEMbasiHj6C5Dfv5FKQTAD.jpg",
+      "/oS5iq79aQsHLyUs8b1l5seX1dlL.jpg",
+      "/pZaf01gD1zVtFnWerLbZtj2wp3z.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 24653,
+        "posterPath": "/2ubdrvMHcRTFzkUdmSIuvupLqRS.jpg",
+        "title": "The Consequences of Love",
+        "type": "movie"
+      },
+      {
+        "id": 1145725,
+        "posterPath": "/pYrmTaOnMgvS59OKSxkCSrhISoL.jpg",
+        "title": "Tyler Perry's Duplicity",
+        "type": "movie"
+      },
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 30669,
+        "posterPath": "/oyc5fDw1tBaE0d258sBNc9674WM.jpg",
+        "title": "Devil's Pond",
+        "type": "movie"
+      },
+      {
+        "id": 571473,
+        "posterPath": "/4ogeHK6bHctmkJ4y2Bc1fAIEed9.jpg",
+        "title": "5 Is the Perfect Number",
+        "type": "movie"
+      },
+      {
+        "id": 1192174,
+        "posterPath": "/ns0qUI7Y8cK5g6XSvRHmNANAN99.jpg",
+        "title": "The Negotiator",
+        "type": "movie"
+      },
+      {
+        "id": 893086,
+        "posterPath": "/mXJ2xI7B0Z9WxDjyv18anPsOxeE.jpg",
+        "title": "The Good Neighbor",
+        "type": "movie"
+      },
+      {
+        "id": 846956,
+        "posterPath": "/gMtIlf5hq9RwiUtq8dFdrX8aRGK.jpg",
+        "title": "Rogue Agent",
+        "type": "movie"
+      },
+      {
+        "id": 58086,
+        "posterPath": "/3kQuN96Wf3MrJYv6TghGaepYTgZ.jpg",
+        "title": "The Past Is a Foreign Land",
+        "type": "movie"
+      },
+      {
+        "id": 641510,
+        "posterPath": "/sdEz1cuxv7Fhp8sp3C1mgW6ujrz.jpg",
+        "title": "It's a Mad World",
+        "type": "movie"
+      },
+      {
+        "id": 32075,
+        "posterPath": "/6Wx9oZ7WUoootNLv70EDq6nyDqW.jpg",
+        "title": "A Dry White Season",
+        "type": "movie"
+      },
+      {
+        "id": 46041,
+        "posterPath": "/hWC6UXgbQZ7HNWbsD95F8gIoll5.jpg",
+        "title": "The Quiller Memorandum",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Andrea De Sica",
+      "Gianni Romoli",
+      "Silvana Tamma"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -135,7 +258,7 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Gli occhi degli altri",
   "overview": "In the untamed beauty of the island owned by an extraordinarily wealthy Marquis, Elena's arrival marks the beginning of a passionate love affair. Complicity and transgression, sex and power, in a film inspired by 1960s Italian true crime, where erotic play unfolds into obsession.",
-  "popularity": 2.544,
+  "popularity": 1.1938,
   "posterPath": "/lAxrqKEMbasiHj6C5Dfv5FKQTAD.jpg",
   "primaryTrailer": null,
   "rating": 5.8,
@@ -163,7 +286,7 @@
   },
   "releaseDates": {},
   "runtime": 90,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

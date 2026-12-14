@@ -90,7 +90,105 @@
     "imdbId": "tt43720986",
     "wikidataId": "Q141536420"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/jKlt1kxBAbCpPv8qOBXOdE1UAPy.jpg",
+      "/A6awMRcphaWNtVMmkdjpBZi1HYJ.jpg",
+      "/bNhXS8OQbOV7uF6fWpHaUJC0jZP.jpg",
+      "/1bLr2zcCAnlDJKALgupxW9NJ9Et.jpg",
+      "/l9Y3JicJ3aMSAwSs5N2NgiIXkoR.jpg",
+      "/pwcVus6ipg9uPdxAgKYj2JOlhOI.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Théo Jourdain Rhodes",
+      "Mohamed Chabane"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 83900,
+        "posterPath": "/iLKZZQNNzU98hVuH4ApzuCJgwZB.jpg",
+        "title": "Livid",
+        "type": "movie"
+      },
+      {
+        "id": 1426297,
+        "posterPath": "/ixWeYfvXT9AbfM0QPb9kwbVLbLV.jpg",
+        "title": "Play Dead",
+        "type": "movie"
+      },
+      {
+        "id": 1356236,
+        "posterPath": "/hBJdzKPeDaC96AzlrtMWBomYSZV.jpg",
+        "title": "Saint Catherine",
+        "type": "movie"
+      },
+      {
+        "id": 467615,
+        "posterPath": "/jS47NI9UqtO17TvW6KTjiAT5Fd.jpg",
+        "title": "The Curse of Buckout Road",
+        "type": "movie"
+      },
+      {
+        "id": 715123,
+        "posterPath": "/bXLVZGgLgd7OwbfP6fC5GCfrxuD.jpg",
+        "title": "Books of Blood",
+        "type": "movie"
+      },
+      {
+        "id": 480100,
+        "posterPath": "/ftdhL4zamDnjSD4TML1ES79DueX.jpg",
+        "title": "Nightmare Cinema",
+        "type": "movie"
+      },
+      {
+        "id": 854188,
+        "posterPath": "/jDXAaMLk7NNXdXZkeTMtr4xo6f5.jpg",
+        "title": "The Kindred",
+        "type": "movie"
+      },
+      {
+        "id": 476299,
+        "posterPath": "/ma9gY6OikBev8MsMaeA6h2EIdGo.jpg",
+        "title": "Ghostland",
+        "type": "movie"
+      },
+      {
+        "id": 808396,
+        "posterPath": "/5kiLS9nsSJxDdlYUyYGiSUt8Fi8.jpg",
+        "title": "God Is a Bullet",
+        "type": "movie"
+      },
+      {
+        "id": 30694,
+        "posterPath": "/nhQwgcIDD5XcKWLMLyrgqY4bFZd.jpg",
+        "title": "The Resurrected",
+        "type": "movie"
+      },
+      {
+        "id": 1081208,
+        "posterPath": "/kz6oqKyKCjmR8V1JdnF9brp9DSn.jpg",
+        "title": "The Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 482325,
+        "posterPath": "/rVQgv1nvuq3TqVuxzQRSn9w3t6e.jpg",
+        "title": "Bunnyman Vengeance",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Théo Jourdain Rhodes",
+      "Mohamed Chabane",
+      "Mohamed Chabane-Chaouche",
+      "Romain Protat"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -106,11 +204,41 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Alassane Diong",
+      "Manon Bresch",
+      "Guillaume Gouix"
+    ],
+    "country": "France",
+    "director": "Mohamed Chabane, Théo Jourdain Rhodes",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Horror"
+    ],
+    "imdbId": "tt43720986",
+    "imdbRating": 6,
+    "imdbVotes": 126,
+    "language": "French",
+    "plot": "Four friends enter a sealed tower which became an urban legend after unexplained disappearances. When a ruthless killer emerges from the darkness, every floor hides a new terror as they are looking for a way out.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMGFiMmVjYTUtZGE4Zi00YzQ2LWFhNWMtNTZhMTRmZjg2MGRiXkEyXkFqcGc@._V1_QL75_UY562_CR18,0,380,562_.jpg",
+    "released": "30 Sep 2026",
+    "rtScore": 67,
+    "runtimeMinutes": 95,
+    "writers": [
+      "Mohamed Chabane",
+      "Théo Jourdain Rhodes",
+      "Romain Protat"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Kraken",
   "overview": "In a housing project, an abandoned tower fuels rumors. As strange disappearances multiply, five young people have no choice but to enter once again. Trapped in a deadly snare, they will soon realize that escaping will be impossible…",
-  "popularity": 1.007,
+  "popularity": 1.7406,
   "posterPath": "/mQZaeZAiDBredbH19WHZx8sLZbo.jpg",
-  "rating": 5.1,
+  "primaryTrailer": null,
+  "rating": 5.2,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -133,9 +261,13 @@
       "theatricalDate": null
     }
   },
-  "releaseDates": {},
+  "releaseDates": {
+    "US": {
+      "premiere": "2026-09-20"
+    }
+  },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -143,6 +275,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 15,
+  "voteCount": 17,
   "watchProviders": {}
 }

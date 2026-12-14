@@ -55,7 +55,94 @@
   "externalIds": {
     "imdbId": "tt43660863"
   },
-  "fetchedAt": 1796449134621,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Sangili CPA"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1636891,
+        "posterPath": "/kQbmqipH7YvmILnB0PF8faOEcUp.jpg",
+        "title": "Mexicali",
+        "type": "movie"
+      },
+      {
+        "id": 576928,
+        "posterPath": "/Elnp3XrAlMM30dil8rbL7D9XeP.jpg",
+        "title": "Asuran",
+        "type": "movie"
+      },
+      {
+        "id": 806920,
+        "posterPath": "/A9U4gIzmu60puzuk59C0viwsHhZ.jpg",
+        "title": "DSP",
+        "type": "movie"
+      },
+      {
+        "id": 47940,
+        "posterPath": "/8PSYF0AtpLbSlTDneCUo7zP4qL1.jpg",
+        "title": "Padayappa",
+        "type": "movie"
+      },
+      {
+        "id": 1292415,
+        "posterPath": "/7NrvUI3vnW8H3rD7ExKcTL7KRcQ.jpg",
+        "title": "Beast",
+        "type": "movie"
+      },
+      {
+        "id": 592643,
+        "posterPath": "/Foi2Via2fIACRJMB4934D5MP3j.jpg",
+        "title": "Embattled",
+        "type": "movie"
+      },
+      {
+        "id": 14842,
+        "posterPath": "/zcL30rZ71NfoCQtTwPlJiLI40qr.jpg",
+        "title": "44 Minutes: The North Hollywood Shoot-Out",
+        "type": "movie"
+      },
+      {
+        "id": 15797,
+        "posterPath": "/pPWV5rBhCgzlzhwkpdRG7a7UZqt.jpg",
+        "title": "Only the Strong",
+        "type": "movie"
+      },
+      {
+        "id": 741067,
+        "posterPath": "/elZ6JCzSEvFOq4gNjNeZsnRFsvj.jpg",
+        "title": "Welcome to Sudden Death",
+        "type": "movie"
+      },
+      {
+        "id": 649392,
+        "posterPath": "/xuVIP2qlto0tCRwrNt5PqPxPscQ.jpg",
+        "title": "Rev",
+        "type": "movie"
+      },
+      {
+        "id": 480823,
+        "posterPath": "/vaZgso4P0wW9IsXTzpOtfU0UxbD.jpg",
+        "title": "Dirt",
+        "type": "movie"
+      },
+      {
+        "id": 1024627,
+        "posterPath": "/uj6BjK7OXSCDhg0AjC2duL34vwQ.jpg",
+        "title": "The System",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Sangili CPA"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -75,10 +162,35 @@
       "name": "Tamil"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Ashok Kumar Balakrishnan",
+      "Yazhini Murugan",
+      "Namo Narayanan"
+    ],
+    "country": "India",
+    "director": "Sangili CPA",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt43660863",
+    "language": "Tamil",
+    "plot": "A gang kidnaps and kills a temple cow in Veerapatti. A fight breaks out between the two. villages, claiming that the cow was killed by the Valayapatti gang. The fight divides the two. villages. Sangili and his friends plan to unit...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzQ4MGRmZjQtYzk3NS00MTNiLWI1NDItNjZhZDk2MzE4NWZmXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "released": "11 Dec 2026",
+    "runtimeMinutes": 120,
+    "writers": [
+      "Sangili CPA"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "வட மஞ்சுவிரட்டு",
   "overview": "When the killing of a temple cow sparks a bitter feud between Veerapatti and Valayapatti, Sangili and his friends organize a Vadamanju Virattu festival to restore peace. After rivals dismiss their initial win, Sangili is challenged to conquer the arena using a bull from Veerapatti.",
-  "popularity": 1.2663,
+  "popularity": 2.6784,
   "posterPath": "/v3LpkyD1PDwMl7VXC4Xtnx2YgJd.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -104,8 +216,8 @@
   },
   "releaseDates": {},
   "runtime": 120,
-  "schemaVersion": 2,
-  "status": "Post Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "Vadamanjuviratu",

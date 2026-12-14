@@ -16,7 +16,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "1984-09-14",
@@ -39,7 +39,91 @@
     "twitterId": "vmas",
     "wikidataId": "223703"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/h1NDX8KuFkefABPujQJ5wWlqRdj.jpg",
+      "/alNe26mV6iWrruBEzhNa4Lxb0mj.jpg",
+      "/xUuxL081b42iQKkCWY4YjZVvFQM.jpg",
+      "/FTBVRnFlxGXR0yGYW3l7VtsQnU.jpg",
+      "/maJ9f9eKVb91JR3QzTBLA5edgkR.jpg",
+      "/m0Yi7bWhRHeBJ7CRKacL2atJFkI.jpg",
+      "/1wSRYkGbKP6n6Hkj5hhxkTaBmBz.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 43,
+    "homepage": "https://www.mtv.com/vma",
+    "lastAirDate": "2026-09-27",
+    "networks": [
+      "CBS",
+      "MTV"
+    ],
+    "posters": [
+      "/nwcFFwWc0CYKW95ytYQqtC5D3sa.jpg",
+      "/aBd0GYGq3p5VDMoAXNvmQI0eRbF.jpg",
+      "/1t0V0pT1ZlFd4TJeq5QZqfPTvl7.jpg",
+      "/qSuIk0o2DatO3BbZjlKTHpw1bpC.jpg",
+      "/aaTVb86btS3KeGNpi1f8xYn7nSo.jpg",
+      "/tpV5NPAMIch70r0vM7o5jGCjtmH.jpg",
+      "/hxHZvT29QfMuWxVl1SQFXXh0LHo.jpg",
+      "/1ul0gimx8g0sXMgdGejtUkyTCkY.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 82873,
+        "posterPath": "/sBix25bie9UQFzbarN51DpFO5ky.jpg",
+        "title": "The Kelly Clarkson Show",
+        "type": "tv"
+      },
+      {
+        "id": 2225,
+        "posterPath": "/oZ7fBwLRgKYyJcliFOfp03xv6Mk.jpg",
+        "title": "Who Wants to Be a Millionaire?",
+        "type": "tv"
+      },
+      {
+        "id": 9890,
+        "posterPath": "/uDkndfnwbEGeSY4YmZbTRg4U5RQ.jpg",
+        "title": "The Dick Cavett Show",
+        "type": "tv"
+      },
+      {
+        "id": 2261,
+        "posterPath": "/uSvET5YUvHNDIeoCpErrbSmasFb.jpg",
+        "title": "The Tonight Show Starring Johnny Carson",
+        "type": "tv"
+      },
+      {
+        "id": 4020,
+        "posterPath": "/1v9PXvumKXZT9AKzNjqdAADNPKS.jpg",
+        "title": "8 Out of 10 Cats",
+        "type": "tv"
+      },
+      {
+        "id": 64711,
+        "posterPath": "/qCSXMlSNtgqTkrAYzK9dWPS7hHR.jpg",
+        "title": "StarTalk with Neil deGrasse Tyson",
+        "type": "tv"
+      },
+      {
+        "id": 259383,
+        "posterPath": "/hLEfmXVsChXKRA8Kxb5J37IhDgr.jpg",
+        "title": "Cobra Kai: Inside the Dojo",
+        "type": "tv"
+      },
+      {
+        "id": 98069,
+        "posterPath": "/kaCjmS5tyAcfCrcdKuqxQ1CwvZ9.jpg",
+        "title": "Crisis Aftermath",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 43,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -48,7 +132,10 @@
     }
   ],
   "id": 46732,
-  "keywords": [],
+  "keywords": [
+    "music video",
+    "awards show"
+  ],
   "languages": [
     {
       "code": "en",
@@ -89,9 +176,10 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "MTV Video Music Awards",
   "overview": "An annual award ceremony presented by MTV to honor the best in the music video medium.",
-  "popularity": 42.9063,
+  "popularity": 22.0812,
   "posterPath": "/nwcFFwWc0CYKW95ytYQqtC5D3sa.jpg",
-  "rating": 7.8,
+  "primaryTrailer": null,
+  "rating": 7.7,
   "regionGaps": {
     "AE": {
       "digitalDate": "1984-09-14",
@@ -129,7 +217,7 @@
     }
   },
   "runtime": 180,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": null,
@@ -491,6 +579,6 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 26,
+  "voteCount": 27,
   "watchProviders": {}
 }

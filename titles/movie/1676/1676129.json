@@ -88,8 +88,106 @@
     }
   ],
   "digitalDate": null,
-  "externalIds": {},
-  "fetchedAt": 1793504874718,
+  "externalIds": {
+    "imdbId": "tt42132442"
+  },
+  "extra": {
+    "backdrops": [
+      "/t8uallFaiC92HcL4mvcx8RJwCP6.jpg",
+      "/g7ZgpPJ5Z2BotskmjBzCUAdWpTA.jpg",
+      "/uQGUzouEsIFPXHYmFKFH8Zedoed.jpg",
+      "/39cTAji73CFfFQ2w7bnXTdlYfIU.jpg",
+      "/55sftc1610nABbfX5BdWMju3Puq.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Vania Leturcq"
+    ],
+    "networks": [],
+    "posters": [
+      "/ytr51mTNHVma6PFy43uPpJ4mbD5.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 336199,
+        "posterPath": "/dZAC0ziklqOoL9MC0dfuy4JxbMU.jpg",
+        "title": "Macadam Stories",
+        "type": "movie"
+      },
+      {
+        "id": 457840,
+        "posterPath": "/82Z6LEnkewH40pv6fa2Ci1CkSnd.jpg",
+        "title": "Psych: The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 159389,
+        "posterPath": "/3FF9YFuVvh5t393NxfME47wxqrZ.jpg",
+        "title": "TalhotBlond",
+        "type": "movie"
+      },
+      {
+        "id": 829400,
+        "posterPath": "/9tJRcfdQKmq8krlxeJcQB33lvKA.jpg",
+        "title": "Psych 3: This Is Gus",
+        "type": "movie"
+      },
+      {
+        "id": 1145479,
+        "posterPath": "/3TwP8kSaP9Kar3Jma6w3cfm507x.jpg",
+        "title": "Enough is Enough!",
+        "type": "movie"
+      },
+      {
+        "id": 88057,
+        "posterPath": "/lRDn3rLSYPiLPurOOWYy3iCMFet.jpg",
+        "title": "A Beginner's Guide to Endings",
+        "type": "movie"
+      },
+      {
+        "id": 1028541,
+        "posterPath": "/yR3hrMFIiczybGN7Y8wXMjmnPfz.jpg",
+        "title": "Three Wise Men and a Baby",
+        "type": "movie"
+      },
+      {
+        "id": 67809,
+        "posterPath": "/jIVHUZYRGW7HHirQUTen4anfYZN.jpg",
+        "title": "Normal",
+        "type": "movie"
+      },
+      {
+        "id": 103648,
+        "posterPath": "/rgH4hyR25OE2AvuW55URkp8bmA.jpg",
+        "title": "Inherit the Wind",
+        "type": "movie"
+      },
+      {
+        "id": 371718,
+        "posterPath": "/nlwSzj95aWrwTTGQcynoS2K6YZO.jpg",
+        "title": "Dolly Parton's Coat of Many Colors",
+        "type": "movie"
+      },
+      {
+        "id": 28059,
+        "posterPath": "/7PdRbG09K9JHYyOwwCSn3OdJb0N.jpg",
+        "title": "SubUrbia",
+        "type": "movie"
+      },
+      {
+        "id": 80219,
+        "posterPath": "/oI6BivZQsKj5uZLsudJOke8rc1S.jpg",
+        "title": "Homeless to Harvard: The Liz Murray Story",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Valérie Magis",
+      "Johanne Rigoulot"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -106,18 +204,51 @@
     }
   ],
   "id": 1676129,
-  "keywords": [],
+  "keywords": [
+    "cancer",
+    "drama",
+    "comedy",
+    "tv movie"
+  ],
   "languages": [
     {
       "code": "fr",
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Sofia Essaïdi",
+      "Yoann Zimmer",
+      "Jean Le Peltier"
+    ],
+    "awards": "3 wins total",
+    "country": "Belgium",
+    "director": "Vania Leturcq",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt42132442",
+    "imdbRating": 7.3,
+    "imdbVotes": 15,
+    "language": "French",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDFmMzIxNzYtN2IzZC00M2UyLThkMjYtYWEzMTVmY2I1ZjVmXkEyXkFqcGc@._V1_QL75_UY562_CR21,0,380,562_.jpg",
+    "released": "12 Oct 2026",
+    "runtimeMinutes": 95,
+    "writers": [
+      "Valérie Magis",
+      "Johanne Rigoulot"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Au sein des autres",
   "overview": "",
-  "popularity": 0.8113,
+  "popularity": 1.0299,
   "posterPath": "/vMUg5C5hPAlvJip0XZGiaa3FOso.jpg",
-  "rating": 6.7,
+  "primaryTrailer": null,
+  "rating": 7.1,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -142,7 +273,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -150,6 +281,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 5,
+  "voteCount": 7,
   "watchProviders": {}
 }

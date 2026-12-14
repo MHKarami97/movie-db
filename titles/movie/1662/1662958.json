@@ -12,7 +12,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-06-30",
@@ -20,7 +20,102 @@
     "imdbId": "tt41376508",
     "wikidataId": "Q140842092"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/ohQTIteoHPNeLd3WRlVXbCBeaN6.jpg",
+      "/6iEBYjkO8pstKQYgXzcY3OQfjZA.jpg",
+      "/aE5JbRLtLjHtH0mz2yBOt0MpE6V.jpg"
+    ],
+    "collection": "Louis C.K. Collection",
+    "creators": [],
+    "directors": [
+      "Louis C.K."
+    ],
+    "homepage": "https://www.netflix.com/title/82639316",
+    "networks": [],
+    "posters": [
+      "/7HDsSxJ4Vve54cNmpk7Qtmai77n.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 185574,
+        "posterPath": "/4roFbQgNik1M8oTN7anqihfNF2i.jpg",
+        "title": "Louis C.K.: Oh My God",
+        "type": "movie"
+      },
+      {
+        "id": 17159,
+        "posterPath": "/irVU3PHIdg36Rh8tSKnKCdmHLEO.jpg",
+        "title": "Eddie Murphy Raw",
+        "type": "movie"
+      },
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 517596,
+        "posterPath": "/ykIpbOWvqx3Jz6oMFss5ldIVkfU.jpg",
+        "title": "Adam Sandler: 100% Fresh",
+        "type": "movie"
+      },
+      {
+        "id": 1244705,
+        "posterPath": "/qiLCOoJoMrheVzbgrurjp57upf8.jpg",
+        "title": "Adam Sandler: Love You",
+        "type": "movie"
+      },
+      {
+        "id": 508933,
+        "posterPath": "/mTGuQL74RnxHvTUmBTIAR4h2xmL.jpg",
+        "title": "Ricky Gervais: Humanity",
+        "type": "movie"
+      },
+      {
+        "id": 624932,
+        "posterPath": "/onTLKNYvTQ7f86LQZEj6EAUmpjt.jpg",
+        "title": "Dave Chappelle: Sticks & Stones",
+        "type": "movie"
+      },
+      {
+        "id": 459295,
+        "posterPath": "/bvTyPBdS4tiJ4Nv2zPnT9kAjSoD.jpg",
+        "title": "Sarah Silverman: A Speck of Dust",
+        "type": "movie"
+      },
+      {
+        "id": 1262852,
+        "posterPath": "/5ntu2EZsk1HDaV7OjhZJT7OumSt.jpg",
+        "title": "Jimmy Carr: Natural Born Killer",
+        "type": "movie"
+      },
+      {
+        "id": 1208476,
+        "posterPath": "/i4fbnHXE7qW6AT41xv9XLekvJeZ.jpg",
+        "title": "Ricky Gervais: Armageddon",
+        "type": "movie"
+      },
+      {
+        "id": 973164,
+        "posterPath": "/ry2HDP5KyEV3R7htXlFAeQbbXgf.jpg",
+        "title": "Ricky Gervais: SuperNature",
+        "type": "movie"
+      },
+      {
+        "id": 355178,
+        "posterPath": "/bZji0NPuue5QkO9K5ypvb4CoRnj.jpg",
+        "title": "Amy Schumer: Live at the Apollo",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Louis C.K."
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -29,18 +124,47 @@
     }
   ],
   "id": 1662958,
-  "keywords": [],
+  "keywords": [
+    "stand-up comedy"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Louis C.K."
+    ],
+    "country": "United States",
+    "director": "Louis C.K.",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt41376508",
+    "plot": "Louis C.K. returns with a quintessential set that proves he's still a legend of the standup world.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMWFkYTU0NTgtYTY5MC00MmM4LTllNDYtYWFlMGYwYjUyNDVkXkEyXkFqcGdeQXRyYW5zY29kZS13b3JrZmxvdw@@._V1_QL75_UX1000_CR0,0,1000,563_.jpg",
+    "released": "30 Jun 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Louis C.K.: Ridiculous",
   "overview": "From a bee getting shot in New York City to paying strangers to take his aging father, Louis C.K. unleashes the ridiculous thoughts in his mind.",
-  "popularity": 1.4347,
+  "popularity": 1.3143,
   "posterPath": "/7HDsSxJ4Vve54cNmpk7Qtmai77n.jpg",
-  "rating": 6.1,
+  "primaryTrailer": {
+    "key": "UaLBYs9l8Vs",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-06-16",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 6.2,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -69,7 +193,7 @@
     }
   },
   "runtime": 61,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -79,12 +203,15 @@
   "videos": [
     {
       "key": "UaLBYs9l8Vs",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-06-16",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 40,
+  "voteCount": 44,
   "watchProviders": {
     "AE": {
       "ads": [],

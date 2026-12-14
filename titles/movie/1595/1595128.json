@@ -60,6 +60,24 @@
       "id": 1643690,
       "name": "Pippa Winslow",
       "profilePath": "/zPfG57Mc1zAnUwWwCf63kKNvjf9.jpg"
+    },
+    {
+      "character": "Connor",
+      "id": 5150888,
+      "name": "Joshua Dowden",
+      "profilePath": "/qptcjPtrjGe5zBuIXmSFDEVC2hr.jpg"
+    },
+    {
+      "character": "Chris",
+      "id": 5675586,
+      "name": "Alexandra Ziedina",
+      "profilePath": null
+    },
+    {
+      "character": "Pearl",
+      "id": 2114130,
+      "name": "Pat Garrett",
+      "profilePath": null
     }
   ],
   "companies": [],
@@ -74,7 +92,100 @@
     "imdbId": "tt15160410",
     "wikidataId": "Q139831701"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/sLNRWSMJmPlQLJ3JhYaQYenkWDJ.jpg",
+      "/bYktirU06vnWK91m0dyreAkfMAq.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Oliver Cox"
+    ],
+    "networks": [],
+    "posters": [
+      "/zwGIXXauPHkGCEgDc13raAsG4Uk.jpg",
+      "/5otHrGNNr2jyrnf1dpgfXSSx7W.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1356236,
+        "posterPath": "/hBJdzKPeDaC96AzlrtMWBomYSZV.jpg",
+        "title": "Saint Catherine",
+        "type": "movie"
+      },
+      {
+        "id": 1136347,
+        "posterPath": "/sj41kN0tVEQm8GUFDXC6Kic1iwV.jpg",
+        "title": "The Bad Nun 3",
+        "type": "movie"
+      },
+      {
+        "id": 554636,
+        "posterPath": "/ibPT9S9zA2Q3ung84PRrBoUdPa3.jpg",
+        "title": "Reborn",
+        "type": "movie"
+      },
+      {
+        "id": 741613,
+        "posterPath": "/6e53nMgW5pXBMCc6AMvnXLWspFJ.jpg",
+        "title": "The Boy Behind the Door",
+        "type": "movie"
+      },
+      {
+        "id": 2662,
+        "posterPath": "/29c2qgXmSREosLBevOILEuMWzQC.jpg",
+        "title": "House of 1000 Corpses",
+        "type": "movie"
+      },
+      {
+        "id": 467615,
+        "posterPath": "/jS47NI9UqtO17TvW6KTjiAT5Fd.jpg",
+        "title": "The Curse of Buckout Road",
+        "type": "movie"
+      },
+      {
+        "id": 675531,
+        "posterPath": "/sFBDjWdw8gHSI2dMivP7H52iwvp.jpg",
+        "title": "Dark Harvest",
+        "type": "movie"
+      },
+      {
+        "id": 1130276,
+        "posterPath": "/7AfBMebJS8mEtSV5ymdxEPpgvXb.jpg",
+        "title": "Succubus",
+        "type": "movie"
+      },
+      {
+        "id": 31596,
+        "posterPath": "/cdV3CGZ88oglZWRdCRYoNY69izZ.jpg",
+        "title": "Lemora: A Child's Tale of the Supernatural",
+        "type": "movie"
+      },
+      {
+        "id": 1426297,
+        "posterPath": "/ixWeYfvXT9AbfM0QPb9kwbVLbLV.jpg",
+        "title": "Play Dead",
+        "type": "movie"
+      },
+      {
+        "id": 17898,
+        "posterPath": "/52CvWYuJyWcMTPvsfcmsxaVHi7f.jpg",
+        "title": "Silver Bullet",
+        "type": "movie"
+      },
+      {
+        "id": 687340,
+        "posterPath": "/ve3xYpDIUTLSvwcUErd82T4JSJq.jpg",
+        "title": "Abigail Haunting",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Oliver Cox"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -90,11 +201,43 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Silvia Presente",
+      "Kit Esuruoso",
+      "Joey Lockhart"
+    ],
+    "country": "United Kingdom",
+    "director": "Oliver Cox",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "imdbId": "tt15160410",
+    "language": "English",
+    "plot": "After being invited to a party by a mysterious and alluring woman, six men awake to find themselves part of a cult family's gruesome annual tradition to find the perfect suitor.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjU3ZWVlNzEtMWE4YS00YzI0LThhZWYtMjdiN2E2MWE3Y2Y0XkEyXkFqcGc@._V1_SX300.jpg",
+    "writers": [
+      "Oliver Cox"
+    ],
+    "year": "2022"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Lure",
   "overview": "After being invited to a party by a mysterious and alluring woman, six men awake to find themselves part of a cult family's gruesome annual tradition to find the perfect suitor.",
-  "popularity": 1.1359,
+  "popularity": 1.8182,
   "posterPath": "/zwGIXXauPHkGCEgDc13raAsG4Uk.jpg",
-  "rating": 5.7,
+  "primaryTrailer": {
+    "key": "Pc0xEmDsWBA",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2025-12-03",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 6.3,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -123,7 +266,7 @@
     }
   },
   "runtime": 93,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Welcome to the family.",
   "theatricalDate": null,
@@ -133,12 +276,15 @@
   "videos": [
     {
       "key": "Pc0xEmDsWBA",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2025-12-03",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 5,
+  "voteCount": 6,
   "watchProviders": {
     "GB": {
       "ads": [
@@ -148,9 +294,19 @@
           "name": "Tubi TV"
         },
         {
+          "id": 613,
+          "logoPath": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png",
+          "name": "Amazon Prime Video Free with Ads"
+        },
+        {
           "id": 538,
           "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
           "name": "Plex"
+        },
+        {
+          "id": 1898,
+          "logoPath": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png",
+          "name": "Amazon MX Player"
         }
       ],
       "buy": [
@@ -203,6 +359,11 @@
           "id": 332,
           "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
           "name": "Fandango at Home Free"
+        },
+        {
+          "id": 538,
+          "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "name": "Plex"
         },
         {
           "id": 613,

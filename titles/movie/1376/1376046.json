@@ -60,6 +60,42 @@
       "id": 4400174,
       "name": "Audrey Golay",
       "profilePath": null
+    },
+    {
+      "character": "Invité mariage",
+      "id": 1347839,
+      "name": "Enola S. Cluzeau",
+      "profilePath": null
+    },
+    {
+      "character": "Invité mariage",
+      "id": 1308777,
+      "name": "Nicolas Berno",
+      "profilePath": "/YAxdvjzRgdxNtUPvBzvQi8PuIZ.jpg"
+    },
+    {
+      "character": "Autour de la femme en feu",
+      "id": 1391365,
+      "name": "Liv Henneguier",
+      "profilePath": null
+    },
+    {
+      "character": "Autour de la femme en feu",
+      "id": 37181,
+      "name": "Emmanuel Curtil",
+      "profilePath": "/tQO8K30BgUC9SIEvj9I2286hsbF.jpg"
+    },
+    {
+      "character": "Autour de la femme en feu",
+      "id": 3319266,
+      "name": "Ninon Paillard",
+      "profilePath": null
+    },
+    {
+      "character": "Autour de la femme en feu",
+      "id": 1348537,
+      "name": "Estelle Robin-You",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -94,7 +130,108 @@
     "imdbId": "tt36553782",
     "wikidataId": "Q134179768"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/yZrXkff7TRk9FOar8EhdfaBLIoW.jpg",
+      "/aPQgALeD3UND09hRntBwIdwLoXr.jpg",
+      "/2mFkFXX3NLHjgUJPeqt2LOZS98q.jpg",
+      "/e4LGtKnXDAkwMPnXUOMGMd49RAz.jpg",
+      "/txsEKjSu9uYUJ0cT7J0ivedLZ9A.jpg",
+      "/m6qSwcFRJb2lz1QOhEH1mgdQTUz.jpg",
+      "/vXcV9iMKSGvfRuXYjyXYKP2p2jB.jpg",
+      "/l7QJMyxEabuL9uwIlF0LfenThMl.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Julia Kowalski"
+    ],
+    "networks": [],
+    "posters": [
+      "/vzA6JzicjTypzskMCUUw4H8NKys.jpg",
+      "/7JVm6nSNZlDXBhhdKmN1ZRJhZUS.jpg",
+      "/4EhuWEmKuIaI9i6pAVdUf0o4DJQ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 32051,
+        "posterPath": "/4ezD93ytLd8707j3Qvg53Mpz5ff.jpg",
+        "title": "Race with the Devil",
+        "type": "movie"
+      },
+      {
+        "id": 739901,
+        "posterPath": "/tDmWqD80zzxQZhgSzDEOW2llS0L.jpg",
+        "title": "The Possessed",
+        "type": "movie"
+      },
+      {
+        "id": 159389,
+        "posterPath": "/3FF9YFuVvh5t393NxfME47wxqrZ.jpg",
+        "title": "TalhotBlond",
+        "type": "movie"
+      },
+      {
+        "id": 8973,
+        "posterPath": "/8MZu8s01psozeTuD6OzstP4vSvM.jpg",
+        "title": "Lord of Illusions",
+        "type": "movie"
+      },
+      {
+        "id": 858096,
+        "posterPath": "/yEWO77ClYNqNGMg98v2XNzV8Vx1.jpg",
+        "title": "Saloum",
+        "type": "movie"
+      },
+      {
+        "id": 422619,
+        "posterPath": "/nTd0PBJkA1HLM9yImDnRZDzGAwb.jpg",
+        "title": "Jonathan",
+        "type": "movie"
+      },
+      {
+        "id": 121793,
+        "posterPath": "/3vUOc5i1nDaP4gmTQ9rpEsUJOUi.jpg",
+        "title": "Capital",
+        "type": "movie"
+      },
+      {
+        "id": 25208,
+        "posterPath": "/xWjoiGvFZPXuBi93reGblvDHIax.jpg",
+        "title": "The Caveman's Valentine",
+        "type": "movie"
+      },
+      {
+        "id": 71945,
+        "posterPath": "/5Xu5emaAXByZd7s2EVwzCvXAuf7.jpg",
+        "title": "Night of Dark Shadows",
+        "type": "movie"
+      },
+      {
+        "id": 44164,
+        "posterPath": "/7iRACW1bYueLZJ7CpyWMJgB1Ta4.jpg",
+        "title": "Chaos",
+        "type": "movie"
+      },
+      {
+        "id": 448194,
+        "posterPath": "/3ET9MWmIx2ny2KP5mqY9ceb0WxF.jpg",
+        "title": "Pyewacket",
+        "type": "movie"
+      },
+      {
+        "id": 423087,
+        "posterPath": "/wgHFllRwPp5CUVbWNmQGX6lRBWt.jpg",
+        "title": "6 Below: Miracle on the Mountain",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Julia Kowalski",
+      "Simon Beaufils"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -107,7 +244,11 @@
     }
   ],
   "id": 1376046,
-  "keywords": [],
+  "keywords": [
+    "witch",
+    "female homosexuality",
+    "festival chéries chéris"
+  ],
   "languages": [
     {
       "code": "fr",
@@ -118,9 +259,38 @@
       "name": "Polish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Maria Wróbel",
+      "Roxane Mesquida",
+      "Wojciech Skibinski"
+    ],
+    "awards": "2 wins & 10 nominations total",
+    "country": "France, Poland",
+    "director": "Julia Kowalski",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt36553782",
+    "imdbRating": 5.5,
+    "imdbVotes": 336,
+    "language": "French, Polish",
+    "plot": "In a remote village, Nawojka grapples with dark urges she believes stem from an ancestral curse. Her world shifts when Sandra moves in next door, offering a glimpse of freedom from her family's rigid control.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BM2Q3OGE4YjItMDk1ZC00ZWI1LWJlNGEtMGQxMjFhNmFhMDhiXkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+    "released": "02 Oct 2026",
+    "rtScore": 91,
+    "runtimeMinutes": 95,
+    "writers": [
+      "Julia Kowalski",
+      "Simon Beaufils"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Que ma volonté soit faite",
   "overview": "Nawojka, 20, dreams of escaping her harsh life working at the family farm. Under the influence of the free-spirited Sandra, Naw experiences trance-like episodes and strange powers, just like her dead mother before her…",
-  "popularity": 0.9188,
+  "popularity": 0.737,
   "posterPath": "/vzA6JzicjTypzskMCUUw4H8NKys.jpg",
   "primaryTrailer": null,
   "rating": 5.1,
@@ -153,7 +323,7 @@
     }
   },
   "runtime": 95,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

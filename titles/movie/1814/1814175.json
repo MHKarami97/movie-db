@@ -60,6 +60,18 @@
       "id": 6591701,
       "name": "Autumn Joi",
       "profilePath": null
+    },
+    {
+      "character": "Bryce",
+      "id": 4224427,
+      "name": "Blake Bailey",
+      "profilePath": null
+    },
+    {
+      "character": "Kayla",
+      "id": 6591702,
+      "name": "Krisette Olivia",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -74,7 +86,99 @@
   "externalIds": {
     "imdbId": "tt44350394"
   },
-  "fetchedAt": 1793554197690,
+  "extra": {
+    "backdrops": [
+      "/afaCsIGCqmEUvzdnNawWd2Yna4H.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Frank E. Jackson Jr."
+    ],
+    "networks": [],
+    "posters": [
+      "/bWj8pcrzBWa5X3oEL1hbGVTYQ4n.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 9296,
+        "posterPath": "/mdHEOCSGPvwa9pYiV1ZDZ1ihj42.jpg",
+        "title": "S1m0ne",
+        "type": "movie"
+      },
+      {
+        "id": 282758,
+        "posterPath": "/8LQlTuvlDR44RMO09aZ1ejhdLET.jpg",
+        "title": "Doctor Who: The Runaway Bride",
+        "type": "movie"
+      },
+      {
+        "id": 422619,
+        "posterPath": "/nTd0PBJkA1HLM9yImDnRZDzGAwb.jpg",
+        "title": "Jonathan",
+        "type": "movie"
+      },
+      {
+        "id": 27874,
+        "posterPath": "/mMES5XApmhBmc06RxsT1a0DmUHQ.jpg",
+        "title": "A Wrinkle in Time",
+        "type": "movie"
+      },
+      {
+        "id": 97262,
+        "posterPath": "/c5ojVzzQTzdx5tiSuF05HxL2LYc.jpg",
+        "title": "Bionic Showdown: The Six Million Dollar Man and the Bionic Woman",
+        "type": "movie"
+      },
+      {
+        "id": 315620,
+        "posterPath": "/6dQv1PfE654y3uaA7jW2tIyEEUV.jpg",
+        "title": "Doctor Who: A Christmas Carol",
+        "type": "movie"
+      },
+      {
+        "id": 16248,
+        "posterPath": "/87huhTOQijJy0pLhusZfest1MoZ.jpg",
+        "title": "D.A.R.Y.L.",
+        "type": "movie"
+      },
+      {
+        "id": 665888,
+        "posterPath": "/sXw5f1O5t930kWa9tJAr90BCeOM.jpg",
+        "title": "Lapsis",
+        "type": "movie"
+      },
+      {
+        "id": 68591,
+        "posterPath": "/llVnL8pX7Z55WL75SyodKAwOqFB.jpg",
+        "title": "Snowglobe",
+        "type": "movie"
+      },
+      {
+        "id": 1984,
+        "posterPath": "/2EOfGaRluwJe6OlR21JtbLhWDvt.jpg",
+        "title": "1984",
+        "type": "movie"
+      },
+      {
+        "id": 521007,
+        "posterPath": "/podzoGfamoxObotrMMoH2WIc8nj.jpg",
+        "title": "Superintelligence",
+        "type": "movie"
+      },
+      {
+        "id": 25361,
+        "posterPath": "/1zxO00ycylxZ8lFET5uXNOtBCcE.jpg",
+        "title": "Thunderbird 6",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Frank E. Jackson Jr."
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -83,7 +187,11 @@
     }
   ],
   "id": 1814175,
-  "keywords": [],
+  "keywords": [
+    "the algorithm of us",
+    "sunjada productions",
+    "leela heart"
+  ],
   "languages": [
     {
       "code": "en",
@@ -92,8 +200,17 @@
   ],
   "originalTitle": "The Algorithm of Us",
   "overview": "After two people meet on an AI-powered dating app; and fall in love during a virtual session, they have forty-eight hours to navigate their emotions in the real world before their memories from the virtual session are deleted.",
-  "popularity": 0.6703,
+  "popularity": 0.5031,
   "posterPath": "/bWj8pcrzBWa5X3oEL1hbGVTYQ4n.jpg",
+  "primaryTrailer": {
+    "key": "42pweVaFmfA",
+    "language": "en",
+    "name": "The Algorithm of Us | Official Trailer (2026) | An AI Love Story That Challenges Reality",
+    "official": false,
+    "publishedAt": "2026-10-28",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -123,8 +240,8 @@
     }
   },
   "runtime": 86,
-  "schemaVersion": 2,
-  "status": "Released",
+  "schemaVersion": 5,
+  "status": "In Production",
   "tagline": "when the algorithm knows your heart better than you do...",
   "theatricalDate": null,
   "title": "The Algorithm of Us",
@@ -133,14 +250,20 @@
   "videos": [
     {
       "key": "42pweVaFmfA",
+      "language": "en",
       "name": "The Algorithm of Us | Official Trailer (2026) | An AI Love Story That Challenges Reality",
       "official": false,
+      "publishedAt": "2026-10-28",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "R2CL86UUaU0",
+      "language": "en",
       "name": "The Algorithm of Us | World Premiere | Full Film in 4K",
       "official": false,
+      "publishedAt": "2026-10-04",
+      "size": 1080,
       "type": "Clip"
     }
   ],

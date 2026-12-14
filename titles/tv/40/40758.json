@@ -121,13 +121,196 @@
         "stillPath": null,
         "voteAverage": 0
       }
+    ],
+    "39": [
+      {
+        "airDate": "2026-11-09",
+        "episodeNumber": 1,
+        "name": "Episode 1",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-16",
+        "episodeNumber": 2,
+        "name": "Episode 2",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-23",
+        "episodeNumber": 3,
+        "name": "Episode 3",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": null,
+        "episodeNumber": 4,
+        "name": "Episode 4",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": null,
+        "episodeNumber": 5,
+        "name": "Episode 5",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": null,
+        "episodeNumber": 6,
+        "name": "Episode 6",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": null,
+        "episodeNumber": 7,
+        "name": "Episode 7",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": null,
+        "episodeNumber": 8,
+        "name": "Episode 8",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": null,
+        "episodeNumber": 9,
+        "name": "Episode 9",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": null,
+        "episodeNumber": 10,
+        "name": "Episode 10",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-30",
+        "episodeNumber": 11,
+        "name": "Episode 11",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      }
     ]
   },
   "externalIds": {
     "imdbId": "tt0090440",
     "wikidataId": "Q519245"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/32kAbClMKp2BmwNPH5j8OKzyYt9.jpg"
+    ],
+    "creators": [
+      "Jürgen Roland"
+    ],
+    "directors": [],
+    "episodesCount": 540,
+    "homepage": "http://www.daserste.de/unterhaltung/serie/grossstadtrevier/index.html",
+    "lastAirDate": "2026-11-09",
+    "networks": [
+      "Das Erste"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 3828,
+        "posterPath": "/elvCmYxmwVzv2va3rLKponOJOfm.jpg",
+        "title": "Hill Street Blues",
+        "type": "tv"
+      },
+      {
+        "id": 37971,
+        "posterPath": "/mdgVarlF8LQgFFQMpUXTyb0EM9T.jpg",
+        "title": "The Old Fox",
+        "type": "tv"
+      },
+      {
+        "id": 1059,
+        "posterPath": "/zcHUwD20mqMD4g8LKdpKD12QRhE.jpg",
+        "title": "T. J. Hooker",
+        "type": "tv"
+      },
+      {
+        "id": 2072,
+        "posterPath": "/bMd4T647b9YdkbQvULyndBNV8uL.jpg",
+        "title": "The Bill",
+        "type": "tv"
+      },
+      {
+        "id": 39249,
+        "posterPath": "/jJrTBO049FLoPhDNB0YZTetkX87.jpg",
+        "title": "Wilsberg",
+        "type": "tv"
+      },
+      {
+        "id": 3216,
+        "posterPath": "/xayGSRT2GbcFTwNIqt6l355v29F.jpg",
+        "title": "Baretta",
+        "type": "tv"
+      },
+      {
+        "id": 3034,
+        "posterPath": "/yh43TKi9himQWhzrlWBxV8WjsFn.jpg",
+        "title": "Scene of the Crime",
+        "type": "tv"
+      },
+      {
+        "id": 19758,
+        "posterPath": "/1fiWiLPZnFfIF6s6dcEblG7u749.jpg",
+        "title": "SOKO Leipzig",
+        "type": "tv"
+      },
+      {
+        "id": 138181,
+        "posterPath": "/9lw4ZiZITgOy1bQIlv7cxGfNGqp.jpg",
+        "title": "The Tower",
+        "type": "tv"
+      },
+      {
+        "id": 3572,
+        "posterPath": "/7F1eH97Bpi8zQbc172drbJCsOsG.jpg",
+        "title": "Kojak",
+        "type": "tv"
+      },
+      {
+        "id": 6554,
+        "posterPath": "/vr71Fj5nNtLXlWhS0LDocefUuZu.jpg",
+        "title": "Murder in Suburbia",
+        "type": "tv"
+      },
+      {
+        "id": 241549,
+        "posterPath": "/9oE2YKjY9mo7LVEUVm8NuaKFiEw.jpg",
+        "title": "Murder in a Small Town",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 39,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -140,7 +323,9 @@
     }
   ],
   "id": 40758,
-  "keywords": [],
+  "keywords": [
+    "police"
+  ],
   "languages": [
     {
       "code": "de",
@@ -148,21 +333,14 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-26",
-    "episodeNumber": 12,
-    "id": 7912292,
-    "name": "Episode 12",
+    "airDate": "2026-11-30",
+    "episodeNumber": 11,
+    "id": 8198700,
+    "name": "Episode 11",
     "overview": "",
-    "seasonNumber": 38
+    "seasonNumber": 39
   },
-  "nextEpisodeToAir": {
-    "airDate": "2026-11-09",
-    "episodeNumber": 13,
-    "id": 7912293,
-    "name": "Episode 13",
-    "overview": "",
-    "seasonNumber": 38
-  },
+  "nextEpisodeToAir": null,
   "omdb": {
     "actors": [
       "Maria Ketikidou",
@@ -185,9 +363,10 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "Großstadtrevier",
   "overview": "Follow the everyday work of a fictional police station on the Kiez of Hamburg.",
-  "popularity": 60.3262,
+  "popularity": 32.542,
   "posterPath": "/fVsntDN3mQAuaDFGiJTKar7fRcu.jpg",
-  "rating": 6,
+  "primaryTrailer": null,
+  "rating": 5.9,
   "regionGaps": {
     "AE": {
       "digitalDate": "1986-12-16",
@@ -225,7 +404,7 @@
     }
   },
   "runtime": 48,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2020-01-22",
@@ -538,6 +717,14 @@
       "overview": "",
       "posterPath": null,
       "seasonNumber": 38
+    },
+    {
+      "airDate": "2026-11-09",
+      "episodeCount": 11,
+      "name": "Season 39",
+      "overview": "",
+      "posterPath": null,
+      "seasonNumber": 39
     }
   ],
   "status": "Returning Series",
@@ -547,6 +734,6 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 14,
+  "voteCount": 16,
   "watchProviders": {}
 }

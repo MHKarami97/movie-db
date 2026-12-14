@@ -1,7 +1,74 @@
 {
   "backdropPath": null,
-  "cast": [],
-  "companies": [],
+  "cast": [
+    {
+      "character": "",
+      "id": 1592637,
+      "name": "Espen Lervaag",
+      "profilePath": "/UByZQsrY3gBPSfnJRBhqbmlZUF.jpg"
+    },
+    {
+      "character": "styreleder Larsen",
+      "id": 4528723,
+      "name": "Emil Gukild",
+      "profilePath": "/2PqcFaUQvyiWGdPX75H2eRZhjSw.jpg"
+    },
+    {
+      "character": "Bjørn",
+      "id": 77982,
+      "name": "Christian Skolmen",
+      "profilePath": "/cLgUSZRCiyZnaqoyRT5EwQroir9.jpg"
+    },
+    {
+      "character": "Olav",
+      "id": 1479297,
+      "name": "Karl Vidar Lende",
+      "profilePath": "/hqs8io5DRHtg6oVLhukBxG8K9lJ.jpg"
+    },
+    {
+      "character": "Rebecca",
+      "id": 105286,
+      "name": "Ellen Birgitte Winther",
+      "profilePath": "/AsgH2DJAZYhzQQziPebr7LBLaaM.jpg"
+    },
+    {
+      "character": "Morten",
+      "id": 589188,
+      "name": "Nils Jørgen Kaalstad",
+      "profilePath": "/zAbnFvjI0Mi4k8yiDD07wBPwCMd.jpg"
+    },
+    {
+      "character": "Emma",
+      "id": 2438191,
+      "name": "Tale Torp Torjussen",
+      "profilePath": "/iY5uEdK17QclIiJC4nIei9zzfvf.jpg"
+    },
+    {
+      "character": "",
+      "id": 107701,
+      "name": "Ingar Helge Gimle",
+      "profilePath": "/1wNiK1L4N8u4VN8YnejHo4Mj2uW.jpg"
+    },
+    {
+      "character": "",
+      "id": 1816870,
+      "name": "Mathilde Storm",
+      "profilePath": "/zn3R4uRFvck7cZKPfMrfPpIWFKB.jpg"
+    },
+    {
+      "character": "",
+      "id": 3322766,
+      "name": "Daniel Kvammen",
+      "profilePath": "/tYZoqUx46m56msCN6bIhlQmiUBq.jpg"
+    }
+  ],
+  "companies": [
+    {
+      "id": 145767,
+      "logoPath": "/h9uR2PcH9yyYsVt3iXD6YP4zj52.png",
+      "name": "Anagram Norge"
+    }
+  ],
   "countries": [],
   "digitalDate": "2027-03-08",
   "episodes": {
@@ -17,12 +84,115 @@
     ]
   },
   "externalIds": {},
-  "fetchedAt": 1796770576791,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Kjetil Indregard"
+    ],
+    "episodesCount": 1,
+    "networks": [
+      "TV 2 Direkte"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 4382,
+        "posterPath": "/grfzd62iFtkA68lRJCqMVZEVnSL.jpg",
+        "title": "Eight Is Enough",
+        "type": "tv"
+      },
+      {
+        "id": 42548,
+        "posterPath": "/roh8cMRx6BJhiwNNJwxFmQ9M6Bf.jpg",
+        "title": "Men at Work",
+        "type": "tv"
+      },
+      {
+        "id": 71199,
+        "posterPath": "/3XtQTSWYpmv9NpC9MJt96nJ9fbf.jpg",
+        "title": "Claws",
+        "type": "tv"
+      },
+      {
+        "id": 116450,
+        "posterPath": "/2b6E0pN19IGsmxSv6HyTKydKKdb.jpg",
+        "title": "And Just Like That…",
+        "type": "tv"
+      },
+      {
+        "id": 10851,
+        "posterPath": "/fRZycR6zj0kYn6ddpm9a6RCbNfN.jpg",
+        "title": "Slings & Arrows",
+        "type": "tv"
+      },
+      {
+        "id": 94686,
+        "posterPath": "/9UtwdSXDkDMvqAdMJsbB8JLlBEH.jpg",
+        "title": "Tyler Perry's Sistas",
+        "type": "tv"
+      },
+      {
+        "id": 210805,
+        "posterPath": "/mccoy3vzuTHucJXkBL27SqcyAvv.jpg",
+        "title": "Tyler Perry's Zatima",
+        "type": "tv"
+      },
+      {
+        "id": 6850,
+        "posterPath": "/cJZatTCCcaHkrSJHOVF9xLOFmni.jpg",
+        "title": "The Premise",
+        "type": "tv"
+      },
+      {
+        "id": 47813,
+        "posterPath": "/eFBfQIouobewXiw5g1fWwwNt7t0.jpg",
+        "title": "Cuckoo",
+        "type": "tv"
+      },
+      {
+        "id": 62375,
+        "posterPath": "/ymQYPPk9MJcFyE2FFsSRNXVMWZq.jpg",
+        "title": "Make It Pop",
+        "type": "tv"
+      },
+      {
+        "id": 1510,
+        "posterPath": "/yKMpHmpM4yHWROcl8o4pqYwjta3.jpg",
+        "title": "Hotel Babylon",
+        "type": "tv"
+      },
+      {
+        "id": 123084,
+        "posterPath": "/bsMOr1rfG0Vk5sneiWQVegYHfSv.jpg",
+        "title": "Run the World",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comedy"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
   "id": 345114,
   "keywords": [],
-  "languages": [],
+  "languages": [
+    {
+      "code": "no",
+      "name": "Norwegian"
+    }
+  ],
   "lastEpisodeToAir": null,
   "nextEpisodeToAir": {
     "airDate": "2027-03-08",
@@ -34,8 +204,9 @@
   },
   "originalTitle": "Ut Mot Havet",
   "overview": "",
-  "popularity": 0.4608,
+  "popularity": 1.2664,
   "posterPath": null,
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -74,7 +245,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2027-03-08",

@@ -49,7 +49,103 @@
   "externalIds": {
     "imdbId": "tt39027950"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/rAbUPJonlqLRhDvL7B5hP3V62Ih.jpg",
+      "/8hOWKTpE7qQ4uMUNQHE6qJwpbDE.jpg",
+      "/km8bXw51NfETuXFP0wHFjoVSSoT.jpg",
+      "/paUKXPcDzsSKvgrm7w33LS0zLau.jpg",
+      "/5ifM7uGTooFFMsWl5ypRljsAeQx.jpg",
+      "/8PhsvuEU8VWsJz3vGGSjNScG5BU.jpg",
+      "/3dbCadiwbpfvDjcuLPIzzNGYIPD.jpg"
+    ],
+    "budget": 150000,
+    "creators": [],
+    "directors": [
+      "Angel Arturo Corro"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 30586,
+        "posterPath": "/hh64yVsYNWjPGcIEKITp0f6Uqsu.jpg",
+        "title": "Biggie & Tupac",
+        "type": "movie"
+      },
+      {
+        "id": 84342,
+        "posterPath": "/vXEZjHxxwaQqKnkE92paaXg5bV1.jpg",
+        "title": "Something from Nothing: The Art of Rap",
+        "type": "movie"
+      },
+      {
+        "id": 70027,
+        "posterPath": "/kttijtZRFbuFQe0s7S3Fvv8JiTI.jpg",
+        "title": "The Wrecking Crew",
+        "type": "movie"
+      },
+      {
+        "id": 21525,
+        "posterPath": "/dGJxjq8npqFZtuAtGsyjntip7uh.jpg",
+        "title": "Tupac: Resurrection",
+        "type": "movie"
+      },
+      {
+        "id": 346401,
+        "posterPath": "/cZhguyhaCAcRCSEn1QUHPCDSKzk.jpg",
+        "title": "Daft Punk Unchained",
+        "type": "movie"
+      },
+      {
+        "id": 797309,
+        "posterPath": "/wwMZiuoucmdVxZmj4HjYSLwAFJh.jpg",
+        "title": "Biggie: I Got a Story to Tell",
+        "type": "movie"
+      },
+      {
+        "id": 42314,
+        "posterPath": "/2iEgEoMP1S2YWKkYkwm8cgg2bBN.jpg",
+        "title": "Looking for Richard",
+        "type": "movie"
+      },
+      {
+        "id": 664416,
+        "posterPath": "/mph9vxXnEgiFrkrUqMk40DpPtEX.jpg",
+        "title": "Beastie Boys Story",
+        "type": "movie"
+      },
+      {
+        "id": 507256,
+        "posterPath": "/j1c6dTycYBMZs2T1wKA6bknLLa6.jpg",
+        "title": "Whitney",
+        "type": "movie"
+      },
+      {
+        "id": 597965,
+        "posterPath": "/b2L91hIyRSpM59ArCCJk0U02XWv.jpg",
+        "title": "The Show Must Go On: The Queen + Adam Lambert Story",
+        "type": "movie"
+      },
+      {
+        "id": 173210,
+        "posterPath": "/xxc7xbBOFqZEE57q375UZu0JsqZ.jpg",
+        "title": "Downloaded",
+        "type": "movie"
+      },
+      {
+        "id": 70342,
+        "posterPath": "/kiE1jlShHK4HuBQJyLJ4c8lqMn8.jpg",
+        "title": "Beats Rhymes & Life: The Travels of A Tribe Called Quest",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Angel Arturo Corro"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -58,7 +154,13 @@
     }
   ],
   "id": 1595911,
-  "keywords": [],
+  "keywords": [
+    "hip-hop",
+    "freestyle rap",
+    "rap",
+    "music",
+    "latin hip-hop"
+  ],
   "languages": [
     {
       "code": "es",
@@ -67,8 +169,9 @@
   ],
   "originalTitle": "Puro R.A.P.",
   "overview": "Five young Panamanian freestyle artists fight to turn their craft into a way of life, as rap becomes their only voice in a country that doesn’t always listen.",
-  "popularity": 0.1593,
+  "popularity": 0.2582,
   "posterPath": "/k1SJr0mGRSWM8MluMrtRInCwG37.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -94,7 +197,7 @@
   },
   "releaseDates": {},
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,

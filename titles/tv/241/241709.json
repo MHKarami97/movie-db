@@ -52,12 +52,21 @@
       "id": 2918,
       "logoPath": "/gyEWUBWwqrm3H5T2hkERD9LxpOq.png",
       "name": "Shueisha"
+    },
+    {
+      "id": 178464,
+      "logoPath": "/tyHnxjQJLH6h4iDQKhN5iqebWmX.png",
+      "name": "Netflix"
     }
   ],
   "countries": [
     {
       "code": "JP",
       "name": "Japan"
+    },
+    {
+      "code": "US",
+      "name": "United States"
     }
   ],
   "digitalDate": "2027-02-04",
@@ -127,7 +136,113 @@
     "twitterId": "theop_official",
     "wikidataId": "Q123893209"
   },
-  "fetchedAt": 1796307586570,
+  "extra": {
+    "backdrops": [
+      "/x7sJQIA3IJpteVBe6mALwbn39zr.jpg",
+      "/3sE6bs8YsxJEtwVFokAt5TezPl7.jpg",
+      "/6yTpHvjuD9yXXYc2Qv2m75DfSv3.jpg",
+      "/wQq3ACgREDA516duv8XnvNYSZTn.jpg",
+      "/y4bEstBxOXbA0ifXDDO1CfeMOeu.jpg",
+      "/8PC9CvzYqXbH5zJMDVnhtP2LrFg.jpg",
+      "/rBYQFmLCtyz4vkeFH745YPDfZfg.jpg",
+      "/mbMlUdnEKjtIc2qLWLnl1Sm2jge.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 7,
+    "homepage": "https://www.netflix.com/title/81594317",
+    "networks": [
+      "Netflix"
+    ],
+    "posters": [
+      "/mZDu3SebpFEgsgrMKFhPVWfVrai.jpg",
+      "/feZWSkjZqRJ4PTtdaCYKE3PI2zt.jpg",
+      "/tcBHXNxz62RaAiDRbkm6DEwiXbJ.jpg",
+      "/tV6Nf6iLyr8llbcZCa3l6UNPlQi.jpg",
+      "/ntZo2yABDna9o3m23g0LXViPrmP.jpg",
+      "/xbLTuMnX88DjfLFTAKMcECyIy5c.jpg",
+      "/bGLZ9qOsZ8dldBFQ8oFf90mrW1j.jpg",
+      "/hlIt7A0o8RPJzlp29o5rVzaJ8C8.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 111110,
+        "posterPath": "/blWCPEqDGLBuLB9u89CxP9ORQP4.jpg",
+        "title": "ONE PIECE",
+        "type": "tv"
+      },
+      {
+        "id": 37854,
+        "posterPath": "/dB4EDhre2dsC2kxYDavyKWqLQwi.jpg",
+        "title": "One Piece",
+        "type": "tv"
+      },
+      {
+        "id": 31714,
+        "posterPath": "/1Sgv2IKECoCZNALvH0v2Qic8NsJ.jpg",
+        "title": "Space Pirate Captain Harlock",
+        "type": "tv"
+      },
+      {
+        "id": 106480,
+        "posterPath": "/49ZnZEHVVXOMyiICCpCMDxWc0ku.jpg",
+        "title": "Fena: Pirate Princess",
+        "type": "tv"
+      },
+      {
+        "id": 8880,
+        "posterPath": "/v7mbZ8zYkm2tMP3WnKgcFN2tNuN.jpg",
+        "title": "Space Cobra",
+        "type": "tv"
+      },
+      {
+        "id": 97860,
+        "posterPath": "/9QXO4C0AwAuBa15nuDLZU2MyktB.jpg",
+        "title": "Tower of God",
+        "type": "tv"
+      },
+      {
+        "id": 154524,
+        "posterPath": "/zK82mkrePHoixlYzsr9mUPchBxX.jpg",
+        "title": "Urusei Yatsura",
+        "type": "tv"
+      },
+      {
+        "id": 42501,
+        "posterPath": "/rqyWLgaCnhWNm6RMHYFrNviLWHU.jpg",
+        "title": "Bodacious Space Pirates",
+        "type": "tv"
+      },
+      {
+        "id": 3850,
+        "posterPath": "/zCmCpZy2kmpna4C2OgvWozXGjOX.jpg",
+        "title": "The Pirates of Dark Water",
+        "type": "tv"
+      },
+      {
+        "id": 34891,
+        "posterPath": "/uet64gptwR7iDGc0laIRmYNtNH0.jpg",
+        "title": "Jake and the Never Land Pirates",
+        "type": "tv"
+      },
+      {
+        "id": 156898,
+        "posterPath": "/l9JU3dlMumuRXxHilT6RSWQ5OT9.jpg",
+        "title": "BASTARD‼ -Heavy Metal, Dark Fantasy-",
+        "type": "tv"
+      },
+      {
+        "id": 31572,
+        "posterPath": "/khfsxY7EyQsdEHzlnkn42CIjZI.jpg",
+        "title": "Lupin the 3rd",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797885701552,
   "gapDays": null,
   "genres": [
     {
@@ -144,7 +259,22 @@
     }
   ],
   "id": 241709,
-  "keywords": [],
+  "keywords": [
+    "ocean",
+    "sea",
+    "treasure",
+    "ship",
+    "friendship",
+    "remake",
+    "pirate",
+    "based on manga",
+    "super power",
+    "shounen",
+    "sea adventure",
+    "anime",
+    "supernatural ability",
+    "original net animation (ona)"
+  ],
   "languages": [
     {
       "code": "ja",
@@ -176,8 +306,17 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "THE ONE PIECE",
   "overview": "Determined to become King of the Pirates, Monkey D. Luffy leads his Straw Hat crew across treacherous seas in search of the legendary One Piece while facing ruthless rivals, powerful enemies, and countless dangers along the way.",
-  "popularity": 3.5243,
+  "popularity": 3.1647,
   "posterPath": "/mZDu3SebpFEgsgrMKFhPVWfVrai.jpg",
+  "primaryTrailer": {
+    "key": "Dh8wBxUv3Is",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-12-02T15:00:03.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -216,7 +355,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2027-02-04",
@@ -236,38 +375,56 @@
   "videos": [
     {
       "key": "Dh8wBxUv3Is",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-12-02T15:00:03.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "3Gmo0EXHyKg",
+      "language": "en",
       "name": "Official Teaser",
       "official": true,
+      "publishedAt": "2026-06-24T13:00:00.000Z",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "ckpeNQ7neHk",
+      "language": "en",
       "name": "A Glimpse Inside the Creation of “THE ONE PIECE”",
       "official": true,
+      "publishedAt": "2026-04-07T14:00:00.000Z",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "WS4QSaKRAqQ",
+      "language": "en",
       "name": "Production Notes Vol. 1: Staff Interview [Subtitled]",
       "official": true,
+      "publishedAt": "2024-08-11T03:00:00.000Z",
+      "size": 1080,
       "type": "Behind the Scenes"
     },
     {
       "key": "LbUHDVqvLL4",
+      "language": "en",
       "name": "Iñaki Godoy and Jacob Romero React to Production Announcement of \"THE ONE PIECE\"",
       "official": true,
+      "publishedAt": "2024-02-17T01:00:00.000Z",
+      "size": 1080,
       "type": "Featurette"
     },
     {
       "key": "aJKPk1MriFo",
+      "language": "en",
       "name": "Special Announcement [Subtitled]",
       "official": true,
+      "publishedAt": "2023-12-17T09:30:00.000Z",
+      "size": 1080,
       "type": "Teaser"
     }
   ],

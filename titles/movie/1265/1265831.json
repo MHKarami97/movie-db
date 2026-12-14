@@ -106,7 +106,105 @@
     "imdbId": "tt31383175",
     "wikidataId": "Q139674083"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [
+      "/wVJPuSrEsSWWTMzYH1xLClAWSkb.jpg",
+      "/kKAj4WrpTViD9NEsJcqRWG6xyVw.jpg",
+      "/oQ1VMRH8YYvEFahYyoAb5FymllZ.jpg",
+      "/4kZfdomQknIN3BWXkbDRxumq8TT.jpg",
+      "/iEu9OJkiSsS4sFQDccUaZKU17jl.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Bruno Dumont"
+    ],
+    "networks": [],
+    "posters": [
+      "/dM3lVIOIz9KEfigAkiBqez2BXzg.jpg",
+      "/jZYG5H0rGsFM86HLvrSc54gqwCo.jpg",
+      "/ab6yUi3yBRWTcuye8IQHYFxlpsr.jpg",
+      "/k7h1xLUIvquy0V0yU9zzELsU1Vc.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 119193,
+        "posterPath": "/lHhxXg9JxNXVP4BiCPA9nju6GZJ.jpg",
+        "title": "What the Day Owes the Night",
+        "type": "movie"
+      },
+      {
+        "id": 661935,
+        "posterPath": "/2LenuIIbbOFzl0fTs0PjP8i3xvF.jpg",
+        "title": "Love Affair(s)",
+        "type": "movie"
+      },
+      {
+        "id": 42513,
+        "posterPath": "/2fc5hjuzJbkVKXLy0SoAr2Hbdy2.jpg",
+        "title": "Two English Girls",
+        "type": "movie"
+      },
+      {
+        "id": 78568,
+        "posterPath": "/pBIcJIwqKl9DpStlg5rL33yYTQe.jpg",
+        "title": "Late August, Early September",
+        "type": "movie"
+      },
+      {
+        "id": 550231,
+        "posterPath": "/5mCqEeBA0MW7H6akFrFQXJu68rU.jpg",
+        "title": "The Secret: Dare to Dream",
+        "type": "movie"
+      },
+      {
+        "id": 59847,
+        "posterPath": "/2D1lwqQLAmx507ne0B538QDpFID.jpg",
+        "title": "Mélo",
+        "type": "movie"
+      },
+      {
+        "id": 76821,
+        "posterPath": "/uJMKIDfHolHXSEy3Deoa8nk5C7z.jpg",
+        "title": "Hotel America",
+        "type": "movie"
+      },
+      {
+        "id": 925098,
+        "posterPath": "/5QNu8zNmFn1giBX4YjvbeVIVHvH.jpg",
+        "title": "Wild Seas",
+        "type": "movie"
+      },
+      {
+        "id": 57412,
+        "posterPath": "/pQJvgDUJRtsUiv4UzGzBCGel95d.jpg",
+        "title": "Peter Ibbetson",
+        "type": "movie"
+      },
+      {
+        "id": 126934,
+        "posterPath": "/w7gK8wahIPtg2MAtc28FCKjrt2m.jpg",
+        "title": "A Ring of Endless Light",
+        "type": "movie"
+      },
+      {
+        "id": 1004555,
+        "posterPath": "/adBH0FdequMh45GO2jcIMDExAN9.jpg",
+        "title": "Sidonie in Japan",
+        "type": "movie"
+      },
+      {
+        "id": 686142,
+        "posterPath": "/ouwKjq9SshrAzb2KIwa057O2I6N.jpg",
+        "title": "The Lost Husband",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Bruno Dumont"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": null,
   "genres": [
     {
@@ -126,9 +224,34 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Kaylon Lancel",
+      "Kelsie Verdeilles",
+      "Louise Podolski"
+    ],
+    "country": "France, Italy, Belgium, Portugal",
+    "director": "Bruno Dumont",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt31383175",
+    "imdbRating": 7.8,
+    "imdbVotes": 10,
+    "plot": "Two rival gangs of local and visiting teens compete in the dangerous sport of cliff diving one summer.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BN2QyOGEwODEtMTQxMS00MmM2LWEzMTUtYmI5ZGI0MDU4MmYxXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "released": "23 Sep 2026",
+    "runtimeMinutes": 90,
+    "writers": [
+      "Bruno Dumont"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Les Roches Rouges",
   "overview": "On the French Riviera, two gangs of kids compete in the perilous game of cliff jumping. Géo, barely five years old, discovers over the course of a summer a world where friendship blends with rivalry, and where the first stirrings of the heart emerge against the dazzling Mediterranean landscape.",
-  "popularity": 1.0649,
+  "popularity": 1.3898,
   "posterPath": "/dM3lVIOIz9KEfigAkiBqez2BXzg.jpg",
   "primaryTrailer": {
     "key": "lvW8JtqjqYc",
@@ -174,7 +297,7 @@
     }
   },
   "runtime": 91,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

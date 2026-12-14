@@ -2,28 +2,40 @@
   "backdropPath": "/5MWFjQ3NuNtNeOE9FdrVLeNMNPs.jpg",
   "cast": [
     {
+      "character": "Phineas Flynn (voice)",
+      "id": 188024,
+      "name": "Vincent Martella",
+      "profilePath": "/9vcbTBhKHsGrbZKEg4w9nFBWeQ6.jpg"
+    },
+    {
       "character": "Candace Flynn (voice)",
       "id": 67600,
       "name": "Ashley French",
       "profilePath": "/ot6ib67jxvKVG1JCBl0ROPGtdeP.jpg"
     },
     {
-      "character": "Linda Flynn-Fletcher (voice)",
-      "id": 86905,
-      "name": "Caroline Rhea",
-      "profilePath": "/mlZbWfwoGkoGlbDhOscfo9f0jT4.jpg"
-    },
-    {
-      "character": "Perry the Platypus (voice)",
-      "id": 23680,
-      "name": "Dee Bradley Baker",
-      "profilePath": "/9oFnToDZWp0I484s7Ua1EzNQQ2m.jpg"
-    },
-    {
       "character": "Isabella Garcia-Shapiro (voice)",
       "id": 58965,
       "name": "Alyson Stoner",
       "profilePath": "/oIjU19kaJv2laaYnAHemghHfyPh.jpg"
+    },
+    {
+      "character": "Ferb Fletcher (voice)",
+      "id": 1661268,
+      "name": "David Errigo Jr.",
+      "profilePath": "/oTQuPPun1oDqd0PIRpl6QUZysuU.jpg"
+    },
+    {
+      "character": "Baljeet Tjinder (voice)",
+      "id": 1214403,
+      "name": "Maulik Pancholy",
+      "profilePath": "/89zHn7lNQEOfmOzv8A3LW3Gwqwm.jpg"
+    },
+    {
+      "character": "Buford Van Stomm (voice)",
+      "id": 197285,
+      "name": "Bobby Gaylor",
+      "profilePath": "/cnquuxR4N1JYPCYIgzFk5Ajdxxs.jpg"
     },
     {
       "character": "Dr. Heinz Doofenshmirtz (voice)",
@@ -36,6 +48,18 @@
       "id": 567615,
       "name": "Jeff 'Swampy' Marsh",
       "profilePath": "/bbJufeLLpO3bs8V4cslz6ttNqEY.jpg"
+    },
+    {
+      "character": "Linda Flynn-Fletcher (voice)",
+      "id": 86905,
+      "name": "Caroline Rhea",
+      "profilePath": "/mlZbWfwoGkoGlbDhOscfo9f0jT4.jpg"
+    },
+    {
+      "character": "Perry the Platypus / Dr. Diminutive (voice)",
+      "id": 23680,
+      "name": "Dee Bradley Baker",
+      "profilePath": "/9oFnToDZWp0I484s7Ua1EzNQQ2m.jpg"
     }
   ],
   "companies": [
@@ -43,12 +67,17 @@
       "id": 3475,
       "logoPath": "/jTPNzDEn7eHmp3nEXEEtkHm6jLg.png",
       "name": "Disney Television Animation"
+    },
+    {
+      "id": 142198,
+      "logoPath": "/p01DTJ87SKywfMdvTqwmAp5Fmh7.png",
+      "name": "Rough Draft Korea"
     }
   ],
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2007-08-17",
@@ -60,7 +89,7 @@
         "name": "Night of the Living Candace Suits",
         "overview": "An army of Candace Suits terrorizes Danville, and it's up to Candace and Beatrice to stop them.",
         "stillPath": "/uiA9upM5D138rglM6tMdXNCNdmF.jpg",
-        "voteAverage": 8.5
+        "voteAverage": 9
       },
       {
         "airDate": "2026-10-06",
@@ -68,7 +97,15 @@
         "name": "Terrors of the AltSpace",
         "overview": "Baljeet and Buford get stuck in the space between dimensions known as the AltSpace.",
         "stillPath": "/ArUk8seIMtuKZV31EsZJjkStrrk.jpg",
-        "voteAverage": 8.5
+        "voteAverage": 9
+      },
+      {
+        "airDate": "2026-12-01",
+        "episodeNumber": 3,
+        "name": "Doofenclaus and the Curse of Pirate Santa",
+        "overview": "Doof steals Santa's Christmas spirit and becomes a festive version of himself; Santa loses his memories and thinks he's a pirate, so the kids work to get him back to normal.",
+        "stillPath": "/eThZpjxQmEMGaA3cgWq3S4vAwJ7.jpg",
+        "voteAverage": 10
       }
     ]
   },
@@ -76,7 +113,119 @@
     "imdbId": "tt0852863",
     "wikidataId": "Q217679"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/5MWFjQ3NuNtNeOE9FdrVLeNMNPs.jpg",
+      "/qHJHyew2GCDa7n1zChZjLKmEC1X.jpg",
+      "/cPNa0ksumF0irS6p4DhKRZCruX7.jpg",
+      "/8Hq5Wt9PyTLEOEYsac7AIWvbkvR.jpg",
+      "/8dpYOAkmVdfU0AwDuaSO1fMU9dW.jpg",
+      "/xH4BpWykRgNljs0wtDfhWX9KN79.jpg",
+      "/aD6RWCveg8oPEV9FCX5WN6ydsvr.jpg",
+      "/qLYZQxN2BAgC0eUkuft99MYt5zu.jpg"
+    ],
+    "certification": "TV-G",
+    "creators": [
+      "Dan Povenmire",
+      "Jeff 'Swampy' Marsh"
+    ],
+    "directors": [],
+    "episodesCount": 264,
+    "homepage": "https://disneynow.com/shows/phineas-and-ferb",
+    "lastAirDate": "2026-12-01",
+    "networks": [
+      "Disney XD",
+      "Disney Channel"
+    ],
+    "posters": [
+      "/g6TidT7be954rrzPPBTIXkSmfXj.jpg",
+      "/oSLwJMOOQGAsyJNMi4Y3MO44iAJ.jpg",
+      "/haFnEJx44Uk4w2YEzQpdclVURlS.jpg",
+      "/k3jb6XuGemiWjahIbn5UbMr8mzP.jpg",
+      "/q52pGrEocnSHVd3l4Zs4Srmvgs5.jpg",
+      "/6h8NZttv6ZUVZnMQ1b6WUkDfHpo.jpg",
+      "/2BaA6OogiGO3Przs6Ldos2gaTbY.jpg",
+      "/72mWEDjhA5mlEaCYviOKSNNBBAI.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 126824,
+        "posterPath": "/44zbV1t35gxgcSN7sTlkUY85GC9.jpg",
+        "title": "The Patrick Star Show",
+        "type": "tv"
+      },
+      {
+        "id": 3474,
+        "posterPath": "/1MLDMC8tsf92h8H920TGemN0PUo.jpg",
+        "title": "Danger Mouse",
+        "type": "tv"
+      },
+      {
+        "id": 64092,
+        "posterPath": "/bt3uX94rOkM4Wx3O039KohxseGK.jpg",
+        "title": "Danger Mouse",
+        "type": "tv"
+      },
+      {
+        "id": 232125,
+        "posterPath": "/3QfQYECgu6DX5UUWCBvv1Fl0BAJ.jpg",
+        "title": "I Am Groot",
+        "type": "tv"
+      },
+      {
+        "id": 85349,
+        "posterPath": "/bFCgv9iWZECWSDxNQYc9soqvwjx.jpg",
+        "title": "Amphibia",
+        "type": "tv"
+      },
+      {
+        "id": 37606,
+        "posterPath": "/VYnnyA2hyxi3VUPgCA71mMtt69.jpg",
+        "title": "The Amazing World of Gumball",
+        "type": "tv"
+      },
+      {
+        "id": 67242,
+        "posterPath": "/y2z8SFDZxFllkTgUJZs2R4glVSl.jpg",
+        "title": "Home: Adventures with Tip & Oh",
+        "type": "tv"
+      },
+      {
+        "id": 2617,
+        "posterPath": "/4XMxYOxNvxEkfxUKhs8AoGBQiVD.jpg",
+        "title": "Step by Step",
+        "type": "tv"
+      },
+      {
+        "id": 103786,
+        "posterPath": "/l6nGUyxKCi7ODvyfc8qQShliVEd.jpg",
+        "title": "The Cuphead Show!",
+        "type": "tv"
+      },
+      {
+        "id": 6673,
+        "posterPath": "/8dpk0bjBgX93ZkQxEI1daNSj3OW.jpg",
+        "title": "The Marvelous Misadventures of Flapjack",
+        "type": "tv"
+      },
+      {
+        "id": 4229,
+        "posterPath": "/inJJn8lUPWdvdy2h259UnoHWVqC.jpg",
+        "title": "Dexter's Laboratory",
+        "type": "tv"
+      },
+      {
+        "id": 504,
+        "posterPath": "/u4YZhMms48mgP756hniUcw6PQPU.jpg",
+        "title": "The Ren & Stimpy Show",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 6,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -97,7 +246,16 @@
     }
   ],
   "id": 1877,
-  "keywords": [],
+  "keywords": [
+    "secret agent",
+    "blended family",
+    "absurd",
+    "hilarious",
+    "admiring",
+    "amused",
+    "excited",
+    "sincere"
+  ],
   "languages": [
     {
       "code": "en",
@@ -105,11 +263,11 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-06",
-    "episodeNumber": 2,
-    "id": 7918052,
-    "name": "Terrors of the AltSpace",
-    "overview": "Baljeet and Buford get stuck in the space between dimensions known as the AltSpace.",
+    "airDate": "2026-12-01",
+    "episodeNumber": 3,
+    "id": 8190450,
+    "name": "Doofenclaus and the Curse of Pirate Santa",
+    "overview": "Doof steals Santa's Christmas spirit and becomes a festive version of himself; Santa loses his memories and thinks he's a pirate, so the kids work to get him back to normal.",
     "seasonNumber": 6
   },
   "nextEpisodeToAir": null,
@@ -141,8 +299,17 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "Phineas and Ferb",
   "overview": "Each day, two kindhearted suburban stepbrothers on summer vacation embark on some grand new project, which annoys their controlling sister, Candace, who tries to bust them. Meanwhile, their pet platypus plots against evil Dr. Doofenshmirtz.",
-  "popularity": 108.1709,
+  "popularity": 76.3324,
   "posterPath": "/g6TidT7be954rrzPPBTIXkSmfXj.jpg",
+  "primaryTrailer": {
+    "key": "th9hxCGH_ms",
+    "language": "en",
+    "name": "Trailer",
+    "official": false,
+    "publishedAt": "2007-11-19T05:12:40.000Z",
+    "size": 480,
+    "type": "Trailer"
+  },
   "rating": 7.9,
   "regionGaps": {
     "AE": {
@@ -181,7 +348,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2013-02-26",
@@ -224,7 +391,7 @@
       "seasonNumber": 4
     },
     {
-      "airDate": "2025-05-25",
+      "airDate": "2025-05-26",
       "episodeCount": 38,
       "name": "Season 5",
       "overview": "Follow the inventive stepbrothers as they tackle another 104 days of summer. Candace is more determined than ever to finally bust her little brothers while their pet platypus, Perry, continues to lead a double life as the suave Agent P — whose sole mission is to thwart Dr. Doofenshmirtz from taking over the Tristate area.",
@@ -233,7 +400,7 @@
     },
     {
       "airDate": "2026-10-06",
-      "episodeCount": 2,
+      "episodeCount": 3,
       "name": "Season 6",
       "overview": "",
       "posterPath": null,
@@ -249,18 +416,24 @@
   "videos": [
     {
       "key": "NkQrKxTFARM",
+      "language": "en",
       "name": "Theme Song",
       "official": true,
+      "publishedAt": "2019-01-01T18:00:04.000Z",
+      "size": 1080,
       "type": "Opening Credits"
     },
     {
       "key": "th9hxCGH_ms",
+      "language": "en",
       "name": "Trailer",
       "official": false,
+      "publishedAt": "2007-11-19T05:12:40.000Z",
+      "size": 480,
       "type": "Trailer"
     }
   ],
-  "voteCount": 1079,
+  "voteCount": 1108,
   "watchProviders": {
     "GB": {
       "ads": [],

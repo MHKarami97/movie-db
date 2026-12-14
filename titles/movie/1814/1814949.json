@@ -5,7 +5,7 @@
       "character": "Hope",
       "id": 77517,
       "name": "Isabelle Fuhrman",
-      "profilePath": "/borthNRiTGa7oKZjLKHuUGUrZdq.jpg"
+      "profilePath": "/jk0lG599fmwgQ7Z78F4Sk6nckvb.jpg"
     },
     {
       "character": "Thomas",
@@ -38,13 +38,114 @@
       "profilePath": "/usiGiuzDFzESXbe38zkhpdOE9kF.jpg"
     }
   ],
-  "companies": [],
-  "countries": [],
+  "companies": [
+    {
+      "id": 46512,
+      "logoPath": null,
+      "name": "Fella Films"
+    }
+  ],
+  "countries": [
+    {
+      "code": "CA",
+      "name": "Canada"
+    }
+  ],
   "digitalDate": "2026-11-26",
   "externalIds": {
     "imdbId": "tt28769441"
   },
-  "fetchedAt": 1796586345136,
+  "extra": {
+    "backdrops": [
+      "/tEYYUC45t7nWITVt2PUZjh9foPE.jpg"
+    ],
+    "certification": "PG",
+    "creators": [],
+    "directors": [
+      "Jeff Renfroe"
+    ],
+    "networks": [],
+    "posters": [
+      "/dC0QxWSFS03iCXPHe42Kqom7MlC.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 551994,
+        "posterPath": "/aV9n5MyLZQsoXNfbZG5OOf16IkP.jpg",
+        "title": "The Shed",
+        "type": "movie"
+      },
+      {
+        "id": 32051,
+        "posterPath": "/4ezD93ytLd8707j3Qvg53Mpz5ff.jpg",
+        "title": "Race with the Devil",
+        "type": "movie"
+      },
+      {
+        "id": 993867,
+        "posterPath": "/6XZYA9VtCcidCU8Hus0J0V9wFhY.jpg",
+        "title": "Eradication",
+        "type": "movie"
+      },
+      {
+        "id": 40387,
+        "posterPath": "/uuWf1nMHYkKegwJB0iOzbPuiKkO.jpg",
+        "title": "Night Watch",
+        "type": "movie"
+      },
+      {
+        "id": 1419229,
+        "posterPath": "/7YZ0JRRD7mt8Ov9eIEGWMbDybx2.jpg",
+        "title": "Silent Zone",
+        "type": "movie"
+      },
+      {
+        "id": 374515,
+        "posterPath": "/fJn7Mo1RjC0mTqiiVY0T2VlSmwz.jpg",
+        "title": "Stalked by My Doctor",
+        "type": "movie"
+      },
+      {
+        "id": 355506,
+        "posterPath": "/dAEodQQODOtOlhiQQTW7n1eS9ft.jpg",
+        "title": "Siren",
+        "type": "movie"
+      },
+      {
+        "id": 522016,
+        "posterPath": "/xef9Ht77B2igqZv754HNdW8qZCk.jpg",
+        "title": "The 355",
+        "type": "movie"
+      },
+      {
+        "id": 470897,
+        "posterPath": "/uImgUgcjzczbDixvoDQ0Tqrg2lj.jpg",
+        "title": "Strange but True",
+        "type": "movie"
+      },
+      {
+        "id": 19345,
+        "posterPath": "/iAlUN6XFuvSz1it58aH2cuEITrt.jpg",
+        "title": "Black Widow",
+        "type": "movie"
+      },
+      {
+        "id": 878183,
+        "posterPath": "/jhlc1nsD8nnnGymEFaZ0twMH6M6.jpg",
+        "title": "The Independent",
+        "type": "movie"
+      },
+      {
+        "id": 1314829,
+        "posterPath": "/g1v1ogfa8PCvcYJ1JSmrqbcHMAP.jpg",
+        "title": "Monkey’s Magic Merry Go Round",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -66,8 +167,18 @@
   ],
   "originalTitle": "The Pond",
   "overview": "When a group of life-long friends take a floatplane to a remote lake house to celebrate their terminally ill friend, they are horrified when they discover she's become a vessel for a parasite that threatens to infect the entire group.",
+  "popularity": 1.4174,
   "posterPath": "/dC0QxWSFS03iCXPHe42Kqom7MlC.jpg",
-  "rating": 5,
+  "primaryTrailer": {
+    "key": "woGL6MqlcT8",
+    "language": "en",
+    "name": "The Pond: Schwarzwasser",
+    "official": false,
+    "publishedAt": "2026-10-31",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 4.8,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -96,7 +207,7 @@
     }
   },
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -106,11 +217,14 @@
   "videos": [
     {
       "key": "woGL6MqlcT8",
+      "language": "en",
       "name": "The Pond: Schwarzwasser",
       "official": false,
+      "publishedAt": "2026-10-31",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 4,
+  "voteCount": 5,
   "watchProviders": {}
 }

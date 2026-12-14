@@ -60,6 +60,48 @@
       "id": 936046,
       "name": "Thelma Buabeng",
       "profilePath": "/rUzUb7bNQevVIa70ywoB6Pwc44T.jpg"
+    },
+    {
+      "character": "Amtsgehilfe",
+      "id": 1268514,
+      "name": "Cihan Inan",
+      "profilePath": null
+    },
+    {
+      "character": "Beamter",
+      "id": 1553993,
+      "name": "Uke Bosse",
+      "profilePath": "/4qFsZ3BZ32F116BG846mCQKbyeR.jpg"
+    },
+    {
+      "character": "Beamter",
+      "id": 1528589,
+      "name": "Andy Herzog",
+      "profilePath": null
+    },
+    {
+      "character": "Sarah Baum",
+      "id": 2504856,
+      "name": "Vera Flück",
+      "profilePath": "/gXi2XS1xsCoGhklknxI6A6WVW0u.jpg"
+    },
+    {
+      "character": "Peter Keller",
+      "id": 3155693,
+      "name": "Paul Schröder",
+      "profilePath": null
+    },
+    {
+      "character": "Frau Dreiling",
+      "id": 2850623,
+      "name": "Barbara Colceriu",
+      "profilePath": "/nuQQQ4h4zPmE6mrvXfcInFcTl7H.jpg"
+    },
+    {
+      "character": "Neruda",
+      "id": 4801068,
+      "name": "Soraya Maria Efe",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -119,7 +161,106 @@
     "imdbId": "tt34959040",
     "wikidataId": "Q134669001"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/4pwEVWaPyGNbSJRF6EQrbfzH2wG.jpg",
+      "/moXPn5uHhGaQiW21D0KYkUzHXgG.jpg",
+      "/mr5sqM44DanzhkZrG8PPOmALvde.jpg",
+      "/pz0K4cA666Ht3sBAsDwlo7PrNql.jpg",
+      "/1w1cbUFlWFSLbh7scxl3nVgDSsu.jpg",
+      "/g8jm2VICb772CRJnVzvR7l6gPjK.jpg",
+      "/iOWjugnbeWfWF3qp7QLo9YB3NNV.jpg",
+      "/pfwQOte07QRDmE6zOqRGfUOdZx3.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Nicolas Steiner"
+    ],
+    "networks": [],
+    "posters": [
+      "/v8cqX9Rf7kCG11z2sGNcF1AS9x2.jpg",
+      "/j5IYxlpH5OJeXDIfuke0QL02E52.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 615466,
+        "posterPath": "/4QIpIHoYdlt9ekD6mSIxe0FylpR.jpg",
+        "title": "All Together Now",
+        "type": "movie"
+      },
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 565341,
+        "posterPath": "/dXkv8lkX9gdJyUxxrulJ2PWzidI.jpg",
+        "title": "The Sound of Silence",
+        "type": "movie"
+      },
+      {
+        "id": 113294,
+        "posterPath": "/wrsIUs4esWv3oncNpRI4ERon4bF.jpg",
+        "title": "Fast Girls",
+        "type": "movie"
+      },
+      {
+        "id": 1212271,
+        "posterPath": "/9XTM42IJST6lwPxtK2iUwNaFvCT.jpg",
+        "title": "Eleanor the Great",
+        "type": "movie"
+      },
+      {
+        "id": 829503,
+        "posterPath": "/xP1GXV1gms9b5BpHZP7S8qs8FO.jpg",
+        "title": "Gigi & Nate",
+        "type": "movie"
+      },
+      {
+        "id": 69557,
+        "posterPath": "/5llEDfwte6SnAd2grP065N95yeo.jpg",
+        "title": "The Pumpkin Eater",
+        "type": "movie"
+      },
+      {
+        "id": 427033,
+        "posterPath": "/5URz6UQ9ZjKc0rEQsckcsMjO1jK.jpg",
+        "title": "This Crazy Heart",
+        "type": "movie"
+      },
+      {
+        "id": 88875,
+        "posterPath": "/hFGpoV5hDewXyBvjd44ajO58Sxw.jpg",
+        "title": "The Effect of Gamma Rays on Man-in-the-Moon Marigolds",
+        "type": "movie"
+      },
+      {
+        "id": 1315657,
+        "posterPath": "/8Sxp3QIdamyoAfgLsUaGCQ1Z1ID.jpg",
+        "title": "Yellow Letters",
+        "type": "movie"
+      },
+      {
+        "id": 467433,
+        "posterPath": "/4DwBNsU23aI3A83Mtpj2QDmmXAH.jpg",
+        "title": "A Question of Faith",
+        "type": "movie"
+      },
+      {
+        "id": 669666,
+        "posterPath": "/jNhATWlOG7uUWzZOETLfEbXUkw4.jpg",
+        "title": "Home",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Bettina Gundermann"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -137,8 +278,17 @@
   ],
   "originalTitle": "Sie glauben an Engel, Herr Drowak?",
   "overview": "Lena is a cheerful student who firmly believes in happiness and the good in people. As part of a social project, she is sent by the office as a writing coach to Hugo Drowak, who has long since lost his luck and lives alone in a run-down tower block.",
-  "popularity": 0.8163,
+  "popularity": 0.8365,
   "posterPath": "/nnjnQ2Z5qeEfQqpECtopk4Z8RPj.jpg",
+  "primaryTrailer": {
+    "key": "dw9LxRO4N64",
+    "language": "en",
+    "name": "SIE GLAUBEN AN ENGEL, HERR DROWAK? | Trailer | demnächst im Kino",
+    "official": true,
+    "publishedAt": "2025-09-26",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 5.8,
   "regionGaps": {
     "AE": {
@@ -168,7 +318,7 @@
     }
   },
   "runtime": 127,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -178,8 +328,11 @@
   "videos": [
     {
       "key": "dw9LxRO4N64",
+      "language": "en",
       "name": "SIE GLAUBEN AN ENGEL, HERR DROWAK? | Trailer | demnächst im Kino",
       "official": true,
+      "publishedAt": "2025-09-26",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

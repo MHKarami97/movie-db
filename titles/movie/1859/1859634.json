@@ -1,5 +1,5 @@
 {
-  "backdropPath": null,
+  "backdropPath": "/bFKvyfC65x87BNciba1wApDQJ2Z.jpg",
   "cast": [
     {
       "character": "",
@@ -60,6 +60,30 @@
       "id": 1157804,
       "name": "Édith Cochrane",
       "profilePath": "/p71WDG9AZrFEHAqV8D5z2fHfvPU.jpg"
+    },
+    {
+      "character": "",
+      "id": 81419,
+      "name": "Christian Bégin",
+      "profilePath": "/rZk8x1Sbi4bi4noBZZhQLfbBIOx.jpg"
+    },
+    {
+      "character": "",
+      "id": 1152758,
+      "name": "Jacques L'Heureux",
+      "profilePath": "/xEQhfaWBXfv1uUNNqcEtSHs18x7.jpg"
+    },
+    {
+      "character": "",
+      "id": 964459,
+      "name": "Julianne Côté",
+      "profilePath": "/j6nDd9fQSPBgOVYhUtnKIGLocY2.jpg"
+    },
+    {
+      "character": "",
+      "id": 957831,
+      "name": "Michel Rivard",
+      "profilePath": "/aKFoUM4BHDl4Ja5e4k5O2Q1ZqCe.jpg"
     }
   ],
   "companies": [
@@ -82,7 +106,94 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1796499933973,
+  "extra": {
+    "backdrops": [
+      "/bFKvyfC65x87BNciba1wApDQJ2Z.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Jean-Carl Boucher"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 49650,
+        "posterPath": "/3XXWWVKbePGBu6Q7e0ngve5cwBB.jpg",
+        "title": "Daguerréotypes",
+        "type": "movie"
+      },
+      {
+        "id": 1400780,
+        "posterPath": "/5AFbcDGT78cLZTyHTSDBohczjuO.jpg",
+        "title": "Come See Me in the Good Light",
+        "type": "movie"
+      },
+      {
+        "id": 21710,
+        "posterPath": "/26KoTqt7297hMcyU98hzlENhZJc.jpg",
+        "title": "Fuck",
+        "type": "movie"
+      },
+      {
+        "id": 42314,
+        "posterPath": "/2iEgEoMP1S2YWKkYkwm8cgg2bBN.jpg",
+        "title": "Looking for Richard",
+        "type": "movie"
+      },
+      {
+        "id": 554967,
+        "posterPath": "/99xU63PePSbtffV5CUqPQYu84XY.jpg",
+        "title": "Varda by Agnès",
+        "type": "movie"
+      },
+      {
+        "id": 22521,
+        "posterPath": "/10HlzNT0pqblQKgfo8fe7vPNxvG.jpg",
+        "title": "Terror's Advocate",
+        "type": "movie"
+      },
+      {
+        "id": 738005,
+        "posterPath": "/3TKR326AjEOtizPqfiKdEeb6IrR.jpg",
+        "title": "Chadwick Boseman: A Tribute for a King",
+        "type": "movie"
+      },
+      {
+        "id": 1461714,
+        "posterPath": "/6KpfMouMavYr1UwTz6612YhYjbs.jpg",
+        "title": "My Mom Jayne",
+        "type": "movie"
+      },
+      {
+        "id": 1492608,
+        "posterPath": "/mNEJdx9WSXeyMmkuQfTeY4zouNx.jpg",
+        "title": "John Candy: I Like Me",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 121831,
+        "posterPath": "/pWwZEW6kOpQ6CEw2n2y6kvVXYAK.jpg",
+        "title": "Love, Marilyn",
+        "type": "movie"
+      },
+      {
+        "id": 936643,
+        "posterPath": "/pQOLNPHe4rwXl3RpKNa0VWjYNLR.jpg",
+        "title": "Marvel Studios Assembled: The Making of Hawkeye",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -91,7 +202,9 @@
     }
   ],
   "id": 1859634,
-  "keywords": [],
+  "keywords": [
+    "quebec"
+  ],
   "languages": [
     {
       "code": "fr",
@@ -100,7 +213,9 @@
   ],
   "originalTitle": "Un quart de siècle d'Appendices",
   "overview": "A humorous, wacky, strangely touching… and above all essential documentary, celebrating 25 years of the Quebec comedy group Les Appendices.",
+  "popularity": 1.1902,
   "posterPath": "/oJvL5RfTzAdi1n56FAeOYzSkHQX.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -126,8 +241,8 @@
   },
   "releaseDates": {},
   "runtime": 60,
-  "schemaVersion": 2,
-  "status": "In Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "Un quart de siècle d'Appendices",

@@ -60,6 +60,48 @@
       "id": 53666,
       "name": "Chad Chenouga",
       "profilePath": "/mHOyHEk2h0omcbg8WhLkGKwlKc6.jpg"
+    },
+    {
+      "character": "Cadre Vidal",
+      "id": 1151450,
+      "name": "Yves Heck",
+      "profilePath": "/rQND6VGER2CBK39D3SMFwUDuUmv.jpg"
+    },
+    {
+      "character": "Directeur régional",
+      "id": 4846300,
+      "name": "Benoit Del Grande",
+      "profilePath": "/eOcf3i1x2USWrmITGLsw3b6wlI8.jpg"
+    },
+    {
+      "character": "Le commercial",
+      "id": 1961382,
+      "name": "Grégoire Didelot",
+      "profilePath": "/cGAwAWkaELSDwUoBG4SYXB0tLyd.jpg"
+    },
+    {
+      "character": "Le secrétaire d'Etat",
+      "id": 2229570,
+      "name": "Xavier Brossard",
+      "profilePath": "/d19WfeV1FbIxclPrRsoCjMpQj1E.jpg"
+    },
+    {
+      "character": "L'agriculteur",
+      "id": 24565,
+      "name": "Philippe Frécon",
+      "profilePath": "/wNPMl5vden2UJ8ukArrvga3AuAE.jpg"
+    },
+    {
+      "character": "Claire Roussel",
+      "id": 4287,
+      "name": "Aurélia Petit",
+      "profilePath": "/s42zuQHecWuexXyO4GwbenumMxF.jpg"
+    },
+    {
+      "character": "Employé",
+      "id": 4785045,
+      "name": "Alex Bude",
+      "profilePath": "/r3Aq596q5KByMhRiiSkFfBj2Itq.jpg"
     }
   ],
   "companies": [
@@ -85,7 +127,102 @@
     "imdbId": "tt34890499",
     "wikidataId": "Q138621582"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/lyt86vxF8J8Nn37R2vi8ksCrUry.jpg",
+      "/bPGFqHk5Qfo0PDoYXFSCnXqIYgI.jpg",
+      "/eAl609Lnx5uVXRZ0ss8BU9Rde71.jpg",
+      "/gnzuPjzZJnFrlB6q6Zn1RoKHalw.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Anthony Déchaux"
+    ],
+    "networks": [],
+    "posters": [
+      "/kwVbermGvdxUiWlqaGko20bB3vj.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 884971,
+        "posterPath": "/qjoOtXctgy2TeonJ66STfukizTN.jpg",
+        "title": "Goliath",
+        "type": "movie"
+      },
+      {
+        "id": 121793,
+        "posterPath": "/3vUOc5i1nDaP4gmTQ9rpEsUJOUi.jpg",
+        "title": "Capital",
+        "type": "movie"
+      },
+      {
+        "id": 1502759,
+        "posterPath": "/b5keZSJLDEJMGNWrht1urXmqrW5.jpg",
+        "title": "Jupiter",
+        "type": "movie"
+      },
+      {
+        "id": 848685,
+        "posterPath": "/ytWMRYLlusyzMFFjyuFRY1liteR.jpg",
+        "title": "The Beasts",
+        "type": "movie"
+      },
+      {
+        "id": 15468,
+        "posterPath": "/4EYQ72FmW86PDMU6oyoaVzgp2Cl.jpg",
+        "title": "Spy, Stand Up",
+        "type": "movie"
+      },
+      {
+        "id": 400711,
+        "posterPath": "/b4DFLAIp4MGyCarxida1Gd1SyqU.jpg",
+        "title": "Faultless",
+        "type": "movie"
+      },
+      {
+        "id": 300839,
+        "posterPath": "/bbT7CfgaA70cxmVpkg0hMUIdKq5.jpg",
+        "title": "Nobody from Nowhere",
+        "type": "movie"
+      },
+      {
+        "id": 827887,
+        "posterPath": "/k43iS9a1ugXkcBEjYJPiAGtlzv6.jpg",
+        "title": "Blast",
+        "type": "movie"
+      },
+      {
+        "id": 1193115,
+        "posterPath": "/buek3iQvMKdt0Ez4dCLsgY8EO9X.jpg",
+        "title": "Out of Control",
+        "type": "movie"
+      },
+      {
+        "id": 423087,
+        "posterPath": "/wgHFllRwPp5CUVbWNmQGX6lRBWt.jpg",
+        "title": "6 Below: Miracle on the Mountain",
+        "type": "movie"
+      },
+      {
+        "id": 65887,
+        "posterPath": "/iU3vtffYpWR33nbcBHg2rpvvtnm.jpg",
+        "title": "The Horse",
+        "type": "movie"
+      },
+      {
+        "id": 1001028,
+        "posterPath": "/3AdYe9YfmdwDFtnapMGxXoHh4uq.jpg",
+        "title": "Smoke Signals",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Anthony Déchaux",
+      "Maël Piriou"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -98,16 +235,44 @@
     }
   ],
   "id": 1376412,
-  "keywords": [],
+  "keywords": [
+    "price",
+    "corporate",
+    "increasing prices"
+  ],
   "languages": [
     {
       "code": "fr",
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Ana Girardot",
+      "Jonas Bloquet",
+      "Olivier Gourmet"
+    ],
+    "country": "France",
+    "director": "Anthony Dechaux",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt34890499",
+    "language": "French",
+    "plot": "In the competitive landscape of French retail, Audrey Dumont navigates the delicate balance between her sustainable ideals and the relentless demands of corporate ambition.",
+    "released": "18 Mar 2026",
+    "writers": [
+      "Mathilde Belin",
+      "Benjamin Charbit",
+      "Anthony Dechaux"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "La Guerre des Prix",
   "overview": "In the competitive landscape of French retail, Audrey Dumont navigates the delicate balance between her sustainable ideals and the relentless demands of corporate ambition.",
-  "popularity": 2.1066,
+  "popularity": 1.0099,
   "posterPath": "/vyjgmwVgSn10aqDojeztAwnDqWL.jpg",
   "primaryTrailer": null,
   "rating": 6.4,
@@ -135,7 +300,7 @@
   },
   "releaseDates": {},
   "runtime": 96,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -143,6 +308,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 39,
+  "voteCount": 41,
   "watchProviders": {}
 }

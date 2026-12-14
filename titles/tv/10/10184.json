@@ -11,7 +11,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2004-08-06",
@@ -215,7 +215,118 @@
     "imdbId": "tt0429434",
     "wikidataId": "Q7547316"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/2JnYs1mNl63cfwPPqlnwZwsF74r.jpg",
+      "/eQplIAbNiplKqbZLuC917DpzKQz.jpg",
+      "/aAlbyNn4DeWVaizKhZLFcrje4Uj.jpg",
+      "/7kXCvGGwiiOiMxtAjRGX9cJZGt.jpg",
+      "/EcRwL5ns67al3mb23TBRU8KwIP.jpg",
+      "/x8SAFMeSHGJqp7lLJDSkcRyhS4F.jpg",
+      "/vp11mIwQE0ZQJDvqfNoKyhafLl4.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [
+      "Zak Weisfeld",
+      "Stephen Land",
+      "Geoffrey Proud",
+      "Deborah Allen",
+      "Todd Moss"
+    ],
+    "directors": [],
+    "episodesCount": 727,
+    "homepage": "http://www.oxygen.com/snapped/",
+    "lastAirDate": "2026-10-11",
+    "networks": [
+      "Oxygen"
+    ],
+    "posters": [
+      "/46YGiC5kJhX6ArAwOR8ONwCTgck.jpg",
+      "/aWn93PZL3Y6ux2rDffiWAcXWx3C.jpg",
+      "/pqXYUEPkAb6zyQardDyOkHCXLAF.jpg",
+      "/o3O0vmCXrrbQyXSau88uF09BFoJ.jpg",
+      "/5QpleKAESXd4T31ZGLxZcuChA1l.jpg",
+      "/bWzKd4rpO8KPTeBJGmMTyxkGSGQ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 76458,
+        "posterPath": "/3CyMU8V6ZdArabPUMHo2K9kjqKn.jpg",
+        "title": "People Magazine Investigates",
+        "type": "tv"
+      },
+      {
+        "id": 73320,
+        "posterPath": "/h2aFb4tm7ygeiDC7MUCPNeYDSLy.jpg",
+        "title": "American Monster",
+        "type": "tv"
+      },
+      {
+        "id": 11105,
+        "posterPath": "/k7zrsnodHEe3UUdwHG207rjdbrB.jpg",
+        "title": "Forensic Files",
+        "type": "tv"
+      },
+      {
+        "id": 62416,
+        "posterPath": "/vwND5lLcfdufhTMajPrj2U9Gnhq.jpg",
+        "title": "Fear Thy Neighbor",
+        "type": "tv"
+      },
+      {
+        "id": 93005,
+        "posterPath": "/435MrSukGQU4kF1deHfo4SQt6us.jpg",
+        "title": "The Murder Tapes",
+        "type": "tv"
+      },
+      {
+        "id": 12258,
+        "posterPath": "/sMVyuelqutkIntNBqjzZSCqS12k.jpg",
+        "title": "Cold Case Files",
+        "type": "tv"
+      },
+      {
+        "id": 113085,
+        "posterPath": "/lo2RNy38zs422CaOCUcuaqMmZdc.jpg",
+        "title": "History's Greatest Mysteries",
+        "type": "tv"
+      },
+      {
+        "id": 213193,
+        "posterPath": "/ajJl0eZfZCxeWiPoudfu4PgCAO4.jpg",
+        "title": "FIFA Uncovered",
+        "type": "tv"
+      },
+      {
+        "id": 15069,
+        "posterPath": "/orhckEZ9DR4uqsMwHDwKFtQ2jNw.jpg",
+        "title": "American Masters",
+        "type": "tv"
+      },
+      {
+        "id": 101978,
+        "posterPath": "/qwc5RFNadL7YYtMfly58AjYUA50.jpg",
+        "title": "Disney Gallery / Star Wars: The Mandalorian",
+        "type": "tv"
+      },
+      {
+        "id": 135134,
+        "posterPath": "/gtsiHTu8aCBkL9qYXefmCEfAEYB.jpg",
+        "title": "Wild Crime",
+        "type": "tv"
+      },
+      {
+        "id": 38122,
+        "posterPath": "/iJsBQRZoEehX8biph7XkkFjtoM2.jpg",
+        "title": "Mysteries at the Museum",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 36,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -228,7 +339,24 @@
     }
   ],
   "id": 10184,
-  "keywords": [],
+  "keywords": [
+    "homicide",
+    "interview",
+    "murder",
+    "betrayal",
+    "killer",
+    "true crime",
+    "reenactment",
+    "murder investigation",
+    "homicide detective",
+    "murder suspect",
+    "breaking point",
+    "homicide investigation",
+    "female killer",
+    "re-creation",
+    "murder victim",
+    "forensic evidence"
+  ],
   "languages": [
     {
       "code": "en",
@@ -268,8 +396,9 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "Snapped",
   "overview": "The fascinating cases of every day, seemingly average moms, wives and girlfriends accused of murder. Did they really do it? And if so, why?",
-  "popularity": 54.0371,
+  "popularity": 35.9489,
   "posterPath": "/46YGiC5kJhX6ArAwOR8ONwCTgck.jpg",
+  "primaryTrailer": null,
   "rating": 7.8,
   "regionGaps": {
     "AE": {
@@ -308,7 +437,7 @@
     }
   },
   "runtime": 43,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2018-03-25",
@@ -614,10 +743,16 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 42,
+  "voteCount": 43,
   "watchProviders": {
     "GB": {
-      "ads": [],
+      "ads": [
+        {
+          "id": 103,
+          "logoPath": "/kMT8p43W3BsXBe9mqCIPDNepser.png",
+          "name": "Channel 4"
+        }
+      ],
       "buy": [],
       "flatrate": [
         {

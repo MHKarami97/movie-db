@@ -51,7 +51,96 @@
     "instagramId": "toratsuba_movie",
     "twitterId": "toratsuba_movie"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Nagikawa Yoshirou"
+    ],
+    "networks": [],
+    "posters": [
+      "/mRg5WCLGXJ1hsBRIyi8r4Si7H2k.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 253279,
+        "posterPath": "/2u9raM4MWJTtGVQ7MeYwfgGouRl.jpg",
+        "title": "The Trials of Cate McCall",
+        "type": "movie"
+      },
+      {
+        "id": 14882,
+        "posterPath": "/gHu64aEbNpkKM8Hh2NFDu45y3B6.jpg",
+        "title": "Hounddog",
+        "type": "movie"
+      },
+      {
+        "id": 24186,
+        "posterPath": "/i7w5Q2HP3dI6UbN59l3ZL55weir.jpg",
+        "title": "The Safety of Objects",
+        "type": "movie"
+      },
+      {
+        "id": 41240,
+        "posterPath": "/jYFwFOkHwWxaStR21UIgdb96Gzh.jpg",
+        "title": "Bastard Out of Carolina",
+        "type": "movie"
+      },
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 49571,
+        "posterPath": "/2IKiXnPnOXUmYOsuhArqldszYA.jpg",
+        "title": "Intentions of Murder",
+        "type": "movie"
+      },
+      {
+        "id": 253257,
+        "posterPath": "/gxquUhh9IleBnWJFoNJQmfjXqgG.jpg",
+        "title": "I Believe in Unicorns",
+        "type": "movie"
+      },
+      {
+        "id": 537617,
+        "posterPath": "/zaj41iC7bRdouW2xnL9shBKR0kl.jpg",
+        "title": "The Padre",
+        "type": "movie"
+      },
+      {
+        "id": 547590,
+        "posterPath": "/6LSJL2KHUAxSjDTWA5V5Cr7sNNd.jpg",
+        "title": "El Chicano",
+        "type": "movie"
+      },
+      {
+        "id": 82631,
+        "posterPath": "/7Repugxu8BQXMYSGpzqRrBjFRna.jpg",
+        "title": "Won't Back Down",
+        "type": "movie"
+      },
+      {
+        "id": 187541,
+        "posterPath": "/kVcDZluWy2vBxi1rTfZ3OOxmXLg.jpg",
+        "title": "Call Me Crazy: A Five Film",
+        "type": "movie"
+      },
+      {
+        "id": 33194,
+        "posterPath": "/f60ZzxvcNjQG1aXomXuKWEzS2pP.jpg",
+        "title": "Xiu Xiu: The Sent-Down Girl",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Erika Yoshida"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -69,8 +158,9 @@
   ],
   "originalTitle": "劇場版「虎に翼」",
   "overview": "The groundbreaking story of Japan’s first female lawyer and judge comes to the big screen for a powerful cinematic chapter.",
-  "popularity": 0.9507,
+  "popularity": 0.8881,
   "posterPath": "/mRg5WCLGXJ1hsBRIyi8r4Si7H2k.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -96,7 +186,7 @@
   },
   "releaseDates": {},
   "runtime": 130,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

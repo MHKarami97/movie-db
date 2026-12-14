@@ -25,7 +25,101 @@
   "externalIds": {
     "imdbId": "tt38132982"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/fw5br2Hh98bB52fl1MooF2g9Ebu.jpg",
+      "/d1jDKEf1OVNOhuRWIK5Quu4bFQ9.jpg",
+      "/yR9Cu7YiWrbNh5c5HRZlGuSXxqO.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Adam Luria",
+      "Jerome Lyte"
+    ],
+    "homepage": "https://www.sbs.com.au/ondemand/tv-program/troy-story/2465231427538",
+    "networks": [],
+    "posters": [
+      "/fW1casJbxfTEWBCQUjs2x5s5Wrg.jpg",
+      "/naaVwcaCLx2aPpu6ldrcxkioqvD.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 23336,
+        "posterPath": "/3LuTqfAl8gfsoa27Mf0xoZfwKQA.jpg",
+        "title": "Why We Fight: Prelude to War",
+        "type": "movie"
+      },
+      {
+        "id": 41954,
+        "posterPath": "/gyU6I5h7K4M59QxFLCPJTMSzkDC.jpg",
+        "title": "Hôtel Terminus: The Life and Times of Klaus Barbie",
+        "type": "movie"
+      },
+      {
+        "id": 489493,
+        "posterPath": "/eq3XfoAGzKGPeXWrPhUiKXyodo9.jpg",
+        "title": "Titanic: 20 Years Later with James Cameron",
+        "type": "movie"
+      },
+      {
+        "id": 21846,
+        "posterPath": "/mkLY0SC2cBF3lE6bv3W0V4muJ4Q.jpg",
+        "title": "Trinity and Beyond: The Atomic Bomb Movie",
+        "type": "movie"
+      },
+      {
+        "id": 595841,
+        "posterPath": "/jafF7jcl116rzohZydL1VfK1y2e.jpg",
+        "title": "Making Waves: The Art of Cinematic Sound",
+        "type": "movie"
+      },
+      {
+        "id": 189215,
+        "posterPath": "/qGiBpv3qKlJtBHA17xymVdN3U44.jpg",
+        "title": "The Untold History Of The United States",
+        "type": "movie"
+      },
+      {
+        "id": 256876,
+        "posterPath": "/y2e6I7A8AgNTfB1MeNZfhh9Q4ES.jpg",
+        "title": "Red Army",
+        "type": "movie"
+      },
+      {
+        "id": 449758,
+        "posterPath": "/2XlOc0kQGK9q7Xjq77FLBllppm8.jpg",
+        "title": "Five Came Back",
+        "type": "movie"
+      },
+      {
+        "id": 959785,
+        "posterPath": "/6Fo956wSGoaFD6vS6ZXQbrNpHfB.jpg",
+        "title": "Dinosaurs: The Final Day with David Attenborough",
+        "type": "movie"
+      },
+      {
+        "id": 84170,
+        "posterPath": "/xPNfzTzvjbcpMUTaGxnk15njMg3.jpg",
+        "title": "Five Broken Cameras",
+        "type": "movie"
+      },
+      {
+        "id": 250761,
+        "posterPath": "/6HUVUGg9DmmMvwXinoJJBUTa4NI.jpg",
+        "title": "Last Days in Vietnam",
+        "type": "movie"
+      },
+      {
+        "id": 191720,
+        "posterPath": "/maxjevZcGbfrp55XRk4gcZGeJVd.jpg",
+        "title": "Jodorowsky's Dune",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -42,7 +136,10 @@
     }
   ],
   "id": 1598820,
-  "keywords": [],
+  "keywords": [
+    "trojan war",
+    "archeology"
+  ],
   "languages": [
     {
       "code": "en",
@@ -57,10 +154,33 @@
       "name": "German"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Helena Wilson",
+      "Metin Alparslan",
+      "Rüstem Aslan"
+    ],
+    "country": "United Kingdom",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Documentary",
+      "History"
+    ],
+    "imdbId": "tt38132982",
+    "imdbVotes": 11,
+    "language": "English",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOGI3N2ZjNTAtOGFiNy00ZDY0LTgxYjMtMDU5ZWUwNWM1ZTFlXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "08 Dec 2025",
+    "runtimeMinutes": 90,
+    "writers": [],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Troy Story",
   "overview": "Explores the latest archaeology and science on one of history's most enduring mysteries - did the Trojan War really happen? In 1874 Heinrich Schliemann announced he had found the legendary city of Troy and caused a sensation.",
-  "popularity": 0.447,
+  "popularity": 1.2489,
   "posterPath": "/fW1casJbxfTEWBCQUjs2x5s5Wrg.jpg",
+  "primaryTrailer": null,
   "rating": 7.6,
   "regionGaps": {
     "AE": {
@@ -86,7 +206,7 @@
   },
   "releaseDates": {},
   "runtime": 89,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

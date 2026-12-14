@@ -251,6 +251,96 @@
         "overview": "",
         "stillPath": null,
         "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-20",
+        "episodeNumber": 25,
+        "name": "Episode 25",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-29",
+        "episodeNumber": 26,
+        "name": "Episode 26",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-06",
+        "episodeNumber": 27,
+        "name": "Episode 27",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-13",
+        "episodeNumber": 28,
+        "name": "Episode 28",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-20",
+        "episodeNumber": 29,
+        "name": "Episode 29",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-27",
+        "episodeNumber": 30,
+        "name": "Episode 30",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      }
+    ],
+    "33": [
+      {
+        "airDate": "2027-01-03",
+        "episodeNumber": 1,
+        "name": "Episode 1",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2027-01-10",
+        "episodeNumber": 2,
+        "name": "Episode 2",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2027-01-17",
+        "episodeNumber": 3,
+        "name": "Episode 3",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2027-01-24",
+        "episodeNumber": 4,
+        "name": "Episode 4",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2027-01-31",
+        "episodeNumber": 5,
+        "name": "Episode 5",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
       }
     ]
   },
@@ -258,7 +348,96 @@
     "imdbId": "tt0208617",
     "wikidataId": "Q895532"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "certification": "NR",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 1322,
+    "lastAirDate": "2026-11-29",
+    "networks": [
+      "SWR Fernsehen"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 95004,
+        "posterPath": "/l0u0L1ekz6VVBvbZDWM1XizNEes.jpg",
+        "title": "Tyler Perry's The Oval",
+        "type": "tv"
+      },
+      {
+        "id": 76818,
+        "posterPath": "/kr2VHCPjn4JHE5GDfdvep5iQzLF.jpg",
+        "title": "Chicken Girls",
+        "type": "tv"
+      },
+      {
+        "id": 21762,
+        "posterPath": "/9KjKLJrrUI1sU9bNsQaQ5H8kTyY.jpg",
+        "title": "Parenthood",
+        "type": "tv"
+      },
+      {
+        "id": 309798,
+        "posterPath": "/fhpa8B6USatHybK04XBbPAB6Mlz.jpg",
+        "title": "My Brilliant Career",
+        "type": "tv"
+      },
+      {
+        "id": 120835,
+        "posterPath": "/liE0KylYp5uzqONbDT07bVUUNUa.jpg",
+        "title": "Smother",
+        "type": "tv"
+      },
+      {
+        "id": 341,
+        "posterPath": "/u49srJvTHKlgdakN4SQzFysfBlu.jpg",
+        "title": "Brothers and Sisters",
+        "type": "tv"
+      },
+      {
+        "id": 5273,
+        "posterPath": "/lmbBSG3jRVjxdovpdhOf2LF1voZ.jpg",
+        "title": "Alfred Hitchcock Presents",
+        "type": "tv"
+      },
+      {
+        "id": 3216,
+        "posterPath": "/xayGSRT2GbcFTwNIqt6l355v29F.jpg",
+        "title": "Baretta",
+        "type": "tv"
+      },
+      {
+        "id": 1950,
+        "posterPath": "/k2y3U5nXskIAzAICvdlkr9VqOuO.jpg",
+        "title": "Everwood",
+        "type": "tv"
+      },
+      {
+        "id": 2751,
+        "posterPath": "/ndCyWSRuAMHNEjtTrEsDue7D1Uq.jpg",
+        "title": "The New Alfred Hitchcock Presents",
+        "type": "tv"
+      },
+      {
+        "id": 587,
+        "posterPath": "/wn1kkCGHJcUQ7C8umfQH9LL2zXR.jpg",
+        "title": "Barnaby Jones",
+        "type": "tv"
+      },
+      {
+        "id": 126660,
+        "posterPath": "/jJ9SjrX7tEAwHigRq20TeANhH1Q.jpg",
+        "title": "Professor T",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 33,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -279,18 +458,18 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-25",
-    "episodeNumber": 21,
-    "id": 7923895,
-    "name": "Episode 21",
+    "airDate": "2026-12-20",
+    "episodeNumber": 29,
+    "id": 8171310,
+    "name": "Episode 29",
     "overview": "",
     "seasonNumber": 32
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-01",
-    "episodeNumber": 22,
-    "id": 7923896,
-    "name": "Episode 22",
+    "airDate": "2026-12-27",
+    "episodeNumber": 30,
+    "id": 8171311,
+    "name": "Episode 30",
     "overview": "",
     "seasonNumber": 32
   },
@@ -316,8 +495,9 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "Die Fallers – Eine Schwarzwaldfamilie",
   "overview": "",
-  "popularity": 61.0261,
+  "popularity": 22.6153,
   "posterPath": "/fqgY8LyVaSwS3UTxwqRXB9UJ2MI.jpg",
+  "primaryTrailer": null,
   "rating": 6.2,
   "regionGaps": {
     "AE": {
@@ -356,7 +536,7 @@
     }
   },
   "runtime": 30,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1994-09-25",
@@ -608,11 +788,19 @@
     },
     {
       "airDate": "2026-03-29",
-      "episodeCount": 24,
+      "episodeCount": 30,
       "name": "Season 32",
       "overview": "",
       "posterPath": null,
       "seasonNumber": 32
+    },
+    {
+      "airDate": "2027-01-03",
+      "episodeCount": 5,
+      "name": "Season 33",
+      "overview": "",
+      "posterPath": null,
+      "seasonNumber": 33
     }
   ],
   "status": "Returning Series",

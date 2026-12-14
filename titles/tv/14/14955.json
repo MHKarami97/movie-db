@@ -60,7 +60,112 @@
     "imdbId": "tt0795174",
     "wikidataId": "Q7120060"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/52dO8NTNyNdatKnnjzmPg2Vpfpj.jpg",
+      "/oYSwV11VTvtBJoaydKxqH9rGAwL.jpg",
+      "/yEx1lEmvelpcDz1cK5IXBVbY14G.jpg",
+      "/zLU62q7oW4d7CWHZ5Ycw7HnvWQP.jpg",
+      "/3dl5oEP98e3CYG22ARKYsu0TUwh.jpg",
+      "/y0nEV1GFzlrqGZ0VSVoYvM2MZ9x.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 523,
+    "homepage": "https://www.pbs.org/show/pov",
+    "lastAirDate": "2026-09-07",
+    "networks": [
+      "PBS"
+    ],
+    "posters": [
+      "/2yEQ75DyAGIu6p6GTfI9cpWFxti.jpg",
+      "/rJStW9J8LuB6alAA8t3YdRYkhkT.jpg",
+      "/n24dkpBNdv9Q9N8vwNLs3XbFC6l.jpg",
+      "/36UHc8QhbpeUvPPpCFsv54swL4u.jpg",
+      "/hJP9NYWvGP68wQ3YAqhVTZqJHmX.jpg",
+      "/qrVi7tkMAaHORQmH6DNy5MMJ43o.jpg",
+      "/dAwP9by3UI3uswh7yyd3wwZBiuV.jpg",
+      "/zAN1UlsqlLxADHdMznFYwcO7M6m.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 83181,
+        "posterPath": "/15ZXGHIk3nFBqCRCEKVHMO7oINI.jpg",
+        "title": "Eli Roth's History of Horror",
+        "type": "tv"
+      },
+      {
+        "id": 102905,
+        "posterPath": "/3wY1EwinwrtpNZCwFmpDHZ5ISaK.jpg",
+        "title": "History 101",
+        "type": "tv"
+      },
+      {
+        "id": 333533,
+        "posterPath": "/zDSjGvywwyWUqnMIpYYwFDyA7Az.jpg",
+        "title": "The One About Matthew Perry",
+        "type": "tv"
+      },
+      {
+        "id": 15948,
+        "posterPath": "/ne1Juoh8EBRELP5TnhasNRFxovJ.jpg",
+        "title": "Deadly Women",
+        "type": "tv"
+      },
+      {
+        "id": 4994,
+        "posterPath": "/8R9gswhn3Cpul7dmjMpLv4aPYrK.jpg",
+        "title": "Biography",
+        "type": "tv"
+      },
+      {
+        "id": 90832,
+        "posterPath": "/sYtKqlqfdyR0noZAR6Npv1Bcpmr.jpg",
+        "title": "The Movies",
+        "type": "tv"
+      },
+      {
+        "id": 118924,
+        "posterPath": "/v2BHRwtQVkt5fssLdo5MpFgHJPY.jpg",
+        "title": "Marvel Studios Assembled",
+        "type": "tv"
+      },
+      {
+        "id": 102693,
+        "posterPath": "/wBOIVb6zgsnfRhvCgdX04pLaYXQ.jpg",
+        "title": "Marvel's 616",
+        "type": "tv"
+      },
+      {
+        "id": 45571,
+        "posterPath": "/ang1JQNxTXXpVG2sbftbkLys7FG.jpg",
+        "title": "The Story of Film: An Odyssey",
+        "type": "tv"
+      },
+      {
+        "id": 101137,
+        "posterPath": "/qrdhQ2jVx8Ewu33ahp7HbhT1hHn.jpg",
+        "title": "Cursed Films",
+        "type": "tv"
+      },
+      {
+        "id": 4498,
+        "posterPath": "/7P7vi7RIn5qthQAZrOBIu8zA3pg.jpg",
+        "title": "Top Gear",
+        "type": "tv"
+      },
+      {
+        "id": 69763,
+        "posterPath": "/zkKBSwq8ViK88rNT1QSzQaaA4vu.jpg",
+        "title": "Mind Field",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 39,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -109,9 +214,18 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "POV",
   "overview": "The home for the world's boldest contemporary filmmakers, celebrating intriguing personal stories that spark conversation and inspire action.",
-  "popularity": 29.1713,
+  "popularity": 19.8957,
   "posterPath": "/2yEQ75DyAGIu6p6GTfI9cpWFxti.jpg",
-  "rating": 6.9,
+  "primaryTrailer": {
+    "key": "2FtDwUdy-sw",
+    "language": "en",
+    "name": "POV | Series Reel",
+    "official": true,
+    "publishedAt": "2015-12-02T20:01:44.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 6.8,
   "regionGaps": {
     "AE": {
       "digitalDate": "1988-07-05",
@@ -149,7 +263,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": null,
@@ -481,12 +595,15 @@
   "videos": [
     {
       "key": "2FtDwUdy-sw",
+      "language": "en",
       "name": "POV | Series Reel",
       "official": true,
+      "publishedAt": "2015-12-02T20:01:44.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 11,
+  "voteCount": 12,
   "watchProviders": {
     "US": {
       "ads": [],

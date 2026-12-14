@@ -65,10 +65,97 @@
   ],
   "digitalDate": null,
   "externalIds": {
-    "imdbId": "tt1579880",
-    "wikidataId": "Q16253995"
+    "imdbId": "tt45152661"
   },
-  "fetchedAt": 1795759991469,
+  "extra": {
+    "backdrops": [],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Radhika Jayanthi"
+    ],
+    "networks": [],
+    "posters": [
+      "/pj2zb8GeIhX73O2r0Yl7bawenW0.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 461126,
+        "posterPath": "/yiEzDgBBFC25Zd6z0r7sMngn5vr.jpg",
+        "title": "Rangasthalam",
+        "type": "movie"
+      },
+      {
+        "id": 79210,
+        "posterPath": "/oK21m2iNDPuCrFNt1k65n5KDhmt.jpg",
+        "title": "Chatrapathi",
+        "type": "movie"
+      },
+      {
+        "id": 785522,
+        "posterPath": "/e8yxFPOvNmhlfUXBqiNvvpMI4t5.jpg",
+        "title": "Skater Girl",
+        "type": "movie"
+      },
+      {
+        "id": 97342,
+        "posterPath": "/fwozjObCQSZsGdUw0dJXJSdEocj.jpg",
+        "title": "Vedam",
+        "type": "movie"
+      },
+      {
+        "id": 92620,
+        "posterPath": "/3ELrXrBXvMiURWVkYKaZBnxgMTF.jpg",
+        "title": "The Color of Friendship",
+        "type": "movie"
+      },
+      {
+        "id": 1212271,
+        "posterPath": "/9XTM42IJST6lwPxtK2iUwNaFvCT.jpg",
+        "title": "Eleanor the Great",
+        "type": "movie"
+      },
+      {
+        "id": 940139,
+        "posterPath": "/79euHUJJtfgeGU63ef38KtNjXEn.jpg",
+        "title": "Here",
+        "type": "movie"
+      },
+      {
+        "id": 82631,
+        "posterPath": "/7Repugxu8BQXMYSGpzqRrBjFRna.jpg",
+        "title": "Won't Back Down",
+        "type": "movie"
+      },
+      {
+        "id": 283698,
+        "posterPath": "/pSLlzA8bJWaLjrm7F7IAhJiHNVi.jpg",
+        "title": "Hungry Hearts",
+        "type": "movie"
+      },
+      {
+        "id": 534530,
+        "posterPath": "/bbJG9h7zP7EiiE9kSy49e0PjoAA.jpg",
+        "title": "Aravinda Sametha... Veera Raghava",
+        "type": "movie"
+      },
+      {
+        "id": 615466,
+        "posterPath": "/4QIpIHoYdlt9ekD6mSIxe0FylpR.jpg",
+        "title": "All Together Now",
+        "type": "movie"
+      },
+      {
+        "id": 591629,
+        "posterPath": "/uGLbtsn1yzRMe8rTVN8jGo4naYf.jpg",
+        "title": "Lady Driver",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -84,10 +171,40 @@
       "name": "Telugu"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Brahmanandam",
+      "Manshi",
+      "Nagendra Babu"
+    ],
+    "country": "India",
+    "director": "Pusala Radhakrishna",
+    "dvd": "22 Feb 2007",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt1579880",
+    "imdbVotes": 6,
+    "language": "Telugu",
+    "released": "23 Nov 2005",
+    "writers": [],
+    "year": "2005"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "రాయవలస",
-  "overview": "",
-  "popularity": 0.9776,
-  "posterPath": null,
+  "overview": "Raju, a kind-hearted young man who lives with his grandmother, cherishes his friendships and leads a simple life while carrying the emotional burden of his parents' tragic past. His peaceful world takes an unexpected turn when Rani, the village president's daughter, returns from the city with a dream of establishing a school for the village children. As their destinies become intertwined, long-standing political rivalries, jealousy, ego, and hidden agendas begin to disrupt the harmony of the village.",
+  "popularity": 1.6095,
+  "posterPath": "/pj2zb8GeIhX73O2r0Yl7bawenW0.jpg",
+  "primaryTrailer": {
+    "key": "twYujqqc6ME",
+    "language": "en",
+    "name": "Rayavalasa Official Trailer | Karthik Jayanthi | Sreesha Nulu | Radhika Jayanthi",
+    "official": false,
+    "publishedAt": "2026-11-30T13:00:08.000Z",
+    "size": 2160,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -108,19 +225,33 @@
     "US": {
       "digitalDate": null,
       "gapDays": null,
-      "theatricalDate": null
+      "theatricalDate": "2026-12-11"
     }
   },
-  "releaseDates": {},
-  "runtime": null,
-  "schemaVersion": 2,
-  "status": "In Production",
+  "releaseDates": {
+    "US": {
+      "theatricalLimited": "2026-12-11"
+    }
+  },
+  "runtime": 119,
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
-  "theatricalDate": null,
+  "theatricalDate": "2026-12-11",
   "title": "Rayavalasa",
   "translations": {},
   "type": "movie",
-  "videos": [],
+  "videos": [
+    {
+      "key": "twYujqqc6ME",
+      "language": "en",
+      "name": "Rayavalasa Official Trailer | Karthik Jayanthi | Sreesha Nulu | Radhika Jayanthi",
+      "official": false,
+      "publishedAt": "2026-11-30T13:00:08.000Z",
+      "size": 2160,
+      "type": "Trailer"
+    }
+  ],
   "voteCount": 0,
   "watchProviders": {}
 }

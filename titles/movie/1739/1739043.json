@@ -24,7 +24,94 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "David Yanovich"
+    ],
+    "networks": [],
+    "posters": [
+      "/miOaPCUBp0AzgwSLkeMNNqYXQFZ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 27607,
+        "posterPath": "/uGRD9xksz3t4qdOMXcrf6NWtNsO.jpg",
+        "title": "Parents",
+        "type": "movie"
+      },
+      {
+        "id": 4248,
+        "posterPath": "/7Eb1JWK0Cb0rbfsYjwfc9g0PbQH.jpg",
+        "title": "Scary Movie 2",
+        "type": "movie"
+      },
+      {
+        "id": 21151,
+        "posterPath": "/nWvPMQ7b767G6zOrKCBU3MNbEyf.jpg",
+        "title": "My Best Friend Is a Vampire",
+        "type": "movie"
+      },
+      {
+        "id": 11797,
+        "posterPath": "/euIh75MwNDrYkTEVSkw7VXWGXoE.jpg",
+        "title": "Fright Night",
+        "type": "movie"
+      },
+      {
+        "id": 4247,
+        "posterPath": "/fVQFPRuw3yWXojYDJvA5EoFjUOY.jpg",
+        "title": "Scary Movie",
+        "type": "movie"
+      },
+      {
+        "id": 70448,
+        "posterPath": "/wagAu4QicH7BqYUg1olO3k0p8O3.jpg",
+        "title": "All About Evil",
+        "type": "movie"
+      },
+      {
+        "id": 66489,
+        "posterPath": "/Aqrd6imY1SCtHAm5rTQB2pQIIG3.jpg",
+        "title": "Bad",
+        "type": "movie"
+      },
+      {
+        "id": 10961,
+        "posterPath": "/vie8a3z219Zsw81eAsM58B6VFEn.jpg",
+        "title": "Behind the Mask: The Rise of Leslie Vernon",
+        "type": "movie"
+      },
+      {
+        "id": 14262,
+        "posterPath": "/kqEZ1CbxtrXtpAT1jeYfo52um3s.jpg",
+        "title": "Desperate Living",
+        "type": "movie"
+      },
+      {
+        "id": 18086,
+        "posterPath": "/yvbRJTnZbGkGy2VHMfTTTFV8Io2.jpg",
+        "title": "Fright Night Part 2",
+        "type": "movie"
+      },
+      {
+        "id": 14005,
+        "posterPath": "/gnASuHPWrVwpQdKeyaMspgGCePC.jpg",
+        "title": "Terror Firmer",
+        "type": "movie"
+      },
+      {
+        "id": 24925,
+        "posterPath": "/c0JZ23O4hKJana9mzC0AxKbS7Ko.jpg",
+        "title": "Night of the Demons 2",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -37,12 +124,22 @@
     }
   ],
   "id": 1739043,
-  "keywords": [],
+  "keywords": [
+    "restaurant",
+    "dark comedy",
+    "satire",
+    "cannibal",
+    "kitchen",
+    "indie horror",
+    "student film",
+    "b-horror"
+  ],
   "languages": [],
   "originalTitle": "Cannibal Kitchen",
   "overview": "After an accidental murder reverses the fortunes of a failing restaurant, an ambitious chef must turn to sinister methods to keep up with the increasing demand for his new mystery meat.",
-  "popularity": 0.4394,
+  "popularity": 0.9901,
   "posterPath": "/miOaPCUBp0AzgwSLkeMNNqYXQFZ.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -72,7 +169,7 @@
     }
   },
   "runtime": 65,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "It's a... a...",
   "theatricalDate": null,

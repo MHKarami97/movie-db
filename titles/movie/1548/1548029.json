@@ -60,6 +60,18 @@
       "id": 5614975,
       "name": "Eva-Jade Cisternino",
       "profilePath": null
+    },
+    {
+      "character": "Liam",
+      "id": 2934242,
+      "name": "Louis Desnot",
+      "profilePath": null
+    },
+    {
+      "character": "Roxanne",
+      "id": 6507625,
+      "name": "Lila Pelissier",
+      "profilePath": null
     }
   ],
   "companies": [],
@@ -73,7 +85,103 @@
   "externalIds": {
     "imdbId": "tt38353745"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/ln09Ou6lu2SUBI8BjKlRItT4176.jpg",
+      "/eWrCUWzHiDYeaufVOgqivCe0Pz1.jpg",
+      "/tVtZSSOZTj3XXs5fAyRzBUwzO05.jpg",
+      "/3OzZUXbfL2rPt9ak2fps1IwAv8t.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Bianca Marzouk"
+    ],
+    "networks": [],
+    "posters": [
+      "/j6y5Myv1vedyFoD87ni3xFqP6do.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 152780,
+        "posterPath": "/8nff89qjYN3Hck5G33xeRPsM8TZ.jpg",
+        "title": "The Past",
+        "type": "movie"
+      },
+      {
+        "id": 61296,
+        "posterPath": "/zFY7YNUeGr65fWVdPwxQjoyPmkA.jpg",
+        "title": "Stavisky...",
+        "type": "movie"
+      },
+      {
+        "id": 44902,
+        "posterPath": "/m8Uu7rjm7fdUh0AUzLFTyZcyLpH.jpg",
+        "title": "Footsteps in the Fog",
+        "type": "movie"
+      },
+      {
+        "id": 4415,
+        "posterPath": "/3TOgmlIY8X3WjIjvU7Z0jqeNkyU.jpg",
+        "title": "Les Misérables",
+        "type": "movie"
+      },
+      {
+        "id": 30072,
+        "posterPath": "/12z5oCy4s3GBOUrNCWvcKYBK4eI.jpg",
+        "title": "Possession",
+        "type": "movie"
+      },
+      {
+        "id": 302528,
+        "posterPath": "/x496Ip0weJYfsEX23eNyzG4MjXV.jpg",
+        "title": "Remember",
+        "type": "movie"
+      },
+      {
+        "id": 25208,
+        "posterPath": "/xWjoiGvFZPXuBi93reGblvDHIax.jpg",
+        "title": "The Caveman's Valentine",
+        "type": "movie"
+      },
+      {
+        "id": 269,
+        "posterPath": "/9Wx0Wdn2EOqeCZU4SP6tlS3LOml.jpg",
+        "title": "Breathless",
+        "type": "movie"
+      },
+      {
+        "id": 137321,
+        "posterPath": "/sdmHGy9c92SjAhz1h05TSLfnnAj.jpg",
+        "title": "Winter's Tale",
+        "type": "movie"
+      },
+      {
+        "id": 404733,
+        "posterPath": "/a0hTRjis1cxwmjOuBaS7WdDG3dj.jpg",
+        "title": "Overdrive",
+        "type": "movie"
+      },
+      {
+        "id": 747779,
+        "posterPath": "/ekqrjI2w1xl7Q3OdexkFLz38BG8.jpg",
+        "title": "One Fine Morning",
+        "type": "movie"
+      },
+      {
+        "id": 1157869,
+        "posterPath": "/eK7CmUQm6cIP8kOekSW0n4a37Am.jpg",
+        "title": "Parallel Tales",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Bianca Marzouk",
+      "Ferdinand Jeampy",
+      "Julia Jomain"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -98,7 +206,18 @@
     }
   ],
   "id": 1548029,
-  "keywords": [],
+  "keywords": [
+    "paris, france",
+    "memory",
+    "black and white",
+    "young woman",
+    "suspense",
+    "enigma",
+    "mystery",
+    "thriller",
+    "inconnue",
+    "inconnue de la seine"
+  ],
   "languages": [
     {
       "code": "fr",
@@ -107,8 +226,9 @@
   ],
   "originalTitle": "C'est de quel côté la Seine ?",
   "overview": "Paris, when a young artist discovers a mysterious drowned woman, his obsession to immortalize her in a portrait threatens his sanity. Decades later, the photograph resurfaces, consuming a young journalist whose pursuit of the truth blurs the line between memory, myth, and madness.",
-  "popularity": 0.6712,
+  "popularity": 0.7696,
   "posterPath": "/3AQ5uz2CwI7NDgZaGBxLJuuRLwp.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -134,7 +254,7 @@
   },
   "releaseDates": {},
   "runtime": 60,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,

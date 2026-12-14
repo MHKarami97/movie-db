@@ -1,5 +1,5 @@
 {
-  "backdropPath": null,
+  "backdropPath": "/y67urJ91LhKyjIIogJgw3Wem06.jpg",
   "cast": [
     {
       "character": "Kia",
@@ -58,12 +58,106 @@
     }
   ],
   "countries": [],
-  "digitalDate": null,
+  "digitalDate": "2026-12-06",
   "externalIds": {
     "imdbId": "tt41951444"
   },
-  "fetchedAt": 1796586345136,
-  "gapDays": null,
+  "extra": {
+    "backdrops": [
+      "/y67urJ91LhKyjIIogJgw3Wem06.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Quinton Kienow Dominguez"
+    ],
+    "networks": [],
+    "posters": [
+      "/mfOXNI57TXzZD0UJdCKHgvpAPbH.jpg",
+      "/kmRAyrPptySwU9tORlhoDzJRjfj.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 672647,
+        "posterPath": "/6y3ev0rJFbHA1hU22UPmmfzBjrG.jpg",
+        "title": "The Map of Tiny Perfect Things",
+        "type": "movie"
+      },
+      {
+        "id": 18283,
+        "posterPath": "/va3DcpyZDnnWdRB0FTPKzObo3Uz.jpg",
+        "title": "Brigadoon",
+        "type": "movie"
+      },
+      {
+        "id": 38909,
+        "posterPath": "/e57jcyyQYKDruSuoy7g7alsjbrd.jpg",
+        "title": "Salsa",
+        "type": "movie"
+      },
+      {
+        "id": 2094,
+        "posterPath": "/nzB1aQauY8GTu1SCQV3EcGOqjXF.jpg",
+        "title": "Roustabout",
+        "type": "movie"
+      },
+      {
+        "id": 65869,
+        "posterPath": "/sTexeAs91LXC3qp8SbI73pYsqVr.jpg",
+        "title": "Attraction",
+        "type": "movie"
+      },
+      {
+        "id": 11498,
+        "posterPath": "/gXASMv3TtDshGS7QIyujN0FcWkf.jpg",
+        "title": "Dead Again",
+        "type": "movie"
+      },
+      {
+        "id": 361745,
+        "posterPath": "/rqhBCMzRU6DPhoMIB07bXYcsPNh.jpg",
+        "title": "Autumn Dreams",
+        "type": "movie"
+      },
+      {
+        "id": 1693346,
+        "posterPath": "/5qJgfeZRcz6EOi6zUb9tpSlmDni.jpg",
+        "title": "Apple Music Live: Lady Gaga MAYHEM Requiem",
+        "type": "movie"
+      },
+      {
+        "id": 426,
+        "posterPath": "/15uOEfqBNTVtDUT7hGBVCka0rZz.jpg",
+        "title": "Vertigo",
+        "type": "movie"
+      },
+      {
+        "id": 465136,
+        "posterPath": "/4UnME3icxSspwL0UoGZNSyyp7Xs.jpg",
+        "title": "Every Day",
+        "type": "movie"
+      },
+      {
+        "id": 626319,
+        "posterPath": "/fNBV615VlTSmdlM5NDXrSg4JRiE.jpg",
+        "title": "Write Before Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 668047,
+        "posterPath": "/7Plvwi4Mj6Z0z3hx3nc5RTsg20M.jpg",
+        "title": "Press Play",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Cody Simon",
+      "Maya Spangler",
+      "Quinton Kienow Dominguez"
+    ]
+  },
+  "fetchedAt": 1797964737711,
+  "gapDays": 4,
   "genres": [
     {
       "id": 10749,
@@ -75,7 +169,12 @@
     }
   ],
   "id": 1699944,
-  "keywords": [],
+  "keywords": [
+    "identity",
+    "los angeles, california",
+    "heartbreak",
+    "youth"
+  ],
   "languages": [
     {
       "code": "en",
@@ -84,8 +183,17 @@
   ],
   "originalTitle": "Mono 222",
   "overview": "A portrait of the tangled love lives of a group of Los Angeles youth in the 2020's.",
-  "popularity": 0.6697,
+  "popularity": 1.6202,
   "posterPath": "/mfOXNI57TXzZD0UJdCKHgvpAPbH.jpg",
+  "primaryTrailer": {
+    "key": "YmdL_5D7xy0",
+    "language": "en",
+    "name": "Mono 222 (Official trailer)",
+    "official": false,
+    "publishedAt": "2026-11-25T18:23:49.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -104,18 +212,19 @@
       "theatricalDate": null
     },
     "US": {
-      "digitalDate": null,
-      "gapDays": null,
+      "digitalDate": "2026-12-06",
+      "gapDays": 4,
       "theatricalDate": "2026-12-02"
     }
   },
   "releaseDates": {
     "US": {
+      "digital": "2026-12-06",
       "theatrical": "2026-12-02"
     }
   },
   "runtime": 80,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Don't be sad it's over. Be happy it happened.",
   "theatricalDate": "2026-12-02",
@@ -125,8 +234,11 @@
   "videos": [
     {
       "key": "YmdL_5D7xy0",
+      "language": "en",
       "name": "Mono 222 (Official trailer)",
       "official": false,
+      "publishedAt": "2026-11-25T18:23:49.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

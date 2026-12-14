@@ -1,5 +1,5 @@
 {
-  "backdropPath": null,
+  "backdropPath": "/82aDhkEEKAeWWs4l8SWTflcf97s.jpg",
   "cast": [
     {
       "character": "",
@@ -73,9 +73,103 @@
   "externalIds": {
     "imdbId": "tt42460945"
   },
-  "fetchedAt": 1795475598522,
+  "extra": {
+    "backdrops": [
+      "/82aDhkEEKAeWWs4l8SWTflcf97s.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Masha Koshina"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 591629,
+        "posterPath": "/uGLbtsn1yzRMe8rTVN8jGo4naYf.jpg",
+        "title": "Lady Driver",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 785522,
+        "posterPath": "/e8yxFPOvNmhlfUXBqiNvvpMI4t5.jpg",
+        "title": "Skater Girl",
+        "type": "movie"
+      },
+      {
+        "id": 526702,
+        "posterPath": "/5ZjMNJJabwBEnGVQoR2yoMEL9um.jpg",
+        "title": "Black Beauty",
+        "type": "movie"
+      },
+      {
+        "id": 545237,
+        "posterPath": "/mSTrRgXGzu2t1jVhTexIqwSHlk7.jpg",
+        "title": "The Nest",
+        "type": "movie"
+      },
+      {
+        "id": 497722,
+        "posterPath": "/qYL9BXeV1WdjxvZvkesIqmhAYta.jpg",
+        "title": "The Coach",
+        "type": "movie"
+      },
+      {
+        "id": 29989,
+        "posterPath": "/lRKQ0CXJF1cIO1kc2XqdWptbaAX.jpg",
+        "title": "Skin",
+        "type": "movie"
+      },
+      {
+        "id": 32636,
+        "posterPath": "/sYkkHsqXyUcFoLbXt4WNwnRRpT1.jpg",
+        "title": "Vanya on 42nd Street",
+        "type": "movie"
+      },
+      {
+        "id": 14012,
+        "posterPath": "/nhJlXSmiHnlVxea5J5l3wfuATwY.jpg",
+        "title": "Flicka",
+        "type": "movie"
+      },
+      {
+        "id": 15568,
+        "posterPath": "/gPmRGO7iwVRWNd0n5ePWLfSHeuH.jpg",
+        "title": "Gracie",
+        "type": "movie"
+      },
+      {
+        "id": 113294,
+        "posterPath": "/wrsIUs4esWv3oncNpRI4ERon4bF.jpg",
+        "title": "Fast Girls",
+        "type": "movie"
+      },
+      {
+        "id": 864866,
+        "posterPath": "/aHEV0oXxludb6QfT3KS1DMRbY2n.jpg",
+        "title": "The Road Dance",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Masha Koshina"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
   "id": 1709589,
   "keywords": [],
   "languages": [
@@ -86,8 +180,9 @@
   ],
   "originalTitle": "Стихия",
   "overview": "Fourteen-year-old Varya, a withdrawn and stubborn girl, unexpectedly finds herself at a horse camp owned by her grandparents. For her, this is more than just a summer getaway: hidden here are her family's secrets, secrets her father preferred to keep quiet about, and the memory of her mother seems to live on among old photographs, stables, and endless fields.",
-  "popularity": 2.7799,
+  "popularity": 2.1114,
   "posterPath": null,
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -113,8 +208,8 @@
   },
   "releaseDates": {},
   "runtime": 90,
-  "schemaVersion": 2,
-  "status": "Post Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "Стихия",

@@ -1,6 +1,73 @@
 {
   "backdropPath": null,
-  "cast": [],
+  "cast": [
+    {
+      "character": "Brian",
+      "id": 1184,
+      "name": "Anders W. Berthelsen",
+      "profilePath": "/yEaRQLSOTcGsVHCkKEusb6PfUCE.jpg"
+    },
+    {
+      "character": "Katinka",
+      "id": 3585255,
+      "name": "Ida Skelbæk-Knudsen",
+      "profilePath": "/dXF1Kyon954oHF7CWAjh8I0Yl5.jpg"
+    },
+    {
+      "character": "Tristan",
+      "id": 2099616,
+      "name": "Alfred Erik Nordhøj Kann",
+      "profilePath": "/hdcNJed15G1lCza3IJLcNynWLLL.jpg"
+    },
+    {
+      "character": "Kirk",
+      "id": 4468075,
+      "name": "Alfred Rivera",
+      "profilePath": null
+    },
+    {
+      "character": "Petra",
+      "id": 4251311,
+      "name": "Amelia Ahmad Abdullatif",
+      "profilePath": null
+    },
+    {
+      "character": "Morfar",
+      "id": 64122,
+      "name": "Søren Pilmark",
+      "profilePath": "/u1J6ERVpf0FqV6AtbrDiIeGsum7.jpg"
+    },
+    {
+      "character": "Mormor",
+      "id": 1568,
+      "name": "Susanne Storm",
+      "profilePath": "/cAydxpV8x3uVbbjXQ5EVwWYhJwn.jpg"
+    },
+    {
+      "character": "Irene",
+      "id": 21192,
+      "name": "Laura Drasbæk",
+      "profilePath": "/siZJnSSbFlEWQvpCfzxCPDHkr0C.jpg"
+    },
+    {
+      "character": "Farmor Gerda",
+      "id": 111599,
+      "name": "Kirsten Lehfeldt",
+      "profilePath": "/dC7Bn2QfYJFgrDJC1jAsxDtLDIR.jpg"
+    },
+    {
+      "character": "Politibetjent 2",
+      "id": 2771350,
+      "name": "Wahid Sui Mahmoud",
+      "profilePath": "/fCZQljDM7o8cbMXLoeQrupY5Quq.jpg"
+    },
+    {
+      "character": "Politibetjent 1",
+      "id": 1444569,
+      "name": "Joel Hyrland",
+      "profilePath": "/rUQdveQ890bzwCNK7GXLSstMlBO.jpg"
+    }
+  ],
   "companies": [
     {
       "id": 758,
@@ -23,7 +90,94 @@
   "externalIds": {
     "imdbId": "tt52718870"
   },
-  "fetchedAt": 1796868487305,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Tilde Harkamp"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 743439,
+        "posterPath": "/qHcn3PbjVHxBweDZxWpYH3JfugS.jpg",
+        "title": "PAW Patrol: Jet to the Rescue",
+        "type": "movie"
+      },
+      {
+        "id": 506574,
+        "posterPath": "/7IRy0iHdaS0JI3ng4ZYlk5gLSFn.jpg",
+        "title": "Descendants 3",
+        "type": "movie"
+      },
+      {
+        "id": 1140521,
+        "posterPath": "/udXvLxC5gAqN8SinemyFBEcHpTf.jpg",
+        "title": "The Magic Faraway Tree",
+        "type": "movie"
+      },
+      {
+        "id": 482321,
+        "posterPath": "/plzgQAXIEHm4Y92ktxU6fedUc0x.jpg",
+        "title": "Ron's Gone Wrong",
+        "type": "movie"
+      },
+      {
+        "id": 26736,
+        "posterPath": "/vrjLcGBLurVem5lXN8237qz4tyE.jpg",
+        "title": "Wizards of Waverly Place: The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 19051,
+        "posterPath": "/a9o3WEzGjr36YjqTnzuikxHvyET.jpg",
+        "title": "The New Adventures of Pippi Longstocking",
+        "type": "movie"
+      },
+      {
+        "id": 506596,
+        "posterPath": "/pQIKecVvsEEexALNuyPj9q4JmSN.jpg",
+        "title": "Ploey: You Never Fly Alone",
+        "type": "movie"
+      },
+      {
+        "id": 927254,
+        "posterPath": "/zNP1nMRFqa9qAkpCkLeHa1V7kDR.jpg",
+        "title": "The Twits",
+        "type": "movie"
+      },
+      {
+        "id": 1698575,
+        "posterPath": "/YbC4SlzE030BgxWdKDdlatMh5W.jpg",
+        "title": "Snoopy Presents: There's No Place Like Home, Snoopy",
+        "type": "movie"
+      },
+      {
+        "id": 13397,
+        "posterPath": "/gc5vz1sZXk1DilIzkQLZ2ujuiWQ.jpg",
+        "title": "The Year Without a Santa Claus",
+        "type": "movie"
+      },
+      {
+        "id": 752455,
+        "posterPath": "/8ftutOnMM5JHl69mvkNbs8f1AUR.jpg",
+        "title": "Angela's Christmas Wish",
+        "type": "movie"
+      },
+      {
+        "id": 20694,
+        "posterPath": "/hpVpXRNY2IsU0xvfXtYOxu0QDwc.jpg",
+        "title": "Rugrats Go Wild",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Renée Toft Simonsen"
+    ]
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -32,7 +186,10 @@
     }
   ],
   "id": 1873131,
-  "keywords": [],
+  "keywords": [
+    "based on children's book",
+    "rainbow family"
+  ],
   "languages": [
     {
       "code": "da",
@@ -41,8 +198,9 @@
   ],
   "originalTitle": "Børnene fra Sølvgade - Slår rødder",
   "overview": "When Katinka receives a birthday trip as a gift, the destination is quickly decided. She and her siblings will set out to find their biological father in Spain. Disguised as a holiday, they embark on a secret hunt that leads them through unexpected encounters and great adventures. With courage, togetherness and plenty of humor, the children prove once again that family is not only about where you come from, but who you stand by.",
-  "popularity": 0.2132,
+  "popularity": 1.0637,
   "posterPath": null,
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -68,11 +226,11 @@
   },
   "releaseDates": {},
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": null,
-  "title": "The Children from Silverstreet 3",
+  "title": "The Children from Silver Street 3",
   "translations": {},
   "type": "movie",
   "videos": [],

@@ -17,7 +17,7 @@
       "character": "Giulia",
       "id": 4260574,
       "name": "Martina La Manna",
-      "profilePath": "/7wbGQkStzLKRtfpH9GxDvgYE4wJ.jpg"
+      "profilePath": "/fsYNgMDymyE2tQrR5MpcXcpaRGv.jpg"
     },
     {
       "character": "Oscar",
@@ -60,6 +60,30 @@
       "id": 4616285,
       "name": "Stessie Santoru",
       "profilePath": "/uSHRIPS6zP8IzWnXQUDe7hcxLUL.jpg"
+    },
+    {
+      "character": "Girl yellow shirt",
+      "id": 5742248,
+      "name": "Doralice Aberrane",
+      "profilePath": "/2ysgtMcrQKq90xWPSc6cceb5ddr.jpg"
+    },
+    {
+      "character": "Yanis",
+      "id": 6330822,
+      "name": "Yanis Boulahia",
+      "profilePath": null
+    },
+    {
+      "character": "Léa",
+      "id": 6330824,
+      "name": "Emma Tomasin",
+      "profilePath": null
+    },
+    {
+      "character": "Tom",
+      "id": 6330826,
+      "name": "Achille Darmostoupe",
+      "profilePath": "/nVrcWGhhreCdHSojtxlCnjSCnqZ.jpg"
     }
   ],
   "companies": [
@@ -108,7 +132,102 @@
     "imdbId": "tt43136887",
     "wikidataId": "Q140457430"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/yJGT3NHe9kO9peU09iYYBvNZALE.jpg",
+      "/ieMevHweLEvRyG5grQWszpx2sOE.jpg",
+      "/y8WcwY8cdxt7vZDQKjzcxHncsbP.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Stéphane Demoustier"
+    ],
+    "networks": [],
+    "posters": [
+      "/10dwh9OsIBQc1a49ktJD7bCHfoH.jpg",
+      "/tnatGDuqkwCEBGNVr8iFwvsgCkY.jpg",
+      "/ypxJHjfPZtxapX172wS4krhOX6A.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 65887,
+        "posterPath": "/iU3vtffYpWR33nbcBHg2rpvvtnm.jpg",
+        "title": "The Horse",
+        "type": "movie"
+      },
+      {
+        "id": 1502759,
+        "posterPath": "/b5keZSJLDEJMGNWrht1urXmqrW5.jpg",
+        "title": "Jupiter",
+        "type": "movie"
+      },
+      {
+        "id": 925459,
+        "posterPath": "/4Yz7qqW2diUylxqs94E4uBFfhrP.jpg",
+        "title": "On the Edge",
+        "type": "movie"
+      },
+      {
+        "id": 1193115,
+        "posterPath": "/buek3iQvMKdt0Ez4dCLsgY8EO9X.jpg",
+        "title": "Out of Control",
+        "type": "movie"
+      },
+      {
+        "id": 121793,
+        "posterPath": "/3vUOc5i1nDaP4gmTQ9rpEsUJOUi.jpg",
+        "title": "Capital",
+        "type": "movie"
+      },
+      {
+        "id": 1007631,
+        "posterPath": "/myWda3aAWVdFsrp73Xak3VI6dtf.jpg",
+        "title": "Green Tide",
+        "type": "movie"
+      },
+      {
+        "id": 20064,
+        "posterPath": "/8A9DICuchF1woO13mvUb9dmUIj8.jpg",
+        "title": "Little Boy Blue",
+        "type": "movie"
+      },
+      {
+        "id": 999142,
+        "posterPath": "/h05EsRVWWrmLDlEsXhRIUWUSogH.jpg",
+        "title": "Rabia",
+        "type": "movie"
+      },
+      {
+        "id": 30669,
+        "posterPath": "/oyc5fDw1tBaE0d258sBNc9674WM.jpg",
+        "title": "Devil's Pond",
+        "type": "movie"
+      },
+      {
+        "id": 659988,
+        "posterPath": "/aHBlnHHV3x3GWMkWbgWxT0eLIyt.jpg",
+        "title": "Madeleine Collins",
+        "type": "movie"
+      },
+      {
+        "id": 484901,
+        "posterPath": "/twl09U45ZiBjtwc8RTkTdnamPyL.jpg",
+        "title": "Close Enemies",
+        "type": "movie"
+      },
+      {
+        "id": 852427,
+        "posterPath": "/6OimOLolZ94sy0KVmimRxqfxy8.jpg",
+        "title": "Kompromat",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Stéphane Demoustier"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -128,10 +247,38 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Hadrien Hussein",
+      "Tristan Richard",
+      "Martina La Manna"
+    ],
+    "country": "France, Italy, Belgium",
+    "director": "Stéphane Demoustier",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt43136887",
+    "imdbRating": 6.3,
+    "imdbVotes": 113,
+    "language": "French",
+    "plot": "Teenager Marouane is holidaying on west coast of France with his family. He is involved in an event which leads him to burying a body. Marouane has two more days to go before his holiday ends... what should he do?",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGQ0ODk2ZGItODkyZS00YzA5LTg0MzgtY2Y0ZmNlNjhiZjU2XkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "released": "08 Jul 2026",
+    "runtimeMinutes": 92,
+    "writers": [
+      "Stéphane Demoustier",
+      "Victor Jestin"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "La Chaleur",
   "overview": "It’s unusually hot on the beaches of the Landes, and 17-year-old Marouane is spending his last day at the campground with a nagging fear: will the body he buried on the beach the day before be discovered? Marouane also wonders if he might be falling in love with the charming Giulia.",
-  "popularity": 0.9033,
+  "popularity": 1.6862,
   "posterPath": "/42uouj30D7oPf8sPY6ids5QDf55.jpg",
+  "primaryTrailer": null,
   "rating": 6.1,
   "regionGaps": {
     "AE": {
@@ -156,8 +303,8 @@
     }
   },
   "releaseDates": {},
-  "runtime": null,
-  "schemaVersion": 2,
+  "runtime": 93,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -165,6 +312,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 25,
+  "voteCount": 26,
   "watchProviders": {}
 }

@@ -53,13 +53,49 @@
       "character": "Self",
       "id": 5939880,
       "name": "Sev Philippou",
-      "profilePath": "/8XDtG2lBqJEwJof4EPfGu8ZRFlZ.jpg"
+      "profilePath": null
     },
     {
       "character": "Self",
       "id": 1367416,
       "name": "Aaron Schuppan",
       "profilePath": "/1GURxP5pbe04gvGNksjoXo87hMm.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 60650,
+      "name": "Michael Paré",
+      "profilePath": "/jxrXW8OL6hwJgtJgePdMO5yHuAM.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 21315,
+      "name": "Eric Roberts",
+      "profilePath": "/NiWg1TaUcal7xn1ZQeyA2dLd5F.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 55207,
+      "name": "Eliza Roberts",
+      "profilePath": "/dnVfqF9qBajS19dmZ9AHrUMoSpb.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 2070453,
+      "name": "Danny Philippou",
+      "profilePath": "/zzf84gR6R6D5ZJDLY8jQH5tsfDc.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 1155659,
+      "name": "Jack Pearson",
+      "profilePath": "/kTL6lQp7u0IlmWXOhdxz6nxnC0f.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 110876,
+      "name": "Rachel Lee Goldenberg",
+      "profilePath": "/zJomZi0jUQpSUhs61E24EhnrmwL.jpg"
     }
   ],
   "companies": [
@@ -90,7 +126,107 @@
     "imdbId": "tt32377397",
     "wikidataId": "Q136681365"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/jPHnzX5YzhkxMM46pmUYUrqzzjT.jpg",
+      "/1sG2y6mJqUMd6ajRyMe9QgUyTCX.jpg",
+      "/wRKtTxBQsJNK8OWmtQ54Qnm38Y9.jpg",
+      "/sTReHAqR1kVT0L6ZCFw7jOVO4ca.jpg",
+      "/15iIshpXHRR721sYEKDdOQMMNxS.jpg",
+      "/eaxBFARK9EOYjMjn04ApB7erDtU.jpg"
+    ],
+    "certification": "PG-13",
+    "creators": [],
+    "directors": [
+      "Anthony Frith"
+    ],
+    "homepage": "https://www.mockbustermovie.com",
+    "networks": [],
+    "posters": [
+      "/inH9HxbtPFZcUYcTI4AkCNOOxpx.jpg",
+      "/wcjyHnvWtohsGrZHcNTEBwO2ooY.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1723460,
+        "posterPath": "/9CmyFXKqQRVbGGxyJE6kp7fhrHa.jpg",
+        "title": "A Toxic Love Story",
+        "type": "movie"
+      },
+      {
+        "id": 69480,
+        "posterPath": "/eTjP19ezcIb2fMLOgjWheBVcGV.jpg",
+        "title": "Tabloid",
+        "type": "movie"
+      },
+      {
+        "id": 430830,
+        "posterPath": "/beWrI8ykYq95C0VSWrBoz4dec23.jpg",
+        "title": "Nobody Speak: Trials of the Free Press",
+        "type": "movie"
+      },
+      {
+        "id": 1400780,
+        "posterPath": "/5AFbcDGT78cLZTyHTSDBohczjuO.jpg",
+        "title": "Come See Me in the Good Light",
+        "type": "movie"
+      },
+      {
+        "id": 508003,
+        "posterPath": "/bc5kAqhNfLitH7zMlLvLRbxV0xD.jpg",
+        "title": "McQueen",
+        "type": "movie"
+      },
+      {
+        "id": 1477565,
+        "posterPath": "/p6NQOlvAcdK6VJ4CoZMzLUQLtfL.jpg",
+        "title": "Trainwreck: The Real Project X",
+        "type": "movie"
+      },
+      {
+        "id": 473415,
+        "posterPath": "/agHt57rWI2MvteLhuCXAJtWcKYL.jpg",
+        "title": "Voyeur",
+        "type": "movie"
+      },
+      {
+        "id": 1141228,
+        "posterPath": "/737TAAAXQZA4C4s3LJP6DJ6IieK.jpg",
+        "title": "Untold: Jake Paul the Problem Child",
+        "type": "movie"
+      },
+      {
+        "id": 21710,
+        "posterPath": "/26KoTqt7297hMcyU98hzlENhZJc.jpg",
+        "title": "Fuck",
+        "type": "movie"
+      },
+      {
+        "id": 1591516,
+        "posterPath": "/xCawp08whOaJS434IDlBytX7sSm.jpg",
+        "title": "Evil Influencer: The Jodi Hildebrandt Story",
+        "type": "movie"
+      },
+      {
+        "id": 171795,
+        "posterPath": "/9c8MuQI49HRssx4Ok4ywZinhbxi.jpg",
+        "title": "Birth of the Living Dead",
+        "type": "movie"
+      },
+      {
+        "id": 1114590,
+        "posterPath": "/mybL2Hd3PvsY7Qyjf7W6BKsoECu.jpg",
+        "title": "Anna Nicole Smith: You Don't Know Me",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Sandy Cameron",
+      "Anthony Frith"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": 0,
   "genres": [
     {
@@ -106,10 +242,36 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [],
+    "country": "Australia",
+    "director": "Anthony Frith",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Documentary"
+    ],
+    "imdbId": "tt32377397",
+    "language": "English",
+    "plot": "Mockbuster is a comedic, behind-the-scenes documentary of the making of a b-grade smash, that is both an unashamed celebration of trash cinema and a forensic look at the collision between art and commerce.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMWY0NDliZGMtYWY5Ni00ZjJiLTkwZTctMTAzYWM0Y2VjZDYxXkEyXkFqcGc@._V1_SX300.jpg",
+    "rtScore": 85,
+    "writers": [],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Mockbuster",
   "overview": "A struggling filmmaker’s opportunity collides with chaos and compromise when Sharknado’s notorious studio, The Asylum, invites him to direct a \"mockbuster.\"",
-  "popularity": 1.1437,
+  "popularity": 2.9318,
   "posterPath": "/inH9HxbtPFZcUYcTI4AkCNOOxpx.jpg",
+  "primaryTrailer": {
+    "key": "UfaKokQbW5A",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-05-29",
+    "size": 2160,
+    "type": "Trailer"
+  },
   "rating": 6.2,
   "regionGaps": {
     "AE": {
@@ -135,7 +297,8 @@
   },
   "releaseDates": {
     "GB": {
-      "digital": "2026-07-27"
+      "digital": "2026-07-27",
+      "physical": "2025-07-07"
     },
     "US": {
       "digital": "2026-07-10",
@@ -144,7 +307,7 @@
     }
   },
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "If you can't beat Hollywood... knock it off.",
   "theatricalDate": "2026-07-10",
@@ -154,14 +317,20 @@
   "videos": [
     {
       "key": "UfaKokQbW5A",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-05-29",
+      "size": 2160,
       "type": "Trailer"
     },
     {
       "key": "L0aYbpPm3r0",
+      "language": "en",
       "name": "Official Teaser",
       "official": true,
+      "publishedAt": "2025-11-13",
+      "size": 2160,
       "type": "Teaser"
     }
   ],
@@ -173,6 +342,11 @@
           "id": 613,
           "logoPath": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png",
           "name": "Amazon Prime Video Free with Ads"
+        },
+        {
+          "id": 538,
+          "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "name": "Plex"
         },
         {
           "id": 1898,
@@ -210,7 +384,18 @@
       ]
     },
     "US": {
-      "ads": [],
+      "ads": [
+        {
+          "id": 207,
+          "logoPath": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png",
+          "name": "The Roku Channel"
+        },
+        {
+          "id": 538,
+          "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "name": "Plex"
+        }
+      ],
       "buy": [
         {
           "id": 10,

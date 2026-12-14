@@ -1,20 +1,152 @@
 {
   "backdropPath": null,
-  "cast": [],
+  "cast": [
+    {
+      "character": "Hanna",
+      "id": 6681462,
+      "name": "Hanna Matsuo",
+      "profilePath": null
+    },
+    {
+      "character": "Jacob",
+      "id": 6013544,
+      "name": "Jake James",
+      "profilePath": null
+    },
+    {
+      "character": "Kayla",
+      "id": 6681464,
+      "name": "Kayla Fuller",
+      "profilePath": null
+    },
+    {
+      "character": "Zach",
+      "id": 6010412,
+      "name": "Lucas Resende",
+      "profilePath": null
+    }
+  ],
   "companies": [],
   "countries": [],
-  "digitalDate": null,
+  "digitalDate": "2027-06-18",
   "externalIds": {},
-  "fetchedAt": 1795066177082,
+  "extra": {
+    "backdrops": [],
+    "budget": 820,
+    "creators": [],
+    "directors": [
+      "Koen Berg"
+    ],
+    "networks": [],
+    "posters": [
+      "/bvgxqHRneOwPNPku9T4WCG3parV.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 565341,
+        "posterPath": "/dXkv8lkX9gdJyUxxrulJ2PWzidI.jpg",
+        "title": "The Sound of Silence",
+        "type": "movie"
+      },
+      {
+        "id": 82631,
+        "posterPath": "/7Repugxu8BQXMYSGpzqRrBjFRna.jpg",
+        "title": "Won't Back Down",
+        "type": "movie"
+      },
+      {
+        "id": 283698,
+        "posterPath": "/pSLlzA8bJWaLjrm7F7IAhJiHNVi.jpg",
+        "title": "Hungry Hearts",
+        "type": "movie"
+      },
+      {
+        "id": 940139,
+        "posterPath": "/79euHUJJtfgeGU63ef38KtNjXEn.jpg",
+        "title": "Here",
+        "type": "movie"
+      },
+      {
+        "id": 413452,
+        "posterPath": "/7PcdXBLsTaZKSO2aUONgPlZVriK.jpg",
+        "title": "Cardboard Boxer",
+        "type": "movie"
+      },
+      {
+        "id": 35030,
+        "posterPath": "/vgqmNCe9PKibdGpdWuhA6Ozuso.jpg",
+        "title": "The Young One",
+        "type": "movie"
+      },
+      {
+        "id": 467432,
+        "posterPath": "/j2OZrX4BvOLYeLUZYzoqmUQYVp1.jpg",
+        "title": "True to the Game",
+        "type": "movie"
+      },
+      {
+        "id": 547590,
+        "posterPath": "/6LSJL2KHUAxSjDTWA5V5Cr7sNNd.jpg",
+        "title": "El Chicano",
+        "type": "movie"
+      },
+      {
+        "id": 41240,
+        "posterPath": "/jYFwFOkHwWxaStR21UIgdb96Gzh.jpg",
+        "title": "Bastard Out of Carolina",
+        "type": "movie"
+      },
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 1019404,
+        "posterPath": "/qgsjF2QmnCUi3GGsoAUyoOrvOgn.jpg",
+        "title": "The Wasp",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jesse Willms",
+      "Lucas Resende",
+      "Koen Berg"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
   "id": 1829844,
   "keywords": [],
-  "languages": [],
+  "languages": [
+    {
+      "code": "en",
+      "name": "English"
+    },
+    {
+      "code": "ja",
+      "name": "Japanese"
+    }
+  ],
   "originalTitle": "Surōkukkā",
   "overview": "With five days until her first release, independent game developer Hanna has to fix a mysterious glitch while facing pressure from her friend and funder, Kayla, and her worried husband, Jacob.",
-  "popularity": 0.0262,
-  "posterPath": null,
+  "popularity": 0.0781,
+  "posterPath": "/bvgxqHRneOwPNPku9T4WCG3parV.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -33,15 +165,19 @@
       "theatricalDate": null
     },
     "US": {
-      "digitalDate": null,
+      "digitalDate": "2027-06-18",
       "gapDays": null,
       "theatricalDate": null
     }
   },
-  "releaseDates": {},
-  "runtime": null,
-  "schemaVersion": 2,
-  "status": "Released",
+  "releaseDates": {
+    "US": {
+      "digital": "2027-06-18"
+    }
+  },
+  "runtime": 40,
+  "schemaVersion": 5,
+  "status": "In Production",
   "tagline": "This is going to be the death of me",
   "theatricalDate": null,
   "title": "Surōkukkā",

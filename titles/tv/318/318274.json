@@ -35,7 +35,7 @@
       "character": "",
       "id": 150587,
       "name": "Katie McGrath",
-      "profilePath": "/eDTYdYE6gV2oUhvRFGHaK5PpnXr.jpg"
+      "profilePath": "/urvHIpj7LBpOb9daEhwvjKX5qc3.jpg"
     },
     {
       "character": "",
@@ -60,6 +60,30 @@
       "id": 5497,
       "name": "Aleksandar Jovanović",
       "profilePath": "/kCKgkDaSDllBT28EHZbGh7tg5bj.jpg"
+    },
+    {
+      "character": "",
+      "id": 2380396,
+      "name": "Stephen Odubola",
+      "profilePath": "/lH8vGaiAE0cZZ0J1ANDyIgQfhA8.jpg"
+    },
+    {
+      "character": "",
+      "id": 3507820,
+      "name": "Matilda Coster-Waldau",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 4232661,
+      "name": "Mitya Savelau",
+      "profilePath": "/47aDTXzjImGiUoMDheh3KO54hxt.jpg"
+    },
+    {
+      "character": "",
+      "id": 5761942,
+      "name": "Hannah Cadden",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -100,14 +124,14 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
-  "digitalDate": null,
+  "digitalDate": "2027-02-07",
   "episodes": {
     "1": [
       {
-        "airDate": null,
+        "airDate": "2027-02-07",
         "episodeNumber": 1,
         "name": "Episode 1",
         "overview": "",
@@ -157,9 +181,101 @@
     ]
   },
   "externalIds": {
-    "imdbId": "tt37800018"
+    "imdbId": "tt37800018",
+    "wikidataId": "Q140773963"
   },
-  "fetchedAt": 1795237826249,
+  "extra": {
+    "backdrops": [],
+    "creators": [
+      "Rom Lotan"
+    ],
+    "directors": [],
+    "episodesCount": 6,
+    "networks": [
+      "MGM+"
+    ],
+    "posters": [
+      "/axnX6UVo3F5LB6KDKz71Vpmvaq3.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 203857,
+        "posterPath": "/cUy0ZYme43lop08nOtbQLWL0dX.jpg",
+        "title": "The Diplomat",
+        "type": "tv"
+      },
+      {
+        "id": 294607,
+        "posterPath": "/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+        "title": "Trinity",
+        "type": "tv"
+      },
+      {
+        "id": 114922,
+        "posterPath": "/5MHtxPEfmN4b0rHzfEZRcm6v9WI.jpg",
+        "title": "Citadel",
+        "type": "tv"
+      },
+      {
+        "id": 61702,
+        "posterPath": "/zCkrtf8QWK09Udnnso6mqnIKniz.jpg",
+        "title": "American Odyssey",
+        "type": "tv"
+      },
+      {
+        "id": 113962,
+        "posterPath": "/rzpHPSEgPTpRs8EHbygwsOw7jC0.jpg",
+        "title": "Lioness",
+        "type": "tv"
+      },
+      {
+        "id": 5325,
+        "posterPath": "/vycEpFfopE9M6AjCEubMOnrYSKm.jpg",
+        "title": "Army Wives",
+        "type": "tv"
+      },
+      {
+        "id": 90399,
+        "posterPath": "/yZR31jvMgGwG4i0Z6Jee2iRUHyI.jpg",
+        "title": "Ambitions",
+        "type": "tv"
+      },
+      {
+        "id": 100575,
+        "posterPath": "/c2sBZga1A6cQnKfsDjSXddhmkad.jpg",
+        "title": "Tyler Perry's Ruthless",
+        "type": "tv"
+      },
+      {
+        "id": 61933,
+        "posterPath": "/1O3REMtCAdrSaPrDxPM3W2fNcEJ.jpg",
+        "title": "X Company",
+        "type": "tv"
+      },
+      {
+        "id": 133908,
+        "posterPath": "/tOKUKERvfaOf7Dy2IAKT5HYYXJJ.jpg",
+        "title": "SkyMed",
+        "type": "tv"
+      },
+      {
+        "id": 1407,
+        "posterPath": "/6GAvS2e6VIRsms9FpVt33PsCoEW.jpg",
+        "title": "Homeland",
+        "type": "tv"
+      },
+      {
+        "id": 205272,
+        "posterPath": "/v9p9VbljJdJ9GjLqp3l5YpWJ8HO.jpg",
+        "title": "Reasonable Doubt",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [
     {
@@ -168,7 +284,13 @@
     }
   ],
   "id": 318274,
-  "keywords": [],
+  "keywords": [
+    "london, england",
+    "embassy",
+    "miniseries",
+    "terrorism",
+    "american diplomat"
+  ],
   "languages": [
     {
       "code": "en",
@@ -176,7 +298,14 @@
     }
   ],
   "lastEpisodeToAir": null,
-  "nextEpisodeToAir": null,
+  "nextEpisodeToAir": {
+    "airDate": "2027-02-07",
+    "episodeNumber": 1,
+    "id": 7099690,
+    "name": "Episode 1",
+    "overview": "",
+    "seasonNumber": 1
+  },
   "omdb": {
     "actors": [
       "Anna Kendrick",
@@ -198,37 +327,51 @@
   "omdbCheckedAt": 1797133486846,
   "originalTitle": "Embassy",
   "overview": "When the Embassy in London is attacked, a U.S. diplomat faces an impossible choice: protect the Ambassador or follow orders to extract a high-value asset. As a deeper conspiracy unfolds, she must team up with her ex, a British SAS soldier.",
-  "popularity": 4.2409,
-  "posterPath": null,
+  "popularity": 4.7558,
+  "posterPath": "/axnX6UVo3F5LB6KDKz71Vpmvaq3.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
-      "digitalDate": null,
+      "digitalDate": "2027-02-07",
       "gapDays": null,
       "theatricalDate": null
     },
     "CN": {
-      "digitalDate": null,
+      "digitalDate": "2027-02-07",
       "gapDays": null,
       "theatricalDate": null
     },
     "GB": {
-      "digitalDate": null,
+      "digitalDate": "2027-02-07",
       "gapDays": null,
       "theatricalDate": null
     },
     "US": {
-      "digitalDate": null,
+      "digitalDate": "2027-02-07",
       "gapDays": null,
       "theatricalDate": null
     }
   },
-  "releaseDates": {},
+  "releaseDates": {
+    "AE": {
+      "tv": "2027-02-07"
+    },
+    "CN": {
+      "tv": "2027-02-07"
+    },
+    "GB": {
+      "tv": "2027-02-07"
+    },
+    "US": {
+      "tv": "2027-02-07"
+    }
+  },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
-      "airDate": null,
+      "airDate": "2027-02-07",
       "episodeCount": 6,
       "name": "Miniseries",
       "overview": "",

@@ -60,6 +60,12 @@
       "id": 6485467,
       "name": "Gabriele Soriano",
       "profilePath": null
+    },
+    {
+      "character": "Controllore",
+      "id": 6485469,
+      "name": "Leonardo Cicero",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -80,7 +86,101 @@
     "imdbId": "tt38574284",
     "wikidataId": "Q141431657"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/paupTWTQvr3Lsn0HcdoaQD02Aka.jpg",
+      "/uXOZ3I205OsJji9RXXkKxTLtyjh.jpg",
+      "/y2kOP26SJ6c7oAGw7HcOoMaKDSj.jpg",
+      "/iqPM4QZFYcALowuhXaxz4gNOKcd.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Roberto De Paolis"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 19413,
+        "posterPath": "/rl2wUqZAZSEXymyvH3U7onEQfMN.jpg",
+        "title": "Ugly, Dirty and Bad",
+        "type": "movie"
+      },
+      {
+        "id": 380225,
+        "posterPath": "/pSVdOFu22jGWRHyCoJwIJTYuDBD.jpg",
+        "title": "Like Crazy",
+        "type": "movie"
+      },
+      {
+        "id": 436459,
+        "posterPath": "/uJMknKxZagbhAYiiMjEaFnsZzRR.jpg",
+        "title": "Almost Friends",
+        "type": "movie"
+      },
+      {
+        "id": 624484,
+        "posterPath": "/kkXak83SO83ASJoSyu7Nlf9MSXI.jpg",
+        "title": "The Predators",
+        "type": "movie"
+      },
+      {
+        "id": 1541477,
+        "posterPath": "/4Gw8ukw5aAUP1uzNtYZ0CNTUy5A.jpg",
+        "title": "You, Me, Us",
+        "type": "movie"
+      },
+      {
+        "id": 42269,
+        "posterPath": "/zGGWYpiKNwjpKxelPxOMqJnUgDs.jpg",
+        "title": "We All Loved Each Other So Much",
+        "type": "movie"
+      },
+      {
+        "id": 556867,
+        "posterPath": "/pMyCYtgfBmMisX3RFc5eH6zIV5Y.jpg",
+        "title": "Breaking News in Yuba County",
+        "type": "movie"
+      },
+      {
+        "id": 1462322,
+        "posterPath": "/47RDKaRioCui7HUfzp0ddx9Wrom.jpg",
+        "title": "The Last One for the Road",
+        "type": "movie"
+      },
+      {
+        "id": 56979,
+        "posterPath": "/hLAo7zNdg5fpmqkndrjZFlP20by.jpg",
+        "title": "A Dinner for Them to Meet",
+        "type": "movie"
+      },
+      {
+        "id": 889598,
+        "posterPath": "/hQPk5oULFxeezq5Viq9SqjLoeDG.jpg",
+        "title": "An Irish Goodbye",
+        "type": "movie"
+      },
+      {
+        "id": 27834,
+        "posterPath": "/qembyZYP4BSGoh9djmh8ga2nVfG.jpg",
+        "title": "CQ",
+        "type": "movie"
+      },
+      {
+        "id": 542714,
+        "posterPath": "/b7tHjke4TIaFWuzg26FwsACHUUC.jpg",
+        "title": "Sometimes Always Never",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Damiano D'Innocenzo",
+      "Fabio D'Innocenzo",
+      "Roberto De Paolis"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -102,8 +202,9 @@
   ],
   "originalTitle": "Serpenti",
   "overview": "Paolo Marra killed his wife for no reason. Consumed by guilt, he decides to turn himself in: he wants to pay the price, serve his sentence, and restore dignity to the woman he killed—and to himself. Amid distracted police officers, zealous lawyers, fortune-tellers, and complicated bureaucratic red tape, no one takes him seriously. The man finds himself the victim of a Kafkaesque paradox: no matter how much he wants it, he cannot get himself arrested. He is the perfect scapegoat for a grotesque society that ignores those who seek redemption.",
-  "popularity": 0.9775,
+  "popularity": 0.8581,
   "posterPath": "/xHDfVddxKnvEaWeEEnr3T4Yemgc.jpg",
+  "primaryTrailer": null,
   "rating": 6.7,
   "regionGaps": {
     "AE": {
@@ -129,7 +230,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -137,6 +238,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 44,
+  "voteCount": 48,
   "watchProviders": {}
 }

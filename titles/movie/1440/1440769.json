@@ -60,6 +60,30 @@
       "id": 1599252,
       "name": "Erick Hayden",
       "profilePath": "/a9OkTdaR2mw6McSL5xTlU7bfKzl.jpg"
+    },
+    {
+      "character": "Kelly Krane",
+      "id": 3424753,
+      "name": "Sophia Feliciano",
+      "profilePath": "/swc8f5uEvwOnahLwpWDt6E3OhZX.jpg"
+    },
+    {
+      "character": "Det Meisner",
+      "id": 1121580,
+      "name": "Tim Fellingham",
+      "profilePath": "/nUOe69E3kYrGseYLQlV4ukP1oiJ.jpg"
+    },
+    {
+      "character": "Agent Val",
+      "id": 5215858,
+      "name": "Ada Michaels-Mason",
+      "profilePath": "/tzWqqDU2jaRmm6Tnf0XMEKVlRF1.jpg"
+    },
+    {
+      "character": "Carrage",
+      "id": 5172151,
+      "name": "Tom Vaughan",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -97,7 +121,115 @@
     "twitterId": "beekeepermov",
     "wikidataId": "Q133728937"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/zdZmiPdzrBlioFVvROuA57kPs4G.jpg",
+      "/1D69RLxzDpSJJGs8RQzrTwRQHoF.jpg",
+      "/zrjfnlSoBOdl6V5ph86tysQ6xBa.jpg",
+      "/tKTCTuG63KFQD82M5fvQbfO4fra.jpg",
+      "/wkyJuKCmJwApsZbBfPG0K7sIyTz.jpg",
+      "/smdkH5T2xiK30dHWPm2LfJcdPME.jpg",
+      "/pDJUGiboN0fy80qb6HmspaTZAxm.jpg"
+    ],
+    "certification": "R",
+    "collection": "The Beekeeper Collection",
+    "creators": [],
+    "directors": [
+      "Timo Tjahjanto"
+    ],
+    "homepage": "https://www.amazon.com/salp/beekeeper?hhf",
+    "networks": [],
+    "posters": [
+      "/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg",
+      "/lXSK9FwJzpT3Y1bS2lrKs5QW7qj.jpg",
+      "/kwPVNO7zaAYfYjYSVwrB2PKfDcj.jpg",
+      "/kY4QnQsyjAKltT18raxf5YOGsH0.jpg",
+      "/8abow3kX8t5TPythvnL3L5FVxNK.jpg",
+      "/kYr0WsY1SEGfpUrLKSpvNmtoXQ3.jpg",
+      "/mzepO3crKkX4Mhyj9Lrix3yn2sT.jpg",
+      "/yPJ3I5m5msQfUA6dJ4QtLPQNmeq.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1217379,
+        "posterPath": "/f9hkaCIha8hIhRo0XXShhcosrPH.jpg",
+        "title": "Hellhound",
+        "type": "movie"
+      },
+      {
+        "id": 1024627,
+        "posterPath": "/uj6BjK7OXSCDhg0AjC2duL34vwQ.jpg",
+        "title": "The System",
+        "type": "movie"
+      },
+      {
+        "id": 461053,
+        "posterPath": "/sGcDltZ2aUgLV7oFxGlpO1oGmc0.jpg",
+        "title": "S.W.A.T.: Under Siege",
+        "type": "movie"
+      },
+      {
+        "id": 256474,
+        "posterPath": "/zLqmFJWiXnkhKFmx1dbsARwNWgu.jpg",
+        "title": "In the Blood",
+        "type": "movie"
+      },
+      {
+        "id": 628847,
+        "posterPath": "/6tpAPeuuqbVnYWWPoOLEDLSBU7a.jpg",
+        "title": "Trap House",
+        "type": "movie"
+      },
+      {
+        "id": 1146344,
+        "posterPath": "/u9ebASTgYomEuSeAIL1siPpJxiy.jpg",
+        "title": "Misdirection",
+        "type": "movie"
+      },
+      {
+        "id": 1138749,
+        "posterPath": "/ajb1rMiorchfRemYHZCkbV9DBg6.jpg",
+        "title": "The Island",
+        "type": "movie"
+      },
+      {
+        "id": 970347,
+        "posterPath": "/6PCnxKZZIVRanWb710pNpYVkCSw.jpg",
+        "title": "The Killer",
+        "type": "movie"
+      },
+      {
+        "id": 848123,
+        "posterPath": "/ipn8khVVC4eToWiGf89WF9J5PJn.jpg",
+        "title": "Black Site",
+        "type": "movie"
+      },
+      {
+        "id": 4959,
+        "posterPath": "/fneofXacvudxNUKyM61UtoilHRI.jpg",
+        "title": "The International",
+        "type": "movie"
+      },
+      {
+        "id": 339095,
+        "posterPath": "/ygCQnDEqUEIamBpdQdDYnFfxvgM.jpg",
+        "title": "The Last Days of American Crime",
+        "type": "movie"
+      },
+      {
+        "id": 1387382,
+        "posterPath": "/cbryTyaWdqrKpQCw6K7zm2jrB5v.jpg",
+        "title": "Hunting Season",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Kurt Wimmer",
+      "Zak Penn"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -114,7 +246,9 @@
     }
   ],
   "id": 1440769,
-  "keywords": [],
+  "keywords": [
+    "sequel"
+  ],
   "languages": [
     {
       "code": "en",
@@ -145,7 +279,7 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "The Beekeeper 2",
   "overview": "Pulled back into the fight when the Beekeeper organization goes rogue and sets its sights on controlling the government, Clay must take on the very group that made him.",
-  "popularity": 12.6056,
+  "popularity": 20.7268,
   "posterPath": "/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg",
   "primaryTrailer": {
     "key": "5HK3wimDxBI",
@@ -188,7 +322,7 @@
     }
   },
   "runtime": 116,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "He's been busy.",
   "theatricalDate": "2027-01-15",

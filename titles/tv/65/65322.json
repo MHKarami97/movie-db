@@ -63,6 +63,44 @@
       "name": "Japan"
     }
   ],
+  "crew": [
+    {
+      "id": 2025179,
+      "job": "Executive Producer",
+      "name": "Yumiko Miwa",
+      "profilePath": null
+    },
+    {
+      "id": 2076723,
+      "job": "Editor",
+      "name": "Tomohisa Tanabe",
+      "profilePath": null
+    },
+    {
+      "id": 2025182,
+      "job": "Producer",
+      "name": "Chizuko Matsuno",
+      "profilePath": null
+    },
+    {
+      "id": 580603,
+      "job": "Screenplay",
+      "name": "Yumiko Inoue",
+      "profilePath": "/tieTTwszDDw9cz1oKPPYCw7zcN0.jpg"
+    },
+    {
+      "id": 2076352,
+      "job": "Producer",
+      "name": "Ayumi Tsuzuki",
+      "profilePath": null
+    },
+    {
+      "id": 1505059,
+      "job": "Original Music Composer",
+      "name": "Yuki Hayashi",
+      "profilePath": "/iCg4vtRXcuGAprflzCgG541hqfa.jpg"
+    }
+  ],
   "digitalDate": "2014-01-09",
   "externalIds": {
     "imdbId": "tt3301678",
@@ -70,7 +108,108 @@
     "twitterId": "kintori_tvasahi",
     "wikidataId": "Q15411353"
   },
-  "fetchedAt": 1793906464749,
+  "extra": {
+    "backdrops": [
+      "/787V1MSw0yHWkFyNsJWNkifqW21.jpg",
+      "/7H5n4qxy56TOhm55K4fwYpGOxMQ.jpg",
+      "/24oZT3XGmb2aUiUpYHPyxz6WetG.jpg",
+      "/8M2X5Ea26qskDA48EnZrOU11Ied.jpg",
+      "/l1Rv2uCgzYOoIW5DnaDMnX76XHM.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 46,
+    "homepage": "http://www.tv-asahi.co.jp/kintori/",
+    "lastAirDate": "2025-12-18",
+    "networks": [
+      "tv asahi"
+    ],
+    "posters": [
+      "/y4JCjtfkAD6zCAMYpwq8BFR3LPv.jpg",
+      "/sZIhDSPnDQwr7OwXfwJnf1DiqlM.jpg",
+      "/yk0KNfQ8VMV0NOuB36sccvH3OQV.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 92926,
+        "posterPath": "/xkfYO8qOqeCdXoHQGIK0aPTXDE9.jpg",
+        "title": "Criminal: UK",
+        "type": "tv"
+      },
+      {
+        "id": 202296,
+        "posterPath": "/vOos5pwq3tzPCwFohG80i2SXAgR.jpg",
+        "title": "East New York",
+        "type": "tv"
+      },
+      {
+        "id": 2734,
+        "posterPath": "/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
+        "title": "Law & Order: Special Victims Unit",
+        "type": "tv"
+      },
+      {
+        "id": 228026,
+        "posterPath": "/hZ23aFezga9SlsOsZlKGbq0xP8w.jpg",
+        "title": "Law & Order Toronto: Criminal Intent",
+        "type": "tv"
+      },
+      {
+        "id": 96488,
+        "posterPath": "/oJAvkzejtQzqwsDjkd8Y0m2oDL9.jpg",
+        "title": "Interrogation",
+        "type": "tv"
+      },
+      {
+        "id": 1450,
+        "posterPath": "/q6FhABXGf3TaYKoKNwzGAEzW7bt.jpg",
+        "title": "The Closer",
+        "type": "tv"
+      },
+      {
+        "id": 62168,
+        "posterPath": "/muHEJ1WXKcos0LF4TsOOrV41D9Q.jpg",
+        "title": "Homicide Hunter: Lt Joe Kenda",
+        "type": "tv"
+      },
+      {
+        "id": 4057,
+        "posterPath": "/gigxjNnACiXAfrwoMox5WJFgc0I.jpg",
+        "title": "Criminal Minds",
+        "type": "tv"
+      },
+      {
+        "id": 68430,
+        "posterPath": "/2I2KNf7jZhtkuVVTCqdIgGiNmlI.jpg",
+        "title": "Live PD",
+        "type": "tv"
+      },
+      {
+        "id": 64513,
+        "posterPath": "/dtIS3Qk8ny1FWQLiuJ77MTDX5bZ.jpg",
+        "title": "American Crime Story",
+        "type": "tv"
+      },
+      {
+        "id": 106524,
+        "posterPath": "/xOdguozUF1UGtpT4j9BJ1zSR6ZX.jpg",
+        "title": "MIU404",
+        "type": "tv"
+      },
+      {
+        "id": 302074,
+        "posterPath": "/iNOXveSqB5tUTmGKxp5flQuQ72f.jpg",
+        "title": "R.J. Decker",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 5,
+    "writers": [
+      "Yumiko Inoue"
+    ]
+  },
+  "fetchedAt": 1798258268275,
   "gapDays": null,
   "genres": [
     {
@@ -79,7 +218,21 @@
     }
   ],
   "id": 65322,
-  "keywords": [],
+  "keywords": [
+    "detective",
+    "investigation",
+    "police",
+    "workplace",
+    "police detective",
+    "interrogation",
+    "female detective",
+    "police interrogation",
+    "police procedural",
+    "psychological",
+    "mystery",
+    "crime",
+    "interrogation room"
+  ],
   "languages": [
     {
       "code": "ja",
@@ -95,9 +248,34 @@
     "seasonNumber": 5
   },
   "nextEpisodeToAir": null,
+  "omdb": {
+    "actors": [
+      "Yûki Amami",
+      "Tetsushi Tanaka",
+      "Mokomichi Hayami"
+    ],
+    "country": "Japan",
+    "fetchedAt": 1798258318096,
+    "genres": [
+      "Mystery"
+    ],
+    "imdbId": "tt3301678",
+    "imdbRating": 7.3,
+    "imdbVotes": 113,
+    "language": "Japanese",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTY5YzFjMWItNDU0MC00NWMzLTgxYWUtYTVkYTI4Yzc1MzUyXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "09 Jan 2014",
+    "runtimeMinutes": 54,
+    "totalSeasons": "4",
+    "writers": [],
+    "year": "2014–"
+  },
+  "omdbCheckedAt": 1798258318096,
   "originalTitle": "緊急取調室",
   "overview": "Yukiko Makabe works at the #3 Special Investigation Team of the Metropolitan Police Department. She has excellent negotiation skills. Yukiko then attempts to negotiate with a hijacker on a bus, but something unexpected happens and her mission fails. Yukiko takes full responsibility and takes a transfer to a special interrogation team \"Kintori\". Her boss is Katsutoshi Kajiyama and Yukiko has had a difficult working relationship with him in the past. Her other coworkers include Susumu Hishimoto, Zenjiro Nakata and Haruo Koishikawa.",
+  "popularity": 28.7736,
   "posterPath": "/yk0KNfQ8VMV0NOuB36sccvH3OQV.jpg",
+  "primaryTrailer": null,
   "rating": 7.3,
   "regionGaps": {
     "AE": {
@@ -136,7 +314,7 @@
     }
   },
   "runtime": 45,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2015-09-27",

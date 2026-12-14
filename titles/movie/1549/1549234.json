@@ -60,6 +60,48 @@
       "id": 126844,
       "name": "Josh Nuncio",
       "profilePath": "/8ptijhHtDmHkVuokgTy7x8REXFI.jpg"
+    },
+    {
+      "character": "Mrs. O'Grady",
+      "id": 2976062,
+      "name": "Darleen Pickering Hummert",
+      "profilePath": null
+    },
+    {
+      "character": "Danny",
+      "id": 4278655,
+      "name": "Carter Meehan",
+      "profilePath": "/7UPabyoyR173zzoOfS3PtoqjfmI.jpg"
+    },
+    {
+      "character": "Sharon",
+      "id": 5478573,
+      "name": "Harper Joseph",
+      "profilePath": null
+    },
+    {
+      "character": "Tim",
+      "id": 497796,
+      "name": "Brian Nolan",
+      "profilePath": "/nAne0D5M9q5QWO4ah6nl2NBKAM7.jpg"
+    },
+    {
+      "character": "Dr. Connors",
+      "id": 2977455,
+      "name": "Joseph Moreland",
+      "profilePath": "/83Q1dsuZPQ7skW1MOTXxopsSmYb.jpg"
+    },
+    {
+      "character": "Mrs. Garter-Belt",
+      "id": 2076066,
+      "name": "Kathy Patterson",
+      "profilePath": "/i3S7qwcfMLFLf1e4ueGpUK4HK0l.jpg"
+    },
+    {
+      "character": "Carol",
+      "id": 2317647,
+      "name": "Kathryn Schneider",
+      "profilePath": "/cg2WsyRv2dJ81dFcNe5EqZiFwhC.jpg"
     }
   ],
   "companies": [
@@ -72,14 +114,109 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt37350687"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/8eX8DgrIlZKt46y8lck1jqbSd98.jpg",
+      "/aRYW4rzzkuylZ3deJGfNp6SDGfO.jpg",
+      "/8h53uwOZYJeysXGQuRS5myfLleM.jpg",
+      "/8aXYlPsrCUAbkglYNg6dTsxnMFV.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Fred Olen Ray"
+    ],
+    "networks": [],
+    "posters": [
+      "/9lcxiT6M5bks8wYOtsz4upwM0fD.jpg",
+      "/9EEcVxBYL9l1OkwjiFRhMvxQJzA.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 483104,
+        "posterPath": "/x0IGQsMzVbsF7noj5cCfEk1GU7s.jpg",
+        "title": "A Christmas Prince",
+        "type": "movie"
+      },
+      {
+        "id": 369057,
+        "posterPath": "/hyMRbk3aVjc8E5eXZLtvAhRLDQ0.jpg",
+        "title": "A Prince for Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 737779,
+        "posterPath": "/6ZgaL0HewMSMlvV6FHXG7VwtTMe.jpg",
+        "title": "Chateau Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 746463,
+        "posterPath": "/jt1wNBJ4RffAH46RmduatD3OUML.jpg",
+        "title": "A Little Christmas Charm",
+        "type": "movie"
+      },
+      {
+        "id": 652776,
+        "posterPath": "/b52etPu2QqvuG042paidvYdJjpG.jpg",
+        "title": "A Christmas Princess",
+        "type": "movie"
+      },
+      {
+        "id": 746039,
+        "posterPath": "/lW6jwqUxXhojjKZ54OGu6KbCcWa.jpg",
+        "title": "A Timeless Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 630921,
+        "posterPath": "/ulLuMX7E9ddrTeLga0SiohrFGwT.jpg",
+        "title": "Christmas in Evergreen: Tidings of Joy",
+        "type": "movie"
+      },
+      {
+        "id": 480614,
+        "posterPath": "/l0XPQ2aOAEKpfuVF1Q56vzktlFC.jpg",
+        "title": "A Gift to Remember",
+        "type": "movie"
+      },
+      {
+        "id": 630900,
+        "posterPath": "/qSAlA5PlKUGmn4S3sNszZ4iXFuM.jpg",
+        "title": "A Godwink Christmas: Meant For Love",
+        "type": "movie"
+      },
+      {
+        "id": 637879,
+        "posterPath": "/1SRzWkTWJSTvJppdzob7oJHfAQS.jpg",
+        "title": "A Very Corgi Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 474987,
+        "posterPath": "/aAzbrvZLiurV0i7rJdVCXlOmVOa.jpg",
+        "title": "Marry Me at Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 551603,
+        "posterPath": "/dSsJ68MHxtmnMOIaqafPm9SvfDa.jpg",
+        "title": "My Christmas Inn",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Fred Olen Ray"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -95,11 +232,36 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [],
+    "country": "United States",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Romance"
+    ],
+    "imdbId": "tt37350687",
+    "language": "English",
+    "plot": "A prince swaps a glass slipper for a dog tag in his Christmas search for the woman and her dog who stole his heart during one enchanted holiday encounter.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjI2Mjg0ODctYWVmNS00Y2UxLTg3NWItNTliZDc5Y2VlMTM1XkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "14 Dec 2025",
+    "writers": [],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "A Royal Christmas Tail",
   "overview": "When a dashing prince trades a glass slipper for a dog tag, he embarks on a heartwarming Christmas quest to find the mysterious woman — and her adorable pup — who captured his heart in one magical holiday moment.",
-  "popularity": 1.4951,
+  "popularity": 1.1157,
   "posterPath": "/9lcxiT6M5bks8wYOtsz4upwM0fD.jpg",
-  "rating": 6.8,
+  "primaryTrailer": {
+    "key": "x1l7uMSzaWY",
+    "language": "en",
+    "name": "Trailer",
+    "official": true,
+    "publishedAt": "2025-10-07",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 6.6,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -128,7 +290,7 @@
     }
   },
   "runtime": 86,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Sometimes the key to love has paws.",
   "theatricalDate": null,
@@ -138,12 +300,15 @@
   "videos": [
     {
       "key": "x1l7uMSzaWY",
+      "language": "en",
       "name": "Trailer",
       "official": true,
+      "publishedAt": "2025-10-07",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 14,
+  "voteCount": 17,
   "watchProviders": {
     "US": {
       "ads": [
@@ -151,6 +316,11 @@
           "id": 207,
           "logoPath": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png",
           "name": "The Roku Channel"
+        },
+        {
+          "id": 1963,
+          "logoPath": "/n6E9OeoQicCDd43PnLsMpVIVYFK.png",
+          "name": "Xumo Play"
         },
         {
           "id": 73,
@@ -167,14 +337,14 @@
       ],
       "flatrate": [
         {
-          "id": 257,
-          "logoPath": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
-          "name": "fuboTV"
+          "id": 386,
+          "logoPath": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png",
+          "name": "Peacock Premium"
         },
         {
-          "id": 2383,
-          "logoPath": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
-          "name": "Philo"
+          "id": 387,
+          "logoPath": "/yrEwyMzEKdqAoGhaWUARtIxByol.png",
+          "name": "Peacock Premium Plus"
         }
       ],
       "free": [],

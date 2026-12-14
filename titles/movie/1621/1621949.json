@@ -33,7 +33,102 @@
   "externalIds": {
     "imdbId": "tt39965213"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/dqpDqYMmyK8BIbSvtr79ll5WoBk.jpg",
+      "/tawWeSr2vGvb4gnQ4Q6dC6reJEa.jpg",
+      "/iuTgW6LlHVIz4w9Gn7LIUofCOXX.jpg",
+      "/yCM5xCLjxjjzeSqhhG6tpDpcmit.jpg",
+      "/skx69lvc1ThNueCHl0ssOLc0Zf8.jpg",
+      "/jTXty1gs09h85fjaukTC82929Ho.jpg",
+      "/nQlD3c2KOWiJBt2npXvgwEPZnqU.jpg",
+      "/gE4XJ7gsxQBS1Pwc87P2vhBcpuS.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Salma Cheddadi",
+      "Karelle Fitoussi"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 222297,
+        "posterPath": "/a5P4AG2jelryQAtRUsGQplx0AGm.jpg",
+        "title": "On the Way to School",
+        "type": "movie"
+      },
+      {
+        "id": 51863,
+        "posterPath": "/pgxBgde0VpbbdpN6bL05gpMtlC9.jpg",
+        "title": "Seven Up!",
+        "type": "movie"
+      },
+      {
+        "id": 21710,
+        "posterPath": "/26KoTqt7297hMcyU98hzlENhZJc.jpg",
+        "title": "Fuck",
+        "type": "movie"
+      },
+      {
+        "id": 5168,
+        "posterPath": "/mqB5QPNCmbF8DgsZqmyGQAGktUE.jpg",
+        "title": "To Be and to Have",
+        "type": "movie"
+      },
+      {
+        "id": 507618,
+        "posterPath": "/3Af6B4RrmvkMrADxqvNy7DJTAxc.jpg",
+        "title": "Feminists: What Were They Thinking?",
+        "type": "movie"
+      },
+      {
+        "id": 20553,
+        "posterPath": "/2T8mH3V4X428zCipN928ZsRkK7N.jpg",
+        "title": "21 Up",
+        "type": "movie"
+      },
+      {
+        "id": 60315,
+        "posterPath": "/d3R2ELJJJtsdC722O63BVLmcxSe.jpg",
+        "title": "High School",
+        "type": "movie"
+      },
+      {
+        "id": 699280,
+        "posterPath": "/f0vo1yoEVlbpJ0Fkn0FgU7dTrO8.jpg",
+        "title": "Becoming",
+        "type": "movie"
+      },
+      {
+        "id": 33295,
+        "posterPath": "/sihrAH4uHhpjWwvmGbQVZnUHZaW.jpg",
+        "title": "More than a Game",
+        "type": "movie"
+      },
+      {
+        "id": 14201,
+        "posterPath": "/rdzIiZmJ4lCSO48cNt3rViWk3CH.jpg",
+        "title": "The U.S. vs. John Lennon",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 419546,
+        "posterPath": "/tTqI2xoB7cGO7HASB22Sss6x44J.jpg",
+        "title": "HyperNormalisation",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -42,12 +137,22 @@
     }
   ],
   "id": 1621949,
-  "keywords": [],
+  "keywords": [
+    "society",
+    "elementary school",
+    "school",
+    "social",
+    "republic",
+    "nursery school",
+    "documentary",
+    "children"
+  ],
   "languages": [],
   "originalTitle": "Qu'est-ce qu'on va faire de toi ?",
   "overview": "Between playing, colouring in and singing, children in a Paris primary school learn about the impact of political decisions on their everyday lives and their future. The documentary sheds light on the future of the education system.",
-  "popularity": 0.3362,
+  "popularity": 0.5968,
   "posterPath": "/lHyG2JHLNrpeMr2jGBdx65KFhC5.jpg",
+  "primaryTrailer": null,
   "rating": 7.8,
   "regionGaps": {
     "AE": {
@@ -73,7 +178,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

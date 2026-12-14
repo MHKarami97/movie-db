@@ -310,7 +310,113 @@
     "imdbId": "tt2928890",
     "wikidataId": "Q10370686"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/pZ2hS4cIHhH3H0aQFDq31xVzrJN.jpg",
+      "/53EtQ8k9ci0pl9FGrN27TCgBWZz.jpg",
+      "/5Sbsc6ncXS1twlQSO3nDZW94anc.jpg",
+      "/2LIDL5LWiLXTXs5nMqjtGgwu5JJ.jpg",
+      "/9eesmiOcIFwdyKqTmOvEdgzbdYE.jpg",
+      "/uWd5okyuab2yPj9xphm5jUQXETu.jpg",
+      "/9saEvYik4aN1mWTUVF5nT6RtEUt.jpg",
+      "/xXVmVAjYC9ArzPZnPx7K9OsbkFO.jpg"
+    ],
+    "creators": [
+      "Hagai Levi"
+    ],
+    "directors": [],
+    "episodesCount": 220,
+    "lastAirDate": "2026-07-03",
+    "networks": [
+      "GNT",
+      "Globoplay"
+    ],
+    "posters": [
+      "/h9UwDOONInFP7KUzo3fymgarY7W.jpg",
+      "/ypE4ASIfqyymGemiTmB5VsThZKO.jpg",
+      "/yoRtaB9ODtiodJ17oY4hi5mo9F9.jpg",
+      "/zZoTN20AuBdpSDMw2dHlMGRDP6x.jpg",
+      "/yNOaoVG5cvORR1Q40SInztO6DHQ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 21762,
+        "posterPath": "/9KjKLJrrUI1sU9bNsQaQ5H8kTyY.jpg",
+        "title": "Parenthood",
+        "type": "tv"
+      },
+      {
+        "id": 211564,
+        "posterPath": "/nYRnuQNR13nEYaXkOZaY0qIWl2K.jpg",
+        "title": "Sullivan's Crossing",
+        "type": "tv"
+      },
+      {
+        "id": 341,
+        "posterPath": "/u49srJvTHKlgdakN4SQzFysfBlu.jpg",
+        "title": "Brothers and Sisters",
+        "type": "tv"
+      },
+      {
+        "id": 133908,
+        "posterPath": "/tOKUKERvfaOf7Dy2IAKT5HYYXJJ.jpg",
+        "title": "SkyMed",
+        "type": "tv"
+      },
+      {
+        "id": 33155,
+        "posterPath": "/m0lZo55EY4Mxf5MdkYoVoIkOR8W.jpg",
+        "title": "Offspring",
+        "type": "tv"
+      },
+      {
+        "id": 51018,
+        "posterPath": "/1K8FiVBk9nDAH0TZmkeMVZ5mR5i.jpg",
+        "title": "Kings",
+        "type": "tv"
+      },
+      {
+        "id": 14069,
+        "posterPath": "/gytzjthKWMji7olvAnBGohbGmWS.jpg",
+        "title": "In Treatment",
+        "type": "tv"
+      },
+      {
+        "id": 3828,
+        "posterPath": "/elvCmYxmwVzv2va3rLKponOJOfm.jpg",
+        "title": "Hill Street Blues",
+        "type": "tv"
+      },
+      {
+        "id": 64500,
+        "posterPath": "/sdLoCTgidFSVzzKthQwzmNcAVS0.jpg",
+        "title": "Empire",
+        "type": "tv"
+      },
+      {
+        "id": 10860,
+        "posterPath": "/2392PwVEfsMOMgYD5q0KaRWbjhP.jpg",
+        "title": "Road to Avonlea",
+        "type": "tv"
+      },
+      {
+        "id": 1054,
+        "posterPath": "/5h58tbqpUhpdiQR1i4FawKWOidh.jpg",
+        "title": "The Young and the Restless",
+        "type": "tv"
+      },
+      {
+        "id": 256585,
+        "posterPath": "/aQJZBIEWw91O9MbpUOBRcd5JvJl.jpg",
+        "title": "Little Disasters",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 6,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -359,9 +465,10 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "Sessão de Terapia",
   "overview": "Set in an office of a psychoanalyst, the series follows the professional and personal day-to-day work of therapist Theo. Displayed daily, each episode of the plot is marked by the story of one of his patients, and the last episode of the week will always bring an assessment of Theo's by his supervisor Dora.",
-  "popularity": 26.8292,
+  "popularity": 12.9743,
   "posterPath": "/sniGdTu1rwY6168hubDIDpaY8SL.jpg",
-  "rating": 8.3,
+  "primaryTrailer": null,
+  "rating": 8.6,
   "regionGaps": {
     "AE": {
       "digitalDate": "2012-10-01",
@@ -399,7 +506,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2012-10-01",
@@ -457,6 +564,6 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 9,
+  "voteCount": 10,
   "watchProviders": {}
 }

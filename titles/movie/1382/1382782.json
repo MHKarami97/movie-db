@@ -60,6 +60,60 @@
       "id": 3048898,
       "name": "Shaya Harris",
       "profilePath": null
+    },
+    {
+      "character": "Phillis",
+      "id": 1802622,
+      "name": "Oksana Fedunyszyn",
+      "profilePath": "/qgeXf656NeblqiUqKPVcOs57QjE.jpg"
+    },
+    {
+      "character": "Peter",
+      "id": 6153825,
+      "name": "Mike Vrablik",
+      "profilePath": null
+    },
+    {
+      "character": "Jenny",
+      "id": 3101596,
+      "name": "Ann Delaney",
+      "profilePath": null
+    },
+    {
+      "character": "News Anchor",
+      "id": 1570306,
+      "name": "McKenzie Chinn",
+      "profilePath": null
+    },
+    {
+      "character": "WWII Buddy 1",
+      "id": 1906569,
+      "name": "H.B. Ward",
+      "profilePath": "/kTZaWbIahmtmDl3uMsYwaOhAh3a.jpg"
+    },
+    {
+      "character": "WWII Buddy 2",
+      "id": 2129794,
+      "name": "Ed Kross",
+      "profilePath": "/84djVs9K9bpj4MxCVbUMEZH9Ab9.jpg"
+    },
+    {
+      "character": "Security Guard",
+      "id": 6153833,
+      "name": "Kyra Leigh",
+      "profilePath": null
+    },
+    {
+      "character": "Historian",
+      "id": 1775081,
+      "name": "Richard Henzel",
+      "profilePath": null
+    },
+    {
+      "character": "Chinese Instructor (voice)",
+      "id": 2960108,
+      "name": "Harmony Zhang",
+      "profilePath": "/jLAoVJE7hYmn6wjIlVuSyLnXo5z.jpg"
     }
   ],
   "companies": [
@@ -100,7 +154,104 @@
     "imdbId": "tt34441067",
     "wikidataId": "Q138049385"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/5uAyVKEmqHAwoopcQWBMIfOKWdl.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Edd Benda",
+      "Stephen Helstad"
+    ],
+    "networks": [],
+    "posters": [
+      "/koRcf1CBA7MOigCdhbEevXQe47o.jpg",
+      "/pHY1UTTWtqM4tN9o3GsqOqiWgTQ.jpg",
+      "/jUFTto8EaMmrq2iLscP6brbtGqG.jpg",
+      "/g0ysYli7Y2dLowdR99lhrCMN94U.jpg",
+      "/lyLaCos3vVmjVJ8x3PBUMw7fWVp.jpg",
+      "/hTQHXSADu5j3eq7L49Tz2l5D3w0.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 13534,
+        "posterPath": "/31pWUvnGn8ldxj4O95UuH1SOtLm.jpg",
+        "title": "How to Rob a Bank",
+        "type": "movie"
+      },
+      {
+        "id": 24109,
+        "posterPath": "/obBXkCU29eRzbVX5erjrAxugOpN.jpg",
+        "title": "Fun with Dick and Jane",
+        "type": "movie"
+      },
+      {
+        "id": 999582,
+        "posterPath": "/1Cg4G1iQpisGXmWqns5uo4I6fPk.jpg",
+        "title": "Babes",
+        "type": "movie"
+      },
+      {
+        "id": 1341138,
+        "posterPath": "/uhx4YjT9YbSxrKVE7GWJdjI412J.jpg",
+        "title": "Spa Weekend",
+        "type": "movie"
+      },
+      {
+        "id": 19489,
+        "posterPath": "/95AseMukZsjgDXC9NtgVQESAVgY.jpg",
+        "title": "Held Up",
+        "type": "movie"
+      },
+      {
+        "id": 14198,
+        "posterPath": "/2Nd816rpRLxuq8YU3dPcDsoTpWR.jpg",
+        "title": "Criminal",
+        "type": "movie"
+      },
+      {
+        "id": 7288,
+        "posterPath": "/mCQ4oO9djqcthBRD3ftTnR8qSP7.jpg",
+        "title": "Duplex",
+        "type": "movie"
+      },
+      {
+        "id": 2321,
+        "posterPath": "/gkOsxv1RvV5smRnm6wrmn2wDXyZ.jpg",
+        "title": "Married to the Mob",
+        "type": "movie"
+      },
+      {
+        "id": 1398050,
+        "posterPath": "/hHbzSzjJnmcq02l2razSScBEVBf.jpg",
+        "title": "Driver's Ed",
+        "type": "movie"
+      },
+      {
+        "id": 598133,
+        "posterPath": "/rYUbFhuHc13cET2PSrevbVC92y8.jpg",
+        "title": "The F**k-It List",
+        "type": "movie"
+      },
+      {
+        "id": 68419,
+        "posterPath": "/e1u4r4pwJuba6Vasp4pMjFDBr4U.jpg",
+        "title": "Anuvahood",
+        "type": "movie"
+      },
+      {
+        "id": 1662958,
+        "posterPath": "/7HDsSxJ4Vve54cNmpk7Qtmai77n.jpg",
+        "title": "Louis C.K.: Ridiculous",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Stephen Helstad"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -116,9 +267,32 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Bryan Cranston",
+      "Sean Astin",
+      "Judy Greer"
+    ],
+    "country": "United States",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Thriller"
+    ],
+    "imdbId": "tt34441067",
+    "language": "English",
+    "plot": "When a small town lawyer finds a human finger in her chili she blackmails the restaurant for a cash payout in an effort to regain control over her mundane life. The situation quickly spirals out of control and her life descends in...",
+    "released": "14 Mar 2026",
+    "rtScore": 80,
+    "runtimeMinutes": 100,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Chili Finger",
   "overview": "When a small town lawyer discovers a severed finger in her chili, she blackmails the restaurant for a cash payout in an effort to regain control over her mundane life. The situation quickly spirals out of control, and her life descends into chaos.",
-  "popularity": 1.59,
+  "popularity": 2.1909,
   "posterPath": "/koRcf1CBA7MOigCdhbEevXQe47o.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -150,7 +324,7 @@
     }
   },
   "runtime": 100,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Sometimes, life gives you the finger.",
   "theatricalDate": null,

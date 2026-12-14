@@ -1,20 +1,143 @@
 {
   "backdropPath": null,
-  "cast": [],
+  "cast": [
+    {
+      "character": "",
+      "id": 3681346,
+      "name": "Anna Cervinka",
+      "profilePath": "/xBOXwdEz8cgyIgozG4yX7pHTBKQ.jpg"
+    },
+    {
+      "character": "",
+      "id": 123611,
+      "name": "Élisabeth Vitali",
+      "profilePath": "/2hydpVewqqe3fxbubCMm365gYVV.jpg"
+    },
+    {
+      "character": "",
+      "id": 3911512,
+      "name": "Soliane Moisset",
+      "profilePath": "/vfP1GazyZnuiQ7qmU0lkQkkZYkq.jpg"
+    }
+  ],
   "companies": [],
-  "countries": [],
+  "countries": [
+    {
+      "code": "FR",
+      "name": "France"
+    }
+  ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1795811653654,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Romain Broch",
+      "Pauline Cabrol-Mathieu"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 63880,
+        "posterPath": "/zMsWl13cKCgCV6SAALtQTZEt5Ou.jpg",
+        "title": "Adieu Philippine",
+        "type": "movie"
+      },
+      {
+        "id": 895659,
+        "posterPath": "/t5UGtAsH24q3t9GQpj0A7t9HXY9.jpg",
+        "title": "The Passengers of the Night",
+        "type": "movie"
+      },
+      {
+        "id": 547590,
+        "posterPath": "/6LSJL2KHUAxSjDTWA5V5Cr7sNNd.jpg",
+        "title": "El Chicano",
+        "type": "movie"
+      },
+      {
+        "id": 295886,
+        "posterPath": "/z8Fg0EcHvNLjvASg0h1FbwvrIXe.jpg",
+        "title": "Brotherly Love",
+        "type": "movie"
+      },
+      {
+        "id": 44164,
+        "posterPath": "/7iRACW1bYueLZJ7CpyWMJgB1Ta4.jpg",
+        "title": "Chaos",
+        "type": "movie"
+      },
+      {
+        "id": 35164,
+        "posterPath": "/mmSS9WKmtjBzax2amx60p3HAu3L.jpg",
+        "title": "In the Beginning",
+        "type": "movie"
+      },
+      {
+        "id": 1507877,
+        "posterPath": "/xU8iyvhGQQIU9geuFxPbyNquhdX.jpg",
+        "title": "Another Day",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 467433,
+        "posterPath": "/4DwBNsU23aI3A83Mtpj2QDmmXAH.jpg",
+        "title": "A Question of Faith",
+        "type": "movie"
+      },
+      {
+        "id": 32636,
+        "posterPath": "/sYkkHsqXyUcFoLbXt4WNwnRRpT1.jpg",
+        "title": "Vanya on 42nd Street",
+        "type": "movie"
+      },
+      {
+        "id": 545237,
+        "posterPath": "/mSTrRgXGzu2t1jVhTexIqwSHlk7.jpg",
+        "title": "The Nest",
+        "type": "movie"
+      },
+      {
+        "id": 570137,
+        "posterPath": "/tMW0B2Hou4nXnZGCPkucRSgI3U0.jpg",
+        "title": "Brother",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Pauline Cabrol-Mathieu"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
   "id": 1849801,
   "keywords": [],
-  "languages": [],
+  "languages": [
+    {
+      "code": "fr",
+      "name": "French"
+    }
+  ],
   "originalTitle": "Un taxi pour l'Espagne",
   "overview": "",
-  "popularity": 0.277,
+  "popularity": 0.5773,
   "posterPath": null,
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -40,8 +163,8 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
-  "status": "Released",
+  "schemaVersion": 5,
+  "status": "Post Production",
   "tagline": "",
   "theatricalDate": null,
   "title": "Un taxi pour l'Espagne",

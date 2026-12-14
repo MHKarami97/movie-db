@@ -3,9 +3,9 @@
   "cast": [
     {
       "character": "Daria Wallace",
-      "id": 5850698,
+      "id": 3794852,
       "name": "Leah White",
-      "profilePath": null
+      "profilePath": "/1gsOJRx51oiZPNDC0wRFfiB3ZT1.jpg"
     },
     {
       "character": "Sam Bailey",
@@ -38,7 +38,100 @@
   "externalIds": {
     "imdbId": "tt37983291"
   },
-  "fetchedAt": 1794864638140,
+  "extra": {
+    "backdrops": [
+      "/y2uOmWQ3BKJ3rynwisfulfI25JD.jpg",
+      "/dASASQuQjWpI7dzD545X4dRvDwI.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Marco Deufemia"
+    ],
+    "networks": [],
+    "posters": [
+      "/nFQUFMl9IoKeGE0AR3I8s04LYKY.jpg",
+      "/hrsLzHNQ1bUWBBnf9RGEox1sOxT.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 474972,
+        "posterPath": "/6HLnj8mYoIM9UW5h0aC6YVSpJKO.jpg",
+        "title": "The Sweetest Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 630921,
+        "posterPath": "/ulLuMX7E9ddrTeLga0SiohrFGwT.jpg",
+        "title": "Christmas in Evergreen: Tidings of Joy",
+        "type": "movie"
+      },
+      {
+        "id": 652776,
+        "posterPath": "/b52etPu2QqvuG042paidvYdJjpG.jpg",
+        "title": "A Christmas Princess",
+        "type": "movie"
+      },
+      {
+        "id": 737779,
+        "posterPath": "/6ZgaL0HewMSMlvV6FHXG7VwtTMe.jpg",
+        "title": "Chateau Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 746463,
+        "posterPath": "/jt1wNBJ4RffAH46RmduatD3OUML.jpg",
+        "title": "A Little Christmas Charm",
+        "type": "movie"
+      },
+      {
+        "id": 550035,
+        "posterPath": "/wNs1pd1EBQKxJqnQaIkbpCw5gd8.jpg",
+        "title": "Christmas Made to Order",
+        "type": "movie"
+      },
+      {
+        "id": 629985,
+        "posterPath": "/zjNW72nSDBNYduhD1wf0EBWVhNl.jpg",
+        "title": "Christmas Under the Stars",
+        "type": "movie"
+      },
+      {
+        "id": 480638,
+        "posterPath": "/4bn7xVSndMAO2TMZrSeY61dT7Bb.jpg",
+        "title": "The Perfect Christmas Present",
+        "type": "movie"
+      },
+      {
+        "id": 550025,
+        "posterPath": "/c7sbYi97TdjSPwUboF802yWidPP.jpg",
+        "title": "Christmas in Evergreen: Letters to Santa",
+        "type": "movie"
+      },
+      {
+        "id": 483558,
+        "posterPath": "/rbcQlnr10rmpyqGftTeZvtbKCeq.jpg",
+        "title": "Sharing Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 737778,
+        "posterPath": "/piAaEyM0d18GW1R4Fjnqj4wIqwK.jpg",
+        "title": "On the 12th Date of Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 744941,
+        "posterPath": "/5Izo5eJ9aOCd6Ikf0M5sxCzZnNc.jpg",
+        "title": "Dear Christmas",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Paula Tiberius"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -47,7 +140,11 @@
     }
   ],
   "id": 1591256,
-  "keywords": [],
+  "keywords": [
+    "christmas",
+    "christmas food",
+    "christmas plus"
+  ],
   "languages": [
     {
       "code": "en",
@@ -56,9 +153,18 @@
   ],
   "originalTitle": "The Christmas Mixer",
   "overview": "When a laid-off TV host and her cameraman launch a live stream holiday baking challenge, they whip up viral success, community spirit, and an unexpected romance",
-  "popularity": 0.8688,
+  "popularity": 0.6299,
   "posterPath": "/nFQUFMl9IoKeGE0AR3I8s04LYKY.jpg",
-  "rating": 6.6,
+  "primaryTrailer": {
+    "key": "H3jj9FeXdYg",
+    "language": "en",
+    "name": "Trailer",
+    "official": true,
+    "publishedAt": "2025-11-06",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 6.7,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -83,7 +189,7 @@
   },
   "releaseDates": {},
   "runtime": 84,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -93,12 +199,15 @@
   "videos": [
     {
       "key": "H3jj9FeXdYg",
+      "language": "en",
       "name": "Trailer",
       "official": true,
+      "publishedAt": "2025-11-06",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 5,
+  "voteCount": 6,
   "watchProviders": {
     "GB": {
       "ads": [
@@ -160,11 +269,6 @@
     "US": {
       "ads": [
         {
-          "id": 2383,
-          "logoPath": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
-          "name": "Philo"
-        },
-        {
           "id": 207,
           "logoPath": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png",
           "name": "The Roku Channel"
@@ -209,9 +313,19 @@
           "name": "Amazon Prime Video"
         },
         {
+          "id": 2045,
+          "logoPath": "/j7y1nRXVZIqco9GgZv5cv7CpFSG.png",
+          "name": "UP Faith & Family Apple TV channel"
+        },
+        {
           "id": 2100,
           "logoPath": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
           "name": "Amazon Prime Video with Ads"
+        },
+        {
+          "id": 2066,
+          "logoPath": "/okzVQmpdFwtSRTvkIUr8vSSWNCj.png",
+          "name": "UP Faith & Family Amazon Channel "
         }
       ],
       "free": [

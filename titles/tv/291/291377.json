@@ -45,7 +45,7 @@
     },
     {
       "id": 3356,
-      "logoPath": null,
+      "logoPath": "/A0MJc6pYiZ2YMGNlqcQyHmfDwr9.png",
       "name": "State Street Pictures"
     },
     {
@@ -60,14 +60,14 @@
     },
     {
       "id": 229492,
-      "logoPath": null,
+      "logoPath": "/nXcU4llMMDdiZb3u5p7b3KKwi1p.png",
       "name": "Busy B Entertainment"
     }
   ],
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2027-02-10",
@@ -143,7 +143,98 @@
     "imdbId": "tt36939928",
     "wikidataId": "Q141636344"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [
+      "Marshall Todd"
+    ],
+    "directors": [],
+    "episodesCount": 8,
+    "networks": [
+      "Prime Video"
+    ],
+    "posters": [
+      "/4zhQFOzxQ2fmXQvd4WOotwOyq1V.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 4239,
+        "posterPath": "/qxdOgESOkBMmfcWUizL01mbdqzl.jpg",
+        "title": "Married... with Children",
+        "type": "tv"
+      },
+      {
+        "id": 154,
+        "posterPath": "/zZlaGU4RJMhTKFxmQ6RAEYNjM0l.jpg",
+        "title": "Good Times",
+        "type": "tv"
+      },
+      {
+        "id": 1786,
+        "posterPath": "/wZ7RomWxcrdMwK63XzVeQGFK6Dy.jpg",
+        "title": "Perfect Strangers",
+        "type": "tv"
+      },
+      {
+        "id": 31497,
+        "posterPath": "/w6IAasjDdANmalOWkjKcENhirQR.jpg",
+        "title": "The League",
+        "type": "tv"
+      },
+      {
+        "id": 981,
+        "posterPath": "/l2ovIZjDq2PelProVtBXmK2SkkY.jpg",
+        "title": "The Danny Thomas Show",
+        "type": "tv"
+      },
+      {
+        "id": 2586,
+        "posterPath": "/zIGPWBFjfnOzqsMxZeQ4UmuPggQ.jpg",
+        "title": "Sanford and Son",
+        "type": "tv"
+      },
+      {
+        "id": 60766,
+        "posterPath": "/4CRCQbyI3zBpFczioXYRgJQI02t.jpg",
+        "title": "Sirens",
+        "type": "tv"
+      },
+      {
+        "id": 39357,
+        "posterPath": "/eJiclykJKNv1FAlTubCdaY2KM2a.jpg",
+        "title": "Suburgatory",
+        "type": "tv"
+      },
+      {
+        "id": 2685,
+        "posterPath": "/tT7C8BLZSNQJnjNCz9ZLohIHJAz.jpg",
+        "title": "Family Matters",
+        "type": "tv"
+      },
+      {
+        "id": 75,
+        "posterPath": "/ulm7wLxyxDNO8kEe12oTM5efWfb.jpg",
+        "title": "Two Guys and a Girl",
+        "type": "tv"
+      },
+      {
+        "id": 2312,
+        "posterPath": "/75rRmOm7jfGdxhYeg36mgnetYJS.jpg",
+        "title": "The Jamie Foxx Show",
+        "type": "tv"
+      },
+      {
+        "id": 643,
+        "posterPath": "/yjZIAhfqJoXLyWVFNzoTxOdNDDA.jpg",
+        "title": "My Family",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [
     {
@@ -152,7 +243,13 @@
     }
   ],
   "id": 291377,
-  "keywords": [],
+  "keywords": [
+    "chicago, illinois",
+    "barbershop",
+    "based on movie",
+    "barber",
+    "black community"
+  ],
   "languages": [
     {
       "code": "en",
@@ -185,8 +282,17 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Barbershop",
   "overview": "Travis 'Trav' Porter endeavors to follow in the footsteps of his grandfather, a legendary barber at the Calvin's barbershop in Chicago. And while the barbers are new, the shop remains just as lively, the customers just as argumentative, and the fades are still the dopest in the city.",
-  "popularity": 3.1994,
+  "popularity": 1.978,
   "posterPath": "/4zhQFOzxQ2fmXQvd4WOotwOyq1V.jpg",
+  "primaryTrailer": {
+    "key": "bDcaWSmSlF8",
+    "language": "en",
+    "name": "Official Teaser",
+    "official": true,
+    "publishedAt": "2026-10-03T16:30:06.000Z",
+    "size": 1080,
+    "type": "Teaser"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -225,7 +331,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2027-02-10",
@@ -245,8 +351,11 @@
   "videos": [
     {
       "key": "bDcaWSmSlF8",
+      "language": "en",
       "name": "Official Teaser",
       "official": true,
+      "publishedAt": "2026-10-03T16:30:06.000Z",
+      "size": 1080,
       "type": "Teaser"
     }
   ],

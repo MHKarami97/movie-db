@@ -54,7 +54,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     },
     {
       "code": "NO",
@@ -77,7 +77,99 @@
   "externalIds": {
     "imdbId": "tt38355904"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/yKOtSqJopdP7FQXzGzb3JwmHaD4.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 9,
+    "homepage": "https://tv.nrk.no/serie/ekspedisjonen",
+    "lastAirDate": "2025-12-12",
+    "networks": [
+      "NRK1",
+      "NRK TV"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 60910,
+        "posterPath": "/a1pZCA3nmZvQGI1L21Riuglfw6f.jpg",
+        "title": "Life Below Zero",
+        "type": "tv"
+      },
+      {
+        "id": 60381,
+        "posterPath": "/6OnwNi6qU3fbiyUChoKndiw69rS.jpg",
+        "title": "Mountain Men",
+        "type": "tv"
+      },
+      {
+        "id": 49297,
+        "posterPath": "/faMFGFfNVfoyFRzEW9xODCtatj7.jpg",
+        "title": "The Incredible Dr. Pol",
+        "type": "tv"
+      },
+      {
+        "id": 61833,
+        "posterPath": "/4OiM6apNckkqo04I7TO5VmQl65R.jpg",
+        "title": "Expedition Unknown",
+        "type": "tv"
+      },
+      {
+        "id": 95157,
+        "posterPath": "/3d4c9ApFnN4fjst6ZtyYg8vfkJo.jpg",
+        "title": "Expedition Bigfoot",
+        "type": "tv"
+      },
+      {
+        "id": 59097,
+        "posterPath": "/45mrc5BtsFUrU5DjCb5DQNGGwTV.jpg",
+        "title": "Highway Thru Hell",
+        "type": "tv"
+      },
+      {
+        "id": 1904,
+        "posterPath": "/youExJaJ4EW8jjDllu0emOJAIKi.jpg",
+        "title": "The Crocodile Hunter",
+        "type": "tv"
+      },
+      {
+        "id": 4898,
+        "posterPath": "/ju5yLIWBMKwuSnCLWRRprCtx0Fq.jpg",
+        "title": "Bizarre Foods with Andrew Zimmern",
+        "type": "tv"
+      },
+      {
+        "id": 4709,
+        "posterPath": "/9M4xXcz9m1aUlRsASv7vsx776do.jpg",
+        "title": "Man vs. Wild",
+        "type": "tv"
+      },
+      {
+        "id": 60603,
+        "posterPath": "/gtkxUUmHDF31iDUOlxQqUXmiU71.jpg",
+        "title": "The Curse of Oak Island",
+        "type": "tv"
+      },
+      {
+        "id": 137735,
+        "posterPath": "/bcwuOg24gPxnOOpTAr6xw8epDZg.jpg",
+        "title": "The Reluctant Traveller with Eugene Levy",
+        "type": "tv"
+      },
+      {
+        "id": 31677,
+        "posterPath": "/g1CdZEUcnVYypLOp8cfb7W9mSp2.jpg",
+        "title": "30 for 30",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 2,
+    "writers": []
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [
     {
@@ -90,7 +182,11 @@
     }
   ],
   "id": 302168,
-  "keywords": [],
+  "keywords": [
+    "expedition",
+    "alpine climbing",
+    "denali"
+  ],
   "languages": [
     {
       "code": "no",
@@ -113,10 +209,31 @@
     "overview": "",
     "seasonNumber": 2
   },
+  "omdb": {
+    "actors": [
+      "Hedvig Wessel",
+      "Anne Lindmo",
+      "Tete Lidbom"
+    ],
+    "country": "Norway",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Reality-TV"
+    ],
+    "imdbId": "tt38355904",
+    "imdbVotes": 39,
+    "language": "Norwegian",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjcxMTM0ZjktMDRjYS00N2M1LWEzMjUtNDk0YWZiNDIxOGYxXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "24 Oct 2025",
+    "writers": [],
+    "year": "2025–"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Ekspedisjonen",
   "overview": "",
-  "popularity": 1.1267,
+  "popularity": 1.9356,
   "posterPath": "/4eZwvexbSoo3fnphgviLXd4RPFh.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -155,7 +272,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2025-10-24",

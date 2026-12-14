@@ -60,6 +60,36 @@
       "id": 2370311,
       "name": "Václav Vašák",
       "profilePath": "/BMtJoTRCMMQNuIcQ2XMAOE5A4X.jpg"
+    },
+    {
+      "character": "",
+      "id": 544240,
+      "name": "Dana Morávková",
+      "profilePath": "/pgjf72OwjzlmkwlbaHc9kf1sG2X.jpg"
+    },
+    {
+      "character": "",
+      "id": 1676495,
+      "name": "Denisa Pfauserová",
+      "profilePath": "/oXmbDKUNI5suIEd3n2AXa8KqbZR.jpg"
+    },
+    {
+      "character": "",
+      "id": 1288129,
+      "name": "Karel Zima",
+      "profilePath": "/7LNj7qN23RyxW5Ge9FKBgbEc5Vn.jpg"
+    },
+    {
+      "character": "",
+      "id": 1425318,
+      "name": "Matyáš Svoboda",
+      "profilePath": "/59s5itdp7txtF0iEnjYH2N63IMt.jpg"
+    },
+    {
+      "character": "",
+      "id": 2363989,
+      "name": "Milan Cimfe",
+      "profilePath": "/h683U2k8JkzcTP3H6xGv5XNKgSA.jpg"
     }
   ],
   "companies": [
@@ -77,7 +107,94 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Rudolf Havlík"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 698783,
+        "posterPath": "/qWrPZZL7CC3MqySlOzpXaUWjUrd.jpg",
+        "title": "2 Minutes of Fame",
+        "type": "movie"
+      },
+      {
+        "id": 14244,
+        "posterPath": "/cIuIOVRl558GziBkX3GbpsVGaik.jpg",
+        "title": "Chris Rock: Kill the Messenger",
+        "type": "movie"
+      },
+      {
+        "id": 19489,
+        "posterPath": "/95AseMukZsjgDXC9NtgVQESAVgY.jpg",
+        "title": "Held Up",
+        "type": "movie"
+      },
+      {
+        "id": 1244705,
+        "posterPath": "/qiLCOoJoMrheVzbgrurjp57upf8.jpg",
+        "title": "Adam Sandler: Love You",
+        "type": "movie"
+      },
+      {
+        "id": 17159,
+        "posterPath": "/irVU3PHIdg36Rh8tSKnKCdmHLEO.jpg",
+        "title": "Eddie Murphy Raw",
+        "type": "movie"
+      },
+      {
+        "id": 45523,
+        "posterPath": "/8mJMrrT4tkfZLMFvKQ0Hq6jlXbp.jpg",
+        "title": "Louis C.K.: Hilarious",
+        "type": "movie"
+      },
+      {
+        "id": 185574,
+        "posterPath": "/4roFbQgNik1M8oTN7anqihfNF2i.jpg",
+        "title": "Louis C.K.: Oh My God",
+        "type": "movie"
+      },
+      {
+        "id": 16156,
+        "posterPath": "/uKuAGLz9eUWw3tnuXPRChpK7lYI.jpg",
+        "title": "Sarah Silverman: Jesus Is Magic",
+        "type": "movie"
+      },
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 191489,
+        "posterPath": "/3bjakdfXXzQ1M82vpqyQXH85lz0.jpg",
+        "title": "Bill Burr: You People Are All The Same",
+        "type": "movie"
+      },
+      {
+        "id": 1662958,
+        "posterPath": "/7HDsSxJ4Vve54cNmpk7Qtmai77n.jpg",
+        "title": "Louis C.K.: Ridiculous",
+        "type": "movie"
+      },
+      {
+        "id": 1398050,
+        "posterPath": "/hHbzSzjJnmcq02l2razSScBEVBf.jpg",
+        "title": "Driver's Ed",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Lucie Korcová"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -95,8 +212,9 @@
   ],
   "originalTitle": "Po čem holky touží",
   "overview": "",
-  "popularity": 0.7791,
+  "popularity": 0.5448,
   "posterPath": null,
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -122,7 +240,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,

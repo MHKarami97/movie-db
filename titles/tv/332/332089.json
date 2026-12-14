@@ -60,6 +60,36 @@
       "id": 6423144,
       "name": "グコ・セネン",
       "profilePath": null
+    },
+    {
+      "character": "ルキ刑事",
+      "id": 6423147,
+      "name": "ヒューギ・ハシ",
+      "profilePath": null
+    },
+    {
+      "character": "フラモンスター",
+      "id": 6423149,
+      "name": "ハビシ・ノア",
+      "profilePath": null
+    },
+    {
+      "character": "クイ刑事",
+      "id": 6423151,
+      "name": "高見節",
+      "profilePath": null
+    },
+    {
+      "character": "サンダーモンスター",
+      "id": 6423154,
+      "name": "高見ぐりし",
+      "profilePath": null
+    },
+    {
+      "character": "ルイ刑事",
+      "id": 6423155,
+      "name": "ハミ串",
+      "profilePath": null
     }
   ],
   "companies": [],
@@ -78,7 +108,96 @@
     ]
   },
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [
+      "Carles Hugi Ribeiro"
+    ],
+    "directors": [],
+    "episodesCount": 1,
+    "networks": [],
+    "posters": [
+      "/3CgcsKkmyBqA4jJU7yb0uBQ40XX.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 219543,
+        "posterPath": "/bB3G6Ug1jfsOUptb0RJsqrgMVta.jpg",
+        "title": "Creature Commandos",
+        "type": "tv"
+      },
+      {
+        "id": 203555,
+        "posterPath": "/ntbfqgORC8JRRWQ5pQ56psC2Wot.jpg",
+        "title": "The Imperfects",
+        "type": "tv"
+      },
+      {
+        "id": 231003,
+        "posterPath": "/8ViqUWPWh6aPZGQA57FMRVmaXZ1.jpg",
+        "title": "Lazarus",
+        "type": "tv"
+      },
+      {
+        "id": 134843,
+        "posterPath": "/tFI1gE0idyh4E1bvRbHhL3M96tz.jpg",
+        "title": "Digimon Ghost Game",
+        "type": "tv"
+      },
+      {
+        "id": 20695,
+        "posterPath": "/1fareX2gQVmpcxoPFHLAHu3ljld.jpg",
+        "title": "Yu-Gi-Oh! 5D's",
+        "type": "tv"
+      },
+      {
+        "id": 2022,
+        "posterPath": "/3w7koeOR2x71XYMJDGpygxYtScI.jpg",
+        "title": "The Batman",
+        "type": "tv"
+      },
+      {
+        "id": 891,
+        "posterPath": "/eB9m5com4DBlj8iY1Iwo2OmfDg2.jpg",
+        "title": "Thunderbirds",
+        "type": "tv"
+      },
+      {
+        "id": 88987,
+        "posterPath": "/5QmcKsepYpO9XYsWNLwsiULoaAu.jpg",
+        "title": "Helstrom",
+        "type": "tv"
+      },
+      {
+        "id": 3470,
+        "posterPath": "/vgTy1Lfi5P1yD7ZvsuoPKYvxwzv.jpg",
+        "title": "Masters of Horror",
+        "type": "tv"
+      },
+      {
+        "id": 1954,
+        "posterPath": "/3JXACRlBkEGRdzXvHH7R1houDeS.jpg",
+        "title": "So Weird",
+        "type": "tv"
+      },
+      {
+        "id": 40143,
+        "posterPath": "/35KDiG56R1CRqGsq2aVvasdSBdG.jpg",
+        "title": "Shaman King",
+        "type": "tv"
+      },
+      {
+        "id": 2328,
+        "posterPath": "/qx3SJlAp2RK656TusqKx1qEqVMW.jpg",
+        "title": "Power Rangers",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [
     {
@@ -103,7 +222,15 @@
     }
   ],
   "id": 332089,
-  "keywords": [],
+  "keywords": [
+    "monstres",
+    "powers",
+    "luta",
+    "dramma",
+    "sobrenatural",
+    "detetive",
+    "fantasia"
+  ],
   "languages": [],
   "lastEpisodeToAir": null,
   "nextEpisodeToAir": {
@@ -116,8 +243,17 @@
   },
   "originalTitle": "Nat Bay",
   "overview": "The monsters are tired of detectives, and in their minds, detectives are causing disasters in the universe, on Earth, and in the monster world. Detectives are everywhere in the universe solving these problems. The monsters can't stand them anymore and want to get rid of them. But instead of just getting rid of them, the monsters decide to engage in a power struggle against them. Now, who will win? Monsters or Detectives? Monsters from mythology or elemental beings versus historical or fictional detectives.",
-  "popularity": 0.469,
+  "popularity": 0.9994,
   "posterPath": "/3CgcsKkmyBqA4jJU7yb0uBQ40XX.jpg",
+  "primaryTrailer": {
+    "key": "b_KMnDre0r4",
+    "language": "en",
+    "name": "ナット・ベイ アニメ公式ティザー",
+    "official": false,
+    "publishedAt": "2026-08-17T13:46:14.000Z",
+    "size": 1080,
+    "type": "Teaser"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -156,7 +292,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2027-08-25",
@@ -176,8 +312,11 @@
   "videos": [
     {
       "key": "b_KMnDre0r4",
+      "language": "en",
       "name": "ナット・ベイ アニメ公式ティザー",
       "official": false,
+      "publishedAt": "2026-08-17T13:46:14.000Z",
+      "size": 1080,
       "type": "Teaser"
     }
   ],

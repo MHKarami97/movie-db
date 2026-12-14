@@ -1,5 +1,5 @@
 {
-  "backdropPath": null,
+  "backdropPath": "/wxZQxUQKZlHPmVaN2HgLJ25Mica.jpg",
   "cast": [
     {
       "character": "Christoffer",
@@ -44,17 +44,129 @@
       "profilePath": null
     }
   ],
-  "companies": [],
-  "countries": [],
+  "companies": [
+    {
+      "id": 5123,
+      "logoPath": "/vkNtfMgiOdBYc6hECG9i6WQnvFs.png",
+      "name": "Miso Film"
+    }
+  ],
+  "countries": [
+    {
+      "code": "DK",
+      "name": "Denmark"
+    }
+  ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt46891770"
   },
-  "fetchedAt": 1796770576791,
+  "extra": {
+    "backdrops": [
+      "/wxZQxUQKZlHPmVaN2HgLJ25Mica.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Charlotte Brodthagen"
+    ],
+    "networks": [],
+    "posters": [
+      "/qVfvelDIBTp23A8drfEnIqZxOEc.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 339395,
+        "posterPath": "/pfBZObVPRNFA47jU22iaYH19Rdy.jpg",
+        "title": "Georgetown",
+        "type": "movie"
+      },
+      {
+        "id": 82631,
+        "posterPath": "/7Repugxu8BQXMYSGpzqRrBjFRna.jpg",
+        "title": "Won't Back Down",
+        "type": "movie"
+      },
+      {
+        "id": 77133,
+        "posterPath": "/gSEVugx5H7CJbXIQJ61nsyU0tci.jpg",
+        "title": "The Abyss",
+        "type": "movie"
+      },
+      {
+        "id": 980026,
+        "posterPath": "/okVwls2laPGOsLKKhXQCEiTBwpw.jpg",
+        "title": "The Promised Land",
+        "type": "movie"
+      },
+      {
+        "id": 829503,
+        "posterPath": "/xP1GXV1gms9b5BpHZP7S8qs8FO.jpg",
+        "title": "Gigi & Nate",
+        "type": "movie"
+      },
+      {
+        "id": 520318,
+        "posterPath": "/lfA46pZbk4kxIaQvHyBPq0KH84Q.jpg",
+        "title": "Fatima",
+        "type": "movie"
+      },
+      {
+        "id": 15824,
+        "posterPath": "/jPRNBFoKpuhvwOfguCAka3fIrTj.jpg",
+        "title": "The Inheritance",
+        "type": "movie"
+      },
+      {
+        "id": 553087,
+        "posterPath": "/tULZeNNlwLvXPdQpERfrfYyZfTC.jpg",
+        "title": "Oslo",
+        "type": "movie"
+      },
+      {
+        "id": 413337,
+        "posterPath": "/uLH92vwvTlOjnSCG5JqJtH1fT9p.jpg",
+        "title": "Girl in the Box",
+        "type": "movie"
+      },
+      {
+        "id": 615466,
+        "posterPath": "/4QIpIHoYdlt9ekD6mSIxe0FylpR.jpg",
+        "title": "All Together Now",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 1051486,
+        "posterPath": "/tzXOB8nxO70SfSbOhrYcY94x6MI.jpg",
+        "title": "Stockholm Bloodbath",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Charlotte Brodthagen",
+      "Oscar Anker Wiedeman"
+    ]
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
   "id": 1869521,
-  "keywords": [],
+  "keywords": [
+    "denmark",
+    "based on true story",
+    "music festival"
+  ],
   "languages": [
     {
       "code": "da",
@@ -63,8 +175,9 @@
   ],
   "originalTitle": "Lyden af succes",
   "overview": "A homemade loudspeaker catapulted three high school friends into one of the wildest adventures in the history of Danish business. In 2015 they brought the speaker to Roskilde Festival, having no idea what lay in store for them. However, as the idea evolved into a business success, they had to ask themselves: What was it worth, if it threatened to cost them their friendship? Inspired by a true story.",
-  "popularity": 0.2035,
-  "posterPath": null,
+  "popularity": 0.6385,
+  "posterPath": "/qVfvelDIBTp23A8drfEnIqZxOEc.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -90,8 +203,8 @@
   },
   "releaseDates": {},
   "runtime": 100,
-  "schemaVersion": 2,
-  "status": "Released",
+  "schemaVersion": 5,
+  "status": "In Production",
   "tagline": "",
   "theatricalDate": null,
   "title": "Lyden af succes",

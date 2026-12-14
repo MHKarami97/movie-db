@@ -14,7 +14,23 @@
       "profilePath": null
     }
   ],
-  "companies": [],
+  "companies": [
+    {
+      "id": 237813,
+      "logoPath": "/psZ54HRvihRQyk55tXkFC4WaNMf.png",
+      "name": "Cercamon"
+    },
+    {
+      "id": 322116,
+      "logoPath": null,
+      "name": "Fengduan Pictures"
+    },
+    {
+      "id": 156659,
+      "logoPath": "/7tOsOVJG9xc0SJBV2cWWsmVlNFZ.png",
+      "name": "La Fonte"
+    }
+  ],
   "countries": [
     {
       "code": "CN",
@@ -26,7 +42,101 @@
     "imdbId": "tt32409947",
     "wikidataId": "Q138281628"
   },
-  "fetchedAt": 1795151878286,
+  "extra": {
+    "backdrops": [
+      "/5rYinUJlxGzEzrIZxxdYrY4dfeX.jpg",
+      "/sdg0d8fElsUtizd86xoNPVrE9Bl.jpg",
+      "/mu7EI78v9756qeffuZizbuvfYrp.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Zao Xu"
+    ],
+    "networks": [],
+    "posters": [
+      "/7G9LpBvpUQXz0IlAodOLMb7zawq.jpg",
+      "/fGY1InCDeYRplQBu5e3E3gCEnPt.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1155234,
+        "posterPath": "/wrJ3kO7iXgGGGH4aFJIJXpCJOZJ.jpg",
+        "title": "Endless Journey of Love",
+        "type": "movie"
+      },
+      {
+        "id": 788933,
+        "posterPath": "/47q3c4Srk0QB1BclgbKBlznvUYO.jpg",
+        "title": "Nobody Has to Know",
+        "type": "movie"
+      },
+      {
+        "id": 573699,
+        "posterPath": "/30SLnoKmYNyRPkKCYowsrGLRnJA.jpg",
+        "title": "White Snake",
+        "type": "movie"
+      },
+      {
+        "id": 21250,
+        "posterPath": "/af0H9v4XUotReBCsLnOptBamVRY.jpg",
+        "title": "Charlotte's Web 2: Wilbur's Great Adventure",
+        "type": "movie"
+      },
+      {
+        "id": 21290,
+        "posterPath": "/lJJ5ePSlmx3BZ8jFPndboIA60iH.jpg",
+        "title": "Strings",
+        "type": "movie"
+      },
+      {
+        "id": 1260951,
+        "posterPath": "/l65OFHGSxAtXv3SLxDYRR1qu2FV.jpg",
+        "title": "Her Story",
+        "type": "movie"
+      },
+      {
+        "id": 14834,
+        "posterPath": "/8gmdToawg8gaSe9yWZjQ10v7noL.jpg",
+        "title": "Not Easily Broken",
+        "type": "movie"
+      },
+      {
+        "id": 613200,
+        "posterPath": "/ibaBs2k3I57TIHd6rBOxhWdHmcv.jpg",
+        "title": "The King's Avatar: For the Glory",
+        "type": "movie"
+      },
+      {
+        "id": 371741,
+        "posterPath": "/k678ohrP2DcfgElWZl2mxdO3vEd.jpg",
+        "title": "Ali and Nino",
+        "type": "movie"
+      },
+      {
+        "id": 928720,
+        "posterPath": "/wUf7BWSN16KOdO70P3UOy5FRWRg.jpg",
+        "title": "Return to Dust",
+        "type": "movie"
+      },
+      {
+        "id": 665894,
+        "posterPath": "/hqqEHkLUdOyoDYcvXi0lUEeQ748.jpg",
+        "title": "Really Love",
+        "type": "movie"
+      },
+      {
+        "id": 1241921,
+        "posterPath": "/uMAkmQlKthQpTMiyPAKOYK3JnMs.jpg",
+        "title": "A Big Bold Beautiful Journey",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Zao Xu"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -47,13 +157,45 @@
   "languages": [
     {
       "code": "zh",
-      "name": "Mandarin"
+      "name": "Chinese"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Da Peng",
+      "Qing Yi"
+    ],
+    "country": "China",
+    "director": "Jingwei Xu",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Animation",
+      "Drama"
+    ],
+    "imdbId": "tt32409947",
+    "imdbVotes": 26,
+    "language": "Chinese",
+    "plot": "In the winter of 2033, in a nearly deserted film and television city in northern China, Lao Cha, a cleaning staff of the film and television city who has been single for many years, is lonely and has only a stray cat to depend on ...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDE0OTRiNzUtY2QyMy00ODBlLTk1YjAtNjExNTUzNzVlNjdmXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "14 Feb 2026",
+    "runtimeMinutes": 90,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "寒夜灯柱",
-  "overview": "The future. Winter. Space travel is no longer a dream. A lonely janitor tends the grounds of a dilapidated bankrupt film studio with only a former cat actor for company until he embarks on a romantic journey with a female player in a beautiful virtual world.",
-  "popularity": 0.8537,
-  "posterPath": "/fGY1InCDeYRplQBu5e3E3gCEnPt.jpg",
+  "overview": "In the not-too-distant future, janitor Zha (Da Peng) tends the grounds of a bankrupt film studio, accompanied only by a cat who used to act in the studio’s movies. Unable to pay Zha’s salary, the studio’s owner offers him a virtual reality headset as partial compensation. Zha is soon drawn into a fantasy world, where he embarks on a romantic journey with a beautiful female player who promises him a ticket to the moon if he can get her the money for it. Set against the backdrop of a fading film industry, acclaimed animator Xu Zao makes a formally daring debut with Light Pillar, weaving hand-drawn animation and live action into a poignant meditation on one man's search for belonging.",
+  "popularity": 2.2289,
+  "posterPath": "/7G9LpBvpUQXz0IlAodOLMb7zawq.jpg",
+  "primaryTrailer": {
+    "key": "vtJ1mgsXNZI",
+    "language": "en",
+    "name": "Light Pillar | Official Trailer",
+    "official": true,
+    "publishedAt": "2026-12-09",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -74,7 +216,7 @@
     "US": {
       "digitalDate": null,
       "gapDays": null,
-      "theatricalDate": null
+      "theatricalDate": "2027-01-08"
     }
   },
   "releaseDates": {
@@ -82,22 +224,35 @@
       "premiere": "2026-09-28"
     },
     "US": {
-      "premiere": "2026-11-15"
+      "premiere": "2026-11-15",
+      "theatrical": "2027-01-08"
     }
   },
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
-  "theatricalDate": null,
+  "theatricalDate": "2027-01-08",
   "title": "Light Pillar",
   "translations": {},
   "type": "movie",
   "videos": [
     {
+      "key": "vtJ1mgsXNZI",
+      "language": "en",
+      "name": "Light Pillar | Official Trailer",
+      "official": true,
+      "publishedAt": "2026-12-09",
+      "size": 1080,
+      "type": "Trailer"
+    },
+    {
       "key": "NViW4GWTFcw",
+      "language": "en",
       "name": "LIGHT PILLAR Clip | VIFF 2026",
       "official": false,
+      "publishedAt": "2026-08-26",
+      "size": 1080,
       "type": "Clip"
     }
   ],

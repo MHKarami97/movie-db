@@ -60,6 +60,48 @@
       "id": 6415099,
       "name": "Chencho Lama",
       "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6415101,
+      "name": "Kezang Kaz",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6415102,
+      "name": "Tseki W Wangdi",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6415103,
+      "name": "Kaya Gyeltshen",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 2583841,
+      "name": "Namgay Dorjee",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6415104,
+      "name": "Jigme Carlos",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6415106,
+      "name": "Chablop Passu",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 4818924,
+      "name": "Ugyen Dorji",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -94,7 +136,107 @@
   "externalIds": {
     "imdbId": "tt46653515"
   },
-  "fetchedAt": 1796622231396,
+  "extra": {
+    "backdrops": [
+      "/gkUoTGtgs3mRuV5uI22ZrzbMyAg.jpg",
+      "/qmNgQo2xBYvFjfbvHesgJBtDZ0z.jpg",
+      "/lQeIrF1K2u3qkstLhR8iPJPos7O.jpg",
+      "/vxYF2AVLfaiW1ceBNE1X3K9yS60.jpg",
+      "/7RkBTA99yqpNbgTL8KN2lEoYncj.jpg",
+      "/gYxbuAZ8pLVw7X0nvFgHz0bFfKw.jpg",
+      "/zTURiFfdiTaAn7fFXYlSUGiM1Cv.jpg",
+      "/zmxvwo29CjPkDCYL3KsFarMUgFf.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Kinley Tshering"
+    ],
+    "networks": [],
+    "posters": [
+      "/96LpeLphjpZHnavo2IcXQRhYu11.jpg",
+      "/zmPvr9cusnDyPNnZP4QsaXOn65x.jpg",
+      "/biYjAQD6HdmS0psUQUnQ5XrrhoY.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 34480,
+        "posterPath": "/tqJR40qXPdI0AfkuFwEJA9mfd2D.jpg",
+        "title": "The Descent: Part 2",
+        "type": "movie"
+      },
+      {
+        "id": 1423191,
+        "posterPath": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+        "title": "Resident Evil",
+        "type": "movie"
+      },
+      {
+        "id": 1419229,
+        "posterPath": "/7YZ0JRRD7mt8Ov9eIEGWMbDybx2.jpg",
+        "title": "Silent Zone",
+        "type": "movie"
+      },
+      {
+        "id": 1100988,
+        "posterPath": "/n5FygjEppOvac6yEaowi26nTyw3.jpg",
+        "title": "28 Years Later",
+        "type": "movie"
+      },
+      {
+        "id": 360784,
+        "posterPath": "/mPuaHaczkoJDzlYD9GyXiDjMXig.jpg",
+        "title": "Hidden",
+        "type": "movie"
+      },
+      {
+        "id": 170,
+        "posterPath": "/sQckQRt17VaWbo39GIu0TMOiszq.jpg",
+        "title": "28 Days Later",
+        "type": "movie"
+      },
+      {
+        "id": 38541,
+        "posterPath": "/hnwX5cUuzBDM0OWJB2UtnjkrHDm.jpg",
+        "title": "The Divide",
+        "type": "movie"
+      },
+      {
+        "id": 9392,
+        "posterPath": "/mxFPI4KYBk5ri9cPteIS8jiDFgj.jpg",
+        "title": "The Descent",
+        "type": "movie"
+      },
+      {
+        "id": 375366,
+        "posterPath": "/vdCD8z55a4RNmHQDPIpuMFqoY2B.jpg",
+        "title": "The Girl with All the Gifts",
+        "type": "movie"
+      },
+      {
+        "id": 10854,
+        "posterPath": "/wXymWZpjkeHUIi0G2YZYdcO1OH0.jpg",
+        "title": "Wicked Little Things",
+        "type": "movie"
+      },
+      {
+        "id": 12791,
+        "posterPath": "/aYzPhWgalmsICZw7ptaqNkGMnHk.jpg",
+        "title": "End of the Line",
+        "type": "movie"
+      },
+      {
+        "id": 8555,
+        "posterPath": "/w5oxV6MDEfL48FMK9BmYTD2wQRm.jpg",
+        "title": "Creep",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Kinley Tshering"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -107,7 +249,15 @@
     }
   ],
   "id": 1750538,
-  "keywords": [],
+  "keywords": [
+    "underground",
+    "infection",
+    "survival horror",
+    "zombie apocalypse",
+    "tunnel",
+    "struggle to survive",
+    "infected zone"
+  ],
   "languages": [
     {
       "code": "ne",
@@ -118,10 +268,43 @@
       "name": "Dzongkha"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Sangay Tsheltrim",
+      "Roshni Dada",
+      "Nidup Dorji"
+    ],
+    "country": "Nepal, Bhutan",
+    "director": "DD Kinley",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Horror"
+    ],
+    "imdbId": "tt46653515",
+    "plot": "Deep beneath Bhutan's mountains, a tunnel collapse traps a group of workers, engineers, and students. But they soon discover they have awakened an ancient supernatural force—and must stop it from escaping.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOGJiZWE0MmQtMmM3MC00NmQxLTk1MGEtN2ZiZGQxNjJkZTg1XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "released": "09 Oct 2026",
+    "writers": [
+      "DD Kinley"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Tunnel 26: The Curse Beneath the Mountain",
   "overview": "When an event triggers a blockage of tunnel in a hydro power project in Bhutan, frantic rescue teams from Nepal and Bhutan race against time to save the trapped workers and students unaware that an ancient gate has been unsealed and the survivors are battling not just the rubble, but a rising tide of possession and karmic doom.",
-  "popularity": 0.9536,
+  "popularity": 1.6974,
   "posterPath": "/96LpeLphjpZHnavo2IcXQRhYu11.jpg",
+  "primaryTrailer": {
+    "key": "0fUgqQcMQcY",
+    "language": "en",
+    "name": "OFFICIAL TRAILER",
+    "official": false,
+    "publishedAt": "2026-09-22",
+    "size": 2160,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -146,8 +329,8 @@
     }
   },
   "releaseDates": {},
-  "runtime": null,
-  "schemaVersion": 2,
+  "runtime": 122,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Some secrets should never be unearthed.",
   "theatricalDate": null,
@@ -157,15 +340,21 @@
   "videos": [
     {
       "key": "0fUgqQcMQcY",
+      "language": "en",
       "name": "OFFICIAL TRAILER",
       "official": false,
+      "publishedAt": "2026-09-22",
+      "size": 2160,
       "type": "Trailer"
     },
     {
       "key": "uQjNAdxO1Ig",
+      "language": "en",
       "name": "OFFICIAL TEASER",
       "official": false,
-      "type": "Trailer"
+      "publishedAt": "2026-08-14",
+      "size": 2160,
+      "type": "Teaser"
     }
   ],
   "voteCount": 0,

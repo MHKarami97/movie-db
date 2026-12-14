@@ -26,7 +26,7 @@
     },
     {
       "id": 120232,
-      "logoPath": null,
+      "logoPath": "/yDDqSFUd4y6QK5eLBgHx6zSjeRP.png",
       "name": "PDS"
     },
     {
@@ -92,15 +92,107 @@
     }
   ],
   "digitalDate": "1990-04-19",
-  "episodes": {
-    "4": []
-  },
   "externalIds": {
     "imdbId": "tt1466867",
     "twitterId": "yonimo1990",
     "wikidataId": "Q5369187"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/dIO2lotjPIYPLcKM1cPxVc6Opy6.jpg",
+      "/zxtTJuS105zAoLpQ2IRW5A6x4S6.jpg",
+      "/v9VLyHRf36Z2kSOpHoXF3Pp5vGJ.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 768,
+    "homepage": "https://www.fujitv.co.jp/kimyo/",
+    "lastAirDate": "2026-06-27",
+    "networks": [
+      "Fuji News Network"
+    ],
+    "posters": [
+      "/7XVTRl17sNGh8tRzSczEZXaiwPG.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1386,
+        "posterPath": "/926R0wiLCiP7J7x2Hjo53Voea0w.jpg",
+        "title": "Tales from the Darkside",
+        "type": "tv"
+      },
+      {
+        "id": 86686,
+        "posterPath": "/fassm77VqtSDHv9x17eJ3DkGVml.jpg",
+        "title": "Creepshow",
+        "type": "tv"
+      },
+      {
+        "id": 83135,
+        "posterPath": "/aEuzZqJTEH9E4JwQyv8JtuCu22B.jpg",
+        "title": "The Twilight Zone",
+        "type": "tv"
+      },
+      {
+        "id": 113036,
+        "posterPath": "/8b9FGJ9WhpkeGFOHYgKjPT5AXS6.jpg",
+        "title": "American Horror Stories",
+        "type": "tv"
+      },
+      {
+        "id": 6323,
+        "posterPath": "/fnBz19xGCKc7mfEo9NOeRWIe4iX.jpg",
+        "title": "Monsters",
+        "type": "tv"
+      },
+      {
+        "id": 4346,
+        "posterPath": "/tISTXELQn3ZFC8mgBwEH77xKXkZ.jpg",
+        "title": "Freddy's Nightmares",
+        "type": "tv"
+      },
+      {
+        "id": 12832,
+        "posterPath": "/xS8yweSIKnre9SYve31yO9BYyRk.jpg",
+        "title": "The Hunger",
+        "type": "tv"
+      },
+      {
+        "id": 3470,
+        "posterPath": "/vgTy1Lfi5P1yD7ZvsuoPKYvxwzv.jpg",
+        "title": "Masters of Horror",
+        "type": "tv"
+      },
+      {
+        "id": 61746,
+        "posterPath": "/lbHTsN5x7h6aCt7DqPQN4kYHfky.jpg",
+        "title": "Inside No. 9",
+        "type": "tv"
+      },
+      {
+        "id": 4340,
+        "posterPath": "/30bZ3M79A3Lz2iwNmQnRpisylz1.jpg",
+        "title": "Nightmares & Dreamscapes: From the Stories of Stephen King",
+        "type": "tv"
+      },
+      {
+        "id": 93784,
+        "posterPath": "/no7WuiGWQdmaHlW7PWDsJ5W9B9e.jpg",
+        "title": "Tales from the Loop",
+        "type": "tv"
+      },
+      {
+        "id": 253372,
+        "posterPath": "/4MwXkOAMd9ObxdacasPFM32n9dZ.jpg",
+        "title": "The Institute",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 3,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -113,7 +205,10 @@
     }
   ],
   "id": 71488,
-  "keywords": [],
+  "keywords": [
+    "anthology",
+    "horror"
+  ],
   "languages": [
     {
       "code": "ja",
@@ -121,12 +216,12 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "1992-12-07",
-    "episodeNumber": 51,
-    "id": 2870608,
-    "name": "Episode 51",
+    "airDate": "2026-06-27",
+    "episodeNumber": 590,
+    "id": 8123504,
+    "name": "Episode 590",
     "overview": "",
-    "seasonNumber": 3
+    "seasonNumber": 1
   },
   "nextEpisodeToAir": null,
   "omdb": {
@@ -151,8 +246,9 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "世にも奇妙な物語",
   "overview": "Inspired by American TV movies like \"Hitchcock Theater\" and \"The Twilight Zone,\" the show features multiple works with Tamori as the storyteller and actors as the main characters. While horror and supernatural themes are predominant, a variety of genres like comedy and drama are also produced. Most episodes, however, have a bad ending.",
-  "popularity": 63.4061,
+  "popularity": 49.227,
   "posterPath": "/7XVTRl17sNGh8tRzSczEZXaiwPG.jpg",
+  "primaryTrailer": null,
   "rating": 7.8,
   "regionGaps": {
     "AE": {
@@ -191,7 +287,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1990-10-04",
@@ -203,7 +299,7 @@
     },
     {
       "airDate": "1990-04-19",
-      "episodeCount": 39,
+      "episodeCount": 590,
       "name": "Season 1",
       "overview": "",
       "posterPath": "/dSRbcYzQQ5y47pXd88RShrnm9qs.jpg",
@@ -224,17 +320,9 @@
       "overview": "",
       "posterPath": "/tcmIQZLvvtdZudhSCwgubLEh3WU.jpg",
       "seasonNumber": 3
-    },
-    {
-      "airDate": null,
-      "episodeCount": 0,
-      "name": "Season 4",
-      "overview": "",
-      "posterPath": null,
-      "seasonNumber": 4
     }
   ],
-  "status": "Returning Series",
+  "status": "Ended",
   "tagline": "",
   "theatricalDate": null,
   "title": "Tales of the Bizarre",

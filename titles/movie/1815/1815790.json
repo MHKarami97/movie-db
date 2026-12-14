@@ -41,7 +41,94 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1795031469102,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Lizzie Jenkins"
+    ],
+    "networks": [],
+    "posters": [
+      "/v3h8AAsP995H1A8qqPLzMaNSkjX.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1461714,
+        "posterPath": "/6KpfMouMavYr1UwTz6612YhYjbs.jpg",
+        "title": "My Mom Jayne",
+        "type": "movie"
+      },
+      {
+        "id": 1853,
+        "posterPath": "/dqKfq2oZLk4tT7rbH8MKXyHyDNy.jpg",
+        "title": "In the Realms of the Unreal",
+        "type": "movie"
+      },
+      {
+        "id": 462145,
+        "posterPath": "/ngqSU3NpsVIGIHIqeqrPSZai2lC.jpg",
+        "title": "Mountain",
+        "type": "movie"
+      },
+      {
+        "id": 1400780,
+        "posterPath": "/5AFbcDGT78cLZTyHTSDBohczjuO.jpg",
+        "title": "Come See Me in the Good Light",
+        "type": "movie"
+      },
+      {
+        "id": 1015356,
+        "posterPath": "/qxzaYYRAH6gZoyJlnajCvYeL6Ms.jpg",
+        "title": "To Kill a Tiger",
+        "type": "movie"
+      },
+      {
+        "id": 476275,
+        "posterPath": "/lkN67j8e6fszSuRL7XuNMTY0oeT.jpg",
+        "title": "Ferrari: Race to Immortality",
+        "type": "movie"
+      },
+      {
+        "id": 334495,
+        "posterPath": "/1ugzwqaN5mcIgigfI1J3T1Zedym.jpg",
+        "title": "The Barkley Marathons: The Race That Eats Its Young",
+        "type": "movie"
+      },
+      {
+        "id": 627133,
+        "posterPath": "/drY7NV8NzgRdnFkCb8ettgrlc1d.jpg",
+        "title": "The Crystal Calls - Making The Dark Crystal: Age of Resistance",
+        "type": "movie"
+      },
+      {
+        "id": 1723460,
+        "posterPath": "/bKrqQGLlIM8qjCjWhHTg6AhrlsY.jpg",
+        "title": "A Toxic Love Story",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 576017,
+        "posterPath": "/mDna51F8QfrJFZOgPGQUz3VKqsB.jpg",
+        "title": "For Sama",
+        "type": "movie"
+      },
+      {
+        "id": 79628,
+        "posterPath": "/xTpacyxa9ly5UPfgogsmf83g2zt.jpg",
+        "title": "TT3D: Closer to the Edge",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -50,12 +137,26 @@
     }
   ],
   "id": 1815790,
-  "keywords": [],
+  "keywords": [
+    "northern england",
+    "ultra running",
+    "pennine way",
+    "spine race"
+  ],
   "languages": [],
   "originalTitle": "Ultra Women",
   "overview": "The Spine Race is one of the world’s toughest ultra marathons: 268 miles along the backbone of England, through some of the country’s wildest and most unforgiving terrain in the depths of winter. Ultra Women isn't just a film about running. It asks a deeper question: why do we choose to push ourselves beyond what seems possible? Following the stories of Anna, Llinos, Allie and Sal, we explore what drives four women to take on a challenge that takes them to their physical and emotional limits. Through exhaustion, injury, doubt and moments of unexpected strength, four very different journeys reveal what it really takes to face the winter Spine race.",
-  "popularity": 0.1532,
+  "popularity": 0.205,
   "posterPath": "/v3h8AAsP995H1A8qqPLzMaNSkjX.jpg",
+  "primaryTrailer": {
+    "key": "rT3z8CkOvBc",
+    "language": "en",
+    "name": "Ultra Women: The Montane Winter Spine Race | Trailer",
+    "official": false,
+    "publishedAt": "2026-10-22",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -86,8 +187,8 @@
     }
   },
   "runtime": 40,
-  "schemaVersion": 2,
-  "status": "In Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": "2027-02-12",
   "title": "Ultra Women",
@@ -96,8 +197,11 @@
   "videos": [
     {
       "key": "rT3z8CkOvBc",
+      "language": "en",
       "name": "Ultra Women: The Montane Winter Spine Race | Trailer",
       "official": false,
+      "publishedAt": "2026-10-22",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

@@ -52,7 +52,104 @@
     "imdbId": "tt0486068",
     "wikidataId": "Q4115199"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/qlnDrGpDmvKPQEnpge8yY3XTm0F.jpg",
+      "/oQdTbWBqRbzTwEFdSiLFv7RKJsq.jpg",
+      "/bdLCWKZOnrX5it8pT7pmC0r8JUQ.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 489,
+    "homepage": "http://www.setindia.com/us-en/shows/indian-idol/23",
+    "lastAirDate": "2026-07-26",
+    "networks": [
+      "Sony Entertainment Television"
+    ],
+    "posters": [
+      "/jCMw8httzGvjTu0NZjiclqUQD6c.jpg",
+      "/igtVLnrSyMwPYtuWGFRSk3wlPel.jpg",
+      "/q4ZDMJCpm2ZSEWW23rkN6QQPdx8.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 37678,
+        "posterPath": "/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
+        "title": "The Voice",
+        "type": "tv"
+      },
+      {
+        "id": 3976,
+        "posterPath": "/e4JAJ3UGBmAshXQG69uH9AgnZkp.jpg",
+        "title": "So You Think You Can Dance",
+        "type": "tv"
+      },
+      {
+        "id": 911,
+        "posterPath": "/8srHjzgZq9V9sgsTkIwGARDyADj.jpg",
+        "title": "Kaun Banega Crorepati",
+        "type": "tv"
+      },
+      {
+        "id": 62,
+        "posterPath": "/A8pSOaknOrNCPRssEyRYsHCRLZ3.jpg",
+        "title": "The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 84910,
+        "posterPath": "/sT0TpxenCsghbRZ7NiEJg2ubzZx.jpg",
+        "title": "The Masked Singer",
+        "type": "tv"
+      },
+      {
+        "id": 249522,
+        "posterPath": "/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
+        "title": "Beast Games",
+        "type": "tv"
+      },
+      {
+        "id": 62481,
+        "posterPath": "/vY8Bep9K9oFSz0C9gnTVipfBciU.jpg",
+        "title": "Beat Bobby Flay",
+        "type": "tv"
+      },
+      {
+        "id": 2778,
+        "posterPath": "/4S36URhKU4sBL1gC2B5UxmTlZMl.jpg",
+        "title": "Wheel of Fortune",
+        "type": "tv"
+      },
+      {
+        "id": 30810,
+        "posterPath": "/dZCnPXsQnRtK7meIDnHL9T4HkYo.jpg",
+        "title": "Pointless",
+        "type": "tv"
+      },
+      {
+        "id": 17404,
+        "posterPath": "/x7g390tj73dtlGX3ajZrlQRcRpO.jpg",
+        "title": "Chopped",
+        "type": "tv"
+      },
+      {
+        "id": 35268,
+        "posterPath": "/cWMV3cY96ieuimjP7pdAnOUKDI7.jpg",
+        "title": "The Glee Project",
+        "type": "tv"
+      },
+      {
+        "id": 16358,
+        "posterPath": "/vl5zPBbtqFoMJ1LBHirCTdaFLhj.jpg",
+        "title": "Total Wipeout",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 16,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -61,7 +158,9 @@
     }
   ],
   "id": 13700,
-  "keywords": [],
+  "keywords": [
+    "singing competition"
+  ],
   "languages": [
     {
       "code": "hi",
@@ -99,9 +198,10 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "Indian Idol",
   "overview": "The Indian version of the Pop Idol format.",
-  "popularity": 47.9606,
+  "popularity": 28.1623,
   "posterPath": "/jCMw8httzGvjTu0NZjiclqUQD6c.jpg",
-  "rating": 5.7,
+  "primaryTrailer": null,
+  "rating": 5.9,
   "regionGaps": {
     "AE": {
       "digitalDate": "2004-10-28",
@@ -139,7 +239,7 @@
     }
   },
   "runtime": 75,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2004-10-27",
@@ -199,7 +299,7 @@
     },
     {
       "airDate": "2015-05-30",
-      "episodeCount": 13,
+      "episodeCount": 30,
       "name": "Season 8",
       "overview": "",
       "posterPath": null,
@@ -277,7 +377,7 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 17,
+  "voteCount": 19,
   "watchProviders": {
     "AE": {
       "ads": [],

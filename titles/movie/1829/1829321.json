@@ -2,7 +2,7 @@
   "backdropPath": null,
   "cast": [
     {
-      "character": "Self (archive footage; pictured)/to-be-confirmed-character",
+      "character": "Self/to-be-confirmed-character",
       "id": 6714658,
       "name": "Anthony Nosella",
       "profilePath": null
@@ -60,6 +60,54 @@
       "id": 6716169,
       "name": "Aiden Saldanha",
       "profilePath": null
+    },
+    {
+      "character": "Self (archive footage; pictured)",
+      "id": 6716176,
+      "name": "Josue Galeano",
+      "profilePath": null
+    },
+    {
+      "character": "Self (archive footage; pictured)",
+      "id": 6716178,
+      "name": "Abdulqudoos",
+      "profilePath": null
+    },
+    {
+      "character": "Self (archive footage; pictured)",
+      "id": 6716182,
+      "name": "Bence Paizs",
+      "profilePath": null
+    },
+    {
+      "character": "Self (archive footage; pictured)",
+      "id": 6716183,
+      "name": "Julian Chutkos",
+      "profilePath": null
+    },
+    {
+      "character": "Self (archive footage; pictured)",
+      "id": 6716184,
+      "name": "Dario Rados",
+      "profilePath": null
+    },
+    {
+      "character": "Self (archive footage; pictured)",
+      "id": 6716185,
+      "name": "Noah B",
+      "profilePath": null
+    },
+    {
+      "character": "Self (archive footage; pictured)",
+      "id": 6716187,
+      "name": "Ethan Mc",
+      "profilePath": null
+    },
+    {
+      "character": "to-be-confirmed-character",
+      "id": 6736149,
+      "name": "TBD",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -87,7 +135,97 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1796449134621,
+  "extra": {
+    "backdrops": [],
+    "budget": 100,
+    "creators": [],
+    "directors": [
+      "Anthony Nosella"
+    ],
+    "networks": [],
+    "posters": [
+      "/uIcacleKNuiyplY5eSJzaKjPWud.jpg",
+      "/wP2v33JA7QnEw1Sjpx9jfRNWzg3.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1016414,
+        "posterPath": "/tdp4Ahg8BgpLqPFIi7LLMwqiDt.jpg",
+        "title": "Street Fighter: Assassin's Fist The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 522016,
+        "posterPath": "/xef9Ht77B2igqZv754HNdW8qZCk.jpg",
+        "title": "The 355",
+        "type": "movie"
+      },
+      {
+        "id": 354857,
+        "posterPath": "/p44RoW4naoE1nlSGOqqT0J2pc09.jpg",
+        "title": "Regular Show: The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 33539,
+        "posterPath": "/aGmed955Bv1ok2YBjjhAA71b7OF.jpg",
+        "title": "Once Upon a Forest",
+        "type": "movie"
+      },
+      {
+        "id": 487186,
+        "posterPath": "/liLQ8EFzHN06eFZ9KQMDK6cmGaK.jpg",
+        "title": "Halo: Nightfall",
+        "type": "movie"
+      },
+      {
+        "id": 297761,
+        "posterPath": "/sk3FZgh3sRrmr8vyhaitNobMcfh.jpg",
+        "title": "Suicide Squad",
+        "type": "movie"
+      },
+      {
+        "id": 141052,
+        "posterPath": "/eifGNCSDuxJeS1loAXil5bIGgvC.jpg",
+        "title": "Justice League",
+        "type": "movie"
+      },
+      {
+        "id": 696806,
+        "posterPath": "/wFjboE0aFZNbVOF05fzrka9Fqyx.jpg",
+        "title": "The Adam Project",
+        "type": "movie"
+      },
+      {
+        "id": 552095,
+        "posterPath": "/6qIEgqQWao5VcBE3jsXWOSTYZw.jpg",
+        "title": "PAW Patrol: Mighty Pups",
+        "type": "movie"
+      },
+      {
+        "id": 97262,
+        "posterPath": "/c5ojVzzQTzdx5tiSuF05HxL2LYc.jpg",
+        "title": "Bionic Showdown: The Six Million Dollar Man and the Bionic Woman",
+        "type": "movie"
+      },
+      {
+        "id": 1649,
+        "posterPath": "/tldtDfLnPFOtTWp758EmIP2Hbz5.jpg",
+        "title": "Bill & Ted's Bogus Journey",
+        "type": "movie"
+      },
+      {
+        "id": 388191,
+        "posterPath": "/8y3G8g7E7SXZ74XDt6gaxyfELse.jpg",
+        "title": "Mythica: The Iron Crown",
+        "type": "movie"
+      }
+    ],
+    "revenue": 150,
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -100,7 +238,10 @@
     }
   ],
   "id": 1829321,
-  "keywords": [],
+  "keywords": [
+    "time",
+    "rewind"
+  ],
   "languages": [
     {
       "code": "en",
@@ -109,8 +250,17 @@
   ],
   "originalTitle": "Rewind: Encore",
   "overview": "A once stable group of friends are set on a deadly collision once an existential threat begins to take control of one of their own.",
-  "popularity": 0.1856,
+  "popularity": 1.2364,
   "posterPath": "/uIcacleKNuiyplY5eSJzaKjPWud.jpg",
+  "primaryTrailer": {
+    "key": "YvH34_igPlw",
+    "language": "en",
+    "name": "Rewind Encore: Official Trailer",
+    "official": false,
+    "publishedAt": "2026-12-12",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -136,8 +286,8 @@
   },
   "releaseDates": {},
   "runtime": 45,
-  "schemaVersion": 2,
-  "status": "Released",
+  "schemaVersion": 5,
+  "status": "In Production",
   "tagline": "It's Rewind Time! For the last time!",
   "theatricalDate": null,
   "title": "Rewind: Encore",
@@ -145,10 +295,22 @@
   "type": "movie",
   "videos": [
     {
+      "key": "YvH34_igPlw",
+      "language": "en",
+      "name": "Rewind Encore: Official Trailer",
+      "official": false,
+      "publishedAt": "2026-12-12",
+      "size": 1080,
+      "type": "Trailer"
+    },
+    {
       "key": "N4xrEF00uVs",
+      "language": "en",
       "name": "Rewind Encore: Official Teaser Trailer",
       "official": false,
-      "type": "Trailer"
+      "publishedAt": "2026-11-24",
+      "size": 1080,
+      "type": "Teaser"
     }
   ],
   "voteCount": 0,

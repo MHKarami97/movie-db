@@ -47,7 +47,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-09-04",
@@ -55,7 +55,107 @@
     "imdbId": "tt37547609",
     "instagramId": "chatmovieofficial"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/cVCFsTKdeNX7iA3PW850cqwjPU8.jpg"
+    ],
+    "budget": 25000,
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Ole J Hartmann"
+    ],
+    "homepage": "https://chatfilmofficial.com/earlyaccess",
+    "networks": [],
+    "posters": [
+      "/vrRq1li3Yfbz5ntRnH7k7zRkarO.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 623520,
+        "posterPath": "/r7U6HTvhFV6z9bvIyPydJeVI3Ao.jpg",
+        "title": "Z",
+        "type": "movie"
+      },
+      {
+        "id": 32051,
+        "posterPath": "/4ezD93ytLd8707j3Qvg53Mpz5ff.jpg",
+        "title": "Race with the Devil",
+        "type": "movie"
+      },
+      {
+        "id": 15360,
+        "posterPath": "/dij60cVBL39B5t1SdGQr33APksC.jpg",
+        "title": "The Night Stalker",
+        "type": "movie"
+      },
+      {
+        "id": 37342,
+        "posterPath": "/ttiI7okdfXITHGLS2E9aijKGhOy.jpg",
+        "title": "Maniac",
+        "type": "movie"
+      },
+      {
+        "id": 335866,
+        "posterPath": "/lrfuzgSXoCGW0g3AsF4kmOV7ddl.jpg",
+        "title": "Circle",
+        "type": "movie"
+      },
+      {
+        "id": 11549,
+        "posterPath": "/8BrMQmgwGzIHSyBjCDOLOdi79fJ.jpg",
+        "title": "Invasion of the Body Snatchers",
+        "type": "movie"
+      },
+      {
+        "id": 3053,
+        "posterPath": "/nqk9oTXRaukSyhFAwBGGgEnLl43.jpg",
+        "title": "The Fearless Vampire Killers",
+        "type": "movie"
+      },
+      {
+        "id": 1067714,
+        "posterPath": "/qPxONIm4sWHVMZd4nqgqlz5EwGK.jpg",
+        "title": "Unseen",
+        "type": "movie"
+      },
+      {
+        "id": 92208,
+        "posterPath": "/2c7oXpT7y0Rtwko7vm73zWKyLUn.jpg",
+        "title": "Mom's Got a Date with a Vampire",
+        "type": "movie"
+      },
+      {
+        "id": 11974,
+        "posterPath": "/jwYKzJS0C3A711hmg1G4ptI0InF.jpg",
+        "title": "The 'Burbs",
+        "type": "movie"
+      },
+      {
+        "id": 433941,
+        "posterPath": "/f2sMi0iBt44E0M5jmSCaOAnGVZp.jpg",
+        "title": "Dave Made a Maze",
+        "type": "movie"
+      },
+      {
+        "id": 551994,
+        "posterPath": "/aV9n5MyLZQsoXNfbZG5OOf16IkP.jpg",
+        "title": "The Shed",
+        "type": "movie"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Sierbahnn",
+        "content": "It's difficult to say what this movie was trying to accomplish, but it certainly didn't get there. It is vastly underproduced and overacted, and the premise is basically incoherent. It certainly is an attempt, but it isn't a very good one, and I can't recommend it to anyone.",
+        "url": "https://www.themoviedb.org/review/6ab62f8587069f3677261096"
+      }
+    ],
+    "writers": [
+      "Ole J Hartmann"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -72,7 +172,17 @@
     }
   ],
   "id": 1735476,
-  "keywords": [],
+  "keywords": [
+    "artificial intelligence (a.i.)",
+    "indie horror",
+    "independent film",
+    "tablet",
+    "horror",
+    "thriller",
+    "horror thriller",
+    "comedy horror",
+    "indie film"
+  ],
   "languages": [
     {
       "code": "en",
@@ -81,9 +191,18 @@
   ],
   "originalTitle": "CHAT",
   "overview": "A family's fresh start unravels when their son discovers an AI powered tablet, unleashing a wave of terror tied not only to the supernatural but to dark secrets of greed and corruption that surround them.",
-  "popularity": 0.9109,
+  "popularity": 1.3782,
   "posterPath": "/vrRq1li3Yfbz5ntRnH7k7zRkarO.jpg",
-  "rating": 6.4,
+  "primaryTrailer": {
+    "key": "Et9EzdxGB5Y",
+    "language": "en",
+    "name": "CHAT | Official Movie Trailer (2026)",
+    "official": false,
+    "publishedAt": "2026-08-29",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 6.7,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -112,7 +231,7 @@
     }
   },
   "runtime": 94,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Once You Reply, You Die.",
   "theatricalDate": null,
@@ -122,12 +241,15 @@
   "videos": [
     {
       "key": "Et9EzdxGB5Y",
+      "language": "en",
       "name": "CHAT | Official Movie Trailer (2026)",
       "official": false,
+      "publishedAt": "2026-08-29",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 5,
+  "voteCount": 6,
   "watchProviders": {
     "US": {
       "ads": [],

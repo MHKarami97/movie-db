@@ -73,7 +73,105 @@
   "externalIds": {
     "imdbId": "tt8710116"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/nmuha4Sy83jR01FdeKUBgNPXnFo.jpg",
+      "/gl4it3DGGaALAYnkFlCQmCmxP92.jpg",
+      "/kbDfavf0W4va50q4SCGOHA5zOfE.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Rob Prior"
+    ],
+    "networks": [],
+    "posters": [
+      "/9vWQWd8xHqYOGSrsXUjbjW6QtF5.jpg",
+      "/ysRgGnsEhzCLjV9bBNtDxQU1lze.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 512239,
+        "posterPath": "/elf6HOIOAwMlxc4ZBsprEc5VQHc.jpg",
+        "title": "The Corrupted",
+        "type": "movie"
+      },
+      {
+        "id": 37342,
+        "posterPath": "/ttiI7okdfXITHGLS2E9aijKGhOy.jpg",
+        "title": "Maniac",
+        "type": "movie"
+      },
+      {
+        "id": 1227816,
+        "posterPath": "/vfEG79SQIg3p6B8rBLVeIo2BBhb.jpg",
+        "title": "Red Right Hand",
+        "type": "movie"
+      },
+      {
+        "id": 240916,
+        "posterPath": "/n0BUpxa6E8PYoZWbx5g6CxbdalX.jpg",
+        "title": "Reasonable Doubt",
+        "type": "movie"
+      },
+      {
+        "id": 1128377,
+        "posterPath": "/rnrrZfFiUIpL00wUh15OBKStnDD.jpg",
+        "title": "In Cold Light",
+        "type": "movie"
+      },
+      {
+        "id": 899294,
+        "posterPath": "/5NpXoAi3nEQkEgLO09nmotPfyNa.jpg",
+        "title": "Frank and Penelope",
+        "type": "movie"
+      },
+      {
+        "id": 31932,
+        "posterPath": "/1nZbFdgEjJELfbZeXWLjXx5evHa.jpg",
+        "title": "City of Ghosts",
+        "type": "movie"
+      },
+      {
+        "id": 1128546,
+        "posterPath": "/xle6jlJ7hldgVvfXvn6WfzyYOgl.jpg",
+        "title": "Barron's Cove",
+        "type": "movie"
+      },
+      {
+        "id": 1029281,
+        "posterPath": "/kWNCRgt3ocv19bYO0sk7TRuZuFY.jpg",
+        "title": "Strange Darling",
+        "type": "movie"
+      },
+      {
+        "id": 46041,
+        "posterPath": "/hWC6UXgbQZ7HNWbsD95F8gIoll5.jpg",
+        "title": "The Quiller Memorandum",
+        "type": "movie"
+      },
+      {
+        "id": 31692,
+        "posterPath": "/oiKWmtkGVOHR9Z49qZkkDkCeKyO.jpg",
+        "title": "The Public Eye",
+        "type": "movie"
+      },
+      {
+        "id": 1020662,
+        "posterPath": "/3u1idRG0En5tilIhsgiHl9D06OL.jpg",
+        "title": "Inside Man",
+        "type": "movie"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "VMI-Worldwide",
+        "content": "Another great performance from Claire Holt! It is a mysterious, sexy movie with a distinct edge that sets it apart.",
+        "url": "https://www.themoviedb.org/review/6b10c63a73e897dff62eeb44"
+      }
+    ],
+    "writers": []
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -93,9 +191,30 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Claire Holt",
+      "Clifton Collins Jr.",
+      "Bai Ling"
+    ],
+    "country": "China",
+    "director": "Rob Prior",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "imdbId": "tt8710116",
+    "language": "English",
+    "plot": "Having done some of the most shocking art the public has ever seen, Sasha is the most sought-after artist in the world. In search of inspiration, she moves to Hong Kong where she meets her most unexpected muse yet, a serial killer.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BN2EzYzkxNDktZDYwMC00NjI1LThhMjgtMGQyMTFjZWRkYmE2XkEyXkFqcGdeQXVyODcxNDg4Mjg@._V1_SX300.jpg",
+    "writers": [],
+    "year": "2021"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Art of Murder",
   "overview": "Having done some of the most shocking art the public has ever seen, Sasha is the most sought-after artist in the world. In search of inspiration, she moves to Hong Kong where she meets her most unexpected muse yet, a serial killer.",
-  "popularity": 1.7675,
+  "popularity": 1.1749,
   "posterPath": "/ysRgGnsEhzCLjV9bBNtDxQU1lze.jpg",
   "primaryTrailer": {
     "key": "oBvxc8rYHuU",
@@ -135,7 +254,7 @@
     }
   },
   "runtime": 88,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Murder is a dying art.",
   "theatricalDate": null,

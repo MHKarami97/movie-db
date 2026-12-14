@@ -14,27 +14,33 @@
       "profilePath": null
     },
     {
+      "character": "Detective Perry / Clerk / Mysterious Man",
+      "id": 6515228,
+      "name": "Jordan Wilson",
+      "profilePath": "/9d0IbxCTsGK7rGYMs8Qg6dTsHJD.jpg"
+    },
+    {
       "character": "Dan MacFarland",
       "id": 6515224,
       "name": "Austin Karn",
       "profilePath": null
     },
     {
-      "character": "Helpful Lady",
-      "id": 6515226,
-      "name": "Sadie Padiath",
-      "profilePath": null
-    },
-    {
-      "character": "Detective Perry",
-      "id": 6515228,
-      "name": "Jordan Wilson",
+      "character": "Clerk",
+      "id": 6692917,
+      "name": "Noah Humphreys",
       "profilePath": null
     },
     {
       "character": "Hazel",
       "id": 6563102,
       "name": "Fisayo Adegbenjo",
+      "profilePath": null
+    },
+    {
+      "character": "Helpful Lady",
+      "id": 6515226,
+      "name": "Sadie Padiath",
       "profilePath": null
     },
     {
@@ -69,7 +75,100 @@
     "imdbId": "tt46658009",
     "wikidataId": "Q141680533"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/hU6yqgxUHGSoIttVnN7xawaLt8H.jpg"
+    ],
+    "budget": 10000,
+    "creators": [],
+    "directors": [
+      "Jordan Wilson"
+    ],
+    "networks": [],
+    "posters": [
+      "/uIKC4K0FDL5vf885LLLmSGvw02A.jpg",
+      "/itACbsW1Z7jKNyd0Z7FyxrWCp3R.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 302528,
+        "posterPath": "/x496Ip0weJYfsEX23eNyzG4MjXV.jpg",
+        "title": "Remember",
+        "type": "movie"
+      },
+      {
+        "id": 25208,
+        "posterPath": "/xWjoiGvFZPXuBi93reGblvDHIax.jpg",
+        "title": "The Caveman's Valentine",
+        "type": "movie"
+      },
+      {
+        "id": 9963,
+        "posterPath": "/vKW1XIYrIqVrbCaYj9FQDHKXR8R.jpg",
+        "title": "Premonition",
+        "type": "movie"
+      },
+      {
+        "id": 51245,
+        "posterPath": "/pEh8Dz0bNnwULHXbZPhD84vtaM2.jpg",
+        "title": "Inseparable",
+        "type": "movie"
+      },
+      {
+        "id": 14755,
+        "posterPath": "/Av6mrgiizvdSC1Tl9cEvazjS9S.jpg",
+        "title": "The Deadly Affair",
+        "type": "movie"
+      },
+      {
+        "id": 32080,
+        "posterPath": "/xmpzuTWUEiVPsRz7kKXijNISUNq.jpg",
+        "title": "The Seven-Ups",
+        "type": "movie"
+      },
+      {
+        "id": 404733,
+        "posterPath": "/a0hTRjis1cxwmjOuBaS7WdDG3dj.jpg",
+        "title": "Overdrive",
+        "type": "movie"
+      },
+      {
+        "id": 4780,
+        "posterPath": "/a0bOKTldOJVJivmPNGBHfMYJU9x.jpg",
+        "title": "Obsession",
+        "type": "movie"
+      },
+      {
+        "id": 518978,
+        "posterPath": "/pGhbw9hVsDIO70QhQAYG9quTqKF.jpg",
+        "title": "Miss Fisher and the Crypt of Tears",
+        "type": "movie"
+      },
+      {
+        "id": 661329,
+        "posterPath": "/p6XxEalyrxAaXEWrBP7ZUxq9sbS.jpg",
+        "title": "Riddled with Deceit: A Martha's Vineyard Mystery",
+        "type": "movie"
+      },
+      {
+        "id": 285841,
+        "posterPath": "/qz5Lay32YWZ8Mof4dEGizMGhVYz.jpg",
+        "title": "Elephant Song",
+        "type": "movie"
+      },
+      {
+        "id": 1128547,
+        "posterPath": "/mnNYETN1kxmf3DbUSDTGGaUBEHs.jpg",
+        "title": "Islands",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jordan Wilson"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -86,7 +185,12 @@
     }
   ],
   "id": 1784275,
-  "keywords": [],
+  "keywords": [
+    "mysterious",
+    "complex",
+    "comforting",
+    "complicated"
+  ],
   "languages": [
     {
       "code": "en",
@@ -95,8 +199,17 @@
   ],
   "originalTitle": "The Fog",
   "overview": "After a woman mysteriously disappears, her troubled husband becomes determined to uncover the truth. As the investigation grows increasingly complex, he finds himself drawn into a dangerous mystery that threatens everything he has left.",
-  "popularity": 0.254,
+  "popularity": 1.068,
   "posterPath": "/itACbsW1Z7jKNyd0Z7FyxrWCp3R.jpg",
+  "primaryTrailer": {
+    "key": "mqLfFXfaIQA",
+    "language": "en",
+    "name": "The Fog | Official Teaser",
+    "official": false,
+    "publishedAt": "2026-10-23",
+    "size": 2160,
+    "type": "Teaser"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -122,7 +235,7 @@
   },
   "releaseDates": {},
   "runtime": 110,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "A state of mental confusion, haze, or lack of clear understanding.",
   "theatricalDate": null,
@@ -132,8 +245,11 @@
   "videos": [
     {
       "key": "mqLfFXfaIQA",
+      "language": "en",
       "name": "The Fog | Official Teaser",
       "official": false,
+      "publishedAt": "2026-10-23",
+      "size": 2160,
       "type": "Teaser"
     }
   ],

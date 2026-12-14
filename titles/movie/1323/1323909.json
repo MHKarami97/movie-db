@@ -73,7 +73,106 @@
   "externalIds": {
     "imdbId": "tt33029387"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/mJ30jW4BUltNDVaR7UEn5HdSJWs.jpg",
+      "/yBf1uaMADcaNjw6eBk5aZz1eN3p.jpg",
+      "/zobKvDejTmbhwefJzCWMLxUJpAb.jpg"
+    ],
+    "budget": 635000,
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Craig Conway"
+    ],
+    "networks": [],
+    "posters": [
+      "/wDsbatgGDW4gw9ViA9Bc654MP9s.jpg",
+      "/pwnJD7HB8kpgFltgFijm6ipHizg.jpg",
+      "/iXi1XA4rRvZl28F3k7y2zhdMast.jpg",
+      "/h4N1YTG831EwkdKalPB3pehbMxh.jpg",
+      "/xePNRXl9hEVQMTC0zgmXmwAGBLR.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 930600,
+        "posterPath": "/og1FteMFRInoQnlZeWqEn8XpXHh.jpg",
+        "title": "The Deliverance",
+        "type": "movie"
+      },
+      {
+        "id": 675531,
+        "posterPath": "/sFBDjWdw8gHSI2dMivP7H52iwvp.jpg",
+        "title": "Dark Harvest",
+        "type": "movie"
+      },
+      {
+        "id": 713364,
+        "posterPath": "/6ep6gw90TJ8bYvJC6hEDo8SxjoJ.jpg",
+        "title": "Clown in a Cornfield",
+        "type": "movie"
+      },
+      {
+        "id": 1312833,
+        "posterPath": "/janjdSMrTRGtPrI1p9uOX66jv7x.jpg",
+        "title": "A Knight's War",
+        "type": "movie"
+      },
+      {
+        "id": 1130053,
+        "posterPath": "/8M4G8mRPCFE3kkNhDyUd5KpKiAs.jpg",
+        "title": "Cinderella's Curse",
+        "type": "movie"
+      },
+      {
+        "id": 179826,
+        "posterPath": "/skBMhQjHLTU1rp4gutxHp0JuY1C.jpg",
+        "title": "Odd Thomas",
+        "type": "movie"
+      },
+      {
+        "id": 14397,
+        "posterPath": "/mxs3ox33B3IWs6jMAS3EZ0TckXm.jpg",
+        "title": "Whisper",
+        "type": "movie"
+      },
+      {
+        "id": 1175038,
+        "posterPath": "/qcrbiVMOkAaOyha8BqyVDQCTwh6.jpg",
+        "title": "Stranger in the Woods",
+        "type": "movie"
+      },
+      {
+        "id": 670429,
+        "posterPath": "/vHKlIci8f38GaAd361EW0VSx91k.jpg",
+        "title": "Witch Hunt",
+        "type": "movie"
+      },
+      {
+        "id": 1251717,
+        "posterPath": "/shKGDGrwqmc9x2aTJcQszoXinq0.jpg",
+        "title": "Vicious",
+        "type": "movie"
+      },
+      {
+        "id": 711705,
+        "posterPath": "/wX1t2sPKN2JGzp0rcg4sVx8fyid.jpg",
+        "title": "They Reach",
+        "type": "movie"
+      },
+      {
+        "id": 1130276,
+        "posterPath": "/7AfBMebJS8mEtSV5ymdxEPpgvXb.jpg",
+        "title": "Succubus",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Peter Stylianou"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": 0,
   "genres": [
     {
@@ -86,16 +185,42 @@
     }
   ],
   "id": 1323909,
-  "keywords": [],
+  "keywords": [
+    "little red riding hood",
+    "based on fairy tale",
+    "independent film"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Ian Whyte",
+      "Robert Cavanah",
+      "Bill Fellows"
+    ],
+    "country": "United Kingdom",
+    "director": "Craig Conway",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "imdbId": "tt33029387",
+    "plot": "After her mother's overdose, teen Red Riding moves from London to her estranged grandmother's Scottish estate, where dark family secrets, missing children, and a monstrous wolf blur reality, forcing her to fight for survival.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjJmZWQ1ZTEtOGUwNS00OTI4LWE5MmItMDE5MmU3N2VlNDZiXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "13 Mar 2026",
+    "runtimeMinutes": 86,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Red Riding",
   "overview": "After her mother's overdose, teen Red Riding moves from London to her estranged grandmother's Scottish estate, where dark family secrets, missing children, and a monstrous wolf blur reality, forcing her to fight for survival.",
-  "popularity": 1.2235,
+  "popularity": 1.7792,
   "posterPath": "/wDsbatgGDW4gw9ViA9Bc654MP9s.jpg",
   "primaryTrailer": null,
   "rating": 5.2,
@@ -132,7 +257,7 @@
     }
   },
   "runtime": 86,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "This is no fairy tale.",
   "theatricalDate": "2026-03-13",

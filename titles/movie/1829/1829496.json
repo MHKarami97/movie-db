@@ -42,7 +42,95 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1795066177082,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Gunnbjørg Gunnarsdóttir"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1218628,
+        "posterPath": "/v3ETgv42JkchzAYK4ZDI5VvsY3w.jpg",
+        "title": "Trouble Man",
+        "type": "movie"
+      },
+      {
+        "id": 731738,
+        "posterPath": "/x54tAgLfS51fO5EcipNJJ9tfSRK.jpg",
+        "title": "The Paper Tigers",
+        "type": "movie"
+      },
+      {
+        "id": 591237,
+        "posterPath": "/uGILkFnRrpdiNtDaHeekGZSn5o5.jpg",
+        "title": "Bulletproof 2",
+        "type": "movie"
+      },
+      {
+        "id": 1151334,
+        "posterPath": "/12Va3oO3oYUdOd75zM57Nx1976a.jpg",
+        "title": "Eenie Meanie",
+        "type": "movie"
+      },
+      {
+        "id": 1130818,
+        "posterPath": "/itUAkQmihFmRxMYTa3AkvIzMCV4.jpg",
+        "title": "Sheroes",
+        "type": "movie"
+      },
+      {
+        "id": 13534,
+        "posterPath": "/31pWUvnGn8ldxj4O95UuH1SOtLm.jpg",
+        "title": "How to Rob a Bank",
+        "type": "movie"
+      },
+      {
+        "id": 981848,
+        "posterPath": "/5Z9KqbOA8WbInbmB0TsO62L7QIy.jpg",
+        "title": "Double Threat",
+        "type": "movie"
+      },
+      {
+        "id": 16214,
+        "posterPath": "/3qYgqCIrcKyq7eis9cOjIlGWRDE.jpg",
+        "title": "Hooper",
+        "type": "movie"
+      },
+      {
+        "id": 1449400,
+        "posterPath": "/76jjEatL53KYooIrDQK9wsk4rm1.jpg",
+        "title": "Reckless",
+        "type": "movie"
+      },
+      {
+        "id": 879444,
+        "posterPath": "/8XF5EIDUOZv1p9orukdyERvv2Qn.jpg",
+        "title": "Accident Man: Hitman's Holiday",
+        "type": "movie"
+      },
+      {
+        "id": 19267,
+        "posterPath": "/jFl2hmGWFX9mw0NvOOn08Zr8bn5.jpg",
+        "title": "The Big Brawl",
+        "type": "movie"
+      },
+      {
+        "id": 558144,
+        "posterPath": "/dpHmdsLoKjuGnAhsYI4D65S7wTQ.jpg",
+        "title": "Deadpool: No Good Deed",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Gunnbjørg Gunnarsdóttir",
+      "Astri Nyaas"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -59,8 +147,9 @@
   "languages": [],
   "originalTitle": "Bergenstoget Plyndret i Natt",
   "overview": "",
-  "popularity": 0.3081,
+  "popularity": 0.4,
   "posterPath": null,
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -86,7 +175,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,

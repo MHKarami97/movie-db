@@ -18,9 +18,99 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1795640243421,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Betram Nihal"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 29989,
+        "posterPath": "/lRKQ0CXJF1cIO1kc2XqdWptbaAX.jpg",
+        "title": "Skin",
+        "type": "movie"
+      },
+      {
+        "id": 545237,
+        "posterPath": "/mSTrRgXGzu2t1jVhTexIqwSHlk7.jpg",
+        "title": "The Nest",
+        "type": "movie"
+      },
+      {
+        "id": 35030,
+        "posterPath": "/vgqmNCe9PKibdGpdWuhA6Ozuso.jpg",
+        "title": "The Young One",
+        "type": "movie"
+      },
+      {
+        "id": 653744,
+        "posterPath": "/tABtj9BwYVDCM69h7AK38MDgw64.jpg",
+        "title": "Sergio",
+        "type": "movie"
+      },
+      {
+        "id": 467433,
+        "posterPath": "/4DwBNsU23aI3A83Mtpj2QDmmXAH.jpg",
+        "title": "A Question of Faith",
+        "type": "movie"
+      },
+      {
+        "id": 530956,
+        "posterPath": "/8xiV8j18GhWnnrfMGaDR0E5oOif.jpg",
+        "title": "All Day and a Night",
+        "type": "movie"
+      },
+      {
+        "id": 692989,
+        "posterPath": "/lv8OxXYRQRfA08YJt6eatbPnzcT.jpg",
+        "title": "Lorelei",
+        "type": "movie"
+      },
+      {
+        "id": 1145725,
+        "posterPath": "/pYrmTaOnMgvS59OKSxkCSrhISoL.jpg",
+        "title": "Tyler Perry's Duplicity",
+        "type": "movie"
+      },
+      {
+        "id": 621476,
+        "posterPath": "/9HDLsZVWtGFRrXv9FMYMgfIFySk.jpg",
+        "title": "American Skin",
+        "type": "movie"
+      },
+      {
+        "id": 244517,
+        "posterPath": "/zIGhe2BXlDSzeCjSudtjS7PYFqS.jpg",
+        "title": "God's Pocket",
+        "type": "movie"
+      },
+      {
+        "id": 481847,
+        "posterPath": "/uXsHOFJ81VHgNdJ0NqAbGC6907f.jpg",
+        "title": "I Am Elizabeth Smart",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
   "id": 1840377,
   "keywords": [],
   "languages": [
@@ -29,10 +119,11 @@
       "name": "Sinhala"
     }
   ],
-  "originalTitle": "Dari",
+  "originalTitle": "දරී",
   "overview": "Set in a remote Sri Lankan village, it follows Thilakasiri, shaped by tradition and repression, living with his mother, sister, mute brother, and his equanimous father, Karanduhami. After marrying Kamalavathi, household tensions erupt, fueled by Ariyawathi’s jealousy and accusations. Haunted by rage and doubt, Thilakasiri murders his father. After prison, he becomes a monk seeking redemption, yet guilt and memory persist.",
-  "popularity": 1.3453,
-  "posterPath": null,
+  "popularity": 0.8914,
+  "posterPath": "/yJdLs1PsJpfQkKNOWDPQryuYio6.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -58,8 +149,8 @@
   },
   "releaseDates": {},
   "runtime": 104,
-  "schemaVersion": 2,
-  "status": "In Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "The Cave",

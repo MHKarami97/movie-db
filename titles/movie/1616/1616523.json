@@ -26,6 +26,12 @@
       "profilePath": null
     },
     {
+      "character": "Consuelo",
+      "id": 3065605,
+      "name": "Silvia Moura",
+      "profilePath": "/82ZsMp8pfud0MsVp4oi50JTALTj.jpg"
+    },
+    {
       "character": "Jonas",
       "id": 2183637,
       "name": "Ridson Reis",
@@ -38,13 +44,13 @@
       "profilePath": "/kKKzHxD8QZagwZ6eJQPSJp04vnl.jpg"
     },
     {
-      "character": "Rosa criança",
+      "character": "Rosa Criança",
       "id": 5939834,
       "name": "Lua Arellano",
       "profilePath": null
     },
     {
-      "character": "médico / delegado",
+      "character": "Médico / Delegado",
       "id": 2235175,
       "name": "Paulo Ess",
       "profilePath": "/6Uxi3wScWDBbLPBvpi2Oo3kvqwi.jpg"
@@ -60,6 +66,36 @@
       "id": 2861457,
       "name": "Jéssica Teixeira",
       "profilePath": "/AbumCLNhwvluMnJZCS9PpUEsorD.jpg"
+    },
+    {
+      "character": "Policial / Assaltante",
+      "id": 5908252,
+      "name": "Higor Fernandes",
+      "profilePath": null
+    },
+    {
+      "character": "Assaltante",
+      "id": 5939836,
+      "name": "Graco Alves",
+      "profilePath": null
+    },
+    {
+      "character": "Cliente",
+      "id": 5939838,
+      "name": "Daniel Urano",
+      "profilePath": null
+    },
+    {
+      "character": "Radialista",
+      "id": 5939839,
+      "name": "Osiel Gomes",
+      "profilePath": null
+    },
+    {
+      "character": "Tigresa",
+      "id": 1288584,
+      "name": "Marta Aurélia",
+      "profilePath": "/uhICsfI2cWKHvxXkGxjWCiXHQeQ.jpg"
     }
   ],
   "companies": [
@@ -84,7 +120,102 @@
   "externalIds": {
     "imdbId": "tt39368536"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/s7fkFamJ1jlDk1IkPPlap8vtIid.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Janaína Marques Ribeiro"
+    ],
+    "networks": [],
+    "posters": [
+      "/7aeK8m8917SI0MFAfHtwWMnxVNG.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 477657,
+        "posterPath": "/nLhNcVOXWfYLP6XpUSPvtVdU4UP.jpg",
+        "title": "My Zoe",
+        "type": "movie"
+      },
+      {
+        "id": 831395,
+        "posterPath": "/zrd6blans3SqghHSxPAl7tqnaOf.jpg",
+        "title": "Tuesday",
+        "type": "movie"
+      },
+      {
+        "id": 976720,
+        "posterPath": "/etvK8ni1adjXU8obDpdUxTTQT6n.jpg",
+        "title": "Vesper",
+        "type": "movie"
+      },
+      {
+        "id": 59231,
+        "posterPath": "/dDg4I79yb2VNdM3Vkh9oDOUROTc.jpg",
+        "title": "The Rain People",
+        "type": "movie"
+      },
+      {
+        "id": 20312,
+        "posterPath": "/zZQt29qBWLoVVOo8HEFzFYRAgYQ.jpg",
+        "title": "Interstate 60",
+        "type": "movie"
+      },
+      {
+        "id": 13856,
+        "posterPath": "/5oGxZ9Itu8buWnB15p6sri3zh9n.jpg",
+        "title": "Special",
+        "type": "movie"
+      },
+      {
+        "id": 28054,
+        "posterPath": "/6bMixbyW8y1klTJDy7ETAt9h1eJ.jpg",
+        "title": "Suburbia",
+        "type": "movie"
+      },
+      {
+        "id": 49007,
+        "posterPath": "/pLtbTAIBpoRrQxnfTVB0y0wVEKK.jpg",
+        "title": "Iron Jawed Angels",
+        "type": "movie"
+      },
+      {
+        "id": 14882,
+        "posterPath": "/gHu64aEbNpkKM8Hh2NFDu45y3B6.jpg",
+        "title": "Hounddog",
+        "type": "movie"
+      },
+      {
+        "id": 861072,
+        "posterPath": "/lUPrLn7g5x0jrPP5pZWMVGlQy2s.jpg",
+        "title": "Don't Make Me Go",
+        "type": "movie"
+      },
+      {
+        "id": 308457,
+        "posterPath": "/xVJdSbDxKTanwZtD6qUyc7cGNpG.jpg",
+        "title": "Advantageous",
+        "type": "movie"
+      },
+      {
+        "id": 846956,
+        "posterPath": "/gMtIlf5hq9RwiUtq8dFdrX8aRGK.jpg",
+        "title": "Rogue Agent",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Janaína Marques Ribeiro",
+      "Taís Monteiro",
+      "Pedro Cândido",
+      "Xenia Rivery",
+      "Pablo Arellano"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -97,17 +228,55 @@
     }
   ],
   "id": 1616523,
-  "keywords": [],
+  "keywords": [
+    "on the road",
+    "woman director",
+    "mãe e filha",
+    "viagem mental",
+    "acerto de contas"
+  ],
   "languages": [
     {
       "code": "pt",
       "name": "Portuguese"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Veronica Cavalcanti",
+      "Luciana Souza"
+    ],
+    "country": "Brazil",
+    "director": "Janaina Marques",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt39368536",
+    "plot": "During a medical scan, a lonely fifty-something woman searches her mind for a happy memory. She reconnects with her quirky mother in her subconscious, and they venture through imagined moments of joy that never actually happened.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDlhNmQ3MTMtNjAxMC00ZjIwLThiODItZmNiNzcxZDI2MDgzXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "15 Feb 2025",
+    "writers": [
+      "Pablo Arellano",
+      "Pedro Candido",
+      "Taís Monteiro"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Fiz um Foguete Imaginando Que Você Vinha",
   "overview": "Fifty-something Rosa, lying in an MRI scanner, is prompted to summon a happy memory. She plunges into a meandering, subconscious road trip with her indomitable mother, both queer, where wild imagination becomes a tender, unruly form of therapy.",
-  "popularity": 0.7776,
+  "popularity": 1.2005,
   "posterPath": "/7aeK8m8917SI0MFAfHtwWMnxVNG.jpg",
+  "primaryTrailer": {
+    "key": "XWKbLw0k-28",
+    "language": "en",
+    "name": "I built a rocket imagining you were coming | Full Trailer",
+    "official": false,
+    "publishedAt": "2026-02-27",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -131,9 +300,13 @@
       "theatricalDate": null
     }
   },
-  "releaseDates": {},
+  "releaseDates": {
+    "CN": {
+      "premiere": "2026-12-06"
+    }
+  },
   "runtime": 92,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -143,8 +316,11 @@
   "videos": [
     {
       "key": "XWKbLw0k-28",
+      "language": "en",
       "name": "I built a rocket imagining you were coming | Full Trailer",
       "official": false,
+      "publishedAt": "2026-02-27",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

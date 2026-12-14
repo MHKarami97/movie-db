@@ -18,7 +18,96 @@
   "externalIds": {
     "wikidataId": "Q130597286"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 771,
+    "homepage": "https://home.ebs.co.kr/greatminds/main",
+    "lastAirDate": "2025-12-23",
+    "networks": [
+      "EBS 1"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 3562,
+        "posterPath": "/giUBXYnDAaJgNqA6iE3BMVE2EHp.jpg",
+        "title": "NOVA",
+        "type": "tv"
+      },
+      {
+        "id": 92807,
+        "posterPath": "/vvdsYCsCPeyBWqIMIwsVXiZISrU.jpg",
+        "title": "The World According to Jeff Goldblum",
+        "type": "tv"
+      },
+      {
+        "id": 1966,
+        "posterPath": "/uX8pic7asQBdnwMB9QjPvTsn1Dw.jpg",
+        "title": "Horizon",
+        "type": "tv"
+      },
+      {
+        "id": 4994,
+        "posterPath": "/8R9gswhn3Cpul7dmjMpLv4aPYrK.jpg",
+        "title": "Biography",
+        "type": "tv"
+      },
+      {
+        "id": 1056,
+        "posterPath": "/3TAO5VgSyICVTL5Hvv6L4V12nig.jpg",
+        "title": "Doctor Who Confidential",
+        "type": "tv"
+      },
+      {
+        "id": 1292,
+        "posterPath": "/kH4NDOUagtj0J5hau95QGBcy4FQ.jpg",
+        "title": "How Do They Do It?",
+        "type": "tv"
+      },
+      {
+        "id": 137735,
+        "posterPath": "/bcwuOg24gPxnOOpTAr6xw8epDZg.jpg",
+        "title": "The Reluctant Traveller with Eugene Levy",
+        "type": "tv"
+      },
+      {
+        "id": 56305,
+        "posterPath": "/qg7lcydNf8DBVFIFK3XEuccv1jf.jpg",
+        "title": "Anthony Bourdain: Parts Unknown",
+        "type": "tv"
+      },
+      {
+        "id": 31677,
+        "posterPath": "/g1CdZEUcnVYypLOp8cfb7W9mSp2.jpg",
+        "title": "30 for 30",
+        "type": "tv"
+      },
+      {
+        "id": 6145,
+        "posterPath": "/uRMi6q4mazNTZ2HKdiY6RP5noDW.jpg",
+        "title": "Modern Marvels",
+        "type": "tv"
+      },
+      {
+        "id": 92371,
+        "posterPath": "/6ipyh4VHk8r3tgba1BMEUBlBsr6.jpg",
+        "title": "The Food That Built America",
+        "type": "tv"
+      },
+      {
+        "id": 1904,
+        "posterPath": "/youExJaJ4EW8jjDllu0emOJAIKi.jpg",
+        "title": "The Crocodile Hunter",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 5,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -31,7 +120,10 @@
     }
   ],
   "id": 132544,
-  "keywords": [],
+  "keywords": [
+    "educational",
+    "lecture"
+  ],
   "languages": [
     {
       "code": "en",
@@ -53,8 +145,9 @@
   "nextEpisodeToAir": null,
   "originalTitle": "위대한 수업, 그레이트 마인즈",
   "overview": "A current affairs program that began airing on EBS in August 2021. Co-produced by the Ministry of Education, the National Institute for Lifelong Learning, and EBS, the program is part of the Korean MOOC (Korean Massive Open Online Course) program, which aims to disseminate world-class knowledge to the public amid the prolonged COVID-19 pandemic, which has widened the knowledge gap between classes and spread fake information on social media. Hear great thoughts from some of the world's leading minds right now, including Nobel Prize-winning economist Paul Krugman, Michael Sandel of What is Justice, and world-renowned conductor and pianist Daniel Barenboim.",
-  "popularity": 34.07,
+  "popularity": 23.4601,
   "posterPath": "/lj46PSaBziqCqbGXlmnXN325biA.jpg",
+  "primaryTrailer": null,
   "rating": 5.2,
   "regionGaps": {
     "AE": {
@@ -93,7 +186,7 @@
     }
   },
   "runtime": 20,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2021-08-30",

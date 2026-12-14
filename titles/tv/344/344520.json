@@ -66,7 +66,94 @@
     ]
   },
   "externalIds": {},
-  "fetchedAt": 1796387313629,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 3,
+    "networks": [
+      "AMC"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 220998,
+        "posterPath": "/bKdElEIyuwrbdochxCXwlaUBFaR.jpg",
+        "title": "Quarterback",
+        "type": "tv"
+      },
+      {
+        "id": 239748,
+        "posterPath": "/68d28XHYGsU5m9pRkRUUdDKXfbP.jpg",
+        "title": "The Dynasty: New England Patriots",
+        "type": "tv"
+      },
+      {
+        "id": 31677,
+        "posterPath": "/g1CdZEUcnVYypLOp8cfb7W9mSp2.jpg",
+        "title": "30 for 30",
+        "type": "tv"
+      },
+      {
+        "id": 4498,
+        "posterPath": "/7P7vi7RIn5qthQAZrOBIu8zA3pg.jpg",
+        "title": "Top Gear",
+        "type": "tv"
+      },
+      {
+        "id": 249589,
+        "posterPath": "/snVuizI42B08cB6DazARwg8CA60.jpg",
+        "title": "Receiver",
+        "type": "tv"
+      },
+      {
+        "id": 16468,
+        "posterPath": "/o8YXm3gkRtGy0yQKfWvYNQXoblU.jpg",
+        "title": "When the Levees Broke: A Requiem in Four Acts",
+        "type": "tv"
+      },
+      {
+        "id": 204554,
+        "posterPath": "/e9lVAFg0q2b7wi5npAUnl0YtfV7.jpg",
+        "title": "Legacy: The True Story of the LA Lakers",
+        "type": "tv"
+      },
+      {
+        "id": 87083,
+        "posterPath": "/xGOGjJFYYeRSoOpnhN9IHZTXIxj.jpg",
+        "title": "Formula 1: Drive to Survive",
+        "type": "tv"
+      },
+      {
+        "id": 157202,
+        "posterPath": "/m50q06XxSU8mjErAt3QMJnMkwqI.jpg",
+        "title": "Super/Natural",
+        "type": "tv"
+      },
+      {
+        "id": 67027,
+        "posterPath": "/8Gu5OupZlwfO0cwfRgsi1LfdE1i.jpg",
+        "title": "Last Chance U",
+        "type": "tv"
+      },
+      {
+        "id": 1056,
+        "posterPath": "/3TAO5VgSyICVTL5Hvv6L4V12nig.jpg",
+        "title": "Doctor Who Confidential",
+        "type": "tv"
+      },
+      {
+        "id": 4994,
+        "posterPath": "/8R9gswhn3Cpul7dmjMpLv4aPYrK.jpg",
+        "title": "Biography",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -75,7 +162,13 @@
     }
   ],
   "id": 344520,
-  "keywords": [],
+  "keywords": [
+    "american football",
+    "new orleans, louisiana",
+    "miniseries",
+    "sports documentary",
+    "nfl (national football league)"
+  ],
   "languages": [
     {
       "code": "en",
@@ -93,8 +186,17 @@
   },
   "originalTitle": "Rise of the Saints",
   "overview": "Explore how the New Orleans Saints went from a displaced and dejected franchise to the beating heart of a city struggling in the aftermath of Hurricane Katrina, culminating in a historic win in Super Bowl XLIV.",
-  "popularity": 0.5233,
+  "popularity": 0.9883,
   "posterPath": null,
+  "primaryTrailer": {
+    "key": "DdY39h7ymkQ",
+    "language": "en",
+    "name": "Official Teaser",
+    "official": true,
+    "publishedAt": "2026-11-30T21:02:58.000Z",
+    "size": 1080,
+    "type": "Teaser"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -133,7 +235,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2027-02-07",
@@ -153,8 +255,11 @@
   "videos": [
     {
       "key": "DdY39h7ymkQ",
+      "language": "en",
       "name": "Official Teaser",
       "official": true,
+      "publishedAt": "2026-11-30T21:02:58.000Z",
+      "size": 1080,
       "type": "Teaser"
     }
   ],

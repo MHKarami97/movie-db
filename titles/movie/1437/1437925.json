@@ -60,6 +60,36 @@
       "id": 1133677,
       "name": "Pierre Nisse",
       "profilePath": "/mXAxKleYW7TDDjlDI4RsupG6Nrz.jpg"
+    },
+    {
+      "character": "Harry Steingritt",
+      "id": 1644784,
+      "name": "Christian Harting",
+      "profilePath": "/k8KFBJDfVgyhLtFLWIQhvgaBzDV.jpg"
+    },
+    {
+      "character": "Marguerite",
+      "id": 2541785,
+      "name": "Cser Kinga",
+      "profilePath": "/gNvN7Rs2jVIXOfY5OqWRnGLrKcV.jpg"
+    },
+    {
+      "character": "Infirmier Montluc",
+      "id": 6265705,
+      "name": "Mathias Vigouroux",
+      "profilePath": null
+    },
+    {
+      "character": "Larat",
+      "id": 6482686,
+      "name": "Máté Flór",
+      "profilePath": null
+    },
+    {
+      "character": "Berthelot Doctor",
+      "id": 2327106,
+      "name": "Hans Peterson",
+      "profilePath": "/3MI8UXBJCvi2l46KcAOgcSU3QB8.jpg"
     }
   ],
   "companies": [
@@ -128,7 +158,108 @@
     "imdbId": "tt36899180",
     "wikidataId": "Q136680004"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/6C4a3Ch5R3tawNplesAmbs2PwKo.jpg",
+      "/qceQ5e9pRLJLTpvoZy7Vk9Ta6Jo.jpg",
+      "/bcH6CmYcHuPnAQXUhW0Rr5hFuvc.jpg",
+      "/fBHqsXnbvRyzVYvcCenG0v8J2AF.jpg",
+      "/5Zj8NrUN2bhygi4xFbL77Cr4taJ.jpg",
+      "/uIoUWDCtqe5FlmILZ1lHNOffXLK.jpg",
+      "/7rSD25MSELrMWhjYozKadFiIhb5.jpg",
+      "/7oGou0g4xd8zfnmqCuRcr8gJPUe.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "László Nemes"
+    ],
+    "networks": [],
+    "posters": [
+      "/f3yopLJXRBcPvgkfRji1jloDrxd.jpg",
+      "/iLznRv0WTMNvn35LAmTDkMZXMj6.jpg",
+      "/2CKKsoDSNIaEVUDW91z46ktJuQf.jpg",
+      "/f5mv43AXJCoW7UfhGBnainos4BJ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 50791,
+        "posterPath": "/5RNpfejpbwsw4jUUgeUasUvNdhi.jpg",
+        "title": "Austerlitz",
+        "type": "movie"
+      },
+      {
+        "id": 52366,
+        "posterPath": "/jpgsYQRoNHnTX6jYtCCyjhzTuLR.jpg",
+        "title": "Lucie Aubrac",
+        "type": "movie"
+      },
+      {
+        "id": 944194,
+        "posterPath": "/50rOFWgFUsCw3zfwSKXcdglh3Ji.jpg",
+        "title": "The Great Escaper",
+        "type": "movie"
+      },
+      {
+        "id": 1165366,
+        "posterPath": "/ylXQDz9eAQuC785UQaz5wum2GSe.jpg",
+        "title": "De Gaulle: Résistance",
+        "type": "movie"
+      },
+      {
+        "id": 31623,
+        "posterPath": "/qSrcs7zmF61aRtzmOVPxeBBowap.jpg",
+        "title": "Battleground",
+        "type": "movie"
+      },
+      {
+        "id": 1165369,
+        "posterPath": "/297x0HIqSCp19pN9wlduK9PONRv.jpg",
+        "title": "De Gaulle: Liberté",
+        "type": "movie"
+      },
+      {
+        "id": 695089,
+        "posterPath": "/tKzFwiEm86AVRsefgqODTBjjh98.jpg",
+        "title": "Onoda: 10,000 Nights in the Jungle",
+        "type": "movie"
+      },
+      {
+        "id": 398924,
+        "posterPath": "/kjVPBXfo7frULyUzQ8NRPAflP8G.jpg",
+        "title": "A Bag of Marbles",
+        "type": "movie"
+      },
+      {
+        "id": 4708,
+        "posterPath": "/hdlXGmBbfZuF46yVbsZnT2TRAnn.jpg",
+        "title": "Is Paris Burning?",
+        "type": "movie"
+      },
+      {
+        "id": 31010,
+        "posterPath": "/2Sl2XSNE4qW9rJ7zB80wqLxPfWf.jpg",
+        "title": "Uprising",
+        "type": "movie"
+      },
+      {
+        "id": 9289,
+        "posterPath": "/5zmvEofdIlgXrQl9A7e5IOzlnFU.jpg",
+        "title": "The Longest Day",
+        "type": "movie"
+      },
+      {
+        "id": 152760,
+        "posterPath": "/wiWAg4mKV2S4vImPxsPRIdj2R2B.jpg",
+        "title": "The Monuments Men",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Olivier Demangel"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -145,7 +276,11 @@
     }
   ],
   "id": 1437925,
-  "keywords": [],
+  "keywords": [
+    "world war ii",
+    "german occupation of france",
+    "1940s"
+  ],
   "languages": [
     {
       "code": "de",
@@ -156,9 +291,32 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Lars Eidinger",
+      "Gilles Lellouche",
+      "Félix Lefebvre"
+    ],
+    "country": "France",
+    "director": "László Nemes",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Biography",
+      "History",
+      "War"
+    ],
+    "imdbId": "tt36899180",
+    "language": "French",
+    "plot": "Jean Moulin unites French resistance fighters under de Gaulle's command after parachuting into occupied France. Captured and tortured by Gestapo chief Klaus Barbie, his unwavering silence aids France's liberation.",
+    "released": "28 Oct 2026",
+    "rtScore": 64,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Moulin",
   "overview": "In June 1943, Jean Moulin, leader of the French Resistance, is arrested while attempting to reunite the forces of the \"Armée Secrète.\" Interrogated by Klaus Barbie, the head of the Gestapo in Lyon, Moulin is drawn into a relentless confrontation.",
-  "popularity": 2.1329,
+  "popularity": 2.2175,
   "posterPath": "/f3yopLJXRBcPvgkfRji1jloDrxd.jpg",
   "primaryTrailer": {
     "key": "nBpFEz3rj_0",
@@ -194,7 +352,7 @@
   },
   "releaseDates": {},
   "runtime": 132,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

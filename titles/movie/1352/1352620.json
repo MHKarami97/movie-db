@@ -74,7 +74,110 @@
     "instagramId": "cloverfoxfilms",
     "wikidataId": "Q140053034"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/hXsEEq9LiHC3zsJDWgSSySVXOWf.jpg",
+      "/u0lO78Pvgd18uWxwrveW8jId1yh.jpg",
+      "/oki3nqyZ8eirVgrJlVvvnVxLI81.jpg",
+      "/wfST3jDXL34L0DtCpYiUVAZUYUh.jpg",
+      "/xEtdOtXsXsYWrDbTSIoNO4ytwKi.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Peter Lavery"
+    ],
+    "homepage": "http://cloverfoxfilms.com",
+    "networks": [],
+    "posters": [
+      "/vWmUc384CzqI8QcostF3EQRlfHE.jpg",
+      "/yaKxbXvvGaottBkrX2nIakynlLO.jpg",
+      "/oyVzCpZLpFFlSxR2qKKzFWxkz3d.jpg",
+      "/zF0FY4MjcaWv1LbSwbNPkxtvHd8.jpg",
+      "/6WJxofWWElNgfLLGeVVXrlsPFcQ.jpg",
+      "/qp0s0B8a2tO2megZEWQsuEU1jBs.jpg",
+      "/tQiXj2ttyK76CLPLOJhv60c7fYV.jpg",
+      "/df0BGYMU2E5XB4BJLElnVxpmy4w.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 826769,
+        "posterPath": "/jQHrbzVy6ptopxqUohV6PcmmVcY.jpg",
+        "title": "Rosaline",
+        "type": "movie"
+      },
+      {
+        "id": 1421990,
+        "posterPath": "/yZWcrfj3mFf9LGItIFwa7DSkedz.jpg",
+        "title": "The Baltimorons",
+        "type": "movie"
+      },
+      {
+        "id": 450489,
+        "posterPath": "/hkflwtWCJffdDSwg63fdDFbwOvS.jpg",
+        "title": "Irreplaceable You",
+        "type": "movie"
+      },
+      {
+        "id": 31016,
+        "posterPath": "/oJuZGjMUKsYJXSkLXdOZ9CePJhg.jpg",
+        "title": "Sidewalks of New York",
+        "type": "movie"
+      },
+      {
+        "id": 38031,
+        "posterPath": "/oBhnI8UZQzTkAH1LMEtrBUmfpjS.jpg",
+        "title": "You Will Meet a Tall Dark Stranger",
+        "type": "movie"
+      },
+      {
+        "id": 533550,
+        "posterPath": "/ucZnGl4GJoTuIoJV2cX74k0WfK3.jpg",
+        "title": "Breaking & Exiting",
+        "type": "movie"
+      },
+      {
+        "id": 100046,
+        "posterPath": "/yfecPCTuP8vNAijpjewznbKuzIu.jpg",
+        "title": "The Giant Mechanical Man",
+        "type": "movie"
+      },
+      {
+        "id": 24071,
+        "posterPath": "/a2uqenG3BZICDrcrr49IZwoHA8Y.jpg",
+        "title": "Mumford",
+        "type": "movie"
+      },
+      {
+        "id": 116014,
+        "posterPath": "/g0zh75AWArVtadhaNKZjs231TwF.jpg",
+        "title": "Enemies, a Love Story",
+        "type": "movie"
+      },
+      {
+        "id": 17106,
+        "posterPath": "/tH8olC1mCnxqqby8xdNOiy15B1q.jpg",
+        "title": "Numb",
+        "type": "movie"
+      },
+      {
+        "id": 13650,
+        "posterPath": "/gO1rApi3dfHYUjKnB5JXOMvXxUd.jpg",
+        "title": "Delirious",
+        "type": "movie"
+      },
+      {
+        "id": 47320,
+        "posterPath": "/sTlOUvhrsiGdtwVKbdlB5pAdE2U.jpg",
+        "title": "Cherry",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Peter Lavery"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -98,9 +201,31 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Elliot Grihault",
+      "Paul Ready",
+      "Tim Downie"
+    ],
+    "country": "United Kingdom",
+    "director": "Peter Lavery",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "imdbId": "tt30320596",
+    "plot": "Ryan, a disinterested teenager and hapless romantic, unwittingly enlists the ghost of Shakespeare to help land the role of Romeo in his school play and win over his Juliet.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjUxMGM0ZjYtOTAwZC00YzAxLTk4ODEtNzllZTMyNzY4YzUxXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "27 Feb 2026",
+    "runtimeMinutes": 100,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "All That Glitters",
   "overview": "After accidentally summoning the ghost of William Shakespeare, an insecure teenager tries to land the role of Romeo in his school play and win over the girl playing Juliet, with the Bard as his guide.",
-  "popularity": 0.8,
+  "popularity": 1.049,
   "posterPath": "/vWmUc384CzqI8QcostF3EQRlfHE.jpg",
   "primaryTrailer": {
     "key": "tS8mcM4bz4k",
@@ -141,7 +266,7 @@
     }
   },
   "runtime": 100,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "For isn't all the world a stage?",
   "theatricalDate": "2027-01-22",

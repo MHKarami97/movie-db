@@ -29,20 +29,20 @@
       "character": "Self",
       "id": 1447037,
       "name": "Deena Cortese",
-      "profilePath": "/qHD33rwF1UCrRR1XDeIlCSMzkAv.jpg"
+      "profilePath": null
     }
   ],
   "companies": [
     {
       "id": 58983,
-      "logoPath": null,
+      "logoPath": "/yoXBG53s3pBGhmuSBtYRTqBPAcB.png",
       "name": "495 Productions"
     }
   ],
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2018-04-05",
@@ -50,7 +50,118 @@
     "imdbId": "tt7686456",
     "wikidataId": "Q51849371"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/cOQndkhMvznOac1T6JKltjzMX8N.jpg",
+      "/xKr1Mio4JLpb5lnewp7VkL96bHR.jpg",
+      "/ckqFLu13RaR95r4Kb54yLgKLS8l.jpg",
+      "/xYepHQwOgbpnBeMX3AltbAGEioa.jpg",
+      "/rXyShFLZ0RKaevsf74afQ57ZnsO.jpg",
+      "/eJ1XyHHez3jySm0Efh9paewxRgv.jpg",
+      "/rzIxFPkzKkQJWJA2Il3HW5NJXG4.jpg",
+      "/22unevdu0uKjHqPuAFKuWN3On6b.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [
+      "Anthony Beltempo",
+      "SallyAnn Salsano"
+    ],
+    "directors": [],
+    "episodesCount": 238,
+    "homepage": "http://www.mtv.com/shows/jersey-shore-family-vacation",
+    "lastAirDate": "2026-09-03",
+    "networks": [
+      "MTV"
+    ],
+    "posters": [
+      "/6YH3rdUqxIR07h7ZvyT4jf8ADzi.jpg",
+      "/tAKaPT1FhLW0uRmHbxdmlHzzfzc.jpg",
+      "/xy0cS8lV2xCLyrsGLDxth7CLk0e.jpg",
+      "/hEYQkfhQIAf5PW57sytyf5A3Un.jpg",
+      "/e7owpgJO13UvxPBiNxqFF54yTov.jpg",
+      "/w9bzs5aESomtSrKi39NKrre5tC7.jpg",
+      "/pYON6CyTyTmKnPJ4eE21K9TZjFL.jpg",
+      "/oxEWuqVK9b6lvsltoqD9EZkLQQy.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 65300,
+        "posterPath": "/sOmmcqfsEQqmDWMvgJCKZJOFECr.jpg",
+        "title": "The Real Housewives of Potomac",
+        "type": "tv"
+      },
+      {
+        "id": 62113,
+        "posterPath": "/imocZNiNbsFua19Z0hidmTbOWv1.jpg",
+        "title": "Shahs of Sunset",
+        "type": "tv"
+      },
+      {
+        "id": 116250,
+        "posterPath": "/wiPeSkj8WaU1A3PL4Y0he0Ouacz.jpg",
+        "title": "Bling Empire",
+        "type": "tv"
+      },
+      {
+        "id": 14814,
+        "posterPath": "/nddXOC8wYpIDv7giLzjjqIg8WDA.jpg",
+        "title": "Keeping Up with the Kardashians",
+        "type": "tv"
+      },
+      {
+        "id": 4940,
+        "posterPath": "/cEMlNl2madv94cfsNHbPiFBCaFg.jpg",
+        "title": "Bad Girls Club",
+        "type": "tv"
+      },
+      {
+        "id": 39416,
+        "posterPath": "/yYdo6k3QsRuyhgeFqfo3wPABBJc.jpg",
+        "title": "Geordie Shore",
+        "type": "tv"
+      },
+      {
+        "id": 85904,
+        "posterPath": "/7ABC84sjxDZ5qCmemulT7ItzXhi.jpg",
+        "title": "Temptation Island",
+        "type": "tv"
+      },
+      {
+        "id": 66902,
+        "posterPath": "/u88QjNj1xyGwnZMtSZjA9jDNNro.jpg",
+        "title": "Below Deck Mediterranean",
+        "type": "tv"
+      },
+      {
+        "id": 87826,
+        "posterPath": "/wUtoD67q4BnRUwikUbT6M38d5oj.jpg",
+        "title": "Selling Sunset",
+        "type": "tv"
+      },
+      {
+        "id": 233816,
+        "posterPath": "/1ACzNV3c4alBW7rUyo51n8uGoJw.jpg",
+        "title": "Love Island Games",
+        "type": "tv"
+      },
+      {
+        "id": 154521,
+        "posterPath": "/g1U84qP4B4Y51tU0El8Y6s30KE2.jpg",
+        "title": "The Kardashians",
+        "type": "tv"
+      },
+      {
+        "id": 90521,
+        "posterPath": "/kU2y21cls8WargMaX7KI47URMjD.jpg",
+        "title": "Love Island USA",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 8,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -59,7 +170,9 @@
     }
   ],
   "id": 78533,
-  "keywords": [],
+  "keywords": [
+    "jersey shore"
+  ],
   "languages": [
     {
       "code": "en",
@@ -100,8 +213,17 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Jersey Shore: Family Vacation",
   "overview": "The cast of Jersey Shore swore they would always do a vacation together. Now, five years, five kids, three marriages, and who knows how many GTL sessions later, the gang is back together and on vacation in a swanky house in Miami Beach.",
-  "popularity": 32.1953,
+  "popularity": 16.6651,
   "posterPath": "/6YH3rdUqxIR07h7ZvyT4jf8ADzi.jpg",
+  "primaryTrailer": {
+    "key": "xNNxGzBfZ2k",
+    "language": "en",
+    "name": "'Jersey Shore: Family Vacation' Official Trailer | Premieres April 5th + 8/7c | MTV",
+    "official": false,
+    "publishedAt": "2018-03-16T00:49:03.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7.3,
   "regionGaps": {
     "AE": {
@@ -140,7 +262,7 @@
     }
   },
   "runtime": 42,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2018-03-15",
@@ -224,8 +346,11 @@
   "videos": [
     {
       "key": "xNNxGzBfZ2k",
+      "language": "en",
       "name": "'Jersey Shore: Family Vacation' Official Trailer | Premieres April 5th + 8/7c | MTV",
       "official": false,
+      "publishedAt": "2018-03-16T00:49:03.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
@@ -324,11 +449,6 @@
       ],
       "flatrate": [
         {
-          "id": 257,
-          "logoPath": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
-          "name": "fuboTV"
-        },
-        {
           "id": 2303,
           "logoPath": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
           "name": "Paramount Plus Premium"
@@ -364,18 +484,7 @@
           "name": "Paramount+ Roku Premium Channel"
         }
       ],
-      "free": [
-        {
-          "id": 2616,
-          "logoPath": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
-          "name": "Paramount Plus Essential"
-        },
-        {
-          "id": 486,
-          "logoPath": "/6qPtM96UZkt3Bu4ZFPsDeHFWUZ2.png",
-          "name": "Spectrum On Demand"
-        }
-      ],
+      "free": [],
       "link": "https://www.themoviedb.org/tv/78533-jersey-shore-family-vacation/watch?locale=US",
       "rent": []
     }

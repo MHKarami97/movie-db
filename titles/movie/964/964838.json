@@ -60,6 +60,48 @@
       "id": 3514236,
       "name": "Chloe Adlerstein",
       "profilePath": null
+    },
+    {
+      "character": "Ian Muneyaki",
+      "id": 4515606,
+      "name": "Takahiro Kitahara",
+      "profilePath": null
+    },
+    {
+      "character": "Preston Jennings",
+      "id": 3514238,
+      "name": "Daniel Bitar",
+      "profilePath": "/qvniWSiutowknIVS2Xg1RU0R0mm.jpg"
+    },
+    {
+      "character": "Emma Foster",
+      "id": 4515605,
+      "name": "Hannah Ray Teal",
+      "profilePath": null
+    },
+    {
+      "character": "Elara Rainier",
+      "id": 4481435,
+      "name": "Michelle Batista",
+      "profilePath": "/2EwIlB5d709Cva3UZvsph23LcVO.jpg"
+    },
+    {
+      "character": "Amelia Lombardi",
+      "id": 4793280,
+      "name": "Diletta Guglielmi",
+      "profilePath": "/oavvpbrODC3r3ZL2vaKXwvmhhsd.jpg"
+    },
+    {
+      "character": "Adele Nelson",
+      "id": 4579209,
+      "name": "Josie Altucher",
+      "profilePath": null
+    },
+    {
+      "character": "Reporter",
+      "id": 4771269,
+      "name": "Marquis Forman",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -72,7 +114,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
@@ -80,7 +122,103 @@
     "imdbId": "tt14182090",
     "instagramId": "theredqueenfilm"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/8Czz5x4rztitj5QIA2kvluFiP0U.jpg",
+      "/5FTplaF7qpSKBeaqUSi9WS8pYJs.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Glen Mitku"
+    ],
+    "networks": [],
+    "posters": [
+      "/keDOEjbSCYDas0Pe4oJhnKPN9L0.jpg",
+      "/oVrzjCBUMaBb355UXnyB2WIGjnX.jpg",
+      "/h7TRd5I1NIKK9gs3lZ2kEkiVoHH.jpg",
+      "/lhImxy97tYxSUIX1YjO72T7P3RB.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 174675,
+        "posterPath": "/nNHAZaTrFVOjwLhkMYm4syUjNw8.jpg",
+        "title": "The Machine",
+        "type": "movie"
+      },
+      {
+        "id": 983282,
+        "posterPath": "/A3qrVjsBd4IZ3QWHMs2x1dwRxuX.jpg",
+        "title": "The Artifice Girl",
+        "type": "movie"
+      },
+      {
+        "id": 606234,
+        "posterPath": "/hmz9ySdCqW9FiHpM9JdSCkjQzFA.jpg",
+        "title": "Archive",
+        "type": "movie"
+      },
+      {
+        "id": 264660,
+        "posterPath": "/dmJW8IAKHKxFNiUnoDR7JfsK7Rp.jpg",
+        "title": "Ex Machina",
+        "type": "movie"
+      },
+      {
+        "id": 1001835,
+        "posterPath": "/tea2gDZPxw0wfKC2S2VRWHagtt4.jpg",
+        "title": "Wifelike",
+        "type": "movie"
+      },
+      {
+        "id": 942199,
+        "posterPath": "/u7ZwH93eoSf4Cv1ZXJeUgjw4grF.jpg",
+        "title": "Simulant",
+        "type": "movie"
+      },
+      {
+        "id": 411143,
+        "posterPath": "/qqYOlCee3X7cKg05EOQH1htcHmy.jpg",
+        "title": "Tau",
+        "type": "movie"
+      },
+      {
+        "id": 624860,
+        "posterPath": "/8c4a8kE7PizaGQQnditMmI1xbRp.jpg",
+        "title": "The Matrix Resurrections",
+        "type": "movie"
+      },
+      {
+        "id": 280,
+        "posterPath": "/jFTVD4XoWQTcg7wdyJKa8PEds5q.jpg",
+        "title": "Terminator 2: Judgment Day",
+        "type": "movie"
+      },
+      {
+        "id": 137333,
+        "posterPath": "/w9bUDD6uT3Fhs8L34nfMj18uqcR.jpg",
+        "title": "Uncanny",
+        "type": "movie"
+      },
+      {
+        "id": 240832,
+        "posterPath": "/kRbpUTRNm6QbLQFPFWUcNC4czEm.jpg",
+        "title": "Lucy",
+        "type": "movie"
+      },
+      {
+        "id": 458005,
+        "posterPath": "/hagf4LA3FRD2o1wI3LhNzl0t5vo.jpg",
+        "title": "Zoe",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Glen Mitku"
+    ]
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -93,7 +231,27 @@
     }
   ],
   "id": 964838,
-  "keywords": [],
+  "keywords": [
+    "future",
+    "man vs machine",
+    "distrust",
+    "artificial intelligence (a.i.)",
+    "isolation",
+    "politics",
+    "technology",
+    "dystopia",
+    "simulation",
+    "manipulation",
+    "deception",
+    "laboratory",
+    "robot",
+    "consciousness",
+    "existentialism",
+    "programmer",
+    "science and technology",
+    "machine learning",
+    "science fiction"
+  ],
   "languages": [
     {
       "code": "en",
@@ -102,8 +260,9 @@
   ],
   "originalTitle": "The Red Queen",
   "overview": "A young software engineer ventures into a vivid journey to study a newly developed A.I. interface.",
-  "popularity": 0.7347,
+  "popularity": 0.9331,
   "posterPath": "/keDOEjbSCYDas0Pe4oJhnKPN9L0.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -133,7 +292,7 @@
     }
   },
   "runtime": 92,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "BENEATH THE CODE LIES THE TRUTH.",
   "theatricalDate": null,

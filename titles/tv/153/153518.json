@@ -24,7 +24,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2022-09-23",
@@ -115,14 +115,24 @@
         "episodeNumber": 11,
         "name": "The Terrifying Delights of the Enchanted Forest",
         "overview": "The Ghosts Up the Coast trip continues as the boys gain access to the Enchanted Forest. Are these whimsical attractions drawing something other than tourists?",
-        "stillPath": null,
+        "stillPath": "/lF6KMpfFVNmIqGMgaerijhlRqo9.jpg",
         "voteAverage": 0
       },
       {
         "airDate": "2026-12-03",
         "episodeNumber": 12,
-        "name": "Shanghai Tunnels",
-        "overview": "",
+        "name": "The Unsettling Energy of the Shanghai Tunnels",
+        "overview": "This month, the boys investigate Portland's Shanghai Tunnels.",
+        "stillPath": "/xicV3nvjoyrPPvj1M2NW07Zl9Ch.jpg",
+        "voteAverage": 0
+      }
+    ],
+    "7": [
+      {
+        "airDate": "2027-01-07",
+        "episodeNumber": 1,
+        "name": "The Eerie Voices of the Walker Ames Mansion",
+        "overview": "The final installment of our Ghost Up the Coast trip is here as the boys investigate the Walker-Ames house, located in one of America's most haunted cities: Port Gamble, WA.",
         "stillPath": null,
         "voteAverage": 0
       }
@@ -131,7 +141,106 @@
   "externalIds": {
     "imdbId": "tt21996840"
   },
-  "fetchedAt": 1793654174010,
+  "extra": {
+    "backdrops": [
+      "/udyOXBFH9LZzDwoqvQdUj07wLzz.jpg",
+      "/tRYhN9AgVmRi1qKI7drfyyjCgLT.jpg"
+    ],
+    "creators": [
+      "Ryan Bergara"
+    ],
+    "directors": [],
+    "episodesCount": 40,
+    "lastAirDate": "2026-11-05",
+    "networks": [
+      "YouTube",
+      "Watcher"
+    ],
+    "posters": [
+      "/8DJKcRqJJVJ843VJHoXqgzgWeu8.jpg",
+      "/6o13jTeORTrdOiKJd3RGddeL9nu.jpg",
+      "/lc5wGtPa4oPzOAorQQ0oKTB45PV.jpg",
+      "/69HliqC446abwZRqr2kFoRFqdCT.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 18131,
+        "posterPath": "/eCFVXOKruQ5Rt5Pv87si2LcnmRU.jpg",
+        "title": "Ghostbusters",
+        "type": "tv"
+      },
+      {
+        "id": 1069,
+        "posterPath": "/v7S15heYWQSJLM60uZjim7Y9nzG.jpg",
+        "title": "The 13 Ghosts of Scooby-Doo",
+        "type": "tv"
+      },
+      {
+        "id": 64228,
+        "posterPath": "/rJksJvJnvrVQL9dMdqy1XwjD5KQ.jpg",
+        "title": "Be Cool, Scooby-Doo!",
+        "type": "tv"
+      },
+      {
+        "id": 39518,
+        "posterPath": "/bBH0zyyMblIecCWgc4zDGT5KaNA.jpg",
+        "title": "My Babysitter's a Vampire",
+        "type": "tv"
+      },
+      {
+        "id": 1790,
+        "posterPath": "/r95u35TP2QeQ41IG6DlCT7QxCRk.jpg",
+        "title": "Family Feud",
+        "type": "tv"
+      },
+      {
+        "id": 2995,
+        "posterPath": "/132ZYuUqZ26Hw7LNMVfJ44RQotO.jpg",
+        "title": "MXC",
+        "type": "tv"
+      },
+      {
+        "id": 73549,
+        "posterPath": "/yRVaHKUbUF7e97po0fulgG4yM3h.jpg",
+        "title": "Odd Squad",
+        "type": "tv"
+      },
+      {
+        "id": 99363,
+        "posterPath": "/ekHQQoA4J7i1CJEP6Dmh6pC8Im7.jpg",
+        "title": "Expedition X",
+        "type": "tv"
+      },
+      {
+        "id": 229711,
+        "posterPath": "/gwd2HpY2ymvmASUP3zMYF59IIr7.jpg",
+        "title": "The Bondsman",
+        "type": "tv"
+      },
+      {
+        "id": 106454,
+        "posterPath": "/9iAxAxeX5RjB39ckhxPMDCJPpG9.jpg",
+        "title": "The Afterparty",
+        "type": "tv"
+      },
+      {
+        "id": 59186,
+        "posterPath": "/tRLj19YXH9GPiaqlU7GwWyd6G5K.jpg",
+        "title": "Impractical Jokers",
+        "type": "tv"
+      },
+      {
+        "id": 61018,
+        "posterPath": "/iAIiJFlGCnmNO1fLtXxsM0IKo8H.jpg",
+        "title": "Whose Line Is It Anyway?",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 7,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -148,7 +257,11 @@
     }
   ],
   "id": 153518,
-  "keywords": [],
+  "keywords": [
+    "ghost hunting",
+    "ghostbusters",
+    "creator content"
+  ],
   "languages": [
     {
       "code": "en",
@@ -156,20 +269,20 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-01",
-    "episodeNumber": 10,
-    "id": 7752810,
-    "name": "Sleeping At Oregon's Most Haunted Lighthouse",
-    "overview": "The GHOST UP THE COAST roadtrip begins with what may be our most picturesque location yet!",
+    "airDate": "2026-12-03",
+    "episodeNumber": 12,
+    "id": 8053639,
+    "name": "The Unsettling Energy of the Shanghai Tunnels",
+    "overview": "This month, the boys investigate Portland's Shanghai Tunnels.",
     "seasonNumber": 6
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-05",
-    "episodeNumber": 11,
-    "id": 7887963,
-    "name": "The Terrifying Delights of the Enchanted Forest",
-    "overview": "The Ghosts Up the Coast trip continues as the boys gain access to the Enchanted Forest. Are these whimsical attractions drawing something other than tourists?",
-    "seasonNumber": 6
+    "airDate": "2027-01-07",
+    "episodeNumber": 1,
+    "id": 8199122,
+    "name": "The Eerie Voices of the Walker Ames Mansion",
+    "overview": "The final installment of our Ghost Up the Coast trip is here as the boys investigate the Walker-Ames house, located in one of America's most haunted cities: Port Gamble, WA.",
+    "seasonNumber": 7
   },
   "omdb": {
     "actors": [
@@ -196,8 +309,17 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "Ghost Files",
   "overview": "Paranormal believer Ryan and his skeptic friend Shane investigate the world’s most haunted places.",
-  "popularity": 10.0693,
+  "popularity": 7.9559,
   "posterPath": "/8DJKcRqJJVJ843VJHoXqgzgWeu8.jpg",
+  "primaryTrailer": {
+    "key": "NKU86mmFtFM",
+    "language": "en",
+    "name": "Ghost Files • Trailer",
+    "official": false,
+    "publishedAt": "2022-09-16T19:00:10.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 8.9,
   "regionGaps": {
     "AE": {
@@ -236,11 +358,11 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2022-09-28",
-      "episodeCount": 95,
+      "episodeCount": 99,
       "name": "Specials",
       "overview": "",
       "posterPath": "/sC00cIGOJY0lzsgZjhzgAWDZSwp.jpg",
@@ -288,11 +410,19 @@
     },
     {
       "airDate": "2026-01-09",
-      "episodeCount": 11,
+      "episodeCount": 12,
       "name": "2026 Hunts",
       "overview": "",
       "posterPath": null,
       "seasonNumber": 6
+    },
+    {
+      "airDate": "2027-01-07",
+      "episodeCount": 1,
+      "name": "2027 Hunts",
+      "overview": "",
+      "posterPath": null,
+      "seasonNumber": 7
     }
   ],
   "status": "Returning Series",
@@ -304,14 +434,20 @@
   "videos": [
     {
       "key": "NKU86mmFtFM",
+      "language": "en",
       "name": "Ghost Files • Trailer",
       "official": false,
+      "publishedAt": "2022-09-16T19:00:10.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "hcBYV26XcaA",
+      "language": "en",
       "name": "Ryan And Shane New Ghost Hunting Show - Ghost Files Teaser",
       "official": false,
+      "publishedAt": "2021-12-08T18:00:13.000Z",
+      "size": 1080,
       "type": "Teaser"
     }
   ],

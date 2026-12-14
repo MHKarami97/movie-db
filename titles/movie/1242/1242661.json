@@ -60,6 +60,18 @@
       "id": 3765903,
       "name": "Melissa Dalton",
       "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6493265,
+      "name": "Naomi Kawase",
+      "profilePath": null
+    },
+    {
+      "character": "Supermarket Manager",
+      "id": 2725645,
+      "name": "Timothy Lone",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -124,7 +136,108 @@
   "externalIds": {
     "imdbId": "tt35528069"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [
+      "/n5iNpviRswqYQUldAE9nQlGbSII.jpg",
+      "/uKQ7sKRiyQQpHSUNu2c9vwYosBq.jpg",
+      "/3zDzfjHTe01F3CJz6iIzcX2bjlx.jpg",
+      "/5O5YTI7YncRydfZzy3DACMKTsfh.jpg",
+      "/6cEIZvhyLA40klJCYIDYL454yFb.jpg",
+      "/vN9OnH1r2E5mC3ycRBAvdVd0uXW.jpg",
+      "/3p58H6dtngVRd2PtWy5suiVvI1X.jpg",
+      "/oARPkDEvVpcrZfYotChUSSSRoJh.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "David Verbeek"
+    ],
+    "homepage": "https://www.lemmingfilm.com/productions/the-wolf-the-fox-the-leopard",
+    "networks": [],
+    "posters": [
+      "/8kUudENVMq5zkIIBpcZmnSqzs3s.jpg",
+      "/vNuVEZEN0zDsSnK3JwEIv9ps28R.jpg",
+      "/7JOic2Yv1Aadd09rt9vCF9V5FG1.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 666243,
+        "posterPath": "/3sLz2yv6vBDWqBbd8rdnNeoJ2kJ.jpg",
+        "title": "The Witcher: Nightmare of the Wolf",
+        "type": "movie"
+      },
+      {
+        "id": 329004,
+        "posterPath": "/hd491WgKPxeQus2LnvFbYmyUFmt.jpg",
+        "title": "The Survivalist",
+        "type": "movie"
+      },
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 23305,
+        "posterPath": "/wXYKA6s6iFSYerh0nwb2zySFKvB.jpg",
+        "title": "The Warrior",
+        "type": "movie"
+      },
+      {
+        "id": 50380,
+        "posterPath": "/5nWDXa8zOK0Jf2dVjBtUgmsw8fs.jpg",
+        "title": "Lockdown",
+        "type": "movie"
+      },
+      {
+        "id": 1036561,
+        "posterPath": "/67ZsRKbItt6B1yHlsJKgfPWOyuJ.jpg",
+        "title": "Shadow Master",
+        "type": "movie"
+      },
+      {
+        "id": 28054,
+        "posterPath": "/vydIE7nizxO04ER9EcDdbdaHh8c.jpg",
+        "title": "Suburbia",
+        "type": "movie"
+      },
+      {
+        "id": 13072,
+        "posterPath": "/jTmCII6EnK1h0nLPusWvQnp9QTa.jpg",
+        "title": "Brooklyn Rules",
+        "type": "movie"
+      },
+      {
+        "id": 11009,
+        "posterPath": "/ylA7E5Md21aqgzxbwa2dFxX8LKV.jpg",
+        "title": "Saturday Night Fever",
+        "type": "movie"
+      },
+      {
+        "id": 341287,
+        "posterPath": "/a5VZBFNObZQiuKkzAarrQ2R91EA.jpg",
+        "title": "Breath",
+        "type": "movie"
+      },
+      {
+        "id": 799546,
+        "posterPath": "/e0vrbTmTf2ZcW5CIS9qJ8FDbsU9.jpg",
+        "title": "Luckiest Girl Alive",
+        "type": "movie"
+      },
+      {
+        "id": 436932,
+        "posterPath": "/kvL3CZRILLJ9STxRadGXI0MOeac.jpg",
+        "title": "Jawbone",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "David Verbeek"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": null,
   "genres": [
     {
@@ -137,7 +250,15 @@
     }
   ],
   "id": 1242661,
-  "keywords": [],
+  "keywords": [
+    "wolf",
+    "fox",
+    "leopard",
+    "woods",
+    "savior",
+    "wolves",
+    "girl"
+  ],
   "languages": [
     {
       "code": "en",
@@ -148,9 +269,36 @@
       "name": "Japanese"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Jessica Reynolds",
+      "Nicholas Pinnock",
+      "Marie Jung"
+    ],
+    "awards": "1 nomination total",
+    "country": "Netherlands, Luxembourg, Ireland, Croatia, Taiwan, Belgium, Finland",
+    "director": "David Verbeek",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt35528069",
+    "imdbRating": 6,
+    "imdbVotes": 186,
+    "language": "English, Japanese",
+    "plot": "When a girl raised by wolves is found in the woods, she must learn to forge her own path as those around her try to exploit her for their own purposes.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTNiZjQ3NGQtZGRlZS00Mzc2LWJkNDEtMDIwYTQ2ZWU4MTYxXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "released": "16 Apr 2026",
+    "runtimeMinutes": 120,
+    "writers": [
+      "David Verbeek"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "The Wolf, the Fox, and the Leopard",
   "overview": "When a girl raised by wolves is found in the woods, she is subjected to a series of tests and examinations in a lab. After two environmentalists free her because they see her as a potential saviour of the world, she must learn to stand on her own two feet and make her own choices",
-  "popularity": 1.3826,
+  "popularity": 0.9366,
   "posterPath": "/8kUudENVMq5zkIIBpcZmnSqzs3s.jpg",
   "primaryTrailer": {
     "key": "jK65rL_eh6g",
@@ -190,7 +338,7 @@
     }
   },
   "runtime": 124,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

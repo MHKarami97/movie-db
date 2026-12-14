@@ -5,7 +5,22 @@
   "countries": [],
   "digitalDate": "2025-08-13",
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 89,
+    "lastAirDate": "2026-10-21",
+    "networks": [],
+    "posters": [
+      "/7nDVtR68IOPcNuPgDd5M3lzy0Jm.jpg"
+    ],
+    "recommendations": [],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [],
   "id": 307069,
@@ -13,29 +28,30 @@
   "languages": [
     {
       "code": "zh",
-      "name": "Mandarin"
+      "name": "Chinese"
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-28",
-    "episodeNumber": 64,
-    "id": 6731000,
-    "name": "Episode 64",
+    "airDate": "2026-12-16",
+    "episodeNumber": 71,
+    "id": 6731007,
+    "name": "Episode 71",
     "overview": "",
     "seasonNumber": 1
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-04",
-    "episodeNumber": 65,
-    "id": 6731001,
-    "name": "Episode 65",
+    "airDate": "2026-12-23",
+    "episodeNumber": 72,
+    "id": 6731008,
+    "name": "Episode 72",
     "overview": "",
     "seasonNumber": 1
   },
   "originalTitle": "鲜衣怒马少年郎",
   "overview": "",
-  "popularity": 0.0812,
+  "popularity": 0.2643,
   "posterPath": "/7nDVtR68IOPcNuPgDd5M3lzy0Jm.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -74,7 +90,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2025-08-13",

@@ -120,6 +120,14 @@
         "overview": "",
         "stillPath": "/o29lisprYYykklukbHJyui2bDuF.jpg",
         "voteAverage": 0
+      },
+      {
+        "airDate": "2027-01-05",
+        "episodeNumber": 14,
+        "name": "Episode 14",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
       }
     ]
   },
@@ -127,7 +135,102 @@
     "imdbId": "tt16259084",
     "wikidataId": "Q28496859"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/vHeE4r2hM4R2daQHRKSveJOF2vG.jpg",
+      "/pjP81LnQuodVIe9nUYcTrnwvOdp.jpg",
+      "/rZR6X66NleclPuB5HzwI7z7A7Zv.jpg",
+      "/urpwE1yU6MwfO7o4kpcKtTXPwpr.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 942,
+    "homepage": "https://ici.radio-canada.ca/tele/la-facture/site",
+    "lastAirDate": "2026-10-20",
+    "networks": [
+      "ICI Radio-Canada Télé",
+      "ICI TOU.TV"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 4498,
+        "posterPath": "/7P7vi7RIn5qthQAZrOBIu8zA3pg.jpg",
+        "title": "Top Gear",
+        "type": "tv"
+      },
+      {
+        "id": 105288,
+        "posterPath": "/eGGHsfDkZXek0qGJ1wsuoVzHEOh.jpg",
+        "title": "Down to Earth with Zac Efron",
+        "type": "tv"
+      },
+      {
+        "id": 116156,
+        "posterPath": "/5jr6ulNc6u613cmT7di7MtfusjC.jpg",
+        "title": "Planet Earth III",
+        "type": "tv"
+      },
+      {
+        "id": 31677,
+        "posterPath": "/g1CdZEUcnVYypLOp8cfb7W9mSp2.jpg",
+        "title": "30 for 30",
+        "type": "tv"
+      },
+      {
+        "id": 1749,
+        "posterPath": "/jO3DKZyiEWQsEE6ji7IXwobDnl8.jpg",
+        "title": "How It's Made",
+        "type": "tv"
+      },
+      {
+        "id": 1181,
+        "posterPath": "/lEnbc7LXmutB4am7XovZDPd5esT.jpg",
+        "title": "American Experience",
+        "type": "tv"
+      },
+      {
+        "id": 9311,
+        "posterPath": "/clHF8luMdEHSNkyv5bTp5bzXhRG.jpg",
+        "title": "Seconds from Disaster",
+        "type": "tv"
+      },
+      {
+        "id": 3956,
+        "posterPath": "/v7vzsmEDVDzUgEuiMAMRdyh0abW.jpg",
+        "title": "Who Do You Think You Are?",
+        "type": "tv"
+      },
+      {
+        "id": 4199,
+        "posterPath": "/su1CZwwZ7lx2RQvBIsijOcoXV9s.jpg",
+        "title": "MegaStructures",
+        "type": "tv"
+      },
+      {
+        "id": 229516,
+        "posterPath": "/2MKY8LIUIXPNUHIWneadd5dqPXF.jpg",
+        "title": "Superpowered: The DC Story",
+        "type": "tv"
+      },
+      {
+        "id": 21145,
+        "posterPath": "/lM2O6k77POzauRNR6iAcOFZKwqY.jpg",
+        "title": "Natural World",
+        "type": "tv"
+      },
+      {
+        "id": 213193,
+        "posterPath": "/ajJl0eZfZCxeWiPoudfu4PgCAO4.jpg",
+        "title": "FIFA Uncovered",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 32,
+    "writers": []
+  },
+  "fetchedAt": 1798135887399,
   "gapDays": null,
   "genres": [
     {
@@ -136,7 +239,13 @@
     }
   ],
   "id": 61305,
-  "keywords": [],
+  "keywords": [
+    "consumerism",
+    "injustice",
+    "consumer affairs",
+    "consumer magazine",
+    "legal rights"
+  ],
   "languages": [
     {
       "code": "fr",
@@ -174,7 +283,7 @@
   "omdbCheckedAt": 1797133486846,
   "originalTitle": "La facture",
   "overview": "",
-  "popularity": 6.5034,
+  "popularity": 23.0725,
   "posterPath": "/auRt0CgKHW20tiHUvsU2LcjmE64.jpg",
   "primaryTrailer": null,
   "rating": 9,
@@ -215,7 +324,7 @@
     }
   },
   "runtime": 22,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1995-09-05",

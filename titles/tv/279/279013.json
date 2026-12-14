@@ -121,7 +121,120 @@
     "imdbId": "tt34467643",
     "wikidataId": "Q132147525"
   },
-  "fetchedAt": 1796691946649,
+  "extra": {
+    "backdrops": [
+      "/eEBoqrOzWzhum0d8Ha8IOKlnFH1.jpg",
+      "/ca3UijLciLkhxXeriCWWbRXN98i.jpg",
+      "/bx3v7OEZqSXjWGhmdf5SZbl6MjS.jpg",
+      "/9ESmbnN7T3dljhsLv6zmHjgYqRH.jpg",
+      "/eRPq6SIehvETJn1qGTh24AZsBSP.jpg",
+      "/oa5KSLnIyvomCavCHsPF5xRuVYE.jpg",
+      "/cskW9fqGHqExkXWJBMbz066ZcZo.jpg",
+      "/7RSTM2kvWWBjouOC89kf0LbsNwI.jpg"
+    ],
+    "certification": "TV-MA",
+    "creators": [
+      "Vera Egito",
+      "Daniel Lieff",
+      "Ullisses Campbell"
+    ],
+    "directors": [
+      "Vera Egito",
+      "Daniel Lieff"
+    ],
+    "episodesCount": 5,
+    "homepage": "https://www.primevideo.com/dp/0LKRLZ249573RKUIA4XOLIH7C6",
+    "lastAirDate": "2025-10-31",
+    "networks": [
+      "Prime Video"
+    ],
+    "posters": [
+      "/caO8S8nBimjUf9oh5zlN9w3SPNC.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 138108,
+        "posterPath": "/p3NIjKPD8sJiy3Q7zQJchobrpYX.jpg",
+        "title": "Hidden Assets",
+        "type": "tv"
+      },
+      {
+        "id": 255570,
+        "posterPath": "/75BwofwAZbf6GlhP2m6NPpP3bW2.jpg",
+        "title": "This City Is Ours",
+        "type": "tv"
+      },
+      {
+        "id": 119845,
+        "posterPath": "/cR0ursLXoT0zfX9XDGAzQRAnK0W.jpg",
+        "title": "Power Book IV: Force",
+        "type": "tv"
+      },
+      {
+        "id": 87773,
+        "posterPath": "/1ZbCq6t1aKssAhFOjvslUpt9W2x.jpg",
+        "title": "The Bay",
+        "type": "tv"
+      },
+      {
+        "id": 85385,
+        "posterPath": "/pecfFki7ADklKNuqMrcBD7U9lWc.jpg",
+        "title": "L.A.'s Finest",
+        "type": "tv"
+      },
+      {
+        "id": 96488,
+        "posterPath": "/oJAvkzejtQzqwsDjkd8Y0m2oDL9.jpg",
+        "title": "Interrogation",
+        "type": "tv"
+      },
+      {
+        "id": 67384,
+        "posterPath": "/b7ygC3GRaq4xc0nkWdGnydtMfvD.jpg",
+        "title": "Goliath",
+        "type": "tv"
+      },
+      {
+        "id": 72742,
+        "posterPath": "/ukrAdTtJHHEaDRUJmi4XYwBUpRu.jpg",
+        "title": "Bad Blood",
+        "type": "tv"
+      },
+      {
+        "id": 4170,
+        "posterPath": "/mnRh1Jcn6KAhgVyfVPDLJwgaOSu.jpg",
+        "title": "Five Days",
+        "type": "tv"
+      },
+      {
+        "id": 153657,
+        "posterPath": "/ge5gFKCO6m7MuGyjwjoGvqo2q2m.jpg",
+        "title": "Bosch: Legacy",
+        "type": "tv"
+      },
+      {
+        "id": 218351,
+        "posterPath": "/9JY9Gza4HQhXjIPXg9uSy8FeiSM.jpg",
+        "title": "The Gold",
+        "type": "tv"
+      },
+      {
+        "id": 1486,
+        "posterPath": "/9w2y0146P5EjLw63FHGWRRpqQ6v.jpg",
+        "title": "21 Jump Street",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 2,
+    "writers": [
+      "Juliana Rosenthal K.",
+      "Ullisses Campbell",
+      "Thays Berbe",
+      "Maria Isabel Iorio"
+    ]
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [
     {
@@ -134,7 +247,10 @@
     }
   ],
   "id": 279013,
-  "keywords": [],
+  "keywords": [
+    "based on true story",
+    "true crime"
+  ],
   "languages": [
     {
       "code": "pt",
@@ -178,8 +294,9 @@
   "omdbCheckedAt": 1797133486846,
   "originalTitle": "Tremembé",
   "overview": "The arrival of Suzane Von Richthofen shakes Tremembé's order, sparking a power struggle with Elize Matsunaga. Jatobá seeks protection, while Nardoni, the Cravinhos brothers, Roger A. and others face internal clashes and defy the system.",
-  "popularity": 4.6894,
+  "popularity": 6.3297,
   "posterPath": "/eVqBFACBpovk0sEtjx3HEb3jOYS.jpg",
+  "primaryTrailer": null,
   "rating": 7.5,
   "regionGaps": {
     "AE": {
@@ -218,7 +335,7 @@
     }
   },
   "runtime": 50,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2025-10-31",

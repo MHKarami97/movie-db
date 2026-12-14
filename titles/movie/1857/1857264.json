@@ -1,5 +1,5 @@
 {
-  "backdropPath": null,
+  "backdropPath": "/sfMbv3M4p9Xt3LA2kx4WPJFmfPo.jpg",
   "cast": [
     {
       "character": "Ludo",
@@ -60,9 +60,43 @@
       "id": 1082378,
       "name": "Frank Delay",
       "profilePath": "/gL289T3LbQXzQF57OaxHvQILAHA.jpg"
+    },
+    {
+      "character": "René",
+      "id": 1318271,
+      "name": "Richard Guedj",
+      "profilePath": "/9qGL2RbwOYoxN8jW4LnsigBEB4K.jpg"
+    },
+    {
+      "character": "la mascotte Juliette",
+      "id": 585702,
+      "name": "Tania Garbarski",
+      "profilePath": "/8NsK6rfJ2I86xInyc1tCatLedlu.jpg"
+    },
+    {
+      "character": "Blanchard, huissier",
+      "id": 544669,
+      "name": "François Bureloup",
+      "profilePath": "/d9I0Qspe7U7V0VO1yMntaRvSG39.jpg"
     }
   ],
-  "companies": [],
+  "companies": [
+    {
+      "id": 44192,
+      "logoPath": null,
+      "name": "Troisième Oeil Story"
+    },
+    {
+      "id": 35953,
+      "logoPath": "/n4OA4cWRIjyGPVz6y7BXydyHSKU.png",
+      "name": "TF1 Production"
+    },
+    {
+      "id": 96635,
+      "logoPath": "/84hTbqG5YDy957A4QgCDInTLysv.png",
+      "name": "B2Films"
+    }
+  ],
   "countries": [
     {
       "code": "FR",
@@ -70,8 +104,101 @@
     }
   ],
   "digitalDate": null,
-  "externalIds": {},
-  "fetchedAt": 1796965654073,
+  "externalIds": {
+    "imdbId": "tt37523903"
+  },
+  "extra": {
+    "backdrops": [
+      "/sfMbv3M4p9Xt3LA2kx4WPJFmfPo.jpg",
+      "/4WC3REp5cnfz2PAOD7CD7EtmEGr.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Philippe Dajoux"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 33871,
+        "posterPath": "/59GoXODSKpd3yMXgM4xXlNmf7jq.jpg",
+        "title": "Merry Christmas, Drake & Josh",
+        "type": "movie"
+      },
+      {
+        "id": 73527,
+        "posterPath": "/ectbHu5dtNFNIgnTAhmyqxG55yo.jpg",
+        "title": "Genius",
+        "type": "movie"
+      },
+      {
+        "id": 50327,
+        "posterPath": "/muzQuNYEQfZEPIN7G5shtKKT3fP.jpg",
+        "title": "To Grandmother's House We Go",
+        "type": "movie"
+      },
+      {
+        "id": 39345,
+        "posterPath": "/35bR7hYwUNzNF0HNFxM3rv5OxtS.jpg",
+        "title": "Casper Meets Wendy",
+        "type": "movie"
+      },
+      {
+        "id": 77982,
+        "posterPath": "/bdc2L2xnH55chbam8bOvxuSDYst.jpg",
+        "title": "Wizards of Waverly Place: Wizard School",
+        "type": "movie"
+      },
+      {
+        "id": 457840,
+        "posterPath": "/82Z6LEnkewH40pv6fa2Ci1CkSnd.jpg",
+        "title": "Psych: The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 111485,
+        "posterPath": "/ogsjMXr9xzi0sZ8BcgiaJAg85n6.jpg",
+        "title": "You Wish!",
+        "type": "movie"
+      },
+      {
+        "id": 178682,
+        "posterPath": "/iWL88DymJrzO6hYI1ykUeUohqef.jpg",
+        "title": "The Wizards Return: Alex vs. Alex",
+        "type": "movie"
+      },
+      {
+        "id": 936061,
+        "posterPath": "/y5HIC0ZdKYYp50frsFXPLG9hGEc.jpg",
+        "title": "Under Wraps 2",
+        "type": "movie"
+      },
+      {
+        "id": 829400,
+        "posterPath": "/9tJRcfdQKmq8krlxeJcQB33lvKA.jpg",
+        "title": "Psych 3: This Is Gus",
+        "type": "movie"
+      },
+      {
+        "id": 1564831,
+        "posterPath": "/bLBhICyMLetKIzLg6rKHiUp9kaL.jpg",
+        "title": "Tombé du ciel",
+        "type": "movie"
+      },
+      {
+        "id": 52955,
+        "posterPath": "/iGweonkq5kDEdK6AiaDZPggNEy6.jpg",
+        "title": "It Was a Short Summer, Charlie Brown",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Charlotte Robb",
+      "Rémi Faure"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -95,12 +222,33 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Caroline Anglade",
+      "Noé Chabbat",
+      "Clair"
+    ],
+    "country": "France",
+    "director": "Philippe Dajoux",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt37523903",
+    "language": "French",
+    "writers": [
+      "Rémi Faure",
+      "Charlotte Robb"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Le Noël sans fin de la famille Berger",
   "overview": "",
-  "popularity": 1.4612,
-  "posterPath": "/8okEcQYCuxKViije3S0kTsImlud.jpg",
+  "popularity": 1.9007,
+  "posterPath": "/uzr3PxGEYhCMz26hyKl3qFYuh7T.jpg",
   "primaryTrailer": null,
-  "rating": 4,
+  "rating": 4.3,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -125,7 +273,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -133,6 +281,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 5,
+  "voteCount": 10,
   "watchProviders": {}
 }

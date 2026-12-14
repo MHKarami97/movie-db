@@ -60,6 +60,36 @@
       "id": 4838634,
       "name": "Anja Verderosa",
       "profilePath": "/g5rC9idxvYjPTlVtkAYwEwYxCVF.jpg"
+    },
+    {
+      "character": "",
+      "id": 6149330,
+      "name": "Vincent Arfa",
+      "profilePath": null
+    },
+    {
+      "character": "Alma",
+      "id": 2477804,
+      "name": "Zoé Garcia",
+      "profilePath": "/alBs6QVCSNvnz4zoHXYRXw1GHYq.jpg"
+    },
+    {
+      "character": "Romain",
+      "id": 5983358,
+      "name": "Louis Andrieu",
+      "profilePath": "/6Bi9nVuiGPR8Vw6iQ3CCAJE9Bi7.jpg"
+    },
+    {
+      "character": "Juliette",
+      "id": 6149337,
+      "name": "Louise Cachat",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 3906350,
+      "name": "Aurore Streich",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -85,7 +115,103 @@
     "imdbId": "tt41662804",
     "wikidataId": "Q140390895"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/kyp1UVDWYGRyTNB60GXhwsesfg7.jpg",
+      "/1cBfxmIqVilYREMQd23Kpq3almZ.jpg",
+      "/wlQN93zV8yrHDAEBtKz2z1uXOAt.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Léopold Kraus"
+    ],
+    "networks": [],
+    "posters": [
+      "/6VSAg5X4plaB9i3DWgtBT2jbxO3.jpg",
+      "/mgkVfPKIbsGA1xcBojVHAuOfaot.jpg",
+      "/bYZQ2yuML95haMaX5ZzapO8gipL.jpg",
+      "/amG80AtfjiwJV93Fb8nA2O9f06w.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 18607,
+        "posterPath": "/5FYt6wuObn6eK9CZWnMq4m2fkEJ.jpg",
+        "title": "Comme t'y es belle !",
+        "type": "movie"
+      },
+      {
+        "id": 41271,
+        "posterPath": "/wFg5csZorNWupAAUiov35BvnvBv.jpg",
+        "title": "Copacabana",
+        "type": "movie"
+      },
+      {
+        "id": 39385,
+        "posterPath": "/z1JRKYnac2SvvQsCbHaVM2E5x0v.jpg",
+        "title": "Would I Lie to You?",
+        "type": "movie"
+      },
+      {
+        "id": 526019,
+        "posterPath": "/yce0CZPWd0GGudksRJi8p4gDj1M.jpg",
+        "title": "Like a Boss",
+        "type": "movie"
+      },
+      {
+        "id": 173185,
+        "posterPath": "/7PbiUzPjM6ZvD9sGppBtdLcDdwx.jpg",
+        "title": "It Boy",
+        "type": "movie"
+      },
+      {
+        "id": 765822,
+        "posterPath": "/8ksyjPxZ3aEgZYQX1Bw1LBkE7ns.jpg",
+        "title": "The Nannies",
+        "type": "movie"
+      },
+      {
+        "id": 44269,
+        "posterPath": "/qDVRDQOvM4aE4UgxMFlS94WvoEo.jpg",
+        "title": "All That Glitters",
+        "type": "movie"
+      },
+      {
+        "id": 57243,
+        "posterPath": "/88875SqNHpwslXXa5WtDA3VnOvn.jpg",
+        "title": "The Women on the 6th Floor",
+        "type": "movie"
+      },
+      {
+        "id": 250349,
+        "posterPath": "/f6qSHIFvo2NhvlbAi8WBehd4Xne.jpg",
+        "title": "Barbecue",
+        "type": "movie"
+      },
+      {
+        "id": 1496491,
+        "posterPath": "/1RYOtCOlAV2Xeztv7nUnbFSYGpr.jpg",
+        "title": "Comédie-Française",
+        "type": "movie"
+      },
+      {
+        "id": 64567,
+        "posterPath": "/tD8zVuSpIfUSjmEZ0UXBeOU9Va8.jpg",
+        "title": "Dead Tired",
+        "type": "movie"
+      },
+      {
+        "id": 521844,
+        "posterPath": "/pUeMpXt2iJIevr8qWq81tpacL2R.jpg",
+        "title": "The Wedding Year",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Léopold Kraus"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -101,9 +227,33 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Abraham Wapler",
+      "Félix Lefebvre",
+      "Raïka Hazanavicius"
+    ],
+    "country": "France",
+    "director": "Léopold Kraus",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "imdbId": "tt41662804",
+    "language": "French, English",
+    "plot": "Follows a beauty influencer who wants to become an actor.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTZiMzM5ZmEtOWU0My00MmM0LThlNmItYzJmOWIwYWRmYjk3XkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "released": "08 Jul 2026",
+    "writers": [
+      "Léopold Kraus"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Microstar",
   "overview": "A struggling beauty influencer, Gabriel Rose dreams of becoming an actor. But he lacks both the talent and the connections. After yet another failed audition, he meets Stanislas, a privileged young man from the upper class, who offers him the chance to launch a jewelry brand. Gabriel sees this as an opportunity to gain access to Parisian high society, where everything seems easy, at least on the surface… Meanwhile, he becomes involved with Pauline, a young political ecology researcher. Torn between two worlds, Gabriel searches for his place between image and reality, the desire for success, and the need for love.",
-  "popularity": 1.334,
+  "popularity": 3.0222,
   "posterPath": "/3Fvq4Lwve1hGM9BepqarlZLLEvN.jpg",
   "primaryTrailer": null,
   "rating": 7,
@@ -131,7 +281,7 @@
   },
   "releaseDates": {},
   "runtime": 87,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

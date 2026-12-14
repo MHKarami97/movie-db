@@ -1,17 +1,59 @@
 {
-  "backdropPath": "/uU5vpF2WQkDaDyJ20fxHDWDlxq7.jpg",
+  "backdropPath": "/xK7mpeqmPMWgtVokTyhLvzCsi3W.jpg",
   "cast": [
     {
-      "character": "Reader (voice over)",
-      "id": 147882,
-      "name": "Maud Wyler",
-      "profilePath": "/mOOZU8SgmuMHTiPJjq8AbcEzcow.jpg"
-    },
-    {
-      "character": "Narrator (voice over)",
+      "character": "Self - Narrator (voice)",
       "id": 237876,
       "name": "Sarah-Jane Sauvegrain",
       "profilePath": "/g0jhgPHkaziDzqODpbGs8Fr3w3W.jpg"
+    },
+    {
+      "character": "Excerpts Reader (voice)",
+      "id": 147882,
+      "name": "Maud Wyler",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 6695787,
+      "name": "Stéphanie Genand",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 6695797,
+      "name": "Clara Serra",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 6752318,
+      "name": "Alyce Mahon",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 6695802,
+      "name": "Pierre Serna",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 2916482,
+      "name": "Claire Lesage",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 6150389,
+      "name": "Éric Marty",
+      "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 2868465,
+      "name": "Angélica Liddell",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -48,13 +90,123 @@
     }
   ],
   "digitalDate": null,
-  "externalIds": {},
-  "fetchedAt": 1795640243421,
+  "externalIds": {
+    "imdbId": "tt52803667"
+  },
+  "extra": {
+    "backdrops": [
+      "/xK7mpeqmPMWgtVokTyhLvzCsi3W.jpg",
+      "/l4H2f5gU4vGyiL5XgQy2jnmaodw.jpg",
+      "/yO2V10H7wt2qluKq3oa27nSKw2t.jpg",
+      "/jIDXXBqeCzf5IXHyrxdiOGkKEmE.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Aurélien Guégan",
+      "Margaux Leridon"
+    ],
+    "homepage": "https://www.solentproduction.com/catalogue-2/le-marquis-de-sade-ou-les-malheurs-de-justine",
+    "networks": [],
+    "posters": [
+      "/aKysIrCrN1dsUUU8WrbzeEnVow8.jpg",
+      "/pDO9fPyqPdGlpDuk3TjxoCyyl0W.jpg",
+      "/l8jpWb5JULIbV1E4GPueeBksps5.jpg",
+      "/jKl7jvcIYc35Lf4W4o4HyRogQTX.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 489493,
+        "posterPath": "/eq3XfoAGzKGPeXWrPhUiKXyodo9.jpg",
+        "title": "Titanic: 20 Years Later with James Cameron",
+        "type": "movie"
+      },
+      {
+        "id": 14463,
+        "posterPath": "/fOzc4vwTG9d9tlhX6EyPHu3cuiq.jpg",
+        "title": "Alone in the Wilderness",
+        "type": "movie"
+      },
+      {
+        "id": 259910,
+        "posterPath": "/41Ke02UzYoPsiTc3YbomPGiQKMl.jpg",
+        "title": "Marvel Studios: Assembling a Universe",
+        "type": "movie"
+      },
+      {
+        "id": 42044,
+        "posterPath": "/8hr8NdnMygKF2Mbu3eDDQCB5lKg.jpg",
+        "title": "Shoah",
+        "type": "movie"
+      },
+      {
+        "id": 595841,
+        "posterPath": "/jafF7jcl116rzohZydL1VfK1y2e.jpg",
+        "title": "Making Waves: The Art of Cinematic Sound",
+        "type": "movie"
+      },
+      {
+        "id": 26408,
+        "posterPath": "/prfxsyG4SnlnqqulavCJ4RksFUA.jpg",
+        "title": "The War Room",
+        "type": "movie"
+      },
+      {
+        "id": 189215,
+        "posterPath": "/qGiBpv3qKlJtBHA17xymVdN3U44.jpg",
+        "title": "The Untold History Of The United States",
+        "type": "movie"
+      },
+      {
+        "id": 430156,
+        "posterPath": "/2n2urwABiQ94z0DnifiHF9bKgQk.jpg",
+        "title": "David Bowie: The Last Five Years",
+        "type": "movie"
+      },
+      {
+        "id": 86522,
+        "posterPath": "/eAGqQfo35YrLueDO8onF1D89i9n.jpg",
+        "title": "Louis Theroux: The Ultra Zionists",
+        "type": "movie"
+      },
+      {
+        "id": 801609,
+        "posterPath": "/roxYNparP9xvJ0YnVjrXk978kDO.jpg",
+        "title": "Oprah with Meghan and Harry: A CBS Primetime Special",
+        "type": "movie"
+      },
+      {
+        "id": 191720,
+        "posterPath": "/maxjevZcGbfrp55XRk4gcZGeJVd.jpg",
+        "title": "Jodorowsky's Dune",
+        "type": "movie"
+      },
+      {
+        "id": 848981,
+        "posterPath": "/t9otj0gqMwum9AzWslKNWhnQ5Mn.jpg",
+        "title": "9/11: Inside the President's War Room",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Aurélien Guégan",
+      "Margaux Leridon"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
       "id": 99,
       "name": "Documentary"
+    },
+    {
+      "id": 36,
+      "name": "History"
+    },
+    {
+      "id": 10770,
+      "name": "TV Movie"
     }
   ],
   "id": 1840639,
@@ -67,13 +219,18 @@
     {
       "code": "en",
       "name": "English"
+    },
+    {
+      "code": "es",
+      "name": "Spanish"
     }
   ],
   "originalTitle": "Le marquis de Sade ou les malheurs de Justine",
-  "overview": "",
-  "popularity": 0.7442,
-  "posterPath": "/qH1bM0o9HzENCvd1186eHB1FxPV.jpg",
-  "rating": 0,
+  "overview": "The story behind the creation of Justine, the scandalous novel that the infamous Marquis de Sade (1740–1814), a delighted perpetrator of all manner of excesses, both real and imagined, wrote during his imprisonment in the Bastille in 1787 and whose first version he managed to publish in 1791.",
+  "popularity": 2.2833,
+  "posterPath": "/aKysIrCrN1dsUUU8WrbzeEnVow8.jpg",
+  "primaryTrailer": null,
+  "rating": 7.2,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -97,15 +254,15 @@
     }
   },
   "releaseDates": {},
-  "runtime": null,
-  "schemaVersion": 2,
-  "status": "In Production",
+  "runtime": 54,
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
-  "title": "Le marquis de Sade ou les malheurs de Justine",
+  "title": "The Marquis de Sade and the “Justine” Scandal",
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 0,
+  "voteCount": 2,
   "watchProviders": {}
 }

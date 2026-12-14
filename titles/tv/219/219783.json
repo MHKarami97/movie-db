@@ -279,13 +279,89 @@
         "overview": "",
         "stillPath": null,
         "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-27",
+        "episodeNumber": 33,
+        "name": "Episode 33",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-04",
+        "episodeNumber": 34,
+        "name": "Episode 34",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-11",
+        "episodeNumber": 35,
+        "name": "Episode 35",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-18",
+        "episodeNumber": 36,
+        "name": "Episode 36",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
       }
     ]
   },
   "externalIds": {
     "instagramId": "theseasons2023"
   },
-  "fetchedAt": 1795373734473,
+  "extra": {
+    "backdrops": [
+      "/cSGIZSkGEKxZD2HWWu1kgFnXXoU.jpg",
+      "/3SL0DOOBrb8C03I8IfSSs9Tk1Ov.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 168,
+    "homepage": "https://program.kbs.co.kr/2tv/enter/theseasons/pc/index.html",
+    "lastAirDate": "2026-11-20",
+    "networks": [
+      "KBS2"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 42021,
+        "posterPath": "/wEsDfVvYNsAgmJeynSQGuLKyhcJ.jpg",
+        "title": "Talking Dead",
+        "type": "tv"
+      },
+      {
+        "id": 14544,
+        "posterPath": "/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+        "title": "Koffee with Karan",
+        "type": "tv"
+      },
+      {
+        "id": 68597,
+        "posterPath": "/zKahWiEtLRKC4lxeVPyPkNaTirO.jpg",
+        "title": "Martha & Snoop's Potluck Dinner Party",
+        "type": "tv"
+      },
+      {
+        "id": 80865,
+        "posterPath": "/aauFzhjAGSemDpDBSmWDJpkeQiw.jpg",
+        "title": "13 Reasons Why: Beyond the Reasons",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 9,
+    "writers": []
+  },
+  "fetchedAt": 1797885701552,
   "gapDays": null,
   "genres": [
     {
@@ -294,7 +370,15 @@
     }
   ],
   "id": 219783,
-  "keywords": [],
+  "keywords": [
+    "talk show",
+    "musician",
+    "concert",
+    "live music",
+    "k-pop",
+    "late-night show",
+    "music show"
+  ],
   "languages": [
     {
       "code": "ko",
@@ -302,18 +386,19 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-11-20",
-    "episodeNumber": 32,
-    "id": 8154269,
-    "name": "Episode 32",
+    "airDate": "2026-12-18",
+    "episodeNumber": 36,
+    "id": 8293576,
+    "name": "Episode 36",
     "overview": "",
     "seasonNumber": 9
   },
   "nextEpisodeToAir": null,
   "originalTitle": "더 시즌즈",
   "overview": "",
-  "popularity": 38.1603,
+  "popularity": 35.9225,
   "posterPath": "/5WUFnTXfJkadGV5Ho5JzhdZ3sH0.jpg",
+  "primaryTrailer": null,
   "rating": 7.5,
   "regionGaps": {
     "AE": {
@@ -352,7 +437,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2024-09-20",
@@ -428,7 +513,7 @@
     },
     {
       "airDate": "2026-03-27",
-      "episodeCount": 32,
+      "episodeCount": 36,
       "name": "Season 9",
       "overview": "",
       "posterPath": "/1SGB23LR7QVQKWgD3KksS20aMGc.jpg",

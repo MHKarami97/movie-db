@@ -62,7 +62,96 @@
     "imdbId": "tt38907461",
     "instagramId": "kadimmavi.film"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Emir Ziyalar"
+    ],
+    "homepage": "https://kadimmavi.com/",
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 423087,
+        "posterPath": "/wgHFllRwPp5CUVbWNmQGX6lRBWt.jpg",
+        "title": "6 Below: Miracle on the Mountain",
+        "type": "movie"
+      },
+      {
+        "id": 899294,
+        "posterPath": "/5NpXoAi3nEQkEgLO09nmotPfyNa.jpg",
+        "title": "Frank and Penelope",
+        "type": "movie"
+      },
+      {
+        "id": 287084,
+        "posterPath": "/dHXH9Gzk14am6KFFG7B3W60P5R4.jpg",
+        "title": "The Town That Dreaded Sundown",
+        "type": "movie"
+      },
+      {
+        "id": 19345,
+        "posterPath": "/iAlUN6XFuvSz1it58aH2cuEITrt.jpg",
+        "title": "Black Widow",
+        "type": "movie"
+      },
+      {
+        "id": 225285,
+        "posterPath": "/uqQT68BJ2Skiuk5S2elmvAijmfJ.jpg",
+        "title": "Blackwood",
+        "type": "movie"
+      },
+      {
+        "id": 1142414,
+        "posterPath": "/46Um9OTHNA390mMxwpSSc2m35Zp.jpg",
+        "title": "Cheat",
+        "type": "movie"
+      },
+      {
+        "id": 470897,
+        "posterPath": "/uImgUgcjzczbDixvoDQ0Tqrg2lj.jpg",
+        "title": "Strange but True",
+        "type": "movie"
+      },
+      {
+        "id": 1018247,
+        "posterPath": "/x3G3CCvLYy4EoLuhuUB9YlReFIN.jpg",
+        "title": "MK Ultra",
+        "type": "movie"
+      },
+      {
+        "id": 1128377,
+        "posterPath": "/rnrrZfFiUIpL00wUh15OBKStnDD.jpg",
+        "title": "In Cold Light",
+        "type": "movie"
+      },
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 1145725,
+        "posterPath": "/pYrmTaOnMgvS59OKSxkCSrhISoL.jpg",
+        "title": "Tyler Perry's Duplicity",
+        "type": "movie"
+      },
+      {
+        "id": 846956,
+        "posterPath": "/gMtIlf5hq9RwiUtq8dFdrX8aRGK.jpg",
+        "title": "Rogue Agent",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Emir Ziyalar",
+      "Doruk Kumkumoğlu"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -78,9 +167,36 @@
       "name": "Turkish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Umut Aksoy",
+      "Tülin Özen",
+      "Baris Kolik"
+    ],
+    "awards": "5 wins total",
+    "country": "Turkey",
+    "director": "Emir Ziyalar",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Mystery",
+      "Thriller"
+    ],
+    "imdbId": "tt38907461",
+    "language": "Turkish, Greek, Ancient (to 1453)",
+    "plot": "Two months after a fatal accident on the open sea, a fisherman returns home completely unharmed, only to find himself navigating a dark reality built by his own fractured mind.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjFmNWUwY2ItNDg0YS00MzQxLWJjZTMtYmE0YzA4ZjAwYTUxXkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+    "released": "28 Oct 2026",
+    "runtimeMinutes": 73,
+    "writers": [
+      "Doruk Kumkumoglu",
+      "Emir Ziyalar"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Kadim Mavi",
   "overview": "Kenan Yelkıran, a solitary fisherman whose boat was seized due to his debts, goes missing in the heart of a deadly storm. When he washes ashore two months later—his mind a vast, empty void—the town receives him with a dark and unsettling suspicion. As Kenan struggles to piece together his shattered sense of reality, the cursed spirits of ancient times and the ceaseless whispers of the sea begin to haunt his mind. The time has finally come: Kenan must confront the terrifying secret buried deep within his own consciousness and put an end to this age-old cycle of sin.",
-  "popularity": 1.4065,
+  "popularity": 1.034,
   "posterPath": "/Q1jDfK7u606lipvKqkJbqGCvc1.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -108,7 +224,7 @@
   },
   "releaseDates": {},
   "runtime": 73,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

@@ -50,7 +50,98 @@
   "externalIds": {
     "imdbId": "tt49042398"
   },
-  "fetchedAt": 1796806922997,
+  "extra": {
+    "backdrops": [
+      "/rQGzDoCtBUN7v6EZ3mKNWJrPr6b.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Patricia Cuffie-Jones"
+    ],
+    "networks": [],
+    "posters": [
+      "/wdcyncF2A9GZZXQ3wv4RVt7ZmaC.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 718840,
+        "posterPath": "/qVFfofTQCaoru8oiaOGW0G4YSwQ.jpg",
+        "title": "A Nice Girl Like You",
+        "type": "movie"
+      },
+      {
+        "id": 35122,
+        "posterPath": "/bOWEOuOi6AHKYHmlUi5vqK4t0J5.jpg",
+        "title": "Splendor",
+        "type": "movie"
+      },
+      {
+        "id": 1028938,
+        "posterPath": "/f8D6dobydMiuabqRDQi0598ghc4.jpg",
+        "title": "A Hollywood Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 1319504,
+        "posterPath": "/nQ5q2QhlekcUFrU2fWXCGJMVHRO.jpg",
+        "title": "Boot Camp",
+        "type": "movie"
+      },
+      {
+        "id": 635885,
+        "posterPath": "/fMHw1PC2nHMicGURcb6ORtc7Zqa.jpg",
+        "title": "Feast of the Seven Fishes",
+        "type": "movie"
+      },
+      {
+        "id": 1181678,
+        "posterPath": "/6PQJsmuvSMZQMmlJfTpjIkrizUh.jpg",
+        "title": "¿Quieres ser mi hijo?",
+        "type": "movie"
+      },
+      {
+        "id": 803104,
+        "posterPath": "/mpwXOeSSQdBjUpyQqf6YHYbSTFO.jpg",
+        "title": "Sex Appeal",
+        "type": "movie"
+      },
+      {
+        "id": 24014,
+        "posterPath": "/yzBniSVhbXrGTRmyAH0k276NFzJ.jpg",
+        "title": "Let's Make Love",
+        "type": "movie"
+      },
+      {
+        "id": 936960,
+        "posterPath": "/26RZloFHUyc0GTsybmnUPpSCPHb.jpg",
+        "title": "Christmas with You",
+        "type": "movie"
+      },
+      {
+        "id": 635012,
+        "posterPath": "/OyKfblQX6SR2rL6R26g5eYCLHq.jpg",
+        "title": "Long Weekend",
+        "type": "movie"
+      },
+      {
+        "id": 1618945,
+        "posterPath": "/9wBzRaeWfELNOPmcvOVTmB3kDEl.jpg",
+        "title": "Yoh! Bestie",
+        "type": "movie"
+      },
+      {
+        "id": 30528,
+        "posterPath": "/qMAvEXDLLhIKJzCSiMUgn1ypsO4.jpg",
+        "title": "Bye Bye Love",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Andrea Reindl"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -65,11 +156,44 @@
   "id": 1864114,
   "keywords": [],
   "languages": [],
+  "omdb": {
+    "actors": [
+      "Debbie Allen",
+      "Dillion Blake Allen",
+      "Chloe Arnold"
+    ],
+    "country": "United States",
+    "director": "Patricia Cuffie-Jones",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Romance"
+    ],
+    "imdbId": "tt49042398",
+    "imdbRating": 7.7,
+    "imdbVotes": 29,
+    "language": "English",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTE0ZDY4YzItNWJkZS00Mzg3LWFjZWUtNTcxM2YxYTVjMDA2XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "released": "05 Dec 2026",
+    "writers": [
+      "Andrea Reindl"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Tapping into Christmas",
   "overview": "After her New York theater career stalls, Jeni Walker returns home to Memphis for the holidays, only to discover that Heritage House—the beloved community theater where she grew up dancing—is on the verge of closing. Determined to keep its legacy alive, Jeni teams up with her sisters, Cora and Mable, to organize a dazzling holiday tap showcase. Along the way, she finds unexpected inspiration, reconnects with her roots, and sparks a romance with a soulful local musician.",
-  "popularity": 1.0842,
+  "popularity": 1.8553,
   "posterPath": "/wdcyncF2A9GZZXQ3wv4RVt7ZmaC.jpg",
-  "rating": 0,
+  "primaryTrailer": {
+    "key": "77AAcZWtCUY",
+    "language": "en",
+    "name": "Official Trailer: Tapping Into Christmas | OWN for the Holidays | OWN",
+    "official": true,
+    "publishedAt": "2026-10-13",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 9,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -98,7 +222,7 @@
     }
   },
   "runtime": 83,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -108,11 +232,49 @@
   "videos": [
     {
       "key": "77AAcZWtCUY",
+      "language": "en",
       "name": "Official Trailer: Tapping Into Christmas | OWN for the Holidays | OWN",
       "official": true,
+      "publishedAt": "2026-10-13",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 0,
-  "watchProviders": {}
+  "voteCount": 1,
+  "watchProviders": {
+    "US": {
+      "ads": [],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 1825,
+          "logoPath": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+          "name": "HBO Max Amazon Channel"
+        },
+        {
+          "id": 2383,
+          "logoPath": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name": "Philo"
+        },
+        {
+          "id": 584,
+          "logoPath": "/52htht83nlt2aAobIug88TeiWvO.png",
+          "name": "Discovery+ Amazon Channel"
+        },
+        {
+          "id": 1899,
+          "logoPath": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "name": "HBO Max"
+        },
+        {
+          "id": 520,
+          "logoPath": "/tHseJEgZaUdVlLtBpOGmKPfzbQ8.png",
+          "name": "Discovery +"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1864114-tapping-into-christmas/watch?locale=US",
+      "rent": []
+    }
+  }
 }

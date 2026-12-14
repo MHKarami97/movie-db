@@ -11,7 +11,95 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "budget": 500,
+    "creators": [],
+    "directors": [
+      "Enzo Careglio"
+    ],
+    "networks": [],
+    "posters": [
+      "/c6F5HMsg7m63dexYLmVL5mWqrSl.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 44164,
+        "posterPath": "/7iRACW1bYueLZJ7CpyWMJgB1Ta4.jpg",
+        "title": "Chaos",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 29989,
+        "posterPath": "/lRKQ0CXJF1cIO1kc2XqdWptbaAX.jpg",
+        "title": "Skin",
+        "type": "movie"
+      },
+      {
+        "id": 343795,
+        "posterPath": "/e3LKk8UdDyXDkov9k8iP2JJNChi.jpg",
+        "title": "90 Minutes in Heaven",
+        "type": "movie"
+      },
+      {
+        "id": 317182,
+        "posterPath": "/a5XHo7MQgX3V7nNlEnl5gwZURDL.jpg",
+        "title": "Doctor Who: Last Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 151826,
+        "posterPath": "/fyZ6OW6750keTIftUWwFuPa4uCN.jpg",
+        "title": "The Man Who Laughs",
+        "type": "movie"
+      },
+      {
+        "id": 615466,
+        "posterPath": "/4QIpIHoYdlt9ekD6mSIxe0FylpR.jpg",
+        "title": "All Together Now",
+        "type": "movie"
+      },
+      {
+        "id": 544415,
+        "posterPath": "/416Pzzz2xzkSEOdiGMz1EOrKcBm.jpg",
+        "title": "Tigertail",
+        "type": "movie"
+      },
+      {
+        "id": 1108336,
+        "posterPath": "/eEF2q2e3vntpKsHa4hQfaF0CVR8.jpg",
+        "title": "Wild Diamond",
+        "type": "movie"
+      },
+      {
+        "id": 582881,
+        "posterPath": "/djd3QU6ThcDSOEGMuUl1h1Am8sN.jpg",
+        "title": "The Swallows of Kabul",
+        "type": "movie"
+      },
+      {
+        "id": 59346,
+        "posterPath": "/wI56k9xKYni8Tan1iq2HCHHFpbX.jpg",
+        "title": "Darling",
+        "type": "movie"
+      },
+      {
+        "id": 669666,
+        "posterPath": "/jNhATWlOG7uUWzZOETLfEbXUkw4.jpg",
+        "title": "Home",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -20,7 +108,11 @@
     }
   ],
   "id": 1802609,
-  "keywords": [],
+  "keywords": [
+    "buddhism",
+    "pali",
+    "tipitaka"
+  ],
   "languages": [
     {
       "code": "fr",
@@ -33,8 +125,9 @@
   ],
   "originalTitle": "La Kora",
   "overview": "",
-  "popularity": 0.1,
+  "popularity": 0.0976,
   "posterPath": "/c6F5HMsg7m63dexYLmVL5mWqrSl.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -60,7 +153,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Planned",
   "tagline": "",
   "theatricalDate": null,

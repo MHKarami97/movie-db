@@ -11,7 +11,96 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Noor Ali"
+    ],
+    "networks": [],
+    "posters": [
+      "/9nMSLyCMDyHSZINPop6ICnzaV5P.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 258514,
+        "posterPath": "/soGsCeYNpq2OcdUrB4th1h1wwd.jpg",
+        "title": "Van Gogh: Painted with Words",
+        "type": "movie"
+      },
+      {
+        "id": 913838,
+        "posterPath": "/xgTyGlmOYnDwUugITwd8MY5AQ5F.jpg",
+        "title": "All That Breathes",
+        "type": "movie"
+      },
+      {
+        "id": 23676,
+        "posterPath": "/yxIKQ2MeZAYiZ5lbJyYrNmXf7Dy.jpg",
+        "title": "Ten Minutes Older: The Trumpet",
+        "type": "movie"
+      },
+      {
+        "id": 413834,
+        "posterPath": "/wGFrecdZaWHARMkRD7sr11mWo2T.jpg",
+        "title": "Gringo: The Dangerous Life of John McAfee",
+        "type": "movie"
+      },
+      {
+        "id": 66150,
+        "posterPath": "/g4Kze731McN2WkcN0OLwi1CMa8u.jpg",
+        "title": "Life in a Day",
+        "type": "movie"
+      },
+      {
+        "id": 482806,
+        "posterPath": "/fDNeVq8JJq7BWxVuKnzQ84e88Xw.jpg",
+        "title": "Wormwood",
+        "type": "movie"
+      },
+      {
+        "id": 8940,
+        "posterPath": "/ektR7eqmndjaYlYPciy4tJfrgh7.jpg",
+        "title": "Tyson",
+        "type": "movie"
+      },
+      {
+        "id": 1168709,
+        "posterPath": "/hWRKHXKfu2WJGICdVpKZ0jEKsbp.jpg",
+        "title": "Einstein and the Bomb",
+        "type": "movie"
+      },
+      {
+        "id": 585530,
+        "posterPath": "/aEVsjuELwDr11eZ0iK39eQ8Ltcn.jpg",
+        "title": "Showbiz Kids",
+        "type": "movie"
+      },
+      {
+        "id": 28227,
+        "posterPath": "/gM3uukXhkDkfK5qNqg4IM8UWlvp.jpg",
+        "title": "Collapse",
+        "type": "movie"
+      },
+      {
+        "id": 20110,
+        "posterPath": "/os5iwmKFD2Q1b66zeBa8nkDOXkR.jpg",
+        "title": "Ashes and Snow",
+        "type": "movie"
+      },
+      {
+        "id": 1435,
+        "posterPath": "/7zeQapdvD8poOizcaHwzmPxN9Km.jpg",
+        "title": "Tarnation",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Noor Ali"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -28,7 +117,9 @@
     }
   ],
   "id": 1803710,
-  "keywords": [],
+  "keywords": [
+    "public interest"
+  ],
   "languages": [
     {
       "code": "ur",
@@ -41,8 +132,9 @@
   ],
   "originalTitle": "An Examination of A Matter of Public Interest by Azmat Ali",
   "overview": "An elite family from Karachi spirals into a public scandal, when the woman shares a video on social media accusing her ex-husband of sexually abusing their two daughters, turning a private family dispute into a matter of public outrage. As the father loses his reputation and the children struggle to make sense of their fractured childhood, Azmat Ali moves his documentary crew between both households in search of the truth.",
-  "popularity": 0.0667,
+  "popularity": 0.2582,
   "posterPath": "/9nMSLyCMDyHSZINPop6ICnzaV5P.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -68,7 +160,7 @@
   },
   "releaseDates": {},
   "runtime": 60,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Planned",
   "tagline": "My attempt to document the truth, whatever it may be.",
   "theatricalDate": null,

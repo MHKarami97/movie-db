@@ -44,13 +44,113 @@
       "profilePath": "/7NKLP1cWqlZSoUS8B8505RmFUU.jpg"
     }
   ],
-  "companies": [],
-  "countries": [],
+  "companies": [
+    {
+      "id": 143164,
+      "logoPath": "/gUHRNTkRHBzHkS15Dx5KfZhbPbT.png",
+      "name": "Nordisk Film"
+    }
+  ],
+  "countries": [
+    {
+      "code": "DK",
+      "name": "Denmark"
+    }
+  ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt40903589"
   },
-  "fetchedAt": 1796770576791,
+  "extra": {
+    "backdrops": [
+      "/3cmGH8rTzePwrr7Tp5QmcQB3U2W.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Anders Walter"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 15952,
+        "posterPath": "/fQNXTutWu7Jyau5hIvufPxrqTlU.jpg",
+        "title": "Terribly Happy",
+        "type": "movie"
+      },
+      {
+        "id": 479226,
+        "posterPath": "/uTdaeGpznkLfyhAzLlrdssD621R.jpg",
+        "title": "The Purity of Vengeance",
+        "type": "movie"
+      },
+      {
+        "id": 1232827,
+        "posterPath": "/2xkyx8v9G3ePxe1IcFugFQkXHzQ.jpg",
+        "title": "The Girl with the Needle",
+        "type": "movie"
+      },
+      {
+        "id": 103663,
+        "posterPath": "/jkixsXzRh28q3PCqFoWcf7unghT.jpg",
+        "title": "The Hunt",
+        "type": "movie"
+      },
+      {
+        "id": 15824,
+        "posterPath": "/jPRNBFoKpuhvwOfguCAka3fIrTj.jpg",
+        "title": "The Inheritance",
+        "type": "movie"
+      },
+      {
+        "id": 348668,
+        "posterPath": "/72T8HXXAHEkhM46t63PAtDUndof.jpg",
+        "title": "A Conspiracy of Faith",
+        "type": "movie"
+      },
+      {
+        "id": 980026,
+        "posterPath": "/okVwls2laPGOsLKKhXQCEiTBwpw.jpg",
+        "title": "The Promised Land",
+        "type": "movie"
+      },
+      {
+        "id": 1128752,
+        "posterPath": "/8ZdGhXSivRnme7fLavkkiOxnW2v.jpg",
+        "title": "Bird",
+        "type": "movie"
+      },
+      {
+        "id": 9311,
+        "posterPath": "/2BwL0fKCaNRXfqMsu2uvFFS7dZX.jpg",
+        "title": "Smilla's Sense of Snow",
+        "type": "movie"
+      },
+      {
+        "id": 17985,
+        "posterPath": "/lNF10v7Db2zq53kBcwKGlVcd8Er.jpg",
+        "title": "Bleeder",
+        "type": "movie"
+      },
+      {
+        "id": 11328,
+        "posterPath": "/qxvyw5NZBphzWliVdSzn7gSxUel.jpg",
+        "title": "Pusher II",
+        "type": "movie"
+      },
+      {
+        "id": 520318,
+        "posterPath": "/lfA46pZbk4kxIaQvHyBPq0KH84Q.jpg",
+        "title": "Fatima",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Anders Walter"
+    ]
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -59,7 +159,10 @@
     }
   ],
   "id": 1870036,
-  "keywords": [],
+  "keywords": [
+    "denmark",
+    "true story"
+  ],
   "languages": [
     {
       "code": "da",
@@ -68,8 +171,9 @@
   ],
   "originalTitle": "Cheminova",
   "overview": "West Jutland, Denmark, 1979. Eva Engbjerg works at the Cheminova pesticide plant, struggling to make ends meet. She lives with her son in Harboøre, a small provincial town on Denmark's west coast where the local community depends heavily on the factory. But when a toxic spill at Cheminova triggers a serious accident, Eva starts to question just how safe the handling of the hazardous waste really is.  Management insists the work poses no danger, but Eva's unease only deepens – for her own health, and her son's. Determined to get to the truth, she pushes against a community that would rather not know about the factory's darker side. Her family fears for their livelihood, her colleagues turn against her, and management tries to pressure her into silence. Torn between loyalty and justice, Eva is soon forced into an impossible choice – and in a race against time, she fights for her son's future, and to hold the factory accountable for what it has done.",
-  "popularity": 0.2867,
+  "popularity": 0.8915,
   "posterPath": null,
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -95,8 +199,8 @@
   },
   "releaseDates": {},
   "runtime": 120,
-  "schemaVersion": 2,
-  "status": "Released",
+  "schemaVersion": 5,
+  "status": "In Production",
   "tagline": "",
   "theatricalDate": null,
   "title": "Cheminova",

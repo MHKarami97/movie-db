@@ -60,6 +60,60 @@
       "id": 5920286,
       "name": "Gabriel Crouzillat",
       "profilePath": null
+    },
+    {
+      "character": "Esteban",
+      "id": 5920291,
+      "name": "Dylan Adams",
+      "profilePath": null
+    },
+    {
+      "character": "Alexis",
+      "id": 5920295,
+      "name": "Oleksandra Prykhoda",
+      "profilePath": null
+    },
+    {
+      "character": "Austin",
+      "id": 5920299,
+      "name": "Baron Bruno",
+      "profilePath": null
+    },
+    {
+      "character": "Reporter #1",
+      "id": 5920304,
+      "name": "Konrad Thorpe",
+      "profilePath": null
+    },
+    {
+      "character": "Reporter #2",
+      "id": 5920307,
+      "name": "Shristi Singh",
+      "profilePath": null
+    },
+    {
+      "character": "S&R Helicopter Pilot",
+      "id": 5920314,
+      "name": "Dave Good",
+      "profilePath": null
+    },
+    {
+      "character": "Bearded Pirate",
+      "id": 5920320,
+      "name": "Avesi Kalokalo",
+      "profilePath": null
+    },
+    {
+      "character": "Skinny Pirate",
+      "id": 5920322,
+      "name": "Ezra Pickering",
+      "profilePath": null
+    },
+    {
+      "character": "Muscly Pirate",
+      "id": 1416897,
+      "name": "Marky Lee Campbell",
+      "profilePath": null
     }
   ],
   "companies": [],
@@ -74,14 +128,117 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt39095566"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/vZJPMb6T6jA2f0HQcMT0QVQn2Oj.jpg",
+      "/s8dRTrlIXLkn9Kip7aasF90mgva.jpg",
+      "/21UXWkmOpKLH3uCwaTwKCCbVBmD.jpg",
+      "/xJ4XPxNXyeL5QAqU9HnZdLIJJCW.jpg",
+      "/bRL1XQ4g0gvnKRTy5sd7zuhimTc.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Dustin Rikert"
+    ],
+    "homepage": "https://www.hallmarkchannel.com/lost-in-paradise",
+    "networks": [],
+    "posters": [
+      "/2wOmjscD10xSeZ1d7LgFiBGcSvt.jpg",
+      "/isquRHvywTrohFfmqfrcohPTgjo.jpg",
+      "/79w9Z70U0TsGREdGSrymNEVMhXB.jpg",
+      "/3byyIZ1KtpfgQc3EQwbZ38euzbT.jpg",
+      "/aXKpzljDBHsPt9qYMA5Df0pSuZM.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 690211,
+        "posterPath": "/pBe7UPnqfEsMesPqx4j3pHmfYJr.jpg",
+        "title": "Love on Harbor Island",
+        "type": "movie"
+      },
+      {
+        "id": 315134,
+        "posterPath": "/9ozs4hUFvbnh24XG86JMWKrQz7P.jpg",
+        "title": "Surprised by Love",
+        "type": "movie"
+      },
+      {
+        "id": 795980,
+        "posterPath": "/50dVUPdEI1qWhiTnIWN3NIZqftn.jpg",
+        "title": "As Luck Would Have It",
+        "type": "movie"
+      },
+      {
+        "id": 163814,
+        "posterPath": "/jGv37RQEGJL2scwpOzT3pxMegGf.jpg",
+        "title": "Nearlyweds",
+        "type": "movie"
+      },
+      {
+        "id": 809340,
+        "posterPath": "/oz71mRn4UeiE7wr7KV5mUwsncA3.jpg",
+        "title": "Her Pen Pal",
+        "type": "movie"
+      },
+      {
+        "id": 971503,
+        "posterPath": "/d6ncfmoJksPy7ApH587XOmHcN5x.jpg",
+        "title": "A Merry Christmas Wish",
+        "type": "movie"
+      },
+      {
+        "id": 594696,
+        "posterPath": "/3yhWjjtpmGOLwjn3XTiFDM8Kxq0.jpg",
+        "title": "Sailing Into Love",
+        "type": "movie"
+      },
+      {
+        "id": 775622,
+        "posterPath": "/sIuHSfaYy4LDhOcdW6LNf0EZGzR.jpg",
+        "title": "Snowkissed",
+        "type": "movie"
+      },
+      {
+        "id": 497515,
+        "posterPath": "/fxV4yA8bQjp6dgjjEpaWtgyGbgA.jpg",
+        "title": "Cooking with Love",
+        "type": "movie"
+      },
+      {
+        "id": 317118,
+        "posterPath": "/kgC8KPpl8z2EhKtc5eY2svyGHTB.jpg",
+        "title": "I Do, I Do, I Do",
+        "type": "movie"
+      },
+      {
+        "id": 456191,
+        "posterPath": "/w5Bth1WG5Glma0Y2Qli9RCqLX4v.jpg",
+        "title": "All for Love",
+        "type": "movie"
+      },
+      {
+        "id": 1012669,
+        "posterPath": "/xO9hRWjxEGVzwC14QwD28SlYQOM.jpg",
+        "title": "A Prince in Paradise",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Andrew Gernhard",
+      "Stephanie Jackson",
+      "Zach Lewis",
+      "Dustin Rikert"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -107,9 +264,18 @@
   ],
   "originalTitle": "Lost in Paradise",
   "overview": "When the founder of a high-end fashion company gets marooned on a \"deserted\" island with a chef, romance blossoms as they work together to survive.",
-  "popularity": 0.949,
+  "popularity": 0.9339,
   "posterPath": "/2wOmjscD10xSeZ1d7LgFiBGcSvt.jpg",
-  "rating": 7.3,
+  "primaryTrailer": {
+    "key": "BITDUiwcEhY",
+    "language": "en",
+    "name": "Trailer",
+    "official": true,
+    "publishedAt": "2025-12-24",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 7.2,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -138,7 +304,7 @@
     }
   },
   "runtime": 84,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Sometimes the perfect destination leads to the perfect love story.",
   "theatricalDate": null,
@@ -148,8 +314,11 @@
   "videos": [
     {
       "key": "BITDUiwcEhY",
+      "language": "en",
       "name": "Trailer",
       "official": true,
+      "publishedAt": "2025-12-24",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

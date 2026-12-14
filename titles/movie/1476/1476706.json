@@ -49,7 +49,103 @@
     "instagramId": "manhood.film",
     "wikidataId": "Q138381198"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/3FK6TTwDooFqpXsqA3adxiYlV3D.jpg",
+      "/2kF0v68flymezqKFwE3ElK0vFWw.jpg",
+      "/fkcSgFwpqkRkhdazVX1rTfJBnWy.jpg",
+      "/kvF5fQFQV5U1L81QqgYscz3mPrT.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Daniel Lombroso"
+    ],
+    "homepage": "https://www.manhoodfilm.com",
+    "networks": [],
+    "posters": [
+      "/promUBwB50H3mIc9jyvLHNTh1HS.jpg",
+      "/5v4poPpf7mXntBUfckMsqZj8w0M.jpg",
+      "/yTU9VZokebgToeqvMZkoSxbv93H.jpg",
+      "/gKvAIHW9TDB5jn7QmwHL9p5cEUN.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 430830,
+        "posterPath": "/beWrI8ykYq95C0VSWrBoz4dec23.jpg",
+        "title": "Nobody Speak: Trials of the Free Press",
+        "type": "movie"
+      },
+      {
+        "id": 29047,
+        "posterPath": "/wQd4tf308KGwbUZeoDLPxgYqhiv.jpg",
+        "title": "The Kid Stays in the Picture",
+        "type": "movie"
+      },
+      {
+        "id": 653610,
+        "posterPath": "/2MB2FPNxdSlykbH7ghBltoBYnTH.jpg",
+        "title": "Disclosure",
+        "type": "movie"
+      },
+      {
+        "id": 631143,
+        "posterPath": "/rGPwMYUeygsUAmo0NS8IPlhQEfH.jpg",
+        "title": "QT8: The First Eight",
+        "type": "movie"
+      },
+      {
+        "id": 319152,
+        "posterPath": "/4lp1NBwRd1zmxspN1MQUvS4qPE3.jpg",
+        "title": "Finders Keepers",
+        "type": "movie"
+      },
+      {
+        "id": 380808,
+        "posterPath": "/xwQVkRJGCH59jGNPR78Aw8wzyZg.jpg",
+        "title": "Zero Days",
+        "type": "movie"
+      },
+      {
+        "id": 12228,
+        "posterPath": "/iy96Ud1jpnjOEYiHh2XMooD1PfG.jpg",
+        "title": "Inside Deep Throat",
+        "type": "movie"
+      },
+      {
+        "id": 290802,
+        "posterPath": "/lEsfJbN5BBw1wlqCvzxuBLGwitt.jpg",
+        "title": "Night Will Fall",
+        "type": "movie"
+      },
+      {
+        "id": 26564,
+        "posterPath": "/9ocTHdBCJdwJ65Tubg3lYlfMxEY.jpg",
+        "title": "Crumb",
+        "type": "movie"
+      },
+      {
+        "id": 324308,
+        "posterPath": "/6SqoLu7N5LgngPrmbUQ9k809cwA.jpg",
+        "title": "Steve Jobs: The Man in the Machine",
+        "type": "movie"
+      },
+      {
+        "id": 725239,
+        "posterPath": "/h70gDIHVJ1uKoUVjyaaCeX0txPW.jpg",
+        "title": "The Swamp",
+        "type": "movie"
+      },
+      {
+        "id": 521931,
+        "posterPath": "/yZyhACCKUTjUt86t6jPjI9W4Xre.jpg",
+        "title": "Bobby Robson: More Than a Manager",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -58,16 +154,47 @@
     }
   ],
   "id": 1476706,
-  "keywords": [],
+  "keywords": [
+    "businessman",
+    "cosmetic surgery",
+    "penis enlargement",
+    "gay interest"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "William Moore",
+      "Ruben Ramirez",
+      "David Smith"
+    ],
+    "country": "United States",
+    "director": "Daniel Lombroso",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Documentary",
+      "Drama"
+    ],
+    "imdbId": "tt39637432",
+    "imdbRating": 8.9,
+    "imdbVotes": 12,
+    "language": "English",
+    "plot": "Follows Dallas entrepreneur Bill Moore as he attempts to make penis enlargement as commonplace as Botox.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODBkNTY5MzMtMDU3OC00YzkyLTliZTAtYjAyNjY3ZTFhNzRiXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "released": "14 Mar 2026",
+    "rtScore": 100,
+    "runtimeMinutes": 91,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Manhood",
   "overview": "Dallas entrepreneur Bill Moore strives to make penis enlargement as commonplace as Botox. Along the way, an OnlyFans star and a father of five put their bodies — and their insecurities — on the line.",
-  "popularity": 1.3227,
+  "popularity": 2.4147,
   "posterPath": "/promUBwB50H3mIc9jyvLHNTh1HS.jpg",
   "primaryTrailer": {
     "key": "cHbH5a-q-eQ",
@@ -110,7 +237,7 @@
     }
   },
   "runtime": 91,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "The pursuit of masculinity, measured in inches.",
   "theatricalDate": null,

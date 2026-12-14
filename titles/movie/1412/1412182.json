@@ -60,6 +60,24 @@
       "id": 1575947,
       "name": "Marta Sroka",
       "profilePath": "/9SW6u74cuuTXHqrWUKi9GXd6QiS.jpg"
+    },
+    {
+      "character": "Claudi",
+      "id": 2248453,
+      "name": "Greta Sophie Schmidt",
+      "profilePath": "/eB0YiXUPouG6L1WvDwbWQtbYeQg.jpg"
+    },
+    {
+      "character": "Pflegerin",
+      "id": 2189135,
+      "name": "Amanda Mincewicz",
+      "profilePath": "/e3JkgC5Z7UStilxnKjxuCTgGsmm.jpg"
+    },
+    {
+      "character": "Charly",
+      "id": 6570932,
+      "name": "Veronika de Vries",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -80,7 +98,106 @@
     "imdbId": "tt22055080",
     "wikidataId": "Q131909811"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/cUnkCjnYzWKc3mK71hwa5t5ZLaS.jpg",
+      "/cHParDppPTA9KfTfbBvEJAhZDmu.jpg",
+      "/6pT4Pmg0oyh8NsOAbpiE0Y6aFpC.jpg",
+      "/yM4vjfhR2D2ZgP3UUAAy13Jc7Kq.jpg",
+      "/jcbraNjZ25yauJN7bD7Ag6Evdm.jpg",
+      "/9MGM6NF1lgbpLSuEbO6ZFlqSxV1.jpg",
+      "/v0oOa8jX5r9yTchOiqQa7fWzWYj.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Lauro Cress"
+    ],
+    "networks": [],
+    "posters": [
+      "/cTe5Pgl0RNsVg1GalsuR3rI7jI3.jpg",
+      "/e1mTANjQAprn8ewaDSaRXzKTCvi.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 565348,
+        "posterPath": "/y2nzyAsOufAhqEEhsr0ArTCQBPz.jpg",
+        "title": "Adopt a Highway",
+        "type": "movie"
+      },
+      {
+        "id": 615466,
+        "posterPath": "/4QIpIHoYdlt9ekD6mSIxe0FylpR.jpg",
+        "title": "All Together Now",
+        "type": "movie"
+      },
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 1212271,
+        "posterPath": "/9XTM42IJST6lwPxtK2iUwNaFvCT.jpg",
+        "title": "Eleanor the Great",
+        "type": "movie"
+      },
+      {
+        "id": 406302,
+        "posterPath": "/vVJCCTcaHZ76ShDyzdJe4pCd5hJ.jpg",
+        "title": "Paula",
+        "type": "movie"
+      },
+      {
+        "id": 829503,
+        "posterPath": "/xP1GXV1gms9b5BpHZP7S8qs8FO.jpg",
+        "title": "Gigi & Nate",
+        "type": "movie"
+      },
+      {
+        "id": 13074,
+        "posterPath": "/rJKTZf2QIhUwvqsfkher1JlLCdZ.jpg",
+        "title": "Resurrecting the Champ",
+        "type": "movie"
+      },
+      {
+        "id": 159389,
+        "posterPath": "/3FF9YFuVvh5t393NxfME47wxqrZ.jpg",
+        "title": "TalhotBlond",
+        "type": "movie"
+      },
+      {
+        "id": 493483,
+        "posterPath": "/7qmeZlLSBkQ34AtfeoaF7usnfRr.jpg",
+        "title": "In the Aisles",
+        "type": "movie"
+      },
+      {
+        "id": 525825,
+        "posterPath": "/pwIHmLF9v5ufkvpd6fQUtpMIGT1.jpg",
+        "title": "Chained for Life",
+        "type": "movie"
+      },
+      {
+        "id": 88875,
+        "posterPath": "/hFGpoV5hDewXyBvjd44ajO58Sxw.jpg",
+        "title": "The Effect of Gamma Rays on Man-in-the-Moon Marigolds",
+        "type": "movie"
+      },
+      {
+        "id": 427033,
+        "posterPath": "/5URz6UQ9ZjKc0rEQsckcsMjO1jK.jpg",
+        "title": "This Crazy Heart",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Lauro Cress",
+      "Florian Plumeyer"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -96,9 +213,36 @@
       "name": "German"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Giulio Brizzi",
+      "Ladina von Frisching",
+      "Livia Matthes"
+    ],
+    "country": "Germany",
+    "director": "Lauro Cress",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt22055080",
+    "imdbRating": 6.3,
+    "imdbVotes": 252,
+    "language": "German",
+    "plot": "Out of shame and pity, a young soldier feigns feelings for a disabled woman and fuels her hope of walking again. But her distrust and his obsession with healing her lead everyone to misfortune.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDExODEwNmQtNTliOS00NjQyLWEyYmUtMDBlY2U3OTA2ZTg2XkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "released": "05 Feb 2026",
+    "runtimeMinutes": 104,
+    "writers": [
+      "Lauro Cress",
+      "Florian Plumeyer"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Ungeduld des Herzens",
   "overview": "Out of shame, pity and a longing for purpose, a young soldier feigns feelings for a disabled woman, even fueling her hope of walking again. But her growing distrust and his obsession with curing her create a frenetic spiral that drags everyone into misfortune.",
-  "popularity": 1.2144,
+  "popularity": 1.0157,
   "posterPath": "/cTe5Pgl0RNsVg1GalsuR3rI7jI3.jpg",
   "primaryTrailer": null,
   "rating": 6.7,
@@ -126,7 +270,7 @@
   },
   "releaseDates": {},
   "runtime": 104,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

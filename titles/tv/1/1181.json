@@ -11,7 +11,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "1988-10-04",
@@ -22,7 +22,115 @@
     "twitterId": "AmExperiencePBS",
     "wikidataId": "Q2842919"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/6ppfLWu0b7bmiH8AZRqZStT14C7.jpg",
+      "/9VvaU8b9oRDH6yzvzIIOLweCUvk.jpg",
+      "/6q1HF640JzWDx64zYW4SuMwappX.jpg",
+      "/aHPPbRzDugJM7nksDD3C6IblMaM.jpg",
+      "/kLRLqloddwBDF5RlrNc8C3fecXI.jpg",
+      "/sUEHYrfEu87a6acuFKoTtArAAj9.jpg",
+      "/wdP0PJrLGtbCoYWTrHkEY7RkEy0.jpg",
+      "/zCNcWJ8CwzEJQA7vBGKcnVYBYP0.jpg"
+    ],
+    "certification": "TV-PG",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 396,
+    "homepage": "http://www.pbs.org/show/american-experience/",
+    "lastAirDate": "2026-01-06",
+    "networks": [
+      "PBS"
+    ],
+    "posters": [
+      "/lEnbc7LXmutB4am7XovZDPd5esT.jpg",
+      "/l1XPv1OsEijtB7iu9G9RrzugKCo.jpg",
+      "/ui4ko7cxxTcs0qbpYEftIBxtuVb.jpg",
+      "/YkcFBVYG6jvvHBRL1BxraAcOxh.jpg",
+      "/iABtkX1IZXijc4VIbkgOLMDjmCT.jpg",
+      "/g0CcpIzTA3nWETpLiatdnTcU2Qn.jpg",
+      "/dpPxCy30pXNcucd5VktNaE4jKqW.jpg",
+      "/7eSu2guzKUgtBxodf7xsgceJcXz.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 15069,
+        "posterPath": "/orhckEZ9DR4uqsMwHDwKFtQ2jNw.jpg",
+        "title": "American Masters",
+        "type": "tv"
+      },
+      {
+        "id": 38122,
+        "posterPath": "/iJsBQRZoEehX8biph7XkkFjtoM2.jpg",
+        "title": "Mysteries at the Museum",
+        "type": "tv"
+      },
+      {
+        "id": 90832,
+        "posterPath": "/sYtKqlqfdyR0noZAR6Npv1Bcpmr.jpg",
+        "title": "The Movies",
+        "type": "tv"
+      },
+      {
+        "id": 65339,
+        "posterPath": "/vnufA6IaOEgmnk28CSTIH9Umk4S.jpg",
+        "title": "The Circus",
+        "type": "tv"
+      },
+      {
+        "id": 229516,
+        "posterPath": "/2MKY8LIUIXPNUHIWneadd5dqPXF.jpg",
+        "title": "Superpowered: The DC Story",
+        "type": "tv"
+      },
+      {
+        "id": 3956,
+        "posterPath": "/v7vzsmEDVDzUgEuiMAMRdyh0abW.jpg",
+        "title": "Who Do You Think You Are?",
+        "type": "tv"
+      },
+      {
+        "id": 43221,
+        "posterPath": "/25RJm3FmH8to42K5ZT9cGs6KUhY.jpg",
+        "title": "Finding Your Roots",
+        "type": "tv"
+      },
+      {
+        "id": 4498,
+        "posterPath": "/7P7vi7RIn5qthQAZrOBIu8zA3pg.jpg",
+        "title": "Top Gear",
+        "type": "tv"
+      },
+      {
+        "id": 105288,
+        "posterPath": "/eGGHsfDkZXek0qGJ1wsuoVzHEOh.jpg",
+        "title": "Down to Earth with Zac Efron",
+        "type": "tv"
+      },
+      {
+        "id": 258023,
+        "posterPath": "/hXDHzOJxbsWZNy5jd5TMBAKIb0w.jpg",
+        "title": "The American Revolution",
+        "type": "tv"
+      },
+      {
+        "id": 114695,
+        "posterPath": "/EpDuYIK81YtCUT3gH2JDpyj8Qk.jpg",
+        "title": "Marvel Studios Legends",
+        "type": "tv"
+      },
+      {
+        "id": 42154,
+        "posterPath": "/1in5DbN4t8a7Osw9hCqWEmNoEZF.jpg",
+        "title": "World War II in Colour",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 37,
+    "writers": []
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -31,7 +139,12 @@
     }
   ],
   "id": 1181,
-  "keywords": [],
+  "keywords": [
+    "biography",
+    "media coverage",
+    "usa history",
+    "current affairs"
+  ],
   "languages": [
     {
       "code": "en",
@@ -75,8 +188,17 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "American Experience",
   "overview": "TV's most-watched history series brings to life the compelling stories from our past that inform our understanding of the world today.",
-  "popularity": 67.1449,
-  "posterPath": "/YkcFBVYG6jvvHBRL1BxraAcOxh.jpg",
+  "popularity": 40.3393,
+  "posterPath": "/lEnbc7LXmutB4am7XovZDPd5esT.jpg",
+  "primaryTrailer": {
+    "key": "6No0iX7JSpE",
+    "language": "en",
+    "name": "Thirty Years of American Experience",
+    "official": true,
+    "publishedAt": "2018-10-04T12:30:00.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.5,
   "regionGaps": {
     "AE": {
@@ -115,7 +237,7 @@
     }
   },
   "runtime": 55,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2003-01-15",
@@ -431,18 +553,24 @@
   "videos": [
     {
       "key": "6No0iX7JSpE",
+      "language": "en",
       "name": "Thirty Years of American Experience",
       "official": true,
+      "publishedAt": "2018-10-04T12:30:00.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "gkCCR98XFoQ",
+      "language": "en",
       "name": "American Experience: The Great War: Transformed",
       "official": true,
+      "publishedAt": "2017-03-13T14:00:04.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 49,
+  "voteCount": 50,
   "watchProviders": {
     "GB": {
       "ads": [],

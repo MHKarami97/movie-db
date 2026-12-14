@@ -2,22 +2,58 @@
   "backdropPath": "/zskxUdaCFkDNiS3slxQXFEDtL37.jpg",
   "cast": [
     {
-      "character": "Jim",
+      "character": "Jim Carrington",
       "id": 33669,
       "name": "Cameron Mathison",
       "profilePath": "/eJQPwuq2Hpcn6GySKpgpbGwZT4.jpg"
     },
     {
-      "character": "Isla",
+      "character": "Isla Carrington",
       "id": 6120215,
       "name": "Maya Skabar",
       "profilePath": "/xnJhZ80ffX6wOlCHEnAnYLIoJD1.jpg"
     },
     {
-      "character": "Jane",
+      "character": "Jane Walsh",
       "id": 82943,
       "name": "Jill Wagner",
       "profilePath": "/gFtPDkS14CoDqNGnHsxNmaXZcGj.jpg"
+    },
+    {
+      "character": "Connor",
+      "id": 6219029,
+      "name": "Kendon Chase",
+      "profilePath": null
+    },
+    {
+      "character": "Stella",
+      "id": 1803507,
+      "name": "Tonjha Richardson",
+      "profilePath": "/1iLoB8CyXd6N7N9DkOT4T7LWyj5.jpg"
+    },
+    {
+      "character": "Gordon",
+      "id": 4471127,
+      "name": "John James",
+      "profilePath": null
+    },
+    {
+      "character": "Tony",
+      "id": 1461435,
+      "name": "David Rosser",
+      "profilePath": "/3VA6DMRQlNTR8kNALfqQId1V2ou.jpg"
+    },
+    {
+      "character": "Chris",
+      "id": 2047549,
+      "name": "Brandon Ludwig",
+      "profilePath": "/iQGKJgTFs8iRJFFFKR8OeKmycDd.jpg"
+    },
+    {
+      "character": "Missy",
+      "id": 1177628,
+      "name": "Lindsay Rolland-Mills",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -32,22 +68,119 @@
       "name": "Magic Motion Media"
     },
     {
-      "id": 2090,
-      "logoPath": "/jYlUttNqcN5u1pzMQrh5AEhZ27t.png",
-      "name": "Motion Picture Corporation of America"
+      "id": 313480,
+      "logoPath": "/fbPLNGItFZ6edFWfRduLsG8fsyN.png",
+      "name": "Happy Accidents"
     }
   ],
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt46668554"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/zskxUdaCFkDNiS3slxQXFEDtL37.jpg",
+      "/axSTtJInvhuN1QNGxsiP5hsMKB1.jpg",
+      "/oz36CGM17wcuc4eMkXbSXS566dU.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Robin Dunne"
+    ],
+    "networks": [],
+    "posters": [
+      "/2sxrfyuQNV4t2icLK55C8vCtXKT.jpg",
+      "/iyuVTpASpRy2FpsLbGbwF7T2PtI.jpg",
+      "/qi4L10oqrav27QN1ia90WXNqBAr.jpg",
+      "/6oBTBqTne2WSFcslzZDBjTbmQV6.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 795980,
+        "posterPath": "/50dVUPdEI1qWhiTnIWN3NIZqftn.jpg",
+        "title": "As Luck Would Have It",
+        "type": "movie"
+      },
+      {
+        "id": 525452,
+        "posterPath": "/wQvrNB7XnC8rHP8tbHyiPCjEYqK.jpg",
+        "title": "Marrying Mr. Darcy",
+        "type": "movie"
+      },
+      {
+        "id": 971503,
+        "posterPath": "/d6ncfmoJksPy7ApH587XOmHcN5x.jpg",
+        "title": "A Merry Christmas Wish",
+        "type": "movie"
+      },
+      {
+        "id": 1012669,
+        "posterPath": "/xO9hRWjxEGVzwC14QwD28SlYQOM.jpg",
+        "title": "A Prince in Paradise",
+        "type": "movie"
+      },
+      {
+        "id": 1026941,
+        "posterPath": "/oxA95knlryWfwtR52kb7sKGNSsy.jpg",
+        "title": "Christmas at the Drive-In",
+        "type": "movie"
+      },
+      {
+        "id": 881853,
+        "posterPath": "/rKaJoJlrrxn1lTVoukWtysjyIjn.jpg",
+        "title": "The Enchanted Christmas Cake",
+        "type": "movie"
+      },
+      {
+        "id": 961769,
+        "posterPath": "/mmVZsiEYIN4AtRUCSJSIAZ8idjM.jpg",
+        "title": "Catering Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 932430,
+        "posterPath": "/zVgRfuBvsFTU4mFvDt1Qlqo1CRo.jpg",
+        "title": "Prom Pact",
+        "type": "movie"
+      },
+      {
+        "id": 878424,
+        "posterPath": "/rNvfIcaYjQjczvW6o3qdB7W4vz.jpg",
+        "title": "A Kindhearted Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 315134,
+        "posterPath": "/9ozs4hUFvbnh24XG86JMWKrQz7P.jpg",
+        "title": "Surprised by Love",
+        "type": "movie"
+      },
+      {
+        "id": 809340,
+        "posterPath": "/oz71mRn4UeiE7wr7KV5mUwsncA3.jpg",
+        "title": "Her Pen Pal",
+        "type": "movie"
+      },
+      {
+        "id": 149032,
+        "posterPath": "/hBrnbTriZlPpWdWCC3rjlBUbVG7.jpg",
+        "title": "The Mistle-Tones",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Robin Dunne",
+      "Arcade Riley"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -71,10 +204,36 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Cameron Mathison",
+      "Jill Wagner",
+      "Kendon Chase"
+    ],
+    "country": "United States",
+    "director": "Robin Dunne",
+    "fetchedAt": 1797697535229,
+    "genres": [
+      "Romance"
+    ],
+    "imdbId": "tt46668554",
+    "language": "English",
+    "plot": "When a father-daughter Christmas cruise leaves them stranded in the Arctic, they must rely on a spirited wildlife conservationist to guide them home, turning a holiday mishap into an unforgettable journey of family, wonder, and ro...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTFiMGM4MWUtMTY0MC00NDg5LWFhZWEtZjcwNmQwMGY4NGYyXkEyXkFqcGc@._V1_QL75_UY562_CR310,0,380,562_.jpg",
+    "released": "29 Oct 2026",
+    "writers": [
+      "Robin Dunne",
+      "Arcade Riley"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797697535229,
   "originalTitle": "A Very Arctic Christmas",
   "overview": "Single dad Jim and his spirited, science-minded 20-year-old daughter, Isla, share a tradition of alternating who decides how they spend Christmas each year. Jim, a former major league baseball player turned broadcaster, never misses hosting his annual Christmas Eve show from Times Square – until Isla persuades him to take a once-in-a-lifetime Arctic cruise, promising they will return in time for his broadcast.",
+  "popularity": 2.0707,
   "posterPath": "/iyuVTpASpRy2FpsLbGbwF7T2PtI.jpg",
-  "rating": 0,
+  "primaryTrailer": null,
+  "rating": 6,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -103,7 +262,7 @@
     }
   },
   "runtime": 84,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-10-29",
@@ -111,6 +270,26 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 0,
-  "watchProviders": {}
+  "voteCount": 5,
+  "watchProviders": {
+    "US": {
+      "ads": [],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 278,
+          "logoPath": "/qAccuffS0YOegynkbRchQeBrw7W.png",
+          "name": "Pure Flix"
+        },
+        {
+          "id": 2433,
+          "logoPath": "/jQJseCPOtpMj1f5WWhXSSMOEdwG.png",
+          "name": "Great American Pure Flix Amazon Channel"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1664264-a-very-arctic-christmas/watch?locale=US",
+      "rent": []
+    }
+  }
 }

@@ -23,7 +23,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2009-10-18",
@@ -133,7 +133,115 @@
     "twitterId": "otcpaulazahn",
     "wikidataId": "Q7091318"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/rtqAI6zRR8K6drC3pIMo6Z8OWnI.jpg",
+      "/qXjkMRblzAX4zs8QNBpy4QMPpw.jpg",
+      "/hD0e2JF1r6EpxQBV1fKGrQ0W8Rp.jpg",
+      "/lqhhpaxdWpT3ptNpnMWaqnNc2fg.jpg",
+      "/eWOFyoX1PzYz6rs6oCuXsPztNHP.jpg",
+      "/cxgjkBNGVkrlTZil1T5zdzznSoA.jpg",
+      "/vf7yJTofO8YT7DYDoVOYBtcN2p9.jpg",
+      "/seO89HBrvpyUJ7R1YL8dAhuvUlR.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 410,
+    "homepage": "http://investigation.discovery.com/tv/on-the-case-paula-zahn/",
+    "lastAirDate": "2026-07-08",
+    "networks": [
+      "Investigation Discovery"
+    ],
+    "posters": [
+      "/5Hbir2fSCFr52t3snqMnzKRreV7.jpg",
+      "/y1dqnrudoH4BRINwTnaJKgJ7ajQ.jpg",
+      "/45DuEYJyeHI3cy3jLYjuHEbkmiA.jpg",
+      "/n6oOgoVYo9iu4lBjUcIj7OdLriZ.jpg",
+      "/bU1DvGqOt5lQSVQ0IkdSzFc8Qrw.jpg",
+      "/4ozo0u9eLnPihnq2dRCznxev0K.jpg",
+      "/qMwbn66UJB7c4Fv0IL041Xwb0i1.jpg",
+      "/3otO2xX4Dw6ahvgio4XkwuMHQOf.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 76458,
+        "posterPath": "/3CyMU8V6ZdArabPUMHo2K9kjqKn.jpg",
+        "title": "People Magazine Investigates",
+        "type": "tv"
+      },
+      {
+        "id": 10184,
+        "posterPath": "/46YGiC5kJhX6ArAwOR8ONwCTgck.jpg",
+        "title": "Snapped",
+        "type": "tv"
+      },
+      {
+        "id": 11105,
+        "posterPath": "/k7zrsnodHEe3UUdwHG207rjdbrB.jpg",
+        "title": "Forensic Files",
+        "type": "tv"
+      },
+      {
+        "id": 73320,
+        "posterPath": "/h2aFb4tm7ygeiDC7MUCPNeYDSLy.jpg",
+        "title": "American Monster",
+        "type": "tv"
+      },
+      {
+        "id": 93005,
+        "posterPath": "/435MrSukGQU4kF1deHfo4SQt6us.jpg",
+        "title": "The Murder Tapes",
+        "type": "tv"
+      },
+      {
+        "id": 62416,
+        "posterPath": "/vwND5lLcfdufhTMajPrj2U9Gnhq.jpg",
+        "title": "Fear Thy Neighbor",
+        "type": "tv"
+      },
+      {
+        "id": 113085,
+        "posterPath": "/lo2RNy38zs422CaOCUcuaqMmZdc.jpg",
+        "title": "History's Greatest Mysteries",
+        "type": "tv"
+      },
+      {
+        "id": 248795,
+        "posterPath": "/bVj14gwU0bDGTnBC7rA91l60AKh.jpg",
+        "title": "Files of the Unexplained",
+        "type": "tv"
+      },
+      {
+        "id": 283197,
+        "posterPath": "/83PrIV5PH124m1sR4UIubm7E9sO.jpg",
+        "title": "American Murder: Gabby Petito",
+        "type": "tv"
+      },
+      {
+        "id": 213193,
+        "posterPath": "/ajJl0eZfZCxeWiPoudfu4PgCAO4.jpg",
+        "title": "FIFA Uncovered",
+        "type": "tv"
+      },
+      {
+        "id": 64439,
+        "posterPath": "/sy2nV3rCcJQaRK5M0NWvvTU7CBx.jpg",
+        "title": "Making a Murderer",
+        "type": "tv"
+      },
+      {
+        "id": 135134,
+        "posterPath": "/gtsiHTu8aCBkL9qYXefmCEfAEYB.jpg",
+        "title": "Wild Crime",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 29,
+    "writers": []
+  },
+  "fetchedAt": 1797885701552,
   "gapDays": null,
   "genres": [
     {
@@ -146,7 +254,19 @@
     }
   ],
   "id": 25181,
-  "keywords": [],
+  "keywords": [
+    "journalist",
+    "homicide",
+    "interview",
+    "investigation",
+    "murder",
+    "murderer",
+    "killer",
+    "true crime",
+    "missing person",
+    "crime investigation",
+    "convicted murderer"
+  ],
   "languages": [
     {
       "code": "en",
@@ -187,8 +307,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "On the Case with Paula Zahn",
   "overview": "Award winning journalist Paula Zahn unravels shocking crimes interviewing those closest to the case including lawyers, the victim's family, detectives and the convicted murderer themselves.",
-  "popularity": 29.3938,
+  "popularity": 15.1225,
   "posterPath": "/5Hbir2fSCFr52t3snqMnzKRreV7.jpg",
+  "primaryTrailer": null,
   "rating": 8.3,
   "regionGaps": {
     "AE": {
@@ -227,7 +348,7 @@
     }
   },
   "runtime": 43,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2009-10-18",

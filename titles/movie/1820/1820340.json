@@ -49,7 +49,7 @@
     },
     {
       "id": 317249,
-      "logoPath": null,
+      "logoPath": "/xmN9qHHscL6IEnjXJSQA3NExioI.png",
       "name": "Prism Pictures"
     },
     {
@@ -81,7 +81,99 @@
   "externalIds": {
     "imdbId": "tt40320477"
   },
-  "fetchedAt": 1794071861044,
+  "extra": {
+    "backdrops": [
+      "/r1HW0WizzDLXbaCihWUXYlr7K03.jpg",
+      "/axNKty9u6EFaPCH9UVvCqFHN61Z.jpg",
+      "/ztsbnbKGI3X6A7YJRgoH5w5HPZl.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Jared Lee"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 448677,
+        "posterPath": "/1tYVrPAplzu642OgNCkhHUy0gcC.jpg",
+        "title": "Head Full of Honey",
+        "type": "movie"
+      },
+      {
+        "id": 24747,
+        "posterPath": "/wzbV4jsCWZqOEAmyjjGemLNZbK7.jpg",
+        "title": "Bobby Jones: Stroke of Genius",
+        "type": "movie"
+      },
+      {
+        "id": 82631,
+        "posterPath": "/7Repugxu8BQXMYSGpzqRrBjFRna.jpg",
+        "title": "Won't Back Down",
+        "type": "movie"
+      },
+      {
+        "id": 525428,
+        "posterPath": "/5BfXAZ6BoS6zdWa2X4nXEuIXPZe.jpg",
+        "title": "Waiting for Anya",
+        "type": "movie"
+      },
+      {
+        "id": 860852,
+        "posterPath": "/n1YApVTO1gHudv7avTRSSvUqIDR.jpg",
+        "title": "Tyson's Run",
+        "type": "movie"
+      },
+      {
+        "id": 463158,
+        "posterPath": "/sb7Pr5mS4l37gWOWcwVaFNclhZh.jpg",
+        "title": "My Dinner with Hervé",
+        "type": "movie"
+      },
+      {
+        "id": 430446,
+        "posterPath": "/oucoXiLsc07YryywgjddmU3YoDV.jpg",
+        "title": "Come Sunday",
+        "type": "movie"
+      },
+      {
+        "id": 467433,
+        "posterPath": "/4DwBNsU23aI3A83Mtpj2QDmmXAH.jpg",
+        "title": "A Question of Faith",
+        "type": "movie"
+      },
+      {
+        "id": 19819,
+        "posterPath": "/tO71i4Ob64tchCRBB5MoqonPKAF.jpg",
+        "title": "Blue Chips",
+        "type": "movie"
+      },
+      {
+        "id": 26514,
+        "posterPath": "/eipRC5W6XyPKThZ9Z1kQGov3Np0.jpg",
+        "title": "Where the Red Fern Grows",
+        "type": "movie"
+      },
+      {
+        "id": 15397,
+        "posterPath": "/cPoiPR15ylyBCNIr9zmUAzEb1Jm.jpg",
+        "title": "I Am David",
+        "type": "movie"
+      },
+      {
+        "id": 13074,
+        "posterPath": "/rJKTZf2QIhUwvqsfkher1JlLCdZ.jpg",
+        "title": "Resurrecting the Champ",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jared Lee",
+      "Alvin Lai"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -90,7 +182,12 @@
     }
   ],
   "id": 1820340,
-  "keywords": [],
+  "keywords": [
+    "japan",
+    "winter",
+    "road trip",
+    "travel"
+  ],
   "languages": [
     {
       "code": "ms",
@@ -105,10 +202,36 @@
       "name": "Japanese"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Mira Filzah",
+      "Remy Ishak",
+      "Mikael Noah"
+    ],
+    "country": "Malaysia, Singapore, Japan",
+    "director": "Jared Lee",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt40320477",
+    "language": "Malay, English, Japanese",
+    "plot": "Lively eight-year-old Ali has always dreamed of going on a family road trip across Japan to see snow. But when his illness takes a drastic turn for the worse, the strain of caring for him pulls his parents, Sasha and Rewan, apart....",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOWFjZTFkMTctZWZiZS00YjdhLTlmZjQtNTBjYWNkZjBkMzUyXkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "released": "01 Dec 2026",
+    "runtimeMinutes": 97,
+    "writers": [
+      "Alvin Lai",
+      "Jared Lee"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Hajat Ali",
   "overview": "Lively eight-year-old Ali has always dreamed of going on a family road trip across Japan to see snow. But when his illness takes a drastic turn for the worse, the strain of caring for him pulls his parents, Sasha and Rewan, apart. To fulfill Ali’s last wish, the couple embarks on a turbulent journey of acceptance and healing.",
-  "popularity": 1.7782,
+  "popularity": 1.0746,
   "posterPath": "/vZDecTcDVrftR5rpSG5mJpEFzFv.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -134,8 +257,8 @@
   },
   "releaseDates": {},
   "runtime": 97,
-  "schemaVersion": 2,
-  "status": "Post Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "Ali’s Wish",

@@ -60,6 +60,18 @@
       "id": 3401012,
       "name": "Farzana Chobi",
       "profilePath": "/4q7TVqlu8PdJZQq03hQpPFERV1a.jpg"
+    },
+    {
+      "character": "",
+      "id": 3345013,
+      "name": "Khalilur Rahman Kadery",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 3377552,
+      "name": "Bablu Bose",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -81,7 +93,99 @@
     "imdbId": "tt37975943",
     "wikidataId": "Q136128814"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/iRmr8l0byV9hrPYGkdvRRIKZS9c.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Raihan Rafi"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 37342,
+        "posterPath": "/ttiI7okdfXITHGLS2E9aijKGhOy.jpg",
+        "title": "Maniac",
+        "type": "movie"
+      },
+      {
+        "id": 17131,
+        "posterPath": "/wMUEEEdqKWIN9BxcSFx3dlFb7i1.jpg",
+        "title": "The Glass Key",
+        "type": "movie"
+      },
+      {
+        "id": 6028,
+        "posterPath": "/5rirt2BbnEDzgWfUzsAew0qHm1N.jpg",
+        "title": "The Mirror Crack'd",
+        "type": "movie"
+      },
+      {
+        "id": 15360,
+        "posterPath": "/dij60cVBL39B5t1SdGQr33APksC.jpg",
+        "title": "The Night Stalker",
+        "type": "movie"
+      },
+      {
+        "id": 1841,
+        "posterPath": "/fJiooZDnO6x04FkOomLfG5joobZ.jpg",
+        "title": "Lady in the Lake",
+        "type": "movie"
+      },
+      {
+        "id": 32051,
+        "posterPath": "/4ezD93ytLd8707j3Qvg53Mpz5ff.jpg",
+        "title": "Race with the Devil",
+        "type": "movie"
+      },
+      {
+        "id": 178146,
+        "posterPath": "/AuLuO1pEy8yAYTIROv0uH6cuXa9.jpg",
+        "title": "The Lady Vanishes",
+        "type": "movie"
+      },
+      {
+        "id": 31560,
+        "posterPath": "/5YmRhrJoYoDR323X4Racm8s7dnd.jpg",
+        "title": "A Blueprint for Murder",
+        "type": "movie"
+      },
+      {
+        "id": 34084,
+        "posterPath": "/z5K0Kj85Tv81j7yuYreSVDNgBMJ.jpg",
+        "title": "I Bury the Living",
+        "type": "movie"
+      },
+      {
+        "id": 44041,
+        "posterPath": "/iGo43zFcIugVmdQ1L6snrYHU3Dq.jpg",
+        "title": "The Dark Mirror",
+        "type": "movie"
+      },
+      {
+        "id": 20298,
+        "posterPath": "/gSpQ7iTM8P3VIW8vlrvtmYBPjap.jpg",
+        "title": "Black Angel",
+        "type": "movie"
+      },
+      {
+        "id": 623520,
+        "posterPath": "/r7U6HTvhFV6z9bvIyPydJeVI3Ao.jpg",
+        "title": "Z",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Adnan Adib Khan",
+      "Chowdhury Fazle Shakib",
+      "Saidus Salehin Khaled"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -98,7 +202,9 @@
     }
   ],
   "id": 1527075,
-  "keywords": [],
+  "keywords": [
+    "suspense"
+  ],
   "languages": [
     {
       "code": "bn",
@@ -107,8 +213,9 @@
   ],
   "originalTitle": "আন্ধার",
   "overview": "In an isolated house where flowers wilt at a touch and time refuses to move in a straight line, a fragile young widow begins a new life, with a much older husband, she can't quite trust - haunted by warnings, watched by something patient, and carrying a secret that isn't only her own. When an impossible death draws a sharp-witted detective into the house's orbit, he finds a place that bends memory, guards an ancient purpose, and refuses to let anyone leave unchanged. What waits beneath is older than the walls, and the answer, when it comes at dawn, will reach further than anyone expects.",
-  "popularity": 0.6996,
+  "popularity": 0.8,
   "posterPath": "/eopxkt7rLfToAHbqQ0wzOMeKvlM.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -138,7 +245,7 @@
     }
   },
   "runtime": 190,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": "2027-04-16",

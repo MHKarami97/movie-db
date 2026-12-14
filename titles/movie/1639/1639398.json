@@ -60,15 +60,136 @@
       "id": 1549908,
       "name": "Andrés Delgado",
       "profilePath": "/gq7nwfzsF9R81qGCc2tlzgO2FI7.jpg"
+    },
+    {
+      "character": "Romina",
+      "id": 1633212,
+      "name": "Sara Juárez",
+      "profilePath": null
+    },
+    {
+      "character": "Ricardo",
+      "id": 3991137,
+      "name": "Aaron Aguilar",
+      "profilePath": null
+    },
+    {
+      "character": "Maestra",
+      "id": 2537953,
+      "name": "Minerva Velasco",
+      "profilePath": null
     }
   ],
-  "companies": [],
+  "companies": [
+    {
+      "id": 318233,
+      "logoPath": null,
+      "name": "STUDIO 33 Producciones SA de CV"
+    }
+  ],
   "countries": [],
   "digitalDate": null,
   "externalIds": {
-    "imdbId": "tt32205214"
+    "imdbId": "tt32205214",
+    "wikidataId": "Q142153380"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/dRw70TX664CS3Gf19QpU8LcEfPD.jpg",
+      "/ieytSTkluGxUKD2wySrDvu3Kl8n.jpg",
+      "/82hjEm0x5Val6nCwExwlawdfwLJ.jpg",
+      "/sauyLATLD5k4s3bNUzUFYF5IN4j.jpg",
+      "/s3OSQwsEXglXqnTVK7aXeWqS4QW.jpg",
+      "/2aJgT7UyjG2kZhm4WZZARRbAcPE.jpg",
+      "/t3cWpzNNHF2j17NaC1csSCY4oa5.jpg",
+      "/qMGBOqnEgCTXvAbz4Ds4RikQEks.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "J. Xavier Velasco"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 772148,
+        "posterPath": "/aY450sO5nIlsB1I7NbJGCecNEkn.jpg",
+        "title": "The House of Snails",
+        "type": "movie"
+      },
+      {
+        "id": 899294,
+        "posterPath": "/5NpXoAi3nEQkEgLO09nmotPfyNa.jpg",
+        "title": "Frank and Penelope",
+        "type": "movie"
+      },
+      {
+        "id": 225285,
+        "posterPath": "/uqQT68BJ2Skiuk5S2elmvAijmfJ.jpg",
+        "title": "Blackwood",
+        "type": "movie"
+      },
+      {
+        "id": 763788,
+        "posterPath": "/8RqdjlPjyN59FnMkw5nnpaRXJde.jpg",
+        "title": "Dangerous",
+        "type": "movie"
+      },
+      {
+        "id": 1128377,
+        "posterPath": "/rnrrZfFiUIpL00wUh15OBKStnDD.jpg",
+        "title": "In Cold Light",
+        "type": "movie"
+      },
+      {
+        "id": 808023,
+        "posterPath": "/vXHzO26mJaOt4VO7ZFiM6No5ScT.jpg",
+        "title": "The Virtuoso",
+        "type": "movie"
+      },
+      {
+        "id": 438463,
+        "posterPath": "/A390HPs0P0nQ1XR54zLlSHQOUtt.jpg",
+        "title": "Mother",
+        "type": "movie"
+      },
+      {
+        "id": 347548,
+        "posterPath": "/lz6G41YdOK1CO2qOkoBe6cudofb.jpg",
+        "title": "Containment",
+        "type": "movie"
+      },
+      {
+        "id": 1020696,
+        "posterPath": "/zeiwFQzyMNp6JBwCfSspG5ZcoLp.jpg",
+        "title": "Play Dead",
+        "type": "movie"
+      },
+      {
+        "id": 1469354,
+        "posterPath": "/6TNFZnJ5CU0uFQxGaO9dbqriiI7.jpg",
+        "title": "Border Hunters",
+        "type": "movie"
+      },
+      {
+        "id": 1093995,
+        "posterPath": "/gKNxccXBO8lAyLIxE9R6kmVI3C2.jpg",
+        "title": "Chief of Station",
+        "type": "movie"
+      },
+      {
+        "id": 842052,
+        "posterPath": "/6b0cvhxUtzgOZitexarQTLTHDCU.jpg",
+        "title": "Echoes",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Fernando Barreda Luna"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -88,10 +209,32 @@
       "name": "Spanish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Adriana Llabres",
+      "Hoze Meléndez",
+      "Andrés Almeida"
+    ],
+    "country": "Mexico",
+    "director": "J. Xavier Velasco",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Crime",
+      "Horror",
+      "Thriller"
+    ],
+    "imdbId": "tt32205214",
+    "language": "Spanish",
+    "released": "19 Mar 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Psicópata: El Asesino del Conejo Blanco",
   "overview": "Follows an \"ultra-violent and intelligent\" psychopath who challenges the police by leaving a white paper rabbit at each crime scene, connecting them all.",
-  "popularity": 1.5889,
+  "popularity": 2.2916,
   "posterPath": "/7tIgfsTWuzXKR2kLRUPrLRTbcuo.jpg",
+  "primaryTrailer": null,
   "rating": 7.1,
   "regionGaps": {
     "AE": {
@@ -117,7 +260,7 @@
   },
   "releaseDates": {},
   "runtime": 99,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -125,7 +268,7 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 110,
+  "voteCount": 113,
   "watchProviders": {
     "US": {
       "ads": [],

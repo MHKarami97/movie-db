@@ -39,9 +39,9 @@
     },
     {
       "character": "",
-      "id": 6582239,
-      "name": "Ada Othilde Skjong Eide",
-      "profilePath": null
+      "id": 1964710,
+      "name": "Ada Eide",
+      "profilePath": "/1JV4alSvrgGoX4CoLet9JbhSHFU.jpg"
     },
     {
       "character": "",
@@ -57,12 +57,104 @@
       "name": "Nordisk Film Distribution"
     }
   ],
-  "countries": [],
+  "countries": [
+    {
+      "code": "NO",
+      "name": "Norway"
+    }
+  ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt50110148"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Fanny Ovesen"
+    ],
+    "networks": [],
+    "posters": [
+      "/3acIM3ZOGSFaiYAEQZTlNTM4mp6.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 433503,
+        "posterPath": "/5D9mvVo7nJ7YYZXoNKQiABYAR55.jpg",
+        "title": "The House of Tomorrow",
+        "type": "movie"
+      },
+      {
+        "id": 1220515,
+        "posterPath": "/uDMrdPAQHjvbSxFiYrWWVE3dYrD.jpg",
+        "title": "Treasure",
+        "type": "movie"
+      },
+      {
+        "id": 27834,
+        "posterPath": "/qembyZYP4BSGoh9djmh8ga2nVfG.jpg",
+        "title": "CQ",
+        "type": "movie"
+      },
+      {
+        "id": 259956,
+        "posterPath": "/h2V85AL6bt5jQi7rLHKy9CSLlFd.jpg",
+        "title": "About Alex",
+        "type": "movie"
+      },
+      {
+        "id": 419459,
+        "posterPath": "/p7RVsyi67S95RyNJjX99E1MaOsA.jpg",
+        "title": "Landline",
+        "type": "movie"
+      },
+      {
+        "id": 673159,
+        "posterPath": "/y5QXP7qdwtPRiZy6cQTjRoaTXuW.jpg",
+        "title": "Hooking Up",
+        "type": "movie"
+      },
+      {
+        "id": 172631,
+        "posterPath": "/RiUNV96HPP14OfB7ILEOe2Vj26.jpg",
+        "title": "Family Weekend",
+        "type": "movie"
+      },
+      {
+        "id": 436459,
+        "posterPath": "/uJMknKxZagbhAYiiMjEaFnsZzRR.jpg",
+        "title": "Almost Friends",
+        "type": "movie"
+      },
+      {
+        "id": 833257,
+        "posterPath": "/ziDXGs2Up7o51Lp55zAeyrQo6JH.jpg",
+        "title": "Juniper",
+        "type": "movie"
+      },
+      {
+        "id": 1161617,
+        "posterPath": "/4PeJrEYkngzkksUCGHr1b6bEAa0.jpg",
+        "title": "Code 3",
+        "type": "movie"
+      },
+      {
+        "id": 21500,
+        "posterPath": "/iDFeOVxNOSmAcsdmvtt4kZWB8GA.jpg",
+        "title": "Class",
+        "type": "movie"
+      },
+      {
+        "id": 489930,
+        "posterPath": "/x4DRZfTqOlmzNWAvy4vcKWkgEGL.jpg",
+        "title": "Blindspotting",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -79,8 +171,17 @@
   "languages": [],
   "originalTitle": "Klasseturen",
   "overview": "The film follows a junior high school class on a field trip to Auschwitz in Poland. While the adults intend for the students to experience the gravity of history and a profound tragedy firsthand, the teenagers largely view the trip as an opportunity to break away from their parents, drink alcohol, and find romantic partners. These expectations are on a direct collision course with reality.",
-  "popularity": 0.5407,
+  "popularity": 0.6383,
   "posterPath": "/3acIM3ZOGSFaiYAEQZTlNTM4mp6.jpg",
+  "primaryTrailer": {
+    "key": "294Dm91wy00",
+    "language": "en",
+    "name": "KLASSETUREN | Trailer | På kino 15. januar 🍿",
+    "official": true,
+    "publishedAt": "2026-10-23",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -106,7 +207,7 @@
   },
   "releaseDates": {},
   "runtime": 94,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,
@@ -116,8 +217,11 @@
   "videos": [
     {
       "key": "294Dm91wy00",
+      "language": "en",
       "name": "KLASSETUREN | Trailer | På kino 15. januar 🍿",
       "official": true,
+      "publishedAt": "2026-10-23",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

@@ -24,6 +24,18 @@
       "id": 5632864,
       "name": "Yu-Ting Sunny Chiang",
       "profilePath": "/zOYikXS7ISzzSMsfLr1yvgdG1Bv.jpg"
+    },
+    {
+      "character": "",
+      "id": 1260975,
+      "name": "Ying Tsai-Ling",
+      "profilePath": "/dLohNTFN9KuRolevlKfzVAOMCi5.jpg"
+    },
+    {
+      "character": "",
+      "id": 69827,
+      "name": "Duan Chun-hao",
+      "profilePath": "/3yFTF94PfNlChF5509FHelNnhA0.jpg"
     }
   ],
   "companies": [
@@ -41,9 +53,99 @@
   ],
   "digitalDate": null,
   "externalIds": {
+    "imdbId": "tt51595085",
     "instagramId": "thestars_theboy_andthepiano"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Hsieh Chih Wen"
+    ],
+    "networks": [],
+    "posters": [
+      "/bzRNSZF7GRXVNIgWnSwQIsu27t3.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 844547,
+        "posterPath": "/bWH1s160oYX1vybg3zPnL4ygMpw.jpg",
+        "title": "Taurus",
+        "type": "movie"
+      },
+      {
+        "id": 528761,
+        "posterPath": "/v8w80VLACr7wz97dlGK8GvNIGbP.jpg",
+        "title": "Coda",
+        "type": "movie"
+      },
+      {
+        "id": 20967,
+        "posterPath": "/3GTmkUpCb1uL7psLYqAHyIyld51.jpg",
+        "title": "Thirty Two Short Films About Glenn Gould",
+        "type": "movie"
+      },
+      {
+        "id": 461191,
+        "posterPath": "/qxs8BLtVdQtwgIiVMDwZvretQN5.jpg",
+        "title": "A",
+        "type": "movie"
+      },
+      {
+        "id": 206284,
+        "posterPath": "/1woGP3DCEyfPuifRPSkrwDanOQm.jpg",
+        "title": "Grace Unplugged",
+        "type": "movie"
+      },
+      {
+        "id": 75752,
+        "posterPath": "/zklWXL0nlmJRyG9TGaCxr7f5IKN.jpg",
+        "title": "Too Late Blues",
+        "type": "movie"
+      },
+      {
+        "id": 1450257,
+        "posterPath": "/82Vh8PSzWtBi0CLWrnJdRhGYxEr.jpg",
+        "title": "Clika",
+        "type": "movie"
+      },
+      {
+        "id": 41823,
+        "posterPath": "/sEa6m5RjfrqfTzY1eHkC85shiUF.jpg",
+        "title": "Mo' Better Blues",
+        "type": "movie"
+      },
+      {
+        "id": 6478,
+        "posterPath": "/wIewPJNyyTIMI5rQzcElc23jenW.jpg",
+        "title": "Beyond the Sea",
+        "type": "movie"
+      },
+      {
+        "id": 515114,
+        "posterPath": "/gzxUNGk79dHk2mUb5HrhvooHScV.jpg",
+        "title": "Honey: Rise Up and Dance",
+        "type": "movie"
+      },
+      {
+        "id": 109417,
+        "posterPath": "/dB4L9yt9eFbVhx8tSuDUHoMeN4x.jpg",
+        "title": "Battle of the Year",
+        "type": "movie"
+      },
+      {
+        "id": 440918,
+        "posterPath": "/8FF6jFKFbwrWWDEVVkGIZGL5mBU.jpg",
+        "title": "Teen Spirit",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Hsieh Chih Wen"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -60,13 +162,14 @@
   "languages": [
     {
       "code": "zh",
-      "name": "Mandarin"
+      "name": "Chinese"
     }
   ],
   "originalTitle": "星空下的鋼琴手",
   "overview": "Shang-Hsuan, a gifted pianist with autism, is about to enter senior high school. A piano competition may be his only chance to prove his extraordinary talent. His mother and sister guide him through every step required to take the stage. What seems effortless to others becomes a Sisyphus-like trial, testing the family?s love, patience, and faith in a miracle.",
-  "popularity": 0.333,
+  "popularity": 0.2543,
   "posterPath": "/bzRNSZF7GRXVNIgWnSwQIsu27t3.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -92,8 +195,8 @@
   },
   "releaseDates": {},
   "runtime": 110,
-  "schemaVersion": 2,
-  "status": "Post Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "The Stars, the Boy, and the Piano",

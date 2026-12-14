@@ -5,7 +5,92 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "networks": [],
+    "posters": [
+      "/mH0zj2zFGDyBVimYJ0QpM9Av0qR.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 26762,
+        "posterPath": "/qDcSuyvNeiDa9C1ghenDTGygsIK.jpg",
+        "title": "The Outfit",
+        "type": "movie"
+      },
+      {
+        "id": 18644,
+        "posterPath": "/k5WBAgKrI8OytCSxMd4oau5KXzn.jpg",
+        "title": "King Creole",
+        "type": "movie"
+      },
+      {
+        "id": 2321,
+        "posterPath": "/gkOsxv1RvV5smRnm6wrmn2wDXyZ.jpg",
+        "title": "Married to the Mob",
+        "type": "movie"
+      },
+      {
+        "id": 169917,
+        "posterPath": "/euPgyPsiNFp6gOBB7nUFxvN5ZaY.jpg",
+        "title": "A Walk Among the Tombstones",
+        "type": "movie"
+      },
+      {
+        "id": 504562,
+        "posterPath": "/2wm20cbkH1L8nA54Gtwfgz2hTqo.jpg",
+        "title": "Motherless Brooklyn",
+        "type": "movie"
+      },
+      {
+        "id": 14786,
+        "posterPath": "/9SVKC2ef0aqVbThlEGppRTdAiZu.jpg",
+        "title": "Gotti",
+        "type": "movie"
+      },
+      {
+        "id": 1662317,
+        "posterPath": "/veskdPx4YUTmkrFrTs6zRJ8VV4E.jpg",
+        "title": "The Crash",
+        "type": "movie"
+      },
+      {
+        "id": 77930,
+        "posterPath": "/cfRv1INLSSumjvxAqEGOP6b0Aw1.jpg",
+        "title": "Magic Mike",
+        "type": "movie"
+      },
+      {
+        "id": 64689,
+        "posterPath": "/heaz45kpFa4Oa7iLis0OBas68ls.jpg",
+        "title": "Killing Them Softly",
+        "type": "movie"
+      },
+      {
+        "id": 133792,
+        "posterPath": "/4AqFWME7ycwPKVLKChrZqHgzV33.jpg",
+        "title": "The Joker is Wild",
+        "type": "movie"
+      },
+      {
+        "id": 13054,
+        "posterPath": "/k8lbsM0Nl0c1Qp7NnARWjS6TTRA.jpg",
+        "title": "Rise of the Footsoldier",
+        "type": "movie"
+      },
+      {
+        "id": 6075,
+        "posterPath": "/g6D7mjQtndu768cusGmoEQY9fTB.jpg",
+        "title": "Carlito's Way",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [],
   "id": 1655014,
@@ -13,8 +98,9 @@
   "languages": [],
   "originalTitle": "The 08' Club",
   "overview": "Dick Negroni begins as a composed bartender at the '08 Club who trades his mixing tins for a life of crime after catching the eye of the powerful mob boss Don Gog. Alongside his volatile partners, Dick must navigate a treacherous path of betrayal and escalating madness where the line between professional \"cleanup\" and total lunacy begins to blur.",
-  "popularity": 0.1206,
+  "popularity": 0.1569,
   "posterPath": "/mH0zj2zFGDyBVimYJ0QpM9Av0qR.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -44,7 +130,7 @@
     }
   },
   "runtime": 98,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "Don’t you mess with Don Gog’s kid.",
   "theatricalDate": "2027-04-17",

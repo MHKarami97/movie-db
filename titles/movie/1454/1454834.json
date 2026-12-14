@@ -60,6 +60,60 @@
       "id": 2821736,
       "name": "Jeremy Spencer",
       "profilePath": "/qwPpAohXQdu0DpMNvXNAJvoXB0e.jpg"
+    },
+    {
+      "character": "Groom",
+      "id": 3087064,
+      "name": "Spencer Charnas",
+      "profilePath": "/pnliGpeb0PYx6SECze9TmYkXLQs.jpg"
+    },
+    {
+      "character": "Clerk",
+      "id": 2456535,
+      "name": "Chris Bartlett",
+      "profilePath": "/63o4rr3zUlfkKAxru94RSfosMo0.jpg"
+    },
+    {
+      "character": "Meg",
+      "id": 1190554,
+      "name": "Catherine Corcoran",
+      "profilePath": "/vv3hncIfLPsTj5XonPrMV4UcbPl.jpg"
+    },
+    {
+      "character": "Ringo",
+      "id": 1283793,
+      "name": "Tyler Gallant",
+      "profilePath": "/4uFxi05exmcEcKeaAjLn0QHrS8b.jpg"
+    },
+    {
+      "character": "Officer Lawrence",
+      "id": 3401577,
+      "name": "Torrey B. Lawrence",
+      "profilePath": "/u0bxnhn6ejhtIYnG1QyARYVhsVI.jpg"
+    },
+    {
+      "character": "Officer Brown",
+      "id": 6534311,
+      "name": "Joann Coleman",
+      "profilePath": null
+    },
+    {
+      "character": "Victim #1",
+      "id": 1701342,
+      "name": "Destinie Orndoff",
+      "profilePath": null
+    },
+    {
+      "character": "Victim #2",
+      "id": 1701347,
+      "name": "Tristan Clay",
+      "profilePath": null
+    },
+    {
+      "character": "Victim #3",
+      "id": 99096,
+      "name": "Brandon Slagle",
+      "profilePath": "/v9c5nOLG05bXqQ4sOfSBLIcEWJb.jpg"
     }
   ],
   "companies": [],
@@ -69,7 +123,109 @@
     "imdbId": "tt35180305",
     "wikidataId": "Q141734720"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/eRENo77EGCRxudiLEpQg2h3XHqh.jpg",
+      "/ca8ZIhBBudPMc17POzgfZE2Xpcv.jpg",
+      "/wTgIxTmQvvJ0pJIXhy1mFYrz3yp.jpg",
+      "/tsMxoh1V1R1lqRZz1m61vWlChIB.jpg",
+      "/qMMKscfCG7MIh6IrIws5e2Crk4D.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Danielle Harris",
+      "Scout Taylor-Compton"
+    ],
+    "networks": [],
+    "posters": [
+      "/klwqPIJaOODQ39RGbXEcxk5xhSE.jpg",
+      "/dxdcyxUWMbzGg5eSSzkJkjzzXnL.jpg",
+      "/1pL6aLEDv2zbgb12Lx4hfDHjUhv.jpg",
+      "/aTIqYXSH4DBAOWvCQHEzuYp2FB1.jpg",
+      "/oMQd8Bj3HADBXVvKXxFz9CHc9VR.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 257117,
+        "posterPath": "/sbLeLo1cfJW2ySXslEA6G7y0vb0.jpg",
+        "title": "Blood Punch",
+        "type": "movie"
+      },
+      {
+        "id": 14397,
+        "posterPath": "/mxs3ox33B3IWs6jMAS3EZ0TckXm.jpg",
+        "title": "Whisper",
+        "type": "movie"
+      },
+      {
+        "id": 70199,
+        "posterPath": "/t98G6rq7UpGGiFdURecUDCiBqaT.jpg",
+        "title": "Dead of Winter",
+        "type": "movie"
+      },
+      {
+        "id": 1162858,
+        "posterPath": "/kE6FV8Lc9Aqir6OlgaNgnbFcy9E.jpg",
+        "title": "The Other",
+        "type": "movie"
+      },
+      {
+        "id": 1130276,
+        "posterPath": "/7AfBMebJS8mEtSV5ymdxEPpgvXb.jpg",
+        "title": "Succubus",
+        "type": "movie"
+      },
+      {
+        "id": 543917,
+        "posterPath": "/u9UfbDVilnhT3fa82aTFs3O0TsA.jpg",
+        "title": "Bloodline",
+        "type": "movie"
+      },
+      {
+        "id": 979806,
+        "posterPath": "/3E3TAy3fSksFDJ4TS6maL9xNEgU.jpg",
+        "title": "Shades of Desire",
+        "type": "movie"
+      },
+      {
+        "id": 930600,
+        "posterPath": "/og1FteMFRInoQnlZeWqEn8XpXHh.jpg",
+        "title": "The Deliverance",
+        "type": "movie"
+      },
+      {
+        "id": 739901,
+        "posterPath": "/tDmWqD80zzxQZhgSzDEOW2llS0L.jpg",
+        "title": "The Possessed",
+        "type": "movie"
+      },
+      {
+        "id": 42530,
+        "posterPath": "/9u8Jn04HR4n2u6IQB9otYoYKAxY.jpg",
+        "title": "What's the Matter with Helen?",
+        "type": "movie"
+      },
+      {
+        "id": 1160003,
+        "posterPath": "/tfNFmBGBVF1biwOTBgFONAeCaDZ.jpg",
+        "title": "Night of the Hunted",
+        "type": "movie"
+      },
+      {
+        "id": 1027385,
+        "posterPath": "/xkRhMw0tBpDtg28bytxN2hrhyri.jpg",
+        "title": "Dangerous Game: The Legacy Murders",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Danielle Harris",
+      "Scout Taylor-Compton",
+      "Brandon Slagle"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -82,16 +238,45 @@
     }
   ],
   "id": 1454834,
-  "keywords": [],
+  "keywords": [
+    "woman director",
+    "independent film"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Scout Taylor-Compton",
+      "Danielle Harris",
+      "Heather Langenkamp"
+    ],
+    "country": "United States",
+    "director": "Danielle Harris, Scout Taylor-Compton",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "imdbId": "tt35180305",
+    "language": "English",
+    "plot": "A newlywed couple whose dream wedding spirals into a bloody nightmare when they uncover that their secluded venue-a desolate motel deep in the Nevada desert-is run by a relentless bloodthirsty family with dark secrets.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BY2M4MDU4YmUtMWZlNi00ZmYyLTg5YjUtZDY1ZTI5NzVhMGYzXkEyXkFqcGc@._V1_QL75_UY562_CR21,0,380,562_.jpg",
+    "released": "06 Oct 2026",
+    "writers": [
+      "Danielle Harris",
+      "Brandon Slagle",
+      "Scout Taylor-Compton"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Last Chance Motel",
   "overview": "A newlywed couple's dream wedding spirals into a bloody nightmare when they uncover that their secluded venue- a desolate motel deep in the Nevada desert- is run by a relentless bloodthirsty family with dark secrets, revealing that one bride's future may not be all that it was promised to be.",
-  "popularity": 0.8464,
+  "popularity": 0.9011,
   "posterPath": "/klwqPIJaOODQ39RGbXEcxk5xhSE.jpg",
   "primaryTrailer": {
     "key": "QPgAFrjaybs",
@@ -131,7 +316,7 @@
     }
   },
   "runtime": 86,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Love, blood, and a wedding to die for.",
   "theatricalDate": null,

@@ -60,6 +60,36 @@
       "id": 1901015,
       "name": "Pierre Gommé",
       "profilePath": "/cbe8C6KdMM0L77xCkfImYzX8VFk.jpg"
+    },
+    {
+      "character": "Le coach",
+      "id": 93531,
+      "name": "Jean-Noël Brouté",
+      "profilePath": "/vf4zSHL7UcwyOcpyrQ0BKOw54Fq.jpg"
+    },
+    {
+      "character": "Hector",
+      "id": 5787584,
+      "name": "Maxime Attard",
+      "profilePath": null
+    },
+    {
+      "character": "Manon",
+      "id": 4330677,
+      "name": "Zoé Richard",
+      "profilePath": "/2YShJrMUvGSZhOUPv1w3oVFShR5.jpg"
+    },
+    {
+      "character": "La Rabbine",
+      "id": 230153,
+      "name": "Idit Cebula",
+      "profilePath": "/lTEDMzyu4Yld3UOT0EYD8azm8Bl.jpg"
+    },
+    {
+      "character": "Hannah",
+      "id": 4099588,
+      "name": "Nusch",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -90,7 +120,104 @@
     "imdbId": "tt33034931",
     "wikidataId": "Q139386779"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [
+      "/hPAgArD5mjp2LgZEJ9wUbrPU67W.jpg",
+      "/37RYwgjPaxBYZFIrtDj6R0E2ls6.jpg",
+      "/1fllUQokuC5XQUEOkJ7IAKDFric.jpg",
+      "/lnjZ9uXR2g0mK1herigQedmC3Xr.jpg"
+    ],
+    "budget": 1200000,
+    "creators": [],
+    "directors": [
+      "Jean-Luc Gaget"
+    ],
+    "networks": [],
+    "posters": [
+      "/wFTOJtqwQEDx2UuxzPDL4NlGZnp.jpg",
+      "/61jEC1itgTg5fGz6fWGHO7iIwIt.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 800301,
+        "posterPath": "/uJJYCo87r6qtsaTRENatoYuE9pI.jpg",
+        "title": "What's Love Got to Do with It?",
+        "type": "movie"
+      },
+      {
+        "id": 960057,
+        "posterPath": "/e7dUglqhRJweIAUCIF65tSLE7ou.jpg",
+        "title": "Maria into Life",
+        "type": "movie"
+      },
+      {
+        "id": 1167725,
+        "posterPath": "/1yDSZj3EE63u0XjqGmmx1urZc04.jpg",
+        "title": "Love Is in the Air",
+        "type": "movie"
+      },
+      {
+        "id": 36515,
+        "posterPath": "/fEKnwl4m8DRn7MkAqWIt6RN2y67.jpg",
+        "title": "The Prince & Me 4: The Elephant Adventure",
+        "type": "movie"
+      },
+      {
+        "id": 809733,
+        "posterPath": "/dotqI3ZBAyEe00iUiSO0H3rp9jG.jpg",
+        "title": "Hear Me Out",
+        "type": "movie"
+      },
+      {
+        "id": 19099,
+        "posterPath": "/2QCoj8iZWysxVsG78DmFqv606P2.jpg",
+        "title": "Frenchmen",
+        "type": "movie"
+      },
+      {
+        "id": 1306293,
+        "posterPath": "/gBT1mJ2E7K8QqOM0HVtStlBElvV.jpg",
+        "title": "It Takes Two To Tango",
+        "type": "movie"
+      },
+      {
+        "id": 24621,
+        "posterPath": "/mdn6NwGZChgaSuWHQzYKYO1KBL6.jpg",
+        "title": "Chasing Papi",
+        "type": "movie"
+      },
+      {
+        "id": 40054,
+        "posterPath": "/t8xxzwIGcwINlnxql3LHXNS1DJj.jpg",
+        "title": "Too Shy to Try",
+        "type": "movie"
+      },
+      {
+        "id": 627103,
+        "posterPath": "/5NyNfNop1gOLapYUdCA2VwCwbvk.jpg",
+        "title": "Love, Weddings & Other Disasters",
+        "type": "movie"
+      },
+      {
+        "id": 1618945,
+        "posterPath": "/9wBzRaeWfELNOPmcvOVTmB3kDEl.jpg",
+        "title": "Yoh! Bestie",
+        "type": "movie"
+      },
+      {
+        "id": 14845,
+        "posterPath": "/dg5kX6v4xbGL0FtNyELGb7wDt9b.jpg",
+        "title": "Gray Matters",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jean-Luc Gaget",
+      "Raphaële Moussafir"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": null,
   "genres": [
     {
@@ -112,7 +239,7 @@
   ],
   "originalTitle": "Une Fille en or",
   "overview": "On the day Clémence realizes that no one has ever admired her, her father dies. Lulled by the illusions of the remnants of a complicated childhood, Clémence has no choice but to rebuild her self-esteem, which she never thought could be so low. When fate brings her together with a certain Paul, whom everyone nicknames Paul Pot because of his strong tendency toward tyranny, Clémence asks herself the only question that matters: is this the right person?",
-  "popularity": 0.943,
+  "popularity": 0.7424,
   "posterPath": "/4uMXPmz4pSZ2lHkorxspEcdddqM.jpg",
   "primaryTrailer": null,
   "rating": 4.3,
@@ -140,7 +267,7 @@
   },
   "releaseDates": {},
   "runtime": 86,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

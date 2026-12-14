@@ -41,7 +41,7 @@
   "companies": [
     {
       "id": 284102,
-      "logoPath": null,
+      "logoPath": "/ds6RRysQlt1EVcZWxW5jaKkXpC.png",
       "name": "Aattache Films"
     },
     {
@@ -61,7 +61,102 @@
     "imdbId": "tt38816122",
     "wikidataId": "Q138635058"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/j0mFEBC9xqAy92wPL3oarD1QxhV.jpg",
+      "/36svEZFygIGlYFfyVFeWg5LGWgi.jpg",
+      "/A6tFylViFAWASUv4La5TrDNi89p.jpg",
+      "/5x8BdiiKRPecoPDEzY11en8QxFT.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Tim Kamps"
+    ],
+    "networks": [],
+    "posters": [
+      "/2yOOA93nZFu9279ss4pA6WT49LS.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 40856,
+        "posterPath": "/m3QI2URUbrFfoUnNnORyCpY4y0g.jpg",
+        "title": "That Evening Sun",
+        "type": "movie"
+      },
+      {
+        "id": 41714,
+        "posterPath": "/cyPJuYz3c8kL7FcjfJDoB2o5yVt.jpg",
+        "title": "The Beautiful Country",
+        "type": "movie"
+      },
+      {
+        "id": 545237,
+        "posterPath": "/mSTrRgXGzu2t1jVhTexIqwSHlk7.jpg",
+        "title": "The Nest",
+        "type": "movie"
+      },
+      {
+        "id": 861072,
+        "posterPath": "/lUPrLn7g5x0jrPP5pZWMVGlQy2s.jpg",
+        "title": "Don't Make Me Go",
+        "type": "movie"
+      },
+      {
+        "id": 35030,
+        "posterPath": "/vgqmNCe9PKibdGpdWuhA6Ozuso.jpg",
+        "title": "The Young One",
+        "type": "movie"
+      },
+      {
+        "id": 20857,
+        "posterPath": "/9RMcwwnK8a9WCt8dVlwmtNsFCg3.jpg",
+        "title": "Hardball",
+        "type": "movie"
+      },
+      {
+        "id": 58251,
+        "posterPath": "/lnHRAJ5ucoIXDRCVxfdABpK60OS.jpg",
+        "title": "Daddy Longlegs",
+        "type": "movie"
+      },
+      {
+        "id": 592643,
+        "posterPath": "/Foi2Via2fIACRJMB4934D5MP3j.jpg",
+        "title": "Embattled",
+        "type": "movie"
+      },
+      {
+        "id": 653744,
+        "posterPath": "/tABtj9BwYVDCM69h7AK38MDgw64.jpg",
+        "title": "Sergio",
+        "type": "movie"
+      },
+      {
+        "id": 1435092,
+        "posterPath": "/ygsMOnttVCekvJZgvmnvaemxPHA.jpg",
+        "title": "Goodbye June",
+        "type": "movie"
+      },
+      {
+        "id": 530956,
+        "posterPath": "/8xiV8j18GhWnnrfMGaDR0E5oOif.jpg",
+        "title": "All Day and a Night",
+        "type": "movie"
+      },
+      {
+        "id": 15568,
+        "posterPath": "/gPmRGO7iwVRWNd0n5ePWLfSHeuH.jpg",
+        "title": "Gracie",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Leo Alkemade",
+      "Rik van den Bos"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -70,17 +165,48 @@
     }
   ],
   "id": 1603145,
-  "keywords": [],
+  "keywords": [
+    "callous"
+  ],
   "languages": [
     {
       "code": "nl",
-      "name": "Dutch"
+      "name": "Dutch; Flemish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Leo Alkemade",
+      "Huub Stapel",
+      "Jennifer Hoffman"
+    ],
+    "country": "Netherlands",
+    "director": "Tim Kamps",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "imdbId": "tt38816122",
+    "imdbRating": 7.2,
+    "imdbVotes": 713,
+    "language": "Dutch, French",
+    "plot": "Maarten takes his ailing father to the Champagne region in France. What starts as an awkward trip ends up being their most beautiful adventure together.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODFkY2U3YmQtYmI1Yi00NjJmLWJhZjQtODQyMGU4ODBhMDRhXkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+    "released": "19 Mar 2026",
+    "runtimeMinutes": 90,
+    "writers": [
+      "Leo Alkemade",
+      "Rik van den Bos"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Champagne",
   "overview": "When Maarten learns that his father, Hans, is terminally ill, he decides to take him on one last road trip to the Champagne region.",
-  "popularity": 1.0815,
+  "popularity": 1.6398,
   "posterPath": "/2yOOA93nZFu9279ss4pA6WT49LS.jpg",
+  "primaryTrailer": null,
   "rating": 6.6,
   "regionGaps": {
     "AE": {
@@ -106,7 +232,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "An ode to all fathers.",
   "theatricalDate": null,

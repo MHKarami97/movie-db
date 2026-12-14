@@ -2,7 +2,7 @@
   "backdropPath": null,
   "cast": [
     {
-      "character": "Ron/Pipi/Sir Gulubtz/additional voices",
+      "character": "Ron/Pipi/Sir Gulubtz/Cop #2/additional voices",
       "id": 6504229,
       "name": "Grady Staton",
       "profilePath": null
@@ -30,6 +30,12 @@
       "id": 6695338,
       "name": "“Winion Master”",
       "profilePath": null
+    },
+    {
+      "character": "Cop #1",
+      "id": 6702297,
+      "name": "Liam Mateder",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -42,7 +48,95 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1795674215456,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Grady Staton"
+    ],
+    "networks": [],
+    "posters": [
+      "/voEbs2yMiUoIdG29yZerUx199AV.jpg",
+      "/3V4RqI0vqea1bP8ABH6alsMTK09.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 763568,
+        "posterPath": "/oOQMJM7G2W8v2AEK722k8welIJY.jpg",
+        "title": "Arlo the Alligator Boy",
+        "type": "movie"
+      },
+      {
+        "id": 476481,
+        "posterPath": "/9pNSxJsK32pfl5x2fl1HcwOUjV2.jpg",
+        "title": "Michael Jackson's Halloween",
+        "type": "movie"
+      },
+      {
+        "id": 60897,
+        "posterPath": "/yjRcn8painrtKiOy0zagyAwH4IH.jpg",
+        "title": "Happiness Is a Warm Blanket, Charlie Brown",
+        "type": "movie"
+      },
+      {
+        "id": 980804,
+        "posterPath": "/vUL5UXsL5DaYgGVd2GSeqIvMKfK.jpg",
+        "title": "LEGO Star Wars Summer Vacation",
+        "type": "movie"
+      },
+      {
+        "id": 454458,
+        "posterPath": "/p97LQ1TL95mptVL2AS8Rz1cJCQg.jpg",
+        "title": "UglyDolls",
+        "type": "movie"
+      },
+      {
+        "id": 650073,
+        "posterPath": "/rP8knLNDHN6VlUi89nWuqaWUdoo.jpg",
+        "title": "John Mulaney & The Sack Lunch Bunch",
+        "type": "movie"
+      },
+      {
+        "id": 939210,
+        "posterPath": "/sAYBC3WhhiX25629HLpCvkpGk9q.jpg",
+        "title": "Blue's Big City Adventure",
+        "type": "movie"
+      },
+      {
+        "id": 17009,
+        "posterPath": "/u7MciwvfyYrvZEua22wz48Puu7O.jpg",
+        "title": "Jetsons: The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 29877,
+        "posterPath": "/73IvC7V43oAvlkHJgsrVtimvx3S.jpg",
+        "title": "Curly Top",
+        "type": "movie"
+      },
+      {
+        "id": 1104845,
+        "posterPath": "/8wjbrYbkT09m2MCJnCpe5w3zvTF.jpg",
+        "title": "Plankton: The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 653528,
+        "posterPath": "/oZRuqRaliZaOYQwIHQd0EUee64F.jpg",
+        "title": "Family Guy Presents: Blue Harvest",
+        "type": "movie"
+      },
+      {
+        "id": 594328,
+        "posterPath": "/m5ZGqyTN8BMRO3OApuSWHBfyySg.jpg",
+        "title": "Phineas and Ferb the Movie: Candace Against the Universe",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -59,12 +153,28 @@
     }
   ],
   "id": 1842756,
-  "keywords": [],
+  "keywords": [
+    "musical",
+    "space",
+    "family",
+    "niche",
+    "aliens",
+    "comedy"
+  ],
   "languages": [],
   "originalTitle": "SPACE: The Musical",
-  "overview": "Ron, a 10 year old boy wants to go to space. After many failed attempts, he makes it to space! But… Space isn’t how he thought it is. It’s worse, CRAZIER, INSANE, and… a MUSICAL?!",
-  "popularity": 0.1057,
-  "posterPath": "/3V4RqI0vqea1bP8ABH6alsMTK09.jpg",
+  "overview": "Ron, a 9 year old boy wants to go to space. After many failed attempts, he makes it to space! But… Space isn’t how he thought it is. It’s worse, CRAZIER, INSANE, and… a MUSICAL?!",
+  "popularity": 0.2004,
+  "posterPath": "/voEbs2yMiUoIdG29yZerUx199AV.jpg",
+  "primaryTrailer": {
+    "key": "LzYe7sJpJIE",
+    "language": "en",
+    "name": "SPACE: The Musical | TEASER",
+    "official": false,
+    "publishedAt": "2026-11-23",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -93,8 +203,8 @@
       "theatrical": "2027-08-20"
     }
   },
-  "runtime": 95,
-  "schemaVersion": 2,
+  "runtime": 85,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "EVERYTHING’S  BETTER IN SPACE",
   "theatricalDate": "2027-08-20",
@@ -104,8 +214,11 @@
   "videos": [
     {
       "key": "LzYe7sJpJIE",
+      "language": "en",
       "name": "SPACE: The Musical | TEASER",
       "official": false,
+      "publishedAt": "2026-11-23",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

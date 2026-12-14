@@ -43,7 +43,98 @@
   "externalIds": {
     "imdbId": "tt28689422"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/cX5Ej8DhkiIsn1RWyeCAUf4AsBf.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Oliver Cox"
+    ],
+    "homepage": "https://filmfreeway.com/49MilesMore2025",
+    "networks": [],
+    "posters": [
+      "/lqLfe6Ixz1lVGnQeICA8NsZpQTu.jpg",
+      "/pr1Q84vX1tyvpp4YYGHMyhxvqjw.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1130818,
+        "posterPath": "/itUAkQmihFmRxMYTa3AkvIzMCV4.jpg",
+        "title": "Sheroes",
+        "type": "movie"
+      },
+      {
+        "id": 62676,
+        "posterPath": "/1ytI3G3dT6j888ySOwYhpJHz8ED.jpg",
+        "title": "Limbo",
+        "type": "movie"
+      },
+      {
+        "id": 24363,
+        "posterPath": "/oVBMJQKHVTbXM8vEph3RhS4mKgr.jpg",
+        "title": "House of D",
+        "type": "movie"
+      },
+      {
+        "id": 671318,
+        "posterPath": "/n5nH4IcSmlYgAil6NOVvn6d35BH.jpg",
+        "title": "¿Y cómo es él?",
+        "type": "movie"
+      },
+      {
+        "id": 259956,
+        "posterPath": "/h2V85AL6bt5jQi7rLHKy9CSLlFd.jpg",
+        "title": "About Alex",
+        "type": "movie"
+      },
+      {
+        "id": 472500,
+        "posterPath": "/46rCwwajqDkruT2cJyW1DWhyJrv.jpg",
+        "title": "End of Sentence",
+        "type": "movie"
+      },
+      {
+        "id": 1161617,
+        "posterPath": "/4PeJrEYkngzkksUCGHr1b6bEAa0.jpg",
+        "title": "Code 3",
+        "type": "movie"
+      },
+      {
+        "id": 27834,
+        "posterPath": "/qembyZYP4BSGoh9djmh8ga2nVfG.jpg",
+        "title": "CQ",
+        "type": "movie"
+      },
+      {
+        "id": 352504,
+        "posterPath": "/l5jkLZoaaoVcMpzV5F5rOQDAYOs.jpg",
+        "title": "Burn Your Maps",
+        "type": "movie"
+      },
+      {
+        "id": 1002315,
+        "posterPath": "/2WSTjQNamyMoy3kFDemd1os8TNz.jpg",
+        "title": "Please Don't Destroy: The Treasure of Foggy Mountain",
+        "type": "movie"
+      },
+      {
+        "id": 77221,
+        "posterPath": "/9ikn974ObBFOnIre7JE4tDwQnGd.jpg",
+        "title": "Black Gold",
+        "type": "movie"
+      },
+      {
+        "id": 403068,
+        "posterPath": "/hiEHsguMwMyZMRXgjgQaB2Vpbzj.jpg",
+        "title": "Sun Dogs",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -69,9 +160,18 @@
   ],
   "originalTitle": "49 Miles More",
   "overview": "On their way to an annual reunion with university friends, Max—an unlucky insurance salesman struggling to find his place in life—and his carefree best friend Doug hit an unexpected roadblock when their car breaks down in the middle of nowhere.",
-  "popularity": 0.4008,
+  "popularity": 0.6152,
   "posterPath": "/lqLfe6Ixz1lVGnQeICA8NsZpQTu.jpg",
-  "rating": 6,
+  "primaryTrailer": {
+    "key": "ma-QgrXt37c",
+    "language": "en",
+    "name": "49 Miles More | 1 Min Teaser Trailer | British Comedy Feature Film",
+    "official": false,
+    "publishedAt": "2025-06-03",
+    "size": 2160,
+    "type": "Teaser"
+  },
+  "rating": 6.3,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -100,7 +200,7 @@
     }
   },
   "runtime": 80,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-06-12",
@@ -110,15 +210,24 @@
   "videos": [
     {
       "key": "ma-QgrXt37c",
+      "language": "en",
       "name": "49 Miles More | 1 Min Teaser Trailer | British Comedy Feature Film",
       "official": false,
+      "publishedAt": "2025-06-03",
+      "size": 2160,
       "type": "Teaser"
     }
   ],
-  "voteCount": 5,
+  "voteCount": 7,
   "watchProviders": {
     "GB": {
-      "ads": [],
+      "ads": [
+        {
+          "id": 538,
+          "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "name": "Plex"
+        }
+      ],
       "buy": [
         {
           "id": 2,
@@ -159,7 +268,23 @@
       ]
     },
     "US": {
-      "ads": [],
+      "ads": [
+        {
+          "id": 538,
+          "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "name": "Plex"
+        },
+        {
+          "id": 613,
+          "logoPath": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png",
+          "name": "Amazon Prime Video Free with Ads"
+        },
+        {
+          "id": 1898,
+          "logoPath": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png",
+          "name": "Amazon MX Player"
+        }
+      ],
       "buy": [
         {
           "id": 10,

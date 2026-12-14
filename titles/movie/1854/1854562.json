@@ -21,7 +21,95 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1796387313629,
+  "extra": {
+    "backdrops": [
+      "/jhC6tlf3wu88wklRpxpGMDGy5ej.jpg",
+      "/aaoW5cVJPiDNpNfFvJUeAt0OmQ0.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Michael Müller"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1492608,
+        "posterPath": "/mNEJdx9WSXeyMmkuQfTeY4zouNx.jpg",
+        "title": "John Candy: I Like Me",
+        "type": "movie"
+      },
+      {
+        "id": 1115191,
+        "posterPath": "/2s6Pe9l2NJMFDiscCIx7DwjDJMT.jpg",
+        "title": "Poisoned: The Dirty Truth About Your Food",
+        "type": "movie"
+      },
+      {
+        "id": 21925,
+        "posterPath": "/ljUamOgAyFoUcOAmVQdoYYwmqGh.jpg",
+        "title": "Naqoyqatsi",
+        "type": "movie"
+      },
+      {
+        "id": 305091,
+        "posterPath": "/qF1fDtJ1vU3hrLDNJCgRoQekFmM.jpg",
+        "title": "That Sugar Film",
+        "type": "movie"
+      },
+      {
+        "id": 1128717,
+        "posterPath": "/5KV7WxGjF5O5fhBJnjNME4jkJC7.jpg",
+        "title": "Unknown: The Lost Pyramid",
+        "type": "movie"
+      },
+      {
+        "id": 1525091,
+        "posterPath": "/ajOXPpgh96rxxaHqqQCoxPP6dH5.jpg",
+        "title": "All the Empty Rooms",
+        "type": "movie"
+      },
+      {
+        "id": 566228,
+        "posterPath": "/u21ImPnHHX2SFgkdHIjwlpEwRux.jpg",
+        "title": "The Inventor: Out for Blood in Silicon Valley",
+        "type": "movie"
+      },
+      {
+        "id": 1400381,
+        "posterPath": "/rrKe8bC6UKFKvfZHvbwA9Bq5hkR.jpg",
+        "title": "It's Never Over, Jeff Buckley",
+        "type": "movie"
+      },
+      {
+        "id": 1447853,
+        "posterPath": "/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
+        "title": "Oasis: Don't Look Back in Anger",
+        "type": "movie"
+      },
+      {
+        "id": 1308619,
+        "posterPath": "/kCvCb548scfD0HhkCAwBMKHey5b.jpg",
+        "title": "Jaws @ 50: The Definitive Inside Story",
+        "type": "movie"
+      },
+      {
+        "id": 493099,
+        "posterPath": "/vIenhDe9DuvxODJOIpMjBheYlcS.jpg",
+        "title": "RBG",
+        "type": "movie"
+      },
+      {
+        "id": 757388,
+        "posterPath": "/ikAgImz1rkedYM2mW0TeGZP1xdi.jpg",
+        "title": "Audrey",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797885701552,
   "gapDays": null,
   "genres": [
     {
@@ -30,7 +118,18 @@
     }
   ],
   "id": 1854562,
-  "keywords": [],
+  "keywords": [
+    "health",
+    "death",
+    "drug overdose",
+    "drug",
+    "fentanyl",
+    "documentary",
+    "world",
+    "united states of america (usa)",
+    "testimonies",
+    "archives"
+  ],
   "languages": [
     {
       "code": "de",
@@ -39,9 +138,10 @@
   ],
   "originalTitle": "Fentanyl & Co. - Die globale Bedrohung durch synthetische Drogen",
   "overview": "",
-  "popularity": 0.6911,
+  "popularity": 1.2063,
   "posterPath": "/atSxqF2anFidqjGx7VKtqbABIn4.jpg",
-  "rating": 0,
+  "primaryTrailer": null,
+  "rating": 7,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -66,7 +166,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -74,6 +174,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 0,
+  "voteCount": 1,
   "watchProviders": {}
 }

@@ -1,5 +1,5 @@
 {
-  "backdropPath": null,
+  "backdropPath": "/a1F4RL424ctjqMP2sfUZGo3gx4R.jpg",
   "cast": [
     {
       "character": "José Olaya",
@@ -60,6 +60,24 @@
       "id": 5605230,
       "name": "Alejandro Guzmán",
       "profilePath": "/hJZCOR1Ou2M0YWYx6eoMKSU4wdc.jpg"
+    },
+    {
+      "character": "Antonio",
+      "id": 1977818,
+      "name": "Thiago Vernal",
+      "profilePath": null
+    },
+    {
+      "character": "Leocadio",
+      "id": 3676672,
+      "name": "Josué Cohello",
+      "profilePath": "/kPMRO0iN1V2OpKWjHYoPe3bvmKi.jpg"
+    },
+    {
+      "character": "Lucía",
+      "id": 5581864,
+      "name": "Silvana Goycochea",
+      "profilePath": "/xM6uhYYWQs7n0hZxMnFSAX9jG7s.jpg"
     }
   ],
   "companies": [
@@ -78,9 +96,102 @@
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt39045078",
-    "instagramId": "olaya_la_pelicula"
+    "instagramId": "olaya_la_pelicula",
+    "wikidataId": "Q142339467"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/a1F4RL424ctjqMP2sfUZGo3gx4R.jpg",
+      "/mQUyZdAf0GftVcNXdkISyAQXu7N.jpg",
+      "/fbjberH8Hl5046X4365u6Px4pWj.jpg"
+    ],
+    "budget": 800000,
+    "creators": [],
+    "directors": [
+      "Javier Márquez"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 480823,
+        "posterPath": "/vaZgso4P0wW9IsXTzpOtfU0UxbD.jpg",
+        "title": "Dirt",
+        "type": "movie"
+      },
+      {
+        "id": 1315986,
+        "posterPath": "/yLkxfnWMeI2cT2iePD0G8E3l1Ov.jpg",
+        "title": "Man with No Past",
+        "type": "movie"
+      },
+      {
+        "id": 1636891,
+        "posterPath": "/kQbmqipH7YvmILnB0PF8faOEcUp.jpg",
+        "title": "Mexicali",
+        "type": "movie"
+      },
+      {
+        "id": 553593,
+        "posterPath": "/tRbh3zYElDge6UTdobkozAD1gzN.jpg",
+        "title": "Walkaway Joe",
+        "type": "movie"
+      },
+      {
+        "id": 1116488,
+        "posterPath": "/f2YbkFMN27uqAWqmWZmfj3CE1tF.jpg",
+        "title": "The Shepherd",
+        "type": "movie"
+      },
+      {
+        "id": 1387382,
+        "posterPath": "/cbryTyaWdqrKpQCw6K7zm2jrB5v.jpg",
+        "title": "Hunting Season",
+        "type": "movie"
+      },
+      {
+        "id": 1292415,
+        "posterPath": "/7NrvUI3vnW8H3rD7ExKcTL7KRcQ.jpg",
+        "title": "Beast",
+        "type": "movie"
+      },
+      {
+        "id": 15397,
+        "posterPath": "/cPoiPR15ylyBCNIr9zmUAzEb1Jm.jpg",
+        "title": "I Am David",
+        "type": "movie"
+      },
+      {
+        "id": 1319951,
+        "posterPath": "/uSi5qNogYZDjvqOk4TeVeUghCWD.jpg",
+        "title": "40 Acres",
+        "type": "movie"
+      },
+      {
+        "id": 595743,
+        "posterPath": "/6Y9fl8tD1xtyUrOHV2MkCYTpzgi.jpg",
+        "title": "SAS: Red Notice",
+        "type": "movie"
+      },
+      {
+        "id": 336876,
+        "posterPath": "/AcuHdnVtAOsbvE93bN9MhiBVF0J.jpg",
+        "title": "Django: La otra cara",
+        "type": "movie"
+      },
+      {
+        "id": 101056,
+        "posterPath": "/t7dKu2jxjkraa2LwrNrMaYB4TTD.jpg",
+        "title": "The Millionaire Tour",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Javier Márquez"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -88,8 +199,8 @@
       "name": "Drama"
     },
     {
-      "id": 10752,
-      "name": "War"
+      "id": 28,
+      "name": "Action"
     }
   ],
   "id": 1726079,
@@ -100,10 +211,41 @@
       "name": "Spanish"
     }
   ],
-  "originalTitle": "Olaya: la película",
+  "omdb": {
+    "actors": [
+      "Reynaldo Pacheco",
+      "Beto Benites",
+      "Mayella Lloclla"
+    ],
+    "country": "Peru",
+    "director": "Javier Marquez",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "imdbId": "tt39045078",
+    "language": "Spanish",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTM1OWE0ZGUtZGZjNS00N2VmLWJhZTMtMTJmMzE5ZTJmZTgyXkEyXkFqcGc@._V1_QL75_UY562_CR11,0,380,562_.jpg",
+    "writers": [
+      "Javier Marquez"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
+  "originalTitle": "Olaya",
   "overview": "José Olaya, the national hero who defied the sea for Peru’s independence. A humble fisherman accepts the mission of crossing 23 kilometers of open sea, carrying crucial messages in the fight for freedom.",
-  "popularity": 2.0218,
-  "posterPath": "/wTgoSy9UhHkWvUXfdYJB5mvF7La.jpg",
+  "popularity": 0.9851,
+  "posterPath": "/vKz7iolgv9iwbc0PkvAbmaNsaJT.jpg",
+  "primaryTrailer": {
+    "key": "YJ2wmlsQjIk",
+    "language": "en",
+    "name": "OLAYA TRÁILER OFICIAL",
+    "official": false,
+    "publishedAt": "2026-07-23",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -129,8 +271,8 @@
   },
   "releaseDates": {},
   "runtime": 100,
-  "schemaVersion": 2,
-  "status": "Planned",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "Olaya",
@@ -139,8 +281,11 @@
   "videos": [
     {
       "key": "YJ2wmlsQjIk",
+      "language": "en",
       "name": "OLAYA TRÁILER OFICIAL",
       "official": false,
+      "publishedAt": "2026-07-23",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

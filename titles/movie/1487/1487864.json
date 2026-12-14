@@ -60,6 +60,12 @@
       "id": 1831330,
       "name": "José Trassi",
       "profilePath": "/LYxrVTAflPN7pZ9OrZXjS6SjFk.jpg"
+    },
+    {
+      "character": "Jussara",
+      "id": 2224374,
+      "name": "Rosana Maris",
+      "profilePath": "/fJLrGhVAqKqgDojPNPfDgpYRfds.jpg"
     }
   ],
   "companies": [
@@ -79,7 +85,112 @@
   "externalIds": {
     "imdbId": "tt37041335"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/pWvYluV8GNWQJRC4IdrZuJPLwzO.jpg",
+      "/jQEBI1EQWspRVPCYzhoRi30fadD.jpg",
+      "/6pfKFRY3sfS0DoYZ5T65QvARw5a.jpg",
+      "/2UzzSUk4SYbo53klUd7VE39LE4.jpg",
+      "/eIAFQWmZxq2onPX41FNMrAz6mw7.jpg",
+      "/oy1WU8EKXg1foyL5pe9e9kiLy8w.jpg",
+      "/vsHBNv7671SPkFGXCyHuZqEVU4Q.jpg",
+      "/v5AJjQsrjDJu0llUIlgextG8Tek.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Johnny Araújo"
+    ],
+    "homepage": "http://netflix.com/title/81765140",
+    "networks": [],
+    "posters": [
+      "/lP558W6RgDYaQvs9GKNGPUhVOLU.jpg",
+      "/l5h8kKSXYCrM3rtjeX1oL0Sgnxj.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1020662,
+        "posterPath": "/3u1idRG0En5tilIhsgiHl9D06OL.jpg",
+        "title": "Inside Man",
+        "type": "movie"
+      },
+      {
+        "id": 31692,
+        "posterPath": "/oiKWmtkGVOHR9Z49qZkkDkCeKyO.jpg",
+        "title": "The Public Eye",
+        "type": "movie"
+      },
+      {
+        "id": 1128546,
+        "posterPath": "/xle6jlJ7hldgVvfXvn6WfzyYOgl.jpg",
+        "title": "Barron's Cove",
+        "type": "movie"
+      },
+      {
+        "id": 721452,
+        "posterPath": "/i4kPwXPlM1iy8Jf3S1uuLuwqQAV.jpg",
+        "title": "One Night in Bangkok",
+        "type": "movie"
+      },
+      {
+        "id": 808023,
+        "posterPath": "/vXHzO26mJaOt4VO7ZFiM6No5ScT.jpg",
+        "title": "The Virtuoso",
+        "type": "movie"
+      },
+      {
+        "id": 1426964,
+        "posterPath": "/3Eaqedg8MAlnP51GYY8MCSIdTnV.jpg",
+        "title": "State of Fear",
+        "type": "movie"
+      },
+      {
+        "id": 32049,
+        "posterPath": "/vCVKYnyZKmd2nSwfQhPHSeNbwFF.jpg",
+        "title": "Best of the Best 2",
+        "type": "movie"
+      },
+      {
+        "id": 395458,
+        "posterPath": "/yqYwf0kPK2SaCWM80msl4nYK6U7.jpg",
+        "title": "Suburbicon",
+        "type": "movie"
+      },
+      {
+        "id": 1227816,
+        "posterPath": "/vfEG79SQIg3p6B8rBLVeIo2BBhb.jpg",
+        "title": "Red Right Hand",
+        "type": "movie"
+      },
+      {
+        "id": 1530875,
+        "posterPath": "/4GJTUSjbCGynQo4PpTTNzzxYfBM.jpg",
+        "title": "All the Devils Are Here",
+        "type": "movie"
+      },
+      {
+        "id": 758935,
+        "posterPath": "/kWOXx85fcVm408Cpg0Tw5NhDA4f.jpg",
+        "title": "Blindfire",
+        "type": "movie"
+      },
+      {
+        "id": 950063,
+        "posterPath": "/cd4n38adySpFP6ANJQBoNdgMJZ3.jpg",
+        "title": "The Devil You Know",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "KondZilla",
+      "Felipe Braga",
+      "Guilherme Moraes Quintella",
+      "Léo Todeschini",
+      "Denis Nielsen"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -107,9 +218,39 @@
       "name": "Portuguese"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Christian Malheiros",
+      "Duda Pimenta",
+      "Bruna Mascarenhas"
+    ],
+    "country": "Brazil",
+    "director": "Johnny Araújo",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "imdbId": "tt37041335",
+    "imdbRating": 4.6,
+    "imdbVotes": 391,
+    "language": "Portuguese, Serbian",
+    "plot": "A former crime boss living in exile must return to Brazil when his teenage daughter disappears, forcing him to face the violent underworld he left behind while fighting to protect his family.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDE5Y2QxMDYtNzVlYi00NDEyLWIxMzgtNDc3MjI5MDM1ZGEzXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "released": "12 Aug 2026",
+    "runtimeMinutes": 109,
+    "writers": [
+      "Denis Nielsen",
+      "Guilherme Quintella",
+      "Léo Todeschini"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Nando Entre Dois Mundos: Um Filme Sintonia",
   "overview": "Caught between family life and his obligations to the criminal underworld, Nando faces an impossible choice about where his true loyalties lie.",
-  "popularity": 1.7556,
+  "popularity": 2.3491,
   "posterPath": "/lP558W6RgDYaQvs9GKNGPUhVOLU.jpg",
   "primaryTrailer": null,
   "rating": 6,
@@ -141,7 +282,7 @@
     }
   },
   "runtime": 109,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

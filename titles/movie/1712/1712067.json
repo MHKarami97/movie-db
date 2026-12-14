@@ -32,12 +32,6 @@
       "profilePath": null
     },
     {
-      "character": "Dylan",
-      "id": 6444982,
-      "name": "Carson Craig",
-      "profilePath": null
-    },
-    {
       "character": "Issabella",
       "id": 6444983,
       "name": "Zuri Alise Moore",
@@ -47,6 +41,12 @@
       "character": "The Babysitter",
       "id": 6204637,
       "name": "Carlye Faucette",
+      "profilePath": null
+    },
+    {
+      "character": "Dylan",
+      "id": 5432076,
+      "name": "Carson Craig",
       "profilePath": null
     }
   ],
@@ -60,7 +60,97 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "budget": 60,
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Jalen B. Moore"
+    ],
+    "networks": [],
+    "posters": [
+      "/oB18JGF00an0hOwIVbA7RIg7XSE.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 24186,
+        "posterPath": "/i7w5Q2HP3dI6UbN59l3ZL55weir.jpg",
+        "title": "The Safety of Objects",
+        "type": "movie"
+      },
+      {
+        "id": 14882,
+        "posterPath": "/gHu64aEbNpkKM8Hh2NFDu45y3B6.jpg",
+        "title": "Hounddog",
+        "type": "movie"
+      },
+      {
+        "id": 545237,
+        "posterPath": "/mSTrRgXGzu2t1jVhTexIqwSHlk7.jpg",
+        "title": "The Nest",
+        "type": "movie"
+      },
+      {
+        "id": 15568,
+        "posterPath": "/gPmRGO7iwVRWNd0n5ePWLfSHeuH.jpg",
+        "title": "Gracie",
+        "type": "movie"
+      },
+      {
+        "id": 41240,
+        "posterPath": "/jYFwFOkHwWxaStR21UIgdb96Gzh.jpg",
+        "title": "Bastard Out of Carolina",
+        "type": "movie"
+      },
+      {
+        "id": 364223,
+        "posterPath": "/vlw625tmRD1qFIy4JiOZzQKc98P.jpg",
+        "title": "Strange Weather",
+        "type": "movie"
+      },
+      {
+        "id": 530956,
+        "posterPath": "/8xiV8j18GhWnnrfMGaDR0E5oOif.jpg",
+        "title": "All Day and a Night",
+        "type": "movie"
+      },
+      {
+        "id": 413452,
+        "posterPath": "/7PcdXBLsTaZKSO2aUONgPlZVriK.jpg",
+        "title": "Cardboard Boxer",
+        "type": "movie"
+      },
+      {
+        "id": 217919,
+        "posterPath": "/funqENCFjduG3CGbiSYRl7VF3ud.jpg",
+        "title": "Salomé",
+        "type": "movie"
+      },
+      {
+        "id": 184341,
+        "posterPath": "/rpAYkkc7ltnxnMXOZLPuI9A6cuB.jpg",
+        "title": "Hands of Stone",
+        "type": "movie"
+      },
+      {
+        "id": 552532,
+        "posterPath": "/j732HPX0HSPcYvKURAIIS5Ppvk1.jpg",
+        "title": "Charm City Kings",
+        "type": "movie"
+      },
+      {
+        "id": 846956,
+        "posterPath": "/gMtIlf5hq9RwiUtq8dFdrX8aRGK.jpg",
+        "title": "Rogue Agent",
+        "type": "movie"
+      }
+    ],
+    "revenue": 1,
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -78,8 +168,9 @@
   ],
   "originalTitle": "Freedom Follows Me",
   "overview": "A 31 year old working woman named Zaila Wafford fights for change and the equality of women and men in the labor workforce and this will not just change her life but everyone's forever.",
-  "popularity": 0.0747,
+  "popularity": 0.3819,
   "posterPath": "/oB18JGF00an0hOwIVbA7RIg7XSE.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -109,7 +200,7 @@
     }
   },
   "runtime": 70,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "\"They said speak up and she said challenge expected\"",
   "theatricalDate": null,

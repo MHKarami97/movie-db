@@ -2,7 +2,7 @@
   "backdropPath": "/lrKyCG1DSJHvpJsw7YozU3e4ydV.jpg",
   "cast": [
     {
-      "character": "Self - Hostess",
+      "character": "Self - Host",
       "id": 451844,
       "name": "Rachel Maddow",
       "profilePath": "/rphl4zWnXoxQ8Ry0CsjW6EHCCpx.jpg"
@@ -12,7 +12,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2008-09-08",
@@ -144,7 +144,7 @@
         "name": "April 13, 2026",
         "overview": "",
         "stillPath": null,
-        "voteAverage": 0
+        "voteAverage": 10
       },
       {
         "airDate": "2026-04-20",
@@ -200,7 +200,7 @@
         "name": "June 1, 2026",
         "overview": "",
         "stillPath": null,
-        "voteAverage": 0
+        "voteAverage": 10
       },
       {
         "airDate": "2026-06-08",
@@ -299,10 +299,10 @@
         "voteAverage": 0
       },
       {
-        "airDate": "2026-09-07",
+        "airDate": null,
         "episodeNumber": 36,
-        "name": "LABOR DAY - NO SHOW AIRED September 7, 2026",
-        "overview": "Due to Labor Day holiday, no show aired.",
+        "name": "Delete",
+        "overview": "Delete",
         "stillPath": null,
         "voteAverage": 0
       },
@@ -355,10 +355,10 @@
         "voteAverage": 0
       },
       {
-        "airDate": "2026-10-26",
+        "airDate": null,
         "episodeNumber": 43,
-        "name": "NO SHOW AIRED - October 26, 2026",
-        "overview": "No show aired.",
+        "name": "Delete",
+        "overview": "Delete",
         "stillPath": null,
         "voteAverage": 0
       },
@@ -434,6 +434,16 @@
         "stillPath": null,
         "voteAverage": 0
       }
+    ],
+    "20": [
+      {
+        "airDate": "2027-01-04",
+        "episodeNumber": 1,
+        "name": "Episode 1",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      }
     ]
   },
   "externalIds": {
@@ -442,7 +452,80 @@
     "twitterId": "maddow",
     "wikidataId": "Q3522402"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/lrKyCG1DSJHvpJsw7YozU3e4ydV.jpg",
+      "/5eNol5YJq6ltNfrTR5PzQkzjNBF.jpg",
+      "/1GdBGyHLPWko5BFBk0MWXTjB7nJ.jpg",
+      "/mcOur7uwaSAndCsuZpeHy5MtLt2.jpg",
+      "/6zHVJh9QvrzmqCozDB7JC5tYaa1.jpg",
+      "/hB8R3BjNphhYDC2BHCACaYQ70x2.jpg",
+      "/ycJapc0d0UwxgG0r8qdGk7cD7O3.jpg",
+      "/wNSoKyKdHAF58dn51cPd00UwVks.jpg"
+    ],
+    "certification": "TV-PG",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 3752,
+    "homepage": "https://www.msnbc.com/rachel-maddow-show",
+    "lastAirDate": "2026-12-14",
+    "networks": [
+      "MSNBC",
+      "MS NOW"
+    ],
+    "posters": [
+      "/nm4ubPrrnksdaD9EAvqzClfGlFo.jpg",
+      "/oYHo9nWuF7P2eIfU2y1Zg69IJJ.jpg",
+      "/nRU0oYwjNsto71oRfENX5G3oKqy.jpg",
+      "/7Jzrp2piY29h8UgA2hEXsxCskt1.jpg",
+      "/mE6Ap8KSRUn7pCRT6tGBCrHm55g.jpg",
+      "/NyfSG04XyQD5gOrcl5TQ1npViX.jpg",
+      "/8sDaeBxFTyQB94I4gCQ2osH7Utc.jpg",
+      "/xAJRCha3Q3iY27IrZg4sycsJ8Kt.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 651,
+        "posterPath": "/d0wn9btLfygVREA4Fp6Y6HdzqYF.jpg",
+        "title": "60 Minutes",
+        "type": "tv"
+      },
+      {
+        "id": 2261,
+        "posterPath": "/uSvET5YUvHNDIeoCpErrbSmasFb.jpg",
+        "title": "The Tonight Show Starring Johnny Carson",
+        "type": "tv"
+      },
+      {
+        "id": 9890,
+        "posterPath": "/uDkndfnwbEGeSY4YmZbTRg4U5RQ.jpg",
+        "title": "The Dick Cavett Show",
+        "type": "tv"
+      },
+      {
+        "id": 1738,
+        "posterPath": "/cRqVCZPAzaerPv4ysDrXdkyXZ8M.jpg",
+        "title": "60 Minutes Australia",
+        "type": "tv"
+      },
+      {
+        "id": 4020,
+        "posterPath": "/1v9PXvumKXZT9AKzNjqdAADNPKS.jpg",
+        "title": "8 Out of 10 Cats",
+        "type": "tv"
+      },
+      {
+        "id": 98069,
+        "posterPath": "/kaCjmS5tyAcfCrcdKuqxQ1CwvZ9.jpg",
+        "title": "Crisis Aftermath",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 20,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -463,18 +546,18 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-26",
-    "episodeNumber": 43,
-    "id": 7692791,
-    "name": "NO SHOW AIRED - October 26, 2026",
-    "overview": "No show aired.",
+    "airDate": "2026-12-21",
+    "episodeNumber": 51,
+    "id": 7692799,
+    "name": "December 21, 2026",
+    "overview": "",
     "seasonNumber": 19
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-02",
-    "episodeNumber": 44,
-    "id": 7692792,
-    "name": "November 2, 2026",
+    "airDate": "2026-12-28",
+    "episodeNumber": 52,
+    "id": 7692800,
+    "name": "December 28, 2026",
     "overview": "",
     "seasonNumber": 19
   },
@@ -502,8 +585,9 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "The Rachel Maddow Show",
   "overview": "The Rachel Maddow Show is a daily news and opinion television program that airs on MSNBC, running in the 9:00 pm ET timeslot. It is hosted by Rachel Maddow, who gained popularity with her frequent appearances as a liberal pundit on various MSNBC programs. It is based on her former radio show of the same name. The show debuted on September 8, 2008.",
-  "popularity": 67.2863,
+  "popularity": 104.3982,
   "posterPath": "/nm4ubPrrnksdaD9EAvqzClfGlFo.jpg",
+  "primaryTrailer": null,
   "rating": 5.9,
   "regionGaps": {
     "AE": {
@@ -542,7 +626,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2014-03-06",
@@ -690,7 +774,7 @@
     },
     {
       "airDate": "2025-01-06",
-      "episodeCount": 112,
+      "episodeCount": 113,
       "name": "2025",
       "overview": "",
       "posterPath": "/oYHo9nWuF7P2eIfU2y1Zg69IJJ.jpg",
@@ -703,6 +787,14 @@
       "overview": "",
       "posterPath": null,
       "seasonNumber": 19
+    },
+    {
+      "airDate": "2027-01-04",
+      "episodeCount": 1,
+      "name": "2027",
+      "overview": "",
+      "posterPath": null,
+      "seasonNumber": 20
     }
   ],
   "status": "Returning Series",
@@ -712,6 +804,6 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 32,
+  "voteCount": 35,
   "watchProviders": {}
 }

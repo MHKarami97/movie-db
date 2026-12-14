@@ -1,63 +1,365 @@
 {
-  "backdropPath": null,
-  "cast": [],
-  "companies": [],
-  "countries": [],
-  "digitalDate": null,
+  "backdropPath": "/2mIHTRYjrN6cNU47NcNHOzLZYGc.jpg",
+  "cast": [
+    {
+      "character": "Self",
+      "id": 4267031,
+      "name": "Orbit",
+      "profilePath": "/mBb2oZSgRlRZjjpmRxkRuFH13pj.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 3527057,
+      "name": "Pani Bottle",
+      "profilePath": "/hiTQwCCManGNBHWLa5rORYlnPeq.jpg"
+    }
+  ],
+  "companies": [
+    {
+      "id": 322287,
+      "logoPath": "/pZTSG0BNoyBzTYSPdjcAcF7WKZ5.png",
+      "name": "Nemo Contents"
+    },
+    {
+      "id": 322289,
+      "logoPath": "/bP3PSrK90q8aiaK5RHSlEadbeyA.png",
+      "name": "Skaper AI"
+    }
+  ],
+  "countries": [
+    {
+      "code": "KR",
+      "name": "South Korea"
+    }
+  ],
+  "digitalDate": "2026-12-18",
+  "episodes": {
+    "1": [
+      {
+        "airDate": "2026-12-18",
+        "episodeNumber": 1,
+        "name": "EP1. The Locals",
+        "overview": "Heo Sungtae, S.COUPS, ONER, and WONI bring hometown pride and regional flair to game night!",
+        "stillPath": "/mmnIzcUftM8Fst41bFeL5ZdKBUJ.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-25",
+        "episodeNumber": 2,
+        "name": "Episode 2",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2027-01-01",
+        "episodeNumber": 3,
+        "name": "Episode 3",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2027-01-08",
+        "episodeNumber": 4,
+        "name": "Episode 4",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2027-01-15",
+        "episodeNumber": 5,
+        "name": "Episode 5",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2027-01-22",
+        "episodeNumber": 6,
+        "name": "Episode 6",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2027-01-29",
+        "episodeNumber": 7,
+        "name": "Episode 7",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2027-02-05",
+        "episodeNumber": 8,
+        "name": "Episode 8",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2027-02-12",
+        "episodeNumber": 9,
+        "name": "Episode 9",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2027-02-19",
+        "episodeNumber": 10,
+        "name": "Episode 10",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2027-02-26",
+        "episodeNumber": 11,
+        "name": "Episode 11",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2027-03-05",
+        "episodeNumber": 12,
+        "name": "Episode 12",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      }
+    ]
+  },
   "externalIds": {},
-  "fetchedAt": 1796307586570,
+  "extra": {
+    "backdrops": [
+      "/2mIHTRYjrN6cNU47NcNHOzLZYGc.jpg",
+      "/nkCfFArylK6fznKrBMe6QBbso6K.jpg",
+      "/fCWFe9nMDNrjxnghoAd2LntFhnR.jpg"
+    ],
+    "certification": "TV-PG",
+    "creators": [
+      "홍수연"
+    ],
+    "directors": [],
+    "episodesCount": 12,
+    "homepage": "https://ktena.co.kr/bbs/board.php?bo_table=variety&wr_id=160",
+    "lastAirDate": "2026-12-18",
+    "networks": [
+      "ENA"
+    ],
+    "posters": [
+      "/9rxIaGHL1HEFAfDxscvoqzEZAwJ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 204082,
+        "posterPath": "/eAjXAgdjPMZH9Ugub7XYPowFoS1.jpg",
+        "title": "Squid Game: The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 82108,
+        "posterPath": "/peOOcVU2GxYTAMNGPAr5NkCxBGe.jpg",
+        "title": "Celebrity Family Feud",
+        "type": "tv"
+      },
+      {
+        "id": 30957,
+        "posterPath": "/x1jq0atcQg6UkaZpco0kFL6QHuM.jpg",
+        "title": "The Amazing Race",
+        "type": "tv"
+      },
+      {
+        "id": 240114,
+        "posterPath": "/4aRvU4bKWWH3sAhC3NweoNFte7Q.jpg",
+        "title": "Agents of Mystery",
+        "type": "tv"
+      },
+      {
+        "id": 214582,
+        "posterPath": "/2lJjsUrLjEsE5JFExjYLsuCyO83.jpg",
+        "title": "The Devil's Plan",
+        "type": "tv"
+      },
+      {
+        "id": 72095,
+        "posterPath": "/jJ7rgZSPSRKvZKITrC9moKZi72J.jpg",
+        "title": "Fear Factor",
+        "type": "tv"
+      },
+      {
+        "id": 41822,
+        "posterPath": "/z61ri5TRlMCdFLlcdOnyQt4OzAd.jpg",
+        "title": "Top Chef",
+        "type": "tv"
+      },
+      {
+        "id": 62705,
+        "posterPath": "/2F0ADv2beVB4tRG0qx7YlWMvnDN.jpg",
+        "title": "Married at First Sight",
+        "type": "tv"
+      },
+      {
+        "id": 90524,
+        "posterPath": "/hENnYXmi7q8fzcffUbzxfdzvZtO.jpg",
+        "title": "Holey Moley",
+        "type": "tv"
+      },
+      {
+        "id": 210939,
+        "posterPath": "/dmZG1YVYLnRARzAZYFExJltQigy.jpg",
+        "title": "The Mole",
+        "type": "tv"
+      },
+      {
+        "id": 76912,
+        "posterPath": "/4LpkmwUrtLFoVoR0HqIXgweLfQT.jpg",
+        "title": "Celebrity Big Brother",
+        "type": "tv"
+      },
+      {
+        "id": 79679,
+        "posterPath": "/7TiwmRjAgnTXZUKIySVxsRltfZD.jpg",
+        "title": "Gordon Ramsay's 24 Hours to Hell and Back",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 10764,
+      "name": "Reality"
+    }
+  ],
   "id": 344555,
-  "keywords": [],
-  "languages": [],
-  "lastEpisodeToAir": null,
-  "nextEpisodeToAir": {
+  "keywords": [
+    "board games"
+  ],
+  "languages": [
+    {
+      "code": "ko",
+      "name": "Korean"
+    }
+  ],
+  "lastEpisodeToAir": {
     "airDate": "2026-12-18",
     "episodeNumber": 1,
     "id": 8210777,
-    "name": "Episode 1",
+    "name": "EP1. The Locals",
+    "overview": "Heo Sungtae, S.COUPS, ONER, and WONI bring hometown pride and regional flair to game night!",
+    "seasonNumber": 1
+  },
+  "nextEpisodeToAir": {
+    "airDate": "2026-12-25",
+    "episodeNumber": 2,
+    "id": 8210788,
+    "name": "Episode 2",
     "overview": "",
     "seasonNumber": 1
   },
   "originalTitle": "카드 한 장에 우정이 흔들리는 줄은 몰랐습니다만?",
-  "overview": "",
-  "popularity": 0.9617,
-  "posterPath": null,
+  "overview": "All it takes is one card to put friendship to the test!  Pani Bottle and Orbit host this twelve-episode reality series, bringing together fifty guests to play thirty-six board games, from familiar favorites to quirky new finds.  Each episode features a different group of guests with something in common. Whether they are longtime friends, colleagues, or compete strangers, the players soon show their competitive sides. They tease, bluff, and try to outsmart one another, revealing surprising sides of themselves along the way.  When the games begin, even the closest friends become fierce rivals. With unexpected twists, playful rivalries, and plenty of laughs, every game is anyone's to win!",
+  "popularity": 3.7285,
+  "posterPath": "/9rxIaGHL1HEFAfDxscvoqzEZAwJ.jpg",
+  "primaryTrailer": {
+    "key": "_lO6jP81QqI",
+    "language": "en",
+    "name": "일단 던져!🎲 | [카드 한 장에 우정이 흔들리는 줄은 몰랐습니다만?] 1회 예고편 | 디즈니+",
+    "official": true,
+    "publishedAt": "2026-12-15T01:00:18.000Z",
+    "size": 1080,
+    "type": "Teaser"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
-      "digitalDate": null,
+      "digitalDate": "2026-12-18",
       "gapDays": null,
       "theatricalDate": null
     },
     "CN": {
-      "digitalDate": null,
+      "digitalDate": "2026-12-18",
       "gapDays": null,
       "theatricalDate": null
     },
     "GB": {
-      "digitalDate": null,
+      "digitalDate": "2026-12-18",
       "gapDays": null,
       "theatricalDate": null
     },
     "US": {
-      "digitalDate": null,
+      "digitalDate": "2026-12-18",
       "gapDays": null,
       "theatricalDate": null
     }
   },
-  "releaseDates": {},
+  "releaseDates": {
+    "AE": {
+      "tv": "2026-12-18"
+    },
+    "CN": {
+      "tv": "2026-12-18"
+    },
+    "GB": {
+      "tv": "2026-12-18"
+    },
+    "US": {
+      "tv": "2026-12-18"
+    }
+  },
   "runtime": null,
-  "schemaVersion": 2,
-  "seasons": [],
+  "schemaVersion": 5,
+  "seasons": [
+    {
+      "airDate": "2026-12-18",
+      "episodeCount": 12,
+      "name": "Season 1",
+      "overview": "",
+      "posterPath": "/9rxIaGHL1HEFAfDxscvoqzEZAwJ.jpg",
+      "seasonNumber": 1
+    }
+  ],
   "status": "Returning Series",
   "tagline": "",
   "theatricalDate": null,
-  "title": "카드 한 장에 우정이 흔들리는 줄은 몰랐습니다만?",
+  "title": "Who Knew a Card Could Do This?",
   "translations": {},
   "type": "tv",
-  "videos": [],
+  "videos": [
+    {
+      "key": "_lO6jP81QqI",
+      "language": "en",
+      "name": "일단 던져!🎲 | [카드 한 장에 우정이 흔들리는 줄은 몰랐습니다만?] 1회 예고편 | 디즈니+",
+      "official": true,
+      "publishedAt": "2026-12-15T01:00:18.000Z",
+      "size": 1080,
+      "type": "Teaser"
+    }
+  ],
   "voteCount": 0,
-  "watchProviders": {}
+  "watchProviders": {
+    "US": {
+      "ads": [],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 337,
+          "logoPath": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "name": "Disney Plus"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/tv/344555-kadeu-han-jange-ujeongi-heundeullineun-juleun-mollassseubnidaman/watch?locale=US",
+      "rent": []
+    }
+  }
 }

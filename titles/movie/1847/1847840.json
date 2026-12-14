@@ -1,23 +1,184 @@
 {
   "backdropPath": null,
-  "cast": [],
-  "companies": [],
+  "cast": [
+    {
+      "character": "Sofia",
+      "id": 6699917,
+      "name": "Anastasia Bonarrigo",
+      "profilePath": null
+    },
+    {
+      "character": "Chiara",
+      "id": 6699919,
+      "name": "Giada Bruno",
+      "profilePath": null
+    },
+    {
+      "character": "Stefano",
+      "id": 1176648,
+      "name": "Rosario Petix",
+      "profilePath": "/vGd1HMIYDTMSaixpHhiUpIAPfUY.jpg"
+    },
+    {
+      "character": "Valentina",
+      "id": 1607382,
+      "name": "Manuela Ventura",
+      "profilePath": "/2oFsE9R4iEvpgIvzJpArr61GGrV.jpg"
+    },
+    {
+      "character": "Andrea",
+      "id": 6684444,
+      "name": "Andrea Maiorca",
+      "profilePath": null
+    },
+    {
+      "character": "Antonio",
+      "id": 1495197,
+      "name": "Carlo Calderone",
+      "profilePath": "/tQJ27ejMRIyr2VYWGrDHPlCScOr.jpg"
+    },
+    {
+      "character": "Filippo",
+      "id": 6699926,
+      "name": "Gianluca Costanzo",
+      "profilePath": null
+    },
+    {
+      "character": "Sara",
+      "id": 6699930,
+      "name": "Rachele Patanè",
+      "profilePath": null
+    }
+  ],
+  "companies": [
+    {
+      "id": 95884,
+      "logoPath": null,
+      "name": "Delta Film"
+    },
+    {
+      "id": 247256,
+      "logoPath": null,
+      "name": "Human Film  International"
+    },
+    {
+      "id": 165881,
+      "logoPath": null,
+      "name": "Cinemaset"
+    }
+  ],
   "countries": [],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt47988270"
   },
-  "fetchedAt": 1795726124140,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Davide Benedetto"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1473635,
+        "posterPath": "/1o0FTRrtcPFboam4pZRbkwPnDTX.jpg",
+        "title": "Things We Don't Say",
+        "type": "movie"
+      },
+      {
+        "id": 14882,
+        "posterPath": "/gHu64aEbNpkKM8Hh2NFDu45y3B6.jpg",
+        "title": "Hounddog",
+        "type": "movie"
+      },
+      {
+        "id": 614292,
+        "posterPath": "/k2NTmlJkdHhEZtKGQhQz5ovozAB.jpg",
+        "title": "Bad Tales",
+        "type": "movie"
+      },
+      {
+        "id": 541660,
+        "posterPath": "/yAogxeovs5HpzhD4UbrDsSybtp7.jpg",
+        "title": "Loro",
+        "type": "movie"
+      },
+      {
+        "id": 24653,
+        "posterPath": "/2ubdrvMHcRTFzkUdmSIuvupLqRS.jpg",
+        "title": "The Consequences of Love",
+        "type": "movie"
+      },
+      {
+        "id": 692989,
+        "posterPath": "/lv8OxXYRQRfA08YJt6eatbPnzcT.jpg",
+        "title": "Lorelei",
+        "type": "movie"
+      },
+      {
+        "id": 283698,
+        "posterPath": "/pSLlzA8bJWaLjrm7F7IAhJiHNVi.jpg",
+        "title": "Hungry Hearts",
+        "type": "movie"
+      },
+      {
+        "id": 530956,
+        "posterPath": "/8xiV8j18GhWnnrfMGaDR0E5oOif.jpg",
+        "title": "All Day and a Night",
+        "type": "movie"
+      },
+      {
+        "id": 72768,
+        "posterPath": "/zWmlnhmJFqJtxYVWU8Ouj6Wy5qk.jpg",
+        "title": "The Butcher",
+        "type": "movie"
+      },
+      {
+        "id": 70706,
+        "posterPath": "/4TmLzB5bEUUQbFqMgWQjkDC2mUN.jpg",
+        "title": "Very Good Girls",
+        "type": "movie"
+      },
+      {
+        "id": 475214,
+        "posterPath": "/wndlhQGs0KAwQFhaKTVgPd9lkgM.jpg",
+        "title": "Farming",
+        "type": "movie"
+      },
+      {
+        "id": 418533,
+        "posterPath": "/4FuSQ9klymXIppnfNUTBg9rOEPf.jpg",
+        "title": "Three Christs",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Sebastian Recupero"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
   "id": 1847840,
-  "keywords": [],
+  "keywords": [
+    "dream machine",
+    "la macchina dei sogni"
+  ],
   "languages": [],
   "originalTitle": "La macchina dei sogni",
   "overview": "",
-  "popularity": 0.3169,
-  "posterPath": null,
-  "rating": 10,
+  "popularity": 1.0141,
+  "posterPath": "/wDtGczxV40TFWX7kp4oEAKArdja.jpg",
+  "primaryTrailer": null,
+  "rating": 0,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -42,14 +203,14 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
-  "status": "Released",
+  "schemaVersion": 5,
+  "status": "In Production",
   "tagline": "",
   "theatricalDate": null,
   "title": "La macchina dei sogni",
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 1,
+  "voteCount": 0,
   "watchProviders": {}
 }

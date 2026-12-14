@@ -31,7 +31,92 @@
     "imdbId": "tt38048065",
     "wikidataId": "Q137360847"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Stany Cambot"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 392011,
+        "posterPath": "/o7SB4YELcuVGUMIXeunWZ8rbx4h.jpg",
+        "title": "Kedi",
+        "type": "movie"
+      },
+      {
+        "id": 14463,
+        "posterPath": "/fOzc4vwTG9d9tlhX6EyPHu3cuiq.jpg",
+        "title": "Alone in the Wilderness",
+        "type": "movie"
+      },
+      {
+        "id": 522055,
+        "posterPath": "/90kkGkEA3Svwt5SeCaR28pDm5dQ.jpg",
+        "title": "What We Left Behind: Looking Back at Star Trek: Deep Space Nine",
+        "type": "movie"
+      },
+      {
+        "id": 1781,
+        "posterPath": "/zrYT5UHE2UIsofwkv6KK2Tsu5a.jpg",
+        "title": "An Inconvenient Truth",
+        "type": "movie"
+      },
+      {
+        "id": 14543,
+        "posterPath": "/fNG2JOskhQnttmAaj2knM5h59Io.jpg",
+        "title": "The Matrix Revisited",
+        "type": "movie"
+      },
+      {
+        "id": 419546,
+        "posterPath": "/tTqI2xoB7cGO7HASB22Sss6x44J.jpg",
+        "title": "HyperNormalisation",
+        "type": "movie"
+      },
+      {
+        "id": 848981,
+        "posterPath": "/t9otj0gqMwum9AzWslKNWhnQ5Mn.jpg",
+        "title": "9/11: Inside the President's War Room",
+        "type": "movie"
+      },
+      {
+        "id": 936643,
+        "posterPath": "/pQOLNPHe4rwXl3RpKNa0VWjYNLR.jpg",
+        "title": "Marvel Studios Assembled: The Making of Hawkeye",
+        "type": "movie"
+      },
+      {
+        "id": 522320,
+        "posterPath": "/9ibnQLtq3BUXQPEjOUsIhyDDvS8.jpg",
+        "title": "Bob Lazar: Area 51 and Flying Saucers",
+        "type": "movie"
+      },
+      {
+        "id": 84327,
+        "posterPath": "/eFMRyapxD7XP5Boj6CLaDtQ1m3o.jpg",
+        "title": "The Queen of Versailles",
+        "type": "movie"
+      },
+      {
+        "id": 502157,
+        "posterPath": "/8hq5wonzDE2QMzbstevEkRJK0X6.jpg",
+        "title": "The Bill Murray Stories: Life Lessons Learned from a Mythical Man",
+        "type": "movie"
+      },
+      {
+        "id": 1620034,
+        "posterPath": "/5u8r3iMUVeVejv8G2PrRvlTbogC.jpg",
+        "title": "Marty, Life Is Short",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -44,7 +129,17 @@
     }
   ],
   "id": 1534529,
-  "keywords": [],
+  "keywords": [
+    "metropolis",
+    "car garage",
+    "russian politics",
+    "russian president",
+    "urban planning",
+    "underground city",
+    "ussr",
+    "russian tales",
+    "new economy"
+  ],
   "languages": [
     {
       "code": "ru",
@@ -53,8 +148,9 @@
   ],
   "originalTitle": "L’apocalypse a déjà eu lieu",
   "overview": "",
-  "popularity": 0.5215,
+  "popularity": 1.3393,
   "posterPath": "/hnGWPZpVaxGxClw6iDSciq83CyX.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -80,7 +176,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Planned",
   "tagline": "",
   "theatricalDate": null,

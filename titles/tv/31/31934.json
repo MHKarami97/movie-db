@@ -17,7 +17,7 @@
       "character": "Fredde Schiller",
       "id": 79171,
       "name": "Johan Rheborg",
-      "profilePath": "/yfEAI5fzwC2IUycSdhU1wifMw6E.jpg"
+      "profilePath": "/8Af69ddQVZCGvhu7xMXYUCyujLe.jpg"
     },
     {
       "character": "Mickan Schiller",
@@ -101,7 +101,114 @@
     "imdbId": "tt1593584",
     "wikidataId": "Q3357491"
   },
-  "fetchedAt": 1795845173112,
+  "extra": {
+    "backdrops": [
+      "/6UYsvZW1CBBKPtCY4KaAHn7Wzs3.jpg",
+      "/pwZ2aNxsWacA1C8NdNoTmyEy32K.jpg",
+      "/pmxFJwzeAftTR06iMp9NiUahTBH.jpg",
+      "/hDg4HyoHsANc3PcyXHHfchPCUE5.jpg",
+      "/njhAi0ztKMNU9Tw4h68vWmoUsTT.jpg"
+    ],
+    "certification": "NR",
+    "creators": [
+      "Felix Herngren",
+      "Jacob Seth Fransson",
+      "Ulf Kvensler",
+      "Pontus Edgren"
+    ],
+    "directors": [],
+    "episodesCount": 96,
+    "homepage": "http://www.tv4.se/solsidan",
+    "lastAirDate": "2025-12-03",
+    "networks": [
+      "TV4",
+      "TV4 Hits",
+      "C More First"
+    ],
+    "posters": [
+      "/wpmda4k5Jb9Sq8TrRvaWeH6MjBS.jpg",
+      "/tngSzAUiya1Q1NQwpQLvr6ZD7U9.jpg",
+      "/mC2aOQyvjhGaWYCPBW0lZ6rcegN.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1530,
+        "posterPath": "/2BGjuEKFtq43P3HeYSPWcX9E5et.jpg",
+        "title": "My Three Sons",
+        "type": "tv"
+      },
+      {
+        "id": 5133,
+        "posterPath": "/1Tl9FH0gFmaFDyW4J3eAowMwt8O.jpg",
+        "title": "Leave It to Beaver",
+        "type": "tv"
+      },
+      {
+        "id": 10118,
+        "posterPath": "/5uvDdhz7Fq2OceIbmmOVpk2cSwx.jpg",
+        "title": "Father Knows Best",
+        "type": "tv"
+      },
+      {
+        "id": 1759,
+        "posterPath": "/dc6sR5FWN4uX8fZENq2UTsrSg3x.jpg",
+        "title": "The Cosby Show",
+        "type": "tv"
+      },
+      {
+        "id": 124010,
+        "posterPath": "/8psLGtFzTMYCXxUNMpMOCB6doPn.jpg",
+        "title": "How I Met Your Father",
+        "type": "tv"
+      },
+      {
+        "id": 32815,
+        "posterPath": "/uoQlWrYVERlifyUjDVUHiSu2ELo.jpg",
+        "title": "Raising Hope",
+        "type": "tv"
+      },
+      {
+        "id": 47813,
+        "posterPath": "/eFBfQIouobewXiw5g1fWwwNt7t0.jpg",
+        "title": "Cuckoo",
+        "type": "tv"
+      },
+      {
+        "id": 65291,
+        "posterPath": "/phquU470KPL2XvWX0D6he5xwK3P.jpg",
+        "title": "Stuck in the Middle",
+        "type": "tv"
+      },
+      {
+        "id": 153715,
+        "posterPath": "/7Q4QWFm2SOyjeJniHi8ncTRc2iU.jpg",
+        "title": "The Villains of Valley View",
+        "type": "tv"
+      },
+      {
+        "id": 3484,
+        "posterPath": "/qOFp3vszwK8qQ24JvytgvalURUi.jpg",
+        "title": "Major Dad",
+        "type": "tv"
+      },
+      {
+        "id": 4453,
+        "posterPath": "/2deFhQTN01DGG2ys9tNmRRB4SsY.jpg",
+        "title": "The Hogan Family",
+        "type": "tv"
+      },
+      {
+        "id": 3346,
+        "posterPath": "/lLsan6D6IluDpbaTqZmVPnR5v7g.jpg",
+        "title": "Petticoat Junction",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 10,
+    "writers": []
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [
     {
@@ -118,7 +225,9 @@
     }
   ],
   "id": 31934,
-  "keywords": [],
+  "keywords": [
+    "sitcom"
+  ],
   "languages": [
     {
       "code": "sv",
@@ -168,8 +277,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Solsidan",
   "overview": "The series is named after a small part of Saltsjöbaden called Solsidan. It revolves around Alex and Anna who are expecting their first child and have just moved to Alex's childhood home in Saltsjöbaden, Stockholm County. Alex tries to get Anna to enjoy herself, and at the same time spend time with his childhood friend Fredde.",
-  "popularity": 25.2531,
+  "popularity": 14.975,
   "posterPath": "/wpmda4k5Jb9Sq8TrRvaWeH6MjBS.jpg",
+  "primaryTrailer": null,
   "rating": 7,
   "regionGaps": {
     "AE": {
@@ -208,10 +318,10 @@
     }
   },
   "runtime": 23,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
-      "airDate": null,
+      "airDate": "2010-06-30",
       "episodeCount": 11,
       "name": "Specials",
       "overview": "",

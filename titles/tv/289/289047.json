@@ -160,7 +160,98 @@
   "externalIds": {
     "imdbId": "tt36778294"
   },
-  "fetchedAt": 1795811653654,
+  "extra": {
+    "backdrops": [
+      "/kc5EnsKjhZT3irkBByCmmqNP7g6.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 21,
+    "homepage": "https://www.kijk.nl/programmas/jelies-and-gnodde-grote-gezinnen-emigreren",
+    "lastAirDate": "2026-04-27",
+    "networks": [
+      "SBS6"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 62,
+        "posterPath": "/A8pSOaknOrNCPRssEyRYsHCRLZ3.jpg",
+        "title": "The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 90046,
+        "posterPath": "/jw4KDjNmpBnMd7fEjbz9qTUmKJS.jpg",
+        "title": "90 Day Fiancé: The Other Way",
+        "type": "tv"
+      },
+      {
+        "id": 2778,
+        "posterPath": "/4S36URhKU4sBL1gC2B5UxmTlZMl.jpg",
+        "title": "Wheel of Fortune",
+        "type": "tv"
+      },
+      {
+        "id": 330,
+        "posterPath": "/WE35ee67i9pzb0yqVIGxz0nSrp.jpg",
+        "title": "Little People, Big World",
+        "type": "tv"
+      },
+      {
+        "id": 29173,
+        "posterPath": "/uzPQ3FvOtmMrvGsNnKPoIJuMJON.jpg",
+        "title": "House Hunters International",
+        "type": "tv"
+      },
+      {
+        "id": 3670,
+        "posterPath": "/xtEQVy408xsVw5ZX6Yu35pwJ1Ja.jpg",
+        "title": "Cops",
+        "type": "tv"
+      },
+      {
+        "id": 73319,
+        "posterPath": "/miG0k1MGyLovjKETzhqbKs9kIdt.jpg",
+        "title": "90 Day Fiancé: Before the 90 Days",
+        "type": "tv"
+      },
+      {
+        "id": 62481,
+        "posterPath": "/vY8Bep9K9oFSz0C9gnTVipfBciU.jpg",
+        "title": "Beat Bobby Flay",
+        "type": "tv"
+      },
+      {
+        "id": 67757,
+        "posterPath": "/AvnKFszSDrB1zMf7R8DSPY2VRPV.jpg",
+        "title": "90 Day Fiancé: Happily Ever After?",
+        "type": "tv"
+      },
+      {
+        "id": 31559,
+        "posterPath": "/mExEnQbmqQKmuVgvj8Ss7GuRG3o.jpg",
+        "title": "Teen Mom OG",
+        "type": "tv"
+      },
+      {
+        "id": 34996,
+        "posterPath": "/jkyDmoX6FK4JvoAeZ1Tg4X4nLTl.jpg",
+        "title": "Teen Mom 2",
+        "type": "tv"
+      },
+      {
+        "id": 40026,
+        "posterPath": "/eLtHnDXNCdBeyC5h1987C2FR3kQ.jpg",
+        "title": "Dance Moms",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 3,
+    "writers": []
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [
     {
@@ -169,7 +260,11 @@
     }
   ],
   "id": 289047,
-  "keywords": [],
+  "keywords": [
+    "spanje",
+    "frankrijk",
+    "grote gezinnen"
+  ],
   "languages": [
     {
       "code": "nl",
@@ -192,10 +287,30 @@
     "overview": "",
     "seasonNumber": 3
   },
+  "omdb": {
+    "actors": [
+      "Frans van Deursen",
+      "Johan Jelies",
+      "Janneke Jelies"
+    ],
+    "country": "Netherlands",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Reality-TV"
+    ],
+    "imdbId": "tt36778294",
+    "language": "Dutch",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTEzMGQ1NmMtOWMzZC00MDAzLTg2NTQtYmRmNmNmZjBjODFmXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "released": "29 Apr 2025",
+    "writers": [],
+    "year": "2025–"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Jelies & Gnodde: Grote Gezinnen Emigreren",
   "overview": "In the new reality series, viewers get a glimpse into the daily lives of the two famous families. Because what does emigrating, raising children and doing business abroad involve? The series shows how the families deal with these challenges.",
-  "popularity": 0.4132,
+  "popularity": 1.0659,
   "posterPath": "/yn8AgHttkzrQxlolwMYhGWN810a.jpg",
+  "primaryTrailer": null,
   "rating": 6,
   "regionGaps": {
     "AE": {
@@ -234,7 +349,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2025-04-29",

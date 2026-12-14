@@ -25,7 +25,105 @@
   "externalIds": {
     "imdbId": "tt39214430"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/cbmeaWZtTA40He88eI8ua7kttJE.jpg",
+      "/beJEmn92zWIkfIgQD1g5VJeXNC1.jpg",
+      "/bfmoFsas3w70wUNfY71qvznezGz.jpg",
+      "/kSir2cQAn00eyfKpI4rDLC5Pdbx.jpg",
+      "/6JCXV0Q0sHtBuCcvxYXuOWtPumP.jpg",
+      "/3rGgjGPgF8nUJOhv63yjqZMZDuw.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Cem Yılmaz"
+    ],
+    "homepage": "https://www.netflix.com/tr/title/81622696",
+    "networks": [],
+    "posters": [
+      "/zN25h6zhlYLEnrCv1Zv3MWjtLoy.jpg",
+      "/pNiFePbbVSDiyiDzlygPtWR7SUX.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 17159,
+        "posterPath": "/irVU3PHIdg36Rh8tSKnKCdmHLEO.jpg",
+        "title": "Eddie Murphy Raw",
+        "type": "movie"
+      },
+      {
+        "id": 1244705,
+        "posterPath": "/qiLCOoJoMrheVzbgrurjp57upf8.jpg",
+        "title": "Adam Sandler: Love You",
+        "type": "movie"
+      },
+      {
+        "id": 1262852,
+        "posterPath": "/5ntu2EZsk1HDaV7OjhZJT7OumSt.jpg",
+        "title": "Jimmy Carr: Natural Born Killer",
+        "type": "movie"
+      },
+      {
+        "id": 355178,
+        "posterPath": "/bZji0NPuue5QkO9K5ypvb4CoRnj.jpg",
+        "title": "Amy Schumer: Live at the Apollo",
+        "type": "movie"
+      },
+      {
+        "id": 508933,
+        "posterPath": "/mTGuQL74RnxHvTUmBTIAR4h2xmL.jpg",
+        "title": "Ricky Gervais: Humanity",
+        "type": "movie"
+      },
+      {
+        "id": 517596,
+        "posterPath": "/ykIpbOWvqx3Jz6oMFss5ldIVkfU.jpg",
+        "title": "Adam Sandler: 100% Fresh",
+        "type": "movie"
+      },
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 624932,
+        "posterPath": "/onTLKNYvTQ7f86LQZEj6EAUmpjt.jpg",
+        "title": "Dave Chappelle: Sticks & Stones",
+        "type": "movie"
+      },
+      {
+        "id": 376482,
+        "posterPath": "/wELcQAA77XLqYL09wZH5FAMkmnU.jpg",
+        "title": "Tom Segura: Mostly Stories",
+        "type": "movie"
+      },
+      {
+        "id": 1215439,
+        "posterPath": "/AfRIwykHu9taHgq9DHktdwVLmWC.jpg",
+        "title": "Dave Chappelle: The Dreamer",
+        "type": "movie"
+      },
+      {
+        "id": 459295,
+        "posterPath": "/bvTyPBdS4tiJ4Nv2zPnT9kAjSoD.jpg",
+        "title": "Sarah Silverman: A Speck of Dust",
+        "type": "movie"
+      },
+      {
+        "id": 973164,
+        "posterPath": "/ry2HDP5KyEV3R7htXlFAeQbbXgf.jpg",
+        "title": "Ricky Gervais: SuperNature",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Cem Yılmaz"
+    ]
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -34,7 +132,9 @@
     }
   ],
   "id": 972445,
-  "keywords": [],
+  "keywords": [
+    "stand-up comedy"
+  ],
   "languages": [
     {
       "code": "tr",
@@ -43,9 +143,10 @@
   ],
   "originalTitle": "CMXXIV",
   "overview": "Turkish comedy heavyweight Cem Yılmaz takes the stand-up stage in this dynamic special – covering everything from cancel culture to regretful tattoos.",
-  "popularity": 0.9063,
+  "popularity": 1.141,
   "posterPath": "/zN25h6zhlYLEnrCv1Zv3MWjtLoy.jpg",
-  "rating": 6.5,
+  "primaryTrailer": null,
+  "rating": 6.6,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -74,7 +175,7 @@
     }
   },
   "runtime": 113,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -82,7 +183,7 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 30,
+  "voteCount": 31,
   "watchProviders": {
     "AE": {
       "ads": [],

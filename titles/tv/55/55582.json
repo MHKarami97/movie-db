@@ -145,7 +145,108 @@
     "twitterId": "tx_kodokugurume",
     "wikidataId": "Q106596043"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/n61sgsYJj02oO4AWFWLrGq9toqe.jpg",
+      "/69nmW4JkvGAB5Me9Q7KntFx88TT.jpg",
+      "/wEUvGXcUInxy0Ri3DtnPxWtIdoo.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 132,
+    "homepage": "http://www.tv-tokyo.co.jp/kodokunogurume/",
+    "lastAirDate": "2026-06-19",
+    "networks": [
+      "TV Tokyo",
+      "LINE TV",
+      "Hami Video"
+    ],
+    "posters": [
+      "/koQPuOlWBo1RAFygHlMgBbXiTPN.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 95718,
+        "posterPath": "/ksY7AvuiNo62FS2n9pn8AO7gL5m.jpg",
+        "title": "La Grande Maison Tokyo",
+        "type": "tv"
+      },
+      {
+        "id": 154916,
+        "posterPath": "/ynV4fQ9GOsGsOtFfxaRkjpiAFLt.jpg",
+        "title": "The Makanai: Cooking for the Maiko House",
+        "type": "tv"
+      },
+      {
+        "id": 132664,
+        "posterPath": "/fCqeRND1KqfQblDDD50S0VGfNP8.jpg",
+        "title": "The Heike Story",
+        "type": "tv"
+      },
+      {
+        "id": 9543,
+        "posterPath": "/uGfqtzfeBHkOSZqynL2vLx5UEQJ.jpg",
+        "title": "Gankutsuou",
+        "type": "tv"
+      },
+      {
+        "id": 243141,
+        "posterPath": "/bCUChAf6BvXtZ7LGfFRBob3Zk5B.jpg",
+        "title": "YATAGARASU: The Raven Does Not Choose Its Master",
+        "type": "tv"
+      },
+      {
+        "id": 40424,
+        "posterPath": "/2D8hJw0pYMulLgPw9sbRCI6Ox5I.jpg",
+        "title": "Initial D",
+        "type": "tv"
+      },
+      {
+        "id": 68780,
+        "posterPath": "/poQgqeiKzA50etdQoJxELMA6M4s.jpg",
+        "title": "Star",
+        "type": "tv"
+      },
+      {
+        "id": 256711,
+        "posterPath": "/tXN1uatHjXMHS3y3phXS5DDG0dd.jpg",
+        "title": "The Rainmaker",
+        "type": "tv"
+      },
+      {
+        "id": 21618,
+        "posterPath": "/m9R3NbsclWBNZwaK9hRd2in3aUl.jpg",
+        "title": "Tales of Little Women",
+        "type": "tv"
+      },
+      {
+        "id": 78462,
+        "posterPath": "/2tz6rfssj7rGmveOaPshPLd20VS.jpg",
+        "title": "Devils' Line",
+        "type": "tv"
+      },
+      {
+        "id": 42557,
+        "posterPath": "/e2shFe5YRvzvUrjHpZgAxLNpIT7.jpg",
+        "title": "Kids on the Slope",
+        "type": "tv"
+      },
+      {
+        "id": 34166,
+        "posterPath": "/FKUT397b6Z2P2raqw1CjGQGisZ.jpg",
+        "title": "Kino's Journey",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 11,
+    "writers": [
+      "Yoshihiro Taguchi",
+      "Kodama Yoriko",
+      "Masayuki Kusumi"
+    ]
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -154,7 +255,16 @@
     }
   ],
   "id": 55582,
-  "keywords": [],
+  "keywords": [
+    "japan",
+    "food",
+    "based on manga",
+    "gourmet",
+    "gastronomy",
+    "local food",
+    "japanese cuisine",
+    "gourmet food"
+  ],
   "languages": [
     {
       "code": "ja",
@@ -194,9 +304,18 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "孤独のグルメ",
   "overview": "Centered around typical Japanese food, a solitary salesman travelling through the country for business purposes, eats at its various establishments and experiences the various delicacies of Japanese cuisine.",
-  "popularity": 81.9972,
+  "popularity": 61.0746,
   "posterPath": "/3DEWsJv0OxHON7AEy4Us6m3e7fS.jpg",
-  "rating": 8.9,
+  "primaryTrailer": {
+    "key": "oo_Q5G-uxi0",
+    "language": "en",
+    "name": "[teaser] Kodoku no Gurume ~ Inogashira Goro no Nagai Ichinichi [Drama Special 2017]",
+    "official": false,
+    "publishedAt": "2016-12-30T08:37:40.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 8.8,
   "regionGaps": {
     "AE": {
       "digitalDate": "2012-01-04",
@@ -234,7 +353,7 @@
     }
   },
   "runtime": 24,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2014-08-09",
@@ -339,8 +458,18 @@
   "title": "Solitary Gourmet",
   "translations": {},
   "type": "tv",
-  "videos": [],
-  "voteCount": 24,
+  "videos": [
+    {
+      "key": "oo_Q5G-uxi0",
+      "language": "en",
+      "name": "[teaser] Kodoku no Gurume ~ Inogashira Goro no Nagai Ichinichi [Drama Special 2017]",
+      "official": false,
+      "publishedAt": "2016-12-30T08:37:40.000Z",
+      "size": 1080,
+      "type": "Trailer"
+    }
+  ],
+  "voteCount": 25,
   "watchProviders": {
     "US": {
       "ads": [
@@ -353,7 +482,7 @@
       "buy": [],
       "flatrate": [],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/55582/watch?locale=US",
+      "link": "https://www.themoviedb.org/tv/55582-gu-du-nogurume/watch?locale=US",
       "rent": []
     }
   }

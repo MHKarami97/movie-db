@@ -87,7 +87,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     },
     {
       "code": "CA",
@@ -98,7 +98,106 @@
   "externalIds": {
     "imdbId": "tt27860696"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/o0vKsO2YjuAvQN8ukzeviPfSjzS.jpg",
+      "/vnHC9GycDNXbxOxRRpGWQHpox0R.jpg",
+      "/hLM4aKXErXNx9Gub9fBnm6e7Mlz.jpg",
+      "/xDVVAf8t5hkGIFrPQSBDUTflgeX.jpg",
+      "/h620zmqxOHr7geKwzS6pSBuog97.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Shamim Sarif"
+    ],
+    "homepage": "https://www.hallmarkchannel.com/much-about-love",
+    "networks": [],
+    "posters": [
+      "/47VBOUhDQLiWrePlNPCCgk2kVYO.jpg",
+      "/lA0iw6EnM5Zl3MSwPAge3hG0ATs.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 497411,
+        "posterPath": "/aYo2NBTFKySIRjT96fmIGSVmeWU.jpg",
+        "title": "Secret Millionaire",
+        "type": "movie"
+      },
+      {
+        "id": 775209,
+        "posterPath": "/wperP8EmDlClErBF8zEdmMGNqKm.jpg",
+        "title": "Taking a Shot at Love",
+        "type": "movie"
+      },
+      {
+        "id": 153133,
+        "posterPath": "/wGtJYQZiXI9gP06BeeapvOsK4y4.jpg",
+        "title": "Undercover Bridesmaid",
+        "type": "movie"
+      },
+      {
+        "id": 661332,
+        "posterPath": "/zvQGosiD0rF7bWaI5W39O8s3n5U.jpg",
+        "title": "Matching Hearts",
+        "type": "movie"
+      },
+      {
+        "id": 594696,
+        "posterPath": "/3yhWjjtpmGOLwjn3XTiFDM8Kxq0.jpg",
+        "title": "Sailing Into Love",
+        "type": "movie"
+      },
+      {
+        "id": 737779,
+        "posterPath": "/6ZgaL0HewMSMlvV6FHXG7VwtTMe.jpg",
+        "title": "Chateau Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 630924,
+        "posterPath": "/o8XDtQQbplfbVLEa0RlQlbuXVBI.jpg",
+        "title": "Holiday Date",
+        "type": "movie"
+      },
+      {
+        "id": 652776,
+        "posterPath": "/b52etPu2QqvuG042paidvYdJjpG.jpg",
+        "title": "A Christmas Princess",
+        "type": "movie"
+      },
+      {
+        "id": 499635,
+        "posterPath": "/oNC9NMCPJJDh1l0wypWXvYhmd7o.jpg",
+        "title": "Brimming with Love",
+        "type": "movie"
+      },
+      {
+        "id": 474978,
+        "posterPath": "/tWR2JcvR8uWNhzze03Q7ZXMwsgH.jpg",
+        "title": "Enchanted Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 480614,
+        "posterPath": "/l0XPQ2aOAEKpfuVF1Q56vzktlFC.jpg",
+        "title": "A Gift to Remember",
+        "type": "movie"
+      },
+      {
+        "id": 612313,
+        "posterPath": "/vKNq4Q9o6TeQ2gpsDBMQ0pZLDV7.jpg",
+        "title": "Love and Sunshine",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Ramona Barckert",
+      "Neal Dodson",
+      "Ashley Williams"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -118,10 +217,41 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Ashley Williams",
+      "Niall Matter",
+      "Lindura"
+    ],
+    "country": "United States",
+    "director": "Shamim Sarif",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "imdbId": "tt27860696",
+    "imdbRating": 6.2,
+    "imdbVotes": 224,
+    "language": "English",
+    "plot": "A TV director returns to her theater roots for a Shakespeare festival and runs into an old flame, rekindling a merry war of wits in this modern retelling of \"Much Ado About Nothing.\"",
+    "poster": "https://m.media-amazon.com/images/M/MV5BM2I2ODQwZWEtY2VmNS00YTY5LTljODUtYzU1ODFlZTQxZWJjXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "rated": "TV-G",
+    "released": "29 Aug 2026",
+    "runtimeMinutes": 83,
+    "writers": [
+      "Ramona Barckert",
+      "Neal Dodson",
+      "William Shakespeare"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Much About Love",
   "overview": "A TV director returns to her theater roots for a Shakespeare festival and runs into an old flame, rekindling a merry war of wits in this modern retelling of \"Much Ado About Nothing.\"",
-  "popularity": 1.5676,
+  "popularity": 1.6128,
   "posterPath": "/47VBOUhDQLiWrePlNPCCgk2kVYO.jpg",
+  "primaryTrailer": null,
   "rating": 6.7,
   "regionGaps": {
     "AE": {
@@ -151,7 +281,7 @@
     }
   },
   "runtime": 84,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

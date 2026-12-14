@@ -8,45 +8,45 @@
       "profilePath": null
     },
     {
-      "character": "עילאי",
-      "id": 6174362,
-      "name": "עילאי",
-      "profilePath": null
-    },
-    {
       "character": "אבישי",
-      "id": 6174364,
-      "name": "אבישי",
-      "profilePath": null
-    },
-    {
-      "character": "יהונתן השני",
-      "id": 6174368,
-      "name": "יהונתן השני",
-      "profilePath": null
-    },
-    {
-      "character": "יונתן",
-      "id": 6174370,
-      "name": "יונתן",
-      "profilePath": null
-    },
-    {
-      "character": "אורי",
-      "id": 6174372,
-      "name": "אורי",
+      "id": 6631255,
+      "name": "אבישי שריג",
       "profilePath": null
     },
     {
       "character": "עידו",
-      "id": 6176917,
-      "name": "עידו",
+      "id": 6631662,
+      "name": "עידו גרוס",
+      "profilePath": null
+    },
+    {
+      "character": "עילאי",
+      "id": 6631630,
+      "name": "עילאי אירני",
+      "profilePath": null
+    },
+    {
+      "character": "אורי",
+      "id": 6631655,
+      "name": "אורי דוד פור",
+      "profilePath": null
+    },
+    {
+      "character": "יונתן",
+      "id": 6631650,
+      "name": "יונתן ונסובר",
+      "profilePath": null
+    },
+    {
+      "character": "יהונתן השני",
+      "id": 6631636,
+      "name": "יהונתן ג'ורג'",
       "profilePath": null
     },
     {
       "character": "אביב",
-      "id": 6174374,
-      "name": "אביב",
+      "id": 6631645,
+      "name": "אביב לוי",
       "profilePath": null
     }
   ],
@@ -229,12 +229,41 @@
     ]
   },
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "certification": "TV-14",
+    "creators": [
+      "יהונתן רותם",
+      "אבישי שריג"
+    ],
+    "directors": [
+      "יהונתן רותם"
+    ],
+    "episodesCount": 20,
+    "networks": [],
+    "posters": [],
+    "recommendations": [],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": [
+      "יהונתן רותם"
+    ]
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [],
   "id": 317529,
-  "keywords": [],
-  "languages": [],
+  "keywords": [
+    "comedy",
+    "group",
+    "web show"
+  ],
+  "languages": [
+    {
+      "code": "he",
+      "name": "Hebrew"
+    }
+  ],
   "lastEpisodeToAir": null,
   "nextEpisodeToAir": {
     "airDate": "2027-04-29",
@@ -246,8 +275,9 @@
   },
   "originalTitle": "חבורת טמטום",
   "overview": "",
-  "popularity": 0.1615,
+  "popularity": 0.1491,
   "posterPath": null,
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -286,7 +316,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2027-04-29",
@@ -297,7 +327,7 @@
       "seasonNumber": 1
     }
   ],
-  "status": "Planned",
+  "status": "In Production",
   "tagline": "",
   "theatricalDate": null,
   "title": "חבורת טמטום",

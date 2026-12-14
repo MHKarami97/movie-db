@@ -24,24 +24,157 @@
       "id": 102887,
       "name": "Stephanie Leon",
       "profilePath": "/w9BVM2X9lhWG49V6TFLVluIJNFd.jpg"
+    },
+    {
+      "character": "Nadja",
+      "id": 1353297,
+      "name": "Karoline Hamm",
+      "profilePath": "/1job2eDnrfIPIniPZSdU0582wJ3.jpg"
+    },
+    {
+      "character": "Hav",
+      "id": 5242607,
+      "name": "Havshen 'HAV' Nabaz",
+      "profilePath": "/6zXVsntxcsoxyS5ejgPdg9nzyfY.jpg"
+    },
+    {
+      "character": "",
+      "id": 2383416,
+      "name": "Afshin Firouzi",
+      "profilePath": "/1rbemVmfCjUjd9B7BUKs4ZDpS5c.jpg"
+    },
+    {
+      "character": "",
+      "id": 2809742,
+      "name": "Jim Latrache-Qvortrup",
+      "profilePath": "/yoSk3csbFkJ2bRg5XemwP1uCND9.jpg"
     }
   ],
-  "companies": [],
-  "countries": [],
+  "companies": [
+    {
+      "id": 78234,
+      "logoPath": null,
+      "name": "Epos Films"
+    }
+  ],
+  "countries": [
+    {
+      "code": "DK",
+      "name": "Denmark"
+    }
+  ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt31708277"
   },
-  "fetchedAt": 1796770576791,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Morten Sabroe"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 999582,
+        "posterPath": "/1Cg4G1iQpisGXmWqns5uo4I6fPk.jpg",
+        "title": "Babes",
+        "type": "movie"
+      },
+      {
+        "id": 28339,
+        "posterPath": "/sQPdz28o3LmEaknwwnKB8zqqIYF.jpg",
+        "title": "Hard to Die",
+        "type": "movie"
+      },
+      {
+        "id": 36267,
+        "posterPath": "/tE7YBzz8qigI3MSemIQu2fglLWZ.jpg",
+        "title": "Mr. Bones",
+        "type": "movie"
+      },
+      {
+        "id": 471515,
+        "posterPath": "/m7prbaNnkmPlW3u87Yf8QYeJeNf.jpg",
+        "title": "Adventures in Public School",
+        "type": "movie"
+      },
+      {
+        "id": 14244,
+        "posterPath": "/cIuIOVRl558GziBkX3GbpsVGaik.jpg",
+        "title": "Chris Rock: Kill the Messenger",
+        "type": "movie"
+      },
+      {
+        "id": 24109,
+        "posterPath": "/obBXkCU29eRzbVX5erjrAxugOpN.jpg",
+        "title": "Fun with Dick and Jane",
+        "type": "movie"
+      },
+      {
+        "id": 1662958,
+        "posterPath": "/7HDsSxJ4Vve54cNmpk7Qtmai77n.jpg",
+        "title": "Louis C.K.: Ridiculous",
+        "type": "movie"
+      },
+      {
+        "id": 14166,
+        "posterPath": "/oTbmRS9OBqACIlgRkTqHIc1n6lO.jpg",
+        "title": "Pretty Persuasion",
+        "type": "movie"
+      },
+      {
+        "id": 91739,
+        "posterPath": "/kDUEegV4P8odhUTjHE2e2kWMZo3.jpg",
+        "title": "Much Ado About Nothing",
+        "type": "movie"
+      },
+      {
+        "id": 18391,
+        "posterPath": "/nREZhCfkUgl6XqMZAvd6DCbVj2c.jpg",
+        "title": "Easy Money",
+        "type": "movie"
+      },
+      {
+        "id": 376482,
+        "posterPath": "/wELcQAA77XLqYL09wZH5FAMkmnU.jpg",
+        "title": "Tom Segura: Mostly Stories",
+        "type": "movie"
+      },
+      {
+        "id": 508933,
+        "posterPath": "/mTGuQL74RnxHvTUmBTIAR4h2xmL.jpg",
+        "title": "Ricky Gervais: Humanity",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Morten Sabroe"
+    ]
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comedy"
+    }
+  ],
   "id": 1869470,
   "keywords": [],
-  "languages": [],
+  "languages": [
+    {
+      "code": "da",
+      "name": "Danish"
+    }
+  ],
   "originalTitle": "Gadeplan",
   "overview": "Plot unknown.",
-  "popularity": 0.2978,
+  "popularity": 1.6704,
   "posterPath": null,
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -67,8 +200,8 @@
   },
   "releaseDates": {},
   "runtime": 110,
-  "schemaVersion": 2,
-  "status": "Released",
+  "schemaVersion": 5,
+  "status": "In Production",
   "tagline": "",
   "theatricalDate": null,
   "title": "Gadeplan",

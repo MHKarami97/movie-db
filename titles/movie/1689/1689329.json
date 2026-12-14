@@ -5,7 +5,7 @@
       "character": "",
       "id": 28511,
       "name": "Luis Zahera",
-      "profilePath": "/ozfRIrvu8i93RJAaeWbaCLKAlPq.jpg"
+      "profilePath": "/kVyrrMgoLsivU1iRYwTGGZDXxFq.jpg"
     },
     {
       "character": "",
@@ -60,6 +60,12 @@
       "id": 1263585,
       "name": "Nicolás Furtado",
       "profilePath": "/vouFucXEQuGXMXPzfqnShMU947W.jpg"
+    },
+    {
+      "character": "",
+      "id": 31384,
+      "name": "Jordi Mollà",
+      "profilePath": "/9XsTmWLJ2qMXoUpcb105h6h5OUX.jpg"
     }
   ],
   "companies": [
@@ -118,7 +124,95 @@
   "externalIds": {
     "imdbId": "tt39583295"
   },
-  "fetchedAt": 1793732202619,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Albert Pintó"
+    ],
+    "homepage": "https://www.filmfactoryentertainment.com/films/winter-lions",
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 931642,
+        "posterPath": "/gCOSDDyN0qA8rGoVwsZc72v3RuZ.jpg",
+        "title": "Lights Out",
+        "type": "movie"
+      },
+      {
+        "id": 763788,
+        "posterPath": "/8RqdjlPjyN59FnMkw5nnpaRXJde.jpg",
+        "title": "Dangerous",
+        "type": "movie"
+      },
+      {
+        "id": 1472951,
+        "posterPath": "/8Cw8GF9wG63kF8pRRXwOx2kXGt.jpg",
+        "title": "Infiltrate",
+        "type": "movie"
+      },
+      {
+        "id": 893228,
+        "posterPath": "/3rJDTaxBKLZ6XLvcVK7V20Eaj2d.jpg",
+        "title": "Section 8",
+        "type": "movie"
+      },
+      {
+        "id": 1024127,
+        "posterPath": "/x5AreOAgkTBzUSL58o4jsYortw2.jpg",
+        "title": "King of Killers",
+        "type": "movie"
+      },
+      {
+        "id": 1293167,
+        "posterPath": "/uk8pshFgFLbwRrGb7xxBKAh0qBA.jpg",
+        "title": "Exit Protocol",
+        "type": "movie"
+      },
+      {
+        "id": 1305717,
+        "posterPath": "/cgZjpqRQt9sk6XMCwZ3B1NPAaoy.jpg",
+        "title": "Hunting Grounds",
+        "type": "movie"
+      },
+      {
+        "id": 1482547,
+        "posterPath": "/cO7J0XSVKPlAjUCMWC7DVBn1Py2.jpg",
+        "title": "Zip Wire",
+        "type": "movie"
+      },
+      {
+        "id": 1469354,
+        "posterPath": "/6TNFZnJ5CU0uFQxGaO9dbqriiI7.jpg",
+        "title": "Border Hunters",
+        "type": "movie"
+      },
+      {
+        "id": 58626,
+        "posterPath": "/tR88diuLaMMdxl9rBVdAKERzIjo.jpg",
+        "title": "The Hit List",
+        "type": "movie"
+      },
+      {
+        "id": 969926,
+        "posterPath": "/lWd3qpJAVcDNQEpphqDzjTwRgH2.jpg",
+        "title": "Jericho Ridge",
+        "type": "movie"
+      },
+      {
+        "id": 1093995,
+        "posterPath": "/gKNxccXBO8lAyLIxE9R6kmVI3C2.jpg",
+        "title": "Chief of Station",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Juma Fodde"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -140,9 +234,10 @@
   ],
   "originalTitle": "Leones en invierno",
   "overview": "Opening with a tragic crime, whose perpetrator attempts to hide his tracks, including his relationship to people in power and organized crime. The father of the victim – his daughter – who thought he had left behind a life marked by violence, decides to seek justice on his own, crossing red lines from which there is no return. If there is anything more dangerous than a father defending his children, is a father who no longer has any children to defend.",
-  "popularity": 0.9031,
+  "popularity": 0.7445,
   "posterPath": "/ozr5OyKt1whnfuLei2viZsS38Kp.jpg",
-  "rating": 5.6,
+  "primaryTrailer": null,
+  "rating": 5.7,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -167,7 +262,7 @@
   },
   "releaseDates": {},
   "runtime": 117,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -175,6 +270,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 5,
+  "voteCount": 6,
   "watchProviders": {}
 }

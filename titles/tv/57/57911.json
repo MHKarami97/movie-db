@@ -74,7 +74,116 @@
     "imdbId": "tt0069576",
     "wikidataId": "Q664927"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/6oVBODwFvbDJczBFlf4J930jKZg.jpg",
+      "/4s8yoMlWTC3qCOFZm46SNYedMSh.jpg",
+      "/jXrTUcSmbqdEd1d5qYDiXA6kSFd.jpg",
+      "/3WvckpdsHRuOIQHEUtVaLhRramS.jpg",
+      "/f30iH10irDerhzPotVzk2GPoBxS.jpg",
+      "/iN43NN2OsTaUPAT2bG0Ya0dmQIM.jpg",
+      "/lerSHfsUVrwJr9cTlTP5PNK2gjQ.jpg",
+      "/hjbWTFAvmYOYpJeQLs2T6ZuAW8d.jpg"
+    ],
+    "certification": "TV-PG",
+    "creators": [
+      "Fujiko F. Fujio"
+    ],
+    "directors": [
+      "Tsutomu Shibayama"
+    ],
+    "episodesCount": 1836,
+    "homepage": "http://www.tv-asahi.co.jp/doraemon/",
+    "lastAirDate": "2005-06-24",
+    "networks": [
+      "tv asahi"
+    ],
+    "posters": [
+      "/bHMqPDsW7Lb71CVHXq4PuEvQ4NY.jpg",
+      "/7QKuHQnj9x0R3damh4FjqQ5pwpc.jpg",
+      "/rKBEpMrmQkspFitYHIuIZDj8leB.jpg",
+      "/uCobZDiHGDcsjMbNTALaZUsctdk.jpg",
+      "/4VI29j8RuNnCJDKC8LffMo32hHS.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 65733,
+        "posterPath": "/9ZN1P32SHviL3SV51qLivxycvcx.jpg",
+        "title": "Doraemon",
+        "type": "tv"
+      },
+      {
+        "id": 30623,
+        "posterPath": "/zg19Paur3lVVSh8J4LJVO1wgBIg.jpg",
+        "title": "Crayon Shin-chan",
+        "type": "tv"
+      },
+      {
+        "id": 12050,
+        "posterPath": "/vl2geBaVhcSEjzyk3WeL55ghd3i.jpg",
+        "title": "Astro Boy",
+        "type": "tv"
+      },
+      {
+        "id": 220150,
+        "posterPath": "/amemXW39lMbNBJFRMJ5W7q9mLP2.jpg",
+        "title": "Pokémon Horizons",
+        "type": "tv"
+      },
+      {
+        "id": 4695,
+        "posterPath": "/gYvvllQQ7Hb8hgm0PcqVstzFKcb.jpg",
+        "title": "Battle of the Planets",
+        "type": "tv"
+      },
+      {
+        "id": 23022,
+        "posterPath": "/u3LVqlU9OLVN18uwIazxwgDVgdZ.jpg",
+        "title": "Astro Boy",
+        "type": "tv"
+      },
+      {
+        "id": 42509,
+        "posterPath": "/cBDp3fzX7HhoPxGvKjDrjIwYWJC.jpg",
+        "title": "Steins;Gate",
+        "type": "tv"
+      },
+      {
+        "id": 60877,
+        "posterPath": "/2Fjkjr3m6cLB8PKtZOooE3D9Dg8.jpg",
+        "title": "Bravest Warriors",
+        "type": "tv"
+      },
+      {
+        "id": 66558,
+        "posterPath": "/yWAGNuPuUWJT9gIQmGdZiTGJWzh.jpg",
+        "title": "Voltron: Legendary Defender",
+        "type": "tv"
+      },
+      {
+        "id": 236994,
+        "posterPath": "/lMULbSFZNXUC87MqOZQ4SSV9DXI.jpg",
+        "title": "Dragon Ball DAIMA",
+        "type": "tv"
+      },
+      {
+        "id": 1487,
+        "posterPath": "/c4bMyE2SZv9B6rS0Anvlwej14R1.jpg",
+        "title": "Static Shock",
+        "type": "tv"
+      },
+      {
+        "id": 4686,
+        "posterPath": "/eogRp6oAPK0SEvQmCrQ78LTlSdp.jpg",
+        "title": "Ben 10",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 27,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -103,7 +212,21 @@
     }
   ],
   "id": 57911,
-  "keywords": [],
+  "keywords": [
+    "japan",
+    "gadget",
+    "time travel",
+    "based on manga",
+    "school life",
+    "curious",
+    "calm",
+    "anime",
+    "admiring",
+    "appreciative",
+    "excited",
+    "hopeful",
+    "matter of fact"
+  ],
   "languages": [
     {
       "code": "hi",
@@ -162,8 +285,9 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "ドラえもん",
   "overview": "Doraemon is an anime TV series created by Fujiko F. Fujio and based on the manga series of the same name. This anime is the much more successful successor of the 1973 anime.",
-  "popularity": 122.3869,
+  "popularity": 94.8055,
   "posterPath": "/bHMqPDsW7Lb71CVHXq4PuEvQ4NY.jpg",
+  "primaryTrailer": null,
   "rating": 7.7,
   "regionGaps": {
     "AE": {
@@ -202,7 +326,7 @@
     }
   },
   "runtime": 11,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1979-10-03",
@@ -438,11 +562,14 @@
   "videos": [
     {
       "key": "mTmzuU-N62Y",
+      "language": "en",
       "name": "Opening Theme",
       "official": false,
+      "publishedAt": "2016-09-17T16:59:17.000Z",
+      "size": 360,
       "type": "Opening Credits"
     }
   ],
-  "voteCount": 624,
+  "voteCount": 628,
   "watchProviders": {}
 }

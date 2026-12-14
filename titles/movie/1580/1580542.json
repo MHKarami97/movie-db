@@ -60,6 +60,24 @@
       "id": 3634021,
       "name": "İlda Özgürel",
       "profilePath": "/n9Db9YtfLMG39BlrbvAp5XFW0bX.jpg"
+    },
+    {
+      "character": "Uçan Adam",
+      "id": 1254542,
+      "name": "Berkan Şal",
+      "profilePath": "/hhxeb3rWZ5vObl9AK695ntiJDaP.jpg"
+    },
+    {
+      "character": "Komşu",
+      "id": 3070574,
+      "name": "Pervin Ünalp",
+      "profilePath": "/7ub9hdVhEXQdO9zig0Z3pviSh7Q.jpg"
+    },
+    {
+      "character": "Narkozdaki Hasta",
+      "id": 3699751,
+      "name": "Işıl Acaray",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -75,7 +93,7 @@
     },
     {
       "id": 157935,
-      "logoPath": "/56wQ1zlzzwpnAFf3Nz21c0o1Jmu.png",
+      "logoPath": "/7l19dgHf16CyInXAJcdyia2i7nY.png",
       "name": "İkinciyeni Film"
     },
     {
@@ -110,7 +128,102 @@
     "imdbId": "tt38941846",
     "instagramId": "karanliktaislikcalanlar"
   },
-  "fetchedAt": 1795981756507,
+  "extra": {
+    "backdrops": [
+      "/w8uwvSqn2mzrS9ggYiSryjD1NPR.jpg",
+      "/5mpSZ6WGDKrVqRTEPXjfkQdV4FK.jpg",
+      "/oJ3JAHp1WwLKFLhHeOtAIQwFE4N.jpg",
+      "/vJR11NPVYHCUX0AeNIqKHrFSR7N.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Pınar Yorgancıoğlu"
+    ],
+    "networks": [],
+    "posters": [
+      "/biv9LvoA5REkLHrAmF7Lk8bwGaK.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 11559,
+        "posterPath": "/mjCRfmxg7awp5kVIM1lHR0d7S4A.jpg",
+        "title": "Tideland",
+        "type": "movie"
+      },
+      {
+        "id": 13919,
+        "posterPath": "/uMb26IjDgdq8p4H3XNO1CAsjT4m.jpg",
+        "title": "The Chumscrubber",
+        "type": "movie"
+      },
+      {
+        "id": 823482,
+        "posterPath": "/eMaAi8wTI5wON8pp33w3BDuGyZ8.jpg",
+        "title": "Dream Scenario",
+        "type": "movie"
+      },
+      {
+        "id": 141,
+        "posterPath": "/j2AtZFsflxiluaNtajMTI0Avm8C.jpg",
+        "title": "Donnie Darko",
+        "type": "movie"
+      },
+      {
+        "id": 491303,
+        "posterPath": "/7FfL2IFkVnwqK95mQVY3IYJK9kR.jpg",
+        "title": "Butterflies",
+        "type": "movie"
+      },
+      {
+        "id": 798286,
+        "posterPath": "/wgVkkjigF31r1nZV80uV0xNIoun.jpg",
+        "title": "Beau Is Afraid",
+        "type": "movie"
+      },
+      {
+        "id": 239678,
+        "posterPath": "/rVUI2267FdetVWz9UBQbqTmRVhQ.jpg",
+        "title": "This Is Where I Leave You",
+        "type": "movie"
+      },
+      {
+        "id": 309304,
+        "posterPath": "/4LW20TF4NfQgHj5rZs0d0cgxRjV.jpg",
+        "title": "Grandma",
+        "type": "movie"
+      },
+      {
+        "id": 607430,
+        "posterPath": "/6ZemGof32GQRpAMfIK9Q2VFJdwt.jpg",
+        "title": "Nine Days",
+        "type": "movie"
+      },
+      {
+        "id": 63510,
+        "posterPath": "/iId4ABGALLN6gF1OoYW8KGiG25V.jpg",
+        "title": "Jo Jo Dancer, Your Life Is Calling",
+        "type": "movie"
+      },
+      {
+        "id": 157834,
+        "posterPath": "/j2sEI9FOaJszidVatzIaaMPdLsm.jpg",
+        "title": "The Zero Theorem",
+        "type": "movie"
+      },
+      {
+        "id": 436459,
+        "posterPath": "/uJMknKxZagbhAYiiMjEaFnsZzRR.jpg",
+        "title": "Almost Friends",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Pınar Yorgancıoğlu",
+      "Emre Gulcan"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -127,7 +240,13 @@
     }
   ],
   "id": 1580542,
-  "keywords": [],
+  "keywords": [
+    "surreal",
+    "dysfunctional family",
+    "loneliness",
+    "existential crisis",
+    "magical realism"
+  ],
   "languages": [
     {
       "code": "en",
@@ -142,10 +261,47 @@
       "name": "Turkish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Müfit Kayacan",
+      "Inci Sefa Cingöz",
+      "Hülya Gülsen Irmak"
+    ],
+    "awards": "1 win & 2 nominations total",
+    "country": "Turkey, Bulgaria, Germany",
+    "director": "Pinar Yorgancioglu",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt38941846",
+    "imdbRating": 7.5,
+    "imdbVotes": 20,
+    "language": "Turkish, English, Italian",
+    "plot": "Mr Melih, the retiring manager of the Natural History Museum, clumsily tries to adapt to civilian life. After a supernatural encounter, his innocent middle age depression spirals into a major existential crisis. He seeks solace fr...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzE4ZTBhYTQtZTU5ZC00NTczLWIxYTYtNWNjYTMzMDM1NzQ5XkEyXkFqcGc@._V1_QL75_UY562_CR310,0,380,562_.jpg",
+    "released": "25 Nov 2025",
+    "runtimeMinutes": 107,
+    "writers": [
+      "Emre Gulcan",
+      "Pinar Yorgancioglu"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Karanlıkta Islık Çalanlar",
   "overview": "A supernatural encounter burdens the recently retired Mr. Melih with an existential awakening. Soon he, his wife, and their daughter are all haunted by the \"ghosts\" of lost opportunities, abandoned dreams, and alternate possibilities -- literally...",
-  "popularity": 1.161,
+  "popularity": 1.5643,
   "posterPath": "/biv9LvoA5REkLHrAmF7Lk8bwGaK.jpg",
+  "primaryTrailer": {
+    "key": "uazqo6TAslk",
+    "language": "en",
+    "name": "Those Who Whistle After Dark // Karanlıkta Islık Çalanlar | Official Teaser Trailer (HD)",
+    "official": false,
+    "publishedAt": "2026-03-19",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -171,7 +327,7 @@
   },
   "releaseDates": {},
   "runtime": 107,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -181,8 +337,11 @@
   "videos": [
     {
       "key": "uazqo6TAslk",
+      "language": "en",
       "name": "Those Who Whistle After Dark // Karanlıkta Islık Çalanlar | Official Teaser Trailer (HD)",
       "official": false,
+      "publishedAt": "2026-03-19",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

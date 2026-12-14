@@ -32,7 +32,103 @@
   "externalIds": {
     "imdbId": "tt43505994"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "budget": 7000,
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Gigi Zaccheus-Lantz",
+      "Zayne Pearson"
+    ],
+    "networks": [],
+    "posters": [
+      "/cz9Xelnibobc8UOAF8TphxPU9lX.jpg",
+      "/2i2EcLCoKMF8LxqKKzewEcjXlj6.jpg",
+      "/ir12z6fDnzmPWjNQ0KrSyt2998u.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 395458,
+        "posterPath": "/yqYwf0kPK2SaCWM80msl4nYK6U7.jpg",
+        "title": "Suburbicon",
+        "type": "movie"
+      },
+      {
+        "id": 10093,
+        "posterPath": "/ywBeNqMJKBowfwrv274blsVXCB5.jpg",
+        "title": "The Return",
+        "type": "movie"
+      },
+      {
+        "id": 1644,
+        "posterPath": "/whCG6TGm3h9AHBkfh5M0MnJ8zT0.jpg",
+        "title": "The Vanishing",
+        "type": "movie"
+      },
+      {
+        "id": 216580,
+        "posterPath": "/bsPV6pXVDTAGbl4Tg4xWkm3Kkl.jpg",
+        "title": "Savaged",
+        "type": "movie"
+      },
+      {
+        "id": 1144911,
+        "posterPath": "/ikPzv7el0RcBhtXj3ElCoH54icd.jpg",
+        "title": "Skincare",
+        "type": "movie"
+      },
+      {
+        "id": 15714,
+        "posterPath": "/4kIewQvMV3tE1OQcUnbpsXVcJPj.jpg",
+        "title": "Like Minds",
+        "type": "movie"
+      },
+      {
+        "id": 1215918,
+        "posterPath": "/tdUFd56CFC0o6XoAkn4WRNHwqod.jpg",
+        "title": "Blackwater Lane",
+        "type": "movie"
+      },
+      {
+        "id": 1075519,
+        "posterPath": "/kNQ9Z3TQ5vU5fvwuHqZvLooFcCI.jpg",
+        "title": "The Locksmith",
+        "type": "movie"
+      },
+      {
+        "id": 122930,
+        "posterPath": "/eOo4VUHU1qwrAS7xf8PqaMSHj0x.jpg",
+        "title": "Breathless",
+        "type": "movie"
+      },
+      {
+        "id": 1659087,
+        "posterPath": "/9ISjrhA38HpSSGtfiCk8lpziC3K.jpg",
+        "title": "180",
+        "type": "movie"
+      },
+      {
+        "id": 1084409,
+        "posterPath": "/oKsS2mUf87ClNjrruq8s0aXrDSb.jpg",
+        "title": "A Talent for Murder",
+        "type": "movie"
+      },
+      {
+        "id": 18405,
+        "posterPath": "/2Y35XCUS8U8vC8vs0HDEVkPu1BM.jpg",
+        "title": "The Last House on the Left",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Zaira Huitron",
+      "Zayne Pearson",
+      "Gigi Zaccheus-Lantz"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -57,12 +153,19 @@
     }
   ],
   "id": 1767404,
-  "keywords": [],
+  "keywords": [
+    "obsessed with a woman",
+    "psychological",
+    "obsessed with a man",
+    "violent",
+    "descent"
+  ],
   "languages": [],
   "originalTitle": "Beating Heart",
   "overview": "A friend-arranged Valentines day party turns to chaos when the line between violence and romance blurs.",
-  "popularity": 0.2866,
+  "popularity": 4.3318,
   "posterPath": "/cz9Xelnibobc8UOAF8TphxPU9lX.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -92,7 +195,7 @@
     }
   },
   "runtime": 95,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "Love hurts.",
   "theatricalDate": null,

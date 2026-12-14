@@ -1,20 +1,139 @@
 {
   "backdropPath": null,
-  "cast": [],
-  "companies": [],
-  "countries": [],
+  "cast": [
+    {
+      "character": "Self",
+      "id": 3674894,
+      "name": "Kristina Kuzmić",
+      "profilePath": null
+    }
+  ],
+  "companies": [
+    {
+      "id": 281425,
+      "logoPath": null,
+      "name": "Hawk Hill Pictures"
+    }
+  ],
+  "countries": [
+    {
+      "code": "US",
+      "name": "United States"
+    }
+  ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1794596645770,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "homepage": "https://www.fathomentertainment.com/releases/kristina-kuzmic-hope-humor/",
+    "networks": [],
+    "posters": [
+      "/qLRYO4AY7kIQ1wdB7kmsrSHjCAp.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 568693,
+        "posterPath": "/gduS1BqSJ2Jg6XiG9HvR1IAtu60.jpg",
+        "title": "The Amazing Johnathan Documentary",
+        "type": "movie"
+      },
+      {
+        "id": 392891,
+        "posterPath": "/7oCDs7Wfz7CkcuhCiSialjkFdWJ.jpg",
+        "title": "Patton Oswalt: Talking for Clapping",
+        "type": "movie"
+      },
+      {
+        "id": 19973,
+        "posterPath": "/4bUqpHXVAtFwPmmB6b9vilfn33W.jpg",
+        "title": "Comedian",
+        "type": "movie"
+      },
+      {
+        "id": 169721,
+        "posterPath": "/wW67oDOsCfJc1Lv2tQj5IiKTHbZ.jpg",
+        "title": "Trevor Noah: You Laugh But It's True",
+        "type": "movie"
+      },
+      {
+        "id": 23618,
+        "posterPath": "/vjbEcW9OqWoXKr9e2KySG1WZlNS.jpg",
+        "title": "The Original Kings of Comedy",
+        "type": "movie"
+      },
+      {
+        "id": 762511,
+        "posterPath": "/mGQBQTyVqbGWiAMLPNdRuyyjQKO.jpg",
+        "title": "Kevin Hart: Zero F**ks Given",
+        "type": "movie"
+      },
+      {
+        "id": 23626,
+        "posterPath": "/fUlTnmldkZQCSOy3nCAfire0SWM.jpg",
+        "title": "Blue Collar Comedy Tour: The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 52461,
+        "posterPath": "/dA9y6kaqSTLkFiSJNqd6mnSKome.jpg",
+        "title": "Carrie Fisher: Wishful Drinking",
+        "type": "movie"
+      },
+      {
+        "id": 273641,
+        "posterPath": "/4FBfykfsiFHp3EPlG1rH7S5XwF3.jpg",
+        "title": "Jackass Presents: Bad Grandpa .5",
+        "type": "movie"
+      },
+      {
+        "id": 22975,
+        "posterPath": "/zguG43yzPkiiNOyR9P1HglVNYOl.jpg",
+        "title": "Richard Pryor: Live in Concert",
+        "type": "movie"
+      },
+      {
+        "id": 975088,
+        "posterPath": "/jwQJSMxMn4aIlgNzHIp8HRKIKcF.jpg",
+        "title": "Norm Macdonald: Nothing Special",
+        "type": "movie"
+      },
+      {
+        "id": 15258,
+        "posterPath": "/Ag25aONVwWspQAuEPwNKmwUOvce.jpg",
+        "title": "The Aristocrats",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 99,
+      "name": "Documentary"
+    },
+    {
+      "id": 35,
+      "name": "Comedy"
+    }
+  ],
   "id": 1825006,
   "keywords": [],
-  "languages": [],
+  "languages": [
+    {
+      "code": "en",
+      "name": "English"
+    }
+  ],
   "originalTitle": "Kristina Kuzmić: Hope & Humor",
   "overview": "A one-hour comedy special that takes audiences on a journey of hilarious personal stories paired with surprising moments of heart.",
-  "popularity": 0.1279,
-  "posterPath": null,
+  "popularity": 0.168,
+  "posterPath": "/qLRYO4AY7kIQ1wdB7kmsrSHjCAp.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -35,15 +154,19 @@
     "US": {
       "digitalDate": null,
       "gapDays": null,
-      "theatricalDate": null
+      "theatricalDate": "2027-02-07"
     }
   },
-  "releaseDates": {},
+  "releaseDates": {
+    "US": {
+      "theatricalLimited": "2027-02-07"
+    }
+  },
   "runtime": 94,
-  "schemaVersion": 2,
-  "status": "Released",
+  "schemaVersion": 5,
+  "status": "In Production",
   "tagline": "",
-  "theatricalDate": null,
+  "theatricalDate": "2027-02-07",
   "title": "Kristina Kuzmić: Hope & Humor",
   "translations": {},
   "type": "movie",

@@ -11,7 +11,7 @@
       "character": "药老 / 药尘 (voice)",
       "id": 2340094,
       "name": "Liu Yuxuan",
-      "profilePath": null
+      "profilePath": "/7YkuSQ1IjCGZOUYmoEtYwmBf5mU.jpg"
     },
     {
       "character": "萧薰儿 / 古薰儿 (voice)",
@@ -23,7 +23,7 @@
       "character": "魂天帝 (voice)",
       "id": 5430334,
       "name": "依晨",
-      "profilePath": null
+      "profilePath": "/wbP1pBzRk98aIWTViMqMIGffz7i.jpg"
     },
     {
       "character": "美杜莎 / 彩鳞 (voice)",
@@ -36,6 +36,12 @@
       "id": 1496423,
       "name": "Sun Ye",
       "profilePath": "/iWnDiYUZywlHBKOg11LVNS3akv9.jpg"
+    },
+    {
+      "character": "陀舍古帝 / 帝品雏丹",
+      "id": 1965264,
+      "name": "Wei Zhai",
+      "profilePath": "/lEMSjLFFJnt0f98F5nEsQgoDBri.jpg"
     }
   ],
   "companies": [
@@ -65,7 +71,104 @@
   "externalIds": {
     "imdbId": "tt51165610"
   },
-  "fetchedAt": 1795373734473,
+  "extra": {
+    "backdrops": [
+      "/9uMWGlxHR3bpyhzKQLYL83m5puq.jpg",
+      "/g5n1jTrfhhTf40iBKYp4prMK1Gn.jpg",
+      "/zc2e4P49IfcWvejyvv46p79dYuK.jpg",
+      "/ptaksG02ricPHJZ65f4FOR2rTia.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "沈亦默"
+    ],
+    "networks": [],
+    "posters": [
+      "/uEyFP5Z0IyQDLzzoOGRthambK7o.jpg",
+      "/vOcJbWsjAmBMD1HceX2xRPkyQRn.jpg",
+      "/8g3YJbWg8le0T1RdyK8FbEIPHib.jpg",
+      "/8YLPYf00F9Kof7QEndTkIxmvNNc.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1203329,
+        "posterPath": "/y0pR5aBVvPn5uncaZjl94ZEnuEF.jpg",
+        "title": "The Witcher: Sirens of the Deep",
+        "type": "movie"
+      },
+      {
+        "id": 795607,
+        "posterPath": "/g9SQCIGHDqol11QcymtDqMI7SCp.jpg",
+        "title": "Green Snake",
+        "type": "movie"
+      },
+      {
+        "id": 1144107,
+        "posterPath": "/dRCUBiTKtsmju3fmSS4MK0ywcqR.jpg",
+        "title": "The Legend of Hei 2",
+        "type": "movie"
+      },
+      {
+        "id": 297270,
+        "posterPath": "/3S0mmmpYStB3GqodRghcfOt81wQ.jpg",
+        "title": "Tinker Bell and the Legend of the NeverBeast",
+        "type": "movie"
+      },
+      {
+        "id": 220845,
+        "posterPath": "/dkM0831jyMLVWdTYzhqNhIuz0Bd.jpg",
+        "title": "The Smurfs: The Legend of Smurfy Hollow",
+        "type": "movie"
+      },
+      {
+        "id": 256766,
+        "posterPath": "/wZzMbYDomCgj6LUN1b33ha7BiGh.jpg",
+        "title": "Heavenly Sword",
+        "type": "movie"
+      },
+      {
+        "id": 811634,
+        "posterPath": "/67YXOoKGODyGvJXfXzVmgHNXYh8.jpg",
+        "title": "The Monkey King: Reborn",
+        "type": "movie"
+      },
+      {
+        "id": 266775,
+        "posterPath": "/k3Hhgg4baysaL1c7GIZDhT351a8.jpg",
+        "title": "Sofia the First: The Floating Palace",
+        "type": "movie"
+      },
+      {
+        "id": 354279,
+        "posterPath": "/jBkQjdlA1EMD2zSX4WLHDbxs6vX.jpg",
+        "title": "Charming",
+        "type": "movie"
+      },
+      {
+        "id": 778855,
+        "posterPath": "/2v6f1EqTo4FUxVT9MDXpF6158AX.jpg",
+        "title": "Chickenhare and the Hamster of Darkness",
+        "type": "movie"
+      },
+      {
+        "id": 47759,
+        "posterPath": "/vBHI9QjQyCyJP7EtqoGweahTU8S.jpg",
+        "title": "The Monkey King: Uproar in Heaven",
+        "type": "movie"
+      },
+      {
+        "id": 15139,
+        "posterPath": "/iIWUuCjN8VND7BDugvf45LveA6p.jpg",
+        "title": "The Pagemaster",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Tian Can Tu Dou"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -78,11 +181,15 @@
     }
   ],
   "id": 1599184,
-  "keywords": [],
+  "keywords": [
+    "based on fairy tale",
+    "adaptation",
+    "animation"
+  ],
   "languages": [
     {
       "code": "zh",
-      "name": "Mandarin"
+      "name": "Chinese"
     }
   ],
   "omdb": {
@@ -103,10 +210,11 @@
   },
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "斗破苍穹剧场版：双帝之战",
-  "overview": "",
-  "popularity": 9.9387,
-  "posterPath": "/kQA44KCjcI284f3uxCRAdiS9blt.jpg",
-  "rating": 10,
+  "overview": "High above Canaan Academy, the Soul Clan and the Sky Mansion Alliance stand locked in a tense standoff over the legendary Ancient Emperor Tou She. Using the ancient jade, Hun Tiandi unseals the emperor's hidden cave, igniting a fierce battle for the ultimate opportunity to ascend to godhood. With the aid of the Nihility Devouring Flame, Hun Tiandi successfully claims the nascent Emperor Pill, while his rival, Xiao Yan, vanishes into the chaos, his fate unknown. Having absorbed the pill's power, Hun Tiandi ascends to the pinnacle rank of Dou Di and unleashes the Soul Clan's massive army to annihilate the Sky Mansion Alliance. Just as despair threatens to overwhelm the defenders, an ancient resonance awakens within the Xiao Clan's bloodline. Gu Yuan realizes that Xiao Yan is alive and undergoing his own breakthrough to become a Dou Di—becoming humanity's final hope.",
+  "popularity": 12.8349,
+  "posterPath": "/uEyFP5Z0IyQDLzzoOGRthambK7o.jpg",
+  "primaryTrailer": null,
+  "rating": 9,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -135,7 +243,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -143,6 +251,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 3,
+  "voteCount": 8,
   "watchProviders": {}
 }

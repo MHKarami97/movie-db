@@ -28,13 +28,13 @@
     {
       "character": "吉吉 (voice)",
       "id": 4987676,
-      "name": "聂吉轩",
+      "name": "Nie Jixuan",
       "profilePath": "/q83i8nPwYyQC6sfGSSgnz524j8o.jpg"
     },
     {
       "character": "金豪 (voice)",
       "id": 4987676,
-      "name": "聂吉轩",
+      "name": "Nie Jixuan",
       "profilePath": "/q83i8nPwYyQC6sfGSSgnz524j8o.jpg"
     },
     {
@@ -60,6 +60,12 @@
       "id": 5240005,
       "name": "贺敬仁",
       "profilePath": null
+    },
+    {
+      "character": "涂涂 (voice)",
+      "id": 3940910,
+      "name": "Siqi Liu",
+      "profilePath": "/gfW6caddyIbTeVIO73j1fG8pHXO.jpg"
     }
   ],
   "companies": [
@@ -502,7 +508,111 @@
     "instagramId": "booniebears_official",
     "wikidataId": "Q1255647"
   },
-  "fetchedAt": 1793554197690,
+  "extra": {
+    "backdrops": [
+      "/hz9kBQ8RxOxk2c0WN4ObgIQcgug.jpg",
+      "/93aFRaTimtc2vUYl2oHRkyxZFT6.jpg"
+    ],
+    "certification": "NR",
+    "creators": [
+      "Ding Liang"
+    ],
+    "directors": [],
+    "episodesCount": 936,
+    "homepage": "https://www.hqftdm.com/family_xcm.shtml",
+    "lastAirDate": "2026-10-24",
+    "networks": [
+      "iQiyi",
+      "CCTV-1",
+      "Youku",
+      "bilibili",
+      "Tencent Video",
+      "CCTV-14",
+      "Aniworld TV",
+      "BRTV-Kaku Kids 北京广播电视台卡酷少儿频道"
+    ],
+    "posters": [
+      "/glbw6KUAzTZgNiCZPQC0j2rBcGL.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 63401,
+        "posterPath": "/3xWzlLZ0kAD6SkVZTekFM9lxZyP.jpg",
+        "title": "We Bare Bears",
+        "type": "tv"
+      },
+      {
+        "id": 3579,
+        "posterPath": "/9KYUA9tZrVNVXk2LTaYNMqGpHUj.jpg",
+        "title": "The Angry Beavers",
+        "type": "tv"
+      },
+      {
+        "id": 2720,
+        "posterPath": "/gObO6CMSRbQNehvJyF4CwOHC5VI.jpg",
+        "title": "TaleSpin",
+        "type": "tv"
+      },
+      {
+        "id": 4274,
+        "posterPath": "/pApniCXhegDnhxQda7RcpG8gFP0.jpg",
+        "title": "Tom & Jerry Kids Show",
+        "type": "tv"
+      },
+      {
+        "id": 10318,
+        "posterPath": "/dpy7oL7fOlxcKRO74NZFfULGnx7.jpg",
+        "title": "The Berenstain Bears",
+        "type": "tv"
+      },
+      {
+        "id": 2530,
+        "posterPath": "/1V2PSez4pNZ9a4Bbomm7KZiQJ44.jpg",
+        "title": "Mr. Bean: The Animated Series",
+        "type": "tv"
+      },
+      {
+        "id": 21471,
+        "posterPath": "/5ZumU878KJndWedQICQAKz6kCf4.jpg",
+        "title": "Pixie and Dixie and Mr. Jinks",
+        "type": "tv"
+      },
+      {
+        "id": 6732,
+        "posterPath": "/3TEX73koX9NroUA9lVwFDMTZtaC.jpg",
+        "title": "Pleasant Goat and Big Big Wolf",
+        "type": "tv"
+      },
+      {
+        "id": 117030,
+        "posterPath": "/cXJ1m6f8KORhoIcrPSOYap56aAe.jpg",
+        "title": "We Baby Bears",
+        "type": "tv"
+      },
+      {
+        "id": 9921,
+        "posterPath": "/9O988PZT6hOyA9Pqb14YAEA1r6C.jpg",
+        "title": "Back at the Barnyard",
+        "type": "tv"
+      },
+      {
+        "id": 30773,
+        "posterPath": "/alDnwQ75JZu3V3aoa4F5w7LoyL7.jpg",
+        "title": "The Yogi Bear Show",
+        "type": "tv"
+      },
+      {
+        "id": 33835,
+        "posterPath": "/6KpIEB1Blmki4RrM2Bf07M8jCSJ.jpg",
+        "title": "Strawberry Shortcake's Berry Bitty Adventures",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 15,
+    "writers": []
+  },
+  "fetchedAt": 1797885701552,
   "gapDays": null,
   "genres": [
     {
@@ -519,11 +629,17 @@
     }
   ],
   "id": 202329,
-  "keywords": [],
+  "keywords": [
+    "environmental",
+    "bears",
+    "3d animation",
+    "donghua",
+    "xcm"
+  ],
   "languages": [
     {
       "code": "zh",
-      "name": "Mandarin"
+      "name": "Chinese"
     },
     {
       "code": "ru",
@@ -561,8 +677,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "熊出没",
   "overview": "Starring two bears, Briar and Bramble, who continuously try to stop Logger Vick from cutting down trees in their forest. Vick constantly tries to carry out his job as a woodcutter, only to be hilariously outwitted by the bears.",
-  "popularity": 34.8211,
+  "popularity": 33.0751,
   "posterPath": "/glbw6KUAzTZgNiCZPQC0j2rBcGL.jpg",
+  "primaryTrailer": null,
   "rating": 8.1,
   "regionGaps": {
     "AE": {
@@ -601,7 +718,7 @@
     }
   },
   "runtime": 13,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2012-01-22",
@@ -740,5 +857,37 @@
   "type": "tv",
   "videos": [],
   "voteCount": 17,
-  "watchProviders": {}
+  "watchProviders": {
+    "US": {
+      "ads": [
+        {
+          "id": 538,
+          "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "name": "Plex"
+        }
+      ],
+      "buy": [
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        }
+      ],
+      "flatrate": [
+        {
+          "id": 9,
+          "logoPath": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "id": 2100,
+          "logoPath": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/tv/202329-xiong-chu-mei/watch?locale=US",
+      "rent": []
+    }
+  }
 }

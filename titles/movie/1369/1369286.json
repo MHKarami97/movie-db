@@ -60,6 +60,60 @@
       "id": 6399450,
       "name": "Paul Stellar",
       "profilePath": null
+    },
+    {
+      "character": "Maître Labaki",
+      "id": 4287,
+      "name": "Aurélia Petit",
+      "profilePath": "/s42zuQHecWuexXyO4GwbenumMxF.jpg"
+    },
+    {
+      "character": "Giovanni Lucatinni",
+      "id": 78697,
+      "name": "Antonino Bruschetta",
+      "profilePath": "/1GBSY3pCvaSUtHguV8AmTxLYD4K.jpg"
+    },
+    {
+      "character": "Adrien",
+      "id": 2126464,
+      "name": "Guillaume Costanza",
+      "profilePath": null
+    },
+    {
+      "character": "Élodie",
+      "id": 3159410,
+      "name": "Gaëlle Battut",
+      "profilePath": "/4my3qsQX5ZY9MbmxPOCX24IHKWF.jpg"
+    },
+    {
+      "character": "La cliente désagréable",
+      "id": 5085,
+      "name": "Sabrina Seyvecou",
+      "profilePath": "/lRdNKbc5m5jnuvL2soYzAZiWY7k.jpg"
+    },
+    {
+      "character": "Le pape",
+      "id": 1082093,
+      "name": "Bakary Sangaré",
+      "profilePath": "/pO4gUocJFJ5D0OsnvDXHC8G2MP9.jpg"
+    },
+    {
+      "character": "Gardien de nuit",
+      "id": 2126804,
+      "name": "Antonio Gargiulo",
+      "profilePath": "/3YgosHfKVk4UAvF6p9HeWDfI4BX.jpg"
+    },
+    {
+      "character": "Petit copain italien",
+      "id": 3533196,
+      "name": "Pietro Giannini",
+      "profilePath": null
+    },
+    {
+      "character": "Femme d'Adrien",
+      "id": 4978664,
+      "name": "Laure Blatter",
+      "profilePath": "/4RMk6PPvjKAb7gZ6WXQjGXQxDRl.jpg"
     }
   ],
   "companies": [
@@ -90,7 +144,99 @@
     "imdbId": "tt34477890",
     "wikidataId": "Q139571086"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/w5x5weniCCe0rs8lsW1XPhQxbKS.jpg",
+      "/iuZL8WhPjcqYsKw0NE46IZHiJSk.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Fabien Gorgeart"
+    ],
+    "networks": [],
+    "posters": [
+      "/3SsyqOfVr3uCODiGrLWk5qXXpDU.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 547388,
+        "posterPath": "/a2WTpc0HpC2fSIFJu6fLe7oyx2t.jpg",
+        "title": "New Biz in the Hood",
+        "type": "movie"
+      },
+      {
+        "id": 995408,
+        "posterPath": "/pR0PaKMr1Lrp6hAdBXxDdNFrDwf.jpg",
+        "title": "Take a Chance on Me",
+        "type": "movie"
+      },
+      {
+        "id": 651881,
+        "posterPath": "/iEzAKYpwdfFprRV39B7GxJoz9LV.jpg",
+        "title": "Bye Bye Morons",
+        "type": "movie"
+      },
+      {
+        "id": 43873,
+        "posterPath": "/bD2tr5HY23lWMw5b4LgI6YunCPA.jpg",
+        "title": "César",
+        "type": "movie"
+      },
+      {
+        "id": 86391,
+        "posterPath": "/4iNqPEKm45CW77E5JRUK3U846gQ.jpg",
+        "title": "All Together",
+        "type": "movie"
+      },
+      {
+        "id": 37189,
+        "posterPath": "/rN3XHSal61JWXjuzhoPBZMxhy7e.jpg",
+        "title": "Four Adventures of Reinette and Mirabelle",
+        "type": "movie"
+      },
+      {
+        "id": 31459,
+        "posterPath": "/xmnZQwgNoTuzPr65QwLAEpFu9UP.jpg",
+        "title": "It Runs in the Family",
+        "type": "movie"
+      },
+      {
+        "id": 43609,
+        "posterPath": "/aO4tSR7YdVUhM7QyXMRlNWNYGcg.jpg",
+        "title": "My Own Love Song",
+        "type": "movie"
+      },
+      {
+        "id": 1102938,
+        "posterPath": "/tUqCflwDzyPwmv8J5rUrVLoQUY.jpg",
+        "title": "Jim's Story",
+        "type": "movie"
+      },
+      {
+        "id": 1321412,
+        "posterPath": "/84j57nt48tBB2521lEBfQq9HARQ.jpg",
+        "title": "Ride Away",
+        "type": "movie"
+      },
+      {
+        "id": 336199,
+        "posterPath": "/dZAC0ziklqOoL9MC0dfuy4JxbMU.jpg",
+        "title": "Macadam Stories",
+        "type": "movie"
+      },
+      {
+        "id": 28059,
+        "posterPath": "/7PdRbG09K9JHYyOwwCSn3OdJb0N.jpg",
+        "title": "SubUrbia",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Fabien Gorgeart"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -110,9 +256,30 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Mélanie Thierry",
+      "Laure Calamy",
+      "Vincent Macaigne"
+    ],
+    "country": "France",
+    "director": "Fabien Gorgeart",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt34477890",
+    "plot": "Showcases an trip to the Vatican, so that a couple can annul a Catholic marriage.",
+    "released": "17 Dec 2025",
+    "writers": [
+      "Fabien Gorgeart"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "C’est quoi l’amour ?",
   "overview": "Marguerite has no reason to refuse the church’s annulment of her marriage to Fred. She also has a new partner with whom she has a child. However, to convince the church that their previous marriage was doomed from the start, Marguerite and Fred must examine their shared past.",
-  "popularity": 1.2005,
+  "popularity": 0.7548,
   "posterPath": "/rCESGHvM0XCPoTUMkqG7E9pDYPq.jpg",
   "primaryTrailer": null,
   "rating": 6,
@@ -140,7 +307,7 @@
   },
   "releaseDates": {},
   "runtime": 100,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Marry me once, divorce me twice.",
   "theatricalDate": null,

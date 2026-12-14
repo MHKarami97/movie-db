@@ -60,6 +60,42 @@
       "id": 4655976,
       "name": "Carolina Campos",
       "profilePath": "/m3UXkEPg9KWlbepzAC132pjtRRg.jpg"
+    },
+    {
+      "character": "",
+      "id": 1558027,
+      "name": "Andres Joseph",
+      "profilePath": "/oqVXsqI6vUgl2qaJgtR4ZOtbrgG.jpg"
+    },
+    {
+      "character": "",
+      "id": 2949296,
+      "name": "Fay Kelman",
+      "profilePath": "/12lnc5CUO80HDxn42f1790t3R4o.jpg"
+    },
+    {
+      "character": "",
+      "id": 3645871,
+      "name": "Dutchess Cayetano",
+      "profilePath": "/xaaxyPVdA55AtQR6MgTswIiFtq8.jpg"
+    },
+    {
+      "character": "",
+      "id": 1761049,
+      "name": "Simon Arblaster",
+      "profilePath": "/ln4Bgr8bU7EJEGtvOoQ9eYuJxi4.jpg"
+    },
+    {
+      "character": "",
+      "id": 4096430,
+      "name": "Amreen Gill",
+      "profilePath": null
+    },
+    {
+      "character": "Brett",
+      "id": 6431425,
+      "name": "Scott Angus",
+      "profilePath": "/vO6ImmTF6QD1qStnU89yxetsvjI.jpg"
     }
   ],
   "companies": [
@@ -81,14 +117,112 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt39300766"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/w1Q8S2x9MP98B40w2djpBmbWdKr.jpg",
+      "/bizBdRwMgttzj219CjtF9muKw2j.jpg",
+      "/8B971pYZ0qdj0MgWGd4cd4V70fR.jpg",
+      "/nRjcHoCSCXR3unSwMpYfhVMPuE8.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Norma Bailey"
+    ],
+    "homepage": "https://www.hallmarkchannel.com/the-way-to-you",
+    "networks": [],
+    "posters": [
+      "/4aOxnMaDkr792WOZFJUb6LxcR74.jpg",
+      "/ear2Lh6vA7umUUmuDIFywRFBnTA.jpg",
+      "/nX0UF6phz7AB9hMBnQhegIbPsuq.jpg",
+      "/pZCYSHU73s0Wp7Te7GvlxbFpHb8.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 690211,
+        "posterPath": "/pBe7UPnqfEsMesPqx4j3pHmfYJr.jpg",
+        "title": "Love on Harbor Island",
+        "type": "movie"
+      },
+      {
+        "id": 795980,
+        "posterPath": "/50dVUPdEI1qWhiTnIWN3NIZqftn.jpg",
+        "title": "As Luck Would Have It",
+        "type": "movie"
+      },
+      {
+        "id": 775622,
+        "posterPath": "/sIuHSfaYy4LDhOcdW6LNf0EZGzR.jpg",
+        "title": "Snowkissed",
+        "type": "movie"
+      },
+      {
+        "id": 315134,
+        "posterPath": "/9ozs4hUFvbnh24XG86JMWKrQz7P.jpg",
+        "title": "Surprised by Love",
+        "type": "movie"
+      },
+      {
+        "id": 609063,
+        "posterPath": "/80Skb80PWIO752HoyWEAwBBDQnN.jpg",
+        "title": "Sister of the Bride",
+        "type": "movie"
+      },
+      {
+        "id": 971503,
+        "posterPath": "/d6ncfmoJksPy7ApH587XOmHcN5x.jpg",
+        "title": "A Merry Christmas Wish",
+        "type": "movie"
+      },
+      {
+        "id": 881853,
+        "posterPath": "/rKaJoJlrrxn1lTVoukWtysjyIjn.jpg",
+        "title": "The Enchanted Christmas Cake",
+        "type": "movie"
+      },
+      {
+        "id": 961769,
+        "posterPath": "/mmVZsiEYIN4AtRUCSJSIAZ8idjM.jpg",
+        "title": "Catering Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 1026941,
+        "posterPath": "/oxA95knlryWfwtR52kb7sKGNSsy.jpg",
+        "title": "Christmas at the Drive-In",
+        "type": "movie"
+      },
+      {
+        "id": 1028935,
+        "posterPath": "/5lDOz2zlfiprRYKAWUJRkdSaWhl.jpg",
+        "title": "Holiday Harmony",
+        "type": "movie"
+      },
+      {
+        "id": 163814,
+        "posterPath": "/jGv37RQEGJL2scwpOzT3pxMegGf.jpg",
+        "title": "Nearlyweds",
+        "type": "movie"
+      },
+      {
+        "id": 1142767,
+        "posterPath": "/uXjZ75x4hoR3FaSnGfot1PKQasV.jpg",
+        "title": "Bringing Christmas Home",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Nicole Baxter"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -105,17 +239,48 @@
     }
   ],
   "id": 1608615,
-  "keywords": [],
+  "keywords": [
+    "lighthearted"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Kim Matula",
+      "Aaron O&apos;Connell",
+      "Sarah Luby"
+    ],
+    "country": "Canada",
+    "director": "Norma Bailey",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbId": "tt39300766",
+    "imdbRating": 7.2,
+    "imdbVotes": 979,
+    "language": "English",
+    "plot": "New Yorkers Emma and Conrad agree to help each other find their missed connections after a subway blackout. Their search might lead to love, but not where either of them expects to find it.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDk3OTc1MDAtMGQyYi00MTdhLWIyNGYtOGU4M2MxODVhMzhjXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "rated": "TV-G",
+    "released": "07 Feb 2026",
+    "runtimeMinutes": 84,
+    "writers": [
+      "Nicole Baxter"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "The Way to You",
   "overview": "New Yorkers Emma and Conrad agree to help each other find their missed connections after a subway blackout. Their search might lead to love, but not where either of them expects to find it.",
-  "popularity": 1.3077,
+  "popularity": 1.1794,
   "posterPath": "/4aOxnMaDkr792WOZFJUb6LxcR74.jpg",
+  "primaryTrailer": null,
   "rating": 7,
   "regionGaps": {
     "AE": {
@@ -145,7 +310,7 @@
     }
   },
   "runtime": 84,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -155,12 +320,15 @@
   "videos": [
     {
       "key": "1RXaWyyHn_w",
+      "language": "en",
       "name": "Sneak Peek | The Way to You | Starring Kim Matula and Aaron O'Connell",
       "official": true,
+      "publishedAt": "2026-02-02",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 19,
+  "voteCount": 21,
   "watchProviders": {
     "GB": {
       "ads": [],

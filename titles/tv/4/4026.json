@@ -11,21 +11,18 @@
   "companies": [
     {
       "id": 55052,
-      "logoPath": null,
+      "logoPath": "/bGq971NQVlCGHvRBB2PxUIqbhjs.png",
       "name": "CBS News Productions"
     }
   ],
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "1979-01-28",
   "episodes": {
-    "31": [],
-    "32": [],
-    "33": [],
     "49": [
       {
         "airDate": "2026-09-20",
@@ -164,7 +161,45 @@
     "twitterId": "CBSSunday",
     "wikidataId": "Q5009252"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/5stzCCL0Ya04gq3tYQ9wA6zb2Dq.jpg",
+      "/lNqsolPU1DZc61JduQm5l0buoNS.jpg",
+      "/ySwh3vrGjk0tj433uoXBc2X2uh5.jpg",
+      "/9SZonvTIDLR5WWSGFxE8OmZP8Jf.jpg",
+      "/jzPXl0ecgAsWhStOxNptjOehAeV.jpg",
+      "/1z1HKOgK0InJLxftT9rLLmEUsTQ.jpg",
+      "/lvgsNKgf6wMItoPCJMliFNUB0Yp.jpg",
+      "/fxG9w5jUtIHiMSyELcqBeiY8Qcp.jpg"
+    ],
+    "certification": "NR",
+    "creators": [
+      "Robert Nothshield",
+      "E.S. \"Bud\" Lamoreaux III"
+    ],
+    "directors": [],
+    "episodesCount": 2078,
+    "homepage": "https://www.cbsnews.com/sunday-morning/",
+    "lastAirDate": "2026-11-15",
+    "networks": [
+      "CBS"
+    ],
+    "posters": [
+      "/gwZg0jXns5LNo8wUosZOThmOCRl.jpg",
+      "/k4YOaHO6yv1MjtUPRmXbT8ASWHV.jpg",
+      "/4AL2bjz8IROQi05frEaPHr9A7pr.jpg",
+      "/g9pLy4LCj8u9dDLrNlCGwlVFMBH.jpg",
+      "/4DfhmpxL3jMqpuZFU1kBoNy364o.jpg",
+      "/bRLJ76GNHzFFK2yIN7ALyrvBXQw.jpg",
+      "/yFw3VDVMKfmqD3F4C52VlIYmdTF.jpg",
+      "/pnHMSOJdOSXj5PtqRHYg9Uy0904.jpg"
+    ],
+    "recommendations": [],
+    "reviews": [],
+    "seasonsCount": 49,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -173,7 +208,9 @@
     }
   ],
   "id": 4026,
-  "keywords": [],
+  "keywords": [
+    "magazine show"
+  ],
   "languages": [
     {
       "code": "en",
@@ -181,18 +218,18 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-25",
-    "episodeNumber": 6,
-    "id": 7842252,
-    "name": "Episode 6",
+    "airDate": "2026-12-20",
+    "episodeNumber": 14,
+    "id": 7842260,
+    "name": "Episode 14",
     "overview": "",
     "seasonNumber": 49
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-01",
-    "episodeNumber": 7,
-    "id": 7842253,
-    "name": "Episode 7",
+    "airDate": "2026-12-27",
+    "episodeNumber": 15,
+    "id": 7842261,
+    "name": "Episode 15",
     "overview": "",
     "seasonNumber": 49
   },
@@ -223,9 +260,10 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "CBS News Sunday Morning",
   "overview": "The sparkling notes of a trumpet fanfare and the familiar logo of the sun alert viewers that it's time for CBS's Sunday morning staple. Journalist Jane Pauley helms the show, taking over hosting duties from Charles Osgood, who spent 22 years on the job. A morning talk show, this program airs at a different pace and focuses much of its attention on the performing arts. After a quick update of the day's news and national weather, correspondents offer longer-length segments on a variety of topics, from architecture to ballet to music to pop culture to politics.",
-  "popularity": 117.7035,
-  "posterPath": "/k4YOaHO6yv1MjtUPRmXbT8ASWHV.jpg",
-  "rating": 6.8,
+  "popularity": 57.7745,
+  "posterPath": "/gwZg0jXns5LNo8wUosZOThmOCRl.jpg",
+  "primaryTrailer": null,
+  "rating": 6.7,
   "regionGaps": {
     "AE": {
       "digitalDate": "1979-01-28",
@@ -263,7 +301,7 @@
     }
   },
   "runtime": 60,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2018-09-14",
@@ -387,7 +425,7 @@
     },
     {
       "airDate": "1992-09-06",
-      "episodeCount": 48,
+      "episodeCount": 49,
       "name": "Season 15",
       "overview": "",
       "posterPath": null,
@@ -514,32 +552,32 @@
       "seasonNumber": 30
     },
     {
-      "airDate": null,
-      "episodeCount": 0,
+      "airDate": "2008-09-21",
+      "episodeCount": 1,
       "name": "Season 31",
       "overview": "",
       "posterPath": null,
       "seasonNumber": 31
     },
     {
-      "airDate": null,
-      "episodeCount": 0,
+      "airDate": "2009-09-20",
+      "episodeCount": 1,
       "name": "Season 32",
       "overview": "",
       "posterPath": null,
       "seasonNumber": 32
     },
     {
-      "airDate": null,
-      "episodeCount": 0,
+      "airDate": "2010-09-26",
+      "episodeCount": 1,
       "name": "Season 33",
       "overview": "",
       "posterPath": null,
       "seasonNumber": 33
     },
     {
-      "airDate": "2012-08-04",
-      "episodeCount": 7,
+      "airDate": "2011-09-25",
+      "episodeCount": 8,
       "name": "Season 34",
       "overview": "",
       "posterPath": null,
@@ -578,7 +616,7 @@
       "seasonNumber": 38
     },
     {
-      "airDate": "2016-10-09",
+      "airDate": "2016-09-25",
       "episodeCount": 29,
       "name": "Season 39",
       "overview": "",
@@ -673,21 +711,6 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 24,
-  "watchProviders": {
-    "US": {
-      "ads": [],
-      "buy": [],
-      "flatrate": [
-        {
-          "id": 2303,
-          "logoPath": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
-          "name": "Paramount Plus Premium"
-        }
-      ],
-      "free": [],
-      "link": "https://www.themoviedb.org/tv/4026-cbs-news-sunday-morning/watch?locale=US",
-      "rent": []
-    }
-  }
+  "voteCount": 27,
+  "watchProviders": {}
 }

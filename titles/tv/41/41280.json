@@ -60,6 +60,12 @@
       "id": 1078317,
       "name": "Antonello Morroni",
       "profilePath": "/lp66caDcT1PLZsu2Hd5bAGz8Kcc.jpg"
+    },
+    {
+      "character": "Jolanda \"Jole\" Bellavista",
+      "id": 1952821,
+      "name": "Giulia Luzi",
+      "profilePath": "/pgqIt15Nb8BPDkB130vH3C9wCmz.jpg"
     }
   ],
   "companies": [
@@ -143,7 +149,103 @@
     "imdbId": "tt0484917",
     "wikidataId": "Q3790119"
   },
-  "fetchedAt": 1793819640448,
+  "extra": {
+    "backdrops": [
+      "/wt3nLs5Fcn1yFzgjB7bHdcI2h4I.jpg",
+      "/rbSoZ9MRJ69pOJOEjDIVekAb9uE.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 114,
+    "homepage": "https://mediasetinfinity.mediaset.it/fiction/icesaroni_SE000000000304",
+    "lastAirDate": "2026-06-01",
+    "networks": [
+      "Canale 5"
+    ],
+    "posters": [
+      "/9IsZ9hKg7eXA11AYbPl0H4nORx.jpg",
+      "/sSaG8Y87xFZHrABUjo22hRQR3Wd.jpg",
+      "/gBAlNZfjvMK0jq9qvEQ42IijLgx.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 634,
+        "posterPath": "/g2DGlUraEwKxrsKtbtCYqUSz7zy.jpg",
+        "title": "Who's the Boss?",
+        "type": "tv"
+      },
+      {
+        "id": 2126,
+        "posterPath": "/iqghQ1pybLJPEziKm4eMis6WW3d.jpg",
+        "title": "The Brady Bunch",
+        "type": "tv"
+      },
+      {
+        "id": 2016,
+        "posterPath": "/hRzbRLRJ8VgEJyTVyoVwDfGOfVr.jpg",
+        "title": "Mama's Family",
+        "type": "tv"
+      },
+      {
+        "id": 3690,
+        "posterPath": "/2NdUdJnZnwI6skvm6OXWrK2D42U.jpg",
+        "title": "Tyler Perry's House of Payne",
+        "type": "tv"
+      },
+      {
+        "id": 202304,
+        "posterPath": "/b9Wi3P36R1p4QV0vyBSIvoQ8qNH.jpg",
+        "title": "Lopez vs Lopez",
+        "type": "tv"
+      },
+      {
+        "id": 67117,
+        "posterPath": "/uDXPOk3fx1kPM1tQdrTdE2f76p2.jpg",
+        "title": "American Housewife",
+        "type": "tv"
+      },
+      {
+        "id": 2455,
+        "posterPath": "/jxfsNMQxlgsoUoLOTF4CB6s5gxO.jpg",
+        "title": "Coach",
+        "type": "tv"
+      },
+      {
+        "id": 243316,
+        "posterPath": "/w09XeYl096pwES8riRMZwEA9rnh.jpg",
+        "title": "The Four Seasons",
+        "type": "tv"
+      },
+      {
+        "id": 2191,
+        "posterPath": "/zheJWmmDRUYuApz83ZVrrPUjL2F.jpg",
+        "title": "One Day at a Time",
+        "type": "tv"
+      },
+      {
+        "id": 1568,
+        "posterPath": "/trOymv1SiVmMeWlCmV0EiOC6E6v.jpg",
+        "title": "'Til Death",
+        "type": "tv"
+      },
+      {
+        "id": 39297,
+        "posterPath": "/ofUvbcwxcA0E7qYUlhBx4gZmAzX.jpg",
+        "title": "Last Man Standing",
+        "type": "tv"
+      },
+      {
+        "id": 61381,
+        "posterPath": "/ga1zJ6UejPIfyL8BA22pK6dqsC8.jpg",
+        "title": "black-ish",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 7,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -191,8 +293,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "I Cesaroni",
   "overview": "Giulio is a widower, struggling to raise three sons, Marco, Rudi, and Mimmo, as best he can. He lives in Rome's working-class Garbatella neighborhood and runs a wine shop with his two brothers. Lucia, meanwhile, comes from Milan's middle-class background; she's divorced and trying to rebuild her life with her two daughters, Eva and Alice. The two meet by chance and recognize each other: they had a fling as teenagers, many years earlier. Yet first love is never forgotten, and so Giulio and Lucia find themselves together again. Their meeting, however, changes not only the lives of a man and a woman, but also those of two families as different as could be. Two families who find themselves living under the same roof without even having had the time to get to know each other well.",
-  "popularity": 23.6314,
+  "popularity": 14.789,
   "posterPath": "/h6EaTBCOZlSaAEOTiaINzsYW9VR.jpg",
+  "primaryTrailer": null,
   "rating": 7.2,
   "regionGaps": {
     "AE": {
@@ -231,7 +334,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2006-09-07",
@@ -251,7 +354,7 @@
     },
     {
       "airDate": "2009-02-06",
-      "episodeCount": 17,
+      "episodeCount": 29,
       "name": "Season 3",
       "overview": "In the third season of the series, the Cesaroni brothers will face problems to solve with their usual wisdom and cheerfulness, but also pranks, challenges, and bets. Stefania and Lucia, close friends at school and in life, will also experience a thousand adventures, such as when they end up competing to determine who has the better husband, and they will do anything to win.",
       "posterPath": "/jNAXPdlH76sFSk3svphRtPzzj4b.jpg",
@@ -290,13 +393,13 @@
       "seasonNumber": 7
     }
   ],
-  "status": "Returning Series",
+  "status": "Ended",
   "tagline": "",
   "theatricalDate": null,
   "title": "The Cesaronis",
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 61,
+  "voteCount": 62,
   "watchProviders": {}
 }

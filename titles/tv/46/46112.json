@@ -133,7 +133,61 @@
     "instagramId": "inasnacht",
     "wikidataId": "Q1449117"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/LoU6Zibhr0OdyopHOsVWiiVxsC.jpg",
+      "/rQsneZF3cklZtAEJzmF9srZGxW4.jpg"
+    ],
+    "certification": "NR",
+    "creators": [
+      "Ina Müller"
+    ],
+    "directors": [],
+    "episodesCount": 227,
+    "homepage": "https://daserste.ndr.de/inas_nacht/index.html",
+    "lastAirDate": "2026-10-01",
+    "networks": [
+      "Das Erste",
+      "NDR Fernsehen"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 82873,
+        "posterPath": "/sBix25bie9UQFzbarN51DpFO5ky.jpg",
+        "title": "The Kelly Clarkson Show",
+        "type": "tv"
+      },
+      {
+        "id": 2225,
+        "posterPath": "/oZ7fBwLRgKYyJcliFOfp03xv6Mk.jpg",
+        "title": "Who Wants to Be a Millionaire?",
+        "type": "tv"
+      },
+      {
+        "id": 64711,
+        "posterPath": "/qCSXMlSNtgqTkrAYzK9dWPS7hHR.jpg",
+        "title": "StarTalk with Neil deGrasse Tyson",
+        "type": "tv"
+      },
+      {
+        "id": 46732,
+        "posterPath": "/nwcFFwWc0CYKW95ytYQqtC5D3sa.jpg",
+        "title": "MTV Video Music Awards",
+        "type": "tv"
+      },
+      {
+        "id": 259383,
+        "posterPath": "/hLEfmXVsChXKRA8Kxb5J37IhDgr.jpg",
+        "title": "Cobra Kai: Inside the Dojo",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 22,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -142,7 +196,12 @@
     }
   ],
   "id": 46112,
-  "keywords": [],
+  "keywords": [
+    "cabaret",
+    "talk show",
+    "celebrity",
+    "late night"
+  ],
   "languages": [
     {
       "code": "de",
@@ -181,8 +240,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Inas Nacht",
   "overview": "A late-night show featuring Northern German cabaret artist, singer and presenter Ina Müller - done \"Müller-style\": talk, comedy and lots and lots of music.",
-  "popularity": 29.1729,
+  "popularity": 16.6594,
   "posterPath": "/g6aYyK4Ocd00niImqanumiYXfLw.jpg",
+  "primaryTrailer": null,
   "rating": 7.8,
   "regionGaps": {
     "AE": {
@@ -221,7 +281,7 @@
     }
   },
   "runtime": 60,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2009-12-26",

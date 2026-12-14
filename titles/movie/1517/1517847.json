@@ -23,7 +23,99 @@
   "externalIds": {
     "twitterId": "SlasherTrash"
   },
-  "fetchedAt": 1795845173112,
+  "extra": {
+    "backdrops": [
+      "/3QFJpzdITT0x4a55JsbzmclTe6E.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Michael Gingold"
+    ],
+    "homepage": "https://slashertrashdoc.com/",
+    "networks": [],
+    "posters": [
+      "/9OBS9meeNcym2r2LdD2rtDMAH8K.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 50787,
+        "posterPath": "/yztO70IoLnK5bRhRUn8gJ7meiGN.jpg",
+        "title": "Going to Pieces: The Rise and Fall of the Slasher Film",
+        "type": "movie"
+      },
+      {
+        "id": 926762,
+        "posterPath": "/iATJr3eQF7DMnLaBxgw0avaFR0X.jpg",
+        "title": "Living with Chucky",
+        "type": "movie"
+      },
+      {
+        "id": 250577,
+        "posterPath": "/dbHdDX9lI4ujWeQwQCxBcIi6qv5.jpg",
+        "title": "Doc of the Dead",
+        "type": "movie"
+      },
+      {
+        "id": 574109,
+        "posterPath": "/iTNvR1IwF9v3a7e9MVooT3ZR1GG.jpg",
+        "title": "Horror Noire: A History of Black Horror",
+        "type": "movie"
+      },
+      {
+        "id": 512356,
+        "posterPath": "/z6LfGKuA19tt0ckc8UN91rAmJF8.jpg",
+        "title": "Pennywise: The Story of ‘It’",
+        "type": "movie"
+      },
+      {
+        "id": 749240,
+        "posterPath": "/yJw53gLMUCEfNKyKf645XLpyy2w.jpg",
+        "title": "In Search of Darkness: Part II",
+        "type": "movie"
+      },
+      {
+        "id": 43065,
+        "posterPath": "/lI1MdPIr8zghXVGvOX7J2k3YJt5.jpg",
+        "title": "Nightmares in Red, White and Blue",
+        "type": "movie"
+      },
+      {
+        "id": 618375,
+        "posterPath": "/gqgqUfo9fJmjdXKMVxBXmpxXL0C.jpg",
+        "title": "Leap of Faith: William Friedkin on The Exorcist",
+        "type": "movie"
+      },
+      {
+        "id": 869434,
+        "posterPath": "/10a5miRZ8FMNCiPC8PIc0sAdBlk.jpg",
+        "title": "Unknown Dimension: The Story of Paranormal Activity",
+        "type": "movie"
+      },
+      {
+        "id": 229979,
+        "posterPath": "/jwmQO1KieVUWLqgP4PMyl1r4fVZ.jpg",
+        "title": "Necessary Evil: Super-Villains of DC Comics",
+        "type": "movie"
+      },
+      {
+        "id": 47894,
+        "posterPath": "/afLENQhXg04QPf2e9rlKtprTzjJ.jpg",
+        "title": "Terror in the Aisles",
+        "type": "movie"
+      },
+      {
+        "id": 1662317,
+        "posterPath": "/veskdPx4YUTmkrFrTs6zRJ8VV4E.jpg",
+        "title": "The Crash",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Michael Gingold"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -36,7 +128,9 @@
     }
   ],
   "id": 1517847,
-  "keywords": [],
+  "keywords": [
+    "slasher"
+  ],
   "languages": [
     {
       "code": "en",
@@ -45,8 +139,17 @@
   ],
   "originalTitle": "Slasher Trash",
   "overview": "From no-budget backyard productions to endearing cult favorites, SLASHER TRASH will dive into the campy, DIY spirit that made slashers both shocking and irresistibly fun, celebrating their over-the-top villains, fearless storytelling, and unending gore!",
-  "popularity": 0.3706,
+  "popularity": 1.2481,
   "posterPath": "/9OBS9meeNcym2r2LdD2rtDMAH8K.jpg",
+  "primaryTrailer": {
+    "key": "43uvPf9ObtA",
+    "language": "en",
+    "name": "SLASHER TRASH – Official Documentary Trailer | A Love Letter to Rare & Obscure Slasher Cinema",
+    "official": false,
+    "publishedAt": "2025-07-27",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -70,9 +173,13 @@
       "theatricalDate": null
     }
   },
-  "releaseDates": {},
+  "releaseDates": {
+    "US": {
+      "physical": "2027-01-26"
+    }
+  },
   "runtime": 240,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,
@@ -82,8 +189,11 @@
   "videos": [
     {
       "key": "43uvPf9ObtA",
+      "language": "en",
       "name": "SLASHER TRASH – Official Documentary Trailer | A Love Letter to Rare & Obscure Slasher Cinema",
       "official": false,
+      "publishedAt": "2025-07-27",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

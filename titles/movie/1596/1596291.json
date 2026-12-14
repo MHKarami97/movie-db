@@ -60,6 +60,18 @@
       "id": 6397491,
       "name": "William Hartston",
       "profilePath": null
+    },
+    {
+      "character": "Self",
+      "id": 6397495,
+      "name": "Dirk Jan ten Geuzendam",
+      "profilePath": null
+    },
+    {
+      "character": "Self (archival footage)",
+      "id": 1497129,
+      "name": "Bobby Fischer",
+      "profilePath": "/8uSbvBJB7yDQ7ui8aPjRZcEQ6OD.jpg"
     }
   ],
   "companies": [
@@ -72,7 +84,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-02-06",
@@ -80,7 +92,107 @@
     "imdbId": "tt39162904",
     "wikidataId": "Q137594246"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/y5haKgSz1hCDatwIOMuqZ1CFKPW.jpg",
+      "/jy5PnxPf4EsiilA65RsbWB7zXZq.jpg",
+      "/yvM2VJamwgTUXWIfsjQCRn4huYt.jpg",
+      "/36tNXviz5b3FSguhAUedcE3F7Mm.jpg",
+      "/9CHC3PBYOXGuqOCVFf60X2b3K30.jpg",
+      "/oT9pk9ljfBNc0oMeYqRhkP2TPQ5.jpg",
+      "/yyf8f3gVugmWPt2ni5rqcteSXjF.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Rory Kennedy"
+    ],
+    "networks": [],
+    "posters": [
+      "/ag5TZNcK3vHdCCpZIY8syjwzgfr.jpg",
+      "/2nICwGL1XZVD90C4PBnJPUt4eXH.jpg",
+      "/upPaNBr2mIcSTAxYSvOFbEXuPWd.jpg",
+      "/dajA8YGBTuYEikCtbaTW76MlYDQ.jpg",
+      "/619nyA6pyKCGrOZIJT4y4SlCayS.jpg",
+      "/75hrVksg8EuNu6u4hRUX9f3xbLU.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1641962,
+        "posterPath": "/oC68KgbyFiraKJRdUedQI9aXBF.jpg",
+        "title": "Untold: Chess Mates",
+        "type": "movie"
+      },
+      {
+        "id": 450945,
+        "posterPath": "/96ScsrVx2tAlWuiZYgqwcuGYdYK.jpg",
+        "title": "I Am Heath Ledger",
+        "type": "movie"
+      },
+      {
+        "id": 42314,
+        "posterPath": "/2iEgEoMP1S2YWKkYkwm8cgg2bBN.jpg",
+        "title": "Looking for Richard",
+        "type": "movie"
+      },
+      {
+        "id": 101267,
+        "posterPath": "/yPW5Lmptt7z8rCYtVYjkpyjI3SY.jpg",
+        "title": "Katy Perry: Part of Me",
+        "type": "movie"
+      },
+      {
+        "id": 70703,
+        "posterPath": "/ex8S1Xypc8NHb2jvI3hZskPyVhh.jpg",
+        "title": "The Captains",
+        "type": "movie"
+      },
+      {
+        "id": 295799,
+        "posterPath": "/wu51mndv09RaK5Z3vQPQMjaDtB5.jpg",
+        "title": "Iris",
+        "type": "movie"
+      },
+      {
+        "id": 338544,
+        "posterPath": "/1pDgqNx9GdW82QJU4Rc6egT3YAG.jpg",
+        "title": "For the Love of Spock",
+        "type": "movie"
+      },
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 419546,
+        "posterPath": "/tTqI2xoB7cGO7HASB22Sss6x44J.jpg",
+        "title": "HyperNormalisation",
+        "type": "movie"
+      },
+      {
+        "id": 430156,
+        "posterPath": "/2n2urwABiQ94z0DnifiHF9bKgQk.jpg",
+        "title": "David Bowie: The Last Five Years",
+        "type": "movie"
+      },
+      {
+        "id": 455565,
+        "posterPath": "/7kZonXfPuXZzwZIu9f7YPQmFXWQ.jpg",
+        "title": "Bombshell: The Hedy Lamarr Story",
+        "type": "movie"
+      },
+      {
+        "id": 507256,
+        "posterPath": "/j1c6dTycYBMZs2T1wKA6bknLLa6.jpg",
+        "title": "Whitney",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -89,7 +201,17 @@
     }
   ],
   "id": 1596291,
-  "keywords": [],
+  "keywords": [
+    "chess",
+    "sexism",
+    "child prodigy",
+    "chess champion",
+    "playing chess",
+    "prodigy",
+    "chess match",
+    "chess game",
+    "kasparov"
+  ],
   "languages": [
     {
       "code": "en",
@@ -100,10 +222,50 @@
       "name": "Hungarian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Tatev Abrahamyam",
+      "Harut Akopyan",
+      "Bobby Fischer"
+    ],
+    "country": "United States",
+    "director": "Rory Kennedy",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Documentary",
+      "Biography"
+    ],
+    "imdbId": "tt39162904",
+    "imdbRating": 7.6,
+    "imdbVotes": 5043,
+    "language": "English, Hungarian",
+    "metascore": 75,
+    "plot": "Hungarian chess prodigy Judit Polgár challenges champion Garry Kasparov and her controlling father over 15 years, breaking gender barriers to become the greatest female player ever and one of history's finest.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDRjZTJlYmQtZjMzMC00Y2U3LThjOWYtNDEzYmI0OWUyZWFmXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "rated": "TV-PG",
+    "released": "06 Feb 2026",
+    "rtScore": 82,
+    "runtimeMinutes": 93,
+    "writers": [
+      "Mark Bailey",
+      "Keven McAlester"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Queen of Chess",
   "overview": "A Hungarian girl dreams of conquering international men’s chess. After a 15-year battle against world champion Garry Kasparov and her domineering father, Judit Polgár revolutionizes the sport’s patriarchal culture to become one of the greatest chess prodigies in history and the greatest woman chess player of all time.",
-  "popularity": 1.4429,
+  "popularity": 4.3596,
   "posterPath": "/ag5TZNcK3vHdCCpZIY8syjwzgfr.jpg",
+  "primaryTrailer": {
+    "key": "8pmJgtLKBXg",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-01-19",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7.6,
   "regionGaps": {
     "AE": {
@@ -134,7 +296,7 @@
     }
   },
   "runtime": 93,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -144,18 +306,24 @@
   "videos": [
     {
       "key": "8pmJgtLKBXg",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-01-19",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "fQWLTTV0EUg",
+      "language": "en",
       "name": "Meet the Artist 2026: Rory Kennedy on “Queen of Chess”",
       "official": true,
+      "publishedAt": "2025-12-31",
+      "size": 1080,
       "type": "Featurette"
     }
   ],
-  "voteCount": 82,
+  "voteCount": 85,
   "watchProviders": {
     "AE": {
       "ads": [],

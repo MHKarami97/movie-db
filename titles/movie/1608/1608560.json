@@ -60,6 +60,18 @@
       "id": 1313861,
       "name": "Artem Martynishyn",
       "profilePath": "/cTLncE69IkjwHTt8fuyibFJsovm.jpg"
+    },
+    {
+      "character": "",
+      "id": 142229,
+      "name": "Viktor Andriienko",
+      "profilePath": "/qqRjNpJgQrcf9VSj9kscCu2fYy9.jpg"
+    },
+    {
+      "character": "",
+      "id": 1511562,
+      "name": "Kateryna Kisten",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -77,7 +89,95 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1796868487305,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Volodymyr Lert"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 758935,
+        "posterPath": "/kWOXx85fcVm408Cpg0Tw5NhDA4f.jpg",
+        "title": "Blindfire",
+        "type": "movie"
+      },
+      {
+        "id": 721452,
+        "posterPath": "/i4kPwXPlM1iy8Jf3S1uuLuwqQAV.jpg",
+        "title": "One Night in Bangkok",
+        "type": "movie"
+      },
+      {
+        "id": 1007427,
+        "posterPath": "/gZFSc3BqUyAvuakHSs7qaWJZnGN.jpg",
+        "title": "Night Train",
+        "type": "movie"
+      },
+      {
+        "id": 1117379,
+        "posterPath": "/s2W30VLQYZKmxzlKljk7ikYC8Yc.jpg",
+        "title": "Trafficking",
+        "type": "movie"
+      },
+      {
+        "id": 627076,
+        "posterPath": "/1XixAUZcBhdqxqkDAimbZQcLnHE.jpg",
+        "title": "Savage",
+        "type": "movie"
+      },
+      {
+        "id": 256474,
+        "posterPath": "/zLqmFJWiXnkhKFmx1dbsARwNWgu.jpg",
+        "title": "In the Blood",
+        "type": "movie"
+      },
+      {
+        "id": 40814,
+        "posterPath": "/tstF6JMrZe75AdEAoPejwPrDfMA.jpg",
+        "title": "Crimes of Passion",
+        "type": "movie"
+      },
+      {
+        "id": 25006,
+        "posterPath": "/eq8ygk2egSs9QnQfrjqE4fJ44OJ.jpg",
+        "title": "State Property",
+        "type": "movie"
+      },
+      {
+        "id": 500656,
+        "posterPath": "/r52hvxb75CL6HCD8Yndxk38ozY8.jpg",
+        "title": "A Good Woman Is Hard to Find",
+        "type": "movie"
+      },
+      {
+        "id": 6723,
+        "posterPath": "/pr37i12Qe1gGxMBf6GTIDZvfFIT.jpg",
+        "title": "The Rookie",
+        "type": "movie"
+      },
+      {
+        "id": 10877,
+        "posterPath": "/tGIJhBejmredgUZRNdteZyiahag.jpg",
+        "title": "Exit Wounds",
+        "type": "movie"
+      },
+      {
+        "id": 245527,
+        "posterPath": "/mnvkok7eVau9Fg8BMDuwmk8JCZw.jpg",
+        "title": "Convict",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Volodymyr Lert",
+      "Vita Zyma"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -101,10 +201,11 @@
       "name": "Ukrainian"
     }
   ],
-  "originalTitle": "Брудний Ангел",
+  "originalTitle": "Брудний ангел",
   "overview": "A young woman gets involved in a typhoon of temptation, pressure, buried secrets and dangerous individuals that prowl the nocturnal streets and has to use her internal strength to create a new balance in her shattered life and start living to the fullest once again.",
-  "popularity": 0.8359,
-  "posterPath": "/2zrtHg6rDQAsjqmx5Pv0oX1808O.jpg",
+  "popularity": 3.1338,
+  "posterPath": "/uOLH66UBzpl4zdReXQDeGGogwkh.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -130,7 +231,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": null,

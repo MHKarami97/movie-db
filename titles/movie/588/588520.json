@@ -30,9 +30,105 @@
   ],
   "digitalDate": null,
   "externalIds": {
-    "imdbId": "tt7085422"
+    "imdbId": "tt38212364"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/2iTOXaKgmX0JR552KbqwuEhmPXC.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Rémy Schaepman",
+      "Léahn Vivier-Chapas"
+    ],
+    "homepage": "https://folivari.com/projet/les-enfants-de-la-liberte/",
+    "networks": [],
+    "posters": [
+      "/2gwQ9LuE1Kr9JsmMR22lSRZBCyx.jpg",
+      "/srNlUyUFp4CDnCzRfDh8bqdB1SO.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 743439,
+        "posterPath": "/qHcn3PbjVHxBweDZxWpYH3JfugS.jpg",
+        "title": "PAW Patrol: Jet to the Rescue",
+        "type": "movie"
+      },
+      {
+        "id": 426242,
+        "posterPath": "/ueIfY5LqYNBG1WVnkrZTdJq3TWc.jpg",
+        "title": "Where Is Anne Frank",
+        "type": "movie"
+      },
+      {
+        "id": 506596,
+        "posterPath": "/pQIKecVvsEEexALNuyPj9q4JmSN.jpg",
+        "title": "Ploey: You Never Fly Alone",
+        "type": "movie"
+      },
+      {
+        "id": 413770,
+        "posterPath": "/aXIrOeS81jXR1ZyYq73yrqHALzT.jpg",
+        "title": "Ethel & Ernest",
+        "type": "movie"
+      },
+      {
+        "id": 991833,
+        "posterPath": "/dISGpQk5AdAbijIFoU9W90teMkU.jpg",
+        "title": "Cat Pack: A PAW Patrol Exclusive Event",
+        "type": "movie"
+      },
+      {
+        "id": 723895,
+        "posterPath": "/7ECPZaRczTQiUgPtZzyOiHxlfbe.jpg",
+        "title": "Dragons: Rescue Riders: Secrets of the Songwing",
+        "type": "movie"
+      },
+      {
+        "id": 752455,
+        "posterPath": "/8ftutOnMM5JHl69mvkNbs8f1AUR.jpg",
+        "title": "Angela's Christmas Wish",
+        "type": "movie"
+      },
+      {
+        "id": 38602,
+        "posterPath": "/7rLhBRseh1ZVNMQIFUxhy9IcWvi.jpg",
+        "title": "Little Lord Fauntleroy",
+        "type": "movie"
+      },
+      {
+        "id": 21290,
+        "posterPath": "/lJJ5ePSlmx3BZ8jFPndboIA60iH.jpg",
+        "title": "Strings",
+        "type": "movie"
+      },
+      {
+        "id": 1154598,
+        "posterPath": "/rDzig50dj7VpLwJ7SThbamETK1G.jpg",
+        "title": "LEGO Marvel Avengers: Code Red",
+        "type": "movie"
+      },
+      {
+        "id": 492606,
+        "posterPath": "/3EanTe9yClVB89JKlyxKd3GVFtx.jpg",
+        "title": "Game of Thrones - Conquest & Rebellion: An Animated History of the Seven Kingdoms",
+        "type": "movie"
+      },
+      {
+        "id": 743904,
+        "posterPath": "/azDVclNJPVWJamcffDFkZp0alY.jpg",
+        "title": "Curious George: Go West, Go Wild",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Olivier Legrand",
+      "Rémy Schaepman",
+      "Marie Eynard"
+    ]
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -64,10 +160,37 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Thomas Roditi",
+      "Lenny Reignoux",
+      "Victoire Pauwels"
+    ],
+    "country": "Luxembourg, France",
+    "director": "Rémy Schaepman, Léahn Vivier-Chapas",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Animation"
+    ],
+    "imdbId": "tt38212364",
+    "imdbRating": 6,
+    "imdbVotes": 6,
+    "language": "French",
+    "plot": "12-year-old Steven gets lost in Grand Central Station and suspects his father is a Nazi spy. A Jewish refugee girl helps him through NYC as they face challenges about family and loyalty during wartime.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDRjODA5MGYtNjBlNy00ZWIzLTg5ZTQtODk5MzUyNzZmOTc5XkEyXkFqcGc@._V1_QL75_UY414_CR7,0,280,414_.jpg",
+    "released": "22 Jun 2026",
+    "runtimeMinutes": 82,
+    "writers": [
+      "Robert H. Lieberman"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "New York, Miriam et moi",
   "overview": "New York, 1941. When his father mysteriously vanishes at Grand Central, a boy and his new friend must navigate a city crawling with spies to find him and uncover a conspiracy that's bigger than either of them imagined.",
-  "popularity": 0.9846,
+  "popularity": 1.215,
   "posterPath": "/2gwQ9LuE1Kr9JsmMR22lSRZBCyx.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -92,8 +215,8 @@
     }
   },
   "releaseDates": {},
-  "runtime": 80,
-  "schemaVersion": 2,
+  "runtime": 82,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

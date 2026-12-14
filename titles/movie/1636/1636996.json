@@ -23,7 +23,7 @@
       "character": "Edith Bloom",
       "id": 1252533,
       "name": "Sophia Di Martino",
-      "profilePath": "/qZdFp18btpQJfDoknxr7DgfRpcB.jpg"
+      "profilePath": "/lBOtTkMnpz3yMT1msq60aDLtMhs.jpg"
     },
     {
       "character": "Lord Arlington",
@@ -60,6 +60,18 @@
       "id": 6012624,
       "name": "Bailey Dowler",
       "profilePath": null
+    },
+    {
+      "character": "Truck Driver",
+      "id": 6012625,
+      "name": "Sean McLevy",
+      "profilePath": null
+    },
+    {
+      "character": "Dinner Guest (uncredited)",
+      "id": 3617568,
+      "name": "Jean-Pascal Heynemand",
+      "profilePath": "/8CTmYfvRxqn4LJiKfQQrW2L6ofZ.jpg"
     }
   ],
   "companies": [
@@ -85,7 +97,96 @@
     "imdbId": "tt35887293",
     "wikidataId": "Q134606228"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/zgkfeCIL4qkjQondD5oTqEPuIfm.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Sonia Guggenheim"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 24109,
+        "posterPath": "/obBXkCU29eRzbVX5erjrAxugOpN.jpg",
+        "title": "Fun with Dick and Jane",
+        "type": "movie"
+      },
+      {
+        "id": 42305,
+        "posterPath": "/9YAdqb4ZJEdmNRFOMV2Gt50DDkn.jpg",
+        "title": "Who's Minding the Store?",
+        "type": "movie"
+      },
+      {
+        "id": 50327,
+        "posterPath": "/muzQuNYEQfZEPIN7G5shtKKT3fP.jpg",
+        "title": "To Grandmother's House We Go",
+        "type": "movie"
+      },
+      {
+        "id": 54540,
+        "posterPath": "/k3IHj3utp8m0X1KpNHyfOIsypE1.jpg",
+        "title": "Beverly Hills Chihuahua 2",
+        "type": "movie"
+      },
+      {
+        "id": 28333,
+        "posterPath": "/c15TotHYrXPZSzjZCBfbup3fz4V.jpg",
+        "title": "The Ladies Man",
+        "type": "movie"
+      },
+      {
+        "id": 761548,
+        "posterPath": "/2MJo65VVurU1GKqr0oDHBim0as4.jpg",
+        "title": "Pups Alone",
+        "type": "movie"
+      },
+      {
+        "id": 91739,
+        "posterPath": "/kDUEegV4P8odhUTjHE2e2kWMZo3.jpg",
+        "title": "Much Ado About Nothing",
+        "type": "movie"
+      },
+      {
+        "id": 14590,
+        "posterPath": "/sYiasULoMJj84A5zheNyChGuhHY.jpg",
+        "title": "Shadow of the Thin Man",
+        "type": "movie"
+      },
+      {
+        "id": 13248,
+        "posterPath": "/f568JOtSlQoevRIDBKK3YIkHbvd.jpg",
+        "title": "Bah, Humduck!: A Looney Tunes Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 38293,
+        "posterPath": "/ugFjZndHPI4lKZQtOVxWabmsi7K.jpg",
+        "title": "Porridge",
+        "type": "movie"
+      },
+      {
+        "id": 33871,
+        "posterPath": "/59GoXODSKpd3yMXgM4xXlNmf7jq.jpg",
+        "title": "Merry Christmas, Drake & Josh",
+        "type": "movie"
+      },
+      {
+        "id": 12268,
+        "posterPath": "/GGCch9LNAKwp4ZADAcNz1hd1dn.jpg",
+        "title": "The Pink Panther Strikes Again",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Sonia Guggenheim"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -94,7 +195,9 @@
     }
   ],
   "id": 1636996,
-  "keywords": [],
+  "keywords": [
+    "gift"
+  ],
   "languages": [
     {
       "code": "en",
@@ -103,8 +206,9 @@
   ],
   "originalTitle": "Blueberry Inn",
   "overview": "When an emotionally-stunted butler is inexplicably gifted a broken-down inn from his Lord, he's suddenly tasked with uniting three chaotic employees and a cheeky pig against the heirs' attempts to bankrupt the inn.",
-  "popularity": 0.7413,
+  "popularity": 0.6379,
   "posterPath": null,
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -134,9 +238,9 @@
     }
   },
   "runtime": 89,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
-  "tagline": "",
+  "tagline": "The perfect butler. An impossible job.",
   "theatricalDate": "2027-03-12",
   "title": "Blueberry Inn",
   "translations": {},

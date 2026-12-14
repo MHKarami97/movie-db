@@ -79,6 +79,7 @@
       "name": "China"
     }
   ],
+  "crew": [],
   "digitalDate": "2020-07-25",
   "episodes": {
     "9": [
@@ -271,7 +272,7 @@
         "episodeNumber": 200,
         "name": "Episode 200",
         "overview": "",
-        "stillPath": "/dQqcmiAjPW6ydGrIRRBQJibgtV.jpg",
+        "stillPath": "/nLRFV5W7pC1Bl8iDzdwPj0ThYds.jpg",
         "voteAverage": 0
       },
       {
@@ -279,7 +280,7 @@
         "episodeNumber": 201,
         "name": "Episode 201",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/5XmkdUrLNtiwzHdJ9v3kCUYrygS.jpg",
         "voteAverage": 0
       },
       {
@@ -287,13 +288,139 @@
         "episodeNumber": 202,
         "name": "Episode 202",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/uEM7TSGQ2jEGUGUDc3TyPGWqVg9.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-05",
+        "episodeNumber": 203,
+        "name": "Episode 203",
+        "overview": "",
+        "stillPath": "/bkF3G2aYy6VzJzPtUZPpHyXc0gL.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-12",
+        "episodeNumber": 204,
+        "name": "Episode 204",
+        "overview": "",
+        "stillPath": "/6hCJQ60ezvgfdN0Mt81cJtazaIV.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-19",
+        "episodeNumber": 205,
+        "name": "Episode 205",
+        "overview": "",
+        "stillPath": "/ikhSzH5Zmh0WnCTqHLDEiCx0ech.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-26",
+        "episodeNumber": 206,
+        "name": "Episode 206",
+        "overview": "",
+        "stillPath": "/jMsCyqEZr89sfs24st3ObgYrlF8.jpg",
         "voteAverage": 0
       }
     ]
   },
   "externalIds": {},
-  "fetchedAt": 1794261012106,
+  "extra": {
+    "backdrops": [
+      "/pboLQ8RrkxXItYzquX13gSQNAXG.jpg",
+      "/kny0dFzNjGT251C1MRfk5oMv4Md.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 198,
+    "homepage": "https://www.youtube.com/playlist?list=PLBakWosU0sfgNgK5LSzKCfya1pXtHTAva",
+    "lastAirDate": "2026-10-24",
+    "networks": [
+      "YouTube",
+      "bilibili"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 936,
+        "posterPath": "/3AvUm2Lf7YnEb7yHIJmC87mh0kK.jpg",
+        "title": "Super Friends",
+        "type": "tv"
+      },
+      {
+        "id": 2129,
+        "posterPath": "/iSPhSejcTf0uLNtltk7Thx8w75Z.jpg",
+        "title": "The Adventures of Jimmy Neutron: Boy Genius",
+        "type": "tv"
+      },
+      {
+        "id": 15804,
+        "posterPath": "/tv2mOIRcPP4H0DhOH84xPgqui7d.jpg",
+        "title": "Batman: The Brave and the Bold",
+        "type": "tv"
+      },
+      {
+        "id": 291212,
+        "posterPath": "/mooF7UXq8HPxw1WUjQP74YfmxiE.jpg",
+        "title": "Murder Drones",
+        "type": "tv"
+      },
+      {
+        "id": 129959,
+        "posterPath": "/7C9TKvU5dNyhvoG9kQvRFsg6vlA.jpg",
+        "title": "Kung Fu Panda: The Dragon Knight",
+        "type": "tv"
+      },
+      {
+        "id": 126824,
+        "posterPath": "/44zbV1t35gxgcSN7sTlkUY85GC9.jpg",
+        "title": "The Patrick Star Show",
+        "type": "tv"
+      },
+      {
+        "id": 2826,
+        "posterPath": "/8cZfTI1IoAI8kqem5gRVaAUkQa2.jpg",
+        "title": "Dragon Booster",
+        "type": "tv"
+      },
+      {
+        "id": 1719,
+        "posterPath": "/yDTZYbiRUapeWRJL6EU3ZtLUAYA.jpg",
+        "title": "Gargoyles",
+        "type": "tv"
+      },
+      {
+        "id": 138503,
+        "posterPath": "/kjcsNeqF52YUQ2rUBGLMHwLkxvR.jpg",
+        "title": "Your Friendly Neighborhood Spider-Man",
+        "type": "tv"
+      },
+      {
+        "id": 197429,
+        "posterPath": "/18f8ASmigtrQTm8MARHD8Af47db.jpg",
+        "title": "The Boss Baby: Back in the Crib",
+        "type": "tv"
+      },
+      {
+        "id": 95599,
+        "posterPath": "/4yPluNRnnaO68VOhwDTA46wDXVN.jpg",
+        "title": "Kipo and the Age of Wonderbeasts",
+        "type": "tv"
+      },
+      {
+        "id": 67175,
+        "posterPath": "/rnMgIX5Uc9S4r8WvZZByczz2kF7.jpg",
+        "title": "Elena of Avalor",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 9,
+    "writers": []
+  },
+  "fetchedAt": 1798258268275,
   "gapDays": null,
   "genres": [
     {
@@ -306,33 +433,38 @@
     }
   ],
   "id": 288233,
-  "keywords": [],
+  "keywords": [
+    "3d animation",
+    "based on web novel",
+    "action"
+  ],
   "languages": [
     {
       "code": "zh",
-      "name": "Mandarin"
+      "name": "Chinese"
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-11-07",
-    "episodeNumber": 199,
-    "id": 8036499,
-    "name": "Episode 199",
+    "airDate": "2026-12-19",
+    "episodeNumber": 205,
+    "id": 8252714,
+    "name": "Episode 205",
     "overview": "",
     "seasonNumber": 9
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-14",
-    "episodeNumber": 200,
-    "id": 8036501,
-    "name": "Episode 200",
+    "airDate": "2026-12-26",
+    "episodeNumber": 206,
+    "id": 8296335,
+    "name": "Episode 206",
     "overview": "",
     "seasonNumber": 9
   },
   "originalTitle": "修仙",
   "overview": "",
-  "popularity": 31.5464,
+  "popularity": 14.4653,
   "posterPath": "/fIFi3DJrmvoxLSQdABZ9iblAiGA.jpg",
+  "primaryTrailer": null,
   "rating": 10,
   "regionGaps": {
     "AE": {
@@ -371,7 +503,7 @@
     }
   },
   "runtime": 20,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2023-02-05",
@@ -447,7 +579,7 @@
     },
     {
       "airDate": "2026-06-13",
-      "episodeCount": 26,
+      "episodeCount": 30,
       "name": "Season 9",
       "overview": "",
       "posterPath": "/jHFGGthao0ldvB2rQ7AxUtQhZDf.jpg",

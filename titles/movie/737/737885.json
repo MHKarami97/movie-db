@@ -60,6 +60,12 @@
       "id": 1294859,
       "name": "Steven M. Smith",
       "profilePath": "/wA8QUvri7UAanl3r6lPais3gGzh.jpg"
+    },
+    {
+      "character": "Senior Guard",
+      "id": 2629292,
+      "name": "Mark Sears",
+      "profilePath": "/ugzzfDtJ6j0GA95rMKGdO6YuwVa.jpg"
     }
   ],
   "companies": [
@@ -91,7 +97,104 @@
     "imdbId": "tt6157414",
     "twitterId": "stevenrmsmith"
   },
-  "fetchedAt": 1796868487305,
+  "extra": {
+    "backdrops": [
+      "/wpEw76bf6c5mOrKrJlFaB1PSodW.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Steven M. Smith"
+    ],
+    "homepage": "http://www.greenwayentertainment.com",
+    "networks": [],
+    "posters": [
+      "/4Q4toTEZP85BHogCIKYnDofmufC.jpg",
+      "/cGmopQJRTVdsStXr5hS6o72Gcq3.jpg",
+      "/4473R2RVo4QHw5bLxOr6EQj2LX6.jpg",
+      "/jmf80I2U92OVjnLIetUDzt1X7a4.jpg",
+      "/6z61XlAL1NW7gzalbr7CaTyzihv.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 405774,
+        "posterPath": "/rGfGfgL2pEPCfhIvqHXieXFn7gp.jpg",
+        "title": "Bird Box",
+        "type": "movie"
+      },
+      {
+        "id": 333371,
+        "posterPath": "/q8A39vcBDruhvoDTJd6L8a4lnTi.jpg",
+        "title": "10 Cloverfield Lane",
+        "type": "movie"
+      },
+      {
+        "id": 782936,
+        "posterPath": "/3FPnDTlX0LsaU4VD5mc82BMbchA.jpg",
+        "title": "Nocebo",
+        "type": "movie"
+      },
+      {
+        "id": 1644,
+        "posterPath": "/whCG6TGm3h9AHBkfh5M0MnJ8zT0.jpg",
+        "title": "The Vanishing",
+        "type": "movie"
+      },
+      {
+        "id": 15741,
+        "posterPath": "/nluoNHRQzJoyvMin0P4hOFC1d5M.jpg",
+        "title": "Dorothy Mills",
+        "type": "movie"
+      },
+      {
+        "id": 65650,
+        "posterPath": "/fJSdqHzpMeCkXMrILYt1SdGN2sL.jpg",
+        "title": "The Good Doctor",
+        "type": "movie"
+      },
+      {
+        "id": 571384,
+        "posterPath": "/9jy9OzZi0Oy8Hdv603QWujbfCwx.jpg",
+        "title": "Come Play",
+        "type": "movie"
+      },
+      {
+        "id": 1160003,
+        "posterPath": "/tfNFmBGBVF1biwOTBgFONAeCaDZ.jpg",
+        "title": "Night of the Hunted",
+        "type": "movie"
+      },
+      {
+        "id": 76812,
+        "posterPath": "/toB9yjJssyJZSworX0KePbjSexP.jpg",
+        "title": "Black Butterfly",
+        "type": "movie"
+      },
+      {
+        "id": 862552,
+        "posterPath": "/1VtHaELqLMovl8EueBWHDtihhzF.jpg",
+        "title": "The Ritual Killer",
+        "type": "movie"
+      },
+      {
+        "id": 777620,
+        "posterPath": "/8NUM43rtQSt0chumXGJPvnYb01I.jpg",
+        "title": "Caged",
+        "type": "movie"
+      },
+      {
+        "id": 1339206,
+        "posterPath": "/t45V9B1kSvwVpupWie1t9e1YWXe.jpg",
+        "title": "The Surrender",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Steven M. Smith"
+    ]
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -108,7 +211,11 @@
     }
   ],
   "id": 737885,
-  "keywords": [],
+  "keywords": [
+    "survival",
+    "psychological thriller",
+    "silent film"
+  ],
   "languages": [
     {
       "code": "en",
@@ -117,8 +224,17 @@
   ],
   "originalTitle": "Nightmare Hospital",
   "overview": "A horror film about a pilot who is the sole survivor of the plane crash in the deep unknown. He must survive in an isolated building where something evil is waiting.",
-  "popularity": 0.6483,
+  "popularity": 0.2595,
   "posterPath": "/4Q4toTEZP85BHogCIKYnDofmufC.jpg",
+  "primaryTrailer": {
+    "key": "OoOM5rZeKNg",
+    "language": "en",
+    "name": "NIGHTMARE HOSPITAL (HYBRID VERSION) OFFICIAL TRAILER (2026) (HD)",
+    "official": false,
+    "publishedAt": "2025-05-01T16:24:31.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -151,7 +267,7 @@
     }
   },
   "runtime": 80,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,
@@ -161,8 +277,11 @@
   "videos": [
     {
       "key": "OoOM5rZeKNg",
+      "language": "en",
       "name": "NIGHTMARE HOSPITAL (HYBRID VERSION) OFFICIAL TRAILER (2026) (HD)",
       "official": false,
+      "publishedAt": "2025-05-01T16:24:31.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

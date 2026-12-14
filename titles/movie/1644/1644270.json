@@ -49,7 +49,100 @@
   "externalIds": {
     "imdbId": "tt38580559"
   },
-  "fetchedAt": 1794158926475,
+  "extra": {
+    "backdrops": [
+      "/jAmM5WmbWpCVtCfCoyxvljUcbxP.jpg",
+      "/ngKnouqRkRO4khAMLSGu1yYNRE2.jpg",
+      "/AbdxzGAo2gBt9NqtXMG0Qmgl3WC.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Yoo Hak-chan"
+    ],
+    "networks": [],
+    "posters": [
+      "/yVgEkX6IvYHZ0FGtWc2xvzVC9PZ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 69557,
+        "posterPath": "/5llEDfwte6SnAd2grP065N95yeo.jpg",
+        "title": "The Pumpkin Eater",
+        "type": "movie"
+      },
+      {
+        "id": 430446,
+        "posterPath": "/oucoXiLsc07YryywgjddmU3YoDV.jpg",
+        "title": "Come Sunday",
+        "type": "movie"
+      },
+      {
+        "id": 29989,
+        "posterPath": "/lRKQ0CXJF1cIO1kc2XqdWptbaAX.jpg",
+        "title": "Skin",
+        "type": "movie"
+      },
+      {
+        "id": 32636,
+        "posterPath": "/sYkkHsqXyUcFoLbXt4WNwnRRpT1.jpg",
+        "title": "Vanya on 42nd Street",
+        "type": "movie"
+      },
+      {
+        "id": 280612,
+        "posterPath": "/u1TCQAiF0WzIaQ4ff57XzvgHEC0.jpg",
+        "title": "Genome Hazard",
+        "type": "movie"
+      },
+      {
+        "id": 940139,
+        "posterPath": "/79euHUJJtfgeGU63ef38KtNjXEn.jpg",
+        "title": "Here",
+        "type": "movie"
+      },
+      {
+        "id": 1212271,
+        "posterPath": "/9XTM42IJST6lwPxtK2iUwNaFvCT.jpg",
+        "title": "Eleanor the Great",
+        "type": "movie"
+      },
+      {
+        "id": 928713,
+        "posterPath": "/5o4LNNBvc0kquSMaahjT2RTGFBR.jpg",
+        "title": "The Novelist's Film",
+        "type": "movie"
+      },
+      {
+        "id": 565341,
+        "posterPath": "/dXkv8lkX9gdJyUxxrulJ2PWzidI.jpg",
+        "title": "The Sound of Silence",
+        "type": "movie"
+      },
+      {
+        "id": 38557,
+        "posterPath": "/bXIlE2QVIarVug9wpyPIz2xiWxf.jpg",
+        "title": "The River",
+        "type": "movie"
+      },
+      {
+        "id": 259611,
+        "posterPath": "/rjdJN48tBaLB7HdmyzBnlypXvPj.jpg",
+        "title": "Frontera",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Ji Soo-hee"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -65,10 +158,37 @@
       "name": "Korean"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Yoon Doo-joon",
+      "Kim Seul-gi",
+      "Jeon Bae-soo"
+    ],
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt38580559",
+    "plot": "Married couple in their 5th year of marriage, about to get divorced, and their conflict over the 'cat rights' of a cat that is like a child to them.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjFkNmViNjEtYzRjMy00MTNiLTgwOWEtMmUxYTIyMTllMzhkXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "17 Aug 2025",
+    "writers": [],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "냥육권 전쟁",
   "overview": "Married couple in their 5th year of marriage, about to get divorced, and their conflict over the 'cat rights' of a cat that is like a child to them.",
-  "popularity": 1.8239,
+  "popularity": 3.2352,
   "posterPath": "/yVgEkX6IvYHZ0FGtWc2xvzVC9PZ.jpg",
+  "primaryTrailer": {
+    "key": "hlLttG1gbFQ",
+    "language": "en",
+    "name": "JAFF21 Trailer | The Catstody War / 냥육권 전쟁 | Asian Perspectives Features",
+    "official": false,
+    "publishedAt": "2026-10-05",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -94,7 +214,7 @@
   },
   "releaseDates": {},
   "runtime": 66,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Divorce? Fine. Catstody Never.",
   "theatricalDate": null,
@@ -104,8 +224,11 @@
   "videos": [
     {
       "key": "hlLttG1gbFQ",
+      "language": "en",
       "name": "JAFF21 Trailer | The Catstody War / 냥육권 전쟁 | Asian Perspectives Features",
       "official": false,
+      "publishedAt": "2026-10-05",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

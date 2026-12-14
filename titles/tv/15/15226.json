@@ -74,7 +74,114 @@
     "imdbId": "tt0401916",
     "wikidataId": "Q252118"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/1gZrOa2E9DOohEvSLLBJqus2zGu.jpg",
+      "/dWtTxKFsbY2ZunL2DNmMjnbKfRi.jpg",
+      "/hRjxW43vXpHZEKoT0g7zbQUgwwd.jpg",
+      "/geP47ML6S7g1HZjvT9dxIWc0elj.jpg",
+      "/aqyxAXhx6yTdKOlCRiiKM5TsXpp.jpg",
+      "/2gF4fimw4F7DtIaEysQ722nkC8M.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [
+      "Brijendrapal Singh"
+    ],
+    "directors": [],
+    "episodesCount": 1651,
+    "homepage": "https://www.sonyliv.com/shows/cid-1700000196",
+    "lastAirDate": "2025-12-14",
+    "networks": [
+      "Netflix",
+      "Sony Entertainment Television",
+      "SonyLIV"
+    ],
+    "posters": [
+      "/3UymnlLfLMKxG8OcFhSnAlnhQfZ.jpg",
+      "/zNCpkoHN3LSK9yi1C2M0Z1rOv6J.jpg",
+      "/a4PkoiVRtbRnjkb6CPL9kqiLSfF.jpg",
+      "/xojBjtEVCksedeQCWsprCAWADju.jpg",
+      "/26uEr3docGiJVEDlqepAjf99Vlq.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 285807,
+        "posterPath": "/NY7ZwSMw5PjoJdK2CObqiTj7Bm.jpg",
+        "title": "Nemesis",
+        "type": "tv"
+      },
+      {
+        "id": 30704,
+        "posterPath": "/beZJ5QIUkWAjhCb2O8kEc51eF5O.jpg",
+        "title": "The Forgotten",
+        "type": "tv"
+      },
+      {
+        "id": 228026,
+        "posterPath": "/hZ23aFezga9SlsOsZlKGbq0xP8w.jpg",
+        "title": "Law & Order Toronto: Criminal Intent",
+        "type": "tv"
+      },
+      {
+        "id": 66023,
+        "posterPath": "/k0FUUaaHYEcNrcEnIbPcmO6LIIA.jpg",
+        "title": "Marcella",
+        "type": "tv"
+      },
+      {
+        "id": 157061,
+        "posterPath": "/na9wvf1AM1RUI6UuMYb6QmhKeg2.jpg",
+        "title": "The Devil's Hour",
+        "type": "tv"
+      },
+      {
+        "id": 4860,
+        "posterPath": "/pthoQb9tOrM0gi43ZER4cOKgm8D.jpg",
+        "title": "Waking the Dead",
+        "type": "tv"
+      },
+      {
+        "id": 549,
+        "posterPath": "/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
+        "title": "Law & Order",
+        "type": "tv"
+      },
+      {
+        "id": 126167,
+        "posterPath": "/mmNjcRq47U1UVPnOuD2EYxx6Dno.jpg",
+        "title": "Vigil",
+        "type": "tv"
+      },
+      {
+        "id": 2458,
+        "posterPath": "/4TGV4Bb3OPay4cHkQRlfwghv3vC.jpg",
+        "title": "CSI: NY",
+        "type": "tv"
+      },
+      {
+        "id": 61741,
+        "posterPath": "/y1HaNebKAtwHOSpC3T3NTChoKtJ.jpg",
+        "title": "Secrets and Lies",
+        "type": "tv"
+      },
+      {
+        "id": 1431,
+        "posterPath": "/i5hmoRjHNWady4AtAGICTUXknKH.jpg",
+        "title": "CSI: Crime Scene Investigation",
+        "type": "tv"
+      },
+      {
+        "id": 29574,
+        "posterPath": "/3nL44E17fDlqurE8LTjCjd7dkaY.jpg",
+        "title": "Mike Hammer",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 2,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -95,7 +202,13 @@
     }
   ],
   "id": 15226,
-  "keywords": [],
+  "keywords": [
+    "detective",
+    "investigation",
+    "murder",
+    "justice",
+    "hindi"
+  ],
   "languages": [
     {
       "code": "hi",
@@ -137,9 +250,18 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "सीआईडी",
   "overview": "A team of dedicated men and women in the Crime Investigation Department will risk everything to solve Mumbai's toughest, most complicated crimes.",
-  "popularity": 256.2231,
+  "popularity": 163.6571,
   "posterPath": "/3UymnlLfLMKxG8OcFhSnAlnhQfZ.jpg",
-  "rating": 5.6,
+  "primaryTrailer": {
+    "key": "7FzohPmliGs",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2025-02-21T04:30:00.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 5.4,
   "regionGaps": {
     "AE": {
       "digitalDate": "1998-01-21",
@@ -177,7 +299,7 @@
     }
   },
   "runtime": 45,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1998-01-21",
@@ -205,12 +327,15 @@
   "videos": [
     {
       "key": "7FzohPmliGs",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2025-02-21T04:30:00.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 33,
+  "voteCount": 36,
   "watchProviders": {
     "AE": {
       "ads": [],
@@ -223,7 +348,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/15226/watch?locale=AE",
+      "link": "https://www.themoviedb.org/tv/15226-siaidi/watch?locale=AE",
       "rent": []
     },
     "GB": {
@@ -237,7 +362,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/15226/watch?locale=GB",
+      "link": "https://www.themoviedb.org/tv/15226-siaidi/watch?locale=GB",
       "rent": []
     },
     "US": {
@@ -251,7 +376,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/15226/watch?locale=US",
+      "link": "https://www.themoviedb.org/tv/15226-siaidi/watch?locale=US",
       "rent": []
     }
   }

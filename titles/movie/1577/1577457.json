@@ -79,7 +79,98 @@
     "imdbId": "tt38892001",
     "wikidataId": "Q138332638"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/18fSntMRMhS1JMuK2VnJBkUgN5q.jpg",
+      "/ytJ1wi9mDnHZcGTFuW9vxPW0RGI.jpg",
+      "/3uNykGv4lsaCA61m16K4EAMwHw1.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Renato De Maria"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 24653,
+        "posterPath": "/2ubdrvMHcRTFzkUdmSIuvupLqRS.jpg",
+        "title": "The Consequences of Love",
+        "type": "movie"
+      },
+      {
+        "id": 630382,
+        "posterPath": "/acegb881gcQFZmbh3JvYbuxWSiN.jpg",
+        "title": "Aspromonte: Land of The Forgotten",
+        "type": "movie"
+      },
+      {
+        "id": 45799,
+        "posterPath": "/zHCK2Czp4kx8TSaU7Hyh2UYFUOc.jpg",
+        "title": "Everybody's Fine",
+        "type": "movie"
+      },
+      {
+        "id": 1473635,
+        "posterPath": "/1o0FTRrtcPFboam4pZRbkwPnDTX.jpg",
+        "title": "Things We Don't Say",
+        "type": "movie"
+      },
+      {
+        "id": 1583853,
+        "posterPath": "/yfnAxbirYCIm1qP9ZT9LjYIj6DQ.jpg",
+        "title": "Se domani non torno",
+        "type": "movie"
+      },
+      {
+        "id": 538362,
+        "posterPath": "/rwPgE6fLxuJmPWi8fFjgENJMAjr.jpg",
+        "title": "On My Skin",
+        "type": "movie"
+      },
+      {
+        "id": 1013869,
+        "posterPath": "/kdk0lLZdvtG3QbKYHp1chcIEGEV.jpg",
+        "title": "Finally Dawn",
+        "type": "movie"
+      },
+      {
+        "id": 110447,
+        "posterPath": "/basum4NDZlibx0Vbd3AKqIOFXYm.jpg",
+        "title": "Dormant Beauty",
+        "type": "movie"
+      },
+      {
+        "id": 42169,
+        "posterPath": "/gHcB9EFbBQfaJNPbMjcsfmNuLMt.jpg",
+        "title": "Christ Stopped at Eboli",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 77334,
+        "posterPath": "/9VQpe6Olw355r0PmxmgBBs5BFSk.jpg",
+        "title": "The Terrace",
+        "type": "movie"
+      },
+      {
+        "id": 1143973,
+        "posterPath": "/eEfnSEjwoPahuhQkJA25Sh7ZBIX.jpg",
+        "title": "My Tennis Maestro",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Monica Rametta"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -95,11 +186,34 @@
       "name": "Italian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Dario Aita",
+      "Francesco Giulio Cerilli",
+      "Simona Malato"
+    ],
+    "country": "Italy",
+    "director": "Renato De Maria",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Biography"
+    ],
+    "imdbId": "tt38892001",
+    "imdbVotes": 39,
+    "language": "Italian",
+    "plot": "The story of the musician, from his childhood in Sicily to his arrival in Milan, from his early days to his great commercial success. The film touches on some aspects of his private life.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODgxZDI1OGEtZDMyOC00YjNjLWE5NGMtOWZlODhhMGM1NjJmXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "02 Feb 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Franco Battiato: Il lungo viaggio",
   "overview": "The story of the young Franco Battiato’s journey, from Sicily to his arrival in Milan, exploring the encounters and pivotal moments along the path to success, right up to his return to his beloved Sicily. The account of an inner journey in which the artist’s nature, already inclined towards spirituality, evolves into a more conscious quest.",
-  "popularity": 0.7158,
+  "popularity": 0.4686,
   "posterPath": "/3090IzGzstklsl19mCqzl5q2W5G.jpg",
-  "rating": 7.1,
+  "primaryTrailer": null,
+  "rating": 7,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -124,7 +238,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -132,6 +246,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 54,
+  "voteCount": 58,
   "watchProviders": {}
 }

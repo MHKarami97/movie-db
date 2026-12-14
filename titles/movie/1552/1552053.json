@@ -32,7 +32,18 @@
       "profilePath": "/9s8jDoUYNnxixiwb4ReEoURYRNY.jpg"
     }
   ],
-  "companies": [],
+  "companies": [
+    {
+      "id": 305922,
+      "logoPath": null,
+      "name": "BIGINSQUARE"
+    },
+    {
+      "id": 174139,
+      "logoPath": null,
+      "name": "Production M"
+    }
+  ],
   "countries": [
     {
       "code": "KR",
@@ -41,7 +52,101 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1794895348514,
+  "extra": {
+    "backdrops": [
+      "/10rNJlPS9P8SgiE6owsvjgQowaR.jpg"
+    ],
+    "collection": "The Killers Project",
+    "creators": [],
+    "directors": [
+      "Yun Yu-gyeong",
+      "Jo Sung-hwan"
+    ],
+    "networks": [],
+    "posters": [
+      "/4JWEaDYPWfLKeOiS4uySoDJzDFi.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 976720,
+        "posterPath": "/etvK8ni1adjXU8obDpdUxTTQT6n.jpg",
+        "title": "Vesper",
+        "type": "movie"
+      },
+      {
+        "id": 945937,
+        "posterPath": "/w0rYX6dDvcz1ASO4MAKPviaAj2x.jpg",
+        "title": "Fast Charlie",
+        "type": "movie"
+      },
+      {
+        "id": 49007,
+        "posterPath": "/pLtbTAIBpoRrQxnfTVB0y0wVEKK.jpg",
+        "title": "Iron Jawed Angels",
+        "type": "movie"
+      },
+      {
+        "id": 59143,
+        "posterPath": "/fnHC1OJ1EbdOX97nmXVYrXFgiQT.jpg",
+        "title": "Mikey and Nicky",
+        "type": "movie"
+      },
+      {
+        "id": 32075,
+        "posterPath": "/6Wx9oZ7WUoootNLv70EDq6nyDqW.jpg",
+        "title": "A Dry White Season",
+        "type": "movie"
+      },
+      {
+        "id": 14882,
+        "posterPath": "/gHu64aEbNpkKM8Hh2NFDu45y3B6.jpg",
+        "title": "Hounddog",
+        "type": "movie"
+      },
+      {
+        "id": 265851,
+        "posterPath": "/t3vtsQtu76xMKLal0g1UYkmZD2e.jpg",
+        "title": "No Tears for the Dead",
+        "type": "movie"
+      },
+      {
+        "id": 13856,
+        "posterPath": "/5oGxZ9Itu8buWnB15p6sri3zh9n.jpg",
+        "title": "Special",
+        "type": "movie"
+      },
+      {
+        "id": 214096,
+        "posterPath": "/5DxrA5t9synimM571W8G9c1YRTx.jpg",
+        "title": "Lucky Them",
+        "type": "movie"
+      },
+      {
+        "id": 831395,
+        "posterPath": "/zrd6blans3SqghHSxPAl7tqnaOf.jpg",
+        "title": "Tuesday",
+        "type": "movie"
+      },
+      {
+        "id": 24186,
+        "posterPath": "/i7w5Q2HP3dI6UbN59l3ZL55weir.jpg",
+        "title": "The Safety of Objects",
+        "type": "movie"
+      },
+      {
+        "id": 20782,
+        "posterPath": "/k6gQweSzZgMDJGx1kh0FWMjfnRu.jpg",
+        "title": "Road of No Return",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Yun Yu-gyeong",
+      "Jo Sung-hwan"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -49,30 +154,29 @@
       "name": "Science Fiction"
     },
     {
-      "id": 80,
-      "name": "Crime"
-    },
-    {
-      "id": 14,
-      "name": "Fantasy"
-    },
-    {
-      "id": 53,
-      "name": "Thriller"
+      "id": 18,
+      "name": "Drama"
     }
   ],
   "id": 1552053,
-  "keywords": [],
+  "keywords": [
+    "hitman",
+    "anthology",
+    "killer",
+    "based on short story",
+    "woman director"
+  ],
   "languages": [
     {
       "code": "ko",
       "name": "Korean"
     }
   ],
-  "originalTitle": "더 킬러스-Special Track",
+  "originalTitle": "밤을 기다리는 사람들",
   "overview": "",
-  "popularity": 1.4631,
-  "posterPath": "/4JWEaDYPWfLKeOiS4uySoDJzDFi.jpg",
+  "popularity": 2.0951,
+  "posterPath": "/dZOWZKj8HjXgVSelDXfhXYTv4U0.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -97,12 +201,12 @@
     }
   },
   "releaseDates": {},
-  "runtime": 60,
-  "schemaVersion": 2,
+  "runtime": 61,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
-  "title": "The Killers-Special Track",
+  "title": "Nighthawks",
   "translations": {},
   "type": "movie",
   "videos": [],

@@ -59,7 +59,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-07-18",
@@ -69,7 +69,101 @@
     "twitterId": "CappsCrossing",
     "wikidataId": "Q140266868"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/vl9OmIBWqkvcWG6X6qdQDUaTvn8.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Mike Stahl"
+    ],
+    "networks": [],
+    "posters": [
+      "/dv41YlAt2ANxP2twCCEUSjj85uq.jpg",
+      "/wrckam4GGGnlMWXCjiYxD7XzHaO.jpg",
+      "/i1BVM5VJUDyosQoaocfiOKJti6L.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1020696,
+        "posterPath": "/zeiwFQzyMNp6JBwCfSspG5ZcoLp.jpg",
+        "title": "Play Dead",
+        "type": "movie"
+      },
+      {
+        "id": 1130276,
+        "posterPath": "/7AfBMebJS8mEtSV5ymdxEPpgvXb.jpg",
+        "title": "Succubus",
+        "type": "movie"
+      },
+      {
+        "id": 14397,
+        "posterPath": "/mxs3ox33B3IWs6jMAS3EZ0TckXm.jpg",
+        "title": "Whisper",
+        "type": "movie"
+      },
+      {
+        "id": 1117321,
+        "posterPath": "/dfaN69DMjxGmhuoYkWFmsAYwBT0.jpg",
+        "title": "You'll Never Find Me",
+        "type": "movie"
+      },
+      {
+        "id": 70199,
+        "posterPath": "/t98G6rq7UpGGiFdURecUDCiBqaT.jpg",
+        "title": "Dead of Winter",
+        "type": "movie"
+      },
+      {
+        "id": 1241674,
+        "posterPath": "/aC892vhMsNwcIUX5UfrsTSy9IL9.jpg",
+        "title": "The Last Breath",
+        "type": "movie"
+      },
+      {
+        "id": 543917,
+        "posterPath": "/u9UfbDVilnhT3fa82aTFs3O0TsA.jpg",
+        "title": "Bloodline",
+        "type": "movie"
+      },
+      {
+        "id": 257117,
+        "posterPath": "/sbLeLo1cfJW2ySXslEA6G7y0vb0.jpg",
+        "title": "Blood Punch",
+        "type": "movie"
+      },
+      {
+        "id": 979806,
+        "posterPath": "/3E3TAy3fSksFDJ4TS6maL9xNEgU.jpg",
+        "title": "Shades of Desire",
+        "type": "movie"
+      },
+      {
+        "id": 1162858,
+        "posterPath": "/kE6FV8Lc9Aqir6OlgaNgnbFcy9E.jpg",
+        "title": "The Other",
+        "type": "movie"
+      },
+      {
+        "id": 31652,
+        "posterPath": "/dCPzsNt2Hznkr54J6wfGzpnE1Z4.jpg",
+        "title": "The Mean Season",
+        "type": "movie"
+      },
+      {
+        "id": 1251717,
+        "posterPath": "/shKGDGrwqmc9x2aTJcQszoXinq0.jpg",
+        "title": "Vicious",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Mike Stahl"
+    ]
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -89,10 +183,42 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Beverly D'Angelo",
+      "Sabina Gadecki",
+      "Garrett C. Phillips"
+    ],
+    "country": "United States",
+    "director": "Mike Stahl",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "imdbId": "tt8502306",
+    "plot": "When a behavioral science major investigates murders at Capps Crossing, she finds herself trapped in a twisted web of lies surrounding the local ranger and his son.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjgyYzU0ZGQtZTQ3NC00MTE3LWJmYjMtNTc0MjYwNmMwMDliXkEyXkFqcGdeQXVyNDk0MzYxMg@@._V1_SX300.jpg",
+    "released": "31 Dec 2023",
+    "writers": [
+      "Mike Stahl"
+    ],
+    "year": "2023"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Capps Crossing: Wrong Side of Dead",
   "overview": "When a behavioral science major investigates murders at Capps Crossing, she finds herself trapped in a twisted web of lies surrounding the local ranger and his son.",
-  "popularity": 1.2227,
+  "popularity": 0.9791,
   "posterPath": "/dv41YlAt2ANxP2twCCEUSjj85uq.jpg",
+  "primaryTrailer": {
+    "key": "QAuEj1jKRb8",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-06-17T16:00:01.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.3,
   "regionGaps": {
     "AE": {
@@ -122,7 +248,7 @@
     }
   },
   "runtime": 97,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -132,8 +258,11 @@
   "videos": [
     {
       "key": "QAuEj1jKRb8",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-06-17T16:00:01.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
@@ -168,7 +297,18 @@
           "name": "Fandango At Home"
         }
       ],
-      "flatrate": [],
+      "flatrate": [
+        {
+          "id": 9,
+          "logoPath": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "id": 2100,
+          "logoPath": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
       "free": [],
       "link": "https://www.themoviedb.org/movie/785157-capps-crossing-wrong-side-of-dead/watch?locale=US",
       "rent": [
@@ -196,6 +336,11 @@
           "id": 7,
           "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
           "name": "Fandango At Home"
+        },
+        {
+          "id": 331,
+          "logoPath": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png",
+          "name": "FlixFling"
         },
         {
           "id": 538,

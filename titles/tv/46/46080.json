@@ -27,7 +27,110 @@
     "imdbId": "tt1884856",
     "wikidataId": "Q2667119"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/mZmxNM7XMMT1QroznAQWmRf7duP.jpg",
+      "/uu2qZZ82Ml2u6SgOd68OIIOI0si.jpg",
+      "/7xBlLn0iSwAbH3MNVdHZoG8kMFG.jpg",
+      "/yTZBC2kuYD7qztMkPERODJo40B5.jpg",
+      "/9NfRYto9cPSy31GIkrzDOiPbhPq.jpg",
+      "/n7fjfniRbCsK8L5mrhyjuCgF6yr.jpg",
+      "/cw2nSdcYRcxPnWlIEBYLrwinxfh.jpg",
+      "/yIQYf1nKFT1RaZPV9QcHgrkcTpx.jpg"
+    ],
+    "certification": "TV-Y",
+    "creators": [
+      "Oleg Kuzovkov"
+    ],
+    "directors": [],
+    "episodesCount": 208,
+    "homepage": "http://mashabear.com",
+    "lastAirDate": "2026-10-23",
+    "networks": [
+      "Russia-1"
+    ],
+    "posters": [
+      "/wPkeRunw71Mm10xQYKAwGG0NLgt.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 30773,
+        "posterPath": "/alDnwQ75JZu3V3aoa4F5w7LoyL7.jpg",
+        "title": "The Yogi Bear Show",
+        "type": "tv"
+      },
+      {
+        "id": 63401,
+        "posterPath": "/3xWzlLZ0kAD6SkVZTekFM9lxZyP.jpg",
+        "title": "We Bare Bears",
+        "type": "tv"
+      },
+      {
+        "id": 2530,
+        "posterPath": "/1V2PSez4pNZ9a4Bbomm7KZiQJ44.jpg",
+        "title": "Mr. Bean: The Animated Series",
+        "type": "tv"
+      },
+      {
+        "id": 4274,
+        "posterPath": "/pApniCXhegDnhxQda7RcpG8gFP0.jpg",
+        "title": "Tom & Jerry Kids Show",
+        "type": "tv"
+      },
+      {
+        "id": 82728,
+        "posterPath": "/9p4pNoGcuyCfHcGWKNrTopqMWtq.jpg",
+        "title": "Bluey",
+        "type": "tv"
+      },
+      {
+        "id": 64198,
+        "posterPath": "/5DzjYIdgoePjMlmS7RCyUYWhpIK.jpg",
+        "title": "Blaze and the Monster Machines",
+        "type": "tv"
+      },
+      {
+        "id": 2720,
+        "posterPath": "/gObO6CMSRbQNehvJyF4CwOHC5VI.jpg",
+        "title": "TaleSpin",
+        "type": "tv"
+      },
+      {
+        "id": 63893,
+        "posterPath": "/36MwBWUBwWa61ndbSXGqz7dHYqF.jpg",
+        "title": "Peter Rabbit",
+        "type": "tv"
+      },
+      {
+        "id": 1863,
+        "posterPath": "/d6VewnlRManLlOzV06jPUb08Hgf.jpg",
+        "title": "Quack Pack",
+        "type": "tv"
+      },
+      {
+        "id": 11982,
+        "posterPath": "/bIiWnjewlhINR1bv1sRfBiIEn9a.jpg",
+        "title": "Max & Ruby",
+        "type": "tv"
+      },
+      {
+        "id": 676,
+        "posterPath": "/pN62q56yYT617Y5Y8E7QpPIl5z5.jpg",
+        "title": "Tom and Jerry Tales",
+        "type": "tv"
+      },
+      {
+        "id": 3022,
+        "posterPath": "/wmsINbZuEBLNP2Z26Xffx5NHJpW.jpg",
+        "title": "Rugrats",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 8,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -48,7 +151,14 @@
     }
   ],
   "id": 46080,
-  "keywords": [],
+  "keywords": [
+    "bear",
+    "cartoon bear",
+    "playful",
+    "3d animation",
+    "маша",
+    "whimsical"
+  ],
   "languages": [
     {
       "code": "ru",
@@ -56,7 +166,7 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-05",
+    "airDate": "2026-10-23",
     "episodeNumber": 26,
     "id": 7087816,
     "name": "Episode 26",
@@ -91,8 +201,17 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Маша и Медведь",
   "overview": "Masha is an energetic three-year-old who can’t seem to keep herself out of trouble. Bear is a warm, fatherly figure that does his best to guide his friend and keep her from harm, often ending up the unintended victim of her misadventures.",
-  "popularity": 37.2889,
+  "popularity": 50.1238,
   "posterPath": "/wPkeRunw71Mm10xQYKAwGG0NLgt.jpg",
+  "primaryTrailer": {
+    "key": "Z4MlrXWrMZ8",
+    "language": "en",
+    "name": "Masha And The Bear Official YouTube Channel - Subscribe Now!",
+    "official": false,
+    "publishedAt": "2014-09-25T11:00:02.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.8,
   "regionGaps": {
     "AE": {
@@ -131,7 +250,7 @@
     }
   },
   "runtime": 7,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2024-02-01",
@@ -215,12 +334,15 @@
   "videos": [
     {
       "key": "Z4MlrXWrMZ8",
+      "language": "en",
       "name": "Masha And The Bear Official YouTube Channel - Subscribe Now!",
       "official": false,
+      "publishedAt": "2014-09-25T11:00:02.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 424,
+  "voteCount": 426,
   "watchProviders": {
     "AE": {
       "ads": [],
@@ -233,7 +355,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/46080/watch?locale=AE",
+      "link": "https://www.themoviedb.org/tv/46080-masha-i-medved/watch?locale=AE",
       "rent": []
     },
     "GB": {
@@ -293,7 +415,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/46080/watch?locale=GB",
+      "link": "https://www.themoviedb.org/tv/46080-masha-i-medved/watch?locale=GB",
       "rent": []
     },
     "US": {
@@ -302,6 +424,11 @@
           "id": 207,
           "logoPath": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png",
           "name": "The Roku Channel"
+        },
+        {
+          "id": 2030,
+          "logoPath": "/tPJ9B7qwAdxBvqShSJYymHB6Azk.png",
+          "name": "Toon Goggles"
         },
         {
           "id": 73,
@@ -354,7 +481,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/46080/watch?locale=US",
+      "link": "https://www.themoviedb.org/tv/46080-masha-i-medved/watch?locale=US",
       "rent": []
     }
   }

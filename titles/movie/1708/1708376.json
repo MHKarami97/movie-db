@@ -60,6 +60,18 @@
       "id": 1293432,
       "name": "Jerry Potenza",
       "profilePath": "/hGrCrGnhJ4LrPS56puzLgKB0lW8.jpg"
+    },
+    {
+      "character": "Leo",
+      "id": 2893568,
+      "name": "Alessandro Tassi",
+      "profilePath": null
+    },
+    {
+      "character": "Monique",
+      "id": 4955631,
+      "name": "Bianca Mazzei",
+      "profilePath": "/bSIXUpn84ZG8dKX3bDVDlD2TeOf.jpg"
     }
   ],
   "companies": [],
@@ -74,7 +86,96 @@
     "facebookId": "profile.php",
     "imdbId": "tt43646878"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Leonardo Barone"
+    ],
+    "networks": [],
+    "posters": [
+      "/vXwIK9RAZ2BPpoorIzztQ7Kzdu7.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1064028,
+        "posterPath": "/gBenxR01Uy0Ev9RTIw6dVBPoyQU.jpg",
+        "title": "Subservience",
+        "type": "movie"
+      },
+      {
+        "id": 1702,
+        "posterPath": "/vmDaabHFO4NvrEc6kT8aRMv9Rve.jpg",
+        "title": "Death Machine",
+        "type": "movie"
+      },
+      {
+        "id": 411143,
+        "posterPath": "/qqYOlCee3X7cKg05EOQH1htcHmy.jpg",
+        "title": "Tau",
+        "type": "movie"
+      },
+      {
+        "id": 1001835,
+        "posterPath": "/tea2gDZPxw0wfKC2S2VRWHagtt4.jpg",
+        "title": "Wifelike",
+        "type": "movie"
+      },
+      {
+        "id": 1307118,
+        "posterPath": "/aRfFP8stzodl0bo8ywoNZXdaVwo.jpg",
+        "title": "Soulm8te",
+        "type": "movie"
+      },
+      {
+        "id": 1071585,
+        "posterPath": "/oekamLQrwlJjRNmfaBE4llIvkir.jpg",
+        "title": "M3GAN 2.0",
+        "type": "movie"
+      },
+      {
+        "id": 775996,
+        "posterPath": "/6XYLiMxHAaCsoyrVo38LBWMw2p8.jpg",
+        "title": "Outside the Wire",
+        "type": "movie"
+      },
+      {
+        "id": 377264,
+        "posterPath": "/iqEFG5ldyeLIFPp7mMI7ZmS7Upm.jpg",
+        "title": "Morgan",
+        "type": "movie"
+      },
+      {
+        "id": 77669,
+        "posterPath": "/ny4srEaGOmWZCL9jTkD2fPKRDwg.jpg",
+        "title": "The Earth Dies Screaming",
+        "type": "movie"
+      },
+      {
+        "id": 13059,
+        "posterPath": "/qRs8osQJZLItwQER2bzuuK9A0sp.jpg",
+        "title": "The Signal",
+        "type": "movie"
+      },
+      {
+        "id": 1084199,
+        "posterPath": "/oCoTgC3UyWGfyQ9thE10ulWR7bn.jpg",
+        "title": "Companion",
+        "type": "movie"
+      },
+      {
+        "id": 262543,
+        "posterPath": "/h7SEtIWOfLsuCWhQgflev7ppRPq.jpg",
+        "title": "Automata",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Leonardo Barone"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -91,16 +192,43 @@
     }
   ],
   "id": 1708376,
-  "keywords": [],
+  "keywords": [
+    "android",
+    "artificial intelligence (a.i.)",
+    "killer robot"
+  ],
   "languages": [
     {
       "code": "it",
       "name": "Italian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Eleonora Mancini",
+      "Caterina Cioli Puviani",
+      "Borroni Giorgio"
+    ],
+    "country": "Italy",
+    "director": "Leonardo Barone",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Sci-Fi"
+    ],
+    "imdbId": "tt43646878",
+    "language": "Italian",
+    "plot": "When an advanced domestic artificial intelligence begins to emulate the methods of past serial killers, a routine burglary transforms into a claustrophobic fight for survival.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzIyNjBhY2YtZTJkMC00ZmI4LWE1ZTAtYTgzMjA5MzY0NDI3XkEyXkFqcGc@._V1_QL75_UY562_CR20,0,380,562_.jpg",
+    "runtimeMinutes": 141,
+    "writers": [
+      "Leonardo Barone"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Droid House",
   "overview": "Two thieves don't expect to encounter a young woman hired to watch the expensive villa they are robbing. An advanced AI model, she has adapted to methods used by serial killers, turning the house into her own hunting ground.",
-  "popularity": 2.0012,
+  "popularity": 1.8594,
   "posterPath": "/vXwIK9RAZ2BPpoorIzztQ7Kzdu7.jpg",
   "primaryTrailer": {
     "key": "fIDzo_5DvYE",
@@ -111,7 +239,7 @@
     "size": 1080,
     "type": "Trailer"
   },
-  "rating": 0,
+  "rating": 5,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -136,7 +264,7 @@
   },
   "releaseDates": {},
   "runtime": 141,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Her Simulation of Humanity Just Ended.",
   "theatricalDate": null,
@@ -154,6 +282,76 @@
       "type": "Trailer"
     }
   ],
-  "voteCount": 0,
-  "watchProviders": {}
+  "voteCount": 1,
+  "watchProviders": {
+    "GB": {
+      "ads": [
+        {
+          "id": 538,
+          "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "name": "Plex"
+        }
+      ],
+      "buy": [
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        }
+      ],
+      "flatrate": [
+        {
+          "id": 9,
+          "logoPath": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "id": 2100,
+          "logoPath": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1708376-droid-house/watch?locale=GB",
+      "rent": [
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        }
+      ]
+    },
+    "US": {
+      "ads": [
+        {
+          "id": 538,
+          "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "name": "Plex"
+        }
+      ],
+      "buy": [
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        }
+      ],
+      "flatrate": [],
+      "free": [
+        {
+          "id": 2409,
+          "logoPath": "/dNF4vWhF3TduWvOyfVxEyTqSNRl.png",
+          "name": "Fawesome"
+        }
+      ],
+      "link": "https://www.themoviedb.org/movie/1708376-droid-house/watch?locale=US",
+      "rent": [
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        }
+      ]
+    }
+  }
 }

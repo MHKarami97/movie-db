@@ -247,7 +247,113 @@
     "imdbId": "tt9332934",
     "wikidataId": "Q24839121"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/cakRVxJh1MI8Sj3aJ1f75uvUSze.jpg",
+      "/cidj9TyoaEmqFJ6fkaVE5uGAuWs.jpg",
+      "/oLZ1nPfl04czMT5lGOMTmUmlcaJ.jpg",
+      "/fLSxAR9UqEFus4CjJb1Er1qumyV.jpg",
+      "/z3IKcMZRkhYGNqIE40P4tdvq71o.jpg",
+      "/uR6I8ZZDlBRLP6v4HJhcXJ0sHRC.jpg",
+      "/1jF6CkuTLAenXW9B2fXBtQJFuFH.jpg",
+      "/4QQFmclZ0owMZJpAOaLPnCf9mMK.jpg"
+    ],
+    "creators": [
+      "He Chen",
+      "Yan Ji"
+    ],
+    "directors": [
+      "Mo Naishan"
+    ],
+    "episodesCount": 293,
+    "lastAirDate": "2026-05-13",
+    "networks": [
+      "Mango TV"
+    ],
+    "posters": [
+      "/jOtXeYMoHBBBEbmOINaYnW21BoV.jpg",
+      "/89HOPFsrhf3e72aSrq6Fhsks9NP.jpg",
+      "/eSrqs7I8txRbXS522SiX5MesHEh.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 13266,
+        "posterPath": "/3xfuZKWVxNnXhL8C6wVSnfM9Uj9.jpg",
+        "title": "Inspector George Gently",
+        "type": "tv"
+      },
+      {
+        "id": 156240,
+        "posterPath": "/qIIgEH9KfDchh44YH7hJH8nXIoj.jpg",
+        "title": "The Chelsea Detective",
+        "type": "tv"
+      },
+      {
+        "id": 219378,
+        "posterPath": "/nvB8vGiEiyGMVdHshOlkQIw2B5t.jpg",
+        "title": "Steeltown Murders",
+        "type": "tv"
+      },
+      {
+        "id": 113966,
+        "posterPath": "/wJlAOeqqHXBM6rJ5E9MrQTKUva4.jpg",
+        "title": "Whitstable Pearl",
+        "type": "tv"
+      },
+      {
+        "id": 302074,
+        "posterPath": "/iNOXveSqB5tUTmGKxp5flQuQ72f.jpg",
+        "title": "R.J. Decker",
+        "type": "tv"
+      },
+      {
+        "id": 129063,
+        "posterPath": "/jEE0JyspOhSfU8QqLaHHGjOahdc.jpg",
+        "title": "Danger Zone",
+        "type": "tv"
+      },
+      {
+        "id": 258490,
+        "posterPath": "/igL5DY9phS0MoBQOjZxyys2Agrl.jpg",
+        "title": "Playing Go",
+        "type": "tv"
+      },
+      {
+        "id": 274479,
+        "posterPath": "/nBwCKjg3CNonSWMmE7VghNc4qBm.jpg",
+        "title": "Lynley",
+        "type": "tv"
+      },
+      {
+        "id": 256317,
+        "posterPath": "/gcSNS5cy1iOmYawIdJCzoc873rQ.jpg",
+        "title": "Countdown",
+        "type": "tv"
+      },
+      {
+        "id": 155243,
+        "posterPath": "/rxjrfxGVzLNqvi4GSi7wuAGcJWg.jpg",
+        "title": "Sherwood",
+        "type": "tv"
+      },
+      {
+        "id": 259188,
+        "posterPath": "/bEcFBnDwUXXDizdaR5EiC0qRhS3.jpg",
+        "title": "Drifting Away",
+        "type": "tv"
+      },
+      {
+        "id": 2024,
+        "posterPath": "/oHGpB5zv3CGar9Xhe1Trrv6uh03.jpg",
+        "title": "The People's Court",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 11,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -264,11 +370,13 @@
     }
   ],
   "id": 74561,
-  "keywords": [],
+  "keywords": [
+    "detective"
+  ],
   "languages": [
     {
       "code": "zh",
-      "name": "Mandarin"
+      "name": "Chinese"
     }
   ],
   "lastEpisodeToAir": {
@@ -301,8 +409,9 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "明星大侦探",
   "overview": "The cast is introduced to the settings and suspects of a murder case for the new episode. The cast then chooses their role in the episode, as a particular suspect or the detective.",
-  "popularity": 142.1914,
-  "posterPath": "/fgfAIBNMOaXj7yorfcRpypxdWr2.jpg",
+  "popularity": 91.1312,
+  "posterPath": "/bBtd3p4DZmVEuv8L9SelQ0MVE2B.jpg",
+  "primaryTrailer": null,
   "rating": 8.6,
   "regionGaps": {
     "AE": {
@@ -341,7 +450,7 @@
     }
   },
   "runtime": 75,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2020-12-18",
@@ -449,8 +558,11 @@
   "videos": [
     {
       "key": "rOjMxhfpztE",
+      "language": "en",
       "name": "FULL《大侦探·拾光季》 收官宴：本季高光时刻大复盘 侦探团盲盒式颁奖参与度拉满 | Who's The Murderer · Season of Memories | MangoTV",
       "official": false,
+      "publishedAt": "2025-05-15T04:00:06.000Z",
+      "size": 1080,
       "type": "Clip"
     }
   ],

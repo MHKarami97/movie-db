@@ -1,6 +1,19 @@
 {
   "backdropPath": "/i6mOr6iDZvZnI5MmjQV9HJW9ybr.jpg",
-  "cast": [],
+  "cast": [
+    {
+      "character": "Self - Host",
+      "id": 146088,
+      "name": "André Robitaille",
+      "profilePath": "/uveNtuNUrdjotsOhTqE6Oi2nMaJ.jpg"
+    },
+    {
+      "character": "Self - Co-Host",
+      "id": 1128589,
+      "name": "Mélanie Maynard",
+      "profilePath": "/vQQs8mN8GIYVAuqXuVTGs1iX1ch.jpg"
+    }
+  ],
   "companies": [
     {
       "id": 77768,
@@ -62,6 +75,54 @@
         "episodeNumber": 6,
         "name": "Episode 6",
         "overview": "",
+        "stillPath": "/71oU2eozLpKWV4m70lPDdBrNEe9.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-04",
+        "episodeNumber": 7,
+        "name": "Episode 7",
+        "overview": "",
+        "stillPath": "/7XHZO0UzU4iBhlx58MTLYho3tSY.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-11",
+        "episodeNumber": 8,
+        "name": "Episode 8",
+        "overview": "",
+        "stillPath": "/ltnBgOmHjlIVjeGZqdgHMMvQ3Gc.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-18",
+        "episodeNumber": 9,
+        "name": "Episode 9",
+        "overview": "",
+        "stillPath": "/z1A7FtgVdq7d8DYMRgJhXSAR86I.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-25",
+        "episodeNumber": 10,
+        "name": "Episode 10",
+        "overview": "",
+        "stillPath": "/tYQHlYItP9yn24KRtJTx1AX8IPY.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-02",
+        "episodeNumber": 11,
+        "name": "Episode 11",
+        "overview": "",
+        "stillPath": "/zUrkSYOcRi6dowUUOS5uMiQpKSE.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-09",
+        "episodeNumber": 12,
+        "name": "Episode 12",
+        "overview": "",
         "stillPath": null,
         "voteAverage": 0
       }
@@ -72,7 +133,86 @@
     "instagramId": "enfantsdelatele",
     "wikidataId": "Q3232355"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/i6mOr6iDZvZnI5MmjQV9HJW9ybr.jpg",
+      "/vs12g8RSnRfZBO46dWlpI1V8zll.jpg",
+      "/cX3gTX25yvIiebLqQ1RQme4Tp7M.jpg",
+      "/i5qXjsP9SDCgk0TziY98J8uUQ9z.jpg",
+      "/3HNUXTpbGNoVGw152LJPCvXALmg.jpg",
+      "/zTC07WjbYPIMdo6yDTCQjsoicOt.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 410,
+    "homepage": "https://ici.radio-canada.ca/tele/les-enfants-de-la-tele/",
+    "lastAirDate": "2026-12-09",
+    "networks": [
+      "ICI Radio-Canada Télé"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 82873,
+        "posterPath": "/sBix25bie9UQFzbarN51DpFO5ky.jpg",
+        "title": "The Kelly Clarkson Show",
+        "type": "tv"
+      },
+      {
+        "id": 2261,
+        "posterPath": "/uSvET5YUvHNDIeoCpErrbSmasFb.jpg",
+        "title": "The Tonight Show Starring Johnny Carson",
+        "type": "tv"
+      },
+      {
+        "id": 9890,
+        "posterPath": "/uDkndfnwbEGeSY4YmZbTRg4U5RQ.jpg",
+        "title": "The Dick Cavett Show",
+        "type": "tv"
+      },
+      {
+        "id": 2225,
+        "posterPath": "/oZ7fBwLRgKYyJcliFOfp03xv6Mk.jpg",
+        "title": "Who Wants to Be a Millionaire?",
+        "type": "tv"
+      },
+      {
+        "id": 4020,
+        "posterPath": "/1v9PXvumKXZT9AKzNjqdAADNPKS.jpg",
+        "title": "8 Out of 10 Cats",
+        "type": "tv"
+      },
+      {
+        "id": 46732,
+        "posterPath": "/nwcFFwWc0CYKW95ytYQqtC5D3sa.jpg",
+        "title": "MTV Video Music Awards",
+        "type": "tv"
+      },
+      {
+        "id": 64711,
+        "posterPath": "/qCSXMlSNtgqTkrAYzK9dWPS7hHR.jpg",
+        "title": "StarTalk with Neil deGrasse Tyson",
+        "type": "tv"
+      },
+      {
+        "id": 259383,
+        "posterPath": "/hLEfmXVsChXKRA8Kxb5J37IhDgr.jpg",
+        "title": "Cobra Kai: Inside the Dojo",
+        "type": "tv"
+      },
+      {
+        "id": 98069,
+        "posterPath": "/kaCjmS5tyAcfCrcdKuqxQ1CwvZ9.jpg",
+        "title": "Crisis Aftermath",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 17,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -81,7 +221,10 @@
     }
   ],
   "id": 61308,
-  "keywords": [],
+  "keywords": [
+    "celebrity",
+    "retrospective"
+  ],
   "languages": [
     {
       "code": "fr",
@@ -89,10 +232,10 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-28",
-    "episodeNumber": 6,
-    "id": 7992144,
-    "name": "Episode 6",
+    "airDate": "2026-12-09",
+    "episodeNumber": 12,
+    "id": 8185741,
+    "name": "Episode 12",
     "overview": "",
     "seasonNumber": 17
   },
@@ -118,8 +261,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Les Enfants de la télé",
   "overview": "",
-  "popularity": 35.9807,
+  "popularity": 21.8083,
   "posterPath": "/mPbGh7BoZG5TrdwtFz1VnbVMTbV.jpg",
+  "primaryTrailer": null,
   "rating": 6.5,
   "regionGaps": {
     "AE": {
@@ -158,7 +302,7 @@
     }
   },
   "runtime": 43,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2010-09-14",
@@ -290,7 +434,7 @@
     },
     {
       "airDate": "2026-09-16",
-      "episodeCount": 6,
+      "episodeCount": 12,
       "name": "Season 17",
       "overview": "",
       "posterPath": "/mPbGh7BoZG5TrdwtFz1VnbVMTbV.jpg",

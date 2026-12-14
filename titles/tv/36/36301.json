@@ -80,7 +80,7 @@
       {
         "airDate": "2026-10-15",
         "episodeNumber": 4,
-        "name": "Episode 4",
+        "name": "Ausgekocht",
         "overview": "",
         "stillPath": null,
         "voteAverage": 0
@@ -88,7 +88,7 @@
       {
         "airDate": "2026-10-22",
         "episodeNumber": 5,
-        "name": "Episode 5",
+        "name": "Überrollt",
         "overview": "",
         "stillPath": null,
         "voteAverage": 0
@@ -96,7 +96,7 @@
       {
         "airDate": "2026-10-29",
         "episodeNumber": 6,
-        "name": "Episode 6",
+        "name": "Aufgetaucht",
         "overview": "",
         "stillPath": null,
         "voteAverage": 0
@@ -104,7 +104,7 @@
       {
         "airDate": "2026-11-05",
         "episodeNumber": 7,
-        "name": "Episode 7",
+        "name": "Dunkelrot",
         "overview": "",
         "stillPath": null,
         "voteAverage": 0
@@ -112,7 +112,7 @@
       {
         "airDate": "2026-11-12",
         "episodeNumber": 8,
-        "name": "Episode 8",
+        "name": "Freund oder Feind",
         "overview": "",
         "stillPath": null,
         "voteAverage": 0
@@ -120,7 +120,47 @@
       {
         "airDate": "2026-11-19",
         "episodeNumber": 9,
-        "name": "Episode 9",
+        "name": "Giftiges Erbe",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-26",
+        "episodeNumber": 10,
+        "name": "Scham",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-03",
+        "episodeNumber": 11,
+        "name": "Supermami",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-10",
+        "episodeNumber": 12,
+        "name": "Keine Bleibe",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-17",
+        "episodeNumber": 13,
+        "name": "Verbotenes Spiel",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2027-01-07",
+        "episodeNumber": 14,
+        "name": "Hilflos",
         "overview": "",
         "stillPath": null,
         "voteAverage": 0
@@ -132,7 +172,99 @@
     "imdbId": "tt0940902",
     "wikidataId": "Q321085"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/pJuH3WLjEqIrsztrV9t8a0lmRS7.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 514,
+    "homepage": "https://www.zdf.de/serien/notruf-hafenkante",
+    "lastAirDate": "2026-10-22",
+    "networks": [
+      "ZDF"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 3828,
+        "posterPath": "/elvCmYxmwVzv2va3rLKponOJOfm.jpg",
+        "title": "Hill Street Blues",
+        "type": "tv"
+      },
+      {
+        "id": 4583,
+        "posterPath": "/5HPuyO4V3rcoMgPZmgcdKJrdXUI.jpg",
+        "title": "Derrick",
+        "type": "tv"
+      },
+      {
+        "id": 2072,
+        "posterPath": "/bMd4T647b9YdkbQvULyndBNV8uL.jpg",
+        "title": "The Bill",
+        "type": "tv"
+      },
+      {
+        "id": 2468,
+        "posterPath": "/9Hpeu6FfEsWuy2rED3JuAMdNKhk.jpg",
+        "title": "The Streets of San Francisco",
+        "type": "tv"
+      },
+      {
+        "id": 14210,
+        "posterPath": "/6ZZadTzWhvC6msfEm5G4F4IFgBY.jpg",
+        "title": "Polizeiruf 110",
+        "type": "tv"
+      },
+      {
+        "id": 32692,
+        "posterPath": "/q1WlrxnCvNhBjJ4N7V0JQXjnIBN.jpg",
+        "title": "Blue Bloods",
+        "type": "tv"
+      },
+      {
+        "id": 97085,
+        "posterPath": "/hXhLu31ro2O8C5vRBzLjFP4yACO.jpg",
+        "title": "Van der Valk",
+        "type": "tv"
+      },
+      {
+        "id": 512,
+        "posterPath": "/rWQmgNLdyZGIL6Xuo9ImL0Kh6wt.jpg",
+        "title": "Third Watch",
+        "type": "tv"
+      },
+      {
+        "id": 862,
+        "posterPath": "/tZ1EH5HiMclbP6DWgIl8D7qETv2.jpg",
+        "title": "In the Heat of the Night",
+        "type": "tv"
+      },
+      {
+        "id": 4660,
+        "posterPath": "/jXlPZz943xMbqfp2Ne1OvOWaPo.jpg",
+        "title": "Adam-12",
+        "type": "tv"
+      },
+      {
+        "id": 2966,
+        "posterPath": "/he4iKKlgXnT7kPAjvYFeREiHPmj.jpg",
+        "title": "Crime Story",
+        "type": "tv"
+      },
+      {
+        "id": 1532,
+        "posterPath": "/aBj5oTi1uibVcXDoCJeKseJNY2d.jpg",
+        "title": "Starsky & Hutch",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 21,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -145,7 +277,11 @@
     }
   ],
   "id": 36301,
-  "keywords": [],
+  "keywords": [
+    "germany",
+    "police",
+    "hamburg, germany"
+  ],
   "languages": [
     {
       "code": "de",
@@ -153,18 +289,18 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-29",
-    "episodeNumber": 6,
-    "id": 7860728,
-    "name": "Episode 6",
+    "airDate": "2026-12-17",
+    "episodeNumber": 13,
+    "id": 8207486,
+    "name": "Verbotenes Spiel",
     "overview": "",
     "seasonNumber": 21
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-05",
-    "episodeNumber": 7,
-    "id": 7860730,
-    "name": "Episode 7",
+    "airDate": "2027-01-07",
+    "episodeNumber": 14,
+    "id": 8207487,
+    "name": "Hilflos",
     "overview": "",
     "seasonNumber": 21
   },
@@ -191,8 +327,9 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "Notruf Hafenkante",
   "overview": "Shows the interaction between Hamburg police officers and paramedics.",
-  "popularity": 57.3666,
+  "popularity": 24.6672,
   "posterPath": "/JSNSFn5vIIkdZnshTbNra4bcrZ.jpg",
+  "primaryTrailer": null,
   "rating": 5.8,
   "regionGaps": {
     "AE": {
@@ -231,7 +368,7 @@
     }
   },
   "runtime": 43,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2007-01-04",
@@ -395,7 +532,7 @@
     },
     {
       "airDate": "2026-09-24",
-      "episodeCount": 9,
+      "episodeCount": 14,
       "name": "Season 21",
       "overview": "",
       "posterPath": null,

@@ -105,7 +105,114 @@
     "twitterId": "therepairshop",
     "wikidataId": "Q56277883"
   },
-  "fetchedAt": 1793819640448,
+  "extra": {
+    "backdrops": [
+      "/1s7ocBUKGWX6mEFJyiGZ9AFcm28.jpg",
+      "/pBHziUFN7lzRu8WyBJsNhrMKvFJ.jpg",
+      "/lG8nieEXDVWQVbml2QWCP5mhVSc.jpg",
+      "/cnwU1tXiUmvYilHLsZJgLd5Qq9D.jpg",
+      "/oZUkQfTBk47tdDNeFHF02Vjnxxm.jpg",
+      "/1GEjGmdYNxWy7OIFcqiZ0FU8jnX.jpg",
+      "/6c7dUfKjwiqxAWXJA9aMhGV7jM0.jpg",
+      "/uV6hWyAy2YCHjve4WTUx4dsmqpW.jpg"
+    ],
+    "certification": "TV-PG",
+    "creators": [],
+    "directors": [
+      "George Vernon"
+    ],
+    "episodesCount": 351,
+    "homepage": "https://www.bbc.co.uk/programmes/b08l581p",
+    "lastAirDate": "2026-06-24",
+    "networks": [
+      "BBC One",
+      "BBC Two"
+    ],
+    "posters": [
+      "/qhw8IDjUIfkBZ7TKQUJYgxTOZGo.jpg",
+      "/4YjXfhJmwCWWqoHWiPSNkoMPZHd.jpg",
+      "/pGIE3IOHpKDu4ghprSgC7WRfgDp.jpg",
+      "/d1zhXK2XZmEDvPFfoHSRCRrr8IP.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 35058,
+        "posterPath": "/ccggWzKxSao1VNaVFJNLkZG96Fb.jpg",
+        "title": "Property Brothers",
+        "type": "tv"
+      },
+      {
+        "id": 17562,
+        "posterPath": "/h153yXT3KeNBM7nzCjkfn8qIBr9.jpg",
+        "title": "Rob Dyrdek's Fantasy Factory",
+        "type": "tv"
+      },
+      {
+        "id": 11294,
+        "posterPath": "/10XpD4aEOExWcOg9bxCA28NNsMQ.jpg",
+        "title": "Kitchen Nightmares",
+        "type": "tv"
+      },
+      {
+        "id": 90046,
+        "posterPath": "/jw4KDjNmpBnMd7fEjbz9qTUmKJS.jpg",
+        "title": "90 Day Fiancé: The Other Way",
+        "type": "tv"
+      },
+      {
+        "id": 61581,
+        "posterPath": "/qovZ9pIWArGLTOguUFIWPccErqW.jpg",
+        "title": "Vanderpump Rules",
+        "type": "tv"
+      },
+      {
+        "id": 106978,
+        "posterPath": "/97TlFTlUOMcqOeY8XXHw5N1LcLL.jpg",
+        "title": "Selena + Chef",
+        "type": "tv"
+      },
+      {
+        "id": 18204,
+        "posterPath": "/815ZTqNbTgHAD4PLcJstErZQwKj.jpg",
+        "title": "The Real Housewives of New Jersey",
+        "type": "tv"
+      },
+      {
+        "id": 76300,
+        "posterPath": "/e3OgnW4ov16XueR5FxVzaFy7d4U.jpg",
+        "title": "Love After Lockup",
+        "type": "tv"
+      },
+      {
+        "id": 443,
+        "posterPath": "/yTJAKibxeynINA61p00oBsfc2mq.jpg",
+        "title": "Ghost Hunters",
+        "type": "tv"
+      },
+      {
+        "id": 62705,
+        "posterPath": "/2F0ADv2beVB4tRG0qx7YlWMvnDN.jpg",
+        "title": "Married at First Sight",
+        "type": "tv"
+      },
+      {
+        "id": 79679,
+        "posterPath": "/7TiwmRjAgnTXZUKIySVxsRltfZD.jpg",
+        "title": "Gordon Ramsay's 24 Hours to Hell and Back",
+        "type": "tv"
+      },
+      {
+        "id": 2024,
+        "posterPath": "/oHGpB5zv3CGar9Xhe1Trrv6uh03.jpg",
+        "title": "The People's Court",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 16,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -114,7 +221,9 @@
     }
   ],
   "id": 78075,
-  "keywords": [],
+  "keywords": [
+    "restoration"
+  ],
   "languages": [
     {
       "code": "en",
@@ -153,8 +262,17 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "The Repair Shop",
   "overview": "The Repair Shop is a workshop of dreams, where broken or damaged cherished family heirlooms are brought back to life. Furniture restorers, horologists, metal workers, ceramicists, upholsterers, and all manner of skilled craftsmen and women have been brought together to work in one extraordinary space, restoring much-loved possessions to their former glory.",
-  "popularity": 22.8197,
+  "popularity": 17.3671,
   "posterPath": "/qhw8IDjUIfkBZ7TKQUJYgxTOZGo.jpg",
+  "primaryTrailer": {
+    "key": "r0tpFmcChPs",
+    "language": "en",
+    "name": "Welcome to The Repair Shop",
+    "official": false,
+    "publishedAt": "2019-11-13T16:05:06.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7,
   "regionGaps": {
     "AE": {
@@ -193,11 +311,11 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2017-12-19",
-      "episodeCount": 33,
+      "episodeCount": 34,
       "name": "Specials",
       "overview": "",
       "posterPath": null,
@@ -341,8 +459,11 @@
   "videos": [
     {
       "key": "r0tpFmcChPs",
+      "language": "en",
       "name": "Welcome to The Repair Shop",
       "official": false,
+      "publishedAt": "2019-11-13T16:05:06.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
@@ -362,6 +483,11 @@
           "id": 29,
           "logoPath": "/1Yvl9eP3pmktqChitnFhHJHcBtX.png",
           "name": "Sky Go"
+        },
+        {
+          "id": 38,
+          "logoPath": "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png",
+          "name": "BBC iPlayer"
         },
         {
           "id": 524,

@@ -53,7 +53,99 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/A3NgqTmZAO9fQ5IkuQQxJOmzak.jpg"
+    ],
+    "budget": 870,
+    "creators": [],
+    "directors": [
+      "Odysseas Dimakos"
+    ],
+    "networks": [],
+    "posters": [
+      "/zbb24jyihVlCc0a9jyhu6NsnpZB.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 715123,
+        "posterPath": "/bXLVZGgLgd7OwbfP6fC5GCfrxuD.jpg",
+        "title": "Books of Blood",
+        "type": "movie"
+      },
+      {
+        "id": 354251,
+        "posterPath": "/ehXtB1jlMx8FBlsX9JLhSQkvlZp.jpg",
+        "title": "Southbound",
+        "type": "movie"
+      },
+      {
+        "id": 480100,
+        "posterPath": "/ftdhL4zamDnjSD4TML1ES79DueX.jpg",
+        "title": "Nightmare Cinema",
+        "type": "movie"
+      },
+      {
+        "id": 753453,
+        "posterPath": "/9fSogEkqDfJQTuGHsTFloQz3Tw8.jpg",
+        "title": "V/H/S/94",
+        "type": "movie"
+      },
+      {
+        "id": 1005776,
+        "posterPath": "/1bOMmFtnykBmvhFcx8zdXO6bCAa.jpg",
+        "title": "V/H/S/99",
+        "type": "movie"
+      },
+      {
+        "id": 159117,
+        "posterPath": "/o4hcWsHaHaNQ9BBReOxLvYJNRhA.jpg",
+        "title": "V/H/S/2",
+        "type": "movie"
+      },
+      {
+        "id": 10014,
+        "posterPath": "/53kxYw0G3o55yJ23K7s7KMaOyAM.jpg",
+        "title": "A Nightmare on Elm Street Part 2: Freddy's Revenge",
+        "type": "movie"
+      },
+      {
+        "id": 9003,
+        "posterPath": "/3Z0oPHyLnk3Vx6ZMC1MiVwIrKhO.jpg",
+        "title": "Hellraiser",
+        "type": "movie"
+      },
+      {
+        "id": 543917,
+        "posterPath": "/u9UfbDVilnhT3fa82aTFs3O0TsA.jpg",
+        "title": "Bloodline",
+        "type": "movie"
+      },
+      {
+        "id": 298250,
+        "posterPath": "/7RwHxhdUNS996JPFNB9a7CJtlwR.jpg",
+        "title": "Jigsaw",
+        "type": "movie"
+      },
+      {
+        "id": 1426297,
+        "posterPath": "/ixWeYfvXT9AbfM0QPb9kwbVLbLV.jpg",
+        "title": "Play Dead",
+        "type": "movie"
+      },
+      {
+        "id": 916605,
+        "posterPath": "/bSqpOGzaKBdGkBLmcm1JJIVryYy.jpg",
+        "title": "The Infernal Machine",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Odysseas Dimakos"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -66,7 +158,12 @@
     }
   ],
   "id": 1490000,
-  "keywords": [],
+  "keywords": [
+    "cosmic horror",
+    "horror anthology",
+    "supernatural horror",
+    "odysseas dimakos"
+  ],
   "languages": [
     {
       "code": "el",
@@ -75,7 +172,7 @@
   ],
   "originalTitle": "Τ’ αστέρια σβήνουν",
   "overview": "After a tragic loss, a writer seeks comfort in publishing an anthology of horror stories. As his mental state deteriorates, his imagination blends with reality and tragedy seems imminent.",
-  "popularity": 0.2685,
+  "popularity": 0.2362,
   "posterPath": "/zbb24jyihVlCc0a9jyhu6NsnpZB.jpg",
   "primaryTrailer": {
     "key": "ObnhwI-BQCs",
@@ -111,7 +208,7 @@
   },
   "releaseDates": {},
   "runtime": 80,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "It looks just like me.",
   "theatricalDate": null,

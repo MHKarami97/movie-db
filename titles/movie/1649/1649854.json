@@ -60,6 +60,36 @@
       "id": 1284699,
       "name": "Friederike Wagner",
       "profilePath": "/zxzdCzMxWiY64ASv31muadlmSJv.jpg"
+    },
+    {
+      "character": "Uschi Kanz",
+      "id": 1194755,
+      "name": "Maike Bollow",
+      "profilePath": "/eDXeRkuJ2zHJd6SKqalvoo3ejQh.jpg"
+    },
+    {
+      "character": "Sybille Schön",
+      "id": 1071709,
+      "name": "Susi Banzhaf",
+      "profilePath": "/h1KSgZy1YD3WMe3OtoQUqOIt2Qg.jpg"
+    },
+    {
+      "character": "Heide Rohwetter",
+      "id": 1933036,
+      "name": "Stephanie Schadeweg",
+      "profilePath": "/4DNs8cutWHXdDot60z7DtA1kPIu.jpg"
+    },
+    {
+      "character": "Enno Tütken",
+      "id": 1771756,
+      "name": "Peter Pertusini",
+      "profilePath": null
+    },
+    {
+      "character": "Tom Friese",
+      "id": 3460666,
+      "name": "Jakob Gessner",
+      "profilePath": "/tYm8C7kjyeVJErznCSScylZyjw7.jpg"
     }
   ],
   "companies": [
@@ -84,7 +114,104 @@
   "externalIds": {
     "imdbId": "tt32532074"
   },
-  "fetchedAt": 1794337910228,
+  "extra": {
+    "backdrops": [
+      "/hsBjzeC0KMobDG3ioTDcjvwYL15.jpg",
+      "/fgA81wscfdPUpfRfcfsfdpYn1Nm.jpg",
+      "/vdFT0lWAeNNoMZ5mE4zcEGtu8lI.jpg",
+      "/699hBh8wdPpjbmaO8UM12dih6RI.jpg",
+      "/lsjlPrBnVUnyNTsxsPX9hhddf9P.jpg",
+      "/5ZPIpztKxfINxIeZ4aEbzIBAxNy.jpg",
+      "/xwtlI4c1Z8rcTYda9uAhYNZnnfe.jpg",
+      "/dgHiZucIVqCCSJfJIrHh3NX9P0p.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Gabriela Zerhau"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 28059,
+        "posterPath": "/7PdRbG09K9JHYyOwwCSn3OdJb0N.jpg",
+        "title": "SubUrbia",
+        "type": "movie"
+      },
+      {
+        "id": 673159,
+        "posterPath": "/y5QXP7qdwtPRiZy6cQTjRoaTXuW.jpg",
+        "title": "Hooking Up",
+        "type": "movie"
+      },
+      {
+        "id": 88057,
+        "posterPath": "/lRDn3rLSYPiLPurOOWYy3iCMFet.jpg",
+        "title": "A Beginner's Guide to Endings",
+        "type": "movie"
+      },
+      {
+        "id": 43609,
+        "posterPath": "/aO4tSR7YdVUhM7QyXMRlNWNYGcg.jpg",
+        "title": "My Own Love Song",
+        "type": "movie"
+      },
+      {
+        "id": 356298,
+        "posterPath": "/f8PuoewhI3qeROdfXSw2Utjf1On.jpg",
+        "title": "Don't Think Twice",
+        "type": "movie"
+      },
+      {
+        "id": 1114926,
+        "posterPath": "/iLkefl9aLo29ALVBbViRVyLo3WF.jpg",
+        "title": "The Good Half",
+        "type": "movie"
+      },
+      {
+        "id": 41496,
+        "posterPath": "/gHV1B2wNGahuMCH7ST3osXGs2Cf.jpg",
+        "title": "A Dog Year",
+        "type": "movie"
+      },
+      {
+        "id": 300686,
+        "posterPath": "/fmjyKrH64UPndnUEkTWOOHcT5xU.jpg",
+        "title": "Chloe and Theo",
+        "type": "movie"
+      },
+      {
+        "id": 406992,
+        "posterPath": "/aRHfKgRaLmnWInSRsaPcx4bWEzR.jpg",
+        "title": "Wild Oats",
+        "type": "movie"
+      },
+      {
+        "id": 31175,
+        "posterPath": "/9Y2OQ7MFouzmVCMqqvZPLrzHF0F.jpg",
+        "title": "Soul Kitchen",
+        "type": "movie"
+      },
+      {
+        "id": 381069,
+        "posterPath": "/xsE4ApQf4by53uG7QOdypQRakp.jpg",
+        "title": "Little Sister",
+        "type": "movie"
+      },
+      {
+        "id": 1245859,
+        "posterPath": "/uF2qGFP5uL7UWk9h1xDZpWV2P8t.jpg",
+        "title": "Savage House",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Gabriela Zerhau",
+      "Maya Duftschmid"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -106,8 +233,9 @@
   ],
   "originalTitle": "Fast perfekte Frauen",
   "overview": "",
-  "popularity": 0.4113,
+  "popularity": 0.5562,
   "posterPath": "/6SIODMChXp9j0BjpoQRaOxpxPFD.jpg",
+  "primaryTrailer": null,
   "rating": 5.6,
   "regionGaps": {
     "AE": {
@@ -133,7 +261,7 @@
   },
   "releaseDates": {},
   "runtime": 89,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

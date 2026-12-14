@@ -60,6 +60,36 @@
       "id": 2857603,
       "name": "Aissatou Diallo Sagna",
       "profilePath": null
+    },
+    {
+      "character": "Marie-Andrée",
+      "id": 1596069,
+      "name": "Laurence Oltuski",
+      "profilePath": null
+    },
+    {
+      "character": "Abdel Ali",
+      "id": 2886734,
+      "name": "Azad Boutella",
+      "profilePath": "/sZao6CNQsfM9qdWhqa74DUK0Gdf.jpg"
+    },
+    {
+      "character": "Sarrah",
+      "id": 3276230,
+      "name": "Lucie Charles-Alfred",
+      "profilePath": "/dGsyrX7TNn7aszRqGJwo3LKgvw6.jpg"
+    },
+    {
+      "character": "Mathieu",
+      "id": 146347,
+      "name": "Bounsy Luang Phinith",
+      "profilePath": null
+    },
+    {
+      "character": "Samia",
+      "id": 5396333,
+      "name": "Beidja Yahiaoui",
+      "profilePath": "/3AdyfYbErDhAaC78bbxVmQWSq1L.jpg"
     }
   ],
   "companies": [
@@ -89,7 +119,108 @@
   "externalIds": {
     "imdbId": "tt35890599"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/2Pibybzy2hSe74KTNAxja4OJ5hj.jpg",
+      "/qcfy6lu8oi1zRqjzqPFoejd2fxq.jpg",
+      "/eUv9JvWGN4QsgEXA47woTAtxzRs.jpg",
+      "/c0FgYM90JBMND9UmyheNYxPecYd.jpg",
+      "/8FjD6EjCy9dMMAffMpl7fG9LBlx.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Morade Aïssaoui"
+    ],
+    "networks": [],
+    "posters": [
+      "/qGAkJD9Bdkn0x33Ux2bsCud4Hx1.jpg",
+      "/ozch3ZkEyDCwB8BU1MtYXFsJFbi.jpg",
+      "/uy9kjCZD3lrclbQQJXcR2wVM95Y.jpg",
+      "/yDK0oBsxLf0L09WeeQtg99DS4D5.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 852427,
+        "posterPath": "/6OimOLolZ94sy0KVmimRxqfxy8.jpg",
+        "title": "Kompromat",
+        "type": "movie"
+      },
+      {
+        "id": 846956,
+        "posterPath": "/gMtIlf5hq9RwiUtq8dFdrX8aRGK.jpg",
+        "title": "Rogue Agent",
+        "type": "movie"
+      },
+      {
+        "id": 201759,
+        "posterPath": "/6LCEXCm3rZl785ZKelxMpJFuZcw.jpg",
+        "title": "Miserere",
+        "type": "movie"
+      },
+      {
+        "id": 574284,
+        "posterPath": "/36zt0v54vRmgn1Zgvlfw0azQK9h.jpg",
+        "title": "Harpoon",
+        "type": "movie"
+      },
+      {
+        "id": 1154215,
+        "posterPath": "/mXEv9qa9W03bWR8fqxrHwrqxRXf.jpg",
+        "title": "Elyas",
+        "type": "movie"
+      },
+      {
+        "id": 899294,
+        "posterPath": "/5NpXoAi3nEQkEgLO09nmotPfyNa.jpg",
+        "title": "Frank and Penelope",
+        "type": "movie"
+      },
+      {
+        "id": 51071,
+        "posterPath": "/7YgPcsjIqEUfpFDNc2DZz15yzs4.jpg",
+        "title": "The Big Picture",
+        "type": "movie"
+      },
+      {
+        "id": 966822,
+        "posterPath": "/8uolIihwip3a0OtQ5gLhjSh8URA.jpg",
+        "title": "Unit 234",
+        "type": "movie"
+      },
+      {
+        "id": 225285,
+        "posterPath": "/uqQT68BJ2Skiuk5S2elmvAijmfJ.jpg",
+        "title": "Blackwood",
+        "type": "movie"
+      },
+      {
+        "id": 1037827,
+        "posterPath": "/kMfzNO3lpATB5mxc8D06PR9T2nO.jpg",
+        "title": "Breaking Point",
+        "type": "movie"
+      },
+      {
+        "id": 339849,
+        "posterPath": "/w5WJMJ6DWPFK0Gx0Ongh0FZBAlK.jpg",
+        "title": "Not Without Hope",
+        "type": "movie"
+      },
+      {
+        "id": 14765,
+        "posterPath": "/eo0VXzqKA5xkWUVDGqgaEzIpo8k.jpg",
+        "title": "The Last Deadly Mission",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Morade Aïssaoui",
+      "Sledge Bidounga",
+      "Kamel Guemra",
+      "Ludovic Zuili"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -105,9 +236,29 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Arben Bajraktaraj",
+      "Mylène Jampanoï",
+      "Paola Locatelli"
+    ],
+    "country": "France",
+    "director": "Morade Aissaoui",
+    "fetchedAt": 1797885795251,
+    "genres": [],
+    "imdbId": "tt35890599",
+    "released": "04 Feb 2026",
+    "writers": [
+      "Morade Aissaoui",
+      "Sledge Bidounga",
+      "Kamel Guemra"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "N121 Bus de nuit",
   "overview": "Oscar, Simon, and Aïssa, three childhood friends, go to Paris to celebrate some good news. But on the night bus taking them home—the N121—an exchange between passengers spirals out of control, and the situation quickly goes off the rails.",
-  "popularity": 0.8529,
+  "popularity": 0.4773,
   "posterPath": "/kyqgCGP7GkAeBD5wTErqoABzY1u.jpg",
   "primaryTrailer": null,
   "rating": 6.2,
@@ -135,7 +286,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

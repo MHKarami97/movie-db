@@ -60,6 +60,30 @@
       "id": 1924538,
       "name": "Lee Ga-sub",
       "profilePath": "/ps8zbhhpvUSInTqkprj6PNy8aAX.jpg"
+    },
+    {
+      "character": "",
+      "id": 2067054,
+      "name": "Jeon Seok-chan",
+      "profilePath": "/6YqV8BsP4TcoVuBiNpa9XOaOfIs.jpg"
+    },
+    {
+      "character": "",
+      "id": 3134668,
+      "name": "Kim Jong-tae",
+      "profilePath": "/vf3R5QU7UCVEr3dOGt3bdFbypzu.jpg"
+    },
+    {
+      "character": "",
+      "id": 1927386,
+      "name": "Jang Sun",
+      "profilePath": "/maGmhGYh9vA8rpyDqIQUfAVgZfp.jpg"
+    },
+    {
+      "character": "Glasses",
+      "id": 6221858,
+      "name": "Pi Ji-yung",
+      "profilePath": "/vRQgWjhSSPsOtHYP8gZyOa6CXTD.jpg"
     }
   ],
   "companies": [
@@ -95,7 +119,107 @@
     "imdbId": "tt38518505",
     "wikidataId": "Q136391120"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/i4dxI5YmktpgEGxdaCuUZSmFPv9.jpg",
+      "/A82GuqRJGKhp5AnwDrJC5ffCK2l.jpg",
+      "/6bYvpyDtRb69bruZhNdhLLVSY62.jpg",
+      "/j7oVvFIZ7Zo5IDuYaEdoIwyLtqC.jpg",
+      "/vi7BrmKVHkZJ07QH4jojZJsR9R6.jpg",
+      "/tMlh6ccClhkliqF3rm2LCqj4ZPE.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Lim Sun-ae"
+    ],
+    "networks": [],
+    "posters": [
+      "/qMgem8jNcrjOWLXRz1hMJTBNyKy.jpg",
+      "/mgKStC3O7jOURJJcMqasAgHnT7B.jpg",
+      "/fMuAWOhFDEWtR1V7wrV3eVFZn9u.jpg",
+      "/oF1GGygwoBp8GccoVuRnzRa36Mw.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 745376,
+        "posterPath": "/xyGsnp4Ld5PmJYYWnfuYYoENhHt.jpg",
+        "title": "Hello, Goodbye, and Everything in Between",
+        "type": "movie"
+      },
+      {
+        "id": 43818,
+        "posterPath": "/yoWwsLkuY5tMxUqkKMOHAJlImTs.jpg",
+        "title": "Pride and Prejudice",
+        "type": "movie"
+      },
+      {
+        "id": 550231,
+        "posterPath": "/5mCqEeBA0MW7H6akFrFQXJu68rU.jpg",
+        "title": "The Secret: Dare to Dream",
+        "type": "movie"
+      },
+      {
+        "id": 30072,
+        "posterPath": "/12z5oCy4s3GBOUrNCWvcKYBK4eI.jpg",
+        "title": "Possession",
+        "type": "movie"
+      },
+      {
+        "id": 54332,
+        "posterPath": "/vW1wzczT4ZYvwARJkZx3k4EfD0h.jpg",
+        "title": "Lovers' Concerto",
+        "type": "movie"
+      },
+      {
+        "id": 14834,
+        "posterPath": "/8gmdToawg8gaSe9yWZjQ10v7noL.jpg",
+        "title": "Not Easily Broken",
+        "type": "movie"
+      },
+      {
+        "id": 258313,
+        "posterPath": "/cuyZXiAZtyuZZC60PICF5fGrJqh.jpg",
+        "title": "Man in Love",
+        "type": "movie"
+      },
+      {
+        "id": 63963,
+        "posterPath": "/uQoVrNNCkplnOIKVvqnkaAYKCvu.jpg",
+        "title": "Maundy Thursday",
+        "type": "movie"
+      },
+      {
+        "id": 18704,
+        "posterPath": "/3DG3eUhXyV0bVOuw3V0a1nIy7Jh.jpg",
+        "title": "Failan",
+        "type": "movie"
+      },
+      {
+        "id": 45098,
+        "posterPath": "/b6KJB752HdXZhEiiXkoGwzVVV2c.jpg",
+        "title": "More Than Blue",
+        "type": "movie"
+      },
+      {
+        "id": 47359,
+        "posterPath": "/qanKEFnNtHCOFVqu3fEl2drrLWR.jpg",
+        "title": "Racing with the Moon",
+        "type": "movie"
+      },
+      {
+        "id": 25937,
+        "posterPath": "/4tspdRzqP4rEhLI4WUjJb7WI176.jpg",
+        "title": "Once in a Summer",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Lim Sun-ae",
+      "Jung Yi-an"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -108,16 +232,42 @@
     }
   ],
   "id": 1294380,
-  "keywords": [],
+  "keywords": [
+    "based on novel or book"
+  ],
   "languages": [
     {
       "code": "ko",
       "name": "Korean"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Bae Suzy",
+      "Lee Jin-wook",
+      "Yoo Ji-tae"
+    ],
+    "country": "South Korea",
+    "director": "Lim Seon-ae",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbId": "tt38518505",
+    "imdbVotes": 68,
+    "language": "Korean",
+    "plot": "At a breakfast club, the heartbroken Sa-gang (Bae Suzy) and Ji-hoon (Lee Jin-wook) stumble upon a mysterious 'breakup souvenirs'. Each item reflects their own secret pain. Will they find the owner of the souvenirs?",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYmI5NTllYTgtYzM3Yy00ZjY2LTk1YmMtMWY0ZDhlMWU4YWJjXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "22 Sep 2025",
+    "runtimeMinutes": 108,
+    "writers": [],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "실연당한 사람들을 위한 일곱 시 조찬모임",
   "overview": "\"I just got dumped. Will you have breakfast with me?\" At a breakfast club, heartbroken Sa-gang and Ji-hoon stumble upon mysterious \"breakup souvenirs.\" Each item holds a secret pain, reflecting their own. Will they find the souvenir's owner?",
-  "popularity": 1.7397,
+  "popularity": 3.0996,
   "posterPath": "/mgKStC3O7jOURJJcMqasAgHnT7B.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -149,7 +299,7 @@
     }
   },
   "runtime": 107,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Find closure, let love in again.",
   "theatricalDate": null,

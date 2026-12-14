@@ -62,7 +62,95 @@
     "imdbId": "tt37253121",
     "instagramId": "bloodrite_movie"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Baz Black",
+      "Emma Ray"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 49730,
+        "posterPath": "/ixQYkLeLlTTnAoT32dukndyObB6.jpg",
+        "title": "Red Riding Hood",
+        "type": "movie"
+      },
+      {
+        "id": 2675,
+        "posterPath": "/YtrIdrTxpRhvCnlw43dwOjfLqx.jpg",
+        "title": "Signs",
+        "type": "movie"
+      },
+      {
+        "id": 16373,
+        "posterPath": "/uwp5ahLmWliRyX3mPoLHU7BKhf5.jpg",
+        "title": "The Uninvited",
+        "type": "movie"
+      },
+      {
+        "id": 9599,
+        "posterPath": "/n6nT4SMY6fLozm7AuGySpXUmjry.jpg",
+        "title": "The Blob",
+        "type": "movie"
+      },
+      {
+        "id": 524251,
+        "posterPath": "/2LwamrHAmxqEHsT9JViFJxT08Ek.jpg",
+        "title": "I See You",
+        "type": "movie"
+      },
+      {
+        "id": 24655,
+        "posterPath": "/gFM9yMrO4fQMiG440Lx6bazB517.jpg",
+        "title": "The Car",
+        "type": "movie"
+      },
+      {
+        "id": 459928,
+        "posterPath": "/y83L5OM2bQsaEm6H2bkgBDEggjx.jpg",
+        "title": "12 Feet Deep",
+        "type": "movie"
+      },
+      {
+        "id": 17898,
+        "posterPath": "/52CvWYuJyWcMTPvsfcmsxaVHi7f.jpg",
+        "title": "Silver Bullet",
+        "type": "movie"
+      },
+      {
+        "id": 1284041,
+        "posterPath": "/4EP1qTvFc4qoVNLKeXJn452XoqD.jpg",
+        "title": "The Last House",
+        "type": "movie"
+      },
+      {
+        "id": 32051,
+        "posterPath": "/4ezD93ytLd8707j3Qvg53Mpz5ff.jpg",
+        "title": "Race with the Devil",
+        "type": "movie"
+      },
+      {
+        "id": 4858,
+        "posterPath": "/oS5rMuJXwNZZPx0ojhvjgduglD2.jpg",
+        "title": "The Invasion",
+        "type": "movie"
+      },
+      {
+        "id": 448194,
+        "posterPath": "/3ET9MWmIx2ny2KP5mqY9ceb0WxF.jpg",
+        "title": "Pyewacket",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Baz Black"
+    ]
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -71,7 +159,18 @@
     }
   ],
   "id": 1874674,
-  "keywords": [],
+  "keywords": [
+    "ritual",
+    "snowstorm",
+    "wilderness",
+    "dysfunctional family",
+    "cabin",
+    "finland",
+    "snowed in",
+    "family estrangement",
+    "finnish frontier",
+    "will reading"
+  ],
   "languages": [
     {
       "code": "en",
@@ -80,7 +179,7 @@
   ],
   "originalTitle": "Bloodrite",
   "overview": "Four estranged cousins reunite at a remote Finnish cabin to settle their grandfather's will, but as a snowstorm traps them inside, paranoia and buried family secrets awaken a sinister ritual from the past.",
-  "popularity": 0.1901,
+  "popularity": 1.171,
   "posterPath": null,
   "primaryTrailer": null,
   "rating": 0,
@@ -108,7 +207,7 @@
   },
   "releaseDates": {},
   "runtime": 93,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": null,

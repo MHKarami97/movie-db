@@ -60,6 +60,12 @@
       "id": 1830153,
       "name": "Neshe Demir",
       "profilePath": "/bzzeEDVm6AdGHHs0Ru5sP5dGGMz.jpg"
+    },
+    {
+      "character": "Anna Meyer",
+      "id": 5179338,
+      "name": "Olga Prokot",
+      "profilePath": "/qcTPME5eM0eKtLWKZdVCvIHscLV.jpg"
     }
   ],
   "companies": [
@@ -94,7 +100,102 @@
     "imdbId": "tt43704174",
     "wikidataId": "Q140770903"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/yB2FStrCYV59mH2VcAxVkB9KiKA.jpg",
+      "/yN2VorPlBDwFN9UPLbPRQUKFjhG.jpg",
+      "/rDzBYcIG8BIgvaInkGzOm931112.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Jannis Lenz"
+    ],
+    "networks": [],
+    "posters": [
+      "/peTVTtWLux443obGQPpHI052Dqq.jpg",
+      "/1klPxyTxaI062Xl7dDZbZW6CVyy.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 594265,
+        "posterPath": "/kpeieckCWekt8XTzgPylAmcvUt4.jpg",
+        "title": "Teacher",
+        "type": "movie"
+      },
+      {
+        "id": 27090,
+        "posterPath": "/dRTrZLIDiVNj83mUApGsK1jnl2k.jpg",
+        "title": "Zero Day",
+        "type": "movie"
+      },
+      {
+        "id": 19052,
+        "posterPath": "/sHbII8OHz2uoyOpPAVYe0LIJcdN.jpg",
+        "title": "Light It Up",
+        "type": "movie"
+      },
+      {
+        "id": 6072,
+        "posterPath": "/rPmmyspi1MZBItSvfx40qwep8ow.jpg",
+        "title": "One Eight Seven",
+        "type": "movie"
+      },
+      {
+        "id": 172520,
+        "posterPath": "/txjUPHSFoTwO4IYtRkt997c9ABc.jpg",
+        "title": "Coldwater",
+        "type": "movie"
+      },
+      {
+        "id": 1659087,
+        "posterPath": "/9ISjrhA38HpSSGtfiCk8lpziC3K.jpg",
+        "title": "180",
+        "type": "movie"
+      },
+      {
+        "id": 32075,
+        "posterPath": "/6Wx9oZ7WUoootNLv70EDq6nyDqW.jpg",
+        "title": "A Dry White Season",
+        "type": "movie"
+      },
+      {
+        "id": 67530,
+        "posterPath": "/27iADagjEjBvO3Lg10QGmzVSpLf.jpg",
+        "title": "The Lords of Discipline",
+        "type": "movie"
+      },
+      {
+        "id": 12877,
+        "posterPath": "/sCbXlGHmonE3QEOeM7I2PRkG8y6.jpg",
+        "title": "Dead Man's Shoes",
+        "type": "movie"
+      },
+      {
+        "id": 470044,
+        "posterPath": "/2icwBom0t5nmOuZI9FVXF3gkMK0.jpg",
+        "title": "The Hate U Give",
+        "type": "movie"
+      },
+      {
+        "id": 492616,
+        "posterPath": "/uxig1ZvVddzXVRYNOAQ6hKtea80.jpg",
+        "title": "Luce",
+        "type": "movie"
+      },
+      {
+        "id": 15568,
+        "posterPath": "/gPmRGO7iwVRWNd0n5ePWLfSHeuH.jpg",
+        "title": "Gracie",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jannis Lenz",
+      "Alexander Dirninger"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -107,16 +208,49 @@
     }
   ],
   "id": 1470034,
-  "keywords": [],
+  "keywords": [
+    "violence in schools",
+    "school",
+    "viral video",
+    "school bullying",
+    "youth violence"
+  ],
   "languages": [
     {
       "code": "de",
       "name": "German"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Florian Geißelmann",
+      "Anton Petzold",
+      "Mathilda Smidt"
+    ],
+    "awards": "1 win & 1 nomination total",
+    "country": "Austria, Germany",
+    "director": "Jannis Lenz",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt43704174",
+    "imdbRating": 7.7,
+    "imdbVotes": 24,
+    "language": "German",
+    "plot": "A viral video of a student's threats triggers school violence. Three outcasts flee to a forest where their games turn ritualistic and pain offers relief, until past traumas emerge and their relationships shift.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZGE5ZDNmYjQtNjk5NC00YjEyLTljODEtY2MzNWE3NDlkYTU5XkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "runtimeMinutes": 118,
+    "writers": [
+      "Alexander Dirninger",
+      "Jannis Lenz"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Oase",
   "overview": "When a viral video of a student threatening his classmates surfaces online, the school spirals into escalating violence. Crushed by the pressure of teachers and parents, three outcasts take refuge in a nearby forest. There, play hardens into ritual and pain becomes an escape, until old wounds surface and the boundaries between them are redrawn.",
-  "popularity": 1.7392,
+  "popularity": 1.6704,
   "posterPath": "/peTVTtWLux443obGQPpHI052Dqq.jpg",
   "primaryTrailer": {
     "key": "WDvqHqLPGUU",
@@ -156,7 +290,7 @@
     }
   },
   "runtime": 118,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

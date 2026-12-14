@@ -60,6 +60,36 @@
       "id": 4656368,
       "name": "Donna Fletcher",
       "profilePath": null
+    },
+    {
+      "character": "Emily",
+      "id": 1499329,
+      "name": "Lisa Marie DiGiacinto",
+      "profilePath": "/7Xv2w8F0Z37eM4CMHZycVXVsH5e.jpg"
+    },
+    {
+      "character": "Lady Braxton",
+      "id": 61160,
+      "name": "Marina Stephenson Kerr",
+      "profilePath": "/sLEOfwtdFCzpemIhOmpB1xpz6p0.jpg"
+    },
+    {
+      "character": "Leo",
+      "id": 186502,
+      "name": "Alex Poch-Goldin",
+      "profilePath": "/jZqLuJ2EMoZb2HARoCHHJWdcfCc.jpg"
+    },
+    {
+      "character": "Barry",
+      "id": 3342657,
+      "name": "Chase Winnicky",
+      "profilePath": null
+    },
+    {
+      "character": "Bunny",
+      "id": 3391041,
+      "name": "Susan Loewen",
+      "profilePath": "/z3hHyluFhk0BiV4pYaBCqOjpfvq.jpg"
     }
   ],
   "companies": [
@@ -81,14 +111,116 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt38354975"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/3FNQ8ne5HdZQTpyQ2A57KXoZoAj.jpg",
+      "/lxvCTZOJHq20waPZcinLjuaiBpz.jpg",
+      "/ucJO5GK3oj6t4lPeSOA6oNTFIiC.jpg",
+      "/zVgSpCCGuuIeZKra2sqopd3YcAy.jpg",
+      "/p4Jzkh7pZLwx0yAbFzbcgA3bns3.jpg",
+      "/6C04gSfRlnTI7l9NU00DBrIawS2.jpg",
+      "/c8TDogQQMCG9r4QupUK6SDNPLXQ.jpg",
+      "/49unfqdHw9w8UUtNSy9LPAV0Oz6.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Jeff Beesley"
+    ],
+    "homepage": "https://www.hallmarkchannel.com/a-suite-holiday-romance",
+    "networks": [],
+    "posters": [
+      "/srjYgIahAUR78YWpBbbw9orukk9.jpg",
+      "/d8dBMhovVUjJjZO4nmC9svqIu0l.jpg",
+      "/5VTqkMWYVh0DHNaYjRPlvkReGcD.jpg",
+      "/fk1Gi5s3wWula8ggfAb5thAoorz.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 315134,
+        "posterPath": "/9ozs4hUFvbnh24XG86JMWKrQz7P.jpg",
+        "title": "Surprised by Love",
+        "type": "movie"
+      },
+      {
+        "id": 795980,
+        "posterPath": "/50dVUPdEI1qWhiTnIWN3NIZqftn.jpg",
+        "title": "As Luck Would Have It",
+        "type": "movie"
+      },
+      {
+        "id": 971503,
+        "posterPath": "/d6ncfmoJksPy7ApH587XOmHcN5x.jpg",
+        "title": "A Merry Christmas Wish",
+        "type": "movie"
+      },
+      {
+        "id": 690211,
+        "posterPath": "/pBe7UPnqfEsMesPqx4j3pHmfYJr.jpg",
+        "title": "Love on Harbor Island",
+        "type": "movie"
+      },
+      {
+        "id": 1012669,
+        "posterPath": "/xO9hRWjxEGVzwC14QwD28SlYQOM.jpg",
+        "title": "A Prince in Paradise",
+        "type": "movie"
+      },
+      {
+        "id": 1175674,
+        "posterPath": "/p3uZr6keOKa3P5iRdIHeozactwi.jpg",
+        "title": "Coupled Up for Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 775622,
+        "posterPath": "/sIuHSfaYy4LDhOcdW6LNf0EZGzR.jpg",
+        "title": "Snowkissed",
+        "type": "movie"
+      },
+      {
+        "id": 1026941,
+        "posterPath": "/oxA95knlryWfwtR52kb7sKGNSsy.jpg",
+        "title": "Christmas at the Drive-In",
+        "type": "movie"
+      },
+      {
+        "id": 809340,
+        "posterPath": "/oz71mRn4UeiE7wr7KV5mUwsncA3.jpg",
+        "title": "Her Pen Pal",
+        "type": "movie"
+      },
+      {
+        "id": 469736,
+        "posterPath": "/71TVleoftnJgtMti1vYyUVpYxrs.jpg",
+        "title": "Same Time Next Week",
+        "type": "movie"
+      },
+      {
+        "id": 609063,
+        "posterPath": "/80Skb80PWIO752HoyWEAwBBDQnN.jpg",
+        "title": "Sister of the Bride",
+        "type": "movie"
+      },
+      {
+        "id": 1028935,
+        "posterPath": "/5lDOz2zlfiprRYKAWUJRkdSaWhl.jpg",
+        "title": "Holiday Harmony",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Andrea Canning"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -112,11 +244,48 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Jessy Schram",
+      "Dominic Sherwood",
+      "Al Sapienza"
+    ],
+    "country": "United States",
+    "director": "Jeff Beesley",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt38354975",
+    "imdbRating": 6.5,
+    "imdbVotes": 890,
+    "language": "English",
+    "plot": "Writer Sabrina stays at a luxury hotel to ghostwrite a memoir. She meets Ian at the bar and lets him think she's wealthy. He's actually a secretary posing as nobility while managing a royal jewels exhibit.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjliN2FhYzYtOWE0My00MzAxLWJjNzMtMDM1YTlmZDYxMmRiXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "rated": "TV-G",
+    "released": "13 Dec 2025",
+    "runtimeMinutes": 84,
+    "writers": [
+      "Andrea Canning",
+      "Anita Hughes"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "A Suite Holiday Romance",
   "overview": "During Christmas week, Sabrina jumps at the opportunity to ghostwrite a memoir for a famous art dealer at the iconic Grand Fairbanks Hotel in New York City. The week gets complicated when she meets a handsome British visitor at the hotel bar; she thinks he’s a member of the British aristocracy, and he thinks she’s a wealthy hotel guest.",
-  "popularity": 1.376,
+  "popularity": 1.1787,
   "posterPath": "/srjYgIahAUR78YWpBbbw9orukk9.jpg",
-  "rating": 6.8,
+  "primaryTrailer": {
+    "key": "qL9010hemKo",
+    "language": "en",
+    "name": "Trailer",
+    "official": true,
+    "publishedAt": "2025-12-03",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 6.5,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -145,7 +314,7 @@
     }
   },
   "runtime": 84,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -155,12 +324,15 @@
   "videos": [
     {
       "key": "qL9010hemKo",
+      "language": "en",
       "name": "Trailer",
       "official": true,
+      "publishedAt": "2025-12-03",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 12,
+  "voteCount": 18,
   "watchProviders": {
     "GB": {
       "ads": [],
@@ -178,7 +350,23 @@
     },
     "US": {
       "ads": [],
-      "buy": [],
+      "buy": [
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        },
+        {
+          "id": 2,
+          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name": "Apple TV Store"
+        },
+        {
+          "id": 7,
+          "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name": "Fandango At Home"
+        }
+      ],
       "flatrate": [
         {
           "id": 257,
@@ -206,9 +394,31 @@
           "name": "Hallmark TV Amazon Channel"
         }
       ],
-      "free": [],
+      "free": [
+        {
+          "id": 212,
+          "logoPath": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png",
+          "name": "Hoopla"
+        }
+      ],
       "link": "https://www.themoviedb.org/movie/1547925-a-suite-holiday-romance/watch?locale=US",
-      "rent": []
+      "rent": [
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        },
+        {
+          "id": 2,
+          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name": "Apple TV Store"
+        },
+        {
+          "id": 7,
+          "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name": "Fandango At Home"
+        }
+      ]
     }
   }
 }

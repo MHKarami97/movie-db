@@ -63,7 +63,96 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Rocco Mortelliti"
+    ],
+    "networks": [],
+    "posters": [
+      "/8Ao5Ufv1uEbdjwv8lVF137OjNoF.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 684281,
+        "posterPath": "/j2QwbzBQNEw0Wx8ijiCqDZv3TVP.jpg",
+        "title": "Adventures of a Mathematician",
+        "type": "movie"
+      },
+      {
+        "id": 41478,
+        "posterPath": "/gxGOkt6WBhSIdZiQqyVEccRURVv.jpg",
+        "title": "Panther",
+        "type": "movie"
+      },
+      {
+        "id": 13537,
+        "posterPath": "/bIFJ49tk79hiFr9Z6bF6QapTg66.jpg",
+        "title": "Shattered Glass",
+        "type": "movie"
+      },
+      {
+        "id": 1310830,
+        "posterPath": "/gxSkBOfTEOX2f6KhqMFSXf24nMo.jpg",
+        "title": "Fuori",
+        "type": "movie"
+      },
+      {
+        "id": 40113,
+        "posterPath": "/q2npPf6898vk78b20DPpcglyNcA.jpg",
+        "title": "The Pentagon Papers",
+        "type": "movie"
+      },
+      {
+        "id": 245168,
+        "posterPath": "/y706qec117bN2S7XgCs2Yz8jEfv.jpg",
+        "title": "Suffragette",
+        "type": "movie"
+      },
+      {
+        "id": 96714,
+        "posterPath": "/vcGFlMHToPdYLn3ZMUwHsA8FQr0.jpg",
+        "title": "Diaz - Don't Clean Up This Blood",
+        "type": "movie"
+      },
+      {
+        "id": 36362,
+        "posterPath": "/fp1Nx4FASTGldFuQyGXN0HF6Jgk.jpg",
+        "title": "King of Kings",
+        "type": "movie"
+      },
+      {
+        "id": 714968,
+        "posterPath": "/iHCcn6100h2HMWx83OdQtZXuhSR.jpg",
+        "title": "Plan A",
+        "type": "movie"
+      },
+      {
+        "id": 277713,
+        "posterPath": "/loBR4Qm16d0gtaCJ7T1gknMtK4f.jpg",
+        "title": "Sunset Song",
+        "type": "movie"
+      },
+      {
+        "id": 4556,
+        "posterPath": "/vcwa1RqvoYLQIKOA4EjjPNhrkJx.jpg",
+        "title": "Nightwatching",
+        "type": "movie"
+      },
+      {
+        "id": 553087,
+        "posterPath": "/tULZeNNlwLvXPdQpERfrfYyZfTC.jpg",
+        "title": "Oslo",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Rocco Mortelliti"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -76,7 +165,9 @@
     }
   ],
   "id": 1711335,
-  "keywords": [],
+  "keywords": [
+    "le donne di naro"
+  ],
   "languages": [
     {
       "code": "it",
@@ -85,8 +176,9 @@
   ],
   "originalTitle": "Le donne di Naro",
   "overview": "",
-  "popularity": 0.8618,
+  "popularity": 0.7625,
   "posterPath": "/8Ao5Ufv1uEbdjwv8lVF137OjNoF.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -112,7 +204,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,

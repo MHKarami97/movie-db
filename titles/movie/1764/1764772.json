@@ -60,6 +60,48 @@
       "id": 2886699,
       "name": "Alyona Mityushkina",
       "profilePath": "/6HK6oXjH3Ev6O1YzUze8DEJKpzf.jpg"
+    },
+    {
+      "character": "",
+      "id": 2358638,
+      "name": "Yuliya Bashorina",
+      "profilePath": "/wJmGOEEbLR4g2KEoN4nrWG36eaJ.jpg"
+    },
+    {
+      "character": "",
+      "id": 6460104,
+      "name": "Anastasia Kolesina",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6460105,
+      "name": "Ivan Pinzhenin",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6460106,
+      "name": "Yury Medvedev",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 2479424,
+      "name": "Evgeniy Sannikov",
+      "profilePath": "/pqqM92VEHsDiwuSEme7BAq78efn.jpg"
+    },
+    {
+      "character": "",
+      "id": 6460107,
+      "name": "Ivan Solntsev",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6460108,
+      "name": "Sergey Puyda",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -84,7 +126,94 @@
   "externalIds": {
     "imdbId": "tt49654275"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Semyon Serzin"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 283698,
+        "posterPath": "/pSLlzA8bJWaLjrm7F7IAhJiHNVi.jpg",
+        "title": "Hungry Hearts",
+        "type": "movie"
+      },
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 62276,
+        "posterPath": "/ukaoIeNfqXbNM0zvUSaRpPaDJoi.jpg",
+        "title": "Bimmer",
+        "type": "movie"
+      },
+      {
+        "id": 51272,
+        "posterPath": "/zC2vwbgqMDEEg3jbIZZRuNSKF0X.jpg",
+        "title": "Wolfy",
+        "type": "movie"
+      },
+      {
+        "id": 417688,
+        "posterPath": "/aLFt9swGFQpujVXzbj9LWowjX6C.jpg",
+        "title": "Pimp",
+        "type": "movie"
+      },
+      {
+        "id": 442947,
+        "posterPath": "/rGQ5owiGxmY7J2drGNdDKxUFlmy.jpg",
+        "title": "A Gentle Creature",
+        "type": "movie"
+      },
+      {
+        "id": 484889,
+        "posterPath": "/1LgOIQNpTfWKY3wizRrQ6CvNAXK.jpg",
+        "title": "Rise of the Footsoldier 3",
+        "type": "movie"
+      },
+      {
+        "id": 641,
+        "posterPath": "/a1BrBoErndBAYEZZEJaotIJ6CE1.jpg",
+        "title": "Requiem for a Dream",
+        "type": "movie"
+      },
+      {
+        "id": 627076,
+        "posterPath": "/1XixAUZcBhdqxqkDAimbZQcLnHE.jpg",
+        "title": "Savage",
+        "type": "movie"
+      },
+      {
+        "id": 30858,
+        "posterPath": "/5YopFtvwt2hJ8h3pwbl3XzXX3iE.jpg",
+        "title": "Terra Nova",
+        "type": "movie"
+      },
+      {
+        "id": 1636891,
+        "posterPath": "/kQbmqipH7YvmILnB0PF8faOEcUp.jpg",
+        "title": "Mexicali",
+        "type": "movie"
+      },
+      {
+        "id": 9455,
+        "posterPath": "/1Eg34AuZG1jtAvdM8xGHW5jiwCF.jpg",
+        "title": "The Corruptor",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Semyon Serzin"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -102,8 +231,9 @@
   ],
   "originalTitle": "Мороз",
   "overview": "New Year's Eve. Two friends steal a third friend's body from the morgue to bury him according to his wishes, only to find themselves suspended between life and death in a winter forest.",
-  "popularity": 0.8362,
+  "popularity": 0.9861,
   "posterPath": "/hXdtmli3RjPvahU03FcaW2yLpP9.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -129,7 +259,7 @@
   },
   "releaseDates": {},
   "runtime": 75,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

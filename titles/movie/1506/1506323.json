@@ -75,8 +75,8 @@
     },
     {
       "id": 69347,
-      "logoPath": "/s5ctDrB6DlRDhIBsrTi4zdt445k.png",
-      "name": "ITN Distribution"
+      "logoPath": "/sndsVCWCGPIov0GIS59aySOzmNI.png",
+      "name": "ITN Studios"
     },
     {
       "id": 282453,
@@ -92,14 +92,114 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-02-17",
   "externalIds": {
     "imdbId": "tt36364104"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/z7cTNVjhWNmPK7eccS2BCkC1RB0.jpg",
+      "/bPN80eWwrukw6EulhWu7Y3Ha5P4.jpg",
+      "/vAMauk0pL1x6xMhnjoOKekM3KTP.jpg",
+      "/soosJstybtVXRLt4VFXUu9RxxK2.jpg",
+      "/wWZ8FWb5PwvT2yeZSZdBPqzN28G.jpg",
+      "/yBIySAKYj455coHtSraq3jLLSnO.jpg",
+      "/n2WA7SUveWthuCo7e0vATsNhFyV.jpg",
+      "/mOsuWjN8yt3wZjzKZQwyosWEyMx.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Brett Bentman"
+    ],
+    "networks": [],
+    "posters": [
+      "/eV9vdeMqmxOTxz2ELICoHhkbHn6.jpg",
+      "/seitksFHp7bkwohPyRVY3T45fjN.jpg",
+      "/6oH0dYcVeVU3TrNzw8eLdbjJegX.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 70448,
+        "posterPath": "/wagAu4QicH7BqYUg1olO3k0p8O3.jpg",
+        "title": "All About Evil",
+        "type": "movie"
+      },
+      {
+        "id": 576004,
+        "posterPath": "/cnmR5lXN8xLDvvtqMviuRaKavnU.jpg",
+        "title": "Porno",
+        "type": "movie"
+      },
+      {
+        "id": 362105,
+        "posterPath": "/z3qgKFySWDs7vCjMn5gSxGV2fpI.jpg",
+        "title": "R.L. Stine's Monsterville: The Cabinet of Souls",
+        "type": "movie"
+      },
+      {
+        "id": 13534,
+        "posterPath": "/31pWUvnGn8ldxj4O95UuH1SOtLm.jpg",
+        "title": "How to Rob a Bank",
+        "type": "movie"
+      },
+      {
+        "id": 647302,
+        "posterPath": "/3RE9DNBCvuso5OPZPg71ryntNjx.jpg",
+        "title": "Benny Loves You",
+        "type": "movie"
+      },
+      {
+        "id": 2144,
+        "posterPath": "/aIJAjhdMqraB1tkSii9BWuUXd8q.jpg",
+        "title": "One Night at McCool's",
+        "type": "movie"
+      },
+      {
+        "id": 66489,
+        "posterPath": "/Aqrd6imY1SCtHAm5rTQB2pQIIG3.jpg",
+        "title": "Bad",
+        "type": "movie"
+      },
+      {
+        "id": 574284,
+        "posterPath": "/36zt0v54vRmgn1Zgvlfw0azQK9h.jpg",
+        "title": "Harpoon",
+        "type": "movie"
+      },
+      {
+        "id": 27607,
+        "posterPath": "/uGRD9xksz3t4qdOMXcrf6NWtNsO.jpg",
+        "title": "Parents",
+        "type": "movie"
+      },
+      {
+        "id": 158990,
+        "posterPath": "/15SXDNERXh3QEffPxDDbt0DVHij.jpg",
+        "title": "Wrong Cops",
+        "type": "movie"
+      },
+      {
+        "id": 433941,
+        "posterPath": "/f2sMi0iBt44E0M5jmSCaOAnGVZp.jpg",
+        "title": "Dave Made a Maze",
+        "type": "movie"
+      },
+      {
+        "id": 24925,
+        "posterPath": "/c0JZ23O4hKJana9mzC0AxKbS7Ko.jpg",
+        "title": "Night of the Demons 2",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Brett Bentman"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -119,11 +219,20 @@
       "name": "English"
     }
   ],
-  "originalTitle": "Minnie’s Midnight Massacre",
+  "originalTitle": "Minnie's Midnight Massacre",
   "overview": "Steamboat Willie’s first mate, Minnie, goes on a killing spree when seeking revenge against the childhood bullies who tortured her as a teenager.",
-  "popularity": 1.2992,
+  "popularity": 0.5599,
   "posterPath": "/eV9vdeMqmxOTxz2ELICoHhkbHn6.jpg",
-  "rating": 4.8,
+  "primaryTrailer": {
+    "key": "pm0-WFIxzuI",
+    "language": "en",
+    "name": "Minnie's Midnight Massacre (2025) Official Movie Trailer",
+    "official": false,
+    "publishedAt": "2025-10-17",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 4.4,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -152,22 +261,25 @@
     }
   },
   "runtime": 79,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
-  "title": "Minnie’s Midnight Massacre",
+  "title": "Minnie's Midnight Massacre",
   "translations": {},
   "type": "movie",
   "videos": [
     {
       "key": "pm0-WFIxzuI",
+      "language": "en",
       "name": "Minnie's Midnight Massacre (2025) Official Movie Trailer",
       "official": false,
+      "publishedAt": "2025-10-17",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 6,
+  "voteCount": 8,
   "watchProviders": {
     "GB": {
       "ads": [
@@ -227,11 +339,6 @@
           "id": 538,
           "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
           "name": "Plex"
-        },
-        {
-          "id": 2077,
-          "logoPath": "/1gC0K43JMyMtVpqczxvwBp0pkxn.png",
-          "name": "Plex Channel"
         },
         {
           "id": 73,

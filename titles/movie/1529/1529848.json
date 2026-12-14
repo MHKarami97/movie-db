@@ -126,7 +126,106 @@
     "imdbId": "tt19516714",
     "wikidataId": "Q139559584"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/sYggabt9Z7lHsKKp3COxcWR2gsg.jpg",
+      "/2OTVlXTYdmaoNRaDdyki1WBSp2w.jpg",
+      "/d05WzE356Z354BHZGRtkiBqR4dF.jpg",
+      "/kwB9Dks7y1Us8kKH1p1xdBFeaNV.jpg",
+      "/exo4I7jb9FhpZB796YkxGK5sOS1.jpg",
+      "/47p5K6nbERtDJqGaTrkOeLhSHIy.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Sara Ishaq"
+    ],
+    "networks": [],
+    "posters": [
+      "/mjVLFpOWqHVqBCt6IuSI9K6AK31.jpg",
+      "/36RdAFgWYgVAXtSRMCnxuWyGMJA.jpg",
+      "/bGy1XkViKWvdckbfuAT521HkoJG.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 615466,
+        "posterPath": "/4QIpIHoYdlt9ekD6mSIxe0FylpR.jpg",
+        "title": "All Together Now",
+        "type": "movie"
+      },
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 333367,
+        "posterPath": "/eCMOtpzERbm065R03t8XbD5oogn.jpg",
+        "title": "Sky",
+        "type": "movie"
+      },
+      {
+        "id": 113294,
+        "posterPath": "/wrsIUs4esWv3oncNpRI4ERon4bF.jpg",
+        "title": "Fast Girls",
+        "type": "movie"
+      },
+      {
+        "id": 29989,
+        "posterPath": "/lRKQ0CXJF1cIO1kc2XqdWptbaAX.jpg",
+        "title": "Skin",
+        "type": "movie"
+      },
+      {
+        "id": 467433,
+        "posterPath": "/4DwBNsU23aI3A83Mtpj2QDmmXAH.jpg",
+        "title": "A Question of Faith",
+        "type": "movie"
+      },
+      {
+        "id": 15397,
+        "posterPath": "/cPoiPR15ylyBCNIr9zmUAzEb1Jm.jpg",
+        "title": "I Am David",
+        "type": "movie"
+      },
+      {
+        "id": 460064,
+        "posterPath": "/5L9bDg7f3AycCagYwgwaKa52yKe.jpg",
+        "title": "Edie",
+        "type": "movie"
+      },
+      {
+        "id": 422619,
+        "posterPath": "/nTd0PBJkA1HLM9yImDnRZDzGAwb.jpg",
+        "title": "Jonathan",
+        "type": "movie"
+      },
+      {
+        "id": 22477,
+        "posterPath": "/gTsFkvUt9wrGOZh6JNDSFd2LIBT.jpg",
+        "title": "September",
+        "type": "movie"
+      },
+      {
+        "id": 28932,
+        "posterPath": "/yiqQHB0vZg9O6z7VvAefV3fSPqX.jpg",
+        "title": "F.I.S.T.",
+        "type": "movie"
+      },
+      {
+        "id": 88875,
+        "posterPath": "/hFGpoV5hDewXyBvjd44ajO58Sxw.jpg",
+        "title": "The Effect of Gamma Rays on Man-in-the-Moon Marigolds",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Sara Ishaq",
+      "Nadia Eliewat"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -144,8 +243,17 @@
   ],
   "originalTitle": "المحطّة",
   "overview": "As Layal runs a women-only fuel station in a segregated war-torn town, she is faced with her 12-year-old brother’s growing desire to break free and become a ‘man’. When Layal’s estranged sister unexpectedly shows up with a proposition for their brother, the siblings’ relationship is put to the test.",
-  "popularity": 0.5129,
-  "posterPath": "/36RdAFgWYgVAXtSRMCnxuWyGMJA.jpg",
+  "popularity": 0.5161,
+  "posterPath": "/mjVLFpOWqHVqBCt6IuSI9K6AK31.jpg",
+  "primaryTrailer": {
+    "key": "UZe4clOgCnQ",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-09-23",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -175,7 +283,7 @@
     }
   },
   "runtime": 112,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -185,8 +293,11 @@
   "videos": [
     {
       "key": "UZe4clOgCnQ",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-09-23",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

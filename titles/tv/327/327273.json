@@ -345,7 +345,7 @@
         "name": "Episode 38",
         "overview": "",
         "stillPath": null,
-        "voteAverage": 0
+        "voteAverage": 1
       },
       {
         "airDate": "2026-11-16",
@@ -496,7 +496,108 @@
   "externalIds": {
     "imdbId": "tt43635088"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [
+      "Phathutshedzo Makwarela",
+      "Gwydion Beynon"
+    ],
+    "directors": [],
+    "episodesCount": 56,
+    "lastAirDate": "2026-10-19",
+    "networks": [
+      "Netflix",
+      "e.tv"
+    ],
+    "posters": [
+      "/xW8iMCoNwj6EfwuSqWrWZzJTaCw.jpg",
+      "/6J7bt52qGL1bqTKfbtL080oDprM.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 95004,
+        "posterPath": "/l0u0L1ekz6VVBvbZDWM1XizNEes.jpg",
+        "title": "Tyler Perry's The Oval",
+        "type": "tv"
+      },
+      {
+        "id": 881,
+        "posterPath": "/7Zm7epVFEovMEVLpM6FvrjhaNXn.jpg",
+        "title": "Days of Our Lives",
+        "type": "tv"
+      },
+      {
+        "id": 1054,
+        "posterPath": "/5h58tbqpUhpdiQR1i4FawKWOidh.jpg",
+        "title": "The Young and the Restless",
+        "type": "tv"
+      },
+      {
+        "id": 76818,
+        "posterPath": "/kr2VHCPjn4JHE5GDfdvep5iQzLF.jpg",
+        "title": "Chicken Girls",
+        "type": "tv"
+      },
+      {
+        "id": 875,
+        "posterPath": "/kH9Tckw1g5awe8kPPnMKDoxr5AC.jpg",
+        "title": "Guiding Light",
+        "type": "tv"
+      },
+      {
+        "id": 1021,
+        "posterPath": "/ahqMUNIUeGIBQSkShEV32085IFZ.jpg",
+        "title": "Casualty",
+        "type": "tv"
+      },
+      {
+        "id": 309798,
+        "posterPath": "/fhpa8B6USatHybK04XBbPAB6Mlz.jpg",
+        "title": "My Brilliant Career",
+        "type": "tv"
+      },
+      {
+        "id": 61733,
+        "posterPath": "/gTrzYR6gWMhQ8yINW9JCLeoJHvf.jpg",
+        "title": "Empire",
+        "type": "tv"
+      },
+      {
+        "id": 2354,
+        "posterPath": "/vn0eKMiG69bhQtxb7qLRo8SSqu5.jpg",
+        "title": "Home and Away",
+        "type": "tv"
+      },
+      {
+        "id": 6467,
+        "posterPath": "/x8ic33t4NurJul1oXmvKwKtWH28.jpg",
+        "title": "Chicago Hope",
+        "type": "tv"
+      },
+      {
+        "id": 1948,
+        "posterPath": "/AfqQ4lZAi9LWyhnHm3VCpm2hLpB.jpg",
+        "title": "Degrassi",
+        "type": "tv"
+      },
+      {
+        "id": 2327,
+        "posterPath": "/arT93dBemanftfWTcf9I0JRIlxU.jpg",
+        "title": "Dawson's Creek",
+        "type": "tv"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "alwaysfree",
+        "content": "Its an \"ok\" family drama, I really like the idea since it is like the followup of Scandal but its just not it... Sindi Dlathu and S'dumo Mtshali going head to head is exactly the kind of drama you'd want from this. But man, the writing just isn't there yet. It watches quite stale and boring and although I love the actors and I'll always rate them high, having good actors doesnt help the bloody script.",
+        "url": "https://www.themoviedb.org/review/6aa700969725fcd094c17e9f"
+      }
+    ],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [
     {
@@ -513,7 +614,9 @@
     }
   ],
   "id": 327273,
-  "keywords": [],
+  "keywords": [
+    "the four of us 2026"
+  ],
   "languages": [
     {
       "code": "en",
@@ -525,18 +628,18 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-26",
-    "episodeNumber": 36,
-    "id": 7813489,
-    "name": "Episode 36",
+    "airDate": "2026-12-21",
+    "episodeNumber": 44,
+    "id": 7813497,
+    "name": "Episode 44",
     "overview": "",
     "seasonNumber": 1
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-02",
-    "episodeNumber": 37,
-    "id": 7813490,
-    "name": "Episode 37",
+    "airDate": "2026-12-28",
+    "episodeNumber": 45,
+    "id": 7813498,
+    "name": "Episode 45",
     "overview": "",
     "seasonNumber": 1
   },
@@ -559,9 +662,18 @@
   "omdbCheckedAt": 1797133486846,
   "originalTitle": "The Four of Us",
   "overview": "The Four of Us is a South African telenovela which is a family drama centred on the influential Dhlomo family in which old wounds, power struggles and long-held resentments threaten to tear the family apart. After their father's death, siblings Bobbi and Busani Dhlomo battle for wealth, power and control of their family legacy.",
-  "popularity": 4.0783,
+  "popularity": 5.443,
   "posterPath": "/xW8iMCoNwj6EfwuSqWrWZzJTaCw.jpg",
-  "rating": 9,
+  "primaryTrailer": {
+    "key": "MslHZDNRtUQ",
+    "language": "en",
+    "name": "OFFICIAL TRAILER | THE FOUR OF US",
+    "official": false,
+    "publishedAt": "2026-06-22T10:56:01.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 9.5,
   "regionGaps": {
     "AE": {
       "digitalDate": "2026-06-29",
@@ -599,7 +711,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2026-06-29",
@@ -619,17 +731,23 @@
   "videos": [
     {
       "key": "lO1lMPzh4Zs",
+      "language": "en",
       "name": "The Four Of Us Extended Launch Trailer",
       "official": false,
+      "publishedAt": "2026-06-23T09:08:35.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "MslHZDNRtUQ",
+      "language": "en",
       "name": "OFFICIAL TRAILER | THE FOUR OF US",
       "official": false,
+      "publishedAt": "2026-06-22T10:56:01.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 1,
+  "voteCount": 2,
   "watchProviders": {}
 }

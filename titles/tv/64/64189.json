@@ -153,7 +153,58 @@
     "imdbId": "tt0313106",
     "wikidataId": "Q1959985"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Eduard Baumgartner"
+    ],
+    "episodesCount": 770,
+    "lastAirDate": "2026-06-05",
+    "networks": [
+      "NDR Fernsehen"
+    ],
+    "posters": [
+      "/sSPxd2VJkwYeqsAJJXUNe9b8k6v.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 82873,
+        "posterPath": "/sBix25bie9UQFzbarN51DpFO5ky.jpg",
+        "title": "The Kelly Clarkson Show",
+        "type": "tv"
+      },
+      {
+        "id": 2225,
+        "posterPath": "/oZ7fBwLRgKYyJcliFOfp03xv6Mk.jpg",
+        "title": "Who Wants to Be a Millionaire?",
+        "type": "tv"
+      },
+      {
+        "id": 64711,
+        "posterPath": "/qCSXMlSNtgqTkrAYzK9dWPS7hHR.jpg",
+        "title": "StarTalk with Neil deGrasse Tyson",
+        "type": "tv"
+      },
+      {
+        "id": 46732,
+        "posterPath": "/nwcFFwWc0CYKW95ytYQqtC5D3sa.jpg",
+        "title": "MTV Video Music Awards",
+        "type": "tv"
+      },
+      {
+        "id": 259383,
+        "posterPath": "/hLEfmXVsChXKRA8Kxb5J37IhDgr.jpg",
+        "title": "Cobra Kai: Inside the Dojo",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 48,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -200,8 +251,9 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "NDR Talk Show",
   "overview": "",
-  "popularity": 97.7988,
+  "popularity": 38.8383,
   "posterPath": "/iDyRo1jkDP17uvZfUcw44WRWudc.jpg",
+  "primaryTrailer": null,
   "rating": 6.6,
   "regionGaps": {
     "AE": {
@@ -240,7 +292,7 @@
     }
   },
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2023-12-22",

@@ -2,13 +2,13 @@
   "backdropPath": null,
   "cast": [
     {
-      "character": "",
+      "character": "Darius",
       "id": 1413997,
       "name": "Giedrius Savickas",
       "profilePath": "/dWVEWW6bCZ23rZAscjjDRBPntpF.jpg"
     },
     {
-      "character": "",
+      "character": "Kostas",
       "id": 6692293,
       "name": "Mykolas Nebilevičius",
       "profilePath": null
@@ -60,6 +60,12 @@
       "id": 1692426,
       "name": "Gabrielė Malinauskaitė",
       "profilePath": "/e43eclPfLy687ivs37qIV46T0O5.jpg"
+    },
+    {
+      "character": "",
+      "id": 5864062,
+      "name": "Benas Lastauskas",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -76,17 +82,119 @@
     }
   ],
   "digitalDate": null,
-  "externalIds": {},
-  "fetchedAt": 1795475598522,
+  "externalIds": {
+    "imdbId": "tt52569906"
+  },
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Robertas Kuliūnas"
+    ],
+    "networks": [],
+    "posters": [
+      "/xRR8vnn1UxkS7vLzN2uwdrR77qs.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 876825,
+        "posterPath": "/fTP28OF0SlRRyng0QX3ekzCPFgW.jpg",
+        "title": "I Love My Dad",
+        "type": "movie"
+      },
+      {
+        "id": 1398050,
+        "posterPath": "/hHbzSzjJnmcq02l2razSScBEVBf.jpg",
+        "title": "Driver's Ed",
+        "type": "movie"
+      },
+      {
+        "id": 133790,
+        "posterPath": "/AtzfH2YCWVjyk3XjQqzLtUuZXEG.jpg",
+        "title": "Clear History",
+        "type": "movie"
+      },
+      {
+        "id": 648579,
+        "posterPath": "/aqhLeieyTpTUKPOfZ3jzo2La0Mq.jpg",
+        "title": "The Unbearable Weight of Massive Talent",
+        "type": "movie"
+      },
+      {
+        "id": 862551,
+        "posterPath": "/bkjPoisqAavXUvtoirxTEcLLQyI.jpg",
+        "title": "Me Time",
+        "type": "movie"
+      },
+      {
+        "id": 521844,
+        "posterPath": "/pUeMpXt2iJIevr8qWq81tpacL2R.jpg",
+        "title": "The Wedding Year",
+        "type": "movie"
+      },
+      {
+        "id": 17159,
+        "posterPath": "/irVU3PHIdg36Rh8tSKnKCdmHLEO.jpg",
+        "title": "Eddie Murphy Raw",
+        "type": "movie"
+      },
+      {
+        "id": 582570,
+        "posterPath": "/ztGSEcowBoHyRwcK0s5kIKVVXwy.jpg",
+        "title": "Sextuplets",
+        "type": "movie"
+      },
+      {
+        "id": 598133,
+        "posterPath": "/rYUbFhuHc13cET2PSrevbVC92y8.jpg",
+        "title": "The F**k-It List",
+        "type": "movie"
+      },
+      {
+        "id": 1662958,
+        "posterPath": "/7HDsSxJ4Vve54cNmpk7Qtmai77n.jpg",
+        "title": "Louis C.K.: Ridiculous",
+        "type": "movie"
+      },
+      {
+        "id": 14166,
+        "posterPath": "/oTbmRS9OBqACIlgRkTqHIc1n6lO.jpg",
+        "title": "Pretty Persuasion",
+        "type": "movie"
+      },
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Benas Lastauskas"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comedy"
+    }
+  ],
   "id": 1840554,
   "keywords": [],
-  "languages": [],
-  "originalTitle": "Dad",
-  "overview": "",
-  "popularity": 1.4349,
-  "posterPath": null,
+  "languages": [
+    {
+      "code": "lt",
+      "name": "Lithuanian"
+    }
+  ],
+  "originalTitle": "Tėvas",
+  "overview": "What happens when Darius, a Kaunas resident who has separated from his wife, is left with his teenage son, whose broccoli-style haircut clearly suggests that Vilnius has snatched him away?",
+  "popularity": 1.2468,
+  "posterPath": "/xRR8vnn1UxkS7vLzN2uwdrR77qs.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -111,8 +219,8 @@
     }
   },
   "releaseDates": {},
-  "runtime": null,
-  "schemaVersion": 2,
+  "runtime": 95,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": null,

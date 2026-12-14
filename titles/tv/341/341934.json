@@ -1,5 +1,5 @@
 {
-  "backdropPath": "/za1fXitSSZqQ5s2kMriDBIJx3dG.jpg",
+  "backdropPath": "/6qCGEFHo6DQbDhjM2RvA9I97Qfw.jpg",
   "cast": [
     {
       "character": "Naru Shintani",
@@ -18,13 +18,57 @@
       "id": 1723012,
       "name": "Karen Otomo",
       "profilePath": "/qyL1ijHCXuuv9HK9GHQERzfUmCN.jpg"
+    },
+    {
+      "character": "Ken Miyoshi",
+      "id": 3142123,
+      "name": "Rintaro Hachimura",
+      "profilePath": "/mROU3bRZOjiBQwiCJKOg3LrEzon.jpg"
+    },
+    {
+      "character": "Maki Fukazawa",
+      "id": 4165773,
+      "name": "Shunya Asano",
+      "profilePath": "/bA51Bn99TkKnhsrKdMKiUby3aQt.jpg"
+    },
+    {
+      "character": "Arita Shiori",
+      "id": 2331239,
+      "name": "Sora Tamaki",
+      "profilePath": "/84tQ38WQ6XyeRm0brKtCAfdSpPy.jpg"
+    },
+    {
+      "character": "Wataru Akutsu",
+      "id": 2627922,
+      "name": "Satoshi Mitsu",
+      "profilePath": "/oAOf0m6aA1px2CwWckICo5iaYy6.jpg"
     }
   ],
-  "companies": [],
+  "companies": [
+    {
+      "id": 39804,
+      "logoPath": "/bT7wDgMpeT7EAewYfWIHs3gWNYE.png",
+      "name": "AOI Pro."
+    },
+    {
+      "id": 139214,
+      "logoPath": "/1aHsO2tVEdJfIBYCy0G4VpWYDY8.png",
+      "name": "Kakao Entertainment"
+    },
+    {
+      "id": 3341,
+      "logoPath": "/dTG5dXE1kU2mpmL9BNnraffckLU.png",
+      "name": "Fuji Television Network"
+    }
+  ],
   "countries": [
     {
       "code": "JP",
       "name": "Japan"
+    },
+    {
+      "code": "KR",
+      "name": "South Korea"
     }
   ],
   "digitalDate": "2026-12-25",
@@ -35,7 +79,7 @@
         "episodeNumber": 1,
         "name": "Episode 1",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/jw2Ekn6Zac4RmHWtK9e9uoef46s.jpg",
         "voteAverage": 0
       },
       {
@@ -113,7 +157,112 @@
     ]
   },
   "externalIds": {},
-  "fetchedAt": 1794596645770,
+  "extra": {
+    "backdrops": [
+      "/6qCGEFHo6DQbDhjM2RvA9I97Qfw.jpg",
+      "/jPQ9JLWXGg9UCL3SzBmBKkIhUUf.jpg",
+      "/jGvavi88wDIJTOtuhoYvFmZZt8e.jpg",
+      "/u3VsZDWcXeM8XcieF6NoJ9X1EWy.jpg",
+      "/1zIHs0DOM12S7iOwYagxUrGav1t.jpg",
+      "/bhOK8eqhke26vF71rv1H1U9s7EI.jpg",
+      "/8Yz111ND2ovHr9RMDgVEcfHTZM7.jpg",
+      "/nfi3758qVmdPugjRXy8yRA67aam.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Junichi Kanai"
+    ],
+    "episodesCount": 10,
+    "homepage": "https://www.fujitv.co.jp/aquaman/",
+    "networks": [
+      "FOD"
+    ],
+    "posters": [
+      "/79wAFuS0CqoZo8yx4eAWVFQxbuy.jpg",
+      "/y5Au2td2XqEQo5nC3ratemNQUvY.jpg",
+      "/bHrpdwmAVZqhHqG1i1QDtyrHmQH.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1454,
+        "posterPath": "/y5GNX1FGJ59ID8HU0RuGYLOLDzN.jpg",
+        "title": "Hero",
+        "type": "tv"
+      },
+      {
+        "id": 202162,
+        "posterPath": "/iqJpQPAKZq73wIex5f0bSZkYfoT.jpg",
+        "title": "The Clearing",
+        "type": "tv"
+      },
+      {
+        "id": 90399,
+        "posterPath": "/yZR31jvMgGwG4i0Z6Jee2iRUHyI.jpg",
+        "title": "Ambitions",
+        "type": "tv"
+      },
+      {
+        "id": 100575,
+        "posterPath": "/c2sBZga1A6cQnKfsDjSXddhmkad.jpg",
+        "title": "Tyler Perry's Ruthless",
+        "type": "tv"
+      },
+      {
+        "id": 16069,
+        "posterPath": "/2YJhTPN8rcjtq8uTgl690moiFi7.jpg",
+        "title": "Tokyo Love Story",
+        "type": "tv"
+      },
+      {
+        "id": 262848,
+        "posterPath": "/oVl01a7R8rfmWrolWtrlPXYQqzj.jpg",
+        "title": "Unchosen",
+        "type": "tv"
+      },
+      {
+        "id": 95550,
+        "posterPath": "/w8PSu4Mdqihe9gYjfqKDya0krhh.jpg",
+        "title": "SING \"YESTERDAY\" FOR ME",
+        "type": "tv"
+      },
+      {
+        "id": 51537,
+        "posterPath": "/pkl24FjCH9o2THRLebDA0GRD7Dy.jpg",
+        "title": "Life on Top",
+        "type": "tv"
+      },
+      {
+        "id": 116761,
+        "posterPath": "/ebXgoq33gsIC3ULeX53gZKN86No.jpg",
+        "title": "Julia",
+        "type": "tv"
+      },
+      {
+        "id": 38242,
+        "posterPath": "/ewWvv9eV3cRdBudojaF6FiqtqX2.jpg",
+        "title": "The Great White Tower",
+        "type": "tv"
+      },
+      {
+        "id": 130464,
+        "posterPath": "/tc5c5X1ZbJx5guaQUo1Xqt24S8z.jpg",
+        "title": "Tell Me Lies",
+        "type": "tv"
+      },
+      {
+        "id": 130842,
+        "posterPath": "/aHl6HgHcFLfe68E7uiq8NRDCXOv.jpg",
+        "title": "The Newsreader",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": [
+      "Erika Seki"
+    ]
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -122,7 +271,12 @@
     }
   ],
   "id": 341934,
-  "keywords": [],
+  "keywords": [
+    "friendship",
+    "friends to lovers",
+    "based on webcomic or webtoon",
+    "boys' love (bl)"
+  ],
   "languages": [
     {
       "code": "ja",
@@ -140,8 +294,9 @@
   },
   "originalTitle": "アクアマン",
   "overview": "Bound by childhood trauma and an unspoken pact of loyalty, three close friends enter university believing their bond is unbreakable. As past pain, adult anxieties, and colliding dreams surface, hidden sides of each other come to light, forcing Naru, Kazunari, and Sora to confront the shifting lines between friendship, love, and the future they want to build.",
-  "popularity": 3.6861,
-  "posterPath": null,
+  "popularity": 3.614,
+  "posterPath": "/79wAFuS0CqoZo8yx4eAWVFQxbuy.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -180,18 +335,18 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2026-12-25",
-      "episodeCount": 1,
+      "episodeCount": 10,
       "name": "Season 1",
       "overview": "",
-      "posterPath": null,
+      "posterPath": "/79wAFuS0CqoZo8yx4eAWVFQxbuy.jpg",
       "seasonNumber": 1
     }
   ],
-  "status": "Planned",
+  "status": "Returning Series",
   "tagline": "",
   "theatricalDate": null,
   "title": "Aquaman",

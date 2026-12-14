@@ -1,6 +1,13 @@
 {
   "backdropPath": "/rTJRtwFPUQKpbvY8PRVQJ7lENlS.jpg",
-  "cast": [],
+  "cast": [
+    {
+      "character": "Self - Host",
+      "id": 1491547,
+      "name": "Rudi Cerne",
+      "profilePath": "/5YssyKokqTmeojhtZZrGuoKcFUe.jpg"
+    }
+  ],
   "companies": [
     {
       "id": 36367,
@@ -15,16 +22,8 @@
   ],
   "countries": [
     {
-      "code": "CH",
-      "name": "Switzerland"
-    },
-    {
       "code": "DE",
       "name": "Germany"
-    },
-    {
-      "code": "AT",
-      "name": "Austria"
     }
   ],
   "digitalDate": "1967-10-20",
@@ -117,6 +116,30 @@
         "overview": "",
         "stillPath": null,
         "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-04",
+        "episodeNumber": 12,
+        "name": "Episode 12",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-18",
+        "episodeNumber": 13,
+        "name": "Episode 13",
+        "overview": "",
+        "stillPath": "/dvRg1jnbZSIFTRY2cKj615M99GT.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-09",
+        "episodeNumber": 14,
+        "name": "Episode 14",
+        "overview": "",
+        "stillPath": "/pcM6ahBc4LImlzYIoG6hUdVl6V5.jpg",
+        "voteAverage": 0
       }
     ]
   },
@@ -125,7 +148,106 @@
     "imdbId": "tt0131157",
     "wikidataId": "Q421941"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/rTJRtwFPUQKpbvY8PRVQJ7lENlS.jpg",
+      "/jnuibHN3b5uuEFlsFC1I7EZ4sQo.jpg",
+      "/mzIdA6j3JoozyitiT8h91mBQ5Si.jpg"
+    ],
+    "creators": [
+      "Eduard Zimmermann"
+    ],
+    "directors": [],
+    "episodesCount": 642,
+    "lastAirDate": "2026-10-07",
+    "networks": [
+      "ZDF"
+    ],
+    "posters": [
+      "/gvKZqiC0rucTNJE56P08XKhZpw3.jpg",
+      "/wxI34rGIGXTBRfh6jWZGs8wciRh.jpg",
+      "/8IxgdnkZA106wK2Ysn8rQbK0JTS.jpg",
+      "/c0rQSQVkoN6axuRVZdMdUKM0AN8.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1802,
+        "posterPath": "/7ICJgQPSkf7ppVBD15teVuEL9iD.jpg",
+        "title": "America's Most Wanted",
+        "type": "tv"
+      },
+      {
+        "id": 12323,
+        "posterPath": "/x6t4LPGYdCLqsdijZqSOxzic3Tj.jpg",
+        "title": "Beyond Belief: Fact or Fiction",
+        "type": "tv"
+      },
+      {
+        "id": 68430,
+        "posterPath": "/2I2KNf7jZhtkuVVTCqdIgGiNmlI.jpg",
+        "title": "Live PD",
+        "type": "tv"
+      },
+      {
+        "id": 7439,
+        "posterPath": "/5683XdmIsxAICOtXEvcUUwe6FPd.jpg",
+        "title": "Banged Up Abroad",
+        "type": "tv"
+      },
+      {
+        "id": 1478,
+        "posterPath": "/63tzS2P1B7FQD8MJFoKmvUYK9hz.jpg",
+        "title": "The F Word",
+        "type": "tv"
+      },
+      {
+        "id": 86845,
+        "posterPath": "/wymPX91jNHS52v1tPeDggpryyFu.jpg",
+        "title": "Paranormal Caught on Camera",
+        "type": "tv"
+      },
+      {
+        "id": 135134,
+        "posterPath": "/gtsiHTu8aCBkL9qYXefmCEfAEYB.jpg",
+        "title": "Wild Crime",
+        "type": "tv"
+      },
+      {
+        "id": 49297,
+        "posterPath": "/faMFGFfNVfoyFRzEW9xODCtatj7.jpg",
+        "title": "The Incredible Dr. Pol",
+        "type": "tv"
+      },
+      {
+        "id": 113888,
+        "posterPath": "/6oAz8SXfhAUYN3Dqxcj4vXK6DJm.jpg",
+        "title": "Trafficked with Mariana van Zeller",
+        "type": "tv"
+      },
+      {
+        "id": 274820,
+        "posterPath": "/liKrPPwkZFE4EZPVoVKzXWDNG6R.jpg",
+        "title": "Cold Case: Who Killed JonBenét Ramsey",
+        "type": "tv"
+      },
+      {
+        "id": 78,
+        "posterPath": "/xj9zonhdomfBpEhZQmAON5u3CiB.jpg",
+        "title": "Dateline",
+        "type": "tv"
+      },
+      {
+        "id": 126929,
+        "posterPath": "/65Bs500TJ84QcgLQNBGmoWHtlna.jpg",
+        "title": "Welcome to Wrexham",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 60,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -150,10 +272,10 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-07",
-    "episodeNumber": 11,
-    "id": 7927990,
-    "name": "Episode 11",
+    "airDate": "2026-12-09",
+    "episodeNumber": 14,
+    "id": 8160951,
+    "name": "Episode 14",
     "overview": "",
     "seasonNumber": 60
   },
@@ -183,8 +305,9 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "Aktenzeichen XY… ungelöst",
   "overview": "Aktenzeichen XY … ungelöst is a German television programme broadcast since October 1967 on ZDF that aims to combat and solve crimes. Until 2003 it was produced in co-operation with the Austrian public service broadcaster ORF and Schweizer Fernsehen, a division of the Swiss public broadcaster SRG SSR idée suisse. It was the basis for the BBC show Crimewatch, the Dutch show Opsporing Verzocht and its US equivalent America's Most Wanted.",
-  "popularity": 23.4945,
+  "popularity": 23.5243,
   "posterPath": "/gvKZqiC0rucTNJE56P08XKhZpw3.jpg",
+  "primaryTrailer": null,
   "rating": 8,
   "regionGaps": {
     "AE": {
@@ -222,12 +345,12 @@
       "tv": "1967-10-20"
     }
   },
-  "runtime": 90,
-  "schemaVersion": 2,
+  "runtime": null,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1997-10-18",
-      "episodeCount": 31,
+      "episodeCount": 32,
       "name": "Specials",
       "overview": "",
       "posterPath": null,
@@ -242,7 +365,7 @@
       "seasonNumber": 1
     },
     {
-      "airDate": "1968-01-09",
+      "airDate": "1968-01-19",
       "episodeCount": 10,
       "name": "Season 2",
       "overview": "",
@@ -707,10 +830,10 @@
     },
     {
       "airDate": "2026-01-21",
-      "episodeCount": 11,
+      "episodeCount": 14,
       "name": "Season 60",
       "overview": "",
-      "posterPath": null,
+      "posterPath": "/3nVkjPJ7TgQsX3dXImppyQd4AeM.jpg",
       "seasonNumber": 60
     }
   ],

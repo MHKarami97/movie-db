@@ -46,7 +46,103 @@
     "imdbId": "tt38693208",
     "wikidataId": "Q140693143"
   },
-  "fetchedAt": 1796307586570,
+  "extra": {
+    "backdrops": [
+      "/ua9sTGB98LpqSUTug5KAqkhJ3iM.jpg",
+      "/fGlwe8iw8THLIK63VV3yyutiS1Z.jpg",
+      "/aESFzxOORmCalkKz6nuI95zgx1L.jpg",
+      "/rgNYxGae7OZljV1dBGiWkwghU4Z.jpg",
+      "/rsAPxxp6i46s37IUSfpk1Cgvp2V.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Massoud Bakhshi"
+    ],
+    "networks": [],
+    "posters": [
+      "/fq5vJj0W7i4IiHWyqkmmDtyNqcT.jpg",
+      "/ffUJGonMxO4GxRoPue9cuRE6uyV.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 38868,
+        "posterPath": "/uzt9AkMIxm84IStnjU1hB4o3bWG.jpg",
+        "title": "A Decade Under the Influence",
+        "type": "movie"
+      },
+      {
+        "id": 1114590,
+        "posterPath": "/mybL2Hd3PvsY7Qyjf7W6BKsoECu.jpg",
+        "title": "Anna Nicole Smith: You Don't Know Me",
+        "type": "movie"
+      },
+      {
+        "id": 1723460,
+        "posterPath": "/9CmyFXKqQRVbGGxyJE6kp7fhrHa.jpg",
+        "title": "A Toxic Love Story",
+        "type": "movie"
+      },
+      {
+        "id": 1400780,
+        "posterPath": "/5AFbcDGT78cLZTyHTSDBohczjuO.jpg",
+        "title": "Come See Me in the Good Light",
+        "type": "movie"
+      },
+      {
+        "id": 21710,
+        "posterPath": "/26KoTqt7297hMcyU98hzlENhZJc.jpg",
+        "title": "Fuck",
+        "type": "movie"
+      },
+      {
+        "id": 1739206,
+        "posterPath": "/bUWHsZqPiYl8GwxhXA1nCdKRZbn.jpg",
+        "title": "Untold Mr. T: I Pity the Fool",
+        "type": "movie"
+      },
+      {
+        "id": 653723,
+        "posterPath": "/cuvt3ImM3wQdijib7OeIH48uRfQ.jpg",
+        "title": "Boys State",
+        "type": "movie"
+      },
+      {
+        "id": 1015356,
+        "posterPath": "/qxzaYYRAH6gZoyJlnajCvYeL6Ms.jpg",
+        "title": "To Kill a Tiger",
+        "type": "movie"
+      },
+      {
+        "id": 28900,
+        "posterPath": "/vmayq2Waak7cqmDLNYnB1lzxEiu.jpg",
+        "title": "Halloween: 25 Years of Terror",
+        "type": "movie"
+      },
+      {
+        "id": 145075,
+        "posterPath": "/4fEGbifqB9rwN5LYiCjEMeIfLxZ.jpg",
+        "title": "Homework",
+        "type": "movie"
+      },
+      {
+        "id": 574638,
+        "posterPath": "/ixxELBgYj9OH8hz0XCrcZOJpIx9.jpg",
+        "title": "Rolling Thunder Revue: A Bob Dylan Story by Martin Scorsese",
+        "type": "movie"
+      },
+      {
+        "id": 508003,
+        "posterPath": "/bc5kAqhNfLitH7zMlLvLRbxV0xD.jpg",
+        "title": "McQueen",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Massoud Bakhshi"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -62,10 +158,31 @@
       "name": "Persian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Mahya",
+      "Maleka",
+      "Zahra"
+    ],
+    "country": "Austria, France, Germany, Iran",
+    "director": "Massoud Bakhshi",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Documentary"
+    ],
+    "imdbId": "tt38693208",
+    "language": "Persian",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTVjYTgxYzMtMWY0OS00NmY5LWJlMTUtNjk2OTg0OGM3ZWIwXkEyXkFqcGc@._V1_SX300.jpg",
+    "runtimeMinutes": 77,
+    "writers": [],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "سه خواهر",
   "overview": "Growing up in Tehran, a capital of the 21st century... From 2007 to 2025, within a loving family, eighteen years in the life of three sisters, from their early childhood to their daily lives as young women in search of freedom. Brought up in the traditional way, witnessing the struggles of a youth in perpetual movement, what is their future in today's Iranian society?",
-  "popularity": 0.8032,
+  "popularity": 0.8807,
   "posterPath": "/ffUJGonMxO4GxRoPue9cuRE6uyV.jpg",
+  "primaryTrailer": null,
   "rating": 6.8,
   "regionGaps": {
     "AE": {
@@ -91,7 +208,7 @@
   },
   "releaseDates": {},
   "runtime": 78,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

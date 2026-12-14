@@ -53,13 +53,25 @@
       "character": "Laura (Auxiliar clínica)",
       "id": 4847621,
       "name": "Julia Martínez",
-      "profilePath": "/kkw8za1vSW4uLXBdakwbFLO7TCU.jpg"
+      "profilePath": null
     },
     {
       "character": "Víctor",
       "id": 3636024,
       "name": "Santiago Mayorga",
       "profilePath": null
+    },
+    {
+      "character": "Bibliotecaria",
+      "id": 1639806,
+      "name": "Carolina Montoya",
+      "profilePath": "/lrf90zTXyeqDFMNfMGZYkjmurWb.jpg"
+    },
+    {
+      "character": "Nazareno",
+      "id": 1011518,
+      "name": "Joaquín Ortega",
+      "profilePath": "/eqSRzS5YpT9YJ5h4n5GP3q2TbxK.jpg"
     }
   ],
   "companies": [
@@ -87,9 +99,101 @@
   ],
   "digitalDate": null,
   "externalIds": {
-    "imdbId": "tt37676226"
+    "imdbId": "tt37676226",
+    "wikidataId": "Q139582362"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/kLJI574pFqKRWKhuO6SUxO7jsk9.jpg",
+      "/e35figztN0HcDQB3WdP2d4pBvoL.jpg",
+      "/sLegZVtNO1n7iYPnrDNWstW8xjz.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Fernando Franco"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1428226,
+        "posterPath": "/6pwqbrrI1vHnID3wqfLIBLTM2Dd.jpg",
+        "title": "Until the End of the World",
+        "type": "movie"
+      },
+      {
+        "id": 653744,
+        "posterPath": "/tABtj9BwYVDCM69h7AK38MDgw64.jpg",
+        "title": "Sergio",
+        "type": "movie"
+      },
+      {
+        "id": 547590,
+        "posterPath": "/6LSJL2KHUAxSjDTWA5V5Cr7sNNd.jpg",
+        "title": "El Chicano",
+        "type": "movie"
+      },
+      {
+        "id": 537617,
+        "posterPath": "/zaj41iC7bRdouW2xnL9shBKR0kl.jpg",
+        "title": "The Padre",
+        "type": "movie"
+      },
+      {
+        "id": 1600028,
+        "posterPath": "/heC13pt4SV7y3HF5lWNzf0u729j.jpg",
+        "title": "A Father's Miracle",
+        "type": "movie"
+      },
+      {
+        "id": 588009,
+        "posterPath": "/tigbVfTJ4mJccucmov2UThgOQbJ.jpg",
+        "title": "Adú",
+        "type": "movie"
+      },
+      {
+        "id": 833971,
+        "posterPath": "/nzbwTwSo8aKuvAytaPG6s0xGVE8.jpg",
+        "title": "The House of Flowers: The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 103689,
+        "posterPath": "/isyc1Hk0L3neLoeWhP7Zktj7ftD.jpg",
+        "title": "Post Tenebras Lux",
+        "type": "movie"
+      },
+      {
+        "id": 698432,
+        "posterPath": "/c7CTxNNPeg6MH9VA9BBvMKdPmSh.jpg",
+        "title": "Nobody Knows I'm Here",
+        "type": "movie"
+      },
+      {
+        "id": 530956,
+        "posterPath": "/8xiV8j18GhWnnrfMGaDR0E5oOif.jpg",
+        "title": "All Day and a Night",
+        "type": "movie"
+      },
+      {
+        "id": 950063,
+        "posterPath": "/cd4n38adySpFP6ANJQBoNdgMJZ3.jpg",
+        "title": "The Devil You Know",
+        "type": "movie"
+      },
+      {
+        "id": 846956,
+        "posterPath": "/gMtIlf5hq9RwiUtq8dFdrX8aRGK.jpg",
+        "title": "Rogue Agent",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Fernando Franco"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -105,10 +209,28 @@
       "name": "Spanish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Alberto San Juan"
+    ],
+    "country": "Spain",
+    "director": "Fernando Franco",
+    "fetchedAt": 1797326434323,
+    "genres": [],
+    "imdbId": "tt37676226",
+    "language": "Spanish",
+    "released": "04 Dec 2026",
+    "writers": [
+      "Fernando Franco"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "La luz",
   "overview": "A beloved parish priest, Manuel, is ready to leave the clergy and start anew. But when his past threatens to surface, he must face the consequences, beginning a journey that leads him to challenge the institution that protected him.",
-  "popularity": 1.809,
+  "popularity": 1.8662,
   "posterPath": "/qLulDwGQElRTqCEzyhpOTlnBVpr.jpg",
+  "primaryTrailer": null,
   "rating": 7.2,
   "regionGaps": {
     "AE": {
@@ -134,7 +256,7 @@
   },
   "releaseDates": {},
   "runtime": 120,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -142,6 +264,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 10,
+  "voteCount": 12,
   "watchProviders": {}
 }

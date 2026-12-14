@@ -11,7 +11,97 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "budget": 350,
+    "creators": [],
+    "directors": [
+      "Hamza Idrees"
+    ],
+    "networks": [],
+    "posters": [
+      "/jaucfgqsrGIm68rFueJLUMCVfL0.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1421990,
+        "posterPath": "/yZWcrfj3mFf9LGItIFwa7DSkedz.jpg",
+        "title": "The Baltimorons",
+        "type": "movie"
+      },
+      {
+        "id": 22419,
+        "posterPath": "/1rRHC7aOlDiijXJHyy4hkwLdJck.jpg",
+        "title": "Camille",
+        "type": "movie"
+      },
+      {
+        "id": 48130,
+        "posterPath": "/toHIsXqxaLuqyTBIfzsqoPKibZO.jpg",
+        "title": "Edges of the Lord",
+        "type": "movie"
+      },
+      {
+        "id": 38031,
+        "posterPath": "/oBhnI8UZQzTkAH1LMEtrBUmfpjS.jpg",
+        "title": "You Will Meet a Tall Dark Stranger",
+        "type": "movie"
+      },
+      {
+        "id": 18417,
+        "posterPath": "/4rBrYRkB7btGex5Bs0yOpqBZgsR.jpg",
+        "title": "The Other Sister",
+        "type": "movie"
+      },
+      {
+        "id": 13650,
+        "posterPath": "/gO1rApi3dfHYUjKnB5JXOMvXxUd.jpg",
+        "title": "Delirious",
+        "type": "movie"
+      },
+      {
+        "id": 100046,
+        "posterPath": "/yfecPCTuP8vNAijpjewznbKuzIu.jpg",
+        "title": "The Giant Mechanical Man",
+        "type": "movie"
+      },
+      {
+        "id": 25852,
+        "posterPath": "/veP26wuib65SnkFjyLgFeIWeFzd.jpg",
+        "title": "Nothing Like the Holidays",
+        "type": "movie"
+      },
+      {
+        "id": 24071,
+        "posterPath": "/a2uqenG3BZICDrcrr49IZwoHA8Y.jpg",
+        "title": "Mumford",
+        "type": "movie"
+      },
+      {
+        "id": 1238379,
+        "posterPath": "/2JYSb2qiOSkAdCuIRmXRWBecAAr.jpg",
+        "title": "The Best You Can",
+        "type": "movie"
+      },
+      {
+        "id": 450489,
+        "posterPath": "/hkflwtWCJffdDSwg63fdDFbwOvS.jpg",
+        "title": "Irreplaceable You",
+        "type": "movie"
+      },
+      {
+        "id": 39053,
+        "posterPath": "/qkJ0rB1qf62TJ6thxEVRT7Eccqn.jpg",
+        "title": "Cyrus",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Hamza Idrees"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -28,7 +118,9 @@
     }
   ],
   "id": 1803740,
-  "keywords": [],
+  "keywords": [
+    "nana"
+  ],
   "languages": [
     {
       "code": "ur",
@@ -37,8 +129,9 @@
   ],
   "originalTitle": "Mere Nana",
   "overview": "A 12-year-old grandson recounts the legend of his Nana, a mysterious man whose magical comb made him special until that magic slowly disappears.",
-  "popularity": 0.2656,
+  "popularity": 0.1407,
   "posterPath": "/jaucfgqsrGIm68rFueJLUMCVfL0.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -64,7 +157,7 @@
   },
   "releaseDates": {},
   "runtime": 45,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Planned",
   "tagline": "A little magic. A lot of trouble.",
   "theatricalDate": null,

@@ -54,6 +54,36 @@
       "id": 38682,
       "name": "Martin Umbach",
       "profilePath": "/eCu9xhjVELWvfahy1fNDdSDaL9z.jpg"
+    },
+    {
+      "character": "",
+      "id": 2063013,
+      "name": "Luke Matt Röntgen",
+      "profilePath": "/2XdY4Ss5fYC1AiiZZJwbyWugllm.jpg"
+    },
+    {
+      "character": "",
+      "id": 4053150,
+      "name": "Pauline Pollmann",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 3653630,
+      "name": "Andrea Sanchez del Solar",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 1199031,
+      "name": "Iván Gallardo",
+      "profilePath": "/cxme9iCSahSS0Aznk3HgM6ReJVG.jpg"
+    },
+    {
+      "character": "",
+      "id": 2977328,
+      "name": "Hans Gurbig",
+      "profilePath": "/bX2jCw68VcnJaCtyQq8ZvJ2A4ic.jpg"
     }
   ],
   "companies": [
@@ -61,6 +91,16 @@
       "id": 10756,
       "logoPath": "/5ULzaY4vFGhfa3CTfeQ2rkF36ln.png",
       "name": "Dreamtool Entertainment"
+    },
+    {
+      "id": 223013,
+      "logoPath": "/vhbzPCBcm6CAAdtYEmI1ejF44mY.png",
+      "name": "Sur Film"
+    },
+    {
+      "id": 4606,
+      "logoPath": "/otZHbf1HmzLRQsZFSqJXkf8EHz7.png",
+      "name": "ZDF"
     }
   ],
   "countries": [
@@ -73,7 +113,99 @@
   "externalIds": {
     "imdbId": "tt43725052"
   },
-  "fetchedAt": 1796449134621,
+  "extra": {
+    "backdrops": [
+      "/me8o2UzZzkBVbhGLRSctphey2dF.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Holger Haase"
+    ],
+    "networks": [],
+    "posters": [
+      "/hc4u5rjxByqr09unIx9NcpH1LY1.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1029578,
+        "posterPath": "/7WSMNERoqgtOwV1Q5xDmAiLvMeE.jpg",
+        "title": "B&B Merry",
+        "type": "movie"
+      },
+      {
+        "id": 626323,
+        "posterPath": "/6j8XUqPooxOzx8yLQIwFnvhf7k6.jpg",
+        "title": "Picture a Perfect Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 286071,
+        "posterPath": "/mvfKbcP1dMo5a4tijQ7ReZFH62B.jpg",
+        "title": "Stranded in Paradise",
+        "type": "movie"
+      },
+      {
+        "id": 939575,
+        "posterPath": "/h6oA5yWqcCyZ0q5358059jz5f8b.jpg",
+        "title": "Love, Classified",
+        "type": "movie"
+      },
+      {
+        "id": 971503,
+        "posterPath": "/d6ncfmoJksPy7ApH587XOmHcN5x.jpg",
+        "title": "A Merry Christmas Wish",
+        "type": "movie"
+      },
+      {
+        "id": 1028935,
+        "posterPath": "/5lDOz2zlfiprRYKAWUJRkdSaWhl.jpg",
+        "title": "Holiday Harmony",
+        "type": "movie"
+      },
+      {
+        "id": 663566,
+        "posterPath": "/owH4AZj42ME7WIGDbBS9rnBdeiU.jpg",
+        "title": "Timeless Love",
+        "type": "movie"
+      },
+      {
+        "id": 1027392,
+        "posterPath": "/k0i2CXqOZF5JSp4qejxAxcehmnY.jpg",
+        "title": "Ghosts of Christmas Always",
+        "type": "movie"
+      },
+      {
+        "id": 611114,
+        "posterPath": "/mkE8z7x5Ab94gN3CtormERYIz8B.jpg",
+        "title": "I Met a Girl",
+        "type": "movie"
+      },
+      {
+        "id": 474977,
+        "posterPath": "/eLeWrVjdFmgwUtPBGHmv2w8YfjO.jpg",
+        "title": "Christmas in Evergreen",
+        "type": "movie"
+      },
+      {
+        "id": 944946,
+        "posterPath": "/78YbxVTXFwZ08kfqHb6abWF1WBY.jpg",
+        "title": "A Royal Runaway Romance",
+        "type": "movie"
+      },
+      {
+        "id": 1026941,
+        "posterPath": "/oxA95knlryWfwtR52kb7sKGNSsy.jpg",
+        "title": "Christmas at the Drive-In",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Simon X. Rost",
+      "Matthias Dinter"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -87,20 +219,50 @@
     {
       "id": 18,
       "name": "Drama"
+    },
+    {
+      "id": 35,
+      "name": "Comedy"
     }
   ],
   "id": 1589108,
-  "keywords": [],
+  "keywords": [
+    "missing daughter"
+  ],
   "languages": [
     {
       "code": "de",
       "name": "German"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Sebastian Ströbel",
+      "Laura Osswald",
+      "Josie Hermer"
+    ],
+    "country": "Germany",
+    "director": "Holger Haase",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Romance"
+    ],
+    "imdbId": "tt43725052",
+    "language": "German",
+    "poster": "https://m.media-amazon.com/images/M/2ba4b5f0-2736-4761-8a2b-17885f0f76cc._V1_QL75_UX1000_CR0,0,1000,563_.jpg",
+    "released": "04 Dec 2026",
+    "writers": [
+      "Matthias Dinter",
+      "Simon X. Rost"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Vulkanherzen",
   "overview": "Marc Steinhauer meets Stella again after 20 years. Back then, she broke his heart, but now Stella asks the volcano researcher for help: her daughter has disappeared in Tenerife and Marc is supposed to help her find Mia. But Marc doesn't want to get involved at first – after all, Stella simply left him back then. But Stella has an ace up her sleeve, and the two set off on a search together.",
-  "popularity": 1.597,
+  "popularity": 1.7082,
   "posterPath": "/3ajmdNPMFzvcBhzasZBVRCv3Knz.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -125,9 +287,9 @@
     }
   },
   "releaseDates": {},
-  "runtime": null,
-  "schemaVersion": 2,
-  "status": "In Production",
+  "runtime": 89,
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "Vulkanherzen",

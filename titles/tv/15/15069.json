@@ -16,7 +16,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "1986-06-23",
@@ -73,7 +73,7 @@
       {
         "airDate": "2026-11-24",
         "episodeNumber": 7,
-        "name": "Liz Diller",
+        "name": "Liz Diller & Ric Scofidio: Architect Provocateurs",
         "overview": "",
         "stillPath": null,
         "voteAverage": 0
@@ -94,7 +94,117 @@
     "imdbId": "tt0364151",
     "wikidataId": "Q2842976"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/jZGxKCxDbepPaARnSu74Df9UE5Y.jpg",
+      "/11LgO8kkANe7cRmbF2afFYI41xx.jpg",
+      "/7lsEWmBFeyZsUdZgRotRlZbdpHH.jpg",
+      "/47bjtOwhPrrpR3RQXrC5clIOXKm.jpg",
+      "/eUOsaT8aTbEEZsWTNW5L2WpROXx.jpg",
+      "/t9uD1iGoWMVfODaFLKF5r0vEsxV.jpg",
+      "/fKvWJamAj4xHqER2hJfNUyMrvWc.jpg",
+      "/mN0vJryRsl1g1sAmC4RflQo2f3r.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [
+      "Susan Lacy"
+    ],
+    "directors": [],
+    "episodesCount": 316,
+    "homepage": "https://www.pbs.org/wnet/americanmasters/",
+    "lastAirDate": "2026-10-06",
+    "networks": [
+      "PBS"
+    ],
+    "posters": [
+      "/orhckEZ9DR4uqsMwHDwKFtQ2jNw.jpg",
+      "/n2PHBbRwNxaQGuqIW4Y5ulq0HQC.jpg",
+      "/vA4nffjPWC8ADhNDqFn1MD0bvld.jpg",
+      "/dyDybLKDG520CpxVYDVYSvkD7lq.jpg",
+      "/ycjyG5emOtzXycIQl4oZwy4nt1f.jpg",
+      "/mDoEhkA6wxYiqugY4CvkQ9LEvAx.jpg",
+      "/dY7zYWlHoctqD5iKbEpv3f07ysO.jpg",
+      "/cXCxWTwVTH0LnXvKTu1sJ3DbYXR.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 38122,
+        "posterPath": "/iJsBQRZoEehX8biph7XkkFjtoM2.jpg",
+        "title": "Mysteries at the Museum",
+        "type": "tv"
+      },
+      {
+        "id": 1181,
+        "posterPath": "/lEnbc7LXmutB4am7XovZDPd5esT.jpg",
+        "title": "American Experience",
+        "type": "tv"
+      },
+      {
+        "id": 3956,
+        "posterPath": "/v7vzsmEDVDzUgEuiMAMRdyh0abW.jpg",
+        "title": "Who Do You Think You Are?",
+        "type": "tv"
+      },
+      {
+        "id": 43221,
+        "posterPath": "/25RJm3FmH8to42K5ZT9cGs6KUhY.jpg",
+        "title": "Finding Your Roots",
+        "type": "tv"
+      },
+      {
+        "id": 90832,
+        "posterPath": "/sYtKqlqfdyR0noZAR6Npv1Bcpmr.jpg",
+        "title": "The Movies",
+        "type": "tv"
+      },
+      {
+        "id": 229516,
+        "posterPath": "/2MKY8LIUIXPNUHIWneadd5dqPXF.jpg",
+        "title": "Superpowered: The DC Story",
+        "type": "tv"
+      },
+      {
+        "id": 213193,
+        "posterPath": "/ajJl0eZfZCxeWiPoudfu4PgCAO4.jpg",
+        "title": "FIFA Uncovered",
+        "type": "tv"
+      },
+      {
+        "id": 92371,
+        "posterPath": "/6ipyh4VHk8r3tgba1BMEUBlBsr6.jpg",
+        "title": "The Food That Built America",
+        "type": "tv"
+      },
+      {
+        "id": 105288,
+        "posterPath": "/eGGHsfDkZXek0qGJ1wsuoVzHEOh.jpg",
+        "title": "Down to Earth with Zac Efron",
+        "type": "tv"
+      },
+      {
+        "id": 4498,
+        "posterPath": "/7P7vi7RIn5qthQAZrOBIu8zA3pg.jpg",
+        "title": "Top Gear",
+        "type": "tv"
+      },
+      {
+        "id": 3739,
+        "posterPath": "/zuXXivVEjOkMswJvNFFRmJW0bTZ.jpg",
+        "title": "E! True Hollywood Story",
+        "type": "tv"
+      },
+      {
+        "id": 75262,
+        "posterPath": "/6bZuQOxapj98cUTs0pioh2vQg2O.jpg",
+        "title": "Robert Kirkman's Secret History of Comics",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 41,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -103,7 +213,11 @@
     }
   ],
   "id": 15069,
-  "keywords": [],
+  "keywords": [
+    "biography",
+    "art",
+    "people"
+  ],
   "languages": [
     {
       "code": "en",
@@ -111,20 +225,20 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-06",
-    "episodeNumber": 6,
-    "id": 7815016,
-    "name": "American Pachuco: The Legend of Luis Valdez",
+    "airDate": "2026-11-24",
+    "episodeNumber": 7,
+    "id": 7818304,
+    "name": "Liz Diller & Ric Scofidio: Architect Provocateurs",
     "overview": "",
     "seasonNumber": 40
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-24",
-    "episodeNumber": 7,
-    "id": 7818304,
-    "name": "Liz Diller",
+    "airDate": "2026-12-29",
+    "episodeNumber": 1,
+    "id": 7840005,
+    "name": "Gene Wilder",
     "overview": "",
-    "seasonNumber": 40
+    "seasonNumber": 41
   },
   "omdb": {
     "actors": [
@@ -152,8 +266,17 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "American Masters",
   "overview": "American Masters is a PBS television series which produces biographies on enduring writers, musicians, visual and performing artists, dramatists, filmmakers, and others who have left an indelible impression on the cultural landscape of the United States.",
-  "popularity": 48.9018,
+  "popularity": 23.6379,
   "posterPath": "/orhckEZ9DR4uqsMwHDwKFtQ2jNw.jpg",
+  "primaryTrailer": {
+    "key": "S41ihy68K3w",
+    "language": "en",
+    "name": "Official Trailer | Flannery | American Masters | PBS",
+    "official": true,
+    "publishedAt": "2021-02-10T23:30:27.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7,
   "regionGaps": {
     "AE": {
@@ -192,7 +315,7 @@
     }
   },
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1985-10-07",
@@ -540,13 +663,30 @@
   "videos": [
     {
       "key": "S41ihy68K3w",
+      "language": "en",
       "name": "Official Trailer | Flannery | American Masters | PBS",
       "official": true,
+      "publishedAt": "2021-02-10T23:30:27.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 25,
+  "voteCount": 27,
   "watchProviders": {
+    "GB": {
+      "ads": [],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 2429,
+          "logoPath": "/nwZQ93n0KYK5BH2vHrjsqUR40Dl.png",
+          "name": "PBS America Amazon Channel"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/tv/15069-american-masters/watch?locale=GB",
+      "rent": []
+    },
     "US": {
       "ads": [
         {

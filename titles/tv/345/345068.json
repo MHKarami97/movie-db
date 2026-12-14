@@ -60,6 +60,54 @@
       "id": 1800323,
       "name": "Tiril Eckhoff",
       "profilePath": "/v5HgHzPFFtjnv6MTdP6YYfCZHIN.jpg"
+    },
+    {
+      "character": "Gjestearbeider",
+      "id": 5170698,
+      "name": "Nathan Kahungu",
+      "profilePath": "/zAtuqfUkbbU9TEDg4NekSG12g8M.jpg"
+    },
+    {
+      "character": "Gjestearbeider",
+      "id": 4903405,
+      "name": "Ole Baldishol",
+      "profilePath": "/m4ewu99xvFsHWw6cteakyCLdXkR.jpg"
+    },
+    {
+      "character": "Gjestearbeider",
+      "id": 4488875,
+      "name": "Nora Svenningsen",
+      "profilePath": "/2fbRp7cnEnYKB3ci65XuwePc3HA.jpg"
+    },
+    {
+      "character": "Gjestearbeider",
+      "id": 2771093,
+      "name": "Lise Finckenhagen",
+      "profilePath": "/5VwFgJnK7Rsa97J80JtfEH6EUPJ.jpg"
+    },
+    {
+      "character": "Gjestearbeider",
+      "id": 6725707,
+      "name": "Julian Rassat",
+      "profilePath": "/62KMfeRtd7Z2jQxeTI0npXJfZIC.jpg"
+    },
+    {
+      "character": "Gjestearbeider",
+      "id": 3342155,
+      "name": "Peter Bubresko",
+      "profilePath": "/f2z9NVcP9AXWE9yrWITMd2wRGcK.jpg"
+    },
+    {
+      "character": "Gjestearbeider",
+      "id": 3950264,
+      "name": "Alessandra Mele",
+      "profilePath": "/uxQ6RzXYFxrxjBhO2C8cUBs2qux.jpg"
+    },
+    {
+      "character": "Gjestearbeider",
+      "id": 4903391,
+      "name": "Karsten Blomvik",
+      "profilePath": "/hBF54tdmu5YnwAu2BvLhsbzT1UY.jpg"
     }
   ],
   "companies": [
@@ -91,7 +139,7 @@
         "episodeNumber": 2,
         "name": "Episode 2",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/tzAVf3w0PTnZhhfSPAot5OdnC5E.jpg",
         "voteAverage": 0
       },
       {
@@ -161,7 +209,95 @@
     ]
   },
   "externalIds": {},
-  "fetchedAt": 1796770576791,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 10,
+    "homepage": "https://play.tv2.no/serier/hotel-lauritz-r1hpz59y",
+    "networks": [
+      "TV 2 Direkte"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 62705,
+        "posterPath": "/2F0ADv2beVB4tRG0qx7YlWMvnDN.jpg",
+        "title": "Married at First Sight",
+        "type": "tv"
+      },
+      {
+        "id": 85904,
+        "posterPath": "/7ABC84sjxDZ5qCmemulT7ItzXhi.jpg",
+        "title": "Temptation Island",
+        "type": "tv"
+      },
+      {
+        "id": 29173,
+        "posterPath": "/uzPQ3FvOtmMrvGsNnKPoIJuMJON.jpg",
+        "title": "House Hunters International",
+        "type": "tv"
+      },
+      {
+        "id": 1636,
+        "posterPath": "/jjfTTjVYWyD6rGHVbnC44IrsJ7P.jpg",
+        "title": "Top of the Pops",
+        "type": "tv"
+      },
+      {
+        "id": 62481,
+        "posterPath": "/vY8Bep9K9oFSz0C9gnTVipfBciU.jpg",
+        "title": "Beat Bobby Flay",
+        "type": "tv"
+      },
+      {
+        "id": 4535,
+        "posterPath": "/y4HP3SGLHeYi2TBhnXcoRRyhhJA.jpg",
+        "title": "American Chopper",
+        "type": "tv"
+      },
+      {
+        "id": 31306,
+        "posterPath": "/8mP8C5czmUnTdVQDokmSUNj95tP.jpg",
+        "title": "Say Yes to the Dress",
+        "type": "tv"
+      },
+      {
+        "id": 61575,
+        "posterPath": "/wJVDf4ZysdxhoREQIHlOM4phRNp.jpg",
+        "title": "90 Day Fiancé",
+        "type": "tv"
+      },
+      {
+        "id": 116250,
+        "posterPath": "/wiPeSkj8WaU1A3PL4Y0he0Ouacz.jpg",
+        "title": "Bling Empire",
+        "type": "tv"
+      },
+      {
+        "id": 62,
+        "posterPath": "/A8pSOaknOrNCPRssEyRYsHCRLZ3.jpg",
+        "title": "The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 3670,
+        "posterPath": "/xtEQVy408xsVw5ZX6Yu35pwJ1Ja.jpg",
+        "title": "Cops",
+        "type": "tv"
+      },
+      {
+        "id": 79679,
+        "posterPath": "/7TiwmRjAgnTXZUKIySVxsRltfZD.jpg",
+        "title": "Gordon Ramsay's 24 Hours to Hell and Back",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -188,8 +324,9 @@
   },
   "originalTitle": "Hotel Lauritz",
   "overview": "",
-  "popularity": 2.9785,
+  "popularity": 5.8478,
   "posterPath": "/d5wudjaHGvbjhaUXG9lY2scJxx2.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -228,7 +365,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2027-01-06",

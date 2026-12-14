@@ -79,7 +79,94 @@
   "externalIds": {
     "imdbId": "tt50275960"
   },
-  "fetchedAt": 1795845173112,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Wendy Wong"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 972533,
+        "posterPath": "/uB8yTnF6YLIIVKuRJAK8LNk8C6w.jpg",
+        "title": "Last Breath",
+        "type": "movie"
+      },
+      {
+        "id": 31948,
+        "posterPath": "/woWRnt1Go5LSSM580ySnTjeCFiI.jpg",
+        "title": "Gray Lady Down",
+        "type": "movie"
+      },
+      {
+        "id": 246080,
+        "posterPath": "/oqOXFP35a2DjxjdpmEaOTIfI5TS.jpg",
+        "title": "Black Sea",
+        "type": "movie"
+      },
+      {
+        "id": 522016,
+        "posterPath": "/xef9Ht77B2igqZv754HNdW8qZCk.jpg",
+        "title": "The 355",
+        "type": "movie"
+      },
+      {
+        "id": 390253,
+        "posterPath": "/v7YvYI95fGgadM1Vsz15UbscI9g.jpg",
+        "title": "North Sea Hijack",
+        "type": "movie"
+      },
+      {
+        "id": 547090,
+        "posterPath": "/f33covTdn10G4IE7fJ0RbDU9l7K.jpg",
+        "title": "Cave Rescue",
+        "type": "movie"
+      },
+      {
+        "id": 739986,
+        "posterPath": "/5qntAorVEzixuYOIPMCGwDiuGkd.jpg",
+        "title": "True Spirit",
+        "type": "movie"
+      },
+      {
+        "id": 551,
+        "posterPath": "/rKLuf43xJyLZ0eg57yKKXomMEr1.jpg",
+        "title": "The Poseidon Adventure",
+        "type": "movie"
+      },
+      {
+        "id": 2133,
+        "posterPath": "/vJPoxqgpfFNbGi0HyoNsjFeLCio.jpg",
+        "title": "The Perfect Storm",
+        "type": "movie"
+      },
+      {
+        "id": 25208,
+        "posterPath": "/xWjoiGvFZPXuBi93reGblvDHIax.jpg",
+        "title": "The Caveman's Valentine",
+        "type": "movie"
+      },
+      {
+        "id": 4780,
+        "posterPath": "/a0bOKTldOJVJivmPNGBHfMYJU9x.jpg",
+        "title": "Obsession",
+        "type": "movie"
+      },
+      {
+        "id": 807132,
+        "posterPath": "/pYjcXSRUhvYFAs5lft4d2qDEiks.jpg",
+        "title": "Blueback",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Wendy Wong"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -96,17 +183,57 @@
     }
   ],
   "id": 1815017,
-  "keywords": [],
+  "keywords": [
+    "sea",
+    "underwater",
+    "environmental",
+    "inspired by real events"
+  ],
   "languages": [
     {
       "code": "ms",
       "name": "Malay"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Aniq Durar",
+      "Shiqin Kamal",
+      "Amerul Affendi"
+    ],
+    "country": "Malaysia",
+    "director": "Wendy Wong",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Thriller"
+    ],
+    "imdbId": "tt50275960",
+    "language": "Malay",
+    "plot": "An ex-footballer joins a diving program with a group of disabled participants to uncover the truth behind the loss of his leg. But he embarks on a transformative underwater adventure that reveals a dangerous plot involving ocean p...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZGI4ZWVmYTctYmNiYi00MTliLTk4MzQtN2QwMTUxZjgwYjQ4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "released": "03 Dec 2026",
+    "runtimeMinutes": 83,
+    "writers": [
+      "Wendy Wong"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Takdir Terakhir",
   "overview": "An ex-footballer joins a diving program with a group of disabled participants to uncover the truth behind the loss of his leg. But he embarks on a transformative underwater adventure that reveals a dangerous plot involving ocean poachers.",
-  "popularity": 1.179,
+  "popularity": 1.8248,
   "posterPath": "/8h95zNXR42bd1b75CAFa05IvphB.jpg",
+  "primaryTrailer": {
+    "key": "BtxokN3NjAc",
+    "language": "en",
+    "name": "1st OFFCIAL TRAILER TAKDIR TERAKHIR / LAST DIVE - Menyelam ke pawagam, 3 Disember 2026.",
+    "official": false,
+    "publishedAt": "2026-11-15",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -131,31 +258,40 @@
     }
   },
   "releaseDates": {},
-  "runtime": null,
-  "schemaVersion": 2,
-  "status": "Post Production",
+  "runtime": 83,
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "Beyond the Vastness of the Ocean, a Destiny Is Revealed",
   "theatricalDate": null,
-  "title": "Takdir Terakhir",
+  "title": "Last Dive",
   "translations": {},
   "type": "movie",
   "videos": [
     {
       "key": "BtxokN3NjAc",
+      "language": "en",
       "name": "1st OFFCIAL TRAILER TAKDIR TERAKHIR / LAST DIVE - Menyelam ke pawagam, 3 Disember 2026.",
       "official": false,
+      "publishedAt": "2026-11-15",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "JL4hWKuY0EI",
+      "language": "en",
       "name": "2nd TEASER TRAILER TAKDIR TERAKHIR / LAST DIVE - Menyelam ke pawagam, 3 Disember 2026.",
       "official": false,
+      "publishedAt": "2026-11-11",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "WBVBDdj8NEU",
+      "language": "en",
       "name": "FIRST TEASER TRAILER TAKDIR TERAKHIR / LAST DIVE - Menyelam ke pawagam, 3 Disember 2026.",
       "official": false,
+      "publishedAt": "2026-10-31",
+      "size": 1080,
       "type": "Teaser"
     }
   ],

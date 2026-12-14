@@ -32,7 +32,7 @@
       "profilePath": "/7PNKIUEvx0dy00l0Ose0YPLar46.jpg"
     },
     {
-      "character": "Veterinär",
+      "character": "Veterinary",
       "id": 50314,
       "name": "Boris Aljinovic",
       "profilePath": "/5lhhDE3lrp0ZzEYjY6lBbqAmB9Z.jpg"
@@ -44,7 +44,7 @@
       "profilePath": null
     },
     {
-      "character": "Tierpflegerin",
+      "character": "Animal Caretaker",
       "id": 1815172,
       "name": "Petra Kalkutschke",
       "profilePath": "/nrDKMSZSQ6mZGK07UwDOhsa2Uo.jpg"
@@ -60,6 +60,30 @@
       "id": 4524913,
       "name": "Anna Bahners",
       "profilePath": null
+    },
+    {
+      "character": "Magdalena Sorokin",
+      "id": 1499655,
+      "name": "Natalia Bobyleva",
+      "profilePath": "/7wd2oVf69t2BKXpJrw5BrEcbcqe.jpg"
+    },
+    {
+      "character": "Patrick",
+      "id": 1397451,
+      "name": "Patrick Schorn",
+      "profilePath": null
+    },
+    {
+      "character": "Medical Assistant",
+      "id": 1345671,
+      "name": "Caroline Erikson",
+      "profilePath": "/tz4nRGiuGCEZQzPq3CZW4SOrFFG.jpg"
+    },
+    {
+      "character": "Margit",
+      "id": 4582864,
+      "name": "Tanja Prüll",
+      "profilePath": null
     }
   ],
   "companies": [],
@@ -73,7 +97,94 @@
   "externalIds": {
     "imdbId": "tt43645881"
   },
-  "fetchedAt": 1793504874718,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Bernd Sahling"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 499338,
+        "posterPath": "/7DVRR21ol8EojJxAlaNcLTzLBvI.jpg",
+        "title": "I Believe",
+        "type": "movie"
+      },
+      {
+        "id": 14012,
+        "posterPath": "/nhJlXSmiHnlVxea5J5l3wfuATwY.jpg",
+        "title": "Flicka",
+        "type": "movie"
+      },
+      {
+        "id": 26514,
+        "posterPath": "/eipRC5W6XyPKThZ9Z1kQGov3Np0.jpg",
+        "title": "Where the Red Fern Grows",
+        "type": "movie"
+      },
+      {
+        "id": 785522,
+        "posterPath": "/e8yxFPOvNmhlfUXBqiNvvpMI4t5.jpg",
+        "title": "Skater Girl",
+        "type": "movie"
+      },
+      {
+        "id": 955740,
+        "posterPath": "/j3eUOPUoDwkupwTPTDk6ESqrzGt.jpg",
+        "title": "Dakota",
+        "type": "movie"
+      },
+      {
+        "id": 1162321,
+        "posterPath": "/pRthQcmcXQNclI0VEXP8hIQjPsX.jpg",
+        "title": "A Million Minutes",
+        "type": "movie"
+      },
+      {
+        "id": 30071,
+        "posterPath": "/zUDxfnWLq73rQaa8YSHBDGx96ZS.jpg",
+        "title": "Where the Red Fern Grows",
+        "type": "movie"
+      },
+      {
+        "id": 361142,
+        "posterPath": "/93PxISY3Uy4VX1Rv5m75ZDcbSVP.jpg",
+        "title": "The Legend of Timm Thaler: or The Boy Who Sold His Laughter",
+        "type": "movie"
+      },
+      {
+        "id": 305747,
+        "posterPath": "/jgN0zkX4rDJQbz5fhnmVPLKMP2u.jpg",
+        "title": "Hoovey",
+        "type": "movie"
+      },
+      {
+        "id": 519473,
+        "posterPath": "/g805FevFI8BkmvorvyITZ1kGJcr.jpg",
+        "title": "Nancy Drew and the Hidden Staircase",
+        "type": "movie"
+      },
+      {
+        "id": 495193,
+        "posterPath": "/79pacM3h5FoETnfuRC6O2qPfzn4.jpg",
+        "title": "Benji",
+        "type": "movie"
+      },
+      {
+        "id": 447249,
+        "posterPath": "/hSVF82PkLLdRCAmGnIrpgg7CqYI.jpg",
+        "title": "House of Anubis: The Touchstone of Ra",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Bernd Sahling"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -99,8 +210,9 @@
   ],
   "originalTitle": "Koschka",
   "overview": "Young Jan looks after a stray cat, but encounters one or two challenges along the way, in this charming, elementary tale.",
-  "popularity": 0.308,
+  "popularity": 0.5877,
   "posterPath": "/d9bglMmb0TYKGuod1pLNDN4nmW0.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -130,7 +242,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

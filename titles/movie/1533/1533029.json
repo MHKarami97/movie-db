@@ -60,6 +60,42 @@
       "id": 5285866,
       "name": "Ara Davao",
       "profilePath": null
+    },
+    {
+      "character": "Jim",
+      "id": 1268849,
+      "name": "Kit Thompson",
+      "profilePath": "/8EOK1d644al4gzJdwuk5hI2R0t7.jpg"
+    },
+    {
+      "character": "Dennis",
+      "id": 6003266,
+      "name": "Mike Quinzon",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 3829068,
+      "name": "Vince Jimenez",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6003275,
+      "name": "Howell Liao",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6003276,
+      "name": "Tricia Javier",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6003281,
+      "name": "Keren Cordero",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -85,7 +121,110 @@
     "imdbId": "tt39398162",
     "wikidataId": "Q137652475"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/3pY5oAJXvnMQJrUxOJzR8HvFtk5.jpg",
+      "/rODyzCnaC8Pef8vGWI8o1Rl7fQa.jpg",
+      "/dv70BzmU4IS1bGiGoN0SWrFOZjz.jpg",
+      "/3dLmRNA7VoUPwaHFSjVGozzzLYf.jpg",
+      "/lJBUhMgWDUtH14AYoAqXNyR8uHH.jpg",
+      "/39QS5n28XoFcgPutCcPVf8MNkax.jpg",
+      "/ivbitLcSNysI8uhdNTBNNW8xNmf.jpg",
+      "/tq5wLbjFKiolf1pFIkNZbnvOxOH.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Irene Emma Villamor"
+    ],
+    "networks": [],
+    "posters": [
+      "/rVZQcphJRWVJgQZtWztrauB6Fwe.jpg",
+      "/zTrBDAK7Fa0nZRR9fDEEk2kwvSf.jpg",
+      "/qMi2sMTCKWFvTIjPIrbdr8nxTSK.jpg",
+      "/omLO3LsTgGYl7LdEy0lzSWi6AGz.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 745376,
+        "posterPath": "/xyGsnp4Ld5PmJYYWnfuYYoENhHt.jpg",
+        "title": "Hello, Goodbye, and Everything in Between",
+        "type": "movie"
+      },
+      {
+        "id": 364733,
+        "posterPath": "/cXyObe5aB63ueOndEXxXabgAvIi.jpg",
+        "title": "Blind",
+        "type": "movie"
+      },
+      {
+        "id": 31005,
+        "posterPath": "/2euV4acuuf7HulTNVwkMYSZ6IOp.jpg",
+        "title": "Moonlight Mile",
+        "type": "movie"
+      },
+      {
+        "id": 788933,
+        "posterPath": "/47q3c4Srk0QB1BclgbKBlznvUYO.jpg",
+        "title": "Nobody Has to Know",
+        "type": "movie"
+      },
+      {
+        "id": 14834,
+        "posterPath": "/8gmdToawg8gaSe9yWZjQ10v7noL.jpg",
+        "title": "Not Easily Broken",
+        "type": "movie"
+      },
+      {
+        "id": 665894,
+        "posterPath": "/hqqEHkLUdOyoDYcvXi0lUEeQ748.jpg",
+        "title": "Really Love",
+        "type": "movie"
+      },
+      {
+        "id": 239571,
+        "posterPath": "/gSr79jDrR073FmLjIrZWar1lFD2.jpg",
+        "title": "The Best of Me",
+        "type": "movie"
+      },
+      {
+        "id": 371741,
+        "posterPath": "/k678ohrP2DcfgElWZl2mxdO3vEd.jpg",
+        "title": "Ali and Nino",
+        "type": "movie"
+      },
+      {
+        "id": 686142,
+        "posterPath": "/ouwKjq9SshrAzb2KIwa057O2I6N.jpg",
+        "title": "The Lost Husband",
+        "type": "movie"
+      },
+      {
+        "id": 426203,
+        "posterPath": "/fQeaB97z2g0vdu0tvu0T9me1aJF.jpg",
+        "title": "Love Everlasting",
+        "type": "movie"
+      },
+      {
+        "id": 18538,
+        "posterPath": "/2Gq1e0OC7r6L4V5dJaLgANk09xl.jpg",
+        "title": "Dot the I",
+        "type": "movie"
+      },
+      {
+        "id": 447362,
+        "posterPath": "/bP7u19opmHXYeTCUwGjlLldmUMc.jpg",
+        "title": "Life in a Year",
+        "type": "movie"
+      }
+    ],
+    "revenue": 4789581,
+    "reviews": [],
+    "writers": [
+      "Irene Emma Villamor"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -109,10 +248,44 @@
       "name": "Tagalog"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Anne Curtis",
+      "Jericho Rosales",
+      "Catriona Gray"
+    ],
+    "country": "Philippines",
+    "director": "Irene Villamor",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbId": "tt39398162",
+    "imdbRating": 7,
+    "imdbVotes": 32,
+    "language": "Filipino, Tagalog",
+    "plot": "After 15 years apart, former lovers reunite and must face unresolved emotions, past heartbreak, and lingering feelings through painful encounters that explore lost love, memory, and moving forward.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTZkMjUxOWYtYzk5Yi00OWFkLWI4MWYtOWRjN2M5YzBmNjJjXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "11 Feb 2026",
+    "runtimeMinutes": 99,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "The Loved One",
   "overview": "Ten years later, former lovers Ellie and Eric meet again to trace the memories of a love and sorrow that never went away.",
-  "popularity": 1.2959,
+  "popularity": 1.4535,
   "posterPath": "/rVZQcphJRWVJgQZtWztrauB6Fwe.jpg",
+  "primaryTrailer": {
+    "key": "oiWNcV7SHcg",
+    "language": "en",
+    "name": "THE LOVED ONE OFFICIAL TRAILER",
+    "official": false,
+    "publishedAt": "2026-01-19",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 5.6,
   "regionGaps": {
     "AE": {
@@ -148,7 +321,7 @@
     }
   },
   "runtime": 100,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Love turns ordinary people into poets, philosophers... and monsters.",
   "theatricalDate": "2026-02-20",
@@ -158,20 +331,29 @@
   "videos": [
     {
       "key": "oiWNcV7SHcg",
+      "language": "en",
       "name": "THE LOVED ONE OFFICIAL TRAILER",
       "official": false,
+      "publishedAt": "2026-01-19",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "16DuXbpmO_k",
+      "language": "en",
       "name": "Anong Zodiac Sign Mo? | The Loved One Scene Drop",
       "official": false,
+      "publishedAt": "2026-01-16",
+      "size": 1080,
       "type": "Clip"
     },
     {
       "key": "dTULh0m9kBQ",
+      "language": "en",
       "name": "The Loved One | Official Teaser | Anne Curtis and Jericho Rosales | Exclusively in Cinemas",
       "official": false,
+      "publishedAt": "2025-12-30",
+      "size": 1080,
       "type": "Teaser"
     }
   ],
@@ -195,6 +377,26 @@
       "free": [],
       "link": "https://www.themoviedb.org/movie/1533029-the-loved-one/watch?locale=GB",
       "rent": []
+    },
+    "US": {
+      "ads": [],
+      "buy": [
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        }
+      ],
+      "flatrate": [],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1533029-the-loved-one/watch?locale=US",
+      "rent": [
+        {
+          "id": 10,
+          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name": "Amazon Video"
+        }
+      ]
     }
   }
 }

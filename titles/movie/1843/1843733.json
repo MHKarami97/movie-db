@@ -11,8 +11,98 @@
   "companies": [],
   "countries": [],
   "digitalDate": "2026-12-26",
-  "externalIds": {},
-  "fetchedAt": 1795981756507,
+  "externalIds": {
+    "imdbId": "tt37379455",
+    "wikidataId": "Q142273122"
+  },
+  "extra": {
+    "backdrops": [
+      "/aWMl2Rg6CSirhiEHpL4knp6gJAk.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "networks": [],
+    "posters": [
+      "/bzGJOec0N0Qdi00Cni6qulndMMm.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 1620034,
+        "posterPath": "/z4QdUukg4FnbcwM6qeP6ZCoQZhf.jpg",
+        "title": "Marty, Life Is Short",
+        "type": "movie"
+      },
+      {
+        "id": 84309,
+        "posterPath": "/6CbjWJpB4TowXNXykRoUzqvyfVH.jpg",
+        "title": "Marina Abramović: The Artist Is Present",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 1492608,
+        "posterPath": "/mNEJdx9WSXeyMmkuQfTeY4zouNx.jpg",
+        "title": "John Candy: I Like Me",
+        "type": "movie"
+      },
+      {
+        "id": 21925,
+        "posterPath": "/ljUamOgAyFoUcOAmVQdoYYwmqGh.jpg",
+        "title": "Naqoyqatsi",
+        "type": "movie"
+      },
+      {
+        "id": 173210,
+        "posterPath": "/xxc7xbBOFqZEE57q375UZu0JsqZ.jpg",
+        "title": "Downloaded",
+        "type": "movie"
+      },
+      {
+        "id": 961722,
+        "posterPath": "/cVdkjqmIipF2DCvDwt16BRv7e9o.jpg",
+        "title": "Sidney",
+        "type": "movie"
+      },
+      {
+        "id": 1155770,
+        "posterPath": "/xsDb7JlPS6QnI26bTP3sREz9n0K.jpg",
+        "title": "The Pigeon Tunnel",
+        "type": "movie"
+      },
+      {
+        "id": 42314,
+        "posterPath": "/2iEgEoMP1S2YWKkYkwm8cgg2bBN.jpg",
+        "title": "Looking for Richard",
+        "type": "movie"
+      },
+      {
+        "id": 119415,
+        "posterPath": "/xNuOybVO3fFrGenvhJxrpfslF2i.jpg",
+        "title": "Roman Polanski: A Film Memoir",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -22,11 +112,17 @@
   ],
   "id": 1843733,
   "keywords": [],
-  "languages": [],
+  "languages": [
+    {
+      "code": "en",
+      "name": "English"
+    }
+  ],
   "originalTitle": "The Trust",
-  "overview": "Sir Idris Elba joins forces with His Majesty King Charles III to mark 50 years of The King’s Trust and explore how life has changed for young people. Growing up in Hackney, Idris received a Trust grant that helped launch his acting career. As he reflects on his own extraordinary journey, the documentary also follows three young people pursuing their ambitions with The Trust's support and the challenges they face today. Filmed over the course of a year, the documentary captures how The Trust has helped more than 1.5 million young people around the world develop the confidence and skills they need for work – and offers an intimate and insightful portrait of the friendship it forged between two men united by a shared vision.",
-  "popularity": 0.8712,
+  "overview": "Sir Idris Elba joins forces with His Majesty King Charles III to mark 50 years of The King’s Trust and reflect on how the charity is changing young lives in the United Kingdom and beyond, just as it once transformed his.",
+  "popularity": 1.6271,
   "posterPath": "/bzGJOec0N0Qdi00Cni6qulndMMm.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -45,7 +141,7 @@
       "theatricalDate": null
     },
     "US": {
-      "digitalDate": null,
+      "digitalDate": "2026-12-26",
       "gapDays": null,
       "theatricalDate": null
     }
@@ -53,10 +149,13 @@
   "releaseDates": {
     "GB": {
       "digital": "2026-12-26"
+    },
+    "US": {
+      "digital": "2026-12-26"
     }
   },
-  "runtime": null,
-  "schemaVersion": 2,
+  "runtime": 67,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,

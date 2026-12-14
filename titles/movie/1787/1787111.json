@@ -8,16 +8,16 @@
       "profilePath": "/uyf3lEoz2q83MZnY7UNILSLWCnW.jpg"
     },
     {
-      "character": "Aldi",
-      "id": 2517846,
-      "name": "Robert Chaniago",
-      "profilePath": "/3eRYo0XV50pLaUM5akK3E9OIFHT.jpg"
-    },
-    {
       "character": "Indah",
       "id": 3068805,
       "name": "Elissa Knapp",
       "profilePath": "/oX4L5QsEv9VoQteq31BzgsU4QjN.jpg"
+    },
+    {
+      "character": "Aldi",
+      "id": 2517846,
+      "name": "Robert Chaniago",
+      "profilePath": "/3eRYo0XV50pLaUM5akK3E9OIFHT.jpg"
     },
     {
       "character": "Sarah's Mother",
@@ -35,7 +35,7 @@
   "companies": [
     {
       "id": 313014,
-      "logoPath": null,
+      "logoPath": "/2Snbddsox9oQNZ264koUjsK3cbV.png",
       "name": "Sapulidi Pictures"
     },
     {
@@ -52,7 +52,97 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Adam Permadi"
+    ],
+    "networks": [],
+    "posters": [
+      "/7ypeMV53YvqOIGyxkUXlnJQeTZ7.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 814889,
+        "posterPath": "/3EpZ2ksjijmdr8BhISP03PYzNFW.jpg",
+        "title": "Never Let Go",
+        "type": "movie"
+      },
+      {
+        "id": 687340,
+        "posterPath": "/ve3xYpDIUTLSvwcUErd82T4JSJq.jpg",
+        "title": "Abigail Haunting",
+        "type": "movie"
+      },
+      {
+        "id": 1356236,
+        "posterPath": "/hBJdzKPeDaC96AzlrtMWBomYSZV.jpg",
+        "title": "Saint Catherine",
+        "type": "movie"
+      },
+      {
+        "id": 532408,
+        "posterPath": "/pYwZdnXVnVxAr7dx4MEK7tTK9gI.jpg",
+        "title": "The Boogeyman",
+        "type": "movie"
+      },
+      {
+        "id": 930600,
+        "posterPath": "/og1FteMFRInoQnlZeWqEn8XpXHh.jpg",
+        "title": "The Deliverance",
+        "type": "movie"
+      },
+      {
+        "id": 476299,
+        "posterPath": "/ma9gY6OikBev8MsMaeA6h2EIdGo.jpg",
+        "title": "Ghostland",
+        "type": "movie"
+      },
+      {
+        "id": 11133,
+        "posterPath": "/tVQPv69XWIgzF5n1MRrTuhPyNr5.jpg",
+        "title": "Poltergeist II: The Other Side",
+        "type": "movie"
+      },
+      {
+        "id": 467615,
+        "posterPath": "/jS47NI9UqtO17TvW6KTjiAT5Fd.jpg",
+        "title": "The Curse of Buckout Road",
+        "type": "movie"
+      },
+      {
+        "id": 11298,
+        "posterPath": "/nRTonikdpMUYr3y3RXESLBhRUov.jpg",
+        "title": "The Howling",
+        "type": "movie"
+      },
+      {
+        "id": 614205,
+        "posterPath": "/quplqArDwiRV9sn3kl8gH8u29nA.jpg",
+        "title": "Dark Light",
+        "type": "movie"
+      },
+      {
+        "id": 741613,
+        "posterPath": "/6e53nMgW5pXBMCc6AMvnXLWspFJ.jpg",
+        "title": "The Boy Behind the Door",
+        "type": "movie"
+      },
+      {
+        "id": 1130276,
+        "posterPath": "/7AfBMebJS8mEtSV5ymdxEPpgvXb.jpg",
+        "title": "Succubus",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jatu Danang",
+      "Anata Putra"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -70,7 +160,7 @@
   ],
   "originalTitle": "Dosa Pelakor",
   "overview": "Sarah and Aldi are a married couple who have just moved into a new home. They’ve brought Sarah’s mother to live with them. Sarah and Aldi’s life was going normally at first, until a mysterious woman named Indah suddenly entered Aldi’s life. A series of supernatural events began to haunt Sarah and her mother. It turns out that Indah was using black magic and witchcraft to influence Aldi into taking her as his second wife. And to carry out her plan, she teamed up with a shaman.",
-  "popularity": 1.3036,
+  "popularity": 1.9382,
   "posterPath": "/7ypeMV53YvqOIGyxkUXlnJQeTZ7.jpg",
   "primaryTrailer": {
     "key": "bUykXyoT-T8",
@@ -106,8 +196,8 @@
   },
   "releaseDates": {},
   "runtime": 80,
-  "schemaVersion": 3,
-  "status": "In Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "Dosa Pelakor",

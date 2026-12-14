@@ -297,7 +297,102 @@
     "2": []
   },
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/fZtDctt9hhc4JmPYmeX7jWPSNVG.jpg",
+      "/u24q42OUK39jQgXgffvEc7jzDFl.jpg",
+      "/8GEG1fl99zkyI9gyJ1fxQC3ygsh.jpg"
+    ],
+    "creators": [
+      "Mai Bao Xiao Lang Jun"
+    ],
+    "directors": [],
+    "episodesCount": 30,
+    "homepage": "https://v.qq.com/x/cover/mzc0020082u0tna/l41027ih4yx.html?url_from=share",
+    "lastAirDate": "2026-12-16",
+    "networks": [
+      "Tencent Video"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 2826,
+        "posterPath": "/8cZfTI1IoAI8kqem5gRVaAUkQa2.jpg",
+        "title": "Dragon Booster",
+        "type": "tv"
+      },
+      {
+        "id": 936,
+        "posterPath": "/3AvUm2Lf7YnEb7yHIJmC87mh0kK.jpg",
+        "title": "Super Friends",
+        "type": "tv"
+      },
+      {
+        "id": 2017,
+        "posterPath": "/3UZIVi9EbBxMp1O190Ovm6U1uMX.jpg",
+        "title": "Phantom 2040",
+        "type": "tv"
+      },
+      {
+        "id": 198182,
+        "posterPath": "/ehRRWs1EfeYiX4ysLLapWeKG4Pq.jpg",
+        "title": "Throne of Seal",
+        "type": "tv"
+      },
+      {
+        "id": 4630,
+        "posterPath": "/3ryMj7tIvVtiXyI2tLvHYTjOjq4.jpg",
+        "title": "The Fairly OddParents",
+        "type": "tv"
+      },
+      {
+        "id": 20407,
+        "posterPath": "/7LsJcmPIHmbpbO1NceqPPRbSfwL.jpg",
+        "title": "Chuggington",
+        "type": "tv"
+      },
+      {
+        "id": 1824,
+        "posterPath": "/uvPvl5KAzHoWXSKPsTRP1sHpCo.jpg",
+        "title": "Captain N: The Game Master",
+        "type": "tv"
+      },
+      {
+        "id": 225320,
+        "posterPath": "/3wYCKJ5LPq083oyGiL8hYW8SmW8.jpg",
+        "title": "LEGO DREAMZzz",
+        "type": "tv"
+      },
+      {
+        "id": 82791,
+        "posterPath": "/sM1E094qxukl7GOt8EC1uVDxkXR.jpg",
+        "title": "The Bureau of Magical Things",
+        "type": "tv"
+      },
+      {
+        "id": 8627,
+        "posterPath": "/qTeRUKzv41CPdFHTPRRB2IeZSOH.jpg",
+        "title": "The Spooktacular New Adventures of Casper",
+        "type": "tv"
+      },
+      {
+        "id": 3787,
+        "posterPath": "/mUCUpVv6igtmh3ohxByu2OlG5AG.jpg",
+        "title": "Chaotic",
+        "type": "tv"
+      },
+      {
+        "id": 1029,
+        "posterPath": "/52DGvCSbyKfprQ9OwPcxpBMdpv6.jpg",
+        "title": "Birdman and the Galaxy Trio",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 2,
+    "writers": []
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [
     {
@@ -310,34 +405,40 @@
     }
   ],
   "id": 297923,
-  "keywords": [],
+  "keywords": [
+    "based on fairy tale",
+    "3d animation",
+    "adaptation",
+    "animation"
+  ],
   "languages": [
     {
       "code": "zh",
-      "name": "Mandarin"
+      "name": "Chinese"
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-28",
-    "episodeNumber": 10,
-    "id": 7758964,
-    "name": "Episode 10",
+    "airDate": "2026-12-16",
+    "episodeNumber": 17,
+    "id": 7758972,
+    "name": "Episode 17",
     "overview": "",
     "seasonNumber": 1
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-04",
-    "episodeNumber": 11,
-    "id": 7758965,
-    "name": "Episode 11",
+    "airDate": "2026-12-23",
+    "episodeNumber": 18,
+    "id": 7758973,
+    "name": "Episode 18",
     "overview": "",
     "seasonNumber": 1
   },
   "originalTitle": "灵境行者",
   "overview": "An ordinary college student activates a mysterious card, dragging him into the Spirit Realm—a lethal, hidden dimension coexisting with modern reality. Armed with a rare power, he must survive deadly supernatural dungeons while caught in a brutal underground war between righteous and evil factions.",
-  "popularity": 7.8431,
-  "posterPath": "/skH9B7ZK3kE56wQVUOUOM26OPUY.jpg",
-  "rating": 6,
+  "popularity": 10.9069,
+  "posterPath": "/l1HU17a5UbK5YufHw8jGSimvnW4.jpg",
+  "primaryTrailer": null,
+  "rating": 7,
   "regionGaps": {
     "AE": {
       "digitalDate": "2026-09-03",
@@ -375,7 +476,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2026-09-03",
@@ -409,6 +510,6 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 3,
+  "voteCount": 4,
   "watchProviders": {}
 }

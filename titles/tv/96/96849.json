@@ -17,18 +17,34 @@
       },
       {
         "airDate": "2023-11-07",
-        "episodeNumber": 2,
-        "name": "Episode 2",
+        "episodeNumber": 3,
+        "name": "Episode 3",
         "overview": "",
         "stillPath": "/j4iAJ5U0F9ojKfjZuOIp9vzf1YA.jpg",
         "voteAverage": 0
       },
       {
         "airDate": "2023-10-31",
-        "episodeNumber": 3,
-        "name": "Episode 3",
+        "episodeNumber": 2,
+        "name": "Episode 2",
         "overview": "",
         "stillPath": "/zI3um9VyymSql7y16i9jWJORsg6.jpg",
+        "voteAverage": 7
+      },
+      {
+        "airDate": "2023-11-14",
+        "episodeNumber": 4,
+        "name": "Episode 4",
+        "overview": "",
+        "stillPath": "/usUn3Wj7dIIyTWPQaF15KCi0m6A.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2023-11-21",
+        "episodeNumber": 5,
+        "name": "Episode 5",
+        "overview": "",
+        "stillPath": "/fQfuApahPAYPDS7xFAbHeuWfyzV.jpg",
         "voteAverage": 7
       }
     ],
@@ -39,16 +55,6 @@
         "name": "Episode 14",
         "overview": "",
         "stillPath": "/nZdKPSFdDi5kENAaXy1c2HkhPV9.jpg",
-        "voteAverage": 0
-      }
-    ],
-    "28": [
-      {
-        "airDate": "2025-12-15",
-        "episodeNumber": 1,
-        "name": "Episode 1",
-        "overview": "",
-        "stillPath": "/ofYEQS9YyWajsIZTUyokQTYDnUx.jpg",
         "voteAverage": 0
       }
     ],
@@ -432,7 +438,26 @@
     ]
   },
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 68,
+    "homepage": "https://www.arte.tv/fr/videos/RC-014037/tracks/",
+    "lastAirDate": "2026-10-22",
+    "networks": [
+      "ARTE"
+    ],
+    "posters": [
+      "/oBlCQngDcd55AIITRpqdxx6Wm1X.jpg",
+      "/yCFu5TlgyRvYoIiq2Q77HPEaTgC.jpg"
+    ],
+    "recommendations": [],
+    "reviews": [],
+    "seasonsCount": 7,
+    "writers": []
+  },
+  "fetchedAt": 1798086794082,
   "gapDays": null,
   "genres": [],
   "id": 96849,
@@ -448,25 +473,26 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-29",
-    "episodeNumber": 29,
-    "id": 7404904,
-    "name": "Can Post-porn Awaken Our True Desires?",
+    "airDate": "2026-12-17",
+    "episodeNumber": 36,
+    "id": 7404911,
+    "name": "Art Inspired by Our Absurd Labour Market",
     "overview": "",
     "seasonNumber": 29
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-05",
-    "episodeNumber": 30,
-    "id": 7404905,
-    "name": "Ed Sheeran on Slipknot, Stevie Wonder and Stormzy",
+    "airDate": "2026-12-24",
+    "episodeNumber": 37,
+    "id": 7404912,
+    "name": "Morocco: Surfers and Artists against Insta-Gentrification",
     "overview": "",
     "seasonNumber": 29
   },
   "originalTitle": "Tracks",
   "overview": "",
-  "popularity": 3.202,
+  "popularity": 1.7145,
   "posterPath": "/oBlCQngDcd55AIITRpqdxx6Wm1X.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -505,7 +531,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1997-01-03",
@@ -533,7 +559,7 @@
     },
     {
       "airDate": null,
-      "episodeCount": 3,
+      "episodeCount": 5,
       "name": "Season 26",
       "overview": "",
       "posterPath": null,

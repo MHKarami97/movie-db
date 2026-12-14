@@ -247,7 +247,7 @@
         "episodeNumber": 27,
         "name": "Episode 27",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/edqZir6eOJlsrh4Fm30AhSoGpsz.jpg",
         "voteAverage": 0
       },
       {
@@ -255,7 +255,7 @@
         "episodeNumber": 28,
         "name": "Episode 28",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/hbcGUNIcoyq960EMNf7LW8Yw9Qe.jpg",
         "voteAverage": 0
       },
       {
@@ -263,7 +263,7 @@
         "episodeNumber": 29,
         "name": "Episode 29",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/vBQ4YNLCrO9ylkqOYZdG8QAH6XG.jpg",
         "voteAverage": 0
       },
       {
@@ -271,7 +271,7 @@
         "episodeNumber": 30,
         "name": "Episode 30",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/f10CzplPGnCfSze9Rym11L6iz5y.jpg",
         "voteAverage": 0
       },
       {
@@ -279,7 +279,7 @@
         "episodeNumber": 31,
         "name": "Episode 31",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/Q5vy1WrmZTmsKeLu2xHhpGHpbr.jpg",
         "voteAverage": 0
       },
       {
@@ -287,7 +287,15 @@
         "episodeNumber": 32,
         "name": "Episode 32",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/xxznjYdkLQvlJDm3ZpiM6blqtRg.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-18",
+        "episodeNumber": 33,
+        "name": "Episode 33",
+        "overview": "",
+        "stillPath": "/vsIEK1rZxny4PDrfGBMMfTthVW6.jpg",
         "voteAverage": 0
       }
     ]
@@ -297,7 +305,98 @@
     "imdbId": "tt1441143",
     "wikidataId": "Q265519"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/8xipQC0RfaMFsflRdVlIozAXlX7.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 572,
+    "homepage": "http://www.heute-show.de/zdf/",
+    "lastAirDate": "2026-11-06",
+    "networks": [
+      "ZDF"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 797,
+        "posterPath": "/gYrG6F8OXBa8C0Lfx10XaZsHKaw.jpg",
+        "title": "Have I Got News for You",
+        "type": "tv"
+      },
+      {
+        "id": 5258,
+        "posterPath": "/btHvMfyEoFJaoJeCaOFWhC1kUzC.jpg",
+        "title": "Drop the Dead Donkey",
+        "type": "tv"
+      },
+      {
+        "id": 11089,
+        "posterPath": "/gewfnFndT4mgtgR3zPrGLsBTdZE.jpg",
+        "title": "Mock the Week",
+        "type": "tv"
+      },
+      {
+        "id": 72031,
+        "posterPath": "/kYGzp7bQEeUhqOwml09uyWDJSK6.jpg",
+        "title": "Decker",
+        "type": "tv"
+      },
+      {
+        "id": 70,
+        "posterPath": "/shWjVJtL7NBLcGiylwWwXLm9nlR.jpg",
+        "title": "This Hour Has 22 Minutes",
+        "type": "tv"
+      },
+      {
+        "id": 30920,
+        "posterPath": "/iDgDEoUGgn3TItWUx1Y1adaEGnn.jpg",
+        "title": "Russell Howard's Good News",
+        "type": "tv"
+      },
+      {
+        "id": 2759,
+        "posterPath": "/8BbXIZRuzxtkzWuCuJEEkLzYC4a.jpg",
+        "title": "The Day Today",
+        "type": "tv"
+      },
+      {
+        "id": 6024,
+        "posterPath": "/nTysaMSwBxy7FLK7M6ivfm6BVRc.jpg",
+        "title": "Police Squad!",
+        "type": "tv"
+      },
+      {
+        "id": 4153,
+        "posterPath": "/i2HPl3FFf38Ofg6Y0rkEcsthUZS.jpg",
+        "title": "Not the Nine O'Clock News",
+        "type": "tv"
+      },
+      {
+        "id": 3219,
+        "posterPath": "/o3y2BwrzJQPojl0ZaqNq8O9VDFq.jpg",
+        "title": "Murphy Brown",
+        "type": "tv"
+      },
+      {
+        "id": 2132,
+        "posterPath": "/3eiFZrarzOd08323sHX7RbR7vdn.jpg",
+        "title": "The Dick Van Dyke Show",
+        "type": "tv"
+      },
+      {
+        "id": 3968,
+        "posterPath": "/nP698ZfQ9OqCXnxhEPapa8QOgdX.jpg",
+        "title": "NewsRadio",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 29,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -310,7 +409,9 @@
     }
   ],
   "id": 46056,
-  "keywords": [],
+  "keywords": [
+    "political satire"
+  ],
   "languages": [
     {
       "code": "de",
@@ -318,21 +419,14 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-30",
-    "episodeNumber": 26,
-    "id": 7925488,
-    "name": "Episode 26",
+    "airDate": "2026-12-18",
+    "episodeNumber": 33,
+    "id": 8217172,
+    "name": "Episode 33",
     "overview": "",
     "seasonNumber": 29
   },
-  "nextEpisodeToAir": {
-    "airDate": "2026-11-06",
-    "episodeNumber": 27,
-    "id": 8036112,
-    "name": "Episode 27",
-    "overview": "",
-    "seasonNumber": 29
-  },
+  "nextEpisodeToAir": null,
   "omdb": {
     "actors": [
       "Oliver Welke",
@@ -356,9 +450,10 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "heute-show",
   "overview": "Oliver Welke and his team report on political topics as well as international news giving them their own satirical, comedic twist.",
-  "popularity": 31.2913,
+  "popularity": 16.7744,
   "posterPath": "/y7SD3fDHBdhEyeXorsXVM5RKU4K.jpg",
-  "rating": 7.1,
+  "primaryTrailer": null,
+  "rating": 7,
   "regionGaps": {
     "AE": {
       "digitalDate": "2009-09-08",
@@ -396,7 +491,7 @@
     }
   },
   "runtime": 35,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2009-05-26",
@@ -632,7 +727,7 @@
     },
     {
       "airDate": "2026-01-30",
-      "episodeCount": 32,
+      "episodeCount": 33,
       "name": "Season 29",
       "overview": "",
       "posterPath": null,
@@ -646,6 +741,6 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 24,
+  "voteCount": 26,
   "watchProviders": {}
 }

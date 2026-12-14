@@ -30,7 +30,98 @@
   "externalIds": {
     "imdbId": "tt43679244"
   },
-  "fetchedAt": 1795286075847,
+  "extra": {
+    "backdrops": [
+      "/tNBIV77HHlM7rJzmZE5VqA1ciEA.jpg",
+      "/sCB1RDHzVqmDmXOIGGHcMEuxAQv.jpg"
+    ],
+    "certification": "PG-13",
+    "creators": [],
+    "directors": [
+      "Karan Asnani"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 17159,
+        "posterPath": "/irVU3PHIdg36Rh8tSKnKCdmHLEO.jpg",
+        "title": "Eddie Murphy Raw",
+        "type": "movie"
+      },
+      {
+        "id": 1244705,
+        "posterPath": "/qiLCOoJoMrheVzbgrurjp57upf8.jpg",
+        "title": "Adam Sandler: Love You",
+        "type": "movie"
+      },
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 1262852,
+        "posterPath": "/5ntu2EZsk1HDaV7OjhZJT7OumSt.jpg",
+        "title": "Jimmy Carr: Natural Born Killer",
+        "type": "movie"
+      },
+      {
+        "id": 1417677,
+        "posterPath": "/vBdVi94tI9AH3oNgNtVuHc6vYu7.jpg",
+        "title": "Bill Burr: Drop Dead Years",
+        "type": "movie"
+      },
+      {
+        "id": 1312150,
+        "posterPath": "/u54OhdSaaLBh02Y4Nf5cETkh8Ku.jpg",
+        "title": "Ricky Gervais: Mortality",
+        "type": "movie"
+      },
+      {
+        "id": 624932,
+        "posterPath": "/onTLKNYvTQ7f86LQZEj6EAUmpjt.jpg",
+        "title": "Dave Chappelle: Sticks & Stones",
+        "type": "movie"
+      },
+      {
+        "id": 355178,
+        "posterPath": "/bZji0NPuue5QkO9K5ypvb4CoRnj.jpg",
+        "title": "Amy Schumer: Live at the Apollo",
+        "type": "movie"
+      },
+      {
+        "id": 1195988,
+        "posterPath": "/hnSCLaB4phSI2B4I3ErUlQ1IGLN.jpg",
+        "title": "Matt Rife: Natural Selection",
+        "type": "movie"
+      },
+      {
+        "id": 459295,
+        "posterPath": "/bvTyPBdS4tiJ4Nv2zPnT9kAjSoD.jpg",
+        "title": "Sarah Silverman: A Speck of Dust",
+        "type": "movie"
+      },
+      {
+        "id": 542694,
+        "posterPath": "/copmXyrJzSCyODgcchPgGAjssk7.jpg",
+        "title": "Bert Kreischer: Secret Time",
+        "type": "movie"
+      },
+      {
+        "id": 879540,
+        "posterPath": "/lSK4iExkkVnrA8iPxZwbs8IfnUy.jpg",
+        "title": "Dave Chappelle: The Closer",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Zakir Khan"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -39,18 +130,52 @@
     }
   ],
   "id": 1760576,
-  "keywords": [],
+  "keywords": [
+    "stand-up comedy",
+    "comedy special"
+  ],
   "languages": [
     {
       "code": "hi",
       "name": "Hindi"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Zakir Khan"
+    ],
+    "country": "India",
+    "director": "Karan Asnani",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt43679244",
+    "imdbRating": 7.8,
+    "imdbVotes": 530,
+    "language": "Hindi",
+    "plot": "Comedian Zakir Khan draws inspiration from his childhood, sharing hilarious and wonderful memories of his father in this stand-up special.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjk2NzQwZWUtOGRhMS00ZDQ4LWFlYjUtNTYwODdkYTU3N2M5XkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "released": "18 Sep 2026",
+    "runtimeMinutes": 77,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Zakir Khan: Papa Yaar",
   "overview": "Zakir Khan reflects on his childhood and the special bond he shares with his father, turning personal memories and family experiences into heartfelt comedy. With his signature blend of observational humour, poetry and emotional storytelling, he explores the unspoken sides of fatherhood and the relationship between a father and son.",
-  "popularity": 1.1837,
+  "popularity": 0.9773,
   "posterPath": "/layTkFN24JouxXQpYyMIn8WxBrB.jpg",
-  "rating": 8.9,
+  "primaryTrailer": {
+    "key": "9Su-b6V8UFg",
+    "language": "en",
+    "name": "Papa Ka School | Zakir Khan | Papa Yaar | Netflix India",
+    "official": true,
+    "publishedAt": "2026-09-18",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 8.4,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -79,7 +204,7 @@
     }
   },
   "runtime": 78,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -89,12 +214,15 @@
   "videos": [
     {
       "key": "9Su-b6V8UFg",
+      "language": "en",
       "name": "Papa Ka School | Zakir Khan | Papa Yaar | Netflix India",
       "official": true,
+      "publishedAt": "2026-09-18",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 5,
+  "voteCount": 6,
   "watchProviders": {
     "AE": {
       "ads": [],

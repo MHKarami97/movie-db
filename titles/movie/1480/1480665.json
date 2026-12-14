@@ -60,6 +60,24 @@
       "id": 5614102,
       "name": "Eli Nachmani",
       "profilePath": null
+    },
+    {
+      "character": "Lucienne",
+      "id": 4267989,
+      "name": "Julie Nicola",
+      "profilePath": null
+    },
+    {
+      "character": "Bonne sœur",
+      "id": 5799268,
+      "name": "Loly Toublanc",
+      "profilePath": "/dD6m8b3zEbGSSAFSdCpBgsceC1L.jpg"
+    },
+    {
+      "character": "Victor Hugo",
+      "id": 2089917,
+      "name": "Alexandre Poole",
+      "profilePath": "/wiG9iSsNcSub3B4F44xlEOet8U9.jpg"
     }
   ],
   "companies": [
@@ -80,7 +98,118 @@
     "imdbId": "tt37267166",
     "wikidataId": "Q139784580"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+      "/fILFJb7okqkNdzAataH4CxywwZX.jpg",
+      "/dVhJEClwQnNp8ynGkxJbPR2hpJ4.jpg",
+      "/de3ZYPwpcrHM1EErSoTNgtNr1R6.jpg",
+      "/kY4YKQMPM65XvaeTF4VKpjeaY36.jpg",
+      "/mqoQ4oJfEZ8X7pt3GnjmJGzD1zE.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Jean-François Richet"
+    ],
+    "homepage": "https://www.netflix.com/title/82013434",
+    "networks": [],
+    "posters": [
+      "/8Kuk0LouvXzig0rVNUYVqSeVjGw.jpg",
+      "/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
+      "/ohAHJlZqmvoRBrJ3Cnfx66GSlZp.jpg",
+      "/tM7AjcqZQOFLCHRVpLgahEFqSSr.jpg",
+      "/1XZhUY592Dtyoaaq0niTpIVTkh2.jpg",
+      "/vgsvNh5RSmaeYKBwLCJHbD6Ua4N.jpg",
+      "/ckuwCKjClzlsA5W5v45cs3NR4zn.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 10876,
+        "posterPath": "/AvGdw3BpvJV2wHmK2qY0N7XHqET.jpg",
+        "title": "Quills",
+        "type": "movie"
+      },
+      {
+        "id": 478820,
+        "posterPath": "/7mZBfj3dFIzQgMVfkDwi9u4JBxI.jpg",
+        "title": "The Emperor of Paris",
+        "type": "movie"
+      },
+      {
+        "id": 680531,
+        "posterPath": "/A8KeSPmFDxqHKwNzyiuwUvPIrw0.jpg",
+        "title": "The Mad Women's Ball",
+        "type": "movie"
+      },
+      {
+        "id": 44256,
+        "posterPath": "/5MLzcPe7MJj6wWIsgUazTCMK4hd.jpg",
+        "title": "Razzia",
+        "type": "movie"
+      },
+      {
+        "id": 655917,
+        "posterPath": "/wgz3SDI99VJEE9uJEiVh4iqNlq8.jpg",
+        "title": "A Perfect Enemy",
+        "type": "movie"
+      },
+      {
+        "id": 1507877,
+        "posterPath": "/xU8iyvhGQQIU9geuFxPbyNquhdX.jpg",
+        "title": "Another Day",
+        "type": "movie"
+      },
+      {
+        "id": 1427,
+        "posterPath": "/2wrFrUej8ri5EpjgIkjKTAnr686.jpg",
+        "title": "Perfume: The Story of a Murderer",
+        "type": "movie"
+      },
+      {
+        "id": 306819,
+        "posterPath": "/kiJTZ5oFRO961wWn7mLxjUcRlf3.jpg",
+        "title": "The Danish Girl",
+        "type": "movie"
+      },
+      {
+        "id": 23488,
+        "posterPath": "/uRKt8nYdy7EO4uqeKVVpZRmqrxF.jpg",
+        "title": "Dorian Gray",
+        "type": "movie"
+      },
+      {
+        "id": 15036,
+        "posterPath": "/tij0ItjV75Fa15rxX6tXUvIN3KC.jpg",
+        "title": "Eden Is West",
+        "type": "movie"
+      },
+      {
+        "id": 34308,
+        "posterPath": "/dyvkjImdzdERJnRPwx5Tj39c8a0.jpg",
+        "title": "Modigliani",
+        "type": "movie"
+      },
+      {
+        "id": 84427,
+        "posterPath": "/adkiqkEOKW8nMlfF8hVcaPWTAwB.jpg",
+        "title": "House of Pleasures",
+        "type": "movie"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Dean",
+        "content": "Very good movie. The Hunchback, Soul of Paris stands out for Vincent Cassel’s raw, commanding lead performance, backed by a sharp French ensemble including Daphné Patakia, Karim Leklou, and Benjamin Voisin. Jean-François Richet’s gritty direction delivers relentless pacing, dark period atmosphere, and genuine dramatic weight without relying on cheap sentimentality.",
+        "url": "https://www.themoviedb.org/review/6b150d8cb3ca34ee2d4d64ef"
+      }
+    ],
+    "writers": [
+      "Edgar Marie",
+      "Éric Besnard"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -89,7 +218,15 @@
     }
   ],
   "id": 1480665,
-  "keywords": [],
+  "keywords": [
+    "paris, france",
+    "based on novel or book",
+    "chase",
+    "unrequited love",
+    "dark",
+    "period piece",
+    "1830s"
+  ],
   "languages": [
     {
       "code": "fr",
@@ -118,7 +255,7 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Quasimodo, l'âme de Paris",
   "overview": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
-  "popularity": 19.349,
+  "popularity": 12.7584,
   "posterPath": "/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
   "primaryTrailer": {
     "key": "eBfPTW1YaAQ",
@@ -129,7 +266,7 @@
     "size": 1080,
     "type": "Trailer"
   },
-  "rating": 6.7,
+  "rating": 6.6,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -161,7 +298,7 @@
     }
   },
   "runtime": 106,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -179,7 +316,7 @@
       "type": "Trailer"
     }
   ],
-  "voteCount": 187,
+  "voteCount": 197,
   "watchProviders": {
     "AE": {
       "ads": [],

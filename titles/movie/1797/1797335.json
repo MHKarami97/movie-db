@@ -47,9 +47,99 @@
   ],
   "digitalDate": null,
   "externalIds": {
-    "imdbId": "tt48118405"
+    "imdbId": "tt48118405",
+    "wikidataId": "Q142391992"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Maximilian Moll"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 1084409,
+        "posterPath": "/oKsS2mUf87ClNjrruq8s0aXrDSb.jpg",
+        "title": "A Talent for Murder",
+        "type": "movie"
+      },
+      {
+        "id": 846956,
+        "posterPath": "/gMtIlf5hq9RwiUtq8dFdrX8aRGK.jpg",
+        "title": "Rogue Agent",
+        "type": "movie"
+      },
+      {
+        "id": 16056,
+        "posterPath": "/mkKSPO5CuYogooyUzRlNckoJTkd.jpg",
+        "title": "Winged Creatures",
+        "type": "movie"
+      },
+      {
+        "id": 489243,
+        "posterPath": "/cx7CuTtcJvjZAP6ZFWoxylCXKFP.jpg",
+        "title": "The Hummingbird Project",
+        "type": "movie"
+      },
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 1145725,
+        "posterPath": "/pYrmTaOnMgvS59OKSxkCSrhISoL.jpg",
+        "title": "Tyler Perry's Duplicity",
+        "type": "movie"
+      },
+      {
+        "id": 893086,
+        "posterPath": "/mXJ2xI7B0Z9WxDjyv18anPsOxeE.jpg",
+        "title": "The Good Neighbor",
+        "type": "movie"
+      },
+      {
+        "id": 16236,
+        "posterPath": "/vnjpMB6wJymfpX3CraHw3zeXONF.jpg",
+        "title": "Mansfield Park",
+        "type": "movie"
+      },
+      {
+        "id": 339849,
+        "posterPath": "/w5WJMJ6DWPFK0Gx0Ongh0FZBAlK.jpg",
+        "title": "Not Without Hope",
+        "type": "movie"
+      },
+      {
+        "id": 19052,
+        "posterPath": "/sHbII8OHz2uoyOpPAVYe0LIJcdN.jpg",
+        "title": "Light It Up",
+        "type": "movie"
+      },
+      {
+        "id": 413337,
+        "posterPath": "/uLH92vwvTlOjnSCG5JqJtH1fT9p.jpg",
+        "title": "Girl in the Box",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Hanno Rinke",
+      "Robert Gold",
+      "Maximilian Moll"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -62,17 +152,47 @@
     }
   ],
   "id": 1797335,
-  "keywords": [],
+  "keywords": [
+    "based on novel or book",
+    "chamber play"
+  ],
   "languages": [
     {
       "code": "de",
       "name": "German"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Iris Berben",
+      "Marc Hosemann",
+      "Alexandra Maria Lara"
+    ],
+    "country": "Italy, Germany",
+    "director": "Maximilian von Moll",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "imdbId": "tt48118405",
+    "language": "German",
+    "plot": "In einem luxuriösen Penthouse empfangen Diana und Stefan Fremde zu einem perfiden Spiel aus Verführung, Manipulation und Macht. Als Pan ihre Welt betritt, wird er zum Gegenstand einer Versuchsanordnung, in der Charme zur Waffe und...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTgyNzIzNDU0NV5BMl5BanBnXkFtZTcwNzY1ODMwNw@@._V1_QL75_UX280_CR0,17,280,280_.jpg",
+    "released": "24 Dec 2026",
+    "runtimeMinutes": 103,
+    "writers": [
+      "Hanno Rinke",
+      "Maximilian von Moll"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Autokraten",
   "overview": "In a luxurious penthouse, Diana and Stefan welcome strangers into a treacherous game of seduction, manipulation, and power. When Pan enters their world, he becomes the subject of an experiment in which charm becomes a weapon and closeness becomes a means of control. But with Olga’s arrival, a player emerges who understands the rules faster than her hosts. The balance of power shifts and control turns into a struggle for survival.",
-  "popularity": 1.2154,
+  "popularity": 1.33,
   "posterPath": "/TpLRvXAyY0puAWLn2RyNJslhNm.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -98,7 +218,7 @@
   },
   "releaseDates": {},
   "runtime": 103,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

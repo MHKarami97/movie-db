@@ -60,6 +60,36 @@
       "id": 2603990,
       "name": "Yoran Leicher",
       "profilePath": "/xn7csx8aw5VjPyNMxoViyfF8EyQ.jpg"
+    },
+    {
+      "character": "Ayse",
+      "id": 6549172,
+      "name": "Hidayet Cil",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6549173,
+      "name": "Özlem Öner",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6452235,
+      "name": "Safak Pedük",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 1919107,
+      "name": "Michael Stiller",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6549174,
+      "name": "Lukas Umlauft",
+      "profilePath": "/aVpHaxTFCI51L4OXxta9M8fg5eo.jpg"
     }
   ],
   "companies": [
@@ -93,7 +123,101 @@
   "externalIds": {
     "imdbId": "tt48165024"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/pk81sJU8W4PL0NiB9xLXFXF75wl.jpg",
+      "/cgRyjCSVLzmhon28m7svLHqmwnj.jpg",
+      "/n9Zk5z6l6tokWgpePqLbuWxWlto.jpg",
+      "/mMMjND2I4fVXyARsi7Be76SjjqN.jpg",
+      "/uTHphc85Mau2121NpeYF8d1rLIj.jpg",
+      "/kdar8siXvqreFE9SFeDH9ERZ8H9.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Leonardo Cariglino"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 544415,
+        "posterPath": "/416Pzzz2xzkSEOdiGMz1EOrKcBm.jpg",
+        "title": "Tigertail",
+        "type": "movie"
+      },
+      {
+        "id": 535308,
+        "posterPath": "/oMC0S5kpUq5AFIf4e5bZSEVRB7u.jpg",
+        "title": "Hala",
+        "type": "movie"
+      },
+      {
+        "id": 586458,
+        "posterPath": "/chTc0F8B9YOiwZDea5LJ8h2q2Qx.jpg",
+        "title": "The Short History of the Long Road",
+        "type": "movie"
+      },
+      {
+        "id": 883954,
+        "posterPath": "/ooCDeGxZ5to9CRKxkBEAIWtoRA4.jpg",
+        "title": "Broke",
+        "type": "movie"
+      },
+      {
+        "id": 397837,
+        "posterPath": "/eowzonDJMCuNXoJGVkP9Z7oCmiM.jpg",
+        "title": "Before I Fall",
+        "type": "movie"
+      },
+      {
+        "id": 646473,
+        "posterPath": "/rqAhYRbOjgPSVzxKYXV9t6gm5fi.jpg",
+        "title": "Dear Zoe",
+        "type": "movie"
+      },
+      {
+        "id": 396461,
+        "posterPath": "/6sq6fOb02zjhguNpi5VOklq6Nj.jpg",
+        "title": "Under the Silver Lake",
+        "type": "movie"
+      },
+      {
+        "id": 29989,
+        "posterPath": "/lRKQ0CXJF1cIO1kc2XqdWptbaAX.jpg",
+        "title": "Skin",
+        "type": "movie"
+      },
+      {
+        "id": 665,
+        "posterPath": "/m4WQ1dBIrEIHZNCoAjdpxwSKWyH.jpg",
+        "title": "Ben-Hur",
+        "type": "movie"
+      },
+      {
+        "id": 89237,
+        "posterPath": "/lWszypKqAt91GFtRP2HyUP6UdOq.jpg",
+        "title": "Electrick Children",
+        "type": "movie"
+      },
+      {
+        "id": 591629,
+        "posterPath": "/uGLbtsn1yzRMe8rTVN8jGo4naYf.jpg",
+        "title": "Lady Driver",
+        "type": "movie"
+      },
+      {
+        "id": 253154,
+        "posterPath": "/cEEsrLIH8LsGkuaU2Ql2FksewfT.jpg",
+        "title": "Imperial Dreams",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Leonardo Cariglino"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -102,7 +226,21 @@
     }
   ],
   "id": 1797424,
-  "keywords": [],
+  "keywords": [
+    "self-discovery",
+    "village",
+    "mystic",
+    "islam",
+    "coming of age",
+    "love",
+    "gang",
+    "classmate",
+    "1990s",
+    "love story",
+    "romeo & juliet",
+    "drama",
+    "nineties"
+  ],
   "languages": [
     {
       "code": "de",
@@ -115,8 +253,9 @@
   ],
   "originalTitle": "Für Sibel",
   "overview": "Alex grows up in a conservative village in the 1990s. Under pressure from this authoritarian father and in search of a sense of belonging, he falls in love with Sibel, a Turkish classmate. Through her, a new world opens up to him, but so do new conflicts: Sibel is already being courted by Iskender.",
-  "popularity": 1.1628,
+  "popularity": 1.5521,
   "posterPath": "/iADma6NgMybe1gT1DjTOLaWypGw.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -142,7 +281,7 @@
   },
   "releaseDates": {},
   "runtime": 109,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

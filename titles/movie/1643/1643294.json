@@ -32,7 +32,101 @@
   "externalIds": {
     "imdbId": "tt32810474"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/br9kggMXsEVkyfTa5SHGzEEXeC2.jpg",
+      "/8xf7YgT0OXhMSFVUCuHXslHleoq.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Anton Sigurðsson"
+    ],
+    "networks": [],
+    "posters": [
+      "/kCZa7fDEqvWbaCzji0PcoD52JdU.jpg",
+      "/qxYCrRTzRAcYOuj5aGtmgaP2muB.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 339849,
+        "posterPath": "/w5WJMJ6DWPFK0Gx0Ongh0FZBAlK.jpg",
+        "title": "Not Without Hope",
+        "type": "movie"
+      },
+      {
+        "id": 1659087,
+        "posterPath": "/9ISjrhA38HpSSGtfiCk8lpziC3K.jpg",
+        "title": "180",
+        "type": "movie"
+      },
+      {
+        "id": 283384,
+        "posterPath": "/kqJGIh2mZVwTD20GeDVTUNOwd5p.jpg",
+        "title": "The Calling",
+        "type": "movie"
+      },
+      {
+        "id": 127521,
+        "posterPath": "/vH15N6iRLPX9YM2Xalop15hvaLD.jpg",
+        "title": "6 Bullets",
+        "type": "movie"
+      },
+      {
+        "id": 1027385,
+        "posterPath": "/xkRhMw0tBpDtg28bytxN2hrhyri.jpg",
+        "title": "Dangerous Game: The Legacy Murders",
+        "type": "movie"
+      },
+      {
+        "id": 1128546,
+        "posterPath": "/xle6jlJ7hldgVvfXvn6WfzyYOgl.jpg",
+        "title": "Barron's Cove",
+        "type": "movie"
+      },
+      {
+        "id": 916605,
+        "posterPath": "/bSqpOGzaKBdGkBLmcm1JJIVryYy.jpg",
+        "title": "The Infernal Machine",
+        "type": "movie"
+      },
+      {
+        "id": 938150,
+        "posterPath": "/rBZA12Hf4yZZgud6iPuFU49L7zk.jpg",
+        "title": "Wardriver",
+        "type": "movie"
+      },
+      {
+        "id": 84336,
+        "posterPath": "/ihkceEMJK4XtHXgw97ggsrE3ExP.jpg",
+        "title": "Shadow Dancer",
+        "type": "movie"
+      },
+      {
+        "id": 1280450,
+        "posterPath": "/njU663VbT88zZjsJYizfWcam6sS.jpg",
+        "title": "Stolen Girl",
+        "type": "movie"
+      },
+      {
+        "id": 14782,
+        "posterPath": "/5tPbEeT5oQTOatgwBxYYfGf2DwV.jpg",
+        "title": "The Unsaid",
+        "type": "movie"
+      },
+      {
+        "id": 1211776,
+        "posterPath": "/9BrXyyrd5amNmpbZNc4gSblt6kQ.jpg",
+        "title": "Violent Ends",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Anton Sigurdsson"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -48,10 +142,41 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Adam Sinclair",
+      "Donald Paul",
+      "Christopher Dietrick"
+    ],
+    "country": "United States",
+    "director": "Anton Sigurdsson",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Thriller"
+    ],
+    "imdbId": "tt32810474",
+    "language": "English",
+    "plot": "Four estranged friends reunite on a fishing trip to mend their fractured bonds, only to be torn apart when one, a desperate father, accuses one of them of being connected to his daughter's disappearance.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGZmNjk2ODYtMDZkNi00NmMxLWIzOTktYWFiYmJlYzc3MTc3XkEyXkFqcGc@._V1_SX300.jpg",
+    "writers": [
+      "Anton Sigurdsson"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Refuge",
   "overview": "Four estranged friends reunite on a fishing trip, but a missing child and a desperate father's accusation turn reunion into a deadly reckoning",
-  "popularity": 1.2266,
+  "popularity": 1.3978,
   "posterPath": "/kCZa7fDEqvWbaCzji0PcoD52JdU.jpg",
+  "primaryTrailer": {
+    "key": "vLON0X_K1BY",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-02-26",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 4.3,
   "regionGaps": {
     "AE": {
@@ -81,7 +206,7 @@
     }
   },
   "runtime": 87,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -91,20 +216,29 @@
   "videos": [
     {
       "key": "PRchHdAmP6Q",
+      "language": "en",
       "name": "Clip - Is This A Game?",
       "official": true,
+      "publishedAt": "2026-04-03",
+      "size": 1080,
       "type": "Clip"
     },
     {
       "key": "98GNfmy1Q2A",
+      "language": "en",
       "name": "Clip - Where Were You?",
       "official": true,
+      "publishedAt": "2026-04-03",
+      "size": 1080,
       "type": "Clip"
     },
     {
       "key": "vLON0X_K1BY",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-02-26",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
@@ -121,11 +255,6 @@
           "id": 538,
           "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
           "name": "Plex"
-        },
-        {
-          "id": 2077,
-          "logoPath": "/1gC0K43JMyMtVpqczxvwBp0pkxn.png",
-          "name": "Plex Channel"
         },
         {
           "id": 73,

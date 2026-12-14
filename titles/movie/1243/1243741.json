@@ -60,6 +60,36 @@
       "id": 4704600,
       "name": "Kendall Christie",
       "profilePath": null
+    },
+    {
+      "character": "Clark The Clerk",
+      "id": 1644031,
+      "name": "Michael Lipka",
+      "profilePath": "/k7BO58BHYmajR1TdTvOFKtcHCPJ.jpg"
+    },
+    {
+      "character": "Taliban Soldier",
+      "id": 6335254,
+      "name": "Timothy Azin",
+      "profilePath": null
+    },
+    {
+      "character": "Bank Security Guard",
+      "id": 1385071,
+      "name": "Richard Barlow",
+      "profilePath": "/l7FTJ2pAdLLtQCZDttijq2XHXYF.jpg"
+    },
+    {
+      "character": "Francisca",
+      "id": 2573780,
+      "name": "Barbara Rajnovich",
+      "profilePath": null
+    },
+    {
+      "character": "Diana's mother",
+      "id": 5034087,
+      "name": "Victoria Jacques",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -94,7 +124,111 @@
     "imdbId": "tt13165898",
     "wikidataId": "Q126086661"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [
+      "/hC11CgiCUdpCwG1I6dSY18nJXrP.jpg",
+      "/iRgQfUdLKNbpsf31yrnowSUwHBn.jpg",
+      "/xN9ivGITpe3apNHlRkKvSIWW8HO.jpg",
+      "/t2rHE65fvtaKd4cqwB34Iu9SDPH.jpg",
+      "/wCJ1lEupTEcm4gBgPzKf5YpPcX8.jpg",
+      "/eAtF8vupMDr4YCWNKrOJqVLTK4P.jpg",
+      "/y3geflu2sup8HnOkCp8V0YRzMk3.jpg"
+    ],
+    "budget": 4000000,
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Chad Faust"
+    ],
+    "networks": [],
+    "posters": [
+      "/mTcXNQHnabavseapSfcAKhTnC3V.jpg",
+      "/wfXSwkKXVY90epyeIB55OAD1jdP.jpg",
+      "/bEvYQFaTpTvS3v5priDxlEsE4JI.jpg",
+      "/gD9Zf3JxPAF51SAOoMAsDvtcVfp.jpg",
+      "/v5U4bjOvlUIdRTzaNVFXMIhrofz.jpg",
+      "/aNRTeQvh7RB7OVOsJvn5YEgsVCl.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 423087,
+        "posterPath": "/wgHFllRwPp5CUVbWNmQGX6lRBWt.jpg",
+        "title": "6 Below: Miracle on the Mountain",
+        "type": "movie"
+      },
+      {
+        "id": 302528,
+        "posterPath": "/x496Ip0weJYfsEX23eNyzG4MjXV.jpg",
+        "title": "Remember",
+        "type": "movie"
+      },
+      {
+        "id": 2263,
+        "posterPath": "/iHumUQOIJWWx6x77fOcB2PVBu53.jpg",
+        "title": "Music Box",
+        "type": "movie"
+      },
+      {
+        "id": 159389,
+        "posterPath": "/3FF9YFuVvh5t393NxfME47wxqrZ.jpg",
+        "title": "TalhotBlond",
+        "type": "movie"
+      },
+      {
+        "id": 46041,
+        "posterPath": "/hWC6UXgbQZ7HNWbsD95F8gIoll5.jpg",
+        "title": "The Quiller Memorandum",
+        "type": "movie"
+      },
+      {
+        "id": 854467,
+        "posterPath": "/8y1rfKHot8DF0cQhGvKXtYsMjNx.jpg",
+        "title": "Indemnity",
+        "type": "movie"
+      },
+      {
+        "id": 25670,
+        "posterPath": "/n0WX6eIdIliKB66MI2MWZ3wHsoJ.jpg",
+        "title": "Foreign Correspondent",
+        "type": "movie"
+      },
+      {
+        "id": 25208,
+        "posterPath": "/xWjoiGvFZPXuBi93reGblvDHIax.jpg",
+        "title": "The Caveman's Valentine",
+        "type": "movie"
+      },
+      {
+        "id": 9944,
+        "posterPath": "/7B1HS0SqfJR1jbeHS6V0ZWdzLXP.jpg",
+        "title": "The Pelican Brief",
+        "type": "movie"
+      },
+      {
+        "id": 900409,
+        "posterPath": "/1ms0zRAMtbVq5XoIfrlcSj84g6G.jpg",
+        "title": "On Fire",
+        "type": "movie"
+      },
+      {
+        "id": 36459,
+        "posterPath": "/mBd0BYXAUdEwoXWuFZ4ovzcVqAc.jpg",
+        "title": "Man in the Shadow",
+        "type": "movie"
+      },
+      {
+        "id": 25266,
+        "posterPath": "/exEVWVE4WP6WktGGJFq2waVoKip.jpg",
+        "title": "Fear Is the Key",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Chad Faust"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": 0,
   "genres": [
     {
@@ -107,7 +241,12 @@
     }
   ],
   "id": 1243741,
-  "keywords": [],
+  "keywords": [
+    "afghanistan war (2001-2021)",
+    "ammunition",
+    "revenge thriller",
+    "grieving mother"
+  ],
   "languages": [
     {
       "code": "en",
@@ -137,7 +276,7 @@
   "omdbCheckedAt": 1797133486846,
   "originalTitle": "Ballistic",
   "overview": "When a soldier's mother discovers the bullet that killed her son in Afghanistan was made at the factory where she works, she sets out on a path of revenge against those responsible.",
-  "popularity": 6.3425,
+  "popularity": 4.9754,
   "posterPath": "/mTcXNQHnabavseapSfcAKhTnC3V.jpg",
   "primaryTrailer": {
     "key": "bxvgiEFR774",
@@ -178,7 +317,7 @@
     }
   },
   "runtime": 91,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "A mother's pain, a bullet's purpose.",
   "theatricalDate": "2026-04-17",
@@ -299,11 +438,6 @@
           "id": 2303,
           "logoPath": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
           "name": "Paramount Plus Premium"
-        },
-        {
-          "id": 2616,
-          "logoPath": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
-          "name": "Paramount Plus Essential"
         },
         {
           "id": 582,

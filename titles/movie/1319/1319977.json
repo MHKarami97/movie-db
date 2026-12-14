@@ -60,6 +60,12 @@
       "id": 2710916,
       "name": "Luis Jaspe",
       "profilePath": "/wBXYXUUMe30FlVEDd6rqEkbMC5Y.jpg"
+    },
+    {
+      "character": "Mónica",
+      "id": 5805242,
+      "name": "Mara Caballero",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -118,7 +124,101 @@
   "externalIds": {
     "imdbId": "tt15487888"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/5Ha46FCDKfJMnVjHsOR1QSA1zdE.jpg",
+      "/lodz18gDxFkxL1rw5OBUp9fvOpW.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Javier Marco"
+    ],
+    "homepage": "https://www.bulletproofcupid.be/portfolio-item/nothing-personal/",
+    "networks": [],
+    "posters": [
+      "/xLQriTb3JYbjzV4JRzsAx9uCxgg.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 113294,
+        "posterPath": "/wrsIUs4esWv3oncNpRI4ERon4bF.jpg",
+        "title": "Fast Girls",
+        "type": "movie"
+      },
+      {
+        "id": 326198,
+        "posterPath": "/1a4LucsNHNsyl33ZVyiEaXbTHOK.jpg",
+        "title": "Nothing in Return",
+        "type": "movie"
+      },
+      {
+        "id": 396227,
+        "posterPath": "/w8Vr3dHGgHIjUGjKgVH2tkMcll6.jpg",
+        "title": "National Theatre Live: Hamlet",
+        "type": "movie"
+      },
+      {
+        "id": 10056,
+        "posterPath": "/tS5jUpIGmvJV7BSHMjYN62TsXNs.jpg",
+        "title": "Killer's Kiss",
+        "type": "movie"
+      },
+      {
+        "id": 430446,
+        "posterPath": "/oucoXiLsc07YryywgjddmU3YoDV.jpg",
+        "title": "Come Sunday",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 544415,
+        "posterPath": "/416Pzzz2xzkSEOdiGMz1EOrKcBm.jpg",
+        "title": "Tigertail",
+        "type": "movie"
+      },
+      {
+        "id": 565341,
+        "posterPath": "/dXkv8lkX9gdJyUxxrulJ2PWzidI.jpg",
+        "title": "The Sound of Silence",
+        "type": "movie"
+      },
+      {
+        "id": 22477,
+        "posterPath": "/gTsFkvUt9wrGOZh6JNDSFd2LIBT.jpg",
+        "title": "September",
+        "type": "movie"
+      },
+      {
+        "id": 115821,
+        "posterPath": "/wBqimTaw2X8ISMT8hYLT0gQ88r5.jpg",
+        "title": "The Artist and the Model",
+        "type": "movie"
+      },
+      {
+        "id": 591629,
+        "posterPath": "/uGLbtsn1yzRMe8rTVN8jGo4naYf.jpg",
+        "title": "Lady Driver",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Javier Marco",
+      "Belén Sánchez Arévalo"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -127,7 +227,10 @@
     }
   ],
   "id": 1319977,
-  "keywords": [],
+  "keywords": [
+    "hater",
+    "based on short film"
+  ],
   "languages": [
     {
       "code": "es",
@@ -136,10 +239,10 @@
   ],
   "originalTitle": "A la cara",
   "overview": "Lina, a well-known TV host, appears at Pedro’s doorstep to confront him about a cruel message he posted about her online. What begins as a showdown soon turns into an awkward living arrangement that quietly reshapes them both.",
-  "popularity": 0.7121,
+  "popularity": 0.8503,
   "posterPath": "/xLQriTb3JYbjzV4JRzsAx9uCxgg.jpg",
   "primaryTrailer": null,
-  "rating": 6.3,
+  "rating": 6.2,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -164,7 +267,7 @@
   },
   "releaseDates": {},
   "runtime": 100,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -172,6 +275,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 8,
+  "voteCount": 9,
   "watchProviders": {}
 }

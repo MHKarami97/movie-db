@@ -139,7 +139,104 @@
     "twitterId": "sudachi_anime",
     "wikidataId": "Q140353833"
   },
-  "fetchedAt": 1796691946649,
+  "extra": {
+    "backdrops": [
+      "/kOmxn69u5O7OvneReS5iSG8yrTb.jpg",
+      "/myFzyVKCjsO6ew7L0vQ9gPGOW3S.jpg",
+      "/18Tkq1lhDhUxLB7DAhRZSUZUAQ8.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 12,
+    "homepage": "https://www.sudachi-anime.com",
+    "networks": [
+      "MBS",
+      "TOKYO MX",
+      "BS11"
+    ],
+    "posters": [
+      "/z6IRsddhokpax9yezm7bX7tmnG4.jpg",
+      "/hbHzS2oPI5sbLqKsjSVfXqFjdCr.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 256695,
+        "posterPath": "/jqY3dj70ffSqKpM8XVUEToOEeLG.jpg",
+        "title": "Regular Show: The Lost Tapes",
+        "type": "tv"
+      },
+      {
+        "id": 9161,
+        "posterPath": "/4BFtwNhOio6LTP5WT1nRYRex3QA.jpg",
+        "title": "Dirty Pair",
+        "type": "tv"
+      },
+      {
+        "id": 2129,
+        "posterPath": "/iSPhSejcTf0uLNtltk7Thx8w75Z.jpg",
+        "title": "The Adventures of Jimmy Neutron: Boy Genius",
+        "type": "tv"
+      },
+      {
+        "id": 324502,
+        "posterPath": "/94GLmulA9qVGsuo9kLpVKi01E2Z.jpg",
+        "title": "Overgeared",
+        "type": "tv"
+      },
+      {
+        "id": 246862,
+        "posterPath": "/4BreeBRj2yJpqwlMtIlFhd8NI50.jpg",
+        "title": "New PANTY & STOCKING with GARTERBELT",
+        "type": "tv"
+      },
+      {
+        "id": 229609,
+        "posterPath": "/21RbBglma8tFhKBLX2UxfZ4DT8X.jpg",
+        "title": "My Daughter Left the Nest and Returned an S-Rank Adventurer",
+        "type": "tv"
+      },
+      {
+        "id": 35464,
+        "posterPath": "/8313VGYl6CWVButaAWIP4G9ViuR.jpg",
+        "title": "Strike Witches",
+        "type": "tv"
+      },
+      {
+        "id": 214587,
+        "posterPath": "/iuo2jor1Hya3bT1imNxEScgoh5o.jpg",
+        "title": "Bye Bye, Earth",
+        "type": "tv"
+      },
+      {
+        "id": 62487,
+        "posterPath": "/8ZyogSmk6UFKz6Cz3VOo93QRuB4.jpg",
+        "title": "Harvey Beaks",
+        "type": "tv"
+      },
+      {
+        "id": 203780,
+        "posterPath": "/7L6yRZ0sXOHs588A68uWERSNMMg.jpg",
+        "title": "Beast Tamer",
+        "type": "tv"
+      },
+      {
+        "id": 258580,
+        "posterPath": "/yREym2Qanimi40OI1W75df6weNg.jpg",
+        "title": "The Most Notorious \"Talker\" Runs the World's Greatest Clan",
+        "type": "tv"
+      },
+      {
+        "id": 196040,
+        "posterPath": "/irBMUE8A5M78qAzCmr0bEVdmEm7.jpg",
+        "title": "Engage Kiss",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [
     {
@@ -160,7 +257,9 @@
     }
   ],
   "id": 337733,
-  "keywords": [],
+  "keywords": [
+    "anime"
+  ],
   "languages": [
     {
       "code": "ja",
@@ -176,10 +275,33 @@
     "overview": "",
     "seasonNumber": 1
   },
+  "omdb": {
+    "actors": [
+      "Yohei Azakami",
+      "Rumi Okubo",
+      "Reiji Kawashima"
+    ],
+    "country": "Japan",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Fantasy"
+    ],
+    "imdbId": "tt43691488",
+    "language": "Japanese",
+    "poster": "https://m.media-amazon.com/images/M/MV5BM2ExOGE3YTUtNjA4Mi00OTczLTllYjgtNDg5ZjM3ZWJhNzkzXkEyXkFqcGc@._V1_QL75_UX280_CR0,1,280,280_.jpg",
+    "writers": [
+      "Makoto Morishita"
+    ],
+    "year": "2027–"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "すだちの魔王城",
-  "overview": "",
-  "popularity": 1.804,
+  "overview": "Ten years after the hero's victory over the demon lord, the once-bustling village of Beginnerville has fallen quiet. Villager works to keep The Nest, his late father's legendary item shop, afloat by picking up odd jobs. Then one day a mysterious girl with golden eyes appears before Villager, kicking off a dramatic new chapter in his otherwise ordinary life!",
+  "popularity": 2.386,
   "posterPath": "/7eniNBOYZSJC7JvRngPAA7UncZr.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -218,7 +340,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2027-01-04",

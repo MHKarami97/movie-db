@@ -236,7 +236,105 @@
     "twitterId": "extra3",
     "wikidataId": "Q1385123"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/tf6jjp6zs72dGIyKXiJhOFYGWsr.jpg",
+      "/23wvL19yu3gZ1BtyZF3mSVHwoUQ.jpg"
+    ],
+    "creators": [
+      "Peter Merseburger"
+    ],
+    "directors": [],
+    "episodesCount": 634,
+    "homepage": "https://ndr.de/fernsehen/sendungen/extra_3",
+    "lastAirDate": "2026-10-22",
+    "networks": [
+      "Das Erste",
+      "NDR Fernsehen",
+      "EinsFestival"
+    ],
+    "posters": [
+      "/xuJffmaJ4sbJDsK4rXInAU1huSo.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 243,
+        "posterPath": "/b2jEQ2XhsUnCLSyGu6QT4bTtRCO.jpg",
+        "title": "Penn & Teller: Bull!",
+        "type": "tv"
+      },
+      {
+        "id": 58957,
+        "posterPath": "/nuyeyn2ZY5UOvklQinHsQnhs1QN.jpg",
+        "title": "Nathan for You",
+        "type": "tv"
+      },
+      {
+        "id": 11329,
+        "posterPath": "/qBIREWBt8rVWRzxlfJiRzxzPzlC.jpg",
+        "title": "The Awful Truth",
+        "type": "tv"
+      },
+      {
+        "id": 64537,
+        "posterPath": "/1GafOvGp5QtzRRUMpJye2SrF1G5.jpg",
+        "title": "Adam Ruins Everything",
+        "type": "tv"
+      },
+      {
+        "id": 335981,
+        "posterPath": "/zrrRRvavkLQupkC6aEkdA8sX4E8.jpg",
+        "title": "Cunk on Cinema",
+        "type": "tv"
+      },
+      {
+        "id": 717,
+        "posterPath": "/4rA6TmVOMJ7GZfiCLRMswtHk6gy.jpg",
+        "title": "Charlie Brooker's Screenwipe",
+        "type": "tv"
+      },
+      {
+        "id": 34014,
+        "posterPath": "/4gTU5vFGhyxOoMrJGXvNJS1gRNM.jpg",
+        "title": "An Idiot Abroad",
+        "type": "tv"
+      },
+      {
+        "id": 62247,
+        "posterPath": "/7lvFzbqKcdahQ2unIOAW2TeK6Iy.jpg",
+        "title": "Travel Man: 48 Hours in...",
+        "type": "tv"
+      },
+      {
+        "id": 31752,
+        "posterPath": "/uInSp6YyYS41nL3Imlzh5Jyvqn9.jpg",
+        "title": "Monty Python: Almost the Truth (The Lawyer's Cut)",
+        "type": "tv"
+      },
+      {
+        "id": 204284,
+        "posterPath": "/mIevNYxovnH4sR22qkUmAgS5vdv.jpg",
+        "title": "The Rehearsal",
+        "type": "tv"
+      },
+      {
+        "id": 15826,
+        "posterPath": "/yKZYX4D30R7ywy6f5yQDuXagSCr.jpg",
+        "title": "1000 Ways to Die",
+        "type": "tv"
+      },
+      {
+        "id": 4381,
+        "posterPath": "/pM6pRwACDFGej3utLXnTzRiipoR.jpg",
+        "title": "Good Eats",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 23,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -249,7 +347,12 @@
     }
   ],
   "id": 62102,
-  "keywords": [],
+  "keywords": [
+    "satire",
+    "social satire",
+    "political satire",
+    "news satire"
+  ],
   "languages": [
     {
       "code": "de",
@@ -257,21 +360,14 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-29",
-    "episodeNumber": 22,
-    "id": 7839515,
-    "name": "Episode 22",
+    "airDate": "2026-12-10",
+    "episodeNumber": 25,
+    "id": 7839520,
+    "name": "Episode 25",
     "overview": "",
     "seasonNumber": 23
   },
-  "nextEpisodeToAir": {
-    "airDate": "2026-11-26",
-    "episodeNumber": 23,
-    "id": 7839518,
-    "name": "Episode 23",
-    "overview": "",
-    "seasonNumber": 23
-  },
+  "nextEpisodeToAir": null,
   "omdb": {
     "actors": [
       "Christian Ehring",
@@ -293,8 +389,17 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Extra 3",
   "overview": "Extra 3 is a political satirical magazine from Norddeutscher Rundfunk (NDR).",
-  "popularity": 23.8053,
+  "popularity": 11.8609,
   "posterPath": "/xuJffmaJ4sbJDsK4rXInAU1huSo.jpg",
+  "primaryTrailer": {
+    "key": "DShlie2CAeE",
+    "language": "en",
+    "name": "Verdammt es lief nicht - Song zu den Sondierungsgesprächen | extra 3 | NDR",
+    "official": false,
+    "publishedAt": "2017-11-24T07:29:19.000Z",
+    "size": 720,
+    "type": "Trailer"
+  },
   "rating": 7.7,
   "regionGaps": {
     "AE": {
@@ -333,7 +438,7 @@
     }
   },
   "runtime": 43,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1976-09-21",
@@ -537,8 +642,11 @@
   "videos": [
     {
       "key": "DShlie2CAeE",
+      "language": "en",
       "name": "Verdammt es lief nicht - Song zu den Sondierungsgesprächen | extra 3 | NDR",
       "official": false,
+      "publishedAt": "2017-11-24T07:29:19.000Z",
+      "size": 720,
       "type": "Trailer"
     }
   ],

@@ -60,6 +60,18 @@
       "id": 52890,
       "name": "Richard Coyle",
       "profilePath": "/pW7dJLmR3PuL4T1eVGa5iixPHGZ.jpg"
+    },
+    {
+      "character": "Grete Meyer",
+      "id": 4543648,
+      "name": "Anita Adam Gabay",
+      "profilePath": "/dfmolpaW6cqwZTbla7xaKYBGeCB.jpg"
+    },
+    {
+      "character": "Scharführer Schmitt",
+      "id": 5624486,
+      "name": "Jake Lowe",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -99,7 +111,102 @@
     "imdbId": "tt8382400",
     "wikidataId": "Q134396291"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/alzjCGIbP5Sx1YxCwKpP5dWiiAT.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Stefan Ruzowitzky"
+    ],
+    "networks": [],
+    "posters": [
+      "/48rgedy0EC8ysHHltGlwygmuVhL.jpg",
+      "/2xWWO2OX3L0Zxl994rkYAjDiWV0.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 12900,
+        "posterPath": "/77uU3sPxufJEgK5SmqeJIdHeNSU.jpg",
+        "title": "Conspiracy",
+        "type": "movie"
+      },
+      {
+        "id": 15192,
+        "posterPath": "/8jRsWnpciWHRy0MC7K5eMDKKqPw.jpg",
+        "title": "The Grey Zone",
+        "type": "movie"
+      },
+      {
+        "id": 1419826,
+        "posterPath": "/31CKSlZdsvdY8bysV5WeR2YvTim.jpg",
+        "title": "The World Will Tremble",
+        "type": "movie"
+      },
+      {
+        "id": 424,
+        "posterPath": "/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg",
+        "title": "Schindler's List",
+        "type": "movie"
+      },
+      {
+        "id": 1214931,
+        "posterPath": "/xthXNYltOOm80vW5Kxjzxx5gvQ6.jpg",
+        "title": "Nuremberg",
+        "type": "movie"
+      },
+      {
+        "id": 22509,
+        "posterPath": "/2QBXokkFDYOKLPAKk6FQO9gd6YS.jpg",
+        "title": "The Devil's Arithmetic",
+        "type": "movie"
+      },
+      {
+        "id": 334522,
+        "posterPath": "/8BuRgEY3dMw8usxelybUS1K3NMd.jpg",
+        "title": "Alone in Berlin",
+        "type": "movie"
+      },
+      {
+        "id": 1083612,
+        "posterPath": "/njyE1IbwfBSISTJKnWKyE7rVJcd.jpg",
+        "title": "The Boy in the Woods",
+        "type": "movie"
+      },
+      {
+        "id": 1443940,
+        "posterPath": "/ArDLn658OjT3dMThIi4GDQJRuY3.jpg",
+        "title": "Truth & Treason",
+        "type": "movie"
+      },
+      {
+        "id": 467244,
+        "posterPath": "/hUu9zyZmDd8VZegKi1iK1Vk0RYS.jpg",
+        "title": "The Zone of Interest",
+        "type": "movie"
+      },
+      {
+        "id": 1079244,
+        "posterPath": "/9WtImcI6k9XOcnPmSeN2Kzpf4ay.jpg",
+        "title": "Bonhoeffer: Pastor. Spy. Assassin",
+        "type": "movie"
+      },
+      {
+        "id": 31962,
+        "posterPath": "/wAnvljbemUQluLjCcjgTZs0PXW1.jpg",
+        "title": "Shining Through",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Stefan Ruzowitzky",
+      "Julius Grützke",
+      "Jonathan Frank",
+      "Scott Mann"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -112,7 +219,15 @@
     }
   ],
   "id": 1378746,
-  "keywords": [],
+  "keywords": [
+    "berlin, germany",
+    "holocaust (shoah)",
+    "based on true story",
+    "period drama",
+    "nsdap (nazi party)",
+    "1930s",
+    "nazi germany"
+  ],
   "languages": [
     {
       "code": "en",
@@ -121,7 +236,7 @@
   ],
   "originalTitle": "Kristallnacht",
   "overview": "Police Lieutenant Krützfeld faces a momentous decision on the night of November 9, 1938, in Berlin. Following the assassination of a German attaché in Paris, wrongfully labelled a Jewish terrorist attack by Nazi propaganda, he receives the order to attack the Jewish quarter. As chaos erupts, Krützfeld must choose whether to obey the command or protect the innocent.",
-  "popularity": 2.8957,
+  "popularity": 2.5829,
   "posterPath": "/48rgedy0EC8ysHHltGlwygmuVhL.jpg",
   "primaryTrailer": {
     "key": "RLQXZNscfcY",
@@ -161,7 +276,7 @@
     }
   },
   "runtime": 95,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": "2027-01-29",

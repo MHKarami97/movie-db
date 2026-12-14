@@ -68,7 +68,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-08-20",
@@ -76,7 +76,101 @@
     "imdbId": "tt43676563",
     "wikidataId": "Q140547179"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/1upwdMUTDkEI5vm22d4D09cFWkU.jpg",
+      "/tdT60vB49Lyfsg4A3fB1NJ3q6cF.jpg",
+      "/bTLjjbnmIioKYUP8CouSwKYpS5E.jpg",
+      "/qLrceDmNUBrpjC8WfrBYsVvUz8R.jpg"
+    ],
+    "certification": "PG-13",
+    "creators": [],
+    "directors": [
+      "Jason Hehir"
+    ],
+    "networks": [],
+    "posters": [
+      "/4VvaFy9Z5C879akw3XJ31XK4lWO.jpg",
+      "/g7cpT6sFlg1q188MSJP6DaRtDAC.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 1461714,
+        "posterPath": "/6KpfMouMavYr1UwTz6612YhYjbs.jpg",
+        "title": "My Mom Jayne",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 84309,
+        "posterPath": "/6CbjWJpB4TowXNXykRoUzqvyfVH.jpg",
+        "title": "Marina Abramović: The Artist Is Present",
+        "type": "movie"
+      },
+      {
+        "id": 923403,
+        "posterPath": "/4MPsj31FTnfXg1NO93lzr3PqNuE.jpg",
+        "title": "The Beatles: Get Back - The Rooftop Concert",
+        "type": "movie"
+      },
+      {
+        "id": 8908,
+        "posterPath": "/r0JzNHSQNL7ya96bnGSroSNRUwf.jpg",
+        "title": "Maradona by Kusturica",
+        "type": "movie"
+      },
+      {
+        "id": 597965,
+        "posterPath": "/b2L91hIyRSpM59ArCCJk0U02XWv.jpg",
+        "title": "The Show Must Go On: The Queen + Adam Lambert Story",
+        "type": "movie"
+      },
+      {
+        "id": 787923,
+        "posterPath": "/p71YgDQk5sFHTqF3FBygLPmZEX5.jpg",
+        "title": "Marvel's Behind the Mask",
+        "type": "movie"
+      },
+      {
+        "id": 782973,
+        "posterPath": "/8zrgid8f6c2ODn2T94jKfopOF4C.jpg",
+        "title": "Tony Parker: The Final Shot",
+        "type": "movie"
+      },
+      {
+        "id": 23044,
+        "posterPath": "/gcsx9hJdVmfkrcC6a0qcxF01jqQ.jpg",
+        "title": "The September Issue",
+        "type": "movie"
+      },
+      {
+        "id": 130612,
+        "posterPath": "/xLH3mcp3OewTrJcTNALkT4jQVjW.jpg",
+        "title": "Harry Dean Stanton: Partly Fiction",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -85,17 +179,54 @@
     }
   ],
   "id": 1626188,
-  "keywords": [],
+  "keywords": [
+    "sports",
+    "tennis"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Andre Agassi",
+      "Miljan Amanovic",
+      "Boris Becker"
+    ],
+    "country": "United States",
+    "director": "Jason Hehir",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Documentary",
+      "Sport"
+    ],
+    "imdbId": "tt43676563",
+    "imdbRating": 7.9,
+    "imdbVotes": 1833,
+    "language": "English",
+    "plot": "An unprecedented look at tennis legend Novak Djokovic, exploring his journey from war-torn Serbia to global greatness, and the fierce drive behind his unmatched legacy.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjdhMGU2NzEtNjgzZi00YzI2LWJlODEtYjNjNWU4YjE0MzEwXkEyXkFqcGc@._V1_QL75_UX380_CR0,57,380,562_.jpg",
+    "released": "20 Aug 2026",
+    "runtimeMinutes": 92,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Novak Djokovic: The Wolf in Winter",
   "overview": "He's conquered every title in tennis, including an Olympic gold. So why is Novak Djokovic still playing? The Wolf in Winter embeds with the greatest tennis player of all time as he returned to the Australian Open in 2025, capturing the obsession, the preparation, and the fire that won't go out even when there's nothing left to prove.",
-  "popularity": 2.1158,
+  "popularity": 2.7856,
   "posterPath": "/4VvaFy9Z5C879akw3XJ31XK4lWO.jpg",
+  "primaryTrailer": {
+    "key": "UQaKzMuyjlE",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-07-14",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7.1,
   "regionGaps": {
     "AE": {
@@ -125,7 +256,7 @@
     }
   },
   "runtime": 93,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -135,12 +266,15 @@
   "videos": [
     {
       "key": "UQaKzMuyjlE",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-07-14",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 13,
+  "voteCount": 15,
   "watchProviders": {
     "GB": {
       "ads": [],

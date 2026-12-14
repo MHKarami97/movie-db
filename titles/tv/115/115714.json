@@ -127,13 +127,150 @@
         "overview": "",
         "stillPath": null,
         "voteAverage": 0
+      },
+      {
+        "airDate": "2027-01-23",
+        "episodeNumber": 4,
+        "name": "Episode 4",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2027-01-30",
+        "episodeNumber": 5,
+        "name": "Episode 5",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2027-02-06",
+        "episodeNumber": 6,
+        "name": "Episode 6",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2027-02-13",
+        "episodeNumber": 7,
+        "name": "Episode 7",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2027-02-20",
+        "episodeNumber": 8,
+        "name": "Episode 8",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
       }
     ]
   },
   "externalIds": {
     "wikidataId": "Q71255474"
   },
-  "fetchedAt": 1795475598522,
+  "extra": {
+    "backdrops": [
+      "/4bAu1SftIX9Oat5Hvk7So74uAQ1.jpg",
+      "/dX0PfwkoydQELjzOptO0C65mb97.jpg"
+    ],
+    "creators": [
+      "Arjen Lubach"
+    ],
+    "directors": [],
+    "episodesCount": 115,
+    "homepage": "https://www.npostart.nl/moltalk/AT_2048191",
+    "lastAirDate": "2026-04-25",
+    "networks": [
+      "NPO 3",
+      "NPO 1",
+      "NPO Start",
+      "AVROTROS"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 42021,
+        "posterPath": "/wEsDfVvYNsAgmJeynSQGuLKyhcJ.jpg",
+        "title": "Talking Dead",
+        "type": "tv"
+      },
+      {
+        "id": 9890,
+        "posterPath": "/uDkndfnwbEGeSY4YmZbTRg4U5RQ.jpg",
+        "title": "The Dick Cavett Show",
+        "type": "tv"
+      },
+      {
+        "id": 82873,
+        "posterPath": "/sBix25bie9UQFzbarN51DpFO5ky.jpg",
+        "title": "The Kelly Clarkson Show",
+        "type": "tv"
+      },
+      {
+        "id": 2225,
+        "posterPath": "/oZ7fBwLRgKYyJcliFOfp03xv6Mk.jpg",
+        "title": "Who Wants to Be a Millionaire?",
+        "type": "tv"
+      },
+      {
+        "id": 2261,
+        "posterPath": "/uSvET5YUvHNDIeoCpErrbSmasFb.jpg",
+        "title": "The Tonight Show Starring Johnny Carson",
+        "type": "tv"
+      },
+      {
+        "id": 4020,
+        "posterPath": "/1v9PXvumKXZT9AKzNjqdAADNPKS.jpg",
+        "title": "8 Out of 10 Cats",
+        "type": "tv"
+      },
+      {
+        "id": 14544,
+        "posterPath": "/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+        "title": "Koffee with Karan",
+        "type": "tv"
+      },
+      {
+        "id": 68597,
+        "posterPath": "/zKahWiEtLRKC4lxeVPyPkNaTirO.jpg",
+        "title": "Martha & Snoop's Potluck Dinner Party",
+        "type": "tv"
+      },
+      {
+        "id": 64711,
+        "posterPath": "/qCSXMlSNtgqTkrAYzK9dWPS7hHR.jpg",
+        "title": "StarTalk with Neil deGrasse Tyson",
+        "type": "tv"
+      },
+      {
+        "id": 3836,
+        "posterPath": "/fRXcgV3d0dexf7WFyNpPZcMmr2p.jpg",
+        "title": "At the Movies",
+        "type": "tv"
+      },
+      {
+        "id": 46732,
+        "posterPath": "/nwcFFwWc0CYKW95ytYQqtC5D3sa.jpg",
+        "title": "MTV Video Music Awards",
+        "type": "tv"
+      },
+      {
+        "id": 80865,
+        "posterPath": "/aauFzhjAGSemDpDBSmWDJpkeQiw.jpg",
+        "title": "13 Reasons Why: Beyond the Reasons",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 13,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -146,7 +283,7 @@
   "languages": [
     {
       "code": "nl",
-      "name": "Dutch"
+      "name": "Dutch; Flemish"
     }
   ],
   "lastEpisodeToAir": {
@@ -167,8 +304,9 @@
   },
   "originalTitle": "MolTalk",
   "overview": "Immediately after The Mole you can watch MolTalk, live from VondelCS in Amsterdam. In these commentary's, Marlijn Weerdenburg and Splinter Chabot discuss hints, tasks and theory's with former candidates and other guests.",
-  "popularity": 10.32,
+  "popularity": 7.0274,
   "posterPath": "/sCTNNjypLsZ6bvcmkM0D9neGJVV.jpg",
+  "primaryTrailer": null,
   "rating": 7,
   "regionGaps": {
     "AE": {
@@ -207,7 +345,7 @@
     }
   },
   "runtime": 30,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2018-03-10",
@@ -315,7 +453,7 @@
     },
     {
       "airDate": "2027-01-02",
-      "episodeCount": 3,
+      "episodeCount": 8,
       "name": "Season 13",
       "overview": "",
       "posterPath": null,

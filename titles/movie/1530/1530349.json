@@ -61,7 +61,96 @@
   "externalIds": {
     "imdbId": "tt30332642"
   },
-  "fetchedAt": 1794511516390,
+  "extra": {
+    "backdrops": [
+      "/t7BAAK8OnGxLkcYyshImqkqwFVc.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Horacio Alcalá"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 69557,
+        "posterPath": "/5llEDfwte6SnAd2grP065N95yeo.jpg",
+        "title": "The Pumpkin Eater",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 333367,
+        "posterPath": "/eCMOtpzERbm065R03t8XbD5oogn.jpg",
+        "title": "Sky",
+        "type": "movie"
+      },
+      {
+        "id": 1247458,
+        "posterPath": "/jlnmzV9w2w85ch91HDnukQz1ynl.jpg",
+        "title": "In Her Place",
+        "type": "movie"
+      },
+      {
+        "id": 1233655,
+        "posterPath": "/s1SNVyTWWmvpWK439bOrRF9xywS.jpg",
+        "title": "Omaha",
+        "type": "movie"
+      },
+      {
+        "id": 88875,
+        "posterPath": "/hFGpoV5hDewXyBvjd44ajO58Sxw.jpg",
+        "title": "The Effect of Gamma Rays on Man-in-the-Moon Marigolds",
+        "type": "movie"
+      },
+      {
+        "id": 467433,
+        "posterPath": "/4DwBNsU23aI3A83Mtpj2QDmmXAH.jpg",
+        "title": "A Question of Faith",
+        "type": "movie"
+      },
+      {
+        "id": 9815,
+        "posterPath": "/ih87q15J13ntUPsLvNNO9nGsRtn.jpg",
+        "title": "Goal II: Living the Dream",
+        "type": "movie"
+      },
+      {
+        "id": 671577,
+        "posterPath": "/1ExeKYF7ryDKImnPg2LkDfcYizg.jpg",
+        "title": "The Human Voice",
+        "type": "movie"
+      },
+      {
+        "id": 565341,
+        "posterPath": "/dXkv8lkX9gdJyUxxrulJ2PWzidI.jpg",
+        "title": "The Sound of Silence",
+        "type": "movie"
+      },
+      {
+        "id": 159389,
+        "posterPath": "/3FF9YFuVvh5t393NxfME47wxqrZ.jpg",
+        "title": "TalhotBlond",
+        "type": "movie"
+      },
+      {
+        "id": 24590,
+        "posterPath": "/1JYNHj83ELXg38427fnAc02auBV.jpg",
+        "title": "Conversations with God",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Frank Ariza"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -79,8 +168,17 @@
   ],
   "originalTitle": "Fragmentos",
   "overview": "Diego decides to travel to Lanzarote with his wife Alba to try and save their marriage for the umpteenth time. A toxic relationship, with no sexual chemistry and constant arguments, amidst comings and goings with other people, not caring how much they hurt one another. Alba keeps her shell drawn tightly around herself, not realising that her attitude is the cause of their failed relationship.",
-  "popularity": 1.3273,
+  "popularity": 1.2347,
   "posterPath": "/4YhUuuw0pOzLtImHaXcYh84jvGY.jpg",
+  "primaryTrailer": {
+    "key": "2sDjturrIds",
+    "language": "en",
+    "name": "FRAGMENTS - Official Trailer - Now Playing in Theaters",
+    "official": false,
+    "publishedAt": "2025-09-12",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6,
   "regionGaps": {
     "AE": {
@@ -106,7 +204,7 @@
   },
   "releaseDates": {},
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Love hurts",
   "theatricalDate": null,
@@ -116,8 +214,11 @@
   "videos": [
     {
       "key": "2sDjturrIds",
+      "language": "en",
       "name": "FRAGMENTS - Official Trailer - Now Playing in Theaters",
       "official": false,
+      "publishedAt": "2025-09-12",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

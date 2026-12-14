@@ -11,7 +11,97 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "budget": 450,
+    "creators": [],
+    "directors": [
+      "Abdul Rehman"
+    ],
+    "networks": [],
+    "posters": [
+      "/uLn1HukZ1t6RxnGaR5YoLfrXZCT.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 931642,
+        "posterPath": "/gCOSDDyN0qA8rGoVwsZc72v3RuZ.jpg",
+        "title": "Lights Out",
+        "type": "movie"
+      },
+      {
+        "id": 999205,
+        "posterPath": "/8ZfKo5349nEssW0n2wqNf4vPtbZ.jpg",
+        "title": "Stowaway",
+        "type": "movie"
+      },
+      {
+        "id": 1172009,
+        "posterPath": "/kn28W24slBLyGr8ZIZnxNE5YZrY.jpg",
+        "title": "The Black Book",
+        "type": "movie"
+      },
+      {
+        "id": 399035,
+        "posterPath": "/rDeGK6FIUfVcXmuBdEORPAGPMNg.jpg",
+        "title": "The Commuter",
+        "type": "movie"
+      },
+      {
+        "id": 1007427,
+        "posterPath": "/gZFSc3BqUyAvuakHSs7qaWJZnGN.jpg",
+        "title": "Night Train",
+        "type": "movie"
+      },
+      {
+        "id": 974453,
+        "posterPath": "/urQRTWxekNi6OS7RP5vWblEssQj.jpg",
+        "title": "Absolution",
+        "type": "movie"
+      },
+      {
+        "id": 127521,
+        "posterPath": "/vH15N6iRLPX9YM2Xalop15hvaLD.jpg",
+        "title": "6 Bullets",
+        "type": "movie"
+      },
+      {
+        "id": 846433,
+        "posterPath": "/pXC8JJbfnRWtbD8i2yKFqqWEO4X.jpg",
+        "title": "The Enforcer",
+        "type": "movie"
+      },
+      {
+        "id": 921360,
+        "posterPath": "/gOlr5r5Kqi7LXyIOVYEZbykazCy.jpg",
+        "title": "Wire Room",
+        "type": "movie"
+      },
+      {
+        "id": 695282,
+        "posterPath": "/16JXKkATNiSKouOhxyg9lkHBag9.jpg",
+        "title": "Take Back",
+        "type": "movie"
+      },
+      {
+        "id": 1094319,
+        "posterPath": "/c9f6mFZqkyz4AD0sxGmynE1pe0v.jpg",
+        "title": "The Best Man",
+        "type": "movie"
+      },
+      {
+        "id": 15066,
+        "posterPath": "/iFcj8hnHyNSJp1ZGlodemcjiyjS.jpg",
+        "title": "Walking Tall: The Payback",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Abdul Rehman"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -24,7 +114,10 @@
     }
   ],
   "id": 1802592,
-  "keywords": [],
+  "keywords": [
+    "midnight",
+    "runner"
+  ],
   "languages": [
     {
       "code": "en",
@@ -37,8 +130,9 @@
   ],
   "originalTitle": "Midnight Runner",
   "overview": "A quiet mechanic by day and a getaway driver by night, he drifts through life without purpose, until a routine job turns into a deadly setup, leaving his closest friend dead. On the run with his late friend’s young son and the woman he loves, he must outrun those hunting him and confront the violence closing in around him, fighting to protect the only family he has left.",
-  "popularity": 0.1538,
+  "popularity": 0.2271,
   "posterPath": "/uLn1HukZ1t6RxnGaR5YoLfrXZCT.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -64,7 +158,7 @@
   },
   "releaseDates": {},
   "runtime": 45,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "Nothing lasts forever.",
   "theatricalDate": null,

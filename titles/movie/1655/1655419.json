@@ -60,6 +60,42 @@
       "id": 1522894,
       "name": "Sven Riemann",
       "profilePath": "/qBUaGZAb7VsgXtTjS0aEujSF3oz.jpg"
+    },
+    {
+      "character": "Fabian",
+      "id": 6147739,
+      "name": "Fabian Heibült",
+      "profilePath": null
+    },
+    {
+      "character": "Nina",
+      "id": 6147732,
+      "name": "Nanon Esja Mo Tara Nin Wendel",
+      "profilePath": null
+    },
+    {
+      "character": "Tom",
+      "id": 2192695,
+      "name": "Elias Esser",
+      "profilePath": null
+    },
+    {
+      "character": "Elin",
+      "id": 6147738,
+      "name": "Cahar El-Ahmad",
+      "profilePath": null
+    },
+    {
+      "character": "Toddler Jessie",
+      "id": 6147731,
+      "name": "Naomi Elia Richard",
+      "profilePath": null
+    },
+    {
+      "character": "Salesclerk Späti",
+      "id": 2463552,
+      "name": "Raphael Ghobadloo",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -94,7 +130,114 @@
     "imdbId": "tt41592057",
     "wikidataId": "Q139069280"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/bRkk5HjNLQMWB3LlZdxySSzxVLi.jpg",
+      "/ckFYFEIgqGF1u5mDMevwFqSyuSO.jpg",
+      "/9sdm5LgFe7yl9dcMRFC4wrGVC5j.jpg",
+      "/mNgdNEGbXFvErUepiBEWkfjqlAU.jpg",
+      "/bqEKTDSVzgEVRIlZN77lSMpnlB0.jpg",
+      "/cQ6tot9Z08p52qbS0h9F6SpKaIF.jpg",
+      "/xJDkqiXxL5L07bqMizISUmbReV9.jpg",
+      "/v2ccp8tFr0ylTKS7H8gPwzCVhrN.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Sandra Wollner"
+    ],
+    "homepage": "https://www.12special.com/everytime",
+    "networks": [],
+    "posters": [
+      "/pK9GKlofqqWvBxO42aqJ8X34Pzg.jpg",
+      "/7T0v9BdVly63dLe91Jmj17zF6nz.jpg",
+      "/spWNl1dY8LqvtN9BkukjyM1nHyv.jpg",
+      "/lbZ7ltgw8xiKfCEXme8GO5HcV9z.jpg",
+      "/jxO6QaNJHSNvcyT6dnCg3YBhwEv.jpg",
+      "/AnFJRDn46RFeWMOqtNRBoCpdSTe.jpg",
+      "/sOHqxs23ezdQrwfytS4Vp6OhgRq.jpg",
+      "/xhPUyg8XocFuy2DlmyiKlkS9MED.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 345938,
+        "posterPath": "/doAzav9kfdtsoSdw1MDFvjKq3J4.jpg",
+        "title": "The Shack",
+        "type": "movie"
+      },
+      {
+        "id": 790867,
+        "posterPath": "/kyv8tPXx3mKchYzVmA3VckKoJDi.jpg",
+        "title": "The Eternal Daughter",
+        "type": "movie"
+      },
+      {
+        "id": 1115,
+        "posterPath": "/uyr7FB8cUR6hOHjEMRGRGesb3OQ.jpg",
+        "title": "Ghosts",
+        "type": "movie"
+      },
+      {
+        "id": 14976,
+        "posterPath": "/bumaq3lqe4YSsq6LlYoge7e9ABk.jpg",
+        "title": "Rachel Getting Married",
+        "type": "movie"
+      },
+      {
+        "id": 1437696,
+        "posterPath": "/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
+        "title": "Fatherland",
+        "type": "movie"
+      },
+      {
+        "id": 3877,
+        "posterPath": "/fyMziX8tPzPSguUgOpKWkKK322S.jpg",
+        "title": "Things We Lost in the Fire",
+        "type": "movie"
+      },
+      {
+        "id": 15867,
+        "posterPath": "/sTPy6Kfa1FRED1eaZdVex8b2MdB.jpg",
+        "title": "Interiors",
+        "type": "movie"
+      },
+      {
+        "id": 10549,
+        "posterPath": "/ilurgUOp6SCl4cuhfjctj1qxlfZ.jpg",
+        "title": "Hamlet",
+        "type": "movie"
+      },
+      {
+        "id": 4787,
+        "posterPath": "/rZLKa5mXJzfmJsC9DFNkcpZ5vS0.jpg",
+        "title": "Cassandra's Dream",
+        "type": "movie"
+      },
+      {
+        "id": 6317,
+        "posterPath": "/whHyCV08F1C2r7uzTeyHsJ4nIWg.jpg",
+        "title": "Rosenstrasse",
+        "type": "movie"
+      },
+      {
+        "id": 9963,
+        "posterPath": "/vKW1XIYrIqVrbCaYj9FQDHKXR8R.jpg",
+        "title": "Premonition",
+        "type": "movie"
+      },
+      {
+        "id": 32395,
+        "posterPath": "/ivOjH2EXQ3MlttsIaM7byaflFRb.jpg",
+        "title": "The Greatest",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Sandra Wollner"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -103,7 +246,28 @@
     }
   ],
   "id": 1655419,
-  "keywords": [],
+  "keywords": [
+    "berlin, germany",
+    "forgiveness",
+    "rave",
+    "surrealism",
+    "vacation",
+    "grief",
+    "tragedy",
+    "drug trip",
+    "guilt",
+    "death of sister",
+    "family tragedy",
+    "death of daughter",
+    "woman director",
+    "canary islands",
+    "mother daughter relationship",
+    "sister sister relationship",
+    "fall from height",
+    "death of sibling",
+    "tenerife",
+    "experimental cinema"
+  ],
   "languages": [
     {
       "code": "de",
@@ -145,9 +309,18 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Everytime",
   "overview": "A tragedy brings a mother, daughter, and teenage boy together. Struggling with blame and forgiveness, the unlikely trio take a trip to Tenerife for a family holiday that never happened. Under the glow of the sun, past and present quietly start to overlap.",
-  "popularity": 3.6337,
-  "posterPath": "/lbZ7ltgw8xiKfCEXme8GO5HcV9z.jpg",
-  "rating": 7.4,
+  "popularity": 4.3845,
+  "posterPath": "/pK9GKlofqqWvBxO42aqJ8X34Pzg.jpg",
+  "primaryTrailer": {
+    "key": "ujndmhBXFUE",
+    "language": "en",
+    "name": "Official Trailer [Subtitled]",
+    "official": true,
+    "publishedAt": "2026-12-03",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 7,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -171,6 +344,9 @@
     }
   },
   "releaseDates": {
+    "CN": {
+      "premiere": "2026-11-08"
+    },
     "GB": {
       "premiere": "2026-10-16",
       "theatrical": "2027-02-26"
@@ -180,8 +356,8 @@
       "theatricalLimited": "2026-11-06"
     }
   },
-  "runtime": 123,
-  "schemaVersion": 2,
+  "runtime": 124,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-11-06",
@@ -190,30 +366,78 @@
   "type": "movie",
   "videos": [
     {
+      "key": "aiyRZBc9uWA",
+      "language": "en",
+      "name": "Meet the Artist 2027: Sandra Wollner on “Everytime”",
+      "official": true,
+      "publishedAt": "2026-12-09",
+      "size": 1080,
+      "type": "Featurette"
+    },
+    {
+      "key": "ujndmhBXFUE",
+      "language": "en",
+      "name": "Official Trailer [Subtitled]",
+      "official": true,
+      "publishedAt": "2026-12-03",
+      "size": 1080,
+      "type": "Trailer"
+    },
+    {
+      "key": "BQcRNRVQCko",
+      "language": "en",
+      "name": "Official UK Trailer [Subtitled]",
+      "official": true,
+      "publishedAt": "2026-12-03",
+      "size": 1080,
+      "type": "Trailer"
+    },
+    {
+      "key": "DE83oPik0dU",
+      "language": "en",
+      "name": "Official Teaser Trailer [Subtitled]",
+      "official": true,
+      "publishedAt": "2026-11-20",
+      "size": 1080,
+      "type": "Teaser"
+    },
+    {
       "key": "F_q5LG_XXd0",
+      "language": "en",
       "name": "Official Teaser [Subtitled]",
       "official": true,
+      "publishedAt": "2026-10-29",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "qBhJeTPyBIc",
+      "language": "en",
       "name": "Sandra Wollner and Carla Hüttermann on Everytime",
       "official": true,
+      "publishedAt": "2026-10-15",
+      "size": 2160,
       "type": "Featurette"
     },
     {
       "key": "1tcR2K0QKqM",
+      "language": "en",
       "name": "Sandra Wollner and Carla Hüttermann on Everytime",
       "official": true,
+      "publishedAt": "2026-10-01",
+      "size": 2160,
       "type": "Featurette"
     },
     {
       "key": "qRnTCGNkmDk",
+      "language": "en",
       "name": "Clip [Subtitled]",
       "official": true,
+      "publishedAt": "2026-09-10",
+      "size": 1080,
       "type": "Clip"
     }
   ],
-  "voteCount": 11,
+  "voteCount": 18,
   "watchProviders": {}
 }

@@ -67,7 +67,111 @@
     "imdbId": "tt35514288",
     "wikidataId": "Q133286529"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/sAIb0M11sLVNGJc3ywhdRNwQGZm.jpg",
+      "/3T25eI16jw0VabAn3uHBJ8SkPwh.jpg",
+      "/foIvJdpSrSrlC0SLYHCEQRbbgh8.jpg",
+      "/vSedocxUyA2BPRpuI6EdOujrDzy.jpg",
+      "/fYlO8r33KTT7m06IQUiVFUtpvg6.jpg",
+      "/36KqG4oL00kPZJ5eWEEFfIVcr7o.jpg",
+      "/hZ6U3JxGkGzJ5WloWBw9uPLfyeM.jpg",
+      "/fDMpJBAH9HKihVEEgbMYmaM0OfA.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Xander Robin"
+    ],
+    "networks": [],
+    "posters": [
+      "/bjLRQULRkSeCuXfFK2v224BgXHY.jpg",
+      "/vDk4hXklfneXGazpyW1RXTnyG4h.jpg",
+      "/2zAFrAw597yl9X2T88Kly7onRVB.jpg",
+      "/q0P7cs9ZXvn6g08Ou9O9BGVMa0H.jpg",
+      "/jKELMduzGyMqkfXXrDnCDOmkxzk.jpg",
+      "/uO3n7DshegOOMyHmDaND9rCu7of.jpg",
+      "/oTfxdPG4997xH72CTBZFJFoLNCg.jpg",
+      "/flHrmI9oxYM4BwgsbHqnbHqNql4.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 300792,
+        "posterPath": "/gydw7e4QCWrp5qExSJSvzyPJ42E.jpg",
+        "title": "Racing Extinction",
+        "type": "movie"
+      },
+      {
+        "id": 522320,
+        "posterPath": "/9ibnQLtq3BUXQPEjOUsIhyDDvS8.jpg",
+        "title": "Bob Lazar: Area 51 and Flying Saucers",
+        "type": "movie"
+      },
+      {
+        "id": 627133,
+        "posterPath": "/drY7NV8NzgRdnFkCb8ettgrlc1d.jpg",
+        "title": "The Crystal Calls - Making The Dark Crystal: Age of Resistance",
+        "type": "movie"
+      },
+      {
+        "id": 1462146,
+        "posterPath": "/sQB50PgwLfftaRdNB36eJxtH3AZ.jpg",
+        "title": "S4: The Bob Lazar Story",
+        "type": "movie"
+      },
+      {
+        "id": 411023,
+        "posterPath": "/dWFyOj0wk8AFLqC8PH5LRD3kJht.jpg",
+        "title": "The Ivory Game",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 1461714,
+        "posterPath": "/6KpfMouMavYr1UwTz6612YhYjbs.jpg",
+        "title": "My Mom Jayne",
+        "type": "movie"
+      },
+      {
+        "id": 751490,
+        "posterPath": "/mA76drf6b9UdtbIJDBU5hci8QPu.jpg",
+        "title": "The Mole: Undercover in North Korea",
+        "type": "movie"
+      },
+      {
+        "id": 5205,
+        "posterPath": "/x0zmAcHKzvfjd6nBwUF6T659JjT.jpg",
+        "title": "Pumping Iron",
+        "type": "movie"
+      },
+      {
+        "id": 1214523,
+        "posterPath": "/qfPjPZF2AqB2XnXPFcHlYtlQRS3.jpg",
+        "title": "Frida",
+        "type": "movie"
+      },
+      {
+        "id": 21925,
+        "posterPath": "/ljUamOgAyFoUcOAmVQdoYYwmqGh.jpg",
+        "title": "Naqoyqatsi",
+        "type": "movie"
+      },
+      {
+        "id": 24348,
+        "posterPath": "/xh8Pvtq4dYry9B4uRT3VbmSI4Wi.jpg",
+        "title": "Powaqqatsi",
+        "type": "movie"
+      }
+    ],
+    "revenue": 45664,
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -76,7 +180,17 @@
     }
   ],
   "id": 1421979,
-  "keywords": [],
+  "keywords": [
+    "florida",
+    "government",
+    "competition",
+    "swamp",
+    "python",
+    "florida everglades",
+    "invasive species",
+    "hunters",
+    "threatened ecosystem"
+  ],
   "languages": [
     {
       "code": "en",
@@ -85,7 +199,7 @@
   ],
   "originalTitle": "The Python Hunt",
   "overview": "Every year, the Florida government invites the general public to compete in an invasive python removal contest in the Everglades. For ten nights, an eclectic group of hunters confront the dangerous terrain, nocturnal creatures and their own desires.",
-  "popularity": 0.9422,
+  "popularity": 0.9941,
   "posterPath": "/vDk4hXklfneXGazpyW1RXTnyG4h.jpg",
   "primaryTrailer": {
     "key": "iKJI5XGZh9o",
@@ -96,7 +210,7 @@
     "size": 1080,
     "type": "Trailer"
   },
-  "rating": 5.8,
+  "rating": 6,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -126,7 +240,7 @@
     }
   },
   "runtime": 91,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-05-08",
@@ -144,7 +258,7 @@
       "type": "Trailer"
     }
   ],
-  "voteCount": 5,
+  "voteCount": 6,
   "watchProviders": {
     "US": {
       "ads": [],

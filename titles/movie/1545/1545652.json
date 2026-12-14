@@ -23,7 +23,7 @@
       "character": "Nick",
       "id": 3630676,
       "name": "Adam Kais",
-      "profilePath": "/4SJJVxr0IywVlH9B5Xc8E0W2Y1c.jpg"
+      "profilePath": "/zFRwcU1EsI5KXtgr4u8Kz1hhVkE.jpg"
     },
     {
       "character": "Wolfgang/Steve",
@@ -41,7 +41,7 @@
       "character": "Olga",
       "id": 1332036,
       "name": "Shima Niavarani",
-      "profilePath": "/3AWiWlk2UqOguRQPar8fdgI11YG.jpg"
+      "profilePath": null
     },
     {
       "character": "Oscar",
@@ -59,6 +59,48 @@
       "character": "",
       "id": 3193891,
       "name": "Cecilia Wrangel",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 148624,
+      "name": "Andreas Nilsson",
+      "profilePath": "/hhrjC9Vhn4meYEWeQyL5vZGsZGu.jpg"
+    },
+    {
+      "character": "",
+      "id": 4732907,
+      "name": "Melanie Mohlkert",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6444127,
+      "name": "Katja Wester",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 6444129,
+      "name": "Erica Karlefjärd Green",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 5686021,
+      "name": "Anoo Bhagavan",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 938682,
+      "name": "Patrik Forsberg",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 1412139,
+      "name": "Seth Ericson",
       "profilePath": null
     }
   ],
@@ -80,7 +122,100 @@
     "imdbId": "tt21431604",
     "wikidataId": "Q113296873"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/A0HMJuOEjn5MwlcsKqrGDNAhJSK.jpg",
+      "/82tDkyfpkQcZ3M5kZG009fWVfBo.jpg",
+      "/axA1zvUZE7L1cRhONyEMhwXE1I4.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Patrik Forsberg",
+      "Anoo Bhagavan"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 592689,
+        "posterPath": "/lelNkBnjIi4N1uQBV2TnODgS9UT.jpg",
+        "title": "Marvel Rising: Playing with Fire",
+        "type": "movie"
+      },
+      {
+        "id": 327418,
+        "posterPath": "/9e6iPMBr9rQKPoK8g3YDTVvI5ud.jpg",
+        "title": "Batman Unlimited: Animal Instincts",
+        "type": "movie"
+      },
+      {
+        "id": 342917,
+        "posterPath": "/jceXBNFMPLAKlo2MPJGJlXJBQJL.jpg",
+        "title": "Batman Unlimited: Monster Mayhem",
+        "type": "movie"
+      },
+      {
+        "id": 353595,
+        "posterPath": "/x7RowYDdokZgb8yW2cAlOS70JiK.jpg",
+        "title": "LEGO DC Comics Super Heroes: Justice League - Attack of the Legion of Doom!",
+        "type": "movie"
+      },
+      {
+        "id": 21379,
+        "posterPath": "/z7PwIVnWYjXIRlOaByXMW6CmteV.jpg",
+        "title": "Bionicle 2: Legends of Metru Nui",
+        "type": "movie"
+      },
+      {
+        "id": 1029119,
+        "posterPath": "/hjVIpMS8gOEaLB87kpgEOqdDCrk.jpg",
+        "title": "Minions & More Volume 1",
+        "type": "movie"
+      },
+      {
+        "id": 283564,
+        "posterPath": "/ApN2lteDsoIU5dDHJXeqVD13vpd.jpg",
+        "title": "SlugTerra: Return of the Elementals",
+        "type": "movie"
+      },
+      {
+        "id": 408648,
+        "posterPath": "/v3RP6pp6pfRdvch6QioeQvNdMJs.jpg",
+        "title": "Batman and Harley Quinn",
+        "type": "movie"
+      },
+      {
+        "id": 323027,
+        "posterPath": "/9EoqQuEZKmQIYjexoUbkxMcMCVr.jpg",
+        "title": "Justice League: Gods and Monsters",
+        "type": "movie"
+      },
+      {
+        "id": 476389,
+        "posterPath": "/1g9R5lpmJ77kRcx4agxc3oIzN1C.jpg",
+        "title": "Anastasia: Once Upon a Time",
+        "type": "movie"
+      },
+      {
+        "id": 26266,
+        "posterPath": "/kIH7SSDDLgqShwtPo78WkIRSd1G.jpg",
+        "title": "Spymate",
+        "type": "movie"
+      },
+      {
+        "id": 21250,
+        "posterPath": "/af0H9v4XUotReBCsLnOptBamVRY.jpg",
+        "title": "Charlotte's Web 2: Wilbur's Great Adventure",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Anoo Bhagavan",
+      "Patrik Forsberg"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -97,7 +232,9 @@
     }
   ],
   "id": 1545652,
-  "keywords": [],
+  "keywords": [
+    "superhero"
+  ],
   "languages": [
     {
       "code": "da",
@@ -112,10 +249,48 @@
       "name": "Swedish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Robert Gustafsson",
+      "Suzanne Reuter",
+      "Malte Gårdinger"
+    ],
+    "country": "Sweden",
+    "director": "Patrik Forsberg",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family"
+    ],
+    "imdbId": "tt21431604",
+    "imdbRating": 6,
+    "imdbVotes": 53,
+    "language": "Swedish",
+    "plot": "Ten-year-old Lisa, bullied in the decaying town of Rosenhill, finds a book that teaches her to become a superhero. As \"Red Mask,\" she must face a ruthless crime boss and her fears, learning that true heroism lies in compassion and...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjY5ZTI0ZDQtMzRhMi00Yzg4LThlZDYtZmIxMGVmY2UzZmJhXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "25 Dec 2025",
+    "writers": [
+      "Anoo Bhagavan",
+      "Patrik Forsberg",
+      "Agnes Våhlund"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Handbok för superhjältar",
   "overview": "Ten-year-old Lisa, bullied in the decaying town of Rosenhill, finds a book that teaches her to become a superhero. As \"Red Mask,\" she must face a ruthless crime boss and her fears, learning that true heroism lies in compassion and courage.",
-  "popularity": 1.2904,
+  "popularity": 0.8227,
   "posterPath": "/lOz19YMZpSDilSmFBHmk8r980yS.jpg",
+  "primaryTrailer": {
+    "key": "9ZYJ-Ubn2B4",
+    "language": "en",
+    "name": "Håndbok for superhelter | Ny trailer | På kino 13. februar",
+    "official": true,
+    "publishedAt": "2026-01-08",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 5.1,
   "regionGaps": {
     "AE": {
@@ -141,7 +316,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -151,20 +326,29 @@
   "videos": [
     {
       "key": "9ZYJ-Ubn2B4",
+      "language": "en",
       "name": "Håndbok for superhelter | Ny trailer | På kino 13. februar",
       "official": true,
+      "publishedAt": "2026-01-08",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "jjrf7Qe2zf4",
+      "language": "en",
       "name": "Håndbok for superhelter | Trailer | På kino i vinter",
       "official": true,
+      "publishedAt": "2025-11-03",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "D5tdiitautk",
+      "language": "en",
       "name": "HANDBOK FÖR SUPERHJÄLTAR | OFFICIELL TRAILER",
       "official": true,
+      "publishedAt": "2025-10-15",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

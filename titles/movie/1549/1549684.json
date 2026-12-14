@@ -53,7 +53,98 @@
   "externalIds": {
     "imdbId": "tt48803572"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/5E79JoQsMvf9NakSBXYSyd5uPal.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Phensiri Klangsurin",
+      "Intira Jaroenpura"
+    ],
+    "networks": [],
+    "posters": [
+      "/dkOZIgdDlrnvPSnBjRF7ajg9h3t.jpg",
+      "/puPH8P8jUPjPS4bOkJ11vuK8aTo.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 544415,
+        "posterPath": "/416Pzzz2xzkSEOdiGMz1EOrKcBm.jpg",
+        "title": "Tigertail",
+        "type": "movie"
+      },
+      {
+        "id": 88875,
+        "posterPath": "/hFGpoV5hDewXyBvjd44ajO58Sxw.jpg",
+        "title": "The Effect of Gamma Rays on Man-in-the-Moon Marigolds",
+        "type": "movie"
+      },
+      {
+        "id": 333367,
+        "posterPath": "/eCMOtpzERbm065R03t8XbD5oogn.jpg",
+        "title": "Sky",
+        "type": "movie"
+      },
+      {
+        "id": 13074,
+        "posterPath": "/rJKTZf2QIhUwvqsfkher1JlLCdZ.jpg",
+        "title": "Resurrecting the Champ",
+        "type": "movie"
+      },
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 615466,
+        "posterPath": "/4QIpIHoYdlt9ekD6mSIxe0FylpR.jpg",
+        "title": "All Together Now",
+        "type": "movie"
+      },
+      {
+        "id": 669666,
+        "posterPath": "/jNhATWlOG7uUWzZOETLfEbXUkw4.jpg",
+        "title": "Home",
+        "type": "movie"
+      },
+      {
+        "id": 29989,
+        "posterPath": "/lRKQ0CXJF1cIO1kc2XqdWptbaAX.jpg",
+        "title": "Skin",
+        "type": "movie"
+      },
+      {
+        "id": 1233655,
+        "posterPath": "/s1SNVyTWWmvpWK439bOrRF9xywS.jpg",
+        "title": "Omaha",
+        "type": "movie"
+      },
+      {
+        "id": 24747,
+        "posterPath": "/wzbV4jsCWZqOEAmyjjGemLNZbK7.jpg",
+        "title": "Bobby Jones: Stroke of Genius",
+        "type": "movie"
+      },
+      {
+        "id": 113294,
+        "posterPath": "/wrsIUs4esWv3oncNpRI4ERon4bF.jpg",
+        "title": "Fast Girls",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -71,8 +162,17 @@
   ],
   "originalTitle": "บัว",
   "overview": "In 1973, Bua, a 17-year-old mixed-race girl who grew up amid a small charcoal kiln in Samut Sakhon, dreams of travelling to Bangkok to search for her missing singer mother.",
-  "popularity": 0.5801,
+  "popularity": 0.8394,
   "posterPath": "/dkOZIgdDlrnvPSnBjRF7ajg9h3t.jpg",
+  "primaryTrailer": {
+    "key": "q2aqYflU5VQ",
+    "language": "en",
+    "name": "BIFF2026 Trailer | 부아 Bua | 비전 - 아시아",
+    "official": false,
+    "publishedAt": "2026-09-01",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -98,7 +198,7 @@
   },
   "releaseDates": {},
   "runtime": 129,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Even without the light, the flower still blooms.",
   "theatricalDate": null,
@@ -108,8 +208,11 @@
   "videos": [
     {
       "key": "q2aqYflU5VQ",
+      "language": "en",
       "name": "BIFF2026 Trailer | 부아 Bua | 비전 - 아시아",
       "official": false,
+      "publishedAt": "2026-09-01",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

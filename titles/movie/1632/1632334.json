@@ -17,7 +17,7 @@
       "character": "Mencía",
       "id": 56245,
       "name": "Natalia Rodríguez",
-      "profilePath": "/sn1MGn3Plx0QQPDkUwztJJTpvRm.jpg"
+      "profilePath": "/5HzpfbfOCsEmok0NXvBWIMXSnz.jpg"
     },
     {
       "character": "Gael (de joven)",
@@ -90,7 +90,97 @@
     "imdbId": "tt38875976",
     "wikidataId": "Q138033538"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/h9Qnbseuz4WIujqvmGdEfqky4pL.jpg",
+      "/15wnNeAwvUWXM4RP2QqeOLGzH6s.jpg",
+      "/5eqMPIAjcJYE4iGrNTCNQFt3bHf.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Manuel Sanabria",
+      "Joaquín Llamas"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 32080,
+        "posterPath": "/xmpzuTWUEiVPsRz7kKXijNISUNq.jpg",
+        "title": "The Seven-Ups",
+        "type": "movie"
+      },
+      {
+        "id": 404733,
+        "posterPath": "/a0hTRjis1cxwmjOuBaS7WdDG3dj.jpg",
+        "title": "Overdrive",
+        "type": "movie"
+      },
+      {
+        "id": 854467,
+        "posterPath": "/8y1rfKHot8DF0cQhGvKXtYsMjNx.jpg",
+        "title": "Indemnity",
+        "type": "movie"
+      },
+      {
+        "id": 46041,
+        "posterPath": "/hWC6UXgbQZ7HNWbsD95F8gIoll5.jpg",
+        "title": "The Quiller Memorandum",
+        "type": "movie"
+      },
+      {
+        "id": 25208,
+        "posterPath": "/xWjoiGvFZPXuBi93reGblvDHIax.jpg",
+        "title": "The Caveman's Valentine",
+        "type": "movie"
+      },
+      {
+        "id": 4780,
+        "posterPath": "/a0bOKTldOJVJivmPNGBHfMYJU9x.jpg",
+        "title": "Obsession",
+        "type": "movie"
+      },
+      {
+        "id": 50553,
+        "posterPath": "/paDmNVK9C7SwAWrfiR32Nh3GvjM.jpg",
+        "title": "Sherlock Holmes Faces Death",
+        "type": "movie"
+      },
+      {
+        "id": 492613,
+        "posterPath": "/9kX7Yew8IHsTtBsOcktA9BEjoNo.jpg",
+        "title": "The Parts You Lose",
+        "type": "movie"
+      },
+      {
+        "id": 40387,
+        "posterPath": "/uuWf1nMHYkKegwJB0iOzbPuiKkO.jpg",
+        "title": "Night Watch",
+        "type": "movie"
+      },
+      {
+        "id": 160139,
+        "posterPath": "/eiRx3hjU2eTUQsTx8PNn6P0L2IY.jpg",
+        "title": "Night Train to Lisbon",
+        "type": "movie"
+      },
+      {
+        "id": 329303,
+        "posterPath": "/kF4PsLu953xAjoFLWXOQKh0pGKA.jpg",
+        "title": "The Sign of Four",
+        "type": "movie"
+      },
+      {
+        "id": 302528,
+        "posterPath": "/x496Ip0weJYfsEX23eNyzG4MjXV.jpg",
+        "title": "Remember",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -114,10 +204,32 @@
       "name": "Spanish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Sofia Castañon",
+      "Maggie Civantos",
+      "Aitziber Luma"
+    ],
+    "country": "Spain",
+    "fetchedAt": 1797885795251,
+    "genres": [],
+    "imdbId": "tt38875976",
+    "language": "Spanish",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDY5NzcwMGYtM2Y4MS00ZDFjLWIzZWUtNjJhNmE5ZTU5MTE5XkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "24 Apr 2026",
+    "writers": [
+      "Juan Carlos Cueto",
+      "Eva García Sáenz de Urturi",
+      "Óscar David Gómez"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Kraken: El libro negro de las horas",
   "overview": "Unai López de Ayala must immerse himself in the world of art collecting and forgery in order to find the legendary Black Book of Hours and save his mother, whom he had long believed to be dead",
-  "popularity": 0.9289,
+  "popularity": 0.8452,
   "posterPath": "/3ZIhW9gyIARln6Tnn92lOS2o419.jpg",
+  "primaryTrailer": null,
   "rating": 6.1,
   "regionGaps": {
     "AE": {
@@ -143,7 +255,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

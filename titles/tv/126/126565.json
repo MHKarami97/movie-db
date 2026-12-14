@@ -5,7 +5,7 @@
       "character": "Self - Host",
       "id": 1680787,
       "name": "Ify Nwadiwe",
-      "profilePath": "/wriCyyYFje8FqXhORxncSjwApOy.jpg"
+      "profilePath": null
     },
     {
       "character": "Self - Fact Checker",
@@ -24,7 +24,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2018-09-28",
@@ -134,7 +134,116 @@
     "instagramId": "um_actually",
     "twitterId": "UmActuallyShow"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/987IQPC5RLbYwcsDJawocZPir8d.jpg",
+      "/6C8SbPMmcL6P2uoLwFHxHNoSXmL.jpg",
+      "/poWxqaGIjojV8KIQDIrgW3h8yL1.jpg",
+      "/kQC9ugpAuoaZhu1jYpuK9Rh7Oap.jpg",
+      "/AmYHp50UmQ3Y4P6ZeYSqOytEpoC.jpg",
+      "/fCVtZYWngElTlfEkwYFxpTRa1KT.jpg",
+      "/w7KyCmi4aOh7nWf2QLu9eUpZ7w0.jpg",
+      "/aqWIEzodfNuEgmv2mZgV8exQLdd.jpg"
+    ],
+    "creators": [
+      "Mike Trapp"
+    ],
+    "directors": [],
+    "episodesCount": 173,
+    "homepage": "https://watch.dropout.tv/um-actually",
+    "lastAirDate": "2026-06-16",
+    "networks": [
+      "Dropout"
+    ],
+    "posters": [
+      "/dHfhbQotRZ7qGPls6gd8pwCDxAO.jpg",
+      "/trQtQ9Sy3SVF2YpNvSME0dJSRxO.jpg",
+      "/bUqBGwfmLprkOF9EnpU2AQAS1Ks.jpg",
+      "/wqYULg1d4NhCfsBSB2TkgILHRFV.jpg",
+      "/iRCKxau3OkEVtKLIXO9bbhbhLFX.jpg",
+      "/p0sKm4qRHOaxo8kONsAHM8PISEB.jpg",
+      "/yJU4JqmqIGaZF9PWcGEeiAAY5z6.jpg",
+      "/tDXlsgdSCHtC2bcT1UzWWXQibg1.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 2912,
+        "posterPath": "/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
+        "title": "Jeopardy!",
+        "type": "tv"
+      },
+      {
+        "id": 21502,
+        "posterPath": "/rPg5T51DAHn7tANKgOVtMG5JQdN.jpg",
+        "title": "The Chase",
+        "type": "tv"
+      },
+      {
+        "id": 2778,
+        "posterPath": "/4S36URhKU4sBL1gC2B5UxmTlZMl.jpg",
+        "title": "Wheel of Fortune",
+        "type": "tv"
+      },
+      {
+        "id": 249522,
+        "posterPath": "/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
+        "title": "Beast Games",
+        "type": "tv"
+      },
+      {
+        "id": 3863,
+        "posterPath": "/dMQxcOLpq0D6TEOZCotxZ3zZv81.jpg",
+        "title": "Countdown",
+        "type": "tv"
+      },
+      {
+        "id": 1636,
+        "posterPath": "/jjfTTjVYWyD6rGHVbnC44IrsJ7P.jpg",
+        "title": "Top of the Pops",
+        "type": "tv"
+      },
+      {
+        "id": 5583,
+        "posterPath": "/7K1IU6sf0w7TYqL8ao8dnEreQOB.jpg",
+        "title": "Wipeout",
+        "type": "tv"
+      },
+      {
+        "id": 82108,
+        "posterPath": "/peOOcVU2GxYTAMNGPAr5NkCxBGe.jpg",
+        "title": "Celebrity Family Feud",
+        "type": "tv"
+      },
+      {
+        "id": 204082,
+        "posterPath": "/eAjXAgdjPMZH9Ugub7XYPowFoS1.jpg",
+        "title": "Squid Game: The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 82450,
+        "posterPath": "/ex0M3ZSdq0BjZzRJQz9CGss4aBn.jpg",
+        "title": "The Circle",
+        "type": "tv"
+      },
+      {
+        "id": 30810,
+        "posterPath": "/dZCnPXsQnRtK7meIDnHL9T4HkYo.jpg",
+        "title": "Pointless",
+        "type": "tv"
+      },
+      {
+        "id": 62,
+        "posterPath": "/A8pSOaknOrNCPRssEyRYsHCRLZ3.jpg",
+        "title": "The Challenge",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 11,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -143,7 +252,16 @@
     }
   ],
   "id": 126565,
-  "keywords": [],
+  "keywords": [
+    "pop culture",
+    "game show",
+    "nerd",
+    "internet",
+    "trivia",
+    "based on web series",
+    "unscripted",
+    "superfan"
+  ],
   "languages": [
     {
       "code": "en",
@@ -181,9 +299,18 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Um, Actually...",
   "overview": "Introducing a game show of fandom minutiae one-upmanship, where nerds do what nerds do best: flaunt encyclopedic nerd knowledge at Millennium Falcon nerd-speed.",
-  "popularity": 31.9278,
+  "popularity": 21.5864,
   "posterPath": "/dHfhbQotRZ7qGPls6gd8pwCDxAO.jpg",
-  "rating": 8.6,
+  "primaryTrailer": {
+    "key": "jRB-Kz3TAZc",
+    "language": "en",
+    "name": "Um, Actually Season 9 Trailer",
+    "official": false,
+    "publishedAt": "2024-02-06T18:42:14.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 8.5,
   "regionGaps": {
     "AE": {
       "digitalDate": "2018-09-28",
@@ -221,7 +348,7 @@
     }
   },
   "runtime": 25,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2019-02-15",
@@ -320,7 +447,7 @@
       "seasonNumber": 11
     }
   ],
-  "status": "Returning Series",
+  "status": "Canceled",
   "tagline": "Nerds like a lot of things, but there's something they love above all else, and that is correcting people.",
   "theatricalDate": null,
   "title": "Um, Actually...",
@@ -329,30 +456,42 @@
   "videos": [
     {
       "key": "jRB-Kz3TAZc",
+      "language": "en",
       "name": "Um, Actually Season 9 Trailer",
       "official": false,
+      "publishedAt": "2024-02-06T18:42:14.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "QNgjT0UV-JE",
+      "language": "en",
       "name": "Um, Actually Season 8 Trailer",
       "official": false,
+      "publishedAt": "2023-03-17T17:30:03.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "K38j91EiLKk",
+      "language": "en",
       "name": "Um Actually Season 7 Trailer",
       "official": false,
+      "publishedAt": "2022-07-01T17:00:23.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "ZY345V4HV0Q",
+      "language": "en",
       "name": "Um, Actually Season 6 Trailer",
       "official": false,
+      "publishedAt": "2022-01-07T18:30:27.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 9,
+  "voteCount": 10,
   "watchProviders": {
     "GB": {
       "ads": [],

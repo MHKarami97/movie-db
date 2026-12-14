@@ -60,6 +60,36 @@
       "id": 1882288,
       "name": "Bai Jugang",
       "profilePath": "/zKy7NpPKkb7aCkneYETdZFhd5Wo.jpg"
+    },
+    {
+      "character": "Golden Chain Man",
+      "id": 3618692,
+      "name": "Tian Ye",
+      "profilePath": "/qmTnteKfS8IxeGOPzKabtdRHYMT.jpg"
+    },
+    {
+      "character": "Lin Tong",
+      "id": 1637213,
+      "name": "Tian Xiaojie",
+      "profilePath": "/cREJt7c3MChcZAGJSLzMGJxiMLz.jpg"
+    },
+    {
+      "character": "Aunt Qing",
+      "id": 1363325,
+      "name": "Luo Haiqiong",
+      "profilePath": "/9N91rXFoll4iqIgpxHWO7jePo0p.jpg"
+    },
+    {
+      "character": "Blind Date",
+      "id": 1161018,
+      "name": "Qi Xi",
+      "profilePath": "/aHsRvLngZL6uiagJ8DlctiHEcdo.jpg"
+    },
+    {
+      "character": "Xiao Xu",
+      "id": 1803093,
+      "name": "Amelie Xu",
+      "profilePath": "/gxq6bqnNMrwUl7li1yS0fDUieJ0.jpg"
     }
   ],
   "companies": [
@@ -94,7 +124,94 @@
   "externalIds": {
     "imdbId": "tt31925197"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Wu Jing"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1136837,
+        "posterPath": "/vRUsEXHm9iJgXuf8k4BiTLCnUb0.jpg",
+        "title": "Caught by the Tides",
+        "type": "movie"
+      },
+      {
+        "id": 520390,
+        "posterPath": "/9E9CB9YdhBl2q9tMqqXfKgf9hyP.jpg",
+        "title": "The Kindness of Strangers",
+        "type": "movie"
+      },
+      {
+        "id": 1174334,
+        "posterPath": "/nj1QyqHN48Wn66U9JYXIywNX8Nj.jpg",
+        "title": "A Foggy Tale",
+        "type": "movie"
+      },
+      {
+        "id": 575089,
+        "posterPath": "/u7fYH6UwKU1jFXSYHYccXCHeXUg.jpg",
+        "title": "One Second",
+        "type": "movie"
+      },
+      {
+        "id": 53314,
+        "posterPath": "/xzobrJkNLYdHBjv8ts7Iwe9MVCS.jpg",
+        "title": "The Song of Lunch",
+        "type": "movie"
+      },
+      {
+        "id": 24166,
+        "posterPath": "/dRsZF1I4s4jx99wEyZyIsOpu3Uw.jpg",
+        "title": "What Time Is It There?",
+        "type": "movie"
+      },
+      {
+        "id": 105703,
+        "posterPath": "/r6evRAtqfodrY9eytNt7Oc7gg0a.jpg",
+        "title": "The Boys from Fengkuei",
+        "type": "movie"
+      },
+      {
+        "id": 13571,
+        "posterPath": "/iRchyRu07YagzHv9bQ7Jfz1CsAc.jpg",
+        "title": "True Colors",
+        "type": "movie"
+      },
+      {
+        "id": 1249423,
+        "posterPath": "/dWssO0oGC6b3PtN5uarGuVp66Uv.jpg",
+        "title": "Black Dog",
+        "type": "movie"
+      },
+      {
+        "id": 63064,
+        "posterPath": "/9VCJYVqRjFIqxdLy2YpmjbrMlko.jpg",
+        "title": "Buddha Mountain",
+        "type": "movie"
+      },
+      {
+        "id": 9815,
+        "posterPath": "/ih87q15J13ntUPsLvNNO9nGsRtn.jpg",
+        "title": "Goal II: Living the Dream",
+        "type": "movie"
+      },
+      {
+        "id": 31587,
+        "posterPath": "/3sN7koMAYbqQgnd7OJY87v3fqCz.jpg",
+        "title": "Scarecrow",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Wu Jing"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": 21,
   "genres": [
     {
@@ -112,7 +229,7 @@
   ],
   "originalTitle": "拼桌",
   "overview": "Their separate worlds converge when a restaurant owner suggests they \"share a table\" during overlapping lunch breaks. What starts as awkward silence evolves into tacit understanding over shared noodles, leading them to explore Shanghai's culinary scene together .",
-  "popularity": 0.7489,
+  "popularity": 1.6634,
   "posterPath": "/9iJpbmb9WgVqrTSPQlpeGKllpDC.jpg",
   "primaryTrailer": null,
   "rating": 5.7,
@@ -145,7 +262,7 @@
     }
   },
   "runtime": 98,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "The film explores contemporary \"food buddy\" culture in Shanghai. It follows two lonely urban young people who serendipitously meet at a restaurant and share a table...",
   "theatricalDate": "2026-03-14",

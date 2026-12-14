@@ -856,7 +856,102 @@
   "externalIds": {
     "wikidataId": "Q19602493"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/v58eqAH5m9scooLWmEm4lZWi3d4.jpg"
+    ],
+    "creators": [
+      "Jan Zelenka"
+    ],
+    "directors": [],
+    "episodesCount": 157,
+    "homepage": "https://www.ceskatelevize.cz/porady/1096911352-objektiv/",
+    "lastAirDate": "2026-10-25",
+    "networks": [
+      "Česká televize"
+    ],
+    "posters": [
+      "/fk8sgwAdQdtKbAk45xKB8bAE3Zs.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 137735,
+        "posterPath": "/bcwuOg24gPxnOOpTAr6xw8epDZg.jpg",
+        "title": "The Reluctant Traveller with Eugene Levy",
+        "type": "tv"
+      },
+      {
+        "id": 105288,
+        "posterPath": "/eGGHsfDkZXek0qGJ1wsuoVzHEOh.jpg",
+        "title": "Down to Earth with Zac Efron",
+        "type": "tv"
+      },
+      {
+        "id": 4498,
+        "posterPath": "/7P7vi7RIn5qthQAZrOBIu8zA3pg.jpg",
+        "title": "Top Gear",
+        "type": "tv"
+      },
+      {
+        "id": 102905,
+        "posterPath": "/3wY1EwinwrtpNZCwFmpDHZ5ISaK.jpg",
+        "title": "History 101",
+        "type": "tv"
+      },
+      {
+        "id": 110818,
+        "posterPath": "/guk68CC6hiDKtHm8LUB9tnHXCHc.jpg",
+        "title": "Earth at Night in Colour",
+        "type": "tv"
+      },
+      {
+        "id": 38122,
+        "posterPath": "/iJsBQRZoEehX8biph7XkkFjtoM2.jpg",
+        "title": "Mysteries at the Museum",
+        "type": "tv"
+      },
+      {
+        "id": 316992,
+        "posterPath": "/MPN0glmZV3JnZfmXtKF32SRhDD.jpg",
+        "title": "World War II with Tom Hanks",
+        "type": "tv"
+      },
+      {
+        "id": 4199,
+        "posterPath": "/su1CZwwZ7lx2RQvBIsijOcoXV9s.jpg",
+        "title": "MegaStructures",
+        "type": "tv"
+      },
+      {
+        "id": 3562,
+        "posterPath": "/giUBXYnDAaJgNqA6iE3BMVE2EHp.jpg",
+        "title": "NOVA",
+        "type": "tv"
+      },
+      {
+        "id": 1056,
+        "posterPath": "/3TAO5VgSyICVTL5Hvv6L4V12nig.jpg",
+        "title": "Doctor Who Confidential",
+        "type": "tv"
+      },
+      {
+        "id": 56305,
+        "posterPath": "/qg7lcydNf8DBVFIFK3XEuccv1jf.jpg",
+        "title": "Anthony Bourdain: Parts Unknown",
+        "type": "tv"
+      },
+      {
+        "id": 95171,
+        "posterPath": "/9yjWMmYWQSDY2eelHECQcwSL816.jpg",
+        "title": "Prehistoric Planet",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 4,
+    "writers": []
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [
     {
@@ -865,7 +960,9 @@
     }
   ],
   "id": 302806,
-  "keywords": [],
+  "keywords": [
+    "travel show"
+  ],
   "languages": [
     {
       "code": "cs",
@@ -873,25 +970,26 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-25",
-    "episodeNumber": 43,
-    "id": 6922056,
-    "name": "Episode 43",
+    "airDate": "2026-12-20",
+    "episodeNumber": 51,
+    "id": 6922064,
+    "name": "Episode 51",
     "overview": "",
     "seasonNumber": 39
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-01",
-    "episodeNumber": 44,
-    "id": 6922057,
-    "name": "Episode 44",
+    "airDate": "2026-12-27",
+    "episodeNumber": 52,
+    "id": 6922065,
+    "name": "Episode 52",
     "overview": "",
     "seasonNumber": 39
   },
   "originalTitle": "Objektiv",
   "overview": "Objektiv is a travel show on Czech Television, the oldest of its kind in the Czech Republic, with which we can travel to all corners of the world. Objektiv was first broadcast on Sunday morning, January 11, 1987, and its broadcast time has not changed to this day.",
-  "popularity": 1.4417,
+  "popularity": 2.5432,
   "posterPath": "/fk8sgwAdQdtKbAk45xKB8bAE3Zs.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -930,7 +1028,7 @@
     }
   },
   "runtime": 29,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1987-01-11",

@@ -60,6 +60,60 @@
       "id": 2758719,
       "name": "Harry Szovik",
       "profilePath": "/zCj7D7T8mL2eXwozKerAvSDiG99.jpg"
+    },
+    {
+      "character": "Prince Charming",
+      "id": 1029219,
+      "name": "Philippe Reinhardt",
+      "profilePath": "/7vbJCvmQj9WLdebJs1f8xjOPS5z.jpg"
+    },
+    {
+      "character": "Grumpy",
+      "id": 49673,
+      "name": "Székely B. Miklós",
+      "profilePath": "/82IjLmtqqv6sVf8j6vphi0kxBn7.jpg"
+    },
+    {
+      "character": "The Preacher",
+      "id": 2888003,
+      "name": "Denny Nolan",
+      "profilePath": "/A3TfY1WNLwHFe2KOxwNEvgmt6yt.jpg"
+    },
+    {
+      "character": "Giles",
+      "id": 1747825,
+      "name": "Alexander Hauck",
+      "profilePath": null
+    },
+    {
+      "character": "Nala",
+      "id": 3141828,
+      "name": "Megane Vermette",
+      "profilePath": null
+    },
+    {
+      "character": "Helen",
+      "id": 5262772,
+      "name": "Lara Beth-Sas",
+      "profilePath": null
+    },
+    {
+      "character": "Jasmine",
+      "id": 4128772,
+      "name": "Jasmine Sumner",
+      "profilePath": null
+    },
+    {
+      "character": "Leslie",
+      "id": 5262774,
+      "name": "Rebecca Lara Müller",
+      "profilePath": null
+    },
+    {
+      "character": "Claire",
+      "id": 5015920,
+      "name": "Laura Esti",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -108,7 +162,106 @@
   "externalIds": {
     "imdbId": "tt28772290"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/zFT6pxNBYVQCMrmJpdx52VUliPJ.jpg",
+      "/gOZdDfT7nE7Yfcpx6gDD64qffY2.jpg",
+      "/gacPivnw3eP45YlJzVdx319GzK5.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "László Illés"
+    ],
+    "networks": [],
+    "posters": [
+      "/yFbxKeNrOH2K4XnutCCq5cm318T.jpg",
+      "/8KnyiSjOWKWnwmJNlcBZ4zHExXO.jpg",
+      "/ghL5WDgc1dvvNSEQ0dld7k6CTnt.jpg",
+      "/hJnPHoFunaNDCcTK6oB4z6u7QdJ.jpg",
+      "/p6XSCRzT8LSNLnbSJvRIJscFLQN.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 72984,
+        "posterPath": "/t7JGa8XRHtBgDcIOnQp9ZMJu5yr.jpg",
+        "title": "Hansel and Gretel",
+        "type": "movie"
+      },
+      {
+        "id": 11976,
+        "posterPath": "/6n3PQSYpZRK5YPk2w8JEwED7AZk.jpg",
+        "title": "Legend",
+        "type": "movie"
+      },
+      {
+        "id": 406052,
+        "posterPath": "/4FuJBCigOtMDd5NsvcjYkaDKEWa.jpg",
+        "title": "Mostly Ghostly 3: One Night in Doom House",
+        "type": "movie"
+      },
+      {
+        "id": 739990,
+        "posterPath": "/ysJte1iqN8pFQ470tumnViB1wHP.jpg",
+        "title": "Nightbooks",
+        "type": "movie"
+      },
+      {
+        "id": 10957,
+        "posterPath": "/act8vtlXVEizdsUf9FcKbzSERew.jpg",
+        "title": "The Black Cauldron",
+        "type": "movie"
+      },
+      {
+        "id": 10166,
+        "posterPath": "/mPYBjVkeHakkPGY7WaKyyNU4RWm.jpg",
+        "title": "The Witches",
+        "type": "movie"
+      },
+      {
+        "id": 448194,
+        "posterPath": "/3ET9MWmIx2ny2KP5mqY9ceb0WxF.jpg",
+        "title": "Pyewacket",
+        "type": "movie"
+      },
+      {
+        "id": 896536,
+        "posterPath": "/qYyEelO4JfOwE0Ui5KsrCE0O8UA.jpg",
+        "title": "The Legend of Ochi",
+        "type": "movie"
+      },
+      {
+        "id": 21970,
+        "posterPath": "/eamuIAxT8SOZ4vmGINLS83z2PYw.jpg",
+        "title": "The Watcher in the Woods",
+        "type": "movie"
+      },
+      {
+        "id": 13581,
+        "posterPath": "/6bpPtLRMbfSkH0k6sLdJRIcEeq3.jpg",
+        "title": "Dead of Night",
+        "type": "movie"
+      },
+      {
+        "id": 555457,
+        "posterPath": "/vIFyMT7HIUdfYPqgjsFsXlbaVZx.jpg",
+        "title": "Four Kids and It",
+        "type": "movie"
+      },
+      {
+        "id": 346687,
+        "posterPath": "/krupbFlSTnnKIjpRryrg2CTdeIL.jpg",
+        "title": "The Water Man",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "László Illés",
+      "Gera Laszlo Krisztian"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": 53,
   "genres": [
     {
@@ -121,16 +274,44 @@
     }
   ],
   "id": 1438207,
-  "keywords": [],
+  "keywords": [
+    "fairy tale",
+    "dark fairy tale"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Malcolm McDowell",
+      "Mark Sheppard",
+      "Bonnie Aarons"
+    ],
+    "country": "Hungary, United States",
+    "director": "László Illés",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Horror"
+    ],
+    "imdbId": "tt28772290",
+    "language": "English",
+    "plot": "A group of girlfriends arrive at a forest lodge to celebrate, but things take a horrific turn as they realize that the forest is home to bloodthirsty lunatics who perceive themselves to be characters from classic fairy tales.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNmZkNDYzODQtNmYyNS00YjY2LTg4YjgtZGVkMGYyNGI4NGQyXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "15 Nov 2025",
+    "runtimeMinutes": 125,
+    "writers": [
+      "László Krisztián Gera",
+      "László Illés"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Ever After",
   "overview": "A group of girlfriends arrive at a forest lodge to celebrate, but things take a horrific turn as they realize that the forest is home to bloodthirsty lunatics who perceive themselves to be characters from classic fairy tales.",
-  "popularity": 1.6889,
+  "popularity": 1.2041,
   "posterPath": "/yFbxKeNrOH2K4XnutCCq5cm318T.jpg",
   "primaryTrailer": null,
   "rating": 4.2,
@@ -165,7 +346,7 @@
     }
   },
   "runtime": 125,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "The bloodiest fairy tale.",
   "theatricalDate": "2026-09-04",

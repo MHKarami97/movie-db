@@ -86,7 +86,100 @@
   "externalIds": {
     "imdbId": "tt20252544"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/3sw16LiJvMHvcWbOelhdRcptwaF.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Federico Milella"
+    ],
+    "networks": [],
+    "posters": [
+      "/cBz8OYOs1pNwD0sbMLTHcCnw9H4.jpg",
+      "/uRamhb76BIOix6cmYWn1Ch7aguj.jpg",
+      "/loKKo8kq8lFIEUFn6sxDH8TEcwV.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 136793,
+        "posterPath": "/pzOkddFfLexWtTozMMvPDUNe0AK.jpg",
+        "title": "Dino Time",
+        "type": "movie"
+      },
+      {
+        "id": 857702,
+        "posterPath": "/fYiaBZDjyXjvlY6EDZMAxIhBO1I.jpg",
+        "title": "LEGO Star Wars Terrifying Tales",
+        "type": "movie"
+      },
+      {
+        "id": 587562,
+        "posterPath": "/ckcn7tYzqVUABxMZhqHUbaSeLKf.jpg",
+        "title": "Two by Two: Overboard!",
+        "type": "movie"
+      },
+      {
+        "id": 410113,
+        "posterPath": "/mab5wPeGVjbMyYMzyzfdKKnG9cl.jpg",
+        "title": "The Loud House Movie",
+        "type": "movie"
+      },
+      {
+        "id": 18890,
+        "posterPath": "/iyFmhYlioe3PDZjSKWtcIhu5R02.jpg",
+        "title": "We're Back! A Dinosaur's Story",
+        "type": "movie"
+      },
+      {
+        "id": 832502,
+        "posterPath": "/i6ye8ueFhVE5pXatgyRrZ83LBD8.jpg",
+        "title": "The Monkey King",
+        "type": "movie"
+      },
+      {
+        "id": 513736,
+        "posterPath": "/8BqoJXMhrV9KfKmodPtyi67VgBG.jpg",
+        "title": "LEGO DC Comics Super Heroes: Aquaman - Rage of Atlantis",
+        "type": "movie"
+      },
+      {
+        "id": 664236,
+        "posterPath": "/9cnHvJPXNNxhnxHdDWHIEmxoilF.jpg",
+        "title": "Extinct",
+        "type": "movie"
+      },
+      {
+        "id": 59178,
+        "posterPath": "/oDXSed3TihGrQsNUbns5oIE8Urj.jpg",
+        "title": "The Wind in the Willows",
+        "type": "movie"
+      },
+      {
+        "id": 32147,
+        "posterPath": "/zC5OU1G1eeIN1xTnXPWibolYrf6.jpg",
+        "title": "Starchaser: The Legend of Orin",
+        "type": "movie"
+      },
+      {
+        "id": 439058,
+        "posterPath": "/asBhWDiqGxelve0DtMfMFIzR0Jm.jpg",
+        "title": "Hey Arnold! The Jungle Movie",
+        "type": "movie"
+      },
+      {
+        "id": 638134,
+        "posterPath": "/gtwqIYSOCRwEndZTg9s6iWjEZc1.jpg",
+        "title": "Pets United",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Ben Smith"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -105,9 +198,22 @@
   "id": 1447810,
   "keywords": [],
   "languages": [],
+  "omdb": {
+    "actors": [],
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "imdbId": "tt20252544",
+    "writers": [],
+    "year": "2024"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "The Last Dino",
   "overview": "Rex the dinosaur, whose father is the king of dinosaurs is snatched and transported to the 21st century in a time machine, and must team up with a motely crew in an attempt to find his way home, 65 million years back in time.",
-  "popularity": 1.4431,
+  "popularity": 1.0901,
   "posterPath": "/cBz8OYOs1pNwD0sbMLTHcCnw9H4.jpg",
   "primaryTrailer": {
     "key": "8TQYuPn8kCM",
@@ -143,7 +249,7 @@
   },
   "releaseDates": {},
   "runtime": 85,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,

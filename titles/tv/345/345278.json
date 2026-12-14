@@ -78,7 +78,98 @@
     "instagramId": "spamlikelyshow",
     "twitterId": "spamlikelyshow"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/wuHyW04gfHtqnsRQZj3bEkOCrRF.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 1,
+    "networks": [
+      "Dropout"
+    ],
+    "posters": [
+      "/idcrBIYecjB9PwwUVPFmUq4Ok8N.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1790,
+        "posterPath": "/r95u35TP2QeQ41IG6DlCT7QxCRk.jpg",
+        "title": "Family Feud",
+        "type": "tv"
+      },
+      {
+        "id": 2584,
+        "posterPath": "/mVWrO9JANfiemg6u7tQmob55tsM.jpg",
+        "title": "Dirty Jobs",
+        "type": "tv"
+      },
+      {
+        "id": 219341,
+        "posterPath": "/hi4DwxzvtJ7xMbKxQw7REB4YOYb.jpg",
+        "title": "Taskmaster Australia",
+        "type": "tv"
+      },
+      {
+        "id": 61018,
+        "posterPath": "/iAIiJFlGCnmNO1fLtXxsM0IKo8H.jpg",
+        "title": "Whose Line Is It Anyway?",
+        "type": "tv"
+      },
+      {
+        "id": 2564,
+        "posterPath": "/fNLx9eH8EwyA92K6h2Bjvm0N1cN.jpg",
+        "title": "Ant & Dec's Saturday Night Takeaway",
+        "type": "tv"
+      },
+      {
+        "id": 1795,
+        "posterPath": "/q8O8ElquAya9SugLNH6N5TWNE4h.jpg",
+        "title": "Jackass",
+        "type": "tv"
+      },
+      {
+        "id": 2299,
+        "posterPath": "/9I00u4M54u5tulUQT6qVFOZKMvt.jpg",
+        "title": "Nick Cannon Presents: Wild 'N Out",
+        "type": "tv"
+      },
+      {
+        "id": 4415,
+        "posterPath": "/u5BZEJ9X6L24a1MUAun1SdkOFTn.jpg",
+        "title": "In Living Color",
+        "type": "tv"
+      },
+      {
+        "id": 59186,
+        "posterPath": "/tRLj19YXH9GPiaqlU7GwWyd6G5K.jpg",
+        "title": "Impractical Jokers",
+        "type": "tv"
+      },
+      {
+        "id": 2455,
+        "posterPath": "/jxfsNMQxlgsoUoLOTF4CB6s5gxO.jpg",
+        "title": "Coach",
+        "type": "tv"
+      },
+      {
+        "id": 2097,
+        "posterPath": "/tkYBiyme6bbQdx3rGaIhrfOXn8c.jpg",
+        "title": "Crank Yankers",
+        "type": "tv"
+      },
+      {
+        "id": 42004,
+        "posterPath": "/z9F78WN0li22U5G2unZ7eJ2jmIK.jpg",
+        "title": "Comic Book Men",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -91,7 +182,16 @@
     }
   ],
   "id": 345278,
-  "keywords": [],
+  "keywords": [
+    "prize money",
+    "prank telephone call",
+    "phone call",
+    "mischievous",
+    "playful",
+    "pranks",
+    "improv",
+    "challenges"
+  ],
   "languages": [
     {
       "code": "en",
@@ -109,14 +209,14 @@
   },
   "originalTitle": "Spam Likely",
   "overview": "There's nothing scarier than a call from an unknown number... unless it's from us.",
-  "popularity": 0.5402,
+  "popularity": 3.0663,
   "posterPath": "/idcrBIYecjB9PwwUVPFmUq4Ok8N.jpg",
   "primaryTrailer": {
     "key": "TQ4OJZ03xJs",
     "language": "en",
     "name": "Spam Likely Trailer",
     "official": true,
-    "publishedAt": "2026-12-09",
+    "publishedAt": "2026-12-09T18:30:19.000Z",
     "size": 1080,
     "type": "Trailer"
   },
@@ -158,7 +258,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2027-01-08",
@@ -181,7 +281,7 @@
       "language": "en",
       "name": "Spam Likely Trailer",
       "official": true,
-      "publishedAt": "2026-12-09",
+      "publishedAt": "2026-12-09T18:30:19.000Z",
       "size": 1080,
       "type": "Trailer"
     }

@@ -53,7 +53,109 @@
     "3": []
   },
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/10ddTQu1h7PjR9nzENTjjdeHwcb.jpg",
+      "/rBtev3uIWd1I5D07Qsu8G2kIFnN.jpg",
+      "/48hsgj6JfE39HABLWQkZBHERjb6.jpg",
+      "/jo9xFc4IJuI22tHvv4FK5g04aoC.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [
+      "asktrio516",
+      "Ollie Davis"
+    ],
+    "directors": [
+      "asktrio516"
+    ],
+    "episodesCount": 1,
+    "homepage": "https://www.tumblr.com/asktrio516",
+    "networks": [],
+    "posters": [
+      "/ur62XRPA3fdR9BEvJSDmo7g4ASp.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 2552,
+        "posterPath": "/6qZsNHd5Kafc9AMQyKR5W6RRqIf.jpg",
+        "title": "Mork & Mindy",
+        "type": "tv"
+      },
+      {
+        "id": 7166,
+        "posterPath": "/dKlYEo7mc1XLN2PutYlRuTLUXlC.jpg",
+        "title": "The Mighty Boosh",
+        "type": "tv"
+      },
+      {
+        "id": 74387,
+        "posterPath": "/cf4chvwB40cEpsagSrRaEIqBFoG.jpg",
+        "title": "Final Space",
+        "type": "tv"
+      },
+      {
+        "id": 131378,
+        "posterPath": "/fi1b6U1kp73xheECzqwzMn8u3mX.jpg",
+        "title": "Adventure Time: Fionna and Cake",
+        "type": "tv"
+      },
+      {
+        "id": 615,
+        "posterPath": "/eM8bbTn8C8vUwwS6upzzm7gX31u.jpg",
+        "title": "Futurama",
+        "type": "tv"
+      },
+      {
+        "id": 205,
+        "posterPath": "/4aSD7ssvpkmNqOxenPiWaLpq4vg.jpg",
+        "title": "Garth Marenghi's Darkplace",
+        "type": "tv"
+      },
+      {
+        "id": 33466,
+        "posterPath": "/tEPZpQQavPe2IizBRrSPdYXRkG9.jpg",
+        "title": "Alice",
+        "type": "tv"
+      },
+      {
+        "id": 78036,
+        "posterPath": "/5TFYkGC8eSUlIz2TMqL4IKPUbBK.jpg",
+        "title": "Creeped Out",
+        "type": "tv"
+      },
+      {
+        "id": 229544,
+        "posterPath": "/ourBbG4B1dAjfFUCzuUYEZpR101.jpg",
+        "title": "Among Us",
+        "type": "tv"
+      },
+      {
+        "id": 138501,
+        "posterPath": "/mGsxKwXUjojitRv2E9qMTbxbBRd.jpg",
+        "title": "Agatha All Along",
+        "type": "tv"
+      },
+      {
+        "id": 127162,
+        "posterPath": "/5kgwKKFZlrRCCRDGeRRNqep4Olh.jpg",
+        "title": "Maggie",
+        "type": "tv"
+      },
+      {
+        "id": 17420,
+        "posterPath": "/iGAdkXpbangnl2FoKdZQvJRkU0R.jpg",
+        "title": "Psychoville",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 3,
+    "writers": [
+      "Oliver Davis",
+      "asktrio516"
+    ]
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [
     {
@@ -70,7 +172,12 @@
     }
   ],
   "id": 320721,
-  "keywords": [],
+  "keywords": [
+    "fantasy",
+    "horror",
+    "comedy",
+    "giallo"
+  ],
   "languages": [
     {
       "code": "en",
@@ -104,8 +211,9 @@
   },
   "originalTitle": "Sodor516",
   "overview": "In an alternate universe, Thomas and his recognisable friends can turn into humanoid robots with magic gold dust. Controlled by Emma Hatt, a very sweet but powerful woman and artist. Together, Thomas and his Friends explore the Island and end up in dangerous situations.",
-  "popularity": 0.8173,
+  "popularity": 1.0935,
   "posterPath": "/ur62XRPA3fdR9BEvJSDmo7g4ASp.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -144,7 +252,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2028-04-15",
@@ -180,8 +288,11 @@
   "videos": [
     {
       "key": "_R38GclFVOY",
+      "language": "en",
       "name": "Thomas and Friends Classic Series Funnies (Humanised Animatic)",
       "official": false,
+      "publishedAt": "2022-06-17T18:31:54.000Z",
+      "size": 1080,
       "type": "Featurette"
     }
   ],

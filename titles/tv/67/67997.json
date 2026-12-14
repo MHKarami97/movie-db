@@ -447,7 +447,7 @@
         "episodeNumber": 21,
         "name": "Episode 21",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/ji35duAXl4S0dRnchxPMHjJlxkB.jpg",
         "voteAverage": 0
       },
       {
@@ -455,7 +455,39 @@
         "episodeNumber": 22,
         "name": "Episode 22",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/vL0NmvgEcd228BQ1raG09vjLBHa.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-10",
+        "episodeNumber": 23,
+        "name": "Episode 23",
+        "overview": "",
+        "stillPath": "/icL9n5BkEIaHqWN6cAfQ9eRmNQN.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-10",
+        "episodeNumber": 24,
+        "name": "Episode 24",
+        "overview": "",
+        "stillPath": "/dezfDLFTgcYcL97oyzMOJwlOpu9.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-17",
+        "episodeNumber": 25,
+        "name": "Episode 25",
+        "overview": "",
+        "stillPath": "/nWJGYwT7QixvCGXKgR25PM4CPI9.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-17",
+        "episodeNumber": 26,
+        "name": "Episode 26",
+        "overview": "",
+        "stillPath": "/G1IAEV95uiCqa7w3l8KcNRVFkA.jpg",
         "voteAverage": 0
       }
     ]
@@ -465,7 +497,109 @@
     "imdbId": "tt0312093",
     "wikidataId": "Q1707097"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/bIEFjiI1THWenw0T1CP5tpgxHVq.jpg",
+      "/vtTtD9Qocy35ER3BCJ4Gcoeeofu.jpg",
+      "/hPd1O63VrrGohaiVnGSRK7YNlg3.jpg",
+      "/7mJAZW29Yi09vqNdRVYC1nfj10z.jpg",
+      "/fXxF3Gq8knX6JKRCzyhMz2TLUDg.jpg",
+      "/6seEDieFdRTSK4iyJcm6j0o4qsS.jpg",
+      "/sC0XGjNX6R48izDO11spiyhsxrD.jpg"
+    ],
+    "certification": "NR",
+    "creators": [
+      "Charlie Parsons"
+    ],
+    "directors": [],
+    "episodesCount": 489,
+    "homepage": "http://www.tf1.fr/tf1/koh-lanta",
+    "lastAirDate": "2026-11-17",
+    "networks": [
+      "TF1"
+    ],
+    "posters": [
+      "/qrIpbHHwvWWSNrU7TtLQTHuY9Np.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 10957,
+        "posterPath": "/m80RILgjpxE4q2Iea0ZYMfe26AJ.jpg",
+        "title": "Australian Survivor",
+        "type": "tv"
+      },
+      {
+        "id": 58832,
+        "posterPath": "/nDXJn6wEIQ6AfaWbt1APNQmyswU.jpg",
+        "title": "Naked and Afraid",
+        "type": "tv"
+      },
+      {
+        "id": 63451,
+        "posterPath": "/6vQ5dHyFPq3rfJnVC45fQO0JhPb.jpg",
+        "title": "Naked and Afraid XL",
+        "type": "tv"
+      },
+      {
+        "id": 32997,
+        "posterPath": "/pvf6edYWlpsStyqfr8pExLdfn97.jpg",
+        "title": "Dual Survival",
+        "type": "tv"
+      },
+      {
+        "id": 14658,
+        "posterPath": "/Ap0qf8VxF9DW4NXLYvMmpg3WkdF.jpg",
+        "title": "Survivor",
+        "type": "tv"
+      },
+      {
+        "id": 322803,
+        "posterPath": "/mkhpV2EgA3S4xFyl7KPOpxORa04.jpg",
+        "title": "Outlast: The Jungle",
+        "type": "tv"
+      },
+      {
+        "id": 62,
+        "posterPath": "/A8pSOaknOrNCPRssEyRYsHCRLZ3.jpg",
+        "title": "The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 62481,
+        "posterPath": "/vY8Bep9K9oFSz0C9gnTVipfBciU.jpg",
+        "title": "Beat Bobby Flay",
+        "type": "tv"
+      },
+      {
+        "id": 29173,
+        "posterPath": "/uzPQ3FvOtmMrvGsNnKPoIJuMJON.jpg",
+        "title": "House Hunters International",
+        "type": "tv"
+      },
+      {
+        "id": 130385,
+        "posterPath": "/h28Dth11vc1iyeXdjTuRYhd0nfg.jpg",
+        "title": "Naked and Afraid of Love",
+        "type": "tv"
+      },
+      {
+        "id": 61120,
+        "posterPath": "/Au3cmwMLwmlvqe8a611Z0KYZ0Ho.jpg",
+        "title": "Running Wild with Bear Grylls",
+        "type": "tv"
+      },
+      {
+        "id": 16358,
+        "posterPath": "/vl5zPBbtqFoMJ1LBHirCTdaFLhj.jpg",
+        "title": "Total Wipeout",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 34,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -474,7 +608,9 @@
     }
   ],
   "id": 67997,
-  "keywords": [],
+  "keywords": [
+    "survival"
+  ],
   "languages": [
     {
       "code": "fr",
@@ -482,21 +618,14 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-27",
-    "episodeNumber": 20,
-    "id": 7967174,
-    "name": "Episode 20",
+    "airDate": "2026-11-17",
+    "episodeNumber": 26,
+    "id": 8141901,
+    "name": "Episode 26",
     "overview": "",
     "seasonNumber": 34
   },
-  "nextEpisodeToAir": {
-    "airDate": "2026-11-03",
-    "episodeNumber": 21,
-    "id": 7967177,
-    "name": "Episode 21",
-    "overview": "",
-    "seasonNumber": 34
-  },
+  "nextEpisodeToAir": null,
   "omdb": {
     "actors": [
       "Denis Brogniart",
@@ -520,9 +649,10 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Koh-Lanta",
   "overview": "Fourteen to eighteen contestants have to survive on an uninhabited island for 40 days (20 days in the special editions). It's up to them to find food to accompany the meagre ration of rice provided at the start of the adventure. They have to build a shelter to protect themselves from the elements (bad weather, insects, etc.) and maintain the fire that they managed to build or that they won in the first comfort test.",
-  "popularity": 23.9553,
+  "popularity": 14.3703,
   "posterPath": "/r6hw3Q2NLWZY3TkpfePFqeGLtVJ.jpg",
-  "rating": 6.7,
+  "primaryTrailer": null,
+  "rating": 6.8,
   "regionGaps": {
     "AE": {
       "digitalDate": "2001-08-04",
@@ -560,7 +690,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": null,
@@ -836,7 +966,7 @@
     },
     {
       "airDate": "2026-08-25",
-      "episodeCount": 22,
+      "episodeCount": 26,
       "name": "Season 34",
       "overview": "",
       "posterPath": "/wD1d70DhW9Bg9MRZ2E4uglY66VW.jpg",
@@ -850,6 +980,6 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 19,
+  "voteCount": 21,
   "watchProviders": {}
 }

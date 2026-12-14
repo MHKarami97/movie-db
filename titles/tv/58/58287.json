@@ -85,7 +85,49 @@
     "twitterId": "newshour",
     "wikidataId": "Q111443820"
   },
-  "fetchedAt": 1796691946649,
+  "extra": {
+    "backdrops": [
+      "/pJsbys76eJxFFcl7g01Klco6WdE.jpg",
+      "/5jbuPMtZrilFg70CGx47dztBCKf.jpg",
+      "/cLwczDCfuXE9p6kAljU5RGujz9u.jpg",
+      "/uYUERoxWGnbS8dzhV6dstlLr4Xh.jpg",
+      "/q2QllmyuTnJdTBaTo1l7F4vEjZd.jpg",
+      "/lpHQAy74j0DlVXUtZqcSorMIqZ7.jpg",
+      "/xUIxIpw4yASBwjHj7ZIyCE0wlnk.jpg",
+      "/vehF8sZ2NOLwmM0CkQX9vV0QI03.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 1265,
+    "homepage": "http://www.pbs.org/show/newshour/",
+    "lastAirDate": "2026-01-11",
+    "networks": [
+      "PBS"
+    ],
+    "posters": [
+      "/awZAHemajLx9tZtqRwRdhavxReg.jpg",
+      "/hs5QZaTGOEQLqYmUQXXEeGP7NmU.jpg",
+      "/6aeXBSYRqnbLZjhjgK9M12odJly.jpg",
+      "/qIccOtBz8uzAbK0HsiB4o0JjpIH.jpg",
+      "/uUQPSZliweHZvoBuXDY4XMJm6B7.jpg",
+      "/h1T2bLRsnwMVm53gk7XIJi1tDKj.jpg",
+      "/c1JEiSHHsHHzbJpHBIqxh09NTCJ.jpg",
+      "/zBvizLKVoSeX7DNyszcveylthKA.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 4026,
+        "posterPath": "/gwZg0jXns5LNo8wUosZOThmOCRl.jpg",
+        "title": "CBS News Sunday Morning",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 14,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -94,7 +136,12 @@
     }
   ],
   "id": 58287,
-  "keywords": [],
+  "keywords": [
+    "public television",
+    "spin off",
+    "us news",
+    "factual"
+  ],
   "languages": [
     {
       "code": "en",
@@ -110,9 +157,44 @@
     "seasonNumber": 14
   },
   "nextEpisodeToAir": null,
+  "omdb": {
+    "actors": [
+      "John Yang",
+      "Hari Sreenivasan",
+      "Geoff Bennett"
+    ],
+    "country": "United States",
+    "fetchedAt": 1798050845600,
+    "genres": [
+      "Documentary",
+      "Family",
+      "News"
+    ],
+    "imdbId": "tt11161044",
+    "imdbVotes": 28,
+    "language": "English",
+    "plot": "Anchor Hari Sreenivasan presents a summary of the day's national and international news in a 30-minute program from the Tisch WNET Studios at Lincoln Center in New York. Each weekend broadcast contains original stories of national...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYTUzYWRmMGItMGM3My00MzIzLWJlMWQtMTJjYzk3ZGExNjgxXkEyXkFqcGdeQXVyMTYyMDk3NjU4._V1_SX300.jpg",
+    "released": "07 Sep 2013",
+    "runtimeMinutes": 26,
+    "totalSeasons": "10",
+    "writers": [],
+    "year": "2013–"
+  },
+  "omdbCheckedAt": 1798050845600,
   "originalTitle": "PBS News Weekend",
   "overview": "A summary of the day’s national and international news, using renowned experts to provide in-depth analysis. Each weekend broadcast contains original, in-depth field reporting on topics including education, healthcare, the economy, energy, science and technology, religion, finance and the arts.",
+  "popularity": 18.0334,
   "posterPath": "/awZAHemajLx9tZtqRwRdhavxReg.jpg",
+  "primaryTrailer": {
+    "key": "PNw8Iz2OVkM",
+    "language": "en",
+    "name": "Trailer: PBS NewsHour Weekend",
+    "official": false,
+    "publishedAt": "2013-08-24T14:38:46.000Z",
+    "size": 720,
+    "type": "Trailer"
+  },
   "rating": 5,
   "regionGaps": {
     "AE": {
@@ -151,7 +233,7 @@
     }
   },
   "runtime": 25,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2013-09-07",
@@ -275,8 +357,11 @@
   "videos": [
     {
       "key": "PNw8Iz2OVkM",
+      "language": "en",
       "name": "Trailer: PBS NewsHour Weekend",
       "official": false,
+      "publishedAt": "2013-08-24T14:38:46.000Z",
+      "size": 720,
       "type": "Trailer"
     }
   ],

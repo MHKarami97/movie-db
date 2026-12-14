@@ -76,6 +76,56 @@
       "name": "Japan"
     }
   ],
+  "crew": [
+    {
+      "id": 2639190,
+      "job": "Director of Photography",
+      "name": "Masashi Uoyama",
+      "profilePath": null
+    },
+    {
+      "id": 3243393,
+      "job": "Editor",
+      "name": "Kasumi Shibata",
+      "profilePath": null
+    },
+    {
+      "id": 1493765,
+      "job": "Original Music Composer",
+      "name": "Masaru Yokoyama",
+      "profilePath": "/isDF4Cm7oqNDw9UgOI7DvFFJf7y.jpg"
+    },
+    {
+      "id": 4317087,
+      "job": "Producer",
+      "name": "Atsumi Yamada",
+      "profilePath": null
+    },
+    {
+      "id": 3752615,
+      "job": "Producer",
+      "name": "Kanako Takahashi",
+      "profilePath": null
+    },
+    {
+      "id": 2438627,
+      "job": "Producer",
+      "name": "Miho Matsumoto",
+      "profilePath": null
+    },
+    {
+      "id": 3891099,
+      "job": "Producer",
+      "name": "Kosuke Suzuki",
+      "profilePath": null
+    },
+    {
+      "id": 1735188,
+      "job": "Producer",
+      "name": "Norie Shimizu",
+      "profilePath": null
+    }
+  ],
   "digitalDate": "2026-01-04",
   "episodes": {
     "1": [
@@ -288,7 +338,110 @@
     "twitterId": "hanakimi_anime",
     "wikidataId": "Q125936965"
   },
-  "fetchedAt": 1794071861044,
+  "extra": {
+    "backdrops": [
+      "/l3Bj5kxKbifMKoYetkiTiPHoUTk.jpg",
+      "/2RT3KHdE54JXchZJBQyQOFXUx5q.jpg",
+      "/4OvVR0takLMEP7pKssP3QjkOtzj.jpg",
+      "/gKvsquZhGEDBsjQLOyeDQrkBYNF.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 25,
+    "homepage": "https://hanakimi-anime.com",
+    "lastAirDate": "2026-09-24",
+    "networks": [
+      "TOKYO MX"
+    ],
+    "posters": [
+      "/hZU0HRRGm9l4iRpUL98cMUogkge.jpg",
+      "/mlyLYuTVFnSmP2vGkTQbLMES7wU.jpg",
+      "/wCZn0Is62Tx4HC9WuFGYysjeHCx.jpg",
+      "/2R1wwI8lXIEVbdq5feyfuNlpBAl.jpg",
+      "/tetE5PpsRWUiXdElMdzchPuI3SQ.jpg",
+      "/ugktgMpQseTCI9VtwKlSsTEysTc.jpg",
+      "/2NERnInw91eDf7Nbzns8SXEsAi7.jpg",
+      "/5j9rmuUHYD15vbVkdm8dDQZ31yl.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 65648,
+        "posterPath": "/q7Wrrzy8rZ6GZ7ZLwpNuN59HmLb.jpg",
+        "title": "Maid Sama!",
+        "type": "tv"
+      },
+      {
+        "id": 27167,
+        "posterPath": "/8CnQKoCB0H9SYwm9nxiE4C6x7si.jpg",
+        "title": "Lovely★Complex",
+        "type": "tv"
+      },
+      {
+        "id": 207250,
+        "posterPath": "/bC8Bx0VHLZzvPCXzuDnvTIbzVIU.jpg",
+        "title": "The Dangers in My Heart",
+        "type": "tv"
+      },
+      {
+        "id": 61379,
+        "posterPath": "/kvRKSYYF9KR3mMAGU1qUvR5aw5q.jpg",
+        "title": "Monthly Girls' Nozaki-kun",
+        "type": "tv"
+      },
+      {
+        "id": 235758,
+        "posterPath": "/hfnzByZIRj6rx8xaxzS2zDilei1.jpg",
+        "title": "Alya Sometimes Hides Her Feelings in Russian",
+        "type": "tv"
+      },
+      {
+        "id": 115694,
+        "posterPath": "/1F9uYsrq9nwSeyfMRYoyJiMm9zt.jpg",
+        "title": "Shikimori's Not Just a Cutie",
+        "type": "tv"
+      },
+      {
+        "id": 37580,
+        "posterPath": "/1HuIJ1SLCi1XrwYyTU67hZNLBRI.jpg",
+        "title": "Princess Jellyfish",
+        "type": "tv"
+      },
+      {
+        "id": 224753,
+        "posterPath": "/3B6MvhEdbEU4Y4UHETYkUDRhu9x.jpg",
+        "title": "Pseudo Harem",
+        "type": "tv"
+      },
+      {
+        "id": 69342,
+        "posterPath": "/thSofF8CfOBllCYhuP8RFg4PkHB.jpg",
+        "title": "Seiren",
+        "type": "tv"
+      },
+      {
+        "id": 274622,
+        "posterPath": "/yh3OEp0PSrns1QN0jDMfiIC4TBm.jpg",
+        "title": "Go for It, Nakamura-kun!!",
+        "type": "tv"
+      },
+      {
+        "id": 31665,
+        "posterPath": "/uuldZxy7SRvSvOfRBZObKTMfmtP.jpg",
+        "title": "School Rumble",
+        "type": "tv"
+      },
+      {
+        "id": 63712,
+        "posterPath": "/khQtphhJLSzkRvf4kNiLzi70yTg.jpg",
+        "title": "Place to Place",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 2,
+    "writers": []
+  },
+  "fetchedAt": 1798305258650,
   "gapDays": null,
   "genres": [
     {
@@ -301,7 +454,24 @@
     }
   ],
   "id": 254492,
-  "keywords": [],
+  "keywords": [
+    "secret identity",
+    "high school",
+    "boarding school",
+    "romcom",
+    "romance",
+    "slice of life",
+    "coming of age",
+    "cross dressing",
+    "based on manga",
+    "gender disguise",
+    "boys' boarding school",
+    "shoujo",
+    "anime",
+    "japanese high school",
+    "love polygon",
+    "high school romance"
+  ],
   "languages": [
     {
       "code": "ja",
@@ -339,8 +509,17 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "花ざかりの君たちへ",
   "overview": "Mizuki Ashiya is on a mission: disguise herself as a boy and enroll in a male boarding school to meet her idol, high jump star Izumi Sano. But after successfully infiltrating the school, she discovers he’s suddenly quit the sport! Now Mizuki must dodge suspicion, protect her cover, and somehow reach the boy she came all this way for—all while surviving the chaos of an all-boys dorm!",
-  "popularity": 62.7218,
+  "popularity": 14.6336,
   "posterPath": "/hZU0HRRGm9l4iRpUL98cMUogkge.jpg",
+  "primaryTrailer": {
+    "key": "9feK5OU8LnM",
+    "language": "en",
+    "name": "Official Trailer [Subtitled]",
+    "official": true,
+    "publishedAt": "2025-02-04T15:00:09.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7.9,
   "regionGaps": {
     "AE": {
@@ -379,7 +558,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2026-01-04",
@@ -407,12 +586,15 @@
   "videos": [
     {
       "key": "9feK5OU8LnM",
+      "language": "en",
       "name": "Official Trailer [Subtitled]",
       "official": true,
+      "publishedAt": "2025-02-04T15:00:09.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 33,
+  "voteCount": 36,
   "watchProviders": {
     "AE": {
       "ads": [],
@@ -425,7 +607,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/254492/watch?locale=AE",
+      "link": "https://www.themoviedb.org/tv/254492-hua-zakarino-jun-tachihe/watch?locale=AE",
       "rent": []
     },
     "GB": {
@@ -445,7 +627,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/254492/watch?locale=GB",
+      "link": "https://www.themoviedb.org/tv/254492-hua-zakarino-jun-tachihe/watch?locale=GB",
       "rent": []
     },
     "US": {
@@ -470,7 +652,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/254492/watch?locale=US",
+      "link": "https://www.themoviedb.org/tv/254492-hua-zakarino-jun-tachihe/watch?locale=US",
       "rent": []
     }
   }

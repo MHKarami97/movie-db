@@ -1,5 +1,5 @@
 {
-  "backdropPath": "/deDfgwDIomaQXZLR8iL6pRFXiB4.jpg",
+  "backdropPath": "/bpUW4OKLn2PYcOdWYxxMBxOry4Z.jpg",
   "cast": [],
   "companies": [
     {
@@ -21,7 +21,99 @@
   ],
   "digitalDate": "2022-08-29",
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/bpUW4OKLn2PYcOdWYxxMBxOry4Z.jpg",
+      "/deDfgwDIomaQXZLR8iL6pRFXiB4.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 161,
+    "lastAirDate": "2026-11-29",
+    "networks": [],
+    "posters": [
+      "/7V0KiwI01T4VZOlwYWCMZc71Scq.jpg",
+      "/cwDXC5JRvyyU9Dlpmw4p5JikQxY.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 70672,
+        "posterPath": "/2jIi55JtYKJTL1km8qHMuUilOWo.jpg",
+        "title": "Men on a Mission",
+        "type": "tv"
+      },
+      {
+        "id": 2299,
+        "posterPath": "/9I00u4M54u5tulUQT6qVFOZKMvt.jpg",
+        "title": "Nick Cannon Presents: Wild 'N Out",
+        "type": "tv"
+      },
+      {
+        "id": 61018,
+        "posterPath": "/iAIiJFlGCnmNO1fLtXxsM0IKo8H.jpg",
+        "title": "Whose Line Is It Anyway?",
+        "type": "tv"
+      },
+      {
+        "id": 1790,
+        "posterPath": "/r95u35TP2QeQ41IG6DlCT7QxCRk.jpg",
+        "title": "Family Feud",
+        "type": "tv"
+      },
+      {
+        "id": 30801,
+        "posterPath": "/qezeCEkIKHQM5iwyVeYBuXmYA2h.jpg",
+        "title": "2 Days and 1 Night",
+        "type": "tv"
+      },
+      {
+        "id": 33238,
+        "posterPath": "/2Wmmu1MkqxJ48J7aySET9EKEjXz.jpg",
+        "title": "Running Man",
+        "type": "tv"
+      },
+      {
+        "id": 2584,
+        "posterPath": "/mVWrO9JANfiemg6u7tQmob55tsM.jpg",
+        "title": "Dirty Jobs",
+        "type": "tv"
+      },
+      {
+        "id": 2548,
+        "posterPath": null,
+        "title": "Second City Television",
+        "type": "tv"
+      },
+      {
+        "id": 43082,
+        "posterPath": "/24csSdkE6gbYBCK6ngknvsJ1Zdj.jpg",
+        "title": "Key & Peele",
+        "type": "tv"
+      },
+      {
+        "id": 9895,
+        "posterPath": "/abMymAYr5R1yVeNl9NZs3x27RoY.jpg",
+        "title": "Rowan & Martin's Laugh-In",
+        "type": "tv"
+      },
+      {
+        "id": 62313,
+        "posterPath": "/AYmEExaBgjiEIwrLPb7AoH4nqy.jpg",
+        "title": "Lip Sync Battle",
+        "type": "tv"
+      },
+      {
+        "id": 2564,
+        "posterPath": "/fNLx9eH8EwyA92K6h2Bjvm0N1cN.jpg",
+        "title": "Ant & Dec's Saturday Night Takeaway",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797885701552,
   "gapDays": null,
   "genres": [
     {
@@ -34,7 +126,9 @@
     }
   ],
   "id": 208960,
-  "keywords": [],
+  "keywords": [
+    "&team"
+  ],
   "languages": [
     {
       "code": "ko",
@@ -42,25 +136,27 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-25",
-    "episodeNumber": 154,
-    "id": 7937172,
-    "name": "ILLIT: Korea's Leading Women CEOs Conference (EP. 78-1)",
+    "airDate": "2026-12-20",
+    "episodeNumber": 162,
+    "id": 8303139,
+    "name": "CRAVITY: CRAVITY Christmas Party (EP. 82-1)",
     "overview": "",
     "seasonNumber": 1
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-01",
-    "episodeNumber": 155,
-    "id": 7937173,
-    "name": "ILLIT: Korea's Leading Women CEOs Conference (EP. 78-2)",
+    "airDate": "2026-12-27",
+    "episodeNumber": 163,
+    "id": 8303144,
+    "name": "CRAVITY: CRAVITY Christmas Party (EP. 82-2)",
     "overview": "",
     "seasonNumber": 1
   },
   "originalTitle": "돌박이일",
   "overview": "Spin-off version of the famous variety show \"1 Night 2 Days\".",
-  "posterPath": "/i2qij6ZaV3esGOiEPCTBIJwn456.jpg",
-  "rating": 0,
+  "popularity": 23.4934,
+  "posterPath": "/cwDXC5JRvyyU9Dlpmw4p5JikQxY.jpg",
+  "primaryTrailer": null,
+  "rating": 9,
   "regionGaps": {
     "AE": {
       "digitalDate": "2022-08-29",
@@ -98,11 +194,11 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2022-08-29",
-      "episodeCount": 155,
+      "episodeCount": 163,
       "name": "Season 1",
       "overview": "",
       "posterPath": "/dTiUwkavZkMXH7gdLhPwE3SmCyd.jpg",
@@ -116,6 +212,6 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 0,
+  "voteCount": 1,
   "watchProviders": {}
 }

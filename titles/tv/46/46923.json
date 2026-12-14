@@ -2,6 +2,12 @@
   "backdropPath": "/AdlDrgoNCDu3naYjZMwmiklBHnV.jpg",
   "cast": [
     {
+      "character": "DI Ruth Calder",
+      "id": 55398,
+      "name": "Ashley Jensen",
+      "profilePath": "/iDewhUriZzdJ2vbehTQD5cxi1yv.jpg"
+    },
+    {
       "character": "DI Alison 'Tosh' McIntosh",
       "id": 1372316,
       "name": "Alison O'Donnell",
@@ -12,6 +18,12 @@
       "id": 55364,
       "name": "Steven Robertson",
       "profilePath": "/aJFkWzmeJ8SgIiNCpgvgo5LDXDp.jpg"
+    },
+    {
+      "character": "Sgt Billy McCabe",
+      "id": 1658884,
+      "name": "Lewis Howden",
+      "profilePath": "/xb7WgAaYsWXHy7wEbWifcgbvqrN.jpg"
     }
   ],
   "companies": [
@@ -34,64 +46,54 @@
   ],
   "digitalDate": "2013-03-10",
   "episodes": {
-    "10": [
-      {
-        "airDate": "2025-11-05",
-        "episodeNumber": 1,
-        "name": "Episode 1",
-        "overview": "Calder and Tosh travel to the remote village of Lunniswick to investigate the brutal murder of an elderly woman. She has been out in the elements for several days.",
-        "stillPath": "/4WwqUJuCcRis1z1i5SVCgiaQ6hq.jpg",
-        "voteAverage": 5.5
-      },
-      {
-        "airDate": "2025-11-12",
-        "episodeNumber": 2,
-        "name": "Episode 2",
-        "overview": "In the aftermath of the fire, Tosh and Calder struggle to get answers from an unreliable suspect. A historic grudge from Eadie’s time as a social worker comes to light.",
-        "stillPath": "/fjE247Jm7BmSeyf8ZgBNmR2pZOe.jpg",
-        "voteAverage": 5.5
-      },
-      {
-        "airDate": "2025-11-19",
-        "episodeNumber": 3,
-        "name": "Episode 3",
-        "overview": "Events in Lunniswick turn violent as holidaymakers Chris and Hayley risk it all to clear their debts. A paranoid Stevie wants Amy all to herself.",
-        "stillPath": "/iz26KutfjWqzm2auk36yCsrYwPg.jpg",
-        "voteAverage": 5.5
-      },
-      {
-        "airDate": "2025-11-26",
-        "episodeNumber": 4,
-        "name": "Episode 4",
-        "overview": "While Calder pressures Louden for help and Tosh investigates Robert Tulloch, Stevie’s battle to keep her sister turns desperate.",
-        "stillPath": "/yuECW1BKpCEVQcGCt0D9WqRD6zU.jpg",
-        "voteAverage": 5.5
-      },
-      {
-        "airDate": "2025-12-03",
-        "episodeNumber": 5,
-        "name": "Episode 5",
-        "overview": "Tosh finally confronts Billy about his relationship with Robert Tulloch. Fuelled by guilt over Louden, Calder goes after the people responsible.",
-        "stillPath": "/gM7g6oyPQBz5LWiQcI0eltH0swN.jpg",
-        "voteAverage": 5.5
-      },
-      {
-        "airDate": "2025-12-10",
-        "episodeNumber": 6,
-        "name": "Episode 6",
-        "overview": "As Calder and Tosh close in on the motive for Eadie’s murder, the pool of suspects narrows.",
-        "stillPath": "/zBcmFfloFUtoriSlURbp4jM50RS.jpg",
-        "voteAverage": 5.5
-      }
-    ],
     "11": [
       {
         "airDate": "2026-11-12",
         "episodeNumber": 1,
         "name": "Episode 1",
-        "overview": "Uncovering the past. The dark side of one of the most beautiful places on earth.",
-        "stillPath": null,
-        "voteAverage": 0
+        "overview": "When human remains are found in a car dredged from the sea, Calder and Tosh must find the troubled owner who fled the Isles nine years ago.",
+        "stillPath": "/5R79gaa1hVI8mRs2DlWHnTKrjuW.jpg",
+        "voteAverage": 3.7
+      },
+      {
+        "airDate": "2026-11-19",
+        "episodeNumber": 2,
+        "name": "Episode 2",
+        "overview": "With the identity of the body confirmed, Calder digs into the theft from the surgery. But everything is put on hold when the team realises Tosh is missing.",
+        "stillPath": "/ln5l64sJDnF4dVvTlPOtosHiP3I.jpg",
+        "voteAverage": 1
+      },
+      {
+        "airDate": "2026-11-26",
+        "episodeNumber": 3,
+        "name": "Episode 3",
+        "overview": "Graeme’s life is turned upside down. The team digs into Paddy Rose, who blames Linden for his father’s death. Jonah turns against his mother.",
+        "stillPath": "/3iVwdmQ9Z4Ty2wKRNFLUWIrEE44.jpg",
+        "voteAverage": 3.3
+      },
+      {
+        "airDate": "2026-12-03",
+        "episodeNumber": 4,
+        "name": "Episode 4",
+        "overview": "Calder must test Paddy’s theory that Linden harmed his patients. Sandy reels from the attack on Donald. Graeme’s world is upended by an accusation from Peter.",
+        "stillPath": "/4aMRQTO4Ku9LECVbDTEDn4WAwle.jpg",
+        "voteAverage": 3.7
+      },
+      {
+        "airDate": "2026-12-10",
+        "episodeNumber": 5,
+        "name": "Episode 5",
+        "overview": "Sandy rushes to find Donald, while Calder visits Yell to get the truth from Ronnie. Graeme takes matters into his own hands to protect Emily.",
+        "stillPath": "/uHmmDDIXJceoa1Lq2YxhoLMZzjf.jpg",
+        "voteAverage": 5.5
+      },
+      {
+        "airDate": "2026-12-17",
+        "episodeNumber": 6,
+        "name": "Episode 6",
+        "overview": "A confession from Emily throws new light on Linden’s last day. A panicking Jonah seeks help from an unlikely source. Calder uncovers the chain of events that led to the murder.",
+        "stillPath": "/drhZIA55vqJerqpGcZWjxXOn45S.jpg",
+        "voteAverage": 5.5
       }
     ]
   },
@@ -99,7 +101,118 @@
     "imdbId": "tt2396135",
     "wikidataId": "Q16934235"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/AdlDrgoNCDu3naYjZMwmiklBHnV.jpg",
+      "/z8XHwnqBJW0xRLRVxustQPYizzS.jpg",
+      "/19oru5sb4m0cMqQe1SnRDp4wDIJ.jpg",
+      "/f41F0MfIn5TGZaguR07jsjfDZI7.jpg",
+      "/4rSehoZzULCkAHXdsfzY3QJkC9g.jpg",
+      "/dsXleJW3i9Aizs7dtWblMKZmJyH.jpg",
+      "/ub4JY6LndaRbk5Y9bObC2ElcbYj.jpg",
+      "/xBQxDp7ToNYR8Jr4jwO0D3ChP11.jpg"
+    ],
+    "certification": "TV-PG",
+    "creators": [
+      "Ann Cleaves"
+    ],
+    "directors": [],
+    "episodesCount": 62,
+    "homepage": "http://www.bbc.co.uk/programmes/p01s711r",
+    "lastAirDate": "2026-12-17",
+    "networks": [
+      "BBC One",
+      "BBC Four"
+    ],
+    "posters": [
+      "/rKnxmir8m5I3RdSTdZr3jaQaCZi.jpg",
+      "/6bkV7kld7AXDDDGFtUXjN6L7zlF.jpg",
+      "/6jtzgUSpIyszkNE4LyxrX5zQCmY.jpg",
+      "/1QAnwK15gaAgcYtOeiWNdUGJiwu.jpg",
+      "/GcDaYwDuYNpTIngURGhIhsaptD.jpg",
+      "/v5iYsYdyIpmV7txv6tqz5mGBqdF.jpg",
+      "/7LqIBNsoAgrB7ePyUaaihCXcI88.jpg",
+      "/frCCduyxPj01SI8VPBDKjeH2gu.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1427,
+        "posterPath": "/2NhBFUTg5KVBmGwafxtLwVdsqrr.jpg",
+        "title": "Broadchurch",
+        "type": "tv"
+      },
+      {
+        "id": 61565,
+        "posterPath": "/eWrrFMrBjZXtpXJzAtDz7MfoEQB.jpg",
+        "title": "The Brokenwood Mysteries",
+        "type": "tv"
+      },
+      {
+        "id": 3876,
+        "posterPath": "/xZT5YjP5ELKQu2ONZYKL8dAZmoF.jpg",
+        "title": "Dalziel and Pascoe",
+        "type": "tv"
+      },
+      {
+        "id": 6554,
+        "posterPath": "/vr71Fj5nNtLXlWhS0LDocefUuZu.jpg",
+        "title": "Murder in Suburbia",
+        "type": "tv"
+      },
+      {
+        "id": 764,
+        "posterPath": "/pz7tsWxe0TTdfJnWPjZAEnrSl5M.jpg",
+        "title": "Midsomer Murders",
+        "type": "tv"
+      },
+      {
+        "id": 39185,
+        "posterPath": "/yeYImRVVEX6LM2151oEkmNUKLVR.jpg",
+        "title": "Vera",
+        "type": "tv"
+      },
+      {
+        "id": 85586,
+        "posterPath": "/7zEVxcNEDxVtRf29zvjjy6cazm4.jpg",
+        "title": "Coroner",
+        "type": "tv"
+      },
+      {
+        "id": 1165,
+        "posterPath": "/quXSK0nqneQ0fIgvDfW9EK0Txfy.jpg",
+        "title": "Rebus",
+        "type": "tv"
+      },
+      {
+        "id": 219378,
+        "posterPath": "/nvB8vGiEiyGMVdHshOlkQIw2B5t.jpg",
+        "title": "Steeltown Murders",
+        "type": "tv"
+      },
+      {
+        "id": 241549,
+        "posterPath": "/9oE2YKjY9mo7LVEUVm8NuaKFiEw.jpg",
+        "title": "Murder in a Small Town",
+        "type": "tv"
+      },
+      {
+        "id": 6127,
+        "posterPath": "/nVswrZQpqQND9TgwgbWgz18KgAo.jpg",
+        "title": "Agatha Christie's Marple",
+        "type": "tv"
+      },
+      {
+        "id": 194636,
+        "posterPath": "/phknCqSIyo3YbCdsZhdXqImuqDz.jpg",
+        "title": "Karen Pirie",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 11,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -116,7 +229,18 @@
     }
   ],
   "id": 46923,
-  "keywords": [],
+  "keywords": [
+    "scotland",
+    "parent child relationship",
+    "island",
+    "investigation",
+    "police",
+    "police detective",
+    "murder investigation",
+    "small town murder",
+    "small community",
+    "shetland"
+  ],
   "languages": [
     {
       "code": "en",
@@ -124,21 +248,14 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2025-12-10",
+    "airDate": "2026-12-17",
     "episodeNumber": 6,
-    "id": 6707219,
+    "id": 8172713,
     "name": "Episode 6",
-    "overview": "As Calder and Tosh close in on the motive for Eadie’s murder, the pool of suspects narrows.",
-    "seasonNumber": 10
-  },
-  "nextEpisodeToAir": {
-    "airDate": "2026-11-12",
-    "episodeNumber": 1,
-    "id": 8026424,
-    "name": "Episode 1",
-    "overview": "Uncovering the past. The dark side of one of the most beautiful places on earth.",
+    "overview": "A confession from Emily throws new light on Linden’s last day. A panicking Jonah seeks help from an unlikely source. Calder uncovers the chain of events that led to the murder.",
     "seasonNumber": 11
   },
+  "nextEpisodeToAir": null,
   "omdb": {
     "actors": [
       "Alison O&apos;Donnell",
@@ -164,8 +281,17 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "Shetland",
   "overview": "Created from the novels by award winning crime writer Ann Cleeves, Shetland follows DI Jimmy Perez and his team as they investigate crime within the close knit island community. In this isolated and sometimes inhospitable environment, the team have to rely on a uniquely resourceful style of policing.",
-  "popularity": 53.9744,
+  "popularity": 44.7217,
   "posterPath": "/rKnxmir8m5I3RdSTdZr3jaQaCZi.jpg",
+  "primaryTrailer": {
+    "key": "6bvOxd4183E",
+    "language": "en",
+    "name": "Shetland Trailer - BBC One",
+    "official": true,
+    "publishedAt": "2013-02-19T17:30:53.000Z",
+    "size": 480,
+    "type": "Trailer"
+  },
   "rating": 7.5,
   "regionGaps": {
     "AE": {
@@ -204,7 +330,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2024-09-18",
@@ -296,10 +422,10 @@
     },
     {
       "airDate": "2026-11-12",
-      "episodeCount": 1,
+      "episodeCount": 6,
       "name": "Series 11",
-      "overview": "",
-      "posterPath": null,
+      "overview": "DI Ruth Calder and DI Tosh McIntosh investigate the disappearance of local GP Dr Raymond Linden after his car is dredged from the water with skeletal remains in the boot. The six-episode mystery uncovers links to Linden’s past and the people around him, while a separate crisis puts Tosh in danger.",
+      "posterPath": "/v5iYsYdyIpmV7txv6tqz5mGBqdF.jpg",
       "seasonNumber": 11
     }
   ],
@@ -312,12 +438,15 @@
   "videos": [
     {
       "key": "6bvOxd4183E",
+      "language": "en",
       "name": "Shetland Trailer - BBC One",
       "official": true,
+      "publishedAt": "2013-02-19T17:30:53.000Z",
+      "size": 480,
       "type": "Trailer"
     }
   ],
-  "voteCount": 217,
+  "voteCount": 224,
   "watchProviders": {
     "GB": {
       "ads": [],
@@ -340,9 +469,9 @@
           "name": "Sky Go"
         },
         {
-          "id": 2300,
-          "logoPath": "/nIViE3wOPV5Jyv45T7hetHyG6iS.png",
-          "name": "ITVX Premium"
+          "id": 38,
+          "logoPath": "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png",
+          "name": "BBC iPlayer"
         }
       ],
       "free": [
@@ -356,7 +485,13 @@
       "rent": []
     },
     "US": {
-      "ads": [],
+      "ads": [
+        {
+          "id": 207,
+          "logoPath": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png",
+          "name": "The Roku Channel"
+        }
+      ],
       "buy": [
         {
           "id": 10,
@@ -396,7 +531,13 @@
           "name": "BritBox Amazon Channel"
         }
       ],
-      "free": [],
+      "free": [
+        {
+          "id": 9,
+          "logoPath": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        }
+      ],
       "link": "https://www.themoviedb.org/tv/46923-shetland/watch?locale=US",
       "rent": []
     }

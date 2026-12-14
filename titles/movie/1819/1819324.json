@@ -1,13 +1,173 @@
 {
   "backdropPath": null,
-  "cast": [],
+  "cast": [
+    {
+      "character": "Rosie O'Connell",
+      "id": 6602584,
+      "name": "Louise Anderson",
+      "profilePath": null
+    },
+    {
+      "character": "Myra (Abattoir)",
+      "id": 6602585,
+      "name": "Nina Chevalier",
+      "profilePath": null
+    },
+    {
+      "character": "Robert Fincher",
+      "id": 6602586,
+      "name": "Seb Fear",
+      "profilePath": null
+    },
+    {
+      "character": "Shaun Gibson",
+      "id": 1454173,
+      "name": "Sean Hayes",
+      "profilePath": null
+    },
+    {
+      "character": "Shaw Dempsey",
+      "id": 1454174,
+      "name": "John Hoye",
+      "profilePath": null
+    },
+    {
+      "character": "Georgia Jones",
+      "id": 6602587,
+      "name": "Tabitha Jinks",
+      "profilePath": null
+    },
+    {
+      "character": "Ben Jones",
+      "id": 6602588,
+      "name": "Benjamin Jones",
+      "profilePath": null
+    },
+    {
+      "character": "Chris Fallone",
+      "id": 6602589,
+      "name": "Brian King",
+      "profilePath": null
+    },
+    {
+      "character": "Cassandra Black",
+      "id": 3640419,
+      "name": "Giselle Parker",
+      "profilePath": "/jhKR1lNhDGEB8uhI8IdXLriQdff.jpg"
+    },
+    {
+      "character": "Dr. Steven Patrick",
+      "id": 1454175,
+      "name": "Keith R. Robinson",
+      "profilePath": null
+    },
+    {
+      "character": "David Fieldman",
+      "id": 2208074,
+      "name": "Kit Smith",
+      "profilePath": null
+    },
+    {
+      "character": "Michael Smith",
+      "id": 6602590,
+      "name": "Ben Wright",
+      "profilePath": null
+    }
+  ],
   "companies": [],
   "countries": [],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt42898982"
   },
-  "fetchedAt": 1793906464749,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Keith R. Robinson"
+    ],
+    "networks": [],
+    "posters": [
+      "/gk2sfL2xNyeQymVUROimeemtXef.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 65599,
+        "posterPath": "/zOGqKcuApM1Js4C0n4luv9rctBH.jpg",
+        "title": "The Woman",
+        "type": "movie"
+      },
+      {
+        "id": 26774,
+        "posterPath": "/hp3xBv3sXmswAubsouWJ1V9Dfpi.jpg",
+        "title": "Blood on Satan's Claw",
+        "type": "movie"
+      },
+      {
+        "id": 1029235,
+        "posterPath": "/qpdFKDvJS7oLKTcBLXOaMwUESbs.jpg",
+        "title": "Azrael",
+        "type": "movie"
+      },
+      {
+        "id": 1813355,
+        "posterPath": "/4PtzGcegF5Po1NmDAW9IklyvAUh.jpg",
+        "title": "A Story of Derry",
+        "type": "movie"
+      },
+      {
+        "id": 602223,
+        "posterPath": "/lB068qa6bQ0QKYKyC2xnYGvYjl7.jpg",
+        "title": "The Forever Purge",
+        "type": "movie"
+      },
+      {
+        "id": 1483,
+        "posterPath": "/rvgYcVToOHe0gKWtF3mz6SvM4Aw.jpg",
+        "title": "Begotten",
+        "type": "movie"
+      },
+      {
+        "id": 30238,
+        "posterPath": "/fcRUYYyDWLJPlX7D6RPtQwdU7G2.jpg",
+        "title": "Earthlings",
+        "type": "movie"
+      },
+      {
+        "id": 39844,
+        "posterPath": "/uGvJ4cjTxEVxkjIwXMeZogZ218u.jpg",
+        "title": "Deranged",
+        "type": "movie"
+      },
+      {
+        "id": 11428,
+        "posterPath": "/iiwplv5pET2HgMog6otunohIiSr.jpg",
+        "title": "Stephen King's Sleepwalkers",
+        "type": "movie"
+      },
+      {
+        "id": 1320330,
+        "posterPath": "/zqeFM6cjHjYmgjqJExjt1NPBPdd.jpg",
+        "title": "Year 10",
+        "type": "movie"
+      },
+      {
+        "id": 13186,
+        "posterPath": "/iQ37ygxcpJNZp1XdHMantumylmw.jpg",
+        "title": "Wrong Turn 2: Dead End",
+        "type": "movie"
+      },
+      {
+        "id": 9902,
+        "posterPath": "/12G5V0dTmljnv7RFMT144dJ2chh.jpg",
+        "title": "Wrong Turn",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [],
   "id": 1819324,
@@ -15,8 +175,9 @@
   "languages": [],
   "originalTitle": "Slaughter of the Damned",
   "overview": "Investigating a string of grisly abattoir murders, two reporters arrive at an isolated farming community where generations of animal slaughter have awakened an ancient evil, and the predators are no longer human.",
-  "popularity": 0.2963,
-  "posterPath": null,
+  "popularity": 0.316,
+  "posterPath": "/gk2sfL2xNyeQymVUROimeemtXef.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -40,11 +201,15 @@
       "theatricalDate": null
     }
   },
-  "releaseDates": {},
+  "releaseDates": {
+    "GB": {
+      "premiere": "2027-01-15"
+    }
+  },
   "runtime": 86,
-  "schemaVersion": 2,
-  "status": "Released",
-  "tagline": "",
+  "schemaVersion": 5,
+  "status": "In Production",
+  "tagline": "THE HOUSE OF A MILLION CORPSES",
   "theatricalDate": null,
   "title": "Slaughter of the Damned",
   "translations": {},

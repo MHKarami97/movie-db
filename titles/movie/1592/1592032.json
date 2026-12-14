@@ -5,7 +5,7 @@
       "character": "Long",
       "id": 63585,
       "name": "Andy On Chi-kit",
-      "profilePath": "/boZKKU61FoZZCfMXcMxrjpg7kgd.jpg"
+      "profilePath": "/9qUfGKAG3zkpxiAwABu84wiMmqn.jpg"
     },
     {
       "character": "Mai Kun",
@@ -56,7 +56,100 @@
   "externalIds": {
     "imdbId": "tt39393717"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/zBMXbCIeRRflY4BjiKOrfF1phTH.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Huang Yi"
+    ],
+    "networks": [],
+    "posters": [
+      "/hjGJ9vWT9taYxxSziFAA1ZZVODx.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1217379,
+        "posterPath": "/f9hkaCIha8hIhRo0XXShhcosrPH.jpg",
+        "title": "Hellhound",
+        "type": "movie"
+      },
+      {
+        "id": 1024627,
+        "posterPath": "/uj6BjK7OXSCDhg0AjC2duL34vwQ.jpg",
+        "title": "The System",
+        "type": "movie"
+      },
+      {
+        "id": 48942,
+        "posterPath": "/yecAmpTw3BjyjuRlPty1rsL7lia.jpg",
+        "title": "Young and Dangerous 4",
+        "type": "movie"
+      },
+      {
+        "id": 1146344,
+        "posterPath": "/u9ebASTgYomEuSeAIL1siPpJxiy.jpg",
+        "title": "Misdirection",
+        "type": "movie"
+      },
+      {
+        "id": 127521,
+        "posterPath": "/vH15N6iRLPX9YM2Xalop15hvaLD.jpg",
+        "title": "6 Bullets",
+        "type": "movie"
+      },
+      {
+        "id": 628847,
+        "posterPath": "/6tpAPeuuqbVnYWWPoOLEDLSBU7a.jpg",
+        "title": "Trap House",
+        "type": "movie"
+      },
+      {
+        "id": 14016,
+        "posterPath": "/ft2zEgggkK2qQxsmrN1NXGPLbl1.jpg",
+        "title": "Mad Detective",
+        "type": "movie"
+      },
+      {
+        "id": 1271895,
+        "posterPath": "/gWKZ1iLhukvLoh8XY2N4tMvRQ2M.jpg",
+        "title": "96 Minutes",
+        "type": "movie"
+      },
+      {
+        "id": 1138749,
+        "posterPath": "/ajb1rMiorchfRemYHZCkbV9DBg6.jpg",
+        "title": "The Island",
+        "type": "movie"
+      },
+      {
+        "id": 695282,
+        "posterPath": "/16JXKkATNiSKouOhxyg9lkHBag9.jpg",
+        "title": "Take Back",
+        "type": "movie"
+      },
+      {
+        "id": 1601243,
+        "posterPath": "/tsE3nySukwrfUjouz8vzvKTcXNC.jpg",
+        "title": "Oscar Shaw",
+        "type": "movie"
+      },
+      {
+        "id": 846433,
+        "posterPath": "/pXC8JJbfnRWtbD8i2yKFqqWEO4X.jpg",
+        "title": "The Enforcer",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Huang Yi",
+      "洛奇",
+      "邱骏洋"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -77,7 +170,7 @@
   "languages": [
     {
       "code": "zh",
-      "name": "Mandarin"
+      "name": "Chinese"
     }
   ],
   "omdb": {
@@ -103,8 +196,17 @@
   "omdbCheckedAt": 1797133486846,
   "originalTitle": "怒袭",
   "overview": "A former special forces soldier infiltrates northern Myanmar to rescue his missing daughter, fighting against scam gangs and organ traffickers in a final showdown with the crime boss.",
-  "popularity": 5.0628,
+  "popularity": 5.0459,
   "posterPath": "/hjGJ9vWT9taYxxSziFAA1ZZVODx.jpg",
+  "primaryTrailer": {
+    "key": "qz2cJRV176o",
+    "language": "en",
+    "name": "Furious Attack (怒袭, 2026) || Trailer || New Chinese Movie",
+    "official": false,
+    "publishedAt": "2026-02-09",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6,
   "regionGaps": {
     "AE": {
@@ -134,7 +236,7 @@
     }
   },
   "runtime": 77,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -144,8 +246,11 @@
   "videos": [
     {
       "key": "qz2cJRV176o",
+      "language": "en",
       "name": "Furious Attack (怒袭, 2026) || Trailer || New Chinese Movie",
       "official": false,
+      "publishedAt": "2026-02-09",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

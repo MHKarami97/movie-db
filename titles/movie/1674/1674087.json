@@ -35,24 +35,24 @@
   "companies": [
     {
       "id": 79896,
-      "logoPath": null,
+      "logoPath": "/uawDNoExfbCeeVvcGpmbJwDczO.png",
       "name": "Pretty Matches Productions"
-    },
-    {
-      "id": 180014,
-      "logoPath": null,
-      "name": "Laylow Pictures"
     },
     {
       "id": 14914,
       "logoPath": "/1RZBWz53SpHUTLpRcM8BGv2plIP.png",
       "name": "HBO Documentary Films"
+    },
+    {
+      "id": 78265,
+      "logoPath": null,
+      "name": "Laylow Pictures"
     }
   ],
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-06-30",
@@ -60,7 +60,108 @@
     "imdbId": "tt41702551",
     "wikidataId": "Q140222786"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/vt58XXXCRMHjuBRXxQVFceQN69v.jpg",
+      "/zGi4UDzBhOZpJl2dTwfeAhMwpSY.jpg",
+      "/aCISxBUymGbfxDCSpSwj91WJOWv.jpg",
+      "/fzN4RLYevUkIgKdd9DzLIDLy1YE.jpg",
+      "/5ZJQKiuQHOcXkjRV6xKfR5dCtnB.jpg",
+      "/l7PaBVd2qKS9PGScEeGK10ekPcP.jpg",
+      "/l6YwFlv1nNFLlpGgmFWP1L1qFJJ.jpg",
+      "/hyk43kqrC82ueslhFioGVFJTOZD.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Stephanie Schwam",
+      "Jyllian Gunther"
+    ],
+    "networks": [],
+    "posters": [
+      "/ApmyB3G71Gj83rjtIhxdolZ38Yu.jpg",
+      "/u9nRp7sL6cWbRLPaddrZ8CBd9yy.jpg",
+      "/7GM7RbcZrjmRDDyrZMvzTDXcoll.jpg",
+      "/gRxxZtu7QCzVJXUKNyocugeMYyp.jpg",
+      "/uVWumEsQ6KzsxtALyXilNv43Co1.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 352197,
+        "posterPath": "/qAeaTynkC8WPgna0UTTnb0WGswq.jpg",
+        "title": "Heart of a Dog",
+        "type": "movie"
+      },
+      {
+        "id": 936643,
+        "posterPath": "/pQOLNPHe4rwXl3RpKNa0VWjYNLR.jpg",
+        "title": "Marvel Studios Assembled: The Making of Hawkeye",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 14201,
+        "posterPath": "/rdzIiZmJ4lCSO48cNt3rViWk3CH.jpg",
+        "title": "The U.S. vs. John Lennon",
+        "type": "movie"
+      },
+      {
+        "id": 1492608,
+        "posterPath": "/mNEJdx9WSXeyMmkuQfTeY4zouNx.jpg",
+        "title": "John Candy: I Like Me",
+        "type": "movie"
+      },
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 1171861,
+        "posterPath": "/DJ9wKCKIprMA3krenGOhNFqofU.jpg",
+        "title": "The Last Repair Shop",
+        "type": "movie"
+      },
+      {
+        "id": 209416,
+        "posterPath": "/6cUD0vmz2ZCXeejLpPXkP2hJexl.jpg",
+        "title": "Supermensch: The Legend of Shep Gordon",
+        "type": "movie"
+      },
+      {
+        "id": 608658,
+        "posterPath": "/SttcgfmWLYTKUV7xd34d6l36CO.jpg",
+        "title": "Oprah Winfrey Presents: When They See Us Now",
+        "type": "movie"
+      },
+      {
+        "id": 119415,
+        "posterPath": "/xNuOybVO3fFrGenvhJxrpfslF2i.jpg",
+        "title": "Roman Polanski: A Film Memoir",
+        "type": "movie"
+      },
+      {
+        "id": 507256,
+        "posterPath": "/j1c6dTycYBMZs2T1wKA6bknLLa6.jpg",
+        "title": "Whitney",
+        "type": "movie"
+      },
+      {
+        "id": 603106,
+        "posterPath": "/dfxi1TZ5OwYMoz4OWjuQlcxI3VQ.jpg",
+        "title": "Capital in the Twenty-First Century",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -76,10 +177,44 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Sandra Bernhard",
+      "Robin Byrd",
+      "Lou Cass"
+    ],
+    "country": "United States",
+    "director": "Jyllian Gunther, Stephanie Schwam",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Documentary",
+      "Biography"
+    ],
+    "imdbId": "tt41702551",
+    "language": "English",
+    "plot": "Bang My Box: The Robin Byrd Story traces the rise of a boundary-pushing, sex-positive, cable-access pioneer who became an accidental AIDS-era lifeline and First Amendment fighter. Now at 70, with 600 shows behind her, she consider...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTkwZGFlODctMGUwOC00NjU1LTg2NmUtOWNlNjg5MDg0M2Q2XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "rated": "TV-MA",
+    "released": "30 Jun 2026",
+    "rtScore": 100,
+    "runtimeMinutes": 79,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Bang My Box: The Robin Byrd Story",
   "overview": "Robin Byrd pioneered NYC public access with her cult sex-positive call-in show.  Now the larger-than-life 70-year-old champion of free speech, queer visibility, and safe sex reflects on her unique legacy and her hidden, decades-long marriage behind the scenes.",
-  "popularity": 1.279,
+  "popularity": 1.213,
   "posterPath": "/ApmyB3G71Gj83rjtIhxdolZ38Yu.jpg",
+  "primaryTrailer": {
+    "key": "QWl_IE5eN4I",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-06-09",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 5.3,
   "regionGaps": {
     "AE": {
@@ -111,7 +246,7 @@
     }
   },
   "runtime": 79,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -121,8 +256,11 @@
   "videos": [
     {
       "key": "QWl_IE5eN4I",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-06-09",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

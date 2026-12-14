@@ -216,7 +216,104 @@
   "externalIds": {
     "imdbId": "tt1631912"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/p09oos2PjdtJjOjvLbqAFnRPHRN.jpg",
+      "/y9rZvEqmNmwF5BpuCO1uj7rCOxH.jpg",
+      "/iuwdNVNHG3qaUeAW1ATnFXMCIzh.jpg",
+      "/zf5JSNNepcIzqYSwKGpCdvt99e3.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 780,
+    "homepage": "https://www.bbc.co.uk/cbeebies/shows/bedtime-stories",
+    "lastAirDate": "2026-10-01",
+    "networks": [
+      "CBeebies"
+    ],
+    "posters": [
+      "/b0ScjqTEs9XNpGsFueXdwPbWHtC.jpg",
+      "/e2feYX3GtGKfXMAPPIGhM6g9ixW.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 34921,
+        "posterPath": "/e4O9IXM3ZmuDsrEICslrwqCl7MT.jpg",
+        "title": "The Wiggles",
+        "type": "tv"
+      },
+      {
+        "id": 33213,
+        "posterPath": "/xeO5PVG0JzeqejavT6azY7QV82p.jpg",
+        "title": "Shake It Up",
+        "type": "tv"
+      },
+      {
+        "id": 61854,
+        "posterPath": "/nBkA2uXAaySBmlrinn5KroFZn94.jpg",
+        "title": "Nicky, Ricky, Dicky & Dawn",
+        "type": "tv"
+      },
+      {
+        "id": 10649,
+        "posterPath": "/emKpcFHWRosNoQQGyOU0lSn8yAM.jpg",
+        "title": "The Donna Reed Show",
+        "type": "tv"
+      },
+      {
+        "id": 3022,
+        "posterPath": "/wmsINbZuEBLNP2Z26Xffx5NHJpW.jpg",
+        "title": "Rugrats",
+        "type": "tv"
+      },
+      {
+        "id": 44931,
+        "posterPath": "/4gxPU54vvA5ZGaICzwDXAQY5SvR.jpg",
+        "title": "Superbook",
+        "type": "tv"
+      },
+      {
+        "id": 21641,
+        "posterPath": "/cyYwkXW1vd3YpiFVlb7y0hgIzuu.jpg",
+        "title": "Good Luck Charlie",
+        "type": "tv"
+      },
+      {
+        "id": 1835,
+        "posterPath": "/ftRkgMhF1CofVSLMeonh9Hjz7a4.jpg",
+        "title": "Kenan & Kel",
+        "type": "tv"
+      },
+      {
+        "id": 537,
+        "posterPath": "/c1Yv042okfvMdT1Ulwlat9Tj70B.jpg",
+        "title": "Hey Arnold!",
+        "type": "tv"
+      },
+      {
+        "id": 1767,
+        "posterPath": "/zrcPIkzTim0ICyc6h81LfmBSQgB.jpg",
+        "title": "Bobby's World",
+        "type": "tv"
+      },
+      {
+        "id": 81425,
+        "posterPath": "/u6We7ht3z8bSIaUF8P7DEwopOPi.jpg",
+        "title": "Talking Tom and Friends",
+        "type": "tv"
+      },
+      {
+        "id": 543,
+        "posterPath": "/wcfbfActZ9VZ3anFqe3YYNWOHsG.jpg",
+        "title": "The Proud Family",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 2,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -229,7 +326,9 @@
     }
   ],
   "id": 49281,
-  "keywords": [],
+  "keywords": [
+    "bedtime story"
+  ],
   "languages": [
     {
       "code": "en",
@@ -267,9 +366,10 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "CBeebies Bedtime Stories",
   "overview": "Join a host of different celebrities for a different story read each night just before bedtime.",
-  "popularity": 45.1117,
+  "popularity": 31.1103,
   "posterPath": "/b0ScjqTEs9XNpGsFueXdwPbWHtC.jpg",
-  "rating": 7.6,
+  "primaryTrailer": null,
+  "rating": 7.8,
   "regionGaps": {
     "AE": {
       "digitalDate": "2009-03-09",
@@ -307,7 +407,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2009-03-09",
@@ -335,17 +435,26 @@
   "videos": [
     {
       "key": "iGmN4FOMPPU",
+      "language": "en",
       "name": "Robin's Winter Song read by Idina Menzel | CBeebies Bedtime Stories",
       "official": true,
+      "publishedAt": "2020-02-05T17:00:11.000Z",
+      "size": 1080,
       "type": "Clip"
     }
   ],
-  "voteCount": 8,
+  "voteCount": 9,
   "watchProviders": {
     "GB": {
       "ads": [],
       "buy": [],
-      "flatrate": [],
+      "flatrate": [
+        {
+          "id": 38,
+          "logoPath": "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png",
+          "name": "BBC iPlayer"
+        }
+      ],
       "free": [
         {
           "id": 38,

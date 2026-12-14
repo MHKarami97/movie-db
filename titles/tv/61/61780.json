@@ -637,7 +637,65 @@
     "twitterId": "DeslimstemensNL",
     "wikidataId": "Q2539328"
   },
-  "fetchedAt": 1795117855725,
+  "extra": {
+    "backdrops": [
+      "/gNcrMcmRnGAYwN998WRkR95K4aq.jpg",
+      "/mKGiGO0jEBwbnh3Wc35icmXzeag.jpg",
+      "/atcACL1eQqf2pn5zJOODQr2DR0o.jpg",
+      "/nDR7MPBgAPrgRrLFAXEJfWcBtSx.jpg",
+      "/jVuq9vXruqdqKPGfg3TEmM7bzWZ.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 884,
+    "homepage": "https://kro-ncrv.nl/kro-ncrv-de-slimste-mens",
+    "lastAirDate": "2026-11-06",
+    "networks": [
+      "NPO 1",
+      "NPO 2"
+    ],
+    "posters": [
+      "/uuovPSMWkGOGRqizjwyf4tw28ow.jpg",
+      "/rOle7Tp3GZHRWkQD34P8dLG7hPM.jpg",
+      "/8ZGSF0GZHNTmZvZfTLmjg4BF91E.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 2225,
+        "posterPath": "/oZ7fBwLRgKYyJcliFOfp03xv6Mk.jpg",
+        "title": "Who Wants to Be a Millionaire?",
+        "type": "tv"
+      },
+      {
+        "id": 82873,
+        "posterPath": "/sBix25bie9UQFzbarN51DpFO5ky.jpg",
+        "title": "The Kelly Clarkson Show",
+        "type": "tv"
+      },
+      {
+        "id": 64711,
+        "posterPath": "/qCSXMlSNtgqTkrAYzK9dWPS7hHR.jpg",
+        "title": "StarTalk with Neil deGrasse Tyson",
+        "type": "tv"
+      },
+      {
+        "id": 46732,
+        "posterPath": "/nwcFFwWc0CYKW95ytYQqtC5D3sa.jpg",
+        "title": "MTV Video Music Awards",
+        "type": "tv"
+      },
+      {
+        "id": 259383,
+        "posterPath": "/hLEfmXVsChXKRA8Kxb5J37IhDgr.jpg",
+        "title": "Cobra Kai: Inside the Dojo",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 29,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -646,11 +704,15 @@
     }
   ],
   "id": 61780,
-  "keywords": [],
+  "keywords": [
+    "quiz",
+    "trivia",
+    "spel"
+  ],
   "languages": [
     {
       "code": "nl",
-      "name": "Dutch"
+      "name": "Dutch; Flemish"
     }
   ],
   "lastEpisodeToAir": {
@@ -689,8 +751,9 @@
   "omdbCheckedAt": 1797133486846,
   "originalTitle": "De Slimste Mens",
   "overview": "",
-  "popularity": 5.5335,
+  "popularity": 2.9187,
   "posterPath": "/hw4HIBWPYZG6cJF4PTetKBaccz0.jpg",
+  "primaryTrailer": null,
   "rating": 8.5,
   "regionGaps": {
     "AE": {
@@ -729,7 +792,7 @@
     }
   },
   "runtime": 40,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2017-12-11",

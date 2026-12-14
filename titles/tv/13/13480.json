@@ -37,7 +37,31 @@
         "episodeNumber": 2,
         "name": "Episode 2",
         "overview": "",
+        "stillPath": "/xCB7OnazpbbOb4pQTNcQCnzT2Fe.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-20",
+        "episodeNumber": 3,
+        "name": "Episode 3",
+        "overview": "",
+        "stillPath": "/iDDKJOkIkI4OjW0jRSRqn5UBnz7.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-11",
+        "episodeNumber": 4,
+        "name": "Episode 4",
+        "overview": "",
         "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-18",
+        "episodeNumber": 5,
+        "name": "Episode 5",
+        "overview": "",
+        "stillPath": "/xqUWNEnC1TdnIUIPsIr2YIERu44.jpg",
         "voteAverage": 0
       }
     ]
@@ -49,7 +73,106 @@
     "twitterId": "taratata",
     "wikidataId": "Q1471726"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/3tRZTj3EMTyBHrq8qLJMMNngqEu.jpg"
+    ],
+    "certification": "TV-G",
+    "creators": [
+      "Nagui Fam",
+      "Gérard Pullicino"
+    ],
+    "directors": [
+      "Gérard Pullicino"
+    ],
+    "episodesCount": 603,
+    "homepage": "https://mytaratata.com/",
+    "lastAirDate": "2026-10-10",
+    "networks": [
+      "France 2"
+    ],
+    "posters": [
+      "/eHBWAHqMBlnjGTxHoPz3XXmi6QF.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 17562,
+        "posterPath": "/h153yXT3KeNBM7nzCjkfn8qIBr9.jpg",
+        "title": "Rob Dyrdek's Fantasy Factory",
+        "type": "tv"
+      },
+      {
+        "id": 62481,
+        "posterPath": "/vY8Bep9K9oFSz0C9gnTVipfBciU.jpg",
+        "title": "Beat Bobby Flay",
+        "type": "tv"
+      },
+      {
+        "id": 62,
+        "posterPath": "/A8pSOaknOrNCPRssEyRYsHCRLZ3.jpg",
+        "title": "The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 37678,
+        "posterPath": "/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
+        "title": "The Voice",
+        "type": "tv"
+      },
+      {
+        "id": 3670,
+        "posterPath": "/xtEQVy408xsVw5ZX6Yu35pwJ1Ja.jpg",
+        "title": "Cops",
+        "type": "tv"
+      },
+      {
+        "id": 72095,
+        "posterPath": "/jJ7rgZSPSRKvZKITrC9moKZi72J.jpg",
+        "title": "Fear Factor",
+        "type": "tv"
+      },
+      {
+        "id": 29173,
+        "posterPath": "/uzPQ3FvOtmMrvGsNnKPoIJuMJON.jpg",
+        "title": "House Hunters International",
+        "type": "tv"
+      },
+      {
+        "id": 33927,
+        "posterPath": "/itU2jGOa5ZxidqZEsHyKgI95Mvd.jpg",
+        "title": "Love It or List It",
+        "type": "tv"
+      },
+      {
+        "id": 2778,
+        "posterPath": "/4S36URhKU4sBL1gC2B5UxmTlZMl.jpg",
+        "title": "Wheel of Fortune",
+        "type": "tv"
+      },
+      {
+        "id": 40026,
+        "posterPath": "/eLtHnDXNCdBeyC5h1987C2FR3kQ.jpg",
+        "title": "Dance Moms",
+        "type": "tv"
+      },
+      {
+        "id": 69886,
+        "posterPath": "/fTyEg49HD4ekxdgYtcIL9pw2gfB.jpg",
+        "title": "Ultimate Beastmaster",
+        "type": "tv"
+      },
+      {
+        "id": 62705,
+        "posterPath": "/2F0ADv2beVB4tRG0qx7YlWMvnDN.jpg",
+        "title": "Married at First Sight",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 26,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -58,7 +181,9 @@
     }
   ],
   "id": 13480,
-  "keywords": [],
+  "keywords": [
+    "live music"
+  ],
   "languages": [
     {
       "code": "fr",
@@ -66,10 +191,10 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-30",
-    "episodeNumber": 2,
-    "id": 8036338,
-    "name": "Episode 2",
+    "airDate": "2026-12-18",
+    "episodeNumber": 5,
+    "id": 8243237,
+    "name": "Episode 5",
     "overview": "",
     "seasonNumber": 26
   },
@@ -96,8 +221,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Taratata",
   "overview": "Live performances, more live performances. Every episode features a lineup of French and international artists, cult classics, unexpected duets, and original covers... A truly prestigious music stage, graced by both the biggest names and those on their way to stardom.",
-  "popularity": 40.638,
+  "popularity": 18.0968,
   "posterPath": "/eHBWAHqMBlnjGTxHoPz3XXmi6QF.jpg",
+  "primaryTrailer": null,
   "rating": 7.8,
   "regionGaps": {
     "AE": {
@@ -136,7 +262,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1993-06-21",
@@ -348,8 +474,8 @@
     },
     {
       "airDate": "2026-10-10",
-      "episodeCount": 2,
-      "name": "Season 26",
+      "episodeCount": 5,
+      "name": "Season 26 - 2026-2027",
       "overview": "",
       "posterPath": "/e7JQbNgquh7QjjP0K6jOHkYnVB2.jpg",
       "seasonNumber": 26

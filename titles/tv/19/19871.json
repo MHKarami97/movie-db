@@ -29,13 +29,29 @@
         "episodeNumber": 1,
         "name": "Episode 1",
         "overview": "",
-        "stillPath": null,
+        "stillPath": "/tahdHJIbZG4esU3y6p7q1WSlzFh.jpg",
         "voteAverage": 0
       },
       {
         "airDate": "2026-02-06",
         "episodeNumber": 2,
         "name": "Episode 2",
+        "overview": "",
+        "stillPath": "/wjhufwysDIxtt72FwwxyQYTIhHl.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-01",
+        "episodeNumber": 3,
+        "name": "Episode 3",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-01",
+        "episodeNumber": 4,
+        "name": "Episode 4",
         "overview": "",
         "stillPath": null,
         "voteAverage": 0
@@ -46,7 +62,107 @@
     "imdbId": "tt0346255",
     "wikidataId": "Q48557"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/qFtQWLOZr3jZ33CrS2PAPaMhY6b.jpg",
+      "/wylHHikTyTs3MZPNaLOhlPf3N7Y.jpg",
+      "/r2OYRdIRRJgMxr1oNt8yBXfQN04.jpg",
+      "/rAPvtazYZ08URqTRM4VAkOkpllU.jpg",
+      "/pyh7gbrjXPU1W5TYZU7KsutI0Pt.jpg",
+      "/c3R6ANPWt1nkmgSZFSOlTrjWnqW.jpg",
+      "/cjSGinCsJJGPmGliyS7eNyWFl8Y.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 1094,
+    "homepage": "https://www.swrfernsehen.de/eisenbahn-romantik/index.html",
+    "lastAirDate": "2026-11-01",
+    "networks": [
+      "SWR Fernsehen",
+      "SDR"
+    ],
+    "posters": [
+      "/ckzpcx0jeDyGdgo0UXuInl3vaiu.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 33739,
+        "posterPath": "/uusKGwqL74Evkk2W3aZTxFjZydC.jpg",
+        "title": "Antiques Roadshow",
+        "type": "tv"
+      },
+      {
+        "id": 72757,
+        "posterPath": "/c342XIOS93CIB5uafzOUDGIVqwe.jpg",
+        "title": "The Nineties",
+        "type": "tv"
+      },
+      {
+        "id": 62811,
+        "posterPath": "/tjdUWLijxH3PGoxftR0yIB06lJT.jpg",
+        "title": "The Seventies",
+        "type": "tv"
+      },
+      {
+        "id": 71356,
+        "posterPath": "/49P6ieIlzKyfmx2rvT5TkI8Sn1v.jpg",
+        "title": "Mysteries of the Abandoned",
+        "type": "tv"
+      },
+      {
+        "id": 45571,
+        "posterPath": "/ang1JQNxTXXpVG2sbftbkLys7FG.jpg",
+        "title": "The Story of Film: An Odyssey",
+        "type": "tv"
+      },
+      {
+        "id": 1056,
+        "posterPath": "/3TAO5VgSyICVTL5Hvv6L4V12nig.jpg",
+        "title": "Doctor Who Confidential",
+        "type": "tv"
+      },
+      {
+        "id": 60909,
+        "posterPath": "/wJndYfUYeszk44ZSD5HP5rjcHAW.jpg",
+        "title": "The Sixties",
+        "type": "tv"
+      },
+      {
+        "id": 95738,
+        "posterPath": "/5rDQ4EnYHnWuvqsheosOOzIFUoR.jpg",
+        "title": "Behind the Attraction",
+        "type": "tv"
+      },
+      {
+        "id": 31677,
+        "posterPath": "/g1CdZEUcnVYypLOp8cfb7W9mSp2.jpg",
+        "title": "30 for 30",
+        "type": "tv"
+      },
+      {
+        "id": 137735,
+        "posterPath": "/bcwuOg24gPxnOOpTAr6xw8epDZg.jpg",
+        "title": "The Reluctant Traveller with Eugene Levy",
+        "type": "tv"
+      },
+      {
+        "id": 1292,
+        "posterPath": "/kH4NDOUagtj0J5hau95QGBcy4FQ.jpg",
+        "title": "How Do They Do It?",
+        "type": "tv"
+      },
+      {
+        "id": 19215,
+        "posterPath": "/A7ipomak3AXCgQuhJR8fUMLFfdV.jpg",
+        "title": "Baseball",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 36,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -55,7 +171,14 @@
     }
   ],
   "id": 19871,
-  "keywords": [],
+  "keywords": [
+    "nostalgia",
+    "train",
+    "railroad",
+    "steam locomotive",
+    "trains",
+    "railway"
+  ],
   "languages": [
     {
       "code": "de",
@@ -63,10 +186,10 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-02-06",
-    "episodeNumber": 2,
-    "id": 7119433,
-    "name": "Episode 2",
+    "airDate": "2026-11-01",
+    "episodeNumber": 4,
+    "id": 8177742,
+    "name": "Episode 4",
     "overview": "",
     "seasonNumber": 36
   },
@@ -93,8 +216,9 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "Eisenbahn-Romantik",
   "overview": "Railway-related documentary covering modern railway systems, museum railways and their facilities as well as items on model railway layouts. Politics and criticism is not left out; the series reports on closures, controversial model ideas, delays to reconstruction plans or smart commuter transport concepts.",
-  "popularity": 47.7508,
+  "popularity": 29.7359,
   "posterPath": "/ckzpcx0jeDyGdgo0UXuInl3vaiu.jpg",
+  "primaryTrailer": null,
   "rating": 9,
   "regionGaps": {
     "AE": {
@@ -133,8 +257,16 @@
     }
   },
   "runtime": 30,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
+    {
+      "airDate": "2012-12-16",
+      "episodeCount": 3,
+      "name": "Specials",
+      "overview": "",
+      "posterPath": "/eC4tq9ujESd0G8xJonm7sj6go8i.jpg",
+      "seasonNumber": 0
+    },
     {
       "airDate": "1991-04-07",
       "episodeCount": 11,
@@ -417,7 +549,7 @@
     },
     {
       "airDate": "2026-01-30",
-      "episodeCount": 2,
+      "episodeCount": 4,
       "name": "Season 36",
       "overview": "",
       "posterPath": null,

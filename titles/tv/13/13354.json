@@ -88,6 +88,38 @@
         "overview": "Fiona Bruce presents an hour of topical debate.",
         "stillPath": null,
         "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-19",
+        "episodeNumber": 10,
+        "name": "Episode 10",
+        "overview": "Fiona Bruce presents an hour of topical debate.",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-26",
+        "episodeNumber": 11,
+        "name": "26/11/2026",
+        "overview": "Fiona Bruce presents an hour of topical debate.",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-03",
+        "episodeNumber": 12,
+        "name": "03/12/2026",
+        "overview": "Fiona Bruce presents an hour of topical debate.",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-10",
+        "episodeNumber": 13,
+        "name": "10/12/2026",
+        "overview": "Fiona Bruce presents an hour of topical debate.",
+        "stillPath": null,
+        "voteAverage": 0
       }
     ]
   },
@@ -98,7 +130,86 @@
     "twitterId": "bbcquestiontime",
     "wikidataId": "Q2581397"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/tdvxvWMbxkuWGzAHXOUQ86h3kbw.jpg",
+      "/5EZwuwszeei0vDQzdxWTCWKQKtq.jpg",
+      "/ykxy3Db79fbLZIq7Rtijy1YZSEC.jpg",
+      "/gsa7xIs7FNj6JNvwNMoXeR6GsOk.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 1688,
+    "homepage": "http://www.bbc.co.uk/programmes/b006t1q9",
+    "lastAirDate": "2026-10-22",
+    "networks": [
+      "BBC One"
+    ],
+    "posters": [
+      "/nLGgjwQNnCKuDdJMDmp02pxB0u9.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 224,
+        "posterPath": "/tVFCu0jE9m5QHmHM4rzEFGs1kUI.jpg",
+        "title": "Match of the Day",
+        "type": "tv"
+      },
+      {
+        "id": 3231,
+        "posterPath": "/ftMUYGMA45FEAlRVMnYDuYdvWN2.jpg",
+        "title": "Match of the Day 2",
+        "type": "tv"
+      },
+      {
+        "id": 4026,
+        "posterPath": "/gwZg0jXns5LNo8wUosZOThmOCRl.jpg",
+        "title": "CBS News Sunday Morning",
+        "type": "tv"
+      },
+      {
+        "id": 2225,
+        "posterPath": "/oZ7fBwLRgKYyJcliFOfp03xv6Mk.jpg",
+        "title": "Who Wants to Be a Millionaire?",
+        "type": "tv"
+      },
+      {
+        "id": 82873,
+        "posterPath": "/sBix25bie9UQFzbarN51DpFO5ky.jpg",
+        "title": "The Kelly Clarkson Show",
+        "type": "tv"
+      },
+      {
+        "id": 64711,
+        "posterPath": "/qCSXMlSNtgqTkrAYzK9dWPS7hHR.jpg",
+        "title": "StarTalk with Neil deGrasse Tyson",
+        "type": "tv"
+      },
+      {
+        "id": 46732,
+        "posterPath": "/nwcFFwWc0CYKW95ytYQqtC5D3sa.jpg",
+        "title": "MTV Video Music Awards",
+        "type": "tv"
+      },
+      {
+        "id": 704,
+        "posterPath": "/5vND6n2S47U80S6Zbxyslk1RUm5.jpg",
+        "title": "SportsCenter",
+        "type": "tv"
+      },
+      {
+        "id": 259383,
+        "posterPath": "/hLEfmXVsChXKRA8Kxb5J37IhDgr.jpg",
+        "title": "Cobra Kai: Inside the Dojo",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 49,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -111,7 +222,12 @@
     }
   ],
   "id": 13354,
-  "keywords": [],
+  "keywords": [
+    "politics",
+    "british politics",
+    "current affairs",
+    "panel show"
+  ],
   "languages": [
     {
       "code": "en",
@@ -119,21 +235,14 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-29",
-    "episodeNumber": 7,
-    "id": 7912464,
-    "name": "29/10/2026",
+    "airDate": "2026-12-10",
+    "episodeNumber": 13,
+    "id": 8256150,
+    "name": "10/12/2026",
     "overview": "Fiona Bruce presents an hour of topical debate.",
     "seasonNumber": 49
   },
-  "nextEpisodeToAir": {
-    "airDate": "2026-11-05",
-    "episodeNumber": 8,
-    "id": 7912466,
-    "name": "05/11/2026",
-    "overview": "Fiona Bruce presents an hour of topical debate.",
-    "seasonNumber": 49
-  },
+  "nextEpisodeToAir": null,
   "omdb": {
     "actors": [
       "David Dimbleby",
@@ -156,8 +265,9 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "Question Time",
   "overview": "This topical debate series based on Any Questions? typically features politicians from at least the three major political parties as well as other public figures who answer pre-selected questions put to them by a carefully selected audience.",
-  "popularity": 51.8365,
+  "popularity": 28.8845,
   "posterPath": "/nLGgjwQNnCKuDdJMDmp02pxB0u9.jpg",
+  "primaryTrailer": null,
   "rating": 5.9,
   "regionGaps": {
     "AE": {
@@ -196,7 +306,7 @@
     }
   },
   "runtime": 60,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2015-01-08",
@@ -592,7 +702,7 @@
     },
     {
       "airDate": "2026-09-17",
-      "episodeCount": 9,
+      "episodeCount": 13,
       "name": "Season 49",
       "overview": "",
       "posterPath": null,

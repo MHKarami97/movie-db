@@ -60,6 +60,24 @@
       "id": 4558567,
       "name": "Iris Ried",
       "profilePath": "/hRO63AOVN2hjvey2nLMoBmVRFgI.jpg"
+    },
+    {
+      "character": "Milana Kopp",
+      "id": 1730385,
+      "name": "Gianna Valentina Bauer",
+      "profilePath": null
+    },
+    {
+      "character": "Mashka",
+      "id": 36323,
+      "name": "Leonie Brill",
+      "profilePath": null
+    },
+    {
+      "character": "Old Woman",
+      "id": 1832811,
+      "name": "Eva Holzapfel",
+      "profilePath": "/h2PVf37szhKRUnPQvissmtRZ9Fa.jpg"
     }
   ],
   "companies": [
@@ -78,9 +96,102 @@
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt43562433",
-    "instagramId": "sohappyithurts.film"
+    "instagramId": "sohappyithurts.film",
+    "wikidataId": "Q142235567"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/z6leyKvu62TjtzKU1MyBHGHkg9A.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "David Helmut"
+    ],
+    "networks": [],
+    "posters": [
+      "/pmDJ23OIWy2w4vYzflAfBe4xtNE.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 172631,
+        "posterPath": "/RiUNV96HPP14OfB7ILEOe2Vj26.jpg",
+        "title": "Family Weekend",
+        "type": "movie"
+      },
+      {
+        "id": 829774,
+        "posterPath": "/zXr6AziPii0NFpbTANNpLrOPxRP.jpg",
+        "title": "Somewhere in Queens",
+        "type": "movie"
+      },
+      {
+        "id": 271467,
+        "posterPath": "/nplQTnjWiE4mGP1eeaDmNqaF0oR.jpg",
+        "title": "School Dance",
+        "type": "movie"
+      },
+      {
+        "id": 1029955,
+        "posterPath": "/50lPmjIpDs8gKfgK7fPIeKzpllh.jpg",
+        "title": "Kinds of Kindness",
+        "type": "movie"
+      },
+      {
+        "id": 28339,
+        "posterPath": "/sQPdz28o3LmEaknwwnKB8zqqIYF.jpg",
+        "title": "Hard to Die",
+        "type": "movie"
+      },
+      {
+        "id": 52936,
+        "posterPath": "/kj7j6q8g3kptgqnpjpZlr5det2I.jpg",
+        "title": "In the Soup",
+        "type": "movie"
+      },
+      {
+        "id": 34482,
+        "posterPath": "/f8h9WF7l5vLWI6OU5nmIRKx6QJ0.jpg",
+        "title": "The Clique",
+        "type": "movie"
+      },
+      {
+        "id": 426230,
+        "posterPath": "/hDYKhDkmvvPnYESr1yNG3K5oMZT.jpg",
+        "title": "Band Aid",
+        "type": "movie"
+      },
+      {
+        "id": 1636891,
+        "posterPath": "/kQbmqipH7YvmILnB0PF8faOEcUp.jpg",
+        "title": "Mexicali",
+        "type": "movie"
+      },
+      {
+        "id": 627076,
+        "posterPath": "/1XixAUZcBhdqxqkDAimbZQcLnHE.jpg",
+        "title": "Savage",
+        "type": "movie"
+      },
+      {
+        "id": 1417677,
+        "posterPath": "/vBdVi94tI9AH3oNgNtVuHc6vYu7.jpg",
+        "title": "Bill Burr: Drop Dead Years",
+        "type": "movie"
+      },
+      {
+        "id": 649028,
+        "posterPath": "/9cECTfS3wUYHHUhXXzSHqCSN0mw.jpg",
+        "title": "The Wedding",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "David Helmut",
+      "Julian Adiputra Witt"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -102,8 +213,9 @@
   ],
   "originalTitle": "So Happy It Hurts",
   "overview": "Lena wants to be famous at last. Since her acting career isn't exactly taking off, the reality show \"Dream Weddings\" is her only hope. She even flies all the way to Bali to marry her boyfriend David in style. But then reality sets in: the wedding venue they booked is a scam. Instead of luxurious surroundings, they end up in a mysterious jungle commune where nothing is as it seems.",
-  "popularity": 0.8422,
+  "popularity": 0.9975,
   "posterPath": "/pmDJ23OIWy2w4vYzflAfBe4xtNE.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -129,7 +241,7 @@
   },
   "releaseDates": {},
   "runtime": 103,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

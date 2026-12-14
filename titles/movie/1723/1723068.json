@@ -23,7 +23,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     },
     {
       "code": "MX",
@@ -38,7 +38,103 @@
   "externalIds": {
     "imdbId": "tt43438551"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/50rAhx0C6yo3jd4sINDZkcsyNnK.jpg",
+      "/xCK1tfjB1UejeysF4Na0jHlzc5t.jpg",
+      "/qyZv8LmIaqRsRgJY1x5JXGBjKzf.jpg",
+      "/sxt5veNP799GHeIYmu02LSWTr7H.jpg",
+      "/jmYST8wxxeQMutbSJNBvVmqBAqR.jpg",
+      "/bXXLuTk3VymnbVV2fMJPjBemMvS.jpg",
+      "/rpKg15vNMlgcF5hwJN9F5YSsTGm.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Will West"
+    ],
+    "networks": [],
+    "posters": [
+      "/9qSoyXh55bRMYByBCMgIddcWJwO.jpg",
+      "/7vHh5qoEDx1yj4N09yualXBfaOh.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 13894,
+        "posterPath": "/kLsTIdlsnJnPioWGiCsLFQzLdzP.jpg",
+        "title": "Sharkwater",
+        "type": "movie"
+      },
+      {
+        "id": 1491570,
+        "posterPath": "/v0WEubJKWTfqYX8laBGIPI07Z7t.jpg",
+        "title": "Shark Whisperer",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 502157,
+        "posterPath": "/8hq5wonzDE2QMzbstevEkRJK0X6.jpg",
+        "title": "The Bill Murray Stories: Life Lessons Learned from a Mythical Man",
+        "type": "movie"
+      },
+      {
+        "id": 352197,
+        "posterPath": "/qAeaTynkC8WPgna0UTTnb0WGswq.jpg",
+        "title": "Heart of a Dog",
+        "type": "movie"
+      },
+      {
+        "id": 13364,
+        "posterPath": "/4FSBT712p6OwawSqLCkloNSqMaM.jpg",
+        "title": "Deliver Us from Evil",
+        "type": "movie"
+      },
+      {
+        "id": 961722,
+        "posterPath": "/cVdkjqmIipF2DCvDwt16BRv7e9o.jpg",
+        "title": "Sidney",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 469062,
+        "posterPath": "/iTkGCgpePz3PXM6WyaFMwMNm8dq.jpg",
+        "title": "Scotty and the Secret History of Hollywood",
+        "type": "movie"
+      },
+      {
+        "id": 603106,
+        "posterPath": "/dfxi1TZ5OwYMoz4OWjuQlcxI3VQ.jpg",
+        "title": "Capital in the Twenty-First Century",
+        "type": "movie"
+      },
+      {
+        "id": 147778,
+        "posterPath": "/kWEPPZKsF3OFNZgyEoFc56I3VOr.jpg",
+        "title": "Showrunners: The Art of Running a TV Show",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -47,17 +143,46 @@
     }
   ],
   "id": 1723068,
-  "keywords": [],
+  "keywords": [
+    "shark"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Bertie Gregory"
+    ],
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Documentary"
+    ],
+    "imdbId": "tt43438551",
+    "imdbRating": 7.4,
+    "imdbVotes": 62,
+    "plot": "Follows Bertie Gregory as he investigates the decline of hammerhead sharks in Mexico's Pacific waters and how protected seas offer hope for their future. Bertie travels to Mexico in search of the endangered hammerhead shark.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMzg3NTAzYTAtZmE5Mi00NDUwLWJhNDctMzA3YTMyMDMyMmY0XkEyXkFqcGc@._V1_QL75_UX380_CR0,57,380,562_.jpg",
+    "released": "05 Jul 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Hammerhead Sharks Up Close with Bertie Gregory",
   "overview": "In Mexico’s Pacific waters, Bertie Gregory goes in search of one of the ocean’s most iconic predators: the hammerhead shark. Once abundant in these seas, hammerhead numbers have plummeted, making sightings increasingly rare. Bertie investigates what’s driving the hammerhead decline, and how protected waters offer hope for the future. His journey culminates in a rare and unforgettable encounter that shines a light on the future of one of the world’s most famous sharks.",
-  "popularity": 0.854,
+  "popularity": 0.6834,
   "posterPath": "/9qSoyXh55bRMYByBCMgIddcWJwO.jpg",
+  "primaryTrailer": {
+    "key": "3hCMUaREGL8",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-10-15",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7.8,
   "regionGaps": {
     "AE": {
@@ -87,7 +212,7 @@
     }
   },
   "runtime": 45,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -97,8 +222,11 @@
   "videos": [
     {
       "key": "3hCMUaREGL8",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-10-15",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

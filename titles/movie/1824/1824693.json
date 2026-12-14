@@ -14,7 +14,105 @@
   "externalIds": {
     "imdbId": "tt39367834"
   },
-  "fetchedAt": 1795894022649,
+  "extra": {
+    "backdrops": [
+      "/z9xWewzdJmH2ewuFcBkLywzAGyL.jpg",
+      "/vxoKGVEzwfV4zZHYBBEdmKbMb1N.jpg",
+      "/tHs9IUabZGqSViLUJraeHZrh5U4.jpg",
+      "/svyWCfAbP6LdYmP4SEFE96i6anN.jpg",
+      "/v5tEu786gRImaPmPV05epOuTDiQ.jpg",
+      "/dl8788w4JC3QHZn2DIEe9SGriLo.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Louis Katz"
+    ],
+    "networks": [],
+    "posters": [
+      "/E1BbYcYdzmHiVvu2FXnBX0MLk1.jpg",
+      "/ahQKkfWgg4mJv9hIZIdC4cXObSA.jpg",
+      "/nZR6pMVOx2uix87E1cPFeGOzMKa.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 185574,
+        "posterPath": "/4roFbQgNik1M8oTN7anqihfNF2i.jpg",
+        "title": "Louis C.K.: Oh My God",
+        "type": "movie"
+      },
+      {
+        "id": 1262852,
+        "posterPath": "/5ntu2EZsk1HDaV7OjhZJT7OumSt.jpg",
+        "title": "Jimmy Carr: Natural Born Killer",
+        "type": "movie"
+      },
+      {
+        "id": 1417677,
+        "posterPath": "/vBdVi94tI9AH3oNgNtVuHc6vYu7.jpg",
+        "title": "Bill Burr: Drop Dead Years",
+        "type": "movie"
+      },
+      {
+        "id": 1208476,
+        "posterPath": "/i4fbnHXE7qW6AT41xv9XLekvJeZ.jpg",
+        "title": "Ricky Gervais: Armageddon",
+        "type": "movie"
+      },
+      {
+        "id": 1312150,
+        "posterPath": "/u54OhdSaaLBh02Y4Nf5cETkh8Ku.jpg",
+        "title": "Ricky Gervais: Mortality",
+        "type": "movie"
+      },
+      {
+        "id": 198307,
+        "posterPath": "/lbsiIdFER9HuAhcTsr6MvfwZyvc.jpg",
+        "title": "Ricky Gervais Live 2: Politics",
+        "type": "movie"
+      },
+      {
+        "id": 49381,
+        "posterPath": "/bPsHHpT1oN6awwzbI71Bzzwm9mB.jpg",
+        "title": "Jimmy Carr: Making People Laugh",
+        "type": "movie"
+      },
+      {
+        "id": 198308,
+        "posterPath": "/usn3lWXpbUHCIboiS84QWilKYwq.jpg",
+        "title": "Ricky Gervais Live 3: Fame",
+        "type": "movie"
+      },
+      {
+        "id": 17856,
+        "posterPath": "/dts9V7MhbhOKzcZIm3V5SA71KPm.jpg",
+        "title": "Ali G, Aiii",
+        "type": "movie"
+      },
+      {
+        "id": 24784,
+        "posterPath": "/wrfNw9UxWnOWPscLVXBZytGRItl.jpg",
+        "title": "Jimmy Carr: Telling Jokes",
+        "type": "movie"
+      },
+      {
+        "id": 14542,
+        "posterPath": "/wh5KAy9lGcf7z9yv1Ax8hHVdUU2.jpg",
+        "title": "Jeff Dunham: Arguing with Myself",
+        "type": "movie"
+      },
+      {
+        "id": 28339,
+        "posterPath": "/sQPdz28o3LmEaknwwnKB8zqqIYF.jpg",
+        "title": "Hard to Die",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Bobby Lee"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -23,18 +121,49 @@
     }
   ],
   "id": 1824693,
-  "keywords": [],
+  "keywords": [
+    "stand-up comedy"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Bobby Lee"
+    ],
+    "country": "United States",
+    "director": "Louis Katz",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt39367834",
+    "language": "English",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZmY2MjFhOTAtNWM1ZS00NGRhLTg2YmUtYmQxZGM4NDI3YmYwXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "released": "27 Nov 2026",
+    "writers": [
+      "Bobby Lee"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Bobby Lee: Finally",
   "overview": "Comedian Bobby Lee is releasing his first-ever hour-long stand-up comedy special, Bobby Lee: Finally, after more than 30 years in comedy.",
-  "popularity": 1.1573,
-  "posterPath": "/ahQKkfWgg4mJv9hIZIdC4cXObSA.jpg",
-  "rating": 2,
+  "popularity": 1.2197,
+  "posterPath": "/E1BbYcYdzmHiVvu2FXnBX0MLk1.jpg",
+  "primaryTrailer": {
+    "key": "9e0nhJc3GAE",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-11-04",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 4.9,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -63,14 +192,53 @@
     }
   },
   "runtime": 45,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "Bobby Lee: Finally",
   "translations": {},
   "type": "movie",
-  "videos": [],
-  "voteCount": 2,
-  "watchProviders": {}
+  "videos": [
+    {
+      "key": "9e0nhJc3GAE",
+      "language": "en",
+      "name": "Official Trailer",
+      "official": true,
+      "publishedAt": "2026-11-04",
+      "size": 1080,
+      "type": "Trailer"
+    }
+  ],
+  "voteCount": 6,
+  "watchProviders": {
+    "GB": {
+      "ads": [],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 337,
+          "logoPath": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "name": "Disney Plus"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1824693-bobby-lee-finally/watch?locale=GB",
+      "rent": []
+    },
+    "US": {
+      "ads": [],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 15,
+          "logoPath": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "name": "Hulu"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1824693-bobby-lee-finally/watch?locale=US",
+      "rent": []
+    }
+  }
 }

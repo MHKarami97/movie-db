@@ -42,7 +42,58 @@
     "imdbId": "tt6283624",
     "wikidataId": "Q12593921"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/kCd0rmnNwCd3sgupO9DqSi9aHa0.jpg",
+      "/z1XZfQKxJBTqLODalKVvK6iozG8.jpg",
+      "/gErR4M4oyDGydvKjNIu2DFP4B1u.jpg",
+      "/wRc3hkk1IK1W0wYN9FgOBNEcZ5X.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [
+      "Han Young-rong"
+    ],
+    "directors": [],
+    "episodesCount": 996,
+    "homepage": "http://www.imbc.com/broad/tv/ent/goldfish/",
+    "lastAirDate": "2026-12-16",
+    "networks": [
+      "MBC"
+    ],
+    "posters": [
+      "/uRUZDsvUfIP3JUEgOC8ReBlQQUU.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 14544,
+        "posterPath": "/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+        "title": "Koffee with Karan",
+        "type": "tv"
+      },
+      {
+        "id": 42021,
+        "posterPath": "/wEsDfVvYNsAgmJeynSQGuLKyhcJ.jpg",
+        "title": "Talking Dead",
+        "type": "tv"
+      },
+      {
+        "id": 68597,
+        "posterPath": "/zKahWiEtLRKC4lxeVPyPkNaTirO.jpg",
+        "title": "Martha & Snoop's Potluck Dinner Party",
+        "type": "tv"
+      },
+      {
+        "id": 80865,
+        "posterPath": "/aauFzhjAGSemDpDBSmWDJpkeQiw.jpg",
+        "title": "13 Reasons Why: Beyond the Reasons",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 2,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -59,18 +110,18 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-28",
-    "episodeNumber": 987,
-    "id": 7912861,
-    "name": "Episode 987",
+    "airDate": "2026-12-16",
+    "episodeNumber": 994,
+    "id": 8178725,
+    "name": "Episode 994",
     "overview": "",
     "seasonNumber": 1
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-04",
-    "episodeNumber": 988,
-    "id": 7912863,
-    "name": "Episode 988",
+    "airDate": "2026-12-23",
+    "episodeNumber": 995,
+    "id": 8178732,
+    "name": "Episode 995",
     "overview": "",
     "seasonNumber": 1
   },
@@ -95,9 +146,10 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "라디오스타",
   "overview": "“Radio Star” is a South Korean music talk show where the guests and hosts talk openly and intimately about their lives, their pasts and their work. It is part of Munhwa Broadcasting Corporation's \"Golden Fishery\" programming block.",
-  "popularity": 313.6521,
+  "popularity": 98.8494,
   "posterPath": "/uRUZDsvUfIP3JUEgOC8ReBlQQUU.jpg",
-  "rating": 5.5,
+  "primaryTrailer": null,
+  "rating": 5.3,
   "regionGaps": {
     "AE": {
       "digitalDate": "2007-05-30",
@@ -135,11 +187,11 @@
     }
   },
   "runtime": 80,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2007-05-30",
-      "episodeCount": 988,
+      "episodeCount": 996,
       "name": "Season 1",
       "overview": "",
       "posterPath": "/uRUZDsvUfIP3JUEgOC8ReBlQQUU.jpg",
@@ -161,7 +213,7 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 6,
+  "voteCount": 7,
   "watchProviders": {
     "GB": {
       "ads": [],
@@ -171,10 +223,15 @@
           "id": 464,
           "logoPath": "/tUXhi1QnIhdoPOTFUKKTrshUuiV.png",
           "name": "Kocowa"
+        },
+        {
+          "id": 2413,
+          "logoPath": "/aH7G4UQLcj4DQwK5mVhXfVTUzR2.png",
+          "name": "Kocowa Amazon Channel"
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/65270/watch?locale=GB",
+      "link": "https://www.themoviedb.org/tv/65270-ladioseuta/watch?locale=GB",
       "rent": []
     },
     "US": {
@@ -198,7 +255,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/65270/watch?locale=US",
+      "link": "https://www.themoviedb.org/tv/65270-ladioseuta/watch?locale=US",
       "rent": []
     }
   }

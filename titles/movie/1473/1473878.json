@@ -60,6 +60,18 @@
       "id": 5409094,
       "name": "Michael John Improta",
       "profilePath": null
+    },
+    {
+      "character": "Passenger",
+      "id": 3693995,
+      "name": "George Banghart Jr.",
+      "profilePath": null
+    },
+    {
+      "character": "Sofia",
+      "id": 3797161,
+      "name": "Sky Vaux Fuller",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -85,7 +97,116 @@
     "imdbId": "tt34386603",
     "wikidataId": "Q139916846"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/wivNPOtg6saz1XrCTU3C7sYYFt6.jpg",
+      "/xPOk91iFS3iFuV81f0XBuJ0VXAV.jpg",
+      "/rXjtMvv41bC9aHdX3jSv7FAwxNG.jpg",
+      "/u3kOEpTuilGMTvDKW98uxfdSWsG.jpg",
+      "/5uK15H9Bne49Mzx6M1HSH8C213b.jpg",
+      "/3dot44pdcYKNDwPJJ71suocuswT.jpg",
+      "/7f0cxtzF50nvt07fSo5MLBCoNa8.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Jon Keeyes"
+    ],
+    "networks": [],
+    "posters": [
+      "/gP7maqMVoQPXYi1rtCJ1kpSpNTA.jpg",
+      "/1qeO6qbbOXFkwN19aCWQAlmpbHQ.jpg",
+      "/gtphVD4wfa34aFgw9bLNaufO6kT.jpg",
+      "/qGPdWlZvUJwGUyVnQaTlhL4AQMV.jpg",
+      "/7MoYV6hAj91JunPKEVGdYtPxqnQ.jpg",
+      "/bMAhcLfZmh5PEwxeAV7flYX96wq.jpg",
+      "/6qMpyBv8JKrd7naLHeCFYI4nBHP.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 551238,
+        "posterPath": "/24GnXIwhkK95Kdz0KkTWeepA6El.jpg",
+        "title": "D-Railed",
+        "type": "movie"
+      },
+      {
+        "id": 32051,
+        "posterPath": "/4ezD93ytLd8707j3Qvg53Mpz5ff.jpg",
+        "title": "Race with the Devil",
+        "type": "movie"
+      },
+      {
+        "id": 37618,
+        "posterPath": "/grAI6PofWfdW41bNUY5uKRiLn4z.jpg",
+        "title": "The Asphyx",
+        "type": "movie"
+      },
+      {
+        "id": 551994,
+        "posterPath": "/aV9n5MyLZQsoXNfbZG5OOf16IkP.jpg",
+        "title": "The Shed",
+        "type": "movie"
+      },
+      {
+        "id": 740903,
+        "posterPath": "/jEuKhYfeS4dz0uQj1yTZ2Gl8yNH.jpg",
+        "title": "The Unhealer",
+        "type": "movie"
+      },
+      {
+        "id": 24655,
+        "posterPath": "/gFM9yMrO4fQMiG440Lx6bazB517.jpg",
+        "title": "The Car",
+        "type": "movie"
+      },
+      {
+        "id": 21935,
+        "posterPath": "/jqQfKmqR2qXjEjJ2F0cH5DbwIGv.jpg",
+        "title": "The Haunting Hour: Don't Think About It",
+        "type": "movie"
+      },
+      {
+        "id": 564176,
+        "posterPath": "/z1g9mqAoRtnNZTHvccgbNjwoba7.jpg",
+        "title": "Deadsight",
+        "type": "movie"
+      },
+      {
+        "id": 1314829,
+        "posterPath": "/g1v1ogfa8PCvcYJ1JSmrqbcHMAP.jpg",
+        "title": "Monkey’s Magic Merry Go Round",
+        "type": "movie"
+      },
+      {
+        "id": 24106,
+        "posterPath": "/QTH3dkeDGTBRBmsY0A7STpsNN4.jpg",
+        "title": "The Black Cat",
+        "type": "movie"
+      },
+      {
+        "id": 448194,
+        "posterPath": "/3ET9MWmIx2ny2KP5mqY9ceb0WxF.jpg",
+        "title": "Pyewacket",
+        "type": "movie"
+      },
+      {
+        "id": 40387,
+        "posterPath": "/uuWf1nMHYkKegwJB0iOzbPuiKkO.jpg",
+        "title": "Night Watch",
+        "type": "movie"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Sierbahnn",
+        "content": "This is clearly not great.\r\nThe premise of this movie is dumb and it tries to be both Train to Bsan and the Exorcist and fails at both. William does a fine job, but everyone else is struggling to pull their weight. The effects are substandard, the cinematography and sound design lacking, direction is sloppy, and the overall casting is not fantastic. Some money has been put into this, so it doesn't look like an absolute train wreck, but it is really not a good movie.",
+        "url": "https://www.themoviedb.org/review/6a240689aa757eab0c76652a"
+      }
+    ],
+    "writers": [
+      "Domenico Salvaggio"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -101,9 +222,29 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "George Banghart Jr."
+    ],
+    "country": "United States",
+    "director": "Jon Keeyes",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Horror"
+    ],
+    "imdbId": "tt34386603",
+    "plot": "Aboard a high-speed train, a Nun who lost her faith must perform her first Exorcism on a possessed passenger hellbent on crashing the runaway train.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTJhODJiZTItYmZmYS00OWQ4LTlkOTgtNjg4YWNjYmQ2YjQ1XkEyXkFqcGc@._V1_SX300.jpg",
+    "runtimeMinutes": 93,
+    "writers": [
+      "Domenico Salvaggio"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Speed Demon",
   "overview": "Aboard a high-speed train, a nun who has lost her faith must perform her first exorcism on a possessed passenger hellbent on crashing the runaway train.",
-  "popularity": 2.0342,
+  "popularity": 2.4584,
   "posterPath": "/gP7maqMVoQPXYi1rtCJ1kpSpNTA.jpg",
   "primaryTrailer": {
     "key": "ZOxnYAz7NkY",
@@ -146,7 +287,7 @@
     }
   },
   "runtime": 93,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "The end of the line is near.",
   "theatricalDate": "2026-05-31",

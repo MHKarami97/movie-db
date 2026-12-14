@@ -14,11 +14,11 @@
     }
   ],
   "countries": [],
-  "digitalDate": "2028-10-08",
+  "digitalDate": "2027-10-08",
   "episodes": {
     "1": [
       {
-        "airDate": "2028-10-08",
+        "airDate": "2027-10-08",
         "episodeNumber": 1,
         "name": "Episode 1",
         "overview": "",
@@ -44,7 +44,24 @@
     ]
   },
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [
+      "Tim Vaganay"
+    ],
+    "directors": [],
+    "episodesCount": 3,
+    "networks": [],
+    "posters": [],
+    "recommendations": [],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": [
+      "Sylnor",
+      "Tim Vaganay"
+    ]
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [],
   "id": 335063,
@@ -52,56 +69,57 @@
   "languages": [],
   "lastEpisodeToAir": null,
   "nextEpisodeToAir": {
-    "airDate": "2028-10-08",
+    "airDate": "2027-10-08",
     "episodeNumber": 1,
     "id": 7802242,
     "name": "Episode 1",
     "overview": "",
     "seasonNumber": 1
   },
-  "originalTitle": "Crushtime, la série",
+  "originalTitle": "Crushtime : La Série",
   "overview": "",
-  "popularity": 0.6029,
-  "posterPath": null,
+  "popularity": 0.7936,
+  "posterPath": "/xUF4fJh9Ti3BglrIEFowg7nmOb5.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
-      "digitalDate": "2028-10-08",
+      "digitalDate": "2027-10-08",
       "gapDays": null,
       "theatricalDate": null
     },
     "CN": {
-      "digitalDate": "2028-10-08",
+      "digitalDate": "2027-10-08",
       "gapDays": null,
       "theatricalDate": null
     },
     "GB": {
-      "digitalDate": "2028-10-08",
+      "digitalDate": "2027-10-08",
       "gapDays": null,
       "theatricalDate": null
     },
     "US": {
-      "digitalDate": "2028-10-08",
+      "digitalDate": "2027-10-08",
       "gapDays": null,
       "theatricalDate": null
     }
   },
   "releaseDates": {
     "AE": {
-      "tv": "2028-10-08"
+      "tv": "2027-10-08"
     },
     "CN": {
-      "tv": "2028-10-08"
+      "tv": "2027-10-08"
     },
     "GB": {
-      "tv": "2028-10-08"
+      "tv": "2027-10-08"
     },
     "US": {
-      "tv": "2028-10-08"
+      "tv": "2027-10-08"
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2026-07-19",
@@ -112,7 +130,7 @@
       "seasonNumber": 0
     },
     {
-      "airDate": "2028-10-08",
+      "airDate": "2027-10-08",
       "episodeCount": 3,
       "name": "Season 1",
       "overview": "",
@@ -123,7 +141,7 @@
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,
-  "title": "Crushtime, la série",
+  "title": "Crushtime : La Série",
   "translations": {},
   "type": "tv",
   "videos": [],

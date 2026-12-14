@@ -12,7 +12,90 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1796449134621,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1562010,
+        "posterPath": "/c11km7kLK2F30fTNHP5Si9m8foG.jpg",
+        "title": "Taylor Swift | The Eras Tour | The Final Show",
+        "type": "movie"
+      },
+      {
+        "id": 1515899,
+        "posterPath": "/zfFvltKHntGBupFuubx3r61v48e.jpg",
+        "title": "Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D)",
+        "type": "movie"
+      },
+      {
+        "id": 1365141,
+        "posterPath": "/v6uuhdwzJpyMoYS0LGOoCnkgLXU.jpg",
+        "title": "Olivia Rodrigo: GUTS World Tour",
+        "type": "movie"
+      },
+      {
+        "id": 341012,
+        "posterPath": "/jBZeZZNjYBUU21zFvBnin5n62bv.jpg",
+        "title": "Popstar: Never Stop Never Stopping",
+        "type": "movie"
+      },
+      {
+        "id": 610120,
+        "posterPath": "/xCBOjFAzsz8d2kABIPfwIAOeJ5t.jpg",
+        "title": "Anima",
+        "type": "movie"
+      },
+      {
+        "id": 853088,
+        "posterPath": "/m0f9sDiwYlEtfhUWxc5F2ZW7wfq.jpg",
+        "title": "Happier Than Ever: A Love Letter to Los Angeles",
+        "type": "movie"
+      },
+      {
+        "id": 21622,
+        "posterPath": "/vTRKpK3fP6KXtScfhDyEKp8xrNA.jpg",
+        "title": "Cover Girl",
+        "type": "movie"
+      },
+      {
+        "id": 31798,
+        "posterPath": "/i4apYC87andlqfn5IhbxZN3b8Up.jpg",
+        "title": "Roberta",
+        "type": "movie"
+      },
+      {
+        "id": 283330,
+        "posterPath": "/9Cy49FxqqcW4ybj1EWtTaahRIRv.jpg",
+        "title": "Eden",
+        "type": "movie"
+      },
+      {
+        "id": 10174,
+        "posterPath": "/kJHCqwDgS9MEhdChIkGn7QAUoyL.jpg",
+        "title": "Madonna: Truth or Dare",
+        "type": "movie"
+      },
+      {
+        "id": 13320,
+        "posterPath": "/tzTjalpIz6NyFrWPPlOBFoBjb7z.jpg",
+        "title": "Funny Face",
+        "type": "movie"
+      },
+      {
+        "id": 493106,
+        "posterPath": "/h0O3e35W0xnkEaL8iXYvqYkZrRB.jpg",
+        "title": "Matangi / Maya / M.I.A.",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -21,7 +104,16 @@
     }
   ],
   "id": 1860465,
-  "keywords": [],
+  "keywords": [
+    "dancing",
+    "pop",
+    "quebec",
+    "celebrity",
+    "singer",
+    "visual album",
+    "music",
+    "montréal"
+  ],
   "languages": [
     {
       "code": "en",
@@ -30,8 +122,9 @@
   ],
   "originalTitle": "Charlotte Cardin: Midnight, mon amour - Le Film",
   "overview": "Charlotte Cardin opens the doors to Midnight, mon amour, an immersive musical film where memories, desires and imagined lives intertwine. Dreamlike sequences and intimate performances meet candid conversations and never-before-seen footage, revealing the stories behind the album. On January 21 and 24, 2027, Midnight, mon amour offers a first opportunity to discover the album one week before its global release, exclusively in cinemas.",
-  "popularity": 0.2878,
+  "popularity": 0.5819,
   "posterPath": "/5yKNUx3oFwy3yw0Vt5dXn4vQItP.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -57,7 +150,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,

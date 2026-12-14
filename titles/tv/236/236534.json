@@ -60,13 +60,19 @@
       "id": 3483476,
       "name": "Wang Yuhang",
       "profilePath": "/vw4kQXcOaQPytgazD1gRqQ2fMwm.jpg"
+    },
+    {
+      "character": "药师 (voice)",
+      "id": 2340094,
+      "name": "Liu Yuxuan",
+      "profilePath": "/7YkuSQ1IjCGZOUYmoEtYwmBf5mU.jpg"
     }
   ],
   "companies": [
     {
       "id": 123270,
       "logoPath": "/4KxfGr13VXMr44og11hzpdwfQDQ.png",
-      "name": "哔哩哔哩"
+      "name": "bilibili"
     },
     {
       "id": 99998,
@@ -85,7 +91,114 @@
     "imdbId": "tt33501934",
     "wikidataId": "Q137047577"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/3XYx3pQh2sKRnc9CI9tY7UU2SPv.jpg",
+      "/iRotTg0lNMkRTpUXc57Fp8VT3f2.jpg",
+      "/jZAhIxadDSl2IOlpU9jmFQhkofk.jpg",
+      "/d4jlYsNCqlO8MPlRj4yLua58Ir0.jpg",
+      "/sp1uF4oqusseJQ7yP417LSUAwE2.jpg",
+      "/2n5LUC4tGxFOXqG2S75Nyf2ra9G.jpg",
+      "/fXuxwxCc4ZMihD9IDuQvi1tmuMZ.jpg",
+      "/aSbwKvHeMSQoCE0v1QLgXanOcGx.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [
+      "Zhai Zhu"
+    ],
+    "directors": [],
+    "episodesCount": 125,
+    "homepage": "https://www.bilibili.com/bangumi/play/ep836727",
+    "lastAirDate": "2026-12-13",
+    "networks": [
+      "bilibili"
+    ],
+    "posters": [
+      "/dVLIVEyXxDwPG8geMMdySWBx31q.jpg",
+      "/n4TGHqlxli0MYuvJrprszzbeIK2.jpg",
+      "/k6q3k6lUvjbYdgQyqIGVaY9VlAm.jpg",
+      "/hxwSYkzodMcuzTPK9dlbPATiI6v.jpg",
+      "/mGPAMhXAo4FmUCG5Ybh45MYtrzN.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 101172,
+        "posterPath": "/dShQsQFLSivwCIRjC7crsnznPXY.jpg",
+        "title": "Swallowed Star",
+        "type": "tv"
+      },
+      {
+        "id": 259537,
+        "posterPath": "/2pT4uBFKymVPLktor6dbeOZzDcJ.jpg",
+        "title": "Sword of Coming",
+        "type": "tv"
+      },
+      {
+        "id": 223911,
+        "posterPath": "/wbZVuX5wbliibnuzphp2EsEhqF5.jpg",
+        "title": "Renegade Immortal",
+        "type": "tv"
+      },
+      {
+        "id": 106449,
+        "posterPath": "/rXX12X3Lx7jmlvfUc3glIwJVLCH.jpg",
+        "title": "A Record of a Mortal's Journey to Immortality",
+        "type": "tv"
+      },
+      {
+        "id": 124003,
+        "posterPath": "/qy60bm9admmgpkmcPeW4BvRjjVm.jpg",
+        "title": "Perfect World",
+        "type": "tv"
+      },
+      {
+        "id": 280078,
+        "posterPath": "/kJD5I0pvRCNhMvLTfI1rZHciCEf.jpg",
+        "title": "The All-Devouring Whale: Homecoming",
+        "type": "tv"
+      },
+      {
+        "id": 50137,
+        "posterPath": "/pTLBkalS00rc9FSxgdt4bcwWdvH.jpg",
+        "title": "RWBY",
+        "type": "tv"
+      },
+      {
+        "id": 79481,
+        "posterPath": "/oyoahIcdamTXwjIaL3CqZ1v5CLl.jpg",
+        "title": "Fights Break Sphere",
+        "type": "tv"
+      },
+      {
+        "id": 67063,
+        "posterPath": "/i3Vg5SKaWWNjMvK3CsuK5itIrzG.jpg",
+        "title": "Hitori No Shita - The Outcast",
+        "type": "tv"
+      },
+      {
+        "id": 76572,
+        "posterPath": "/4ooPDiPcEPylDcFKg9koGkoW6GC.jpg",
+        "title": "Soul Land",
+        "type": "tv"
+      },
+      {
+        "id": 235930,
+        "posterPath": "/mX9tqfpjqwreONJHhap7SnSSowe.jpg",
+        "title": "Devil May Cry",
+        "type": "tv"
+      },
+      {
+        "id": 107463,
+        "posterPath": "/ck4VbauqthkMldF661byC693ify.jpg",
+        "title": "Blades of the Guardians",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797885701552,
   "gapDays": null,
   "genres": [
     {
@@ -102,26 +215,37 @@
     }
   ],
   "id": 236534,
-  "keywords": [],
+  "keywords": [
+    "martial arts",
+    "village",
+    "animals",
+    "3d animation",
+    "web series",
+    "donghua",
+    "based on web novel",
+    "xuanhuan",
+    "deities",
+    "herding"
+  ],
   "languages": [
     {
       "code": "zh",
-      "name": "Mandarin"
+      "name": "Chinese"
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-25",
-    "episodeNumber": 106,
-    "id": 7933815,
-    "name": "Episode 106",
+    "airDate": "2026-12-20",
+    "episodeNumber": 114,
+    "id": 8042552,
+    "name": "Episode 114",
     "overview": "",
     "seasonNumber": 1
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-01",
-    "episodeNumber": 107,
-    "id": 7933816,
-    "name": "Episode 107",
+    "airDate": "2026-12-27",
+    "episodeNumber": 115,
+    "id": 8042553,
+    "name": "Episode 115",
     "overview": "",
     "seasonNumber": 1
   },
@@ -149,10 +273,11 @@
   },
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "牧神记",
-  "overview": "",
-  "popularity": 27.3654,
-  "posterPath": "/k6q3k6lUvjbYdgQyqIGVaY9VlAm.jpg",
-  "rating": 7.8,
+  "overview": "In a remote village, there live nine mysterious old people along with a young man they raised, Qin Mu. One day, the cow that Qin Mu was herding suddenly spoke, revealing that Da Xu, a land abandoned by the gods, was full of danger and mysterious beauty. Demons descend with darkness, bones of gods dance in ancient ruins, bone dragons guard their cubs, and giant ships pull the sun across the sky. No matter how big the danger was, Qin Mu faced it without fear, mastering the knowledge taught by the nine elders. With unmatched abilities, he is determined to make his own way in this world.",
+  "popularity": 31.262,
+  "posterPath": "/dVLIVEyXxDwPG8geMMdySWBx31q.jpg",
+  "primaryTrailer": null,
+  "rating": 8.1,
   "regionGaps": {
     "AE": {
       "digitalDate": "2024-10-27",
@@ -190,14 +315,14 @@
     }
   },
   "runtime": 20,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2024-10-27",
-      "episodeCount": 110,
+      "episodeCount": 125,
       "name": "Season 1",
       "overview": "",
-      "posterPath": "/fj21NSaVoXyNF48OOqxPYcMizpm.jpg",
+      "posterPath": "/9CccIEUr7NUPFwg6xeeTFEhusDu.jpg",
       "seasonNumber": 1
     }
   ],
@@ -208,6 +333,6 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 19,
+  "voteCount": 23,
   "watchProviders": {}
 }

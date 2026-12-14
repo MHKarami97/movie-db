@@ -26,7 +26,107 @@
     "imdbId": "tt39318287",
     "wikidataId": "Q139071859"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/fHM0JqOCA4j9ONHmqm82lgKkivN.jpg",
+      "/aDGGFG4rRIa5MQROiEucKdJgrUf.jpg",
+      "/rnGOfmejEAj8DvvGPaIh28Fa4Nb.jpg",
+      "/cZ23mTLuszPF0Gdb6ddB41Vtv4X.jpg",
+      "/8vzux0QPCb6iORBW9VF19WHi1ie.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Kim Jong-woo",
+      "Kim Shin-wan",
+      "Cho Chul-young"
+    ],
+    "networks": [],
+    "posters": [
+      "/kBCIFO2kXhIQYWTCc8lFgWuWsQX.jpg",
+      "/rg2cU4zqDikJZ9xxIIt0DuxgxOj.jpg",
+      "/b2U3euXCbQvVaU20bpqltN6aw0D.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 611291,
+        "posterPath": "/7x5CguA0MxHqbSjhi14UEuK7c95.jpg",
+        "title": "Bring the Soul: The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 1171861,
+        "posterPath": "/DJ9wKCKIprMA3krenGOhNFqofU.jpg",
+        "title": "The Last Repair Shop",
+        "type": "movie"
+      },
+      {
+        "id": 1447853,
+        "posterPath": "/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
+        "title": "Oasis: Don't Look Back in Anger",
+        "type": "movie"
+      },
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 450945,
+        "posterPath": "/96ScsrVx2tAlWuiZYgqwcuGYdYK.jpg",
+        "title": "I Am Heath Ledger",
+        "type": "movie"
+      },
+      {
+        "id": 338544,
+        "posterPath": "/1pDgqNx9GdW82QJU4Rc6egT3YAG.jpg",
+        "title": "For the Love of Spock",
+        "type": "movie"
+      },
+      {
+        "id": 568300,
+        "posterPath": "/1u0rtWPgYfAWmqveXOsQDvMRODD.jpg",
+        "title": "BTS World Tour: Love Yourself in Seoul",
+        "type": "movie"
+      },
+      {
+        "id": 836919,
+        "posterPath": "/kqQfs98qAEwirmuZM48JH6ydQjb.jpg",
+        "title": "Who Are You, Charlie Brown?",
+        "type": "movie"
+      },
+      {
+        "id": 40534,
+        "posterPath": "/gUgLeFsVDuOQdzZkLW4IRw0FICb.jpg",
+        "title": "Jonas Brothers: The Concert Experience",
+        "type": "movie"
+      },
+      {
+        "id": 13576,
+        "posterPath": "/8GvQzHFSqr9KhyVxLEpB5dXPOWG.jpg",
+        "title": "Michael Jackson's This Is It",
+        "type": "movie"
+      },
+      {
+        "id": 1600421,
+        "posterPath": "/8pi8IZ2lqJB0k0XKgh2b89OYqYd.jpg",
+        "title": "Stray Kids: The dominATE Experience",
+        "type": "movie"
+      },
+      {
+        "id": 740996,
+        "posterPath": "/wwrvjmcgkDyB2RbCbIVLXZf82pl.jpg",
+        "title": "BLACKPINK: Light Up the Sky",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Kim Jong-woo",
+      "Stacy Kim"
+    ]
+  },
+  "fetchedAt": 1798135887399,
   "gapDays": null,
   "genres": [
     {
@@ -35,7 +135,17 @@
     }
   ],
   "id": 1600554,
-  "keywords": [],
+  "keywords": [
+    "politics",
+    "demonstration",
+    "parliament",
+    "president",
+    "gwangju uprising",
+    "korea president",
+    "korean army",
+    "seoul, south korea",
+    "2024 south korean martial law"
+  ],
   "languages": [
     {
       "code": "ko",
@@ -44,8 +154,9 @@
   ],
   "originalTitle": "서울의 밤",
   "overview": "On December 3, 2024, in Seoul, the President of South Korea Yoon Sukyeol declares the martial law. Troops move toward the National Assembly to seize control. Meanwhile, citizens rush to the National Assembly to block the troops, while lawmakers break through police's barricades at the main gate, climb over the walls to attend the session that lifts the martial law.",
-  "popularity": 0.5948,
+  "popularity": 1.4711,
   "posterPath": "/kBCIFO2kXhIQYWTCc8lFgWuWsQX.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -75,7 +186,7 @@
     }
   },
   "runtime": 73,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

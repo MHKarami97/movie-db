@@ -29,7 +29,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     },
     {
       "code": "MX",
@@ -122,7 +122,115 @@
     "imdbId": "tt4680444",
     "wikidataId": "Q20856898"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/xOnS8d82wB19YcVWT2r2RDGsQOm.jpg",
+      "/cIrjM5NRVQMQQBSO8g5Nn4IORtK.jpg",
+      "/2JeaDiavRcMBYce00s06xARb78Y.jpg",
+      "/rT29hnIA8ghoTcOJ86JCh6RVFZC.jpg",
+      "/4D07FoOI2bEXJViNgiCHHh0o0Et.jpg",
+      "/xiieKYvS6VBjuU8oJ1LW9pFm4n9.jpg",
+      "/gAT0AjC5oLuDA6MotB621DyKlND.jpg",
+      "/jWgMZg9VlajaAWWUnBwQKcA0ZUC.jpg"
+    ],
+    "certification": "TV-PG",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 272,
+    "homepage": "http://www.history.com/shows/forged-in-fire",
+    "lastAirDate": "2026-09-16",
+    "networks": [
+      "History"
+    ],
+    "posters": [
+      "/qTeChgTbGdrxRy6X3TFRW83e1U2.jpg",
+      "/47bFE5khhbZKgNggUwpaELFnR3g.jpg",
+      "/yaJ6uXDgGlQKNS8hFXQLPk7pwKX.jpg",
+      "/fWGwbCCibWaIAsWD2I7S2innh9p.jpg",
+      "/1lVC64lAV96RKeHv4iatNujw0Ib.jpg",
+      "/b9PoTRks09WrAwP8FmDwdLKddir.jpg",
+      "/xp31YRbq8pPZSKPlYxZZHHQqN3C.jpg",
+      "/gbqnPyIguRyK37GmEfNnDcaIeqP.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 62959,
+        "posterPath": "/zqZiksZMPIhOIVrnDLV03XZ6x5A.jpg",
+        "title": "BattleBots",
+        "type": "tv"
+      },
+      {
+        "id": 62,
+        "posterPath": "/A8pSOaknOrNCPRssEyRYsHCRLZ3.jpg",
+        "title": "The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 6582,
+        "posterPath": "/xFWYHXAXrVl1AD9WLOcl7ip3r3Y.jpg",
+        "title": "American Gladiators",
+        "type": "tv"
+      },
+      {
+        "id": 363,
+        "posterPath": "/7P72UBzxHyjLoI1NMMj9O1Fl6mr.jpg",
+        "title": "Legends of the Hidden Temple",
+        "type": "tv"
+      },
+      {
+        "id": 87012,
+        "posterPath": "/zZBzkM3XXZHOauKlHSv3Vg6e4iZ.jpg",
+        "title": "The Great British Bake Off",
+        "type": "tv"
+      },
+      {
+        "id": 69886,
+        "posterPath": "/fTyEg49HD4ekxdgYtcIL9pw2gfB.jpg",
+        "title": "Ultimate Beastmaster",
+        "type": "tv"
+      },
+      {
+        "id": 30957,
+        "posterPath": "/x1jq0atcQg6UkaZpco0kFL6QHuM.jpg",
+        "title": "The Amazing Race",
+        "type": "tv"
+      },
+      {
+        "id": 17404,
+        "posterPath": "/x7g390tj73dtlGX3ajZrlQRcRpO.jpg",
+        "title": "Chopped",
+        "type": "tv"
+      },
+      {
+        "id": 35370,
+        "posterPath": "/rlEzwvdlBJ0PvUVr4nzZbau9yKX.jpg",
+        "title": "Face Off",
+        "type": "tv"
+      },
+      {
+        "id": 94064,
+        "posterPath": "/cuRaXy34MGIxKa8VzG5QQcQUXp6.jpg",
+        "title": "LEGO Masters",
+        "type": "tv"
+      },
+      {
+        "id": 10957,
+        "posterPath": "/m80RILgjpxE4q2Iea0ZYMfe26AJ.jpg",
+        "title": "Australian Survivor",
+        "type": "tv"
+      },
+      {
+        "id": 71957,
+        "posterPath": "/syR1jnNWkCBKVjPXA2FmCcdXxJI.jpg",
+        "title": "World of Dance",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 11,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -131,7 +239,12 @@
     }
   ],
   "id": 62884,
-  "keywords": [],
+  "keywords": [
+    "weapons history",
+    "reality competition",
+    "metal work",
+    "bladesmith"
+  ],
   "languages": [
     {
       "code": "en",
@@ -169,8 +282,17 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Forged in Fire",
   "overview": "Competitors re-create weapons from historical periods ranging from Japanese katanas to medieval broadswords to ancient throwing blades. Each entry is judged on its artistry as well as its functionality and accuracy.",
-  "popularity": 24.688,
+  "popularity": 16.325,
   "posterPath": "/qTeChgTbGdrxRy6X3TFRW83e1U2.jpg",
+  "primaryTrailer": {
+    "key": "Tdk36YF5wPU",
+    "language": "en",
+    "name": "Forged In Fire: Season 3 Trailer: 'Challenge of Champions' | History",
+    "official": true,
+    "publishedAt": "2016-08-23T19:58:48.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7.9,
   "regionGaps": {
     "AE": {
@@ -209,7 +331,7 @@
     }
   },
   "runtime": 42,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2018-03-07",
@@ -317,12 +439,15 @@
   "videos": [
     {
       "key": "Tdk36YF5wPU",
+      "language": "en",
       "name": "Forged In Fire: Season 3 Trailer: 'Challenge of Champions' | History",
       "official": true,
+      "publishedAt": "2016-08-23T19:58:48.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 167,
+  "voteCount": 170,
   "watchProviders": {
     "GB": {
       "ads": [],
@@ -350,13 +475,7 @@
           "name": "HistoryPlay Amazon Channel"
         }
       ],
-      "free": [
-        {
-          "id": 9,
-          "logoPath": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
-          "name": "Amazon Prime Video"
-        }
-      ],
+      "free": [],
       "link": "https://www.themoviedb.org/tv/62884-forged-in-fire/watch?locale=GB",
       "rent": []
     },
@@ -415,11 +534,6 @@
           "id": 337,
           "logoPath": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
           "name": "Disney Plus"
-        },
-        {
-          "id": 15,
-          "logoPath": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
-          "name": "Hulu"
         },
         {
           "id": 2383,

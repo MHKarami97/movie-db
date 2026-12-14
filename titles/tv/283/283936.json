@@ -133,11 +133,133 @@
         "overview": "",
         "stillPath": null,
         "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-07",
+        "episodeNumber": 17,
+        "name": "Episode 17",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-16",
+        "episodeNumber": 18,
+        "name": "Episode 18",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-28",
+        "episodeNumber": 19,
+        "name": "Episode 19",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-30",
+        "episodeNumber": 20,
+        "name": "Episode 20",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
       }
     ]
   },
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/TOJ8kGKGwSg3ytaHqEbCcAhJrP.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 24,
+    "lastAirDate": "2026-10-24",
+    "networks": [
+      "TV 2"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 4498,
+        "posterPath": "/7P7vi7RIn5qthQAZrOBIu8zA3pg.jpg",
+        "title": "Top Gear",
+        "type": "tv"
+      },
+      {
+        "id": 102905,
+        "posterPath": "/3wY1EwinwrtpNZCwFmpDHZ5ISaK.jpg",
+        "title": "History 101",
+        "type": "tv"
+      },
+      {
+        "id": 83181,
+        "posterPath": "/15ZXGHIk3nFBqCRCEKVHMO7oINI.jpg",
+        "title": "Eli Roth's History of Horror",
+        "type": "tv"
+      },
+      {
+        "id": 4994,
+        "posterPath": "/8R9gswhn3Cpul7dmjMpLv4aPYrK.jpg",
+        "title": "Biography",
+        "type": "tv"
+      },
+      {
+        "id": 15948,
+        "posterPath": "/ne1Juoh8EBRELP5TnhasNRFxovJ.jpg",
+        "title": "Deadly Women",
+        "type": "tv"
+      },
+      {
+        "id": 69763,
+        "posterPath": "/zkKBSwq8ViK88rNT1QSzQaaA4vu.jpg",
+        "title": "Mind Field",
+        "type": "tv"
+      },
+      {
+        "id": 316992,
+        "posterPath": "/MPN0glmZV3JnZfmXtKF32SRhDD.jpg",
+        "title": "World War II with Tom Hanks",
+        "type": "tv"
+      },
+      {
+        "id": 1292,
+        "posterPath": "/kH4NDOUagtj0J5hau95QGBcy4FQ.jpg",
+        "title": "How Do They Do It?",
+        "type": "tv"
+      },
+      {
+        "id": 101137,
+        "posterPath": "/qrdhQ2jVx8Ewu33ahp7HbhT1hHn.jpg",
+        "title": "Cursed Films",
+        "type": "tv"
+      },
+      {
+        "id": 333533,
+        "posterPath": "/zDSjGvywwyWUqnMIpYYwFDyA7Az.jpg",
+        "title": "The One About Matthew Perry",
+        "type": "tv"
+      },
+      {
+        "id": 157202,
+        "posterPath": "/m50q06XxSU8mjErAt3QMJnMkwqI.jpg",
+        "title": "Super/Natural",
+        "type": "tv"
+      },
+      {
+        "id": 110818,
+        "posterPath": "/guk68CC6hiDKtHm8LUB9tnHXCHc.jpg",
+        "title": "Earth at Night in Colour",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 2,
+    "writers": []
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [
     {
@@ -154,10 +276,10 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-24",
-    "episodeNumber": 16,
-    "id": 8007498,
-    "name": "Episode 16",
+    "airDate": "2026-11-30",
+    "episodeNumber": 20,
+    "id": 8198380,
+    "name": "Episode 20",
     "overview": "",
     "seasonNumber": 2
   },
@@ -171,8 +293,9 @@
   },
   "originalTitle": "Bag overskrifterne",
   "overview": "",
-  "popularity": 0.4231,
+  "popularity": 0.7529,
   "posterPath": "/uj8y2nLFggjpxHGnJiviUhFh1Lw.jpg",
+  "primaryTrailer": null,
   "rating": 10,
   "regionGaps": {
     "AE": {
@@ -211,7 +334,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2025-02-11",
@@ -223,7 +346,7 @@
     },
     {
       "airDate": "2026-03-14",
-      "episodeCount": 16,
+      "episodeCount": 20,
       "name": "Season 2",
       "overview": "",
       "posterPath": "/huUlN4fppFpRYolx7WoM52GJU6a.jpg",

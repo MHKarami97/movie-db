@@ -82,9 +82,108 @@
   ],
   "digitalDate": null,
   "externalIds": {
-    "imdbId": "tt37538207"
+    "imdbId": "tt37538207",
+    "wikidataId": "Q142154005"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/wHdpSwLr0wUKRyG1CGzGjPSkyrK.jpg",
+      "/5T1W9Jx9ollJkrKrBoPxy3zPHzp.jpg",
+      "/hkSoW2zNMtXQgXm4lQdWnmpx6B0.jpg",
+      "/oRDxVLgOwxPRoDzsccu0P4UDkeH.jpg",
+      "/x1KnA1P3XX02xCQIaaR8WVCV9x4.jpg",
+      "/lgLUW1GL8fs9zqibC1qhG0MGhjH.jpg",
+      "/w30ywZ2sBXIA2CS45S7J5Sd6uwp.jpg",
+      "/xVgerloQo9gtn5vG7hOgUlweRoi.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Marco Polo Constandse",
+      "Ana de la Reguera"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 39053,
+        "posterPath": "/qkJ0rB1qf62TJ6thxEVRT7Eccqn.jpg",
+        "title": "Cyrus",
+        "type": "movie"
+      },
+      {
+        "id": 1238379,
+        "posterPath": "/2JYSb2qiOSkAdCuIRmXRWBecAAr.jpg",
+        "title": "The Best You Can",
+        "type": "movie"
+      },
+      {
+        "id": 1522689,
+        "posterPath": "/bryabj342aiJaPirbcxMdS6Tde6.jpg",
+        "title": "Why Did I Get Married Again?",
+        "type": "movie"
+      },
+      {
+        "id": 100046,
+        "posterPath": "/yfecPCTuP8vNAijpjewznbKuzIu.jpg",
+        "title": "The Giant Mechanical Man",
+        "type": "movie"
+      },
+      {
+        "id": 894686,
+        "posterPath": "/feSeUyEBWUrkfbk2jO0kPVayml2.jpg",
+        "title": "How to Please a Woman",
+        "type": "movie"
+      },
+      {
+        "id": 17956,
+        "posterPath": "/5uYv11zTTa83WMWwI3B6EOZtI0Z.jpg",
+        "title": "He Said, She Said",
+        "type": "movie"
+      },
+      {
+        "id": 17106,
+        "posterPath": "/tH8olC1mCnxqqby8xdNOiy15B1q.jpg",
+        "title": "Numb",
+        "type": "movie"
+      },
+      {
+        "id": 18082,
+        "posterPath": "/Ao5ZnjodOiBcYicex6cw2b3vxLg.jpg",
+        "title": "Tired of Kissing Frogs",
+        "type": "movie"
+      },
+      {
+        "id": 22512,
+        "posterPath": "/1j3TiCXSguHi3IGumXKpQymvUKH.jpg",
+        "title": "Sex, Shame & Tears",
+        "type": "movie"
+      },
+      {
+        "id": 24071,
+        "posterPath": "/a2uqenG3BZICDrcrr49IZwoHA8Y.jpg",
+        "title": "Mumford",
+        "type": "movie"
+      },
+      {
+        "id": 14389,
+        "posterPath": "/7rL1WDYxTIPouUFDbdtcyqTyywu.jpg",
+        "title": "Danny Deckchair",
+        "type": "movie"
+      },
+      {
+        "id": 826769,
+        "posterPath": "/jQHrbzVy6ptopxqUohV6PcmmVcY.jpg",
+        "title": "Rosaline",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Itzel Lara",
+      "Adriana Pelusi"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -101,17 +200,43 @@
     }
   ],
   "id": 1611398,
-  "keywords": [],
+  "keywords": [
+    "amused",
+    "mexican comedy"
+  ],
   "languages": [
     {
       "code": "es",
       "name": "Spanish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Ana de la Reguera",
+      "Roberto Quijano",
+      "Patricia Garza"
+    ],
+    "country": "Mexico",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt37538207",
+    "plot": "A divorced woman rebuilds her life and opens up to love again. Her journey through dating apps leads to funny and unpredictable situations until she discovers self-love is most important.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjdkN2ZmYmEtOWYxZC00MzhhLTg0ZTItMjI2OWViOWQxYWFlXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "08 Jan 2026",
+    "writers": [
+      "Itzel Lara",
+      "Adriana Pelusi"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Un hombre por semana",
   "overview": "A divorced woman reconstructs her life and opens herself to love. Her search for dating apps takes her through fun and unpredictable moments to discover self-love.",
-  "popularity": 1.0626,
+  "popularity": 0.675,
   "posterPath": "/rHwOvosfDFRsjBihdh9dIHnMgbO.jpg",
+  "primaryTrailer": null,
   "rating": 7.5,
   "regionGaps": {
     "AE": {
@@ -137,7 +262,7 @@
   },
   "releaseDates": {},
   "runtime": 97,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

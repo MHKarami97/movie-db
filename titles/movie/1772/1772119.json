@@ -60,6 +60,18 @@
       "id": 1977171,
       "name": "Man Kato",
       "profilePath": "/uIEZdJFYKeAzpkxpk6EMeiiFmnY.jpg"
+    },
+    {
+      "character": "Machiko",
+      "id": 1155641,
+      "name": "Kumi Nakamura",
+      "profilePath": "/dOyAAGUaso2GUJ2kTT0rC0acNGN.jpg"
+    },
+    {
+      "character": "Tomoko Tachibana",
+      "id": 1328340,
+      "name": "Miwako Wagatsuma",
+      "profilePath": "/3K4cj2jZAoIg7wRU1FrP8MZr7vF.jpg"
     }
   ],
   "companies": [
@@ -67,6 +79,21 @@
       "id": 3033,
       "logoPath": "/AwgX2FHGJd54aSWfWJqptFvT1h.png",
       "name": "Asmik Ace"
+    },
+    {
+      "id": 39804,
+      "logoPath": "/bT7wDgMpeT7EAewYfWIHs3gWNYE.png",
+      "name": "AOI Pro."
+    },
+    {
+      "id": 11725,
+      "logoPath": "/3OZxd70DZ1LbVelmZK8mR5FIXxO.png",
+      "name": "VAP"
+    },
+    {
+      "id": 321333,
+      "logoPath": null,
+      "name": "Stonefield"
     }
   ],
   "countries": [
@@ -82,9 +109,105 @@
   "digitalDate": null,
   "externalIds": {
     "instagramId": "happylist_movie",
-    "twitterId": "happylist_movie"
+    "twitterId": "happylist_movie",
+    "wikidataId": "Q142126894"
   },
-  "fetchedAt": 1794071861044,
+  "extra": {
+    "backdrops": [
+      "/q9BpUrpTLyEr5VEivPGuxO7EP6f.jpg",
+      "/aVkrDdM37erk6sY74IgemUOYLSU.jpg",
+      "/lKauLhBHMDcYOwCGmv2unOFvYvp.jpg",
+      "/yHqjnJqyMT0W7twcAFMye1Sl29c.jpg",
+      "/7qAtAwpn4ILQhp5AKI7jNWvkI5X.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Bunji Sotoyama"
+    ],
+    "networks": [],
+    "posters": [
+      "/cGQwl5bC14DLhmVZRg631r73LXR.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 13430,
+        "posterPath": "/20lchzT4J5v8VwEIud6CicAwBoZ.jpg",
+        "title": "Always: Sunset on Third Street",
+        "type": "movie"
+      },
+      {
+        "id": 57703,
+        "posterPath": "/cnTbsvghYlN8B3vhhxPOezimOGQ.jpg",
+        "title": "Norwegian Wood",
+        "type": "movie"
+      },
+      {
+        "id": 72933,
+        "posterPath": "/5rUH6AjpySr3AYXwZbAQGCDCPNL.jpg",
+        "title": "April Story",
+        "type": "movie"
+      },
+      {
+        "id": 1422404,
+        "posterPath": "/PaWFgLV1os4yTGVMmaDgyJKPnc.jpg",
+        "title": "Tokyo Taxi",
+        "type": "movie"
+      },
+      {
+        "id": 433950,
+        "posterPath": "/laijmNN64UKXnOdtM45cTsm3Bo8.jpg",
+        "title": "Daytime Shooting Star",
+        "type": "movie"
+      },
+      {
+        "id": 479255,
+        "posterPath": "/mBGIhPYpHnxBDtFSUuesED8KH8O.jpg",
+        "title": "Tremble All You Want",
+        "type": "movie"
+      },
+      {
+        "id": 13889,
+        "posterPath": "/sxNSAUj0UyIFDccmysWfGOFCv3x.jpg",
+        "title": "Madadayo",
+        "type": "movie"
+      },
+      {
+        "id": 153,
+        "posterPath": "/3jCLmYDIIiSMPujbwygNpqdpM8N.jpg",
+        "title": "Lost in Translation",
+        "type": "movie"
+      },
+      {
+        "id": 890322,
+        "posterPath": "/p9DTpsQe0tcfZRNHPAm2vPlagmw.jpg",
+        "title": "Love Like the Falling Petals",
+        "type": "movie"
+      },
+      {
+        "id": 200145,
+        "posterPath": "/tbXzGpXL2eEQTS7ZPqBuQsAv7sR.jpg",
+        "title": "A Story of Yonosuke",
+        "type": "movie"
+      },
+      {
+        "id": 94525,
+        "posterPath": "/4omdvaOfHI438c368MRa2SPObGg.jpg",
+        "title": "A Page of Madness",
+        "type": "movie"
+      },
+      {
+        "id": 379300,
+        "posterPath": "/q4LTbdVFKx5gUoUGSm2JQelMqce.jpg",
+        "title": "Erased",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Bunji Sotoyama"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [],
   "id": 1772119,
@@ -97,8 +220,9 @@
   ],
   "originalTitle": "ハッピーリスト",
   "overview": "After spending 40 years in a psychiatric hospital he shouldn't have been in, 59-year-old Taro finds himself thrust into modern Tokyo. With the help of a young welfare officer, he begins pursuing a list of long-forgotten dreams, from swimming in the ocean to appearing in a period drama. But when a journalist investigates his mysterious lost decades, Taro must confront his past while discovering how to live again.",
-  "popularity": 2.057,
+  "popularity": 1.6235,
   "posterPath": "/cGQwl5bC14DLhmVZRg631r73LXR.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -124,7 +248,7 @@
   },
   "releaseDates": {},
   "runtime": 114,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

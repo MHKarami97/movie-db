@@ -4,14 +4,14 @@
   "companies": [
     {
       "id": 420,
-      "logoPath": "/hUzeosd33nzE5MCNsZxCGEKTXaQ.png",
+      "logoPath": "/mIkZDuulwMPzESbzF9lg3rD8CcO.png",
       "name": "Marvel Studios"
     }
   ],
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2021-01-08",
@@ -19,7 +19,55 @@
     "imdbId": "tt13650480",
     "wikidataId": "Q104193683"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/idxHH75gZ43xSEWi2OUPAEU1Qt8.jpg",
+      "/2jPv3B0ikeGjEYZKDX8vJGXJrvh.jpg",
+      "/1k9eygTrFXCh04Khr4ATdWHwV79.jpg",
+      "/wAEWZm2pSopAbqE5dQWE0ET8aR5.jpg",
+      "/27MxhhN1j6cG1t1tt7SIaucpzFI.jpg",
+      "/vnJoutpNQ8eV0QCZoLjcCyHzh26.jpg",
+      "/syC4oSdtgCYIzTMDWF0uW79m1pJ.jpg",
+      "/czdN5mrxYDhzCP83J7pFVgMkuBT.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 46,
+    "homepage": "https://www.disneyplus.com/series/wp/7YmtoS60RMH6",
+    "lastAirDate": "2023-12-15",
+    "networks": [
+      "Disney+"
+    ],
+    "posters": [
+      "/EpDuYIK81YtCUT3gH2JDpyj8Qk.jpg",
+      "/24Z6gkGBhiFw6fEMwORrMtAcE21.jpg",
+      "/jpFMdno2sXCO4R6PglMf2wCo6Xm.jpg",
+      "/rkMfMEVZFmwSEhHCMhnJbR4olTy.jpg",
+      "/tOFwHzV0nLBP1U1T7MsB8hOJRFO.jpg",
+      "/9zdVMb7GoTfdGHawcHJoaih93ko.jpg",
+      "/kaNiEZW666m4uoHJ0W3AhXBHEl6.jpg",
+      "/rP4QtA95NVjf1g3yo91jX22H9qQ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 40919,
+        "posterPath": "/NKIoLkRkP8uygZrUJeglYEKyIV.jpg",
+        "title": "Paranormal Witness",
+        "type": "tv"
+      },
+      {
+        "id": 115996,
+        "posterPath": "/rfxqHTHBOPl3Qus1OOKYMt06bx6.jpg",
+        "title": "Limitless with Chris Hemsworth",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 2,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -36,7 +84,10 @@
     }
   ],
   "id": 114695,
-  "keywords": [],
+  "keywords": [
+    "clip show",
+    "marvel cinematic universe (mcu)"
+  ],
   "languages": [
     {
       "code": "en",
@@ -75,8 +126,17 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Marvel Studios Legends",
   "overview": "Revisit the epic heroes, villains and moments from across the MCU in preparation for the stories still to come. Each dynamic segment feeds directly into the upcoming series — setting the stage for future events. This series weaves together the many threads that constitute the unparalleled Marvel Cinematic Universe.",
-  "popularity": 26.4632,
+  "popularity": 15.5309,
   "posterPath": "/EpDuYIK81YtCUT3gH2JDpyj8Qk.jpg",
+  "primaryTrailer": {
+    "key": "pydnre8h9wA",
+    "language": "en",
+    "name": "Trailer",
+    "official": true,
+    "publishedAt": "2021-08-04T20:01:59.000Z",
+    "size": 1080,
+    "type": "Teaser"
+  },
   "rating": 7.4,
   "regionGaps": {
     "AE": {
@@ -115,7 +175,7 @@
     }
   },
   "runtime": 8,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2025-06-13",
@@ -151,12 +211,15 @@
   "videos": [
     {
       "key": "pydnre8h9wA",
+      "language": "en",
       "name": "Trailer",
       "official": true,
+      "publishedAt": "2021-08-04T20:01:59.000Z",
+      "size": 1080,
       "type": "Teaser"
     }
   ],
-  "voteCount": 705,
+  "voteCount": 706,
   "watchProviders": {
     "GB": {
       "ads": [],

@@ -17,7 +17,7 @@
       "character": "",
       "id": 1122543,
       "name": "Tinatin Dalakishvili",
-      "profilePath": "/ulnFxigewurjUXWEZLLgva47XH8.jpg"
+      "profilePath": "/wm3gXhOXgZznY3G0mMlnvFhhW5i.jpg"
     },
     {
       "character": "",
@@ -69,9 +69,104 @@
   ],
   "digitalDate": null,
   "externalIds": {
-    "imdbId": "tt31014896"
+    "imdbId": "tt31014896",
+    "wikidataId": "Q104898459"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/4KGX4X8Z0HuNMKo3WM38oglgfim.jpg",
+      "/dPjh09R4SELBhvFOyFE8V0D0FQW.jpg",
+      "/kXG5AhCQtXo9YtbCknGrNOdjA3T.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Martin Kuba"
+    ],
+    "networks": [],
+    "posters": [
+      "/qARIF5IPtyr2Xsc1RRQcCajjI8d.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 171337,
+        "posterPath": "/pSXguX0FmIvRr7r85uSZW96tLut.jpg",
+        "title": "Siberian Education",
+        "type": "movie"
+      },
+      {
+        "id": 435036,
+        "posterPath": "/sMi0sz3qnj2xBdT0tfHlqnw5zIh.jpg",
+        "title": "A Crooked Somebody",
+        "type": "movie"
+      },
+      {
+        "id": 492613,
+        "posterPath": "/9kX7Yew8IHsTtBsOcktA9BEjoNo.jpg",
+        "title": "The Parts You Lose",
+        "type": "movie"
+      },
+      {
+        "id": 16056,
+        "posterPath": "/mkKSPO5CuYogooyUzRlNckoJTkd.jpg",
+        "title": "Winged Creatures",
+        "type": "movie"
+      },
+      {
+        "id": 72116,
+        "posterPath": "/4Iv7BLGEAVaU4KvAMD1hc1G6D6M.jpg",
+        "title": "No One Would Tell",
+        "type": "movie"
+      },
+      {
+        "id": 395458,
+        "posterPath": "/yqYwf0kPK2SaCWM80msl4nYK6U7.jpg",
+        "title": "Suburbicon",
+        "type": "movie"
+      },
+      {
+        "id": 19092,
+        "posterPath": "/q7CCx8aj8uME1fBa4KzTMdeWxXu.jpg",
+        "title": "Above the Rim",
+        "type": "movie"
+      },
+      {
+        "id": 31863,
+        "posterPath": "/ouL2ibaIdTMobM1CUlZxKauJBaM.jpg",
+        "title": "True Believer",
+        "type": "movie"
+      },
+      {
+        "id": 627076,
+        "posterPath": "/1XixAUZcBhdqxqkDAimbZQcLnHE.jpg",
+        "title": "Savage",
+        "type": "movie"
+      },
+      {
+        "id": 12888,
+        "posterPath": "/i4QhjdZXxdOpKOhc9kh4qqWjRWr.jpg",
+        "title": "Belly",
+        "type": "movie"
+      },
+      {
+        "id": 1128546,
+        "posterPath": "/xle6jlJ7hldgVvfXvn6WfzyYOgl.jpg",
+        "title": "Barron's Cove",
+        "type": "movie"
+      },
+      {
+        "id": 621476,
+        "posterPath": "/9HDLsZVWtGFRrXv9FMYMgfIFySk.jpg",
+        "title": "American Skin",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Martin Kuba",
+      "Marek Grajciar"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -95,10 +190,35 @@
       "name": "Russian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Gleb Kuchuk"
+    ],
+    "country": "Poland, Czech Republic, Slovakia",
+    "director": "Martin Kuba",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "imdbId": "tt31014896",
+    "language": "Ukrainian",
+    "plot": "In post-annexation Ukraine, a son's quest to uncover the truth behind his father's disappearance entangles him in a dangerous legacy of crime, betrayal, and hidden Soviet secrets.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDI5ZjVlZTEtYTQ1NC00ZGRiLWExNTYtM2U0YzQ1YTVjYWY1XkEyXkFqcGc@._V1_QL75_UY562_CR310,0,380,562_.jpg",
+    "released": "16 Nov 2026",
+    "runtimeMinutes": 168,
+    "writers": [
+      "Marek Grajciar",
+      "Martin Kuba"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Tři týdny pod mořem",
   "overview": "Ukraine after the annexation. Haunted and reckless, Mykhailo returns to bury his father, only to discover that the old man has effectively been a ghost for 20 years. Like Schrödinger's cat, he seems ready to reappear at any moment.",
-  "popularity": 1.0748,
+  "popularity": 1.6759,
   "posterPath": "/qARIF5IPtyr2Xsc1RRQcCajjI8d.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -124,8 +244,8 @@
   },
   "releaseDates": {},
   "runtime": 162,
-  "schemaVersion": 2,
-  "status": "Post Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "Three Weeks Under the Sea",

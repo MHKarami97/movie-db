@@ -60,6 +60,36 @@
       "id": 2019329,
       "name": "Alexandra Veleskevich",
       "profilePath": "/gEed0ZgMDljTcsYbBY1XB9jRFmH.jpg"
+    },
+    {
+      "character": "биологичка",
+      "id": 1666414,
+      "name": "Mariya Kunakh",
+      "profilePath": "/jyd9zd2GqaMshkXO7kmIZTKHRTH.jpg"
+    },
+    {
+      "character": "продавец-консультант",
+      "id": 6059149,
+      "name": "Агата Замятина",
+      "profilePath": "/7nOICMF9qZfr36wzGxQDMjSjcH4.jpg"
+    },
+    {
+      "character": "Школьник",
+      "id": 6124016,
+      "name": "Елисей Рыбиков",
+      "profilePath": "/fzDEnc12S3jHbIydVlFlSlCRgMj.jpg"
+    },
+    {
+      "character": "администратор",
+      "id": 6071310,
+      "name": "Валерия Рощенко",
+      "profilePath": "/jnBouci1gDjEHy7cTDwHs377rzF.jpg"
+    },
+    {
+      "character": "",
+      "id": 6146857,
+      "name": "Данила Черепенников",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -70,7 +100,7 @@
     },
     {
       "id": 213739,
-      "logoPath": null,
+      "logoPath": "/8pAb5rg62hk1O8f9PYjNNbtvRDY.png",
       "name": "Norm Production"
     }
   ],
@@ -409,7 +439,108 @@
     "imdbId": "tt3608112",
     "wikidataId": "Q16272347"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/fYzzKjM5ee1TxCcEybajZxLEB8o.jpg",
+      "/kOgU02PZjM9mYJV96Pe93JBL0ex.jpg",
+      "/9DkAKyxmfVKMpkiYXigs4PdRcU0.jpg",
+      "/8NkrVf5Zu29EpAItpAhIXvTgBLy.jpg"
+    ],
+    "creators": [
+      "Vyacheslav Dusmukhametov",
+      "Semyon Slepakov"
+    ],
+    "directors": [
+      "Mikhail Starchak"
+    ],
+    "episodesCount": 400,
+    "homepage": "http://sashatanya.tnt-online.ru",
+    "lastAirDate": "2026-06-10",
+    "networks": [
+      "TNT"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 153715,
+        "posterPath": "/7Q4QWFm2SOyjeJniHi8ncTRc2iU.jpg",
+        "title": "The Villains of Valley View",
+        "type": "tv"
+      },
+      {
+        "id": 17519,
+        "posterPath": "/a6rJyS8AI3KQemW2oOCGHl4Bw5q.jpg",
+        "title": "Zeke and Luther",
+        "type": "tv"
+      },
+      {
+        "id": 10649,
+        "posterPath": "/emKpcFHWRosNoQQGyOU0lSn8yAM.jpg",
+        "title": "The Donna Reed Show",
+        "type": "tv"
+      },
+      {
+        "id": 4453,
+        "posterPath": "/2deFhQTN01DGG2ys9tNmRRB4SsY.jpg",
+        "title": "The Hogan Family",
+        "type": "tv"
+      },
+      {
+        "id": 2685,
+        "posterPath": "/tT7C8BLZSNQJnjNCz9ZLohIHJAz.jpg",
+        "title": "Family Matters",
+        "type": "tv"
+      },
+      {
+        "id": 84915,
+        "posterPath": "/8fUg9oTNbf0Wlhv4Ww97JAdAhL4.jpg",
+        "title": "Sydney to the Max",
+        "type": "tv"
+      },
+      {
+        "id": 1530,
+        "posterPath": "/2BGjuEKFtq43P3HeYSPWcX9E5et.jpg",
+        "title": "My Three Sons",
+        "type": "tv"
+      },
+      {
+        "id": 10118,
+        "posterPath": "/5uvDdhz7Fq2OceIbmmOVpk2cSwx.jpg",
+        "title": "Father Knows Best",
+        "type": "tv"
+      },
+      {
+        "id": 5133,
+        "posterPath": "/1Tl9FH0gFmaFDyW4J3eAowMwt8O.jpg",
+        "title": "Leave It to Beaver",
+        "type": "tv"
+      },
+      {
+        "id": 194573,
+        "posterPath": "/fxJrS7cXn5hK09xDuqp7isQOFXX.jpg",
+        "title": "The Muppets Mayhem",
+        "type": "tv"
+      },
+      {
+        "id": 1759,
+        "posterPath": "/dc6sR5FWN4uX8fZENq2UTsrSg3x.jpg",
+        "title": "The Cosby Show",
+        "type": "tv"
+      },
+      {
+        "id": 1964,
+        "posterPath": "/iFjIaWr9qDKMLnnh8tHwO6Tzp6D.jpg",
+        "title": "The Jeffersons",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 10,
+    "writers": [
+      "Kirill Yarovitsyn"
+    ]
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -464,9 +595,10 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "СашаТаня",
   "overview": "Sasha and Tanya have graduated and moved out of the dormitory. They now live with their son Alyosha in their own two-room apartment in the Moscow suburb of Yuzhnoe Butovo. And, boy, are their neighbors ever weird.",
-  "popularity": 40.5396,
+  "popularity": 37.918,
   "posterPath": "/xPeTmxol8JhoOBgxngcbpO0qbnf.jpg",
-  "rating": 5.8,
+  "primaryTrailer": null,
+  "rating": 5.6,
   "regionGaps": {
     "AE": {
       "digitalDate": "2013-06-03",
@@ -504,7 +636,7 @@
     }
   },
   "runtime": 22,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2014-12-31",
@@ -602,6 +734,6 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 25,
+  "voteCount": 26,
   "watchProviders": {}
 }

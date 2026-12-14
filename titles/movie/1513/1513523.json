@@ -60,6 +60,24 @@
       "id": 4054356,
       "name": "Yvonne Curwen",
       "profilePath": null
+    },
+    {
+      "character": "Scarecrow",
+      "id": 5565171,
+      "name": "Hywel Webb",
+      "profilePath": null
+    },
+    {
+      "character": "Auntie Em",
+      "id": 2339454,
+      "name": "Jodyanne Richardson",
+      "profilePath": "/zRG5FNN3NP5tBidiJPOEsKmV6tO.jpg"
+    },
+    {
+      "character": "Toby",
+      "id": 4779786,
+      "name": "Alfie Manser",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -70,8 +88,8 @@
     },
     {
       "id": 69347,
-      "logoPath": "/s5ctDrB6DlRDhIBsrTi4zdt445k.png",
-      "name": "ITN Distribution"
+      "logoPath": "/sndsVCWCGPIov0GIS59aySOzmNI.png",
+      "name": "ITN Studios"
     }
   ],
   "countries": [
@@ -84,7 +102,103 @@
   "externalIds": {
     "imdbId": "tt35839924"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/mc9rn4pabcTA1KQh5rennAU8NHR.jpg",
+      "/w4SdYiycGk0tI7FadSrgrJU1S7F.jpg",
+      "/h4cMUHIoPACu8rUvhDhmoHwb3u2.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Louisa Warren"
+    ],
+    "networks": [],
+    "posters": [
+      "/8Ow0Jg1GOLQSK4zIVwSRD8mAM0I.jpg",
+      "/iAPGxU2Bc2AWOM6nUWWUJKkIJXr.jpg",
+      "/lCv29VdgoJgO3Jp3d07llEELvs6.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1242937,
+        "posterPath": "/nhhJkYau8nQMFgauvOudDjwj9vA.jpg",
+        "title": "The Dreadful",
+        "type": "movie"
+      },
+      {
+        "id": 482325,
+        "posterPath": "/rVQgv1nvuq3TqVuxzQRSn9w3t6e.jpg",
+        "title": "Bunnyman Vengeance",
+        "type": "movie"
+      },
+      {
+        "id": 1251717,
+        "posterPath": "/shKGDGrwqmc9x2aTJcQszoXinq0.jpg",
+        "title": "Vicious",
+        "type": "movie"
+      },
+      {
+        "id": 741613,
+        "posterPath": "/6e53nMgW5pXBMCc6AMvnXLWspFJ.jpg",
+        "title": "The Boy Behind the Door",
+        "type": "movie"
+      },
+      {
+        "id": 476299,
+        "posterPath": "/ma9gY6OikBev8MsMaeA6h2EIdGo.jpg",
+        "title": "Ghostland",
+        "type": "movie"
+      },
+      {
+        "id": 1312833,
+        "posterPath": "/janjdSMrTRGtPrI1p9uOX66jv7x.jpg",
+        "title": "A Knight's War",
+        "type": "movie"
+      },
+      {
+        "id": 814889,
+        "posterPath": "/3EpZ2ksjijmdr8BhISP03PYzNFW.jpg",
+        "title": "Never Let Go",
+        "type": "movie"
+      },
+      {
+        "id": 1020696,
+        "posterPath": "/zeiwFQzyMNp6JBwCfSspG5ZcoLp.jpg",
+        "title": "Play Dead",
+        "type": "movie"
+      },
+      {
+        "id": 1083858,
+        "posterPath": "/4c3rU9R5oYexKFWaAHAc195B0RN.jpg",
+        "title": "The Angry Black Girl and Her Monster",
+        "type": "movie"
+      },
+      {
+        "id": 1356236,
+        "posterPath": "/hBJdzKPeDaC96AzlrtMWBomYSZV.jpg",
+        "title": "Saint Catherine",
+        "type": "movie"
+      },
+      {
+        "id": 1426297,
+        "posterPath": "/ixWeYfvXT9AbfM0QPb9kwbVLbLV.jpg",
+        "title": "Play Dead",
+        "type": "movie"
+      },
+      {
+        "id": 17898,
+        "posterPath": "/52CvWYuJyWcMTPvsfcmsxaVHi7f.jpg",
+        "title": "Silver Bullet",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Tom Jolliffe"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -97,9 +211,10 @@
   "languages": [],
   "originalTitle": "Wizard of Oz: Dead Walk",
   "overview": "Dorothy is tricked into unleashing Tinman and Scarecrow into the real world only to learn their blood thirsty cravings.",
-  "popularity": 0.9877,
+  "popularity": 0.5944,
   "posterPath": "/8Ow0Jg1GOLQSK4zIVwSRD8mAM0I.jpg",
-  "rating": 4.8,
+  "primaryTrailer": null,
+  "rating": 4.9,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -127,29 +242,16 @@
       "digital": "2025-12-12"
     }
   },
-  "runtime": null,
-  "schemaVersion": 2,
+  "runtime": 94,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Follow the yellow brick bloodsoaked road",
   "theatricalDate": null,
   "title": "Wizard of Oz: Dead Walk",
   "translations": {},
   "type": "movie",
-  "videos": [
-    {
-      "key": "Gt5SWRUixSo",
-      "name": "THE WIZARD OF OZ: THE DEAD WALK (2025) Official Trailer (HD)",
-      "official": false,
-      "type": "Trailer"
-    },
-    {
-      "key": "93WSUaeuvYk",
-      "name": "Wrong Video please delete",
-      "official": true,
-      "type": "Bloopers"
-    }
-  ],
-  "voteCount": 6,
+  "videos": [],
+  "voteCount": 7,
   "watchProviders": {
     "GB": {
       "ads": [
@@ -204,11 +306,6 @@
           "id": 538,
           "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
           "name": "Plex"
-        },
-        {
-          "id": 2077,
-          "logoPath": "/1gC0K43JMyMtVpqczxvwBp0pkxn.png",
-          "name": "Plex Channel"
         },
         {
           "id": 73,

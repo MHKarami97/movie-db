@@ -377,25 +377,45 @@
     ]
   },
   "externalIds": {},
-  "fetchedAt": 1795117855725,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 8,
+    "networks": [],
+    "posters": [],
+    "recommendations": [],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [],
   "id": 342601,
   "keywords": [],
   "languages": [],
-  "lastEpisodeToAir": null,
+  "lastEpisodeToAir": {
+    "airDate": "2026-12-17",
+    "episodeNumber": 5,
+    "id": 8145921,
+    "name": "Episode 5",
+    "overview": "",
+    "seasonNumber": 1
+  },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-19",
-    "episodeNumber": 1,
-    "id": 8145906,
-    "name": "Episode 1",
+    "airDate": "2026-12-24",
+    "episodeNumber": 6,
+    "id": 8145923,
+    "name": "Episode 6",
     "overview": "",
     "seasonNumber": 1
   },
   "originalTitle": "De Chofer a Rey de la Guerra",
   "overview": "",
-  "popularity": 0.0955,
+  "popularity": 0.602,
   "posterPath": "/qibTaEXigpoQ0RmDPpZM6nstbAs.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -434,7 +454,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2026-11-19",

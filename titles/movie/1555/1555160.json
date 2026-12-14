@@ -29,14 +29,107 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-03-24",
   "externalIds": {
     "imdbId": "tt39901552"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/n4BGfw8qiQCUVSLV9Grx0U1VP5e.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Stephen Kessler",
+      "Seth Barrish"
+    ],
+    "homepage": "https://www.netflix.com/title/81969837",
+    "networks": [],
+    "posters": [
+      "/LWFJ6K3FF9G04z1Ntq9SigLMjt.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 1417677,
+        "posterPath": "/vBdVi94tI9AH3oNgNtVuHc6vYu7.jpg",
+        "title": "Bill Burr: Drop Dead Years",
+        "type": "movie"
+      },
+      {
+        "id": 1312150,
+        "posterPath": "/u54OhdSaaLBh02Y4Nf5cETkh8Ku.jpg",
+        "title": "Ricky Gervais: Mortality",
+        "type": "movie"
+      },
+      {
+        "id": 624932,
+        "posterPath": "/onTLKNYvTQ7f86LQZEj6EAUmpjt.jpg",
+        "title": "Dave Chappelle: Sticks & Stones",
+        "type": "movie"
+      },
+      {
+        "id": 879540,
+        "posterPath": "/lSK4iExkkVnrA8iPxZwbs8IfnUy.jpg",
+        "title": "Dave Chappelle: The Closer",
+        "type": "movie"
+      },
+      {
+        "id": 474155,
+        "posterPath": "/pm1Zkg1cAKSGtTb0mxTylNUazxM.jpg",
+        "title": "Marc Maron: Too Real",
+        "type": "movie"
+      },
+      {
+        "id": 435351,
+        "posterPath": "/wuhQu9Bqh4DKnlzPIjGhve7EzHk.jpg",
+        "title": "Neal Brennan: 3 Mics",
+        "type": "movie"
+      },
+      {
+        "id": 1244705,
+        "posterPath": "/qiLCOoJoMrheVzbgrurjp57upf8.jpg",
+        "title": "Adam Sandler: Love You",
+        "type": "movie"
+      },
+      {
+        "id": 442087,
+        "posterPath": "/j6U5qW82Cw2ugeoljgWAmB0MR8U.jpg",
+        "title": "Mike Birbiglia: Thank God for Jokes",
+        "type": "movie"
+      },
+      {
+        "id": 1262852,
+        "posterPath": "/5ntu2EZsk1HDaV7OjhZJT7OumSt.jpg",
+        "title": "Jimmy Carr: Natural Born Killer",
+        "type": "movie"
+      },
+      {
+        "id": 1215439,
+        "posterPath": "/AfRIwykHu9taHgq9DHktdwVLmWC.jpg",
+        "title": "Dave Chappelle: The Dreamer",
+        "type": "movie"
+      },
+      {
+        "id": 1023901,
+        "posterPath": "/8Ui3E8F1i91YZaQ4UVf9v7ASaEf.jpg",
+        "title": "Hasan Minhaj: The King's Jester",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jeff Ross"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -49,17 +142,50 @@
     }
   ],
   "id": 1555160,
-  "keywords": [],
+  "keywords": [
+    "one-man show",
+    "stand-up comedy",
+    "filmed play"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Jeffrey Ross"
+    ],
+    "country": "United States",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt39901552",
+    "language": "English",
+    "released": "24 Mar 2026",
+    "runtimeMinutes": 90,
+    "writers": [
+      "Seth Barrish",
+      "Jeffrey Ross"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Jeff Ross: Take a Banana for the Ride",
   "overview": "Making his Broadway debut, legendary comic Jeff Ross turns the spotlight on himself in a one-man show that is as heartfelt as it is hilarious.",
-  "popularity": 1.3073,
+  "popularity": 0.9586,
   "posterPath": "/LWFJ6K3FF9G04z1Ntq9SigLMjt.jpg",
+  "primaryTrailer": {
+    "key": "xR_Ap5NFqno",
+    "language": "en",
+    "name": "Trailer",
+    "official": true,
+    "publishedAt": "2026-03-20",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 5.9,
   "regionGaps": {
     "AE": {
@@ -89,7 +215,7 @@
     }
   },
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -99,8 +225,11 @@
   "videos": [
     {
       "key": "xR_Ap5NFqno",
+      "language": "en",
       "name": "Trailer",
       "official": true,
+      "publishedAt": "2026-03-20",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

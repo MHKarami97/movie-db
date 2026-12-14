@@ -60,6 +60,18 @@
       "id": 3162815,
       "name": "Salomé Marchal",
       "profilePath": null
+    },
+    {
+      "character": "Booster",
+      "id": 3156723,
+      "name": "Loïc Giorgi",
+      "profilePath": "/g20OwAemTjaPhwOEKS5GkDZ6Dew.jpg"
+    },
+    {
+      "character": "L'Amiral",
+      "id": 1856318,
+      "name": "Patrick Cottet-Moine",
+      "profilePath": "/QL9SIfwn9h42ETGkh43y0BCL8O.jpg"
     }
   ],
   "companies": [
@@ -159,7 +171,115 @@
     "twitterId": "FortBoyardFR",
     "wikidataId": "Q92096"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/PQjLD1jtXiStEmWjcuFk8TJwHd.jpg",
+      "/vj5UkNjfPC1AC2ES1daJb64RWD8.jpg",
+      "/asYXmi1UD73Hsifepa2WxX7OCuE.jpg",
+      "/ugapVISwtRv9C2VKSeP4DYTpLB2.jpg",
+      "/hzMgvD7px8sl9bCXBffKUR4JIHb.jpg",
+      "/3qucXSEs5WzVG6lq60DDjBFlQra.jpg",
+      "/n9OuglJER8c02PfiQIAMiwILTSV.jpg",
+      "/uHkyGwyxBLRbTSaKJcTMaUEO9k2.jpg"
+    ],
+    "creators": [
+      "Jacques Antoine",
+      "Jean-Pierre Mitrecey",
+      "Pierre Launais"
+    ],
+    "directors": [
+      "Patricia Rimond Des Anges"
+    ],
+    "episodesCount": 404,
+    "homepage": "https://fortboyard.tv/",
+    "lastAirDate": "2026-08-29",
+    "networks": [
+      "France 2"
+    ],
+    "posters": [
+      "/nFQyP89WGXtsDeD7ShiERRZ0kVy.jpg",
+      "/tFk8sKeCZ29n7KmbsgyzhZLUCZ2.jpg",
+      "/dpRNnuFoxlLr2mD9k0txO1N3rFg.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 69886,
+        "posterPath": "/fTyEg49HD4ekxdgYtcIL9pw2gfB.jpg",
+        "title": "Ultimate Beastmaster",
+        "type": "tv"
+      },
+      {
+        "id": 2778,
+        "posterPath": "/4S36URhKU4sBL1gC2B5UxmTlZMl.jpg",
+        "title": "Wheel of Fortune",
+        "type": "tv"
+      },
+      {
+        "id": 11057,
+        "posterPath": "/6NLLNOpoNxXzmWj3XHPzGpVSkFo.jpg",
+        "title": "Scrapheap Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 94064,
+        "posterPath": "/cuRaXy34MGIxKa8VzG5QQcQUXp6.jpg",
+        "title": "LEGO Masters",
+        "type": "tv"
+      },
+      {
+        "id": 88754,
+        "posterPath": "/cS3fgG76OB4f9cjxdAaoB3l6aXR.jpg",
+        "title": "LEGO Masters",
+        "type": "tv"
+      },
+      {
+        "id": 1022,
+        "posterPath": "/qa9XO8X9t5htchvgR54g3aBUEbW.jpg",
+        "title": "Nickelodeon GUTS",
+        "type": "tv"
+      },
+      {
+        "id": 363,
+        "posterPath": "/7P72UBzxHyjLoI1NMMj9O1Fl6mr.jpg",
+        "title": "Legends of the Hidden Temple",
+        "type": "tv"
+      },
+      {
+        "id": 104999,
+        "posterPath": "/wvEISymvZ9qc2cgQuhQAifYPilU.jpg",
+        "title": "Floor Is Lava",
+        "type": "tv"
+      },
+      {
+        "id": 61120,
+        "posterPath": "/Au3cmwMLwmlvqe8a611Z0KYZ0Ho.jpg",
+        "title": "Running Wild with Bear Grylls",
+        "type": "tv"
+      },
+      {
+        "id": 1508,
+        "posterPath": "/iisHVZ6we56PE4BcV1csB46SbiG.jpg",
+        "title": "Dancing with the Stars",
+        "type": "tv"
+      },
+      {
+        "id": 133723,
+        "posterPath": "/tEHHfzqHnfNJUp4L30wQeYl2xRo.jpg",
+        "title": "Harry Potter: Hogwarts Tournament of Houses",
+        "type": "tv"
+      },
+      {
+        "id": 2912,
+        "posterPath": "/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
+        "title": "Jeopardy!",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 37,
+    "writers": []
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [
     {
@@ -176,7 +296,12 @@
     }
   ],
   "id": 3752,
-  "keywords": [],
+  "keywords": [
+    "game show",
+    "challenge",
+    "endurance",
+    "strength"
+  ],
   "languages": [
     {
       "code": "fr",
@@ -217,9 +342,10 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "Fort Boyard",
   "overview": "A game show set and filmed on the real Fort Boyard in France. The contestants have to complete in physical and endurance challenges to win prize money.",
-  "popularity": 47.565,
+  "popularity": 25.0418,
   "posterPath": "/nFQyP89WGXtsDeD7ShiERRZ0kVy.jpg",
-  "rating": 7.5,
+  "primaryTrailer": null,
+  "rating": 7.3,
   "regionGaps": {
     "AE": {
       "digitalDate": "1990-07-07",
@@ -257,7 +383,7 @@
     }
   },
   "runtime": 130,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1995-10-28",
@@ -571,6 +697,6 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 31,
+  "voteCount": 33,
   "watchProviders": {}
 }

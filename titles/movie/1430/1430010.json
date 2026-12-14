@@ -80,7 +80,96 @@
     "imdbId": "tt12299946",
     "wikidataId": "Q141949164"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/dtnOzrajpAzudGRahzEaFHRL2tF.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Claudia Estrada Tarascó"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 43920,
+        "posterPath": "/btkq5xE0GrHzdl8I49OGTUmCPYL.jpg",
+        "title": "Dog Pound",
+        "type": "movie"
+      },
+      {
+        "id": 15697,
+        "posterPath": "/iSlddodPAnPuRPr7Cc8AYvaNHSR.jpg",
+        "title": "Jailhouse Rock",
+        "type": "movie"
+      },
+      {
+        "id": 1155828,
+        "posterPath": "/ig5ju3Tt56UGoBrc6IlkUS6ahfE.jpg",
+        "title": "Sing Sing",
+        "type": "movie"
+      },
+      {
+        "id": 13633,
+        "posterPath": "/5nHZ3wflOifKJMUcTCw0isKhmCv.jpg",
+        "title": "Bad Boys",
+        "type": "movie"
+      },
+      {
+        "id": 18533,
+        "posterPath": "/6diyyGIbBNiANsdIaCGtyv4IofR.jpg",
+        "title": "Bronson",
+        "type": "movie"
+      },
+      {
+        "id": 6535,
+        "posterPath": "/pT5BkLuOXhUXB2W1mOhQFVj3yB5.jpg",
+        "title": "Talk to Me",
+        "type": "movie"
+      },
+      {
+        "id": 371462,
+        "posterPath": "/l8bHUNWu1EMvVV5LGcdWFSUwJay.jpg",
+        "title": "Mammal",
+        "type": "movie"
+      },
+      {
+        "id": 645886,
+        "posterPath": "/1b3dNFDuE7i05TJlXrIC571yR01.jpg",
+        "title": "The Unforgivable",
+        "type": "movie"
+      },
+      {
+        "id": 14882,
+        "posterPath": "/gHu64aEbNpkKM8Hh2NFDu45y3B6.jpg",
+        "title": "Hounddog",
+        "type": "movie"
+      },
+      {
+        "id": 9791,
+        "posterPath": "/2OUOg9Pf5dZZr5RufM5liA4IUVK.jpg",
+        "title": "Animal Factory",
+        "type": "movie"
+      },
+      {
+        "id": 481,
+        "posterPath": "/aIGNKsJFfaxIOtxjcLT0uy1HBLU.jpg",
+        "title": "7 Virgins",
+        "type": "movie"
+      },
+      {
+        "id": 1600028,
+        "posterPath": "/heC13pt4SV7y3HF5lWNzf0u729j.jpg",
+        "title": "A Father's Miracle",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Claudia Estrada Tarascó"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -89,7 +178,11 @@
     }
   ],
   "id": 1430010,
-  "keywords": [],
+  "keywords": [
+    "solidarity",
+    "juvenile detention center",
+    "urban music"
+  ],
   "languages": [
     {
       "code": "es",
@@ -98,7 +191,7 @@
   ],
   "originalTitle": "Salen las lobas",
   "overview": "Luna, a misunderstood teenager, is accused of abuse by her own father and locked up in a juvenile detention center to await her final hearing. When her passion for urban music begins to catch the attention of her fellow inmates, she glimpses a different way to survive on the inside.",
-  "popularity": 0.6981,
+  "popularity": 0.8174,
   "posterPath": "/5IFDmqIFPWefoqEtb9ETbXIRb9l.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -126,7 +219,7 @@
   },
   "releaseDates": {},
   "runtime": 94,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

@@ -60,6 +60,42 @@
       "id": 6440810,
       "name": "Roger Longhurst",
       "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 995420,
+      "name": "Rachel Klein",
+      "profilePath": null
+    },
+    {
+      "character": "Fliteboarder",
+      "id": 6440813,
+      "name": "Dave Hipgrave",
+      "profilePath": null
+    },
+    {
+      "character": "Edith",
+      "id": 3528729,
+      "name": "Carla Thexton",
+      "profilePath": null
+    },
+    {
+      "character": "Jaxtynn",
+      "id": 3235538,
+      "name": "Sebastien Skubala",
+      "profilePath": "/QxPV8ndgUmH4FS0Kk6tySO1mVS.jpg"
+    },
+    {
+      "character": "Adrian double",
+      "id": 6440819,
+      "name": "Hayden Lawson",
+      "profilePath": null
+    },
+    {
+      "character": "Gary",
+      "id": 2992729,
+      "name": "Garth Edwards",
+      "profilePath": "/ApIgVxhfMtXDGTkYmJBQ7zM65uQ.jpg"
     }
   ],
   "companies": [
@@ -84,7 +120,103 @@
   "externalIds": {
     "imdbId": "tt34984613"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/iX0p4Kc6ZQ3YlXD9XPbKq99a8XQ.jpg",
+      "/zFkvtQvwffn2Cgd0gXDymNnWzZA.jpg",
+      "/wMTt4p2sEJOABsK8ddjKW3O0unu.jpg",
+      "/7gSA4UwjXtyERJKY6HIe1oYI0mW.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Christine Luby"
+    ],
+    "networks": [],
+    "posters": [
+      "/qpnJSPZxdr307Dn7dvKdEYMjbRG.jpg",
+      "/ngppPWuXyshORCHSZMUmo5geVii.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 803104,
+        "posterPath": "/mpwXOeSSQdBjUpyQqf6YHYbSTFO.jpg",
+        "title": "Sex Appeal",
+        "type": "movie"
+      },
+      {
+        "id": 16899,
+        "posterPath": "/1VO09so985ZSbEj0JnuebHMqTip.jpg",
+        "title": "Easy Virtue",
+        "type": "movie"
+      },
+      {
+        "id": 27307,
+        "posterPath": "/hm2sHodii3Av5OLRKFr1m3hdPzw.jpg",
+        "title": "How I Got Into College",
+        "type": "movie"
+      },
+      {
+        "id": 30528,
+        "posterPath": "/qMAvEXDLLhIKJzCSiMUgn1ypsO4.jpg",
+        "title": "Bye Bye Love",
+        "type": "movie"
+      },
+      {
+        "id": 24621,
+        "posterPath": "/mdn6NwGZChgaSuWHQzYKYO1KBL6.jpg",
+        "title": "Chasing Papi",
+        "type": "movie"
+      },
+      {
+        "id": 43096,
+        "posterPath": "/i4aRCd5sRzYLb3TLm8iiUN0iJTr.jpg",
+        "title": "Gidget",
+        "type": "movie"
+      },
+      {
+        "id": 55302,
+        "posterPath": "/jhTusqXqn2lTB9In49Y3UmWliz3.jpg",
+        "title": "Relative Values",
+        "type": "movie"
+      },
+      {
+        "id": 305342,
+        "posterPath": "/qnGl6lcpZEJ4L9e24FSfcCCTd95.jpg",
+        "title": "Dean",
+        "type": "movie"
+      },
+      {
+        "id": 201086,
+        "posterPath": "/xuRAyIUJmgXwI1ba06AxYBAQMTc.jpg",
+        "title": "Cuban Fury",
+        "type": "movie"
+      },
+      {
+        "id": 800301,
+        "posterPath": "/uJJYCo87r6qtsaTRENatoYuE9pI.jpg",
+        "title": "What's Love Got to Do with It?",
+        "type": "movie"
+      },
+      {
+        "id": 1618945,
+        "posterPath": "/9wBzRaeWfELNOPmcvOVTmB3kDEl.jpg",
+        "title": "Yoh! Bestie",
+        "type": "movie"
+      },
+      {
+        "id": 432789,
+        "posterPath": "/r7tDHGsFzHY0YBCaaNctvAxZhpc.jpg",
+        "title": "The Incredible Jessica James",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Ansley Gordon",
+      "Adam C. Sherer"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -106,7 +238,7 @@
   ],
   "originalTitle": "You, Always",
   "overview": "Ethan is a devoted best friend who soon realises he has long been in love with Dr Jen Bell. However, Jen’s world is turned upside down by the arrival of a charismatic author named Patrick.",
-  "popularity": 0.9018,
+  "popularity": 1.0015,
   "posterPath": "/qpnJSPZxdr307Dn7dvKdEYMjbRG.jpg",
   "primaryTrailer": {
     "key": "6Zw1ufAF5Cw",
@@ -146,7 +278,7 @@
     }
   },
   "runtime": 93,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

@@ -88,7 +88,97 @@
     "imdbId": "tt39045046",
     "wikidataId": "Q140635592"
   },
-  "fetchedAt": 1794596645770,
+  "extra": {
+    "backdrops": [
+      "/fLCqYQi6n0gtJHED6pUmGv1pJs4.jpg",
+      "/1WdNPBnj3LWuCFvcQJfK4KTXYZf.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Giorgio Amato"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 419522,
+        "posterPath": "/zI0jYXFdiG9jram9yWSadttUyxB.jpg",
+        "title": "Ignorance Is Bliss",
+        "type": "movie"
+      },
+      {
+        "id": 25606,
+        "posterPath": "/elGj4wK8fz5NT0weWitmfGizpr8.jpg",
+        "title": "Fantozzi",
+        "type": "movie"
+      },
+      {
+        "id": 57998,
+        "posterPath": "/x6KPHqA8MUw1JYQ8u6qGNM5z3WI.jpg",
+        "title": "Totòtruffa '62",
+        "type": "movie"
+      },
+      {
+        "id": 606562,
+        "posterPath": "/iDMEwUG80avoWoQ85ge6VoVyCrv.jpg",
+        "title": "The Most Beautiful Day in the World",
+        "type": "movie"
+      },
+      {
+        "id": 82114,
+        "posterPath": "/4LMtB7ogDvx2ywRbzjZARLHQ6V1.jpg",
+        "title": "Goodnight, Ladies and Gentlemen",
+        "type": "movie"
+      },
+      {
+        "id": 42414,
+        "posterPath": "/ixC9mNfY9PhFda4RaE1mLTGRcgm.jpg",
+        "title": "Roaring Years",
+        "type": "movie"
+      },
+      {
+        "id": 399896,
+        "posterPath": "/24X7BJzbgjYWKZBIsajJuR5ec5G.jpg",
+        "title": "Class Rank",
+        "type": "movie"
+      },
+      {
+        "id": 58191,
+        "posterPath": "/uF1o872Shzi4JdxzgkSLJ1lNwOf.jpg",
+        "title": "He's Worse than Me",
+        "type": "movie"
+      },
+      {
+        "id": 614427,
+        "posterPath": "/cK33UaL11OcrRPlyhTaEmQERfRd.jpg",
+        "title": "Three Perfect Daughters",
+        "type": "movie"
+      },
+      {
+        "id": 32480,
+        "posterPath": "/ew6UD5tZhADSctIhkbN9RSoyBVv.jpg",
+        "title": "The Marquis of Grillo",
+        "type": "movie"
+      },
+      {
+        "id": 64958,
+        "posterPath": "/8bfHpLZokeVHfY3UsUk0bmVI2bx.jpg",
+        "title": "Totò, Peppino e le fanatiche",
+        "type": "movie"
+      },
+      {
+        "id": 26285,
+        "posterPath": "/axZDc4lmjlQTiInmoVye2Ad1qSK.jpg",
+        "title": "Fantozzi Still Suffers",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Giorgio Amato"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -104,11 +194,38 @@
       "name": "Italian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Angela Finocchiaro",
+      "Giorgio Tirabassi",
+      "Antonio Gerardi"
+    ],
+    "country": "Italy",
+    "director": "Giorgio Amato",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt39045046",
+    "imdbRating": 5.2,
+    "imdbVotes": 17,
+    "language": "Italian",
+    "plot": "The Honorable Renata Innocenti is running for Minister of Education if her coalition wins the elections. On the evening of the vote count, the MP and her team gather at her home to await the results.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTQ3ZDQ0Y2YtMTU1OC00NTNjLWJmMmUtMzQ2MzdlZTI2MDMzXkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "released": "09 Jul 2026",
+    "runtimeMinutes": 85,
+    "writers": [
+      "Giorgio Amato"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Election Day",
   "overview": "On the election night that will decide her political fate, MP Renata Innocenti sees her career teetering on the brink of ruin when her partner becomes the center of a massive media scandal. Amidst family tensions and political chaos, Renata must fight to save everything she has built.",
-  "popularity": 1.0346,
+  "popularity": 0.8494,
   "posterPath": "/lYndI3wlV6QD1HGuEVUihAUkBsi.jpg",
-  "rating": 7.1,
+  "primaryTrailer": null,
+  "rating": 5.7,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -133,7 +250,7 @@
   },
   "releaseDates": {},
   "runtime": 100,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -141,6 +258,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 5,
+  "voteCount": 13,
   "watchProviders": {}
 }

@@ -79,7 +79,99 @@
     "imdbId": "tt39382762",
     "twitterId": "patlabor0810"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/rN32BMzoVjWdDZEAwgvafWTITml.jpg"
+    ],
+    "collection": "Patlabor EZY Collection",
+    "creators": [],
+    "directors": [
+      "Kozo Kaiho"
+    ],
+    "networks": [],
+    "posters": [
+      "/dUI22PVdHqYyvN8K8eRR5tzkGNb.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 16402,
+        "posterPath": "/zgitZmF0cejES0dyuS7ZGvJ8NEQ.jpg",
+        "title": "Patlabor WXIII the Movie",
+        "type": "movie"
+      },
+      {
+        "id": 62961,
+        "posterPath": "/yD7lwQ1bzPpDbqKuALpu8GANAyx.jpg",
+        "title": "Metal Skin Panic MADOX-01",
+        "type": "movie"
+      },
+      {
+        "id": 857862,
+        "posterPath": "/AehyZFGm68ep76b81IbLJ1EJ5ot.jpg",
+        "title": "EVANGELION: DEATH (TRUE)²",
+        "type": "movie"
+      },
+      {
+        "id": 14572,
+        "posterPath": "/aB7HCqsA3d2TkAoTkiy7sioJZJ9.jpg",
+        "title": "Patlabor 2: The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 14571,
+        "posterPath": "/dp3CNNo7Oj704cQKiwM4MJqlW0I.jpg",
+        "title": "Patlabor: The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 39230,
+        "posterPath": "/lXeLWEuUV5dVIhHmQt5z5RyawT4.jpg",
+        "title": "Mobile Suit Gundam III: Encounters in Space",
+        "type": "movie"
+      },
+      {
+        "id": 347187,
+        "posterPath": "/4eNsnGy5zwzn0ro4BOv5rHfwhAV.jpg",
+        "title": "Code Geass: Akito the Exiled 4: Memories of Hatred",
+        "type": "movie"
+      },
+      {
+        "id": 212161,
+        "posterPath": "/oyklF3LHto3jdwrVmQaze5Q3EDM.jpg",
+        "title": "Code Geass: Akito the Exiled 2: The Wyvern Divided",
+        "type": "movie"
+      },
+      {
+        "id": 71172,
+        "posterPath": "/E3RT3f8oOuPS2pMhgH47TKBPgu.jpg",
+        "title": "Gintama: The Movie",
+        "type": "movie"
+      },
+      {
+        "id": 269650,
+        "posterPath": "/yISvzOlV0x1D667oRcUBxxDR0LZ.jpg",
+        "title": "Appleseed Alpha",
+        "type": "movie"
+      },
+      {
+        "id": 347200,
+        "posterPath": "/n7ajLedWF7AFMwkUVXhowNZG3cA.jpg",
+        "title": "Code Geass: Akito the Exiled 3: The Brightness Falls",
+        "type": "movie"
+      },
+      {
+        "id": 409421,
+        "posterPath": "/t8OJk3vIQDyAaCaRWPXRJubPNsT.jpg",
+        "title": "BLAME!",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Kazunori Ito"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -96,17 +188,43 @@
     }
   ],
   "id": 1633794,
-  "keywords": [],
+  "keywords": [
+    "police",
+    "mecha",
+    "anime"
+  ],
   "languages": [
     {
       "code": "ja",
       "name": "Japanese"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Kikunosuke Toya",
+      "Sumire Uesaka"
+    ],
+    "country": "Japan",
+    "director": "Yutaka Izubuchi",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Animation",
+      "Sci-Fi"
+    ],
+    "imdbId": "tt39382762",
+    "language": "Japanese",
+    "writers": [
+      "Kazunori Itô",
+      "Yutaka Izubuchi",
+      "Mamoru Oshii"
+    ],
+    "year": "2027"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "機動警察パトレイバー EZY　File 3",
   "overview": "The third of a 3-part theatrical series taking place in 2036, 38 years after the events of Patlabor on Television and The New Files.",
-  "popularity": 1.9785,
-  "posterPath": "/su5WzSwbvJMe0iqcVMhtrGLpWxM.jpg",
+  "popularity": 3.3826,
+  "posterPath": "/dUI22PVdHqYyvN8K8eRR5tzkGNb.jpg",
   "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
@@ -133,7 +251,7 @@
   },
   "releaseDates": {},
   "runtime": 48,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,

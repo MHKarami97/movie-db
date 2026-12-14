@@ -30,7 +30,103 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Pramot Numsinlark"
+    ],
+    "networks": [],
+    "posters": [
+      "/jurDlYvNxtINIdpSoSG45fvUDzW.jpg",
+      "/q61fHxkSVOeaKuQbrYWZruhYx6g.jpg",
+      "/vLueIy8YOeqaQ4aPhvirLtKl9ym.jpg",
+      "/om9XinT0A9mkMkA69udt2H38gEx.jpg",
+      "/a67B59WevBdM53bhAV67qOqmEej.jpg",
+      "/aoQFSJyb2EM8aQNcPlr787WNeu.jpg",
+      "/kAZwXKGc0pXfegC0Ss43AiMmnzb.jpg",
+      "/js0QANZ0pAO3ZugVOuiPJ0jFLp.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 758724,
+        "posterPath": "/2DFkiExCtXcmpepQiLgkSQhxZu8.jpg",
+        "title": "The Cellar",
+        "type": "movie"
+      },
+      {
+        "id": 46633,
+        "posterPath": "/amBBh5so2NUrUdWMFf6kWlQIAav.jpg",
+        "title": "Ghostwatch",
+        "type": "movie"
+      },
+      {
+        "id": 2637,
+        "posterPath": "/z2PiOTyjbCOnMHY2QJdq3I4jU44.jpg",
+        "title": "The Mothman Prophecies",
+        "type": "movie"
+      },
+      {
+        "id": 387399,
+        "posterPath": "/igBeJLSb6bt1cSqd4ndWnKCdi4w.jpg",
+        "title": "We Go On",
+        "type": "movie"
+      },
+      {
+        "id": 480733,
+        "posterPath": "/7XxXYgak0oUhYx8fc0xv6n7dvJ7.jpg",
+        "title": "Butterfly Kisses",
+        "type": "movie"
+      },
+      {
+        "id": 16372,
+        "posterPath": "/idqvLBmlEHUITMnQ0EJ6Yb5TpVw.jpg",
+        "title": "The Innocents",
+        "type": "movie"
+      },
+      {
+        "id": 40387,
+        "posterPath": "/uuWf1nMHYkKegwJB0iOzbPuiKkO.jpg",
+        "title": "Night Watch",
+        "type": "movie"
+      },
+      {
+        "id": 63197,
+        "posterPath": "/lDmIqn0HJDjQJZDZaofuyaAnw2X.jpg",
+        "title": "Megan Is Missing",
+        "type": "movie"
+      },
+      {
+        "id": 16093,
+        "posterPath": "/9ddPGH7kMe81xznwIKCt17VFUPi.jpg",
+        "title": "Carnival of Souls",
+        "type": "movie"
+      },
+      {
+        "id": 521531,
+        "posterPath": "/3B2twt8I02cLAPHG6dkDpTFbgz5.jpg",
+        "title": "Followed",
+        "type": "movie"
+      },
+      {
+        "id": 21766,
+        "posterPath": "/d20Sxlt4JqZFiQFZnay7rih3OCY.jpg",
+        "title": "Dorm",
+        "type": "movie"
+      },
+      {
+        "id": 13151,
+        "posterPath": "/7EdvFUGvT5Pn8rUFRKCrdUzNthf.jpg",
+        "title": "Scooby-Doo on Zombie Island",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Pramot Numsinlark"
+    ]
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [
     {
@@ -47,7 +143,30 @@
     }
   ],
   "id": 1550863,
-  "keywords": [],
+  "keywords": [
+    "monster",
+    "brother",
+    "paranormal phenomena",
+    "haunting",
+    "sister",
+    "mockumentary",
+    "y2k",
+    "psychological thriller",
+    "ghost",
+    "found footage",
+    "folklore",
+    "psychological disorders",
+    "psychological terror",
+    "2000s",
+    "road",
+    "psychological mystery",
+    "psychological horror",
+    "mystic forrest",
+    "psychological drama",
+    "haunted forrest",
+    "analog horror",
+    "psychological obsession"
+  ],
   "languages": [
     {
       "code": "th",
@@ -56,8 +175,9 @@
   ],
   "originalTitle": "Kumlan",
   "overview": "This is footage recorded in 2005 and released years later. It concerns a low-budget paranormal show that was investigating the possible existence of a mysterious creature from local folklore in the forests of Thailand.",
-  "popularity": 0.7125,
+  "popularity": 1.0264,
   "posterPath": "/jurDlYvNxtINIdpSoSG45fvUDzW.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -83,8 +203,8 @@
   },
   "releaseDates": {},
   "runtime": 60,
-  "schemaVersion": 2,
-  "status": "In Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "This is the last footage",
   "theatricalDate": null,
   "title": "KUMLAN",

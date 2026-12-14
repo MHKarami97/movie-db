@@ -133,7 +133,112 @@
     "imdbId": "tt0448300",
     "wikidataId": "Q7576953"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/1UbrBHNAyX5KRGKXlVFJEoR2sgX.jpg",
+      "/xEw9wWqxQ25VnV4KuX1vg8vkgow.jpg",
+      "/jNWnljFal5XfSomGivoniIuu1nM.jpg",
+      "/hX1spDOdfkqjRgh3RH6W8hMNmPx.jpg",
+      "/tshfXiFEXcMuLCdj4DcuxZhuz5T.jpg",
+      "/aIqdqhsuNC4bYNfzomsbFHchqdW.jpg",
+      "/mj62fH2DgppNaHOqCrsizYEnUGm.jpg",
+      "/khObaHpGLpZ2SWydyQtdfbnkSiJ.jpg"
+    ],
+    "creators": [
+      "Adam Hills"
+    ],
+    "directors": [],
+    "episodesCount": 368,
+    "homepage": "https://iview.abc.net.au/show/spicks-and-specks",
+    "lastAirDate": "2026-09-23",
+    "networks": [
+      "ABC TV"
+    ],
+    "posters": [
+      "/tZYdnKd3sxg2RkPcAr7YZ0s3CBw.jpg",
+      "/lRMsi9tohM6Twyr1cFeYXQe0oJ5.jpg",
+      "/lQ7z58KIsPDWVDEbo5Bt8Zza3z1.jpg",
+      "/vCvWnOd26JPKRkXQpe8HIcqVDzk.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1847,
+        "posterPath": "/ez0fX5nA68BJWL8jfP6dYr5WrcL.jpg",
+        "title": "Never Mind the Buzzcocks",
+        "type": "tv"
+      },
+      {
+        "id": 26663,
+        "posterPath": "/A9T7xSQFnlxFgZkqC4lmHYPXhq4.jpg",
+        "title": "What's My Line?",
+        "type": "tv"
+      },
+      {
+        "id": 11089,
+        "posterPath": "/gewfnFndT4mgtgR3zPrGLsBTdZE.jpg",
+        "title": "Mock the Week",
+        "type": "tv"
+      },
+      {
+        "id": 816,
+        "posterPath": "/7WvedcEWVqN1qIohEDiMau8i4f3.jpg",
+        "title": "Shooting Stars",
+        "type": "tv"
+      },
+      {
+        "id": 3269,
+        "posterPath": "/bSUa3Jg437IJjjC2I785mQvMeQM.jpg",
+        "title": "Whose Line Is It Anyway?",
+        "type": "tv"
+      },
+      {
+        "id": 1027,
+        "posterPath": "/dGd9pG4PGzpJbdbPEnFxKrJ24z8.jpg",
+        "title": "The Carol Burnett Show",
+        "type": "tv"
+      },
+      {
+        "id": 111880,
+        "posterPath": "/rItwjxHWILs239U3jiIRmJAydit.jpg",
+        "title": "Taskmaster NZ",
+        "type": "tv"
+      },
+      {
+        "id": 65701,
+        "posterPath": "/jMpBQr2aNOFAI6wsC47zsOG6qOh.jpg",
+        "title": "Good Mythical Morning",
+        "type": "tv"
+      },
+      {
+        "id": 9895,
+        "posterPath": "/abMymAYr5R1yVeNl9NZs3x27RoY.jpg",
+        "title": "Rowan & Martin's Laugh-In",
+        "type": "tv"
+      },
+      {
+        "id": 63404,
+        "posterPath": "/3dD3EdDy3Br06YU6j40ddVH7EVW.jpg",
+        "title": "Taskmaster",
+        "type": "tv"
+      },
+      {
+        "id": 72610,
+        "posterPath": "/bA6tpDMoyQO8fRmXC8sHh7LQoqW.jpg",
+        "title": "Carpool Karaoke: The Series",
+        "type": "tv"
+      },
+      {
+        "id": 4153,
+        "posterPath": "/i2HPl3FFf38Ofg6Y0rkEcsthUZS.jpg",
+        "title": "Not the Nine O'Clock News",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 13,
+    "writers": []
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -142,7 +247,13 @@
     }
   ],
   "id": 1642,
-  "keywords": [],
+  "keywords": [
+    "game show",
+    "quiz",
+    "music history",
+    "trivia",
+    "panel show"
+  ],
   "languages": [
     {
       "code": "en",
@@ -183,8 +294,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Spicks and Specks",
   "overview": "Adam Hills, one of Australia's favourite comedians and winner of Edinburgh's Best of the Fest award, is joined by two team captains, comedian and actor Alan Brough and radio breakfast announcer Myf Warhurst, as well as brave personalities who enjoy having long forgotten embarrassing stories laughed about on national television.\n\nTwo teams go head to head as they sing, shout and delve deep into the recesses of their collective minds to help earn their team an extremely inglorious victory.",
-  "popularity": 33.7011,
+  "popularity": 17.0026,
   "posterPath": "/tZYdnKd3sxg2RkPcAr7YZ0s3CBw.jpg",
+  "primaryTrailer": null,
   "rating": 7.5,
   "regionGaps": {
     "AE": {
@@ -223,7 +335,7 @@
     }
   },
   "runtime": 30,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2005-12-18",

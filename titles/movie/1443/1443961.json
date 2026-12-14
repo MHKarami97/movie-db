@@ -102,7 +102,113 @@
     "twitterId": "RaoBahadurMovie",
     "wikidataId": "Q139386818"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/sy6x3Dj1fT5wT8COccH973jgFtv.jpg",
+      "/lanQPDqb91hMNqZXLoVAR2lGWoN.jpg",
+      "/zGbfaJpIFoUBYJJMm0ypQWPlKP5.jpg",
+      "/9a82f112kqV5T3F3Ajsan9EhGfq.jpg",
+      "/wvho5j4adyZTlO0vexiKQXl3wdl.jpg",
+      "/3iU2ydtulLJOHsQ1bPmesY0kbbI.jpg",
+      "/iz3jVo7VubM0xhPHmGC49d3luXG.jpg",
+      "/6SBB3FbzkSOYN9isD1EjvN85fuR.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Venkatesh Maha"
+    ],
+    "networks": [],
+    "posters": [
+      "/suw1s6Im2dzcK1lRwsCgPJiBhNe.jpg",
+      "/8P6A3kcLMn8jrmWn97odFfmBobB.jpg",
+      "/qpXuYjaNAXK3ZItObIMCiKMd2wX.jpg",
+      "/ruilKZrKEvDa4ndIu2yNY3Rxxb2.jpg",
+      "/beL5owYCu026tXsJ1R2kA9JLBQr.jpg",
+      "/e90Z3Oi1goOgIsAZNxYGCreE3hb.jpg",
+      "/rxX4QQ5gUUM58kHlej724LBFhuF.jpg",
+      "/v0HqX9rBaj7PVvF3DDLIl66LMDe.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 302528,
+        "posterPath": "/x496Ip0weJYfsEX23eNyzG4MjXV.jpg",
+        "title": "Remember",
+        "type": "movie"
+      },
+      {
+        "id": 14755,
+        "posterPath": "/Av6mrgiizvdSC1Tl9cEvazjS9S.jpg",
+        "title": "The Deadly Affair",
+        "type": "movie"
+      },
+      {
+        "id": 47939,
+        "posterPath": "/8uzNbDH1b90DTsy38NPLqVIVpAH.jpg",
+        "title": "Three Wishes",
+        "type": "movie"
+      },
+      {
+        "id": 423087,
+        "posterPath": "/wgHFllRwPp5CUVbWNmQGX6lRBWt.jpg",
+        "title": "6 Below: Miracle on the Mountain",
+        "type": "movie"
+      },
+      {
+        "id": 30162,
+        "posterPath": "/9BBdps0PfYccltNvVJGq1siip4D.jpg",
+        "title": "The Red House",
+        "type": "movie"
+      },
+      {
+        "id": 25208,
+        "posterPath": "/xWjoiGvFZPXuBi93reGblvDHIax.jpg",
+        "title": "The Caveman's Valentine",
+        "type": "movie"
+      },
+      {
+        "id": 487083,
+        "posterPath": "/7V1N8vMPNDw6be3MDiA4DC0s4Bv.jpg",
+        "title": "Paradise Hills",
+        "type": "movie"
+      },
+      {
+        "id": 369059,
+        "posterPath": "/elhXcxDrYUbVH7p5dTMv2k5JlDm.jpg",
+        "title": "How Sarah Got Her Wings",
+        "type": "movie"
+      },
+      {
+        "id": 26039,
+        "posterPath": "/xvZc8EvB7tNPHM9VdmNA19EiwqU.jpg",
+        "title": "Point Blank",
+        "type": "movie"
+      },
+      {
+        "id": 33821,
+        "posterPath": "/gOiT5YjhS7nQGoPOhaEaaEwjBxS.jpg",
+        "title": "Pinocchio",
+        "type": "movie"
+      },
+      {
+        "id": 32790,
+        "posterPath": "/nZVOeGCbhLzIfCOB7BCvIrE2TaY.jpg",
+        "title": "The Good Witch",
+        "type": "movie"
+      },
+      {
+        "id": 75889,
+        "posterPath": "/kqYP8ZWYTObqzrGEDafUSfEQyFg.jpg",
+        "title": "The House on Carroll Street",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Venkatesh Maha"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": 29,
   "genres": [
     {
@@ -119,16 +225,40 @@
     }
   ],
   "id": 1443961,
-  "keywords": [],
+  "keywords": [
+    "1970s",
+    "dark comedy",
+    "terminal illness",
+    "psychological thriller",
+    "aristocracy",
+    "psychological drama",
+    "magical realism",
+    "fantasy thriller"
+  ],
   "languages": [
     {
       "code": "te",
       "name": "Telugu"
     }
   ],
+  "omdb": {
+    "actors": [],
+    "country": "India",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt37895011",
+    "language": "Telugu",
+    "plot": "Rao Bahadur is a psychological drama set against the backdrop of a fading aristocracy, Made in Telugu, for the world. Remember: Doubt is a Demon",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMGM4MTlmODYtMWVkMi00MWM0LThlYTQtZDc5OTg1MDI5MGJlXkEyXkFqcGc@._V1_SX300.jpg",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "రావు బహదూర్",
   "overview": "Plagued by guilt and fear, an eccentric aristocrat retreats into his ancestral manor, creating an alternate world that deeply blurs reality and imagination.",
-  "popularity": 1.4052,
+  "popularity": 2.7623,
   "posterPath": "/9hzKAJImKEHBz0vnF5EazPMA8D4.jpg",
   "primaryTrailer": {
     "key": "aevbXGQKlw8",
@@ -173,7 +303,7 @@
     }
   },
   "runtime": 169,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Doubt is a demon.",
   "theatricalDate": "2026-07-02",

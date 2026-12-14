@@ -10,7 +10,7 @@
     {
       "character": "鳌胜",
       "id": 224027,
-      "name": "Joseph Lee Kwok-Lun",
+      "name": "Joseph Lee Kwok-lun",
       "profilePath": "/bJphjpUIaL4Sx2nGmQXxeO3uVlx.jpg"
     },
     {
@@ -578,32 +578,50 @@
     ]
   },
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Zhang Hao"
+    ],
+    "episodesCount": 68,
+    "lastAirDate": "2026-10-24",
+    "networks": [],
+    "posters": [
+      "/9vR5pyvY8EUwfDZgV7MAnmmJX3i.jpg"
+    ],
+    "recommendations": [],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [],
   "id": 329032,
   "keywords": [],
   "languages": [],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-24",
-    "episodeNumber": 30,
-    "id": 7552782,
-    "name": "Episode 30",
+    "airDate": "2026-12-19",
+    "episodeNumber": 38,
+    "id": 7552793,
+    "name": "Episode 38",
     "overview": "",
     "seasonNumber": 1
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-10-31",
-    "episodeNumber": 31,
-    "id": 7552783,
-    "name": "Episode 31",
+    "airDate": "2026-12-26",
+    "episodeNumber": 39,
+    "id": 7552795,
+    "name": "Episode 39",
     "overview": "",
     "seasonNumber": 1
   },
   "originalTitle": "二龙湖浩哥之神医张一针",
   "overview": "",
-  "popularity": 2.9405,
+  "popularity": 1.8021,
   "posterPath": "/9vR5pyvY8EUwfDZgV7MAnmmJX3i.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -642,7 +660,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2026-04-04",

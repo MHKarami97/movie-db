@@ -60,6 +60,72 @@
       "id": 6075631,
       "name": "Eva McMurray",
       "profilePath": null
+    },
+    {
+      "character": "Miss Frazer",
+      "id": 6075635,
+      "name": "Kirsty Lockhart",
+      "profilePath": null
+    },
+    {
+      "character": "George Cranstoun",
+      "id": 107380,
+      "name": "Cal MacAninch",
+      "profilePath": "/1kdmHGHocP4bZvzh11FODZlieob.jpg"
+    },
+    {
+      "character": "Miss Cunynghame",
+      "id": 3515419,
+      "name": "Frankie Corio",
+      "profilePath": "/4NtcQooPhDYOr5lzkk5mgtSVZcl.jpg"
+    },
+    {
+      "character": "Lord Meadowbank",
+      "id": 201391,
+      "name": "Michael MacKenzie",
+      "profilePath": "/w9QbzcXb3BffjrBl5N44OP5WeyE.jpg"
+    },
+    {
+      "character": "Lady Cunynghame",
+      "id": 2051738,
+      "name": "Hannah Donaldson",
+      "profilePath": "/aftZAprdpke3SXciQZhALsnf9ss.jpg"
+    },
+    {
+      "character": "Lady Grant",
+      "id": 2529005,
+      "name": "Sheila Grier",
+      "profilePath": "/2he8AydfQ5muncwEYsIdc4c2HSB.jpg"
+    },
+    {
+      "character": "Landlady",
+      "id": 1626620,
+      "name": "Kate Donnelly",
+      "profilePath": "/9f7FTHenLdEAZf29Onci4u0lLA3.jpg"
+    },
+    {
+      "character": "Miss Dewar",
+      "id": 3210761,
+      "name": "Kayla Caldwell",
+      "profilePath": null
+    },
+    {
+      "character": "Miss Edgar",
+      "id": 6453227,
+      "name": "Circe Miller",
+      "profilePath": null
+    },
+    {
+      "character": "Miss Sterling",
+      "id": 4241839,
+      "name": "Sophie Clifton",
+      "profilePath": null
+    },
+    {
+      "character": "Alexandra Dunbar",
+      "id": 5602709,
+      "name": "Rebecca Martin",
+      "profilePath": "/fXv8vccdERfkZHZ3qt0zdEZo0xU.jpg"
     }
   ],
   "companies": [
@@ -98,7 +164,101 @@
     "imdbId": "tt27811182",
     "wikidataId": "Q134533779"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/oEUKetllZMCOXB9oLzisi0s3ZaV.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Sophie Heldman"
+    ],
+    "networks": [],
+    "posters": [
+      "/WXvo64J78OGrqZko0t0DWWgavY.jpg",
+      "/4nQl6PXqrb3unkhP95WqIk7JO7i.jpg",
+      "/dpWFEXzAFhlaKncplIFJfiMsNzh.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 14834,
+        "posterPath": "/8gmdToawg8gaSe9yWZjQ10v7noL.jpg",
+        "title": "Not Easily Broken",
+        "type": "movie"
+      },
+      {
+        "id": 18320,
+        "posterPath": "/iGyuReyij3bPCtzJdSjTR8PR0pa.jpg",
+        "title": "The Young Victoria",
+        "type": "movie"
+      },
+      {
+        "id": 371741,
+        "posterPath": "/k678ohrP2DcfgElWZl2mxdO3vEd.jpg",
+        "title": "Ali and Nino",
+        "type": "movie"
+      },
+      {
+        "id": 18538,
+        "posterPath": "/2Gq1e0OC7r6L4V5dJaLgANk09xl.jpg",
+        "title": "Dot the I",
+        "type": "movie"
+      },
+      {
+        "id": 47525,
+        "posterPath": "/4UAR1KJNyvBdhTXmmlxqROUCxi2.jpg",
+        "title": "The Magic of Ordinary Days",
+        "type": "movie"
+      },
+      {
+        "id": 3469,
+        "posterPath": "/2cCHnpaf5JTRlgO07uulEdUpFkb.jpg",
+        "title": "Far from the Madding Crowd",
+        "type": "movie"
+      },
+      {
+        "id": 15720,
+        "posterPath": "/mCUzyYDMHNdihZVTVH1g3KvTo8p.jpg",
+        "title": "The Man from Elysian Fields",
+        "type": "movie"
+      },
+      {
+        "id": 63888,
+        "posterPath": "/7yV66NIGGJO3Th7KCn8I21Atwtf.jpg",
+        "title": "Mayerling",
+        "type": "movie"
+      },
+      {
+        "id": 239571,
+        "posterPath": "/gSr79jDrR073FmLjIrZWar1lFD2.jpg",
+        "title": "The Best of Me",
+        "type": "movie"
+      },
+      {
+        "id": 18093,
+        "posterPath": "/gEuCp3fiWp3SBy2gnLR4HH2iAVQ.jpg",
+        "title": "Northanger Abbey",
+        "type": "movie"
+      },
+      {
+        "id": 12783,
+        "posterPath": "/77ckyYrWmR12kl3qToqmDySnuwv.jpg",
+        "title": "The Duchess",
+        "type": "movie"
+      },
+      {
+        "id": 50512,
+        "posterPath": "/6YWh035E2jhiWs57A2LMg1c9mv4.jpg",
+        "title": "Anna Karenina",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Flora Nicholson",
+      "Sophie Heldman"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -122,10 +282,37 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Clare Dunne",
+      "Flora Nicholson",
+      "Mia Tharia"
+    ],
+    "awards": "1 nomination total",
+    "country": "United Kingdom, Germany, Switzerland",
+    "director": "Sophie Heldman",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt27811182",
+    "imdbVotes": 21,
+    "language": "English",
+    "plot": "A scandal when a Scottish student accused two of her teachers of having an affair.",
+    "released": "15 Feb 2026",
+    "runtimeMinutes": 114,
+    "writers": [
+      "Sophie Heldman",
+      "Flora Nicholson"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "The Education of Jane Cumming",
   "overview": "Edinburgh, 1810. Two female teachers find themselves at the centre of a scandal when one of their pupils accuses them of having a love affair.",
-  "popularity": 1.8496,
+  "popularity": 2.3051,
   "posterPath": "/WXvo64J78OGrqZko0t0DWWgavY.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -158,7 +345,7 @@
     }
   },
   "runtime": 114,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

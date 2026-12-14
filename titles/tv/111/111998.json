@@ -35,7 +35,74 @@
   ],
   "digitalDate": "2020-09-17",
   "externalIds": {},
-  "fetchedAt": 1796449134621,
+  "extra": {
+    "backdrops": [
+      "/v3UInGINgDu1a6L9AwJOcERkz0R.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 279,
+    "homepage": "https://programs.sbs.co.kr/culture/2020tail/main",
+    "lastAirDate": "2026-10-22",
+    "networks": [
+      "SBS"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 13266,
+        "posterPath": "/3xfuZKWVxNnXhL8C6wVSnfM9Uj9.jpg",
+        "title": "Inspector George Gently",
+        "type": "tv"
+      },
+      {
+        "id": 219378,
+        "posterPath": "/nvB8vGiEiyGMVdHshOlkQIw2B5t.jpg",
+        "title": "Steeltown Murders",
+        "type": "tv"
+      },
+      {
+        "id": 72597,
+        "posterPath": "/9ukZcwaqcObmmxxfcIXTgVMvalJ.jpg",
+        "title": "Manhunt",
+        "type": "tv"
+      },
+      {
+        "id": 262262,
+        "posterPath": "/dZQUJiG2scf8APdnMnMilB8A9GS.jpg",
+        "title": "Under Salt Marsh",
+        "type": "tv"
+      },
+      {
+        "id": 96335,
+        "posterPath": "/bP5CMdMtkmNBmdoSIe6ByfGh7ZN.jpg",
+        "title": "Traces",
+        "type": "tv"
+      },
+      {
+        "id": 45018,
+        "posterPath": "/tJZPUbxuUPpbaZpNsGlGqbwz5id.jpg",
+        "title": "Ghost",
+        "type": "tv"
+      },
+      {
+        "id": 246386,
+        "posterPath": "/o8vZKZlc8H4OcgpbJuqP0iK4B2.jpg",
+        "title": "All Her Fault",
+        "type": "tv"
+      },
+      {
+        "id": 2432,
+        "posterPath": "/dFMBPZvgbvhnpCW8YfYakNB2xrT.jpg",
+        "title": "Taken",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 3,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -52,7 +119,10 @@
     }
   ],
   "id": 111998,
-  "keywords": [],
+  "keywords": [
+    "based on true story",
+    "true crime"
+  ],
   "languages": [
     {
       "code": "ko",
@@ -60,18 +130,19 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-12-03",
-    "episodeNumber": 250,
-    "id": 8216333,
-    "name": "Episode 250",
+    "airDate": "2026-12-17",
+    "episodeNumber": 252,
+    "id": 8290637,
+    "name": "Episode 252",
     "overview": "",
     "seasonNumber": 3
   },
   "nextEpisodeToAir": null,
   "originalTitle": "꼬리에 꼬리를 무는 그날 이야기",
   "overview": "",
-  "popularity": 37.3377,
+  "popularity": 31.385,
   "posterPath": "/ty9wVEbzvJre9ClM7ETgBFreJZG.jpg",
+  "primaryTrailer": null,
   "rating": 8,
   "regionGaps": {
     "AE": {
@@ -110,7 +181,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2020-06-14",
@@ -138,7 +209,7 @@
     },
     {
       "airDate": "2021-10-21",
-      "episodeCount": 250,
+      "episodeCount": 252,
       "name": "Season 3",
       "overview": "",
       "posterPath": "/ty9wVEbzvJre9ClM7ETgBFreJZG.jpg",

@@ -60,6 +60,42 @@
       "id": 1380638,
       "name": "Michael Thomas Slifkin",
       "profilePath": "/om9iOR66BMzFkXwR3sMbfEFw0nG.jpg"
+    },
+    {
+      "character": "Band Member",
+      "id": 6271414,
+      "name": "John Douglas Cox",
+      "profilePath": "/2rMNF5viHuyjfTEUNwq5arLgy2F.jpg"
+    },
+    {
+      "character": "Band Member",
+      "id": 5624361,
+      "name": "Aaron Worley",
+      "profilePath": "/1nxT7rA5uKNkmCo0WpNbWH6onb0.jpg"
+    },
+    {
+      "character": "Band Member",
+      "id": 3290153,
+      "name": "Jim Dixon",
+      "profilePath": "/b1c9tXCGeV4usz57THfuoaUigfG.jpg"
+    },
+    {
+      "character": "Rancher (uncredited)",
+      "id": 2176979,
+      "name": "Stephen R. Estler",
+      "profilePath": "/t2NkeggvB4jLYdjhbp8hjZ2E0p6.jpg"
+    },
+    {
+      "character": "Coffee Shop Customer (uncredited)",
+      "id": 6124987,
+      "name": "Angela Mcallister",
+      "profilePath": null
+    },
+    {
+      "character": "Cowboy (uncredited)",
+      "id": 5491549,
+      "name": "Jack Sheehan",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -77,14 +113,116 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt39300788"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/pTOuxzWdw8KvV9vNjR2w9zpyw17.jpg",
+      "/lPqqzbHRrfmoevn2qM53gXFTFad.jpg",
+      "/gMVH8dP61IwRsZ0c9X2hLL9w1aw.jpg",
+      "/9srWgQVtt35dL8HwANJ9wflju7Q.jpg",
+      "/wb9voXFMiWZGXuuAc0cKCYqqvN2.jpg",
+      "/xrFRoZiphOnlvgiHSF3gP2XQgAd.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Tailiah Breon"
+    ],
+    "homepage": "https://www.hallmarkchannel.com/romance-at-hope-ranch",
+    "networks": [],
+    "posters": [
+      "/arwU50Da8nL7xgPQHAwZjV4aQMo.jpg",
+      "/61zk98b9bt2VJGnVimGi0IbUVOD.jpg",
+      "/ta2CKTYYfIoYHHGL7zfEkfVlGfq.jpg",
+      "/zAgMoOBi3x8JUSda2YMGLrPmC5m.jpg",
+      "/qj6lEbuiVyKo51HfZgqtdsCSg89.jpg",
+      "/ufSB0EOqDdmbn7K01qRznr5wof3.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 690211,
+        "posterPath": "/pBe7UPnqfEsMesPqx4j3pHmfYJr.jpg",
+        "title": "Love on Harbor Island",
+        "type": "movie"
+      },
+      {
+        "id": 315134,
+        "posterPath": "/9ozs4hUFvbnh24XG86JMWKrQz7P.jpg",
+        "title": "Surprised by Love",
+        "type": "movie"
+      },
+      {
+        "id": 971503,
+        "posterPath": "/d6ncfmoJksPy7ApH587XOmHcN5x.jpg",
+        "title": "A Merry Christmas Wish",
+        "type": "movie"
+      },
+      {
+        "id": 795980,
+        "posterPath": "/50dVUPdEI1qWhiTnIWN3NIZqftn.jpg",
+        "title": "As Luck Would Have It",
+        "type": "movie"
+      },
+      {
+        "id": 1028935,
+        "posterPath": "/5lDOz2zlfiprRYKAWUJRkdSaWhl.jpg",
+        "title": "Holiday Harmony",
+        "type": "movie"
+      },
+      {
+        "id": 163814,
+        "posterPath": "/jGv37RQEGJL2scwpOzT3pxMegGf.jpg",
+        "title": "Nearlyweds",
+        "type": "movie"
+      },
+      {
+        "id": 932430,
+        "posterPath": "/zVgRfuBvsFTU4mFvDt1Qlqo1CRo.jpg",
+        "title": "Prom Pact",
+        "type": "movie"
+      },
+      {
+        "id": 1026941,
+        "posterPath": "/oxA95knlryWfwtR52kb7sKGNSsy.jpg",
+        "title": "Christmas at the Drive-In",
+        "type": "movie"
+      },
+      {
+        "id": 775622,
+        "posterPath": "/sIuHSfaYy4LDhOcdW6LNf0EZGzR.jpg",
+        "title": "Snowkissed",
+        "type": "movie"
+      },
+      {
+        "id": 469736,
+        "posterPath": "/71TVleoftnJgtMti1vYyUVpYxrs.jpg",
+        "title": "Same Time Next Week",
+        "type": "movie"
+      },
+      {
+        "id": 35381,
+        "posterPath": "/nWFOBdMabfDUF5Qk8wEPNy9hpAR.jpg",
+        "title": "Crossfire Trail",
+        "type": "movie"
+      },
+      {
+        "id": 809340,
+        "posterPath": "/oz71mRn4UeiE7wr7KV5mUwsncA3.jpg",
+        "title": "Her Pen Pal",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Juliana Wimbles"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -108,11 +246,35 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Alison Sweeney",
+      "Gabriel Hogan",
+      "Scott Martin"
+    ],
+    "country": "Canada",
+    "director": "Tailiah Breon",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbId": "tt39300788",
+    "language": "English",
+    "plot": "Hope Morgan sets out to begin a new chapter of her life-fulfilling her childhood dream of running a ranch in the picturesque town of Ruidoso, New Mexico and reviving the beloved Giddy Up Gala.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzgzMjY2NGItNGRlZi00MjgyLThhY2ItNTI1ZDg3YWUzZjljXkEyXkFqcGc@._V1_SX300.jpg",
+    "rated": "TV-G",
+    "released": "28 Feb 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Romance at Hope Ranch",
   "overview": "Hope Morgan sets out to begin a new chapter of her life—fulfilling her childhood dream of running a ranch in the picturesque town of Ruidoso, New Mexico and reviving the beloved Giddy Up Gala.",
-  "popularity": 1.0313,
+  "popularity": 1.2225,
   "posterPath": "/arwU50Da8nL7xgPQHAwZjV4aQMo.jpg",
-  "rating": 7,
+  "primaryTrailer": null,
+  "rating": 7.4,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -141,7 +303,7 @@
     }
   },
   "runtime": 84,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -149,7 +311,7 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 6,
+  "voteCount": 7,
   "watchProviders": {
     "GB": {
       "ads": [],

@@ -60,6 +60,54 @@
       "id": 3936734,
       "name": "Juliette Gasquet",
       "profilePath": "/eoNHYcLKFl1ao3gCsGNEPX8tVkW.jpg"
+    },
+    {
+      "character": "Malik",
+      "id": 3735933,
+      "name": "Najim Zeghoudi",
+      "profilePath": null
+    },
+    {
+      "character": "Interne hôpital",
+      "id": 2689723,
+      "name": "Birane Ba",
+      "profilePath": "/qGyxGJWINhKSStB3kbFQ3sJK7Zb.jpg"
+    },
+    {
+      "character": "Ilinka",
+      "id": 3325522,
+      "name": "Ilinka Lony",
+      "profilePath": "/suvApRa6nHPYD9qn22MDS7IK6P6.jpg"
+    },
+    {
+      "character": "Le psychologue",
+      "id": 1274411,
+      "name": "Pascal Decolland",
+      "profilePath": "/fSggON2bJVWpX2jSPWwuh0AyaNU.jpg"
+    },
+    {
+      "character": "Léopold",
+      "id": 5487981,
+      "name": "Lucas Cenciai",
+      "profilePath": null
+    },
+    {
+      "character": "Florence",
+      "id": 1426355,
+      "name": "Claire Tran",
+      "profilePath": "/hfDgetPGGLOi5EqZ5BmjK3SG5lD.jpg"
+    },
+    {
+      "character": "Julie",
+      "id": 5487987,
+      "name": "Julie Franco",
+      "profilePath": null
+    },
+    {
+      "character": "Maïa",
+      "id": 5487989,
+      "name": "Maïa Pelage",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -80,7 +128,103 @@
     "imdbId": "tt33322174",
     "wikidataId": "Q130389166"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/s2jfSL3O1tmDV4FiruB48LWr0ul.jpg",
+      "/eNwmIX59vlDZS94xWgFRsbcGud6.jpg",
+      "/6y7Q2QY6SiWVBeZkCHgQpnqkgy0.jpg",
+      "/29r2quZxDA3yD0br8xxNaqMpLbB.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Joséphine Japy"
+    ],
+    "networks": [],
+    "posters": [
+      "/huHLA5j9hd0cOSsTBQo8ti8FLQ.jpg",
+      "/gFdCuJQFHvObYh7o9DrkvGuLPhN.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 190853,
+        "posterPath": "/ewDCuvoKKDrX0I8S4DkPDIULjb1.jpg",
+        "title": "Suzanne",
+        "type": "movie"
+      },
+      {
+        "id": 64296,
+        "posterPath": "/roR2cQdgg6wXoAl99D2Dw9JDNxd.jpg",
+        "title": "My Little Loves",
+        "type": "movie"
+      },
+      {
+        "id": 1184941,
+        "posterPath": "/4hfMbVbYc2gsMnSE1K8Oc9LQH4j.jpg",
+        "title": "Blue Heron",
+        "type": "movie"
+      },
+      {
+        "id": 616651,
+        "posterPath": "/1lrPR7ah1KElPKnCsxmIRE1OlIh.jpg",
+        "title": "Stillwater",
+        "type": "movie"
+      },
+      {
+        "id": 4946,
+        "posterPath": "/pIR9bZM0bN1TwM1tppP7wZ2eJrL.jpg",
+        "title": "The Swimming Pool",
+        "type": "movie"
+      },
+      {
+        "id": 408299,
+        "posterPath": "/sFQTCXF9dEZyDSai6cA286daszr.jpg",
+        "title": "Heaven Will Wait",
+        "type": "movie"
+      },
+      {
+        "id": 123348,
+        "posterPath": "/ipmmn3LMpZGG5Sgv7B4jXhO2hkZ.jpg",
+        "title": "Céline",
+        "type": "movie"
+      },
+      {
+        "id": 70410,
+        "posterPath": "/5MXaIoOKGfxanGqxgrLgv0OtV39.jpg",
+        "title": "The Public Woman",
+        "type": "movie"
+      },
+      {
+        "id": 78363,
+        "posterPath": "/uHBBHx7AXfk3tNhy3zYgF8DttYm.jpg",
+        "title": "My Little Princess",
+        "type": "movie"
+      },
+      {
+        "id": 1108336,
+        "posterPath": "/eEF2q2e3vntpKsHa4hQfaF0CVR8.jpg",
+        "title": "Wild Diamond",
+        "type": "movie"
+      },
+      {
+        "id": 462146,
+        "posterPath": "/A44lIM211tHIzNwQZ0uGgv8WHIZ.jpg",
+        "title": "Diving",
+        "type": "movie"
+      },
+      {
+        "id": 1000965,
+        "posterPath": "/tAsdLuwi7JVoHQvMRpn95JBXBrO.jpg",
+        "title": "Juliette in Spring",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Joséphine Japy",
+      "Olivier Torres"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -89,16 +233,48 @@
     }
   ],
   "id": 1308618,
-  "keywords": [],
+  "keywords": [
+    "dysfunctional family",
+    "french riviera",
+    "teenage girl",
+    "woman director"
+  ],
   "languages": [
     {
       "code": "fr",
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Mélanie Laurent",
+      "Pierre-Yves Cardinal",
+      "Angelina Woreth"
+    ],
+    "awards": "1 nomination total",
+    "country": "France",
+    "director": "Joséphine Japy",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt33322174",
+    "imdbVotes": 30,
+    "language": "French",
+    "plot": "Family grapples with 13-year-old Bertille's undiagnosed condition. Sister Marion finds solace in a relationship. A new diagnosis reshapes their future, offering Bertille and her family hope and possibilities to move forward.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDI5YjVkMGItNmJmNS00ODhmLWFjNmEtOTMyMmVjNDYxMTJlXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "31 Dec 2025",
+    "runtimeMinutes": 96,
+    "writers": [
+      "Joséphine Japy",
+      "Olivier Torres"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Qui brille au combat",
   "overview": "Set against the backdrop of a summer on the French Riviera, the Roussier family navigates the severe disability of the youngest daughter, 13-year-old Bertille, while her older sister, 17-year-old Marion, seeks refuge in a relationship with an older boy.",
-  "popularity": 1.3791,
+  "popularity": 0.9225,
   "posterPath": "/huHLA5j9hd0cOSsTBQo8ti8FLQ.jpg",
   "primaryTrailer": null,
   "rating": 6.8,
@@ -126,7 +302,7 @@
   },
   "releaseDates": {},
   "runtime": 100,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

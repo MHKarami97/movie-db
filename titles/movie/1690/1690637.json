@@ -12,12 +12,114 @@
   "externalIds": {
     "imdbId": "tt41450536"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/6mXiP5jmL8pBQX3sJGatBugMDtg.jpg",
+      "/gLJkPUBwnXkkqBgYnlXK96behWJ.jpg",
+      "/r1WYukdat4xDage3zo3rBr0cgpx.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Brian Neil Hoff"
+    ],
+    "networks": [],
+    "posters": [
+      "/kfb6qT0qFTE8FMnJquEDJFxjUbP.jpg",
+      "/7LGXI9i2JhACVwj6Y1msyF1CJM1.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 416153,
+        "posterPath": "/5YHjyjd2N0ZXcnGuB8G1nIa6h9t.jpg",
+        "title": "Arctic Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 24884,
+        "posterPath": "/9HWUhtFd2QBvFNmI8nbWcv1apgs.jpg",
+        "title": "B.O.B.'s Big Break",
+        "type": "movie"
+      },
+      {
+        "id": 638134,
+        "posterPath": "/gtwqIYSOCRwEndZTg9s6iWjEZc1.jpg",
+        "title": "Pets United",
+        "type": "movie"
+      },
+      {
+        "id": 83201,
+        "posterPath": "/ptvbHUWpU8Nh6vrmSvjx4ESDgfC.jpg",
+        "title": "Puss in Boots: The Three Diablos",
+        "type": "movie"
+      },
+      {
+        "id": 81003,
+        "posterPath": "/xON7QZ6yHYt1S1Aji0wfGQ1a7ml.jpg",
+        "title": "Kung Fu Panda: Secrets of the Masters",
+        "type": "movie"
+      },
+      {
+        "id": 1029119,
+        "posterPath": "/hjVIpMS8gOEaLB87kpgEOqdDCrk.jpg",
+        "title": "Minions & More Volume 1",
+        "type": "movie"
+      },
+      {
+        "id": 21379,
+        "posterPath": "/z7PwIVnWYjXIRlOaByXMW6CmteV.jpg",
+        "title": "Bionicle 2: Legends of Metru Nui",
+        "type": "movie"
+      },
+      {
+        "id": 400160,
+        "posterPath": "/jlJ8nDhMhCYJuzOw3f52CP1W8MW.jpg",
+        "title": "The SpongeBob Movie: Sponge on the Run",
+        "type": "movie"
+      },
+      {
+        "id": 778855,
+        "posterPath": "/2v6f1EqTo4FUxVT9MDXpF6158AX.jpg",
+        "title": "Chickenhare and the Hamster of Darkness",
+        "type": "movie"
+      },
+      {
+        "id": 570480,
+        "posterPath": "/yfTXk9T3iNxuOcnA72AirzueLxL.jpg",
+        "title": "Trouble",
+        "type": "movie"
+      },
+      {
+        "id": 513736,
+        "posterPath": "/8BqoJXMhrV9KfKmodPtyi67VgBG.jpg",
+        "title": "LEGO DC Comics Super Heroes: Aquaman - Rage of Atlantis",
+        "type": "movie"
+      },
+      {
+        "id": 412117,
+        "posterPath": "/s9xg4V5EDKiphgIksVJ9gewBM11.jpg",
+        "title": "The Secret Life of Pets 2",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Brian Neil Hoff"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
       "id": 16,
       "name": "Animation"
+    },
+    {
+      "id": 12,
+      "name": "Adventure"
+    },
+    {
+      "id": 28,
+      "name": "Action"
     }
   ],
   "id": 1690637,
@@ -49,10 +151,10 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Canine Royale",
   "overview": "This laugh-out-loud animated adventure follows the world's most charming canine spy, 00K9, as he teams up with glamorous poodle superstar Tinky Bigmoore for a high-stakes mystery in the dazzling, multi-species metropolis of Furrywood.",
-  "popularity": 2.8874,
+  "popularity": 2.068,
   "posterPath": "/kfb6qT0qFTE8FMnJquEDJFxjUbP.jpg",
   "primaryTrailer": null,
-  "rating": 0,
+  "rating": 1,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -81,7 +183,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -89,6 +191,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 0,
+  "voteCount": 1,
   "watchProviders": {}
 }

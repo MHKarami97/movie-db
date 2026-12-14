@@ -1,5 +1,5 @@
 {
-  "backdropPath": null,
+  "backdropPath": "/dsD3X2v1UCStbIFQHwVbsYJT0hF.jpg",
   "cast": [
     {
       "character": "",
@@ -26,7 +26,18 @@
       "profilePath": "/anAAus0nCQUvynRcoYhO8JyJNIT.jpg"
     }
   ],
-  "companies": [],
+  "companies": [
+    {
+      "id": 192350,
+      "logoPath": "/7En7WIQ19gnPrS8fE8k4xiBCyUD.png",
+      "name": "murmur"
+    },
+    {
+      "id": 138773,
+      "logoPath": "/nw7p1jXBwuMk6WUQ2QKRENcm5Wv.png",
+      "name": "YTE"
+    }
+  ],
   "countries": [
     {
       "code": "JP",
@@ -37,7 +48,99 @@
   "externalIds": {
     "twitterId": "eiga_prism"
   },
-  "fetchedAt": 1795726124140,
+  "extra": {
+    "backdrops": [
+      "/dsD3X2v1UCStbIFQHwVbsYJT0hF.jpg",
+      "/3Ntn2qAnoCkLlgMuinvXM7OyumX.jpg",
+      "/aOM2EOxs6T5qpCQt2XlTxBDCFRD.jpg",
+      "/8bmvKpQHe8eB3d7P90bKdsxaUjK.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Yuji Hariu"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 565348,
+        "posterPath": "/y2nzyAsOufAhqEEhsr0ArTCQBPz.jpg",
+        "title": "Adopt a Highway",
+        "type": "movie"
+      },
+      {
+        "id": 31165,
+        "posterPath": "/2umd8KCnjamgEk9RpSUDQ9TltbW.jpg",
+        "title": "Inside I'm Dancing",
+        "type": "movie"
+      },
+      {
+        "id": 20942,
+        "posterPath": "/7LxWQZA0PCSJ0jGcZ7KYq1uFupL.jpg",
+        "title": "House of Bamboo",
+        "type": "movie"
+      },
+      {
+        "id": 940139,
+        "posterPath": "/79euHUJJtfgeGU63ef38KtNjXEn.jpg",
+        "title": "Here",
+        "type": "movie"
+      },
+      {
+        "id": 24747,
+        "posterPath": "/wzbV4jsCWZqOEAmyjjGemLNZbK7.jpg",
+        "title": "Bobby Jones: Stroke of Genius",
+        "type": "movie"
+      },
+      {
+        "id": 1212271,
+        "posterPath": "/9XTM42IJST6lwPxtK2iUwNaFvCT.jpg",
+        "title": "Eleanor the Great",
+        "type": "movie"
+      },
+      {
+        "id": 46041,
+        "posterPath": "/hWC6UXgbQZ7HNWbsD95F8gIoll5.jpg",
+        "title": "The Quiller Memorandum",
+        "type": "movie"
+      },
+      {
+        "id": 17165,
+        "posterPath": "/IfR2DrWLb26AAdQFwGkhvPTflX.jpg",
+        "title": "Bleach the Movie: Fade to Black",
+        "type": "movie"
+      },
+      {
+        "id": 591629,
+        "posterPath": "/uGLbtsn1yzRMe8rTVN8jGo4naYf.jpg",
+        "title": "Lady Driver",
+        "type": "movie"
+      },
+      {
+        "id": 75752,
+        "posterPath": "/zklWXL0nlmJRyG9TGaCxr7f5IKN.jpg",
+        "title": "Too Late Blues",
+        "type": "movie"
+      },
+      {
+        "id": 82520,
+        "posterPath": "/xAuR564U2njKKcXSbfbq36rZLeA.jpg",
+        "title": "Return",
+        "type": "movie"
+      },
+      {
+        "id": 64809,
+        "posterPath": "/9E1muIHzVoml9wwuVc6KJmO7MSw.jpg",
+        "title": "Mai Mai Miracle",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Shota Gajin"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -54,9 +157,10 @@
     }
   ],
   "originalTitle": "プリズム",
-  "overview": "",
-  "popularity": 1.9892,
+  "overview": "Scarred by his experiences, Ritsu Okita has lost his sense of belonging. Unexpectedly, through encounters with prison inmates and dance, he gradually begins to reconnect with others and rediscover himself.",
+  "popularity": 2.3137,
   "posterPath": "/j9bSIVfOYQ9iZg9HPrnsUFumyy.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -82,7 +186,7 @@
   },
   "releaseDates": {},
   "runtime": 112,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "",
   "theatricalDate": null,

@@ -54,7 +54,7 @@
     },
     {
       "id": 36414,
-      "logoPath": null,
+      "logoPath": "/p8vnNzD5JzuDcEfBcEfgDyQ5sHl.png",
       "name": "Platige Image"
     },
     {
@@ -101,7 +101,7 @@
         "voteAverage": 0
       },
       {
-        "airDate": "2027-03-19",
+        "airDate": null,
         "episodeNumber": 2,
         "name": "TWO TO TANGO",
         "overview": "Tsubaki, a dance-loving girl from Raccoon City, runs away from home after her relationship with her mother reaches a breaking point.\n\nWhen the outbreak strikes, she is attacked by a zombie in the apartment she has taken refuge in. \"Don't even try.\" Despite being plagued by her mother's haunting words, Tsubaki steels her resolve to fight back against these desperate times. Amidst the chaos of Raccoon City, behind the exploits of Leon and Claire, lies the tale of a girl who experienced it all.",
@@ -161,7 +161,98 @@
   "externalIds": {
     "imdbId": "tt53285546"
   },
-  "fetchedAt": 1797051462415,
+  "extra": {
+    "backdrops": [
+      "/m2kmzpLsF8KArKrem9v3v2FiNY9.jpg",
+      "/yCZBIe5swfKHk7KwKph06SNrX3Q.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 8,
+    "homepage": "https://www.residentevil.com/fragments",
+    "networks": [],
+    "posters": [
+      "/hSjlV4CskupVJC7FVEleHMzPERX.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 261579,
+        "posterPath": "/856MRq23grNxpeVl1PdFgmmLiT0.jpg",
+        "title": "Secret Level",
+        "type": "tv"
+      },
+      {
+        "id": 203704,
+        "posterPath": "/eE3vyu2F8upsQujhS8IP7QiG8Hm.jpg",
+        "title": "Junji Ito Maniac: Japanese Tales of the Macabre",
+        "type": "tv"
+      },
+      {
+        "id": 42963,
+        "posterPath": "/k2ZxUTQyCvqa3IIJ3oyqPZzKLLz.jpg",
+        "title": "Ayakashi: Samurai Horror Tales",
+        "type": "tv"
+      },
+      {
+        "id": 299778,
+        "posterPath": "/rVBxMx1IrBdxbxbBuOWK8kiurMB.jpg",
+        "title": "Tatsuki Fujimoto 17-26",
+        "type": "tv"
+      },
+      {
+        "id": 31721,
+        "posterPath": "/zbYRzhmQm4LyJiPF4hlH3B4iy2E.jpg",
+        "title": "Corpse Princess",
+        "type": "tv"
+      },
+      {
+        "id": 249812,
+        "posterPath": "/jjk6nHiZGlRu2f6fWyjNWL0hp0k.jpg",
+        "title": "The Grimm Variations",
+        "type": "tv"
+      },
+      {
+        "id": 1386,
+        "posterPath": "/926R0wiLCiP7J7x2Hjo53Voea0w.jpg",
+        "title": "Tales from the Darkside",
+        "type": "tv"
+      },
+      {
+        "id": 91363,
+        "posterPath": "/k9W9SXHjQCUkn9FEsCstrEPkBuM.jpg",
+        "title": "What If...?",
+        "type": "tv"
+      },
+      {
+        "id": 105248,
+        "posterPath": "/v3JuB15WybKmxDeT1hWdK3j6eSJ.jpg",
+        "title": "Cyberpunk: Edgerunners",
+        "type": "tv"
+      },
+      {
+        "id": 113036,
+        "posterPath": "/8b9FGJ9WhpkeGFOHYgKjPT5AXS6.jpg",
+        "title": "American Horror Stories",
+        "type": "tv"
+      },
+      {
+        "id": 12634,
+        "posterPath": "/xYigwpjKqbhEHDs8c1mlygs7vxQ.jpg",
+        "title": "Blue Seed",
+        "type": "tv"
+      },
+      {
+        "id": 110642,
+        "posterPath": "/wWwTjKER5a8LRUGHrw86VU0gUy1.jpg",
+        "title": "RESIDENT EVIL: Infinite Darkness",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -174,7 +265,13 @@
     }
   ],
   "id": 345416,
-  "keywords": [],
+  "keywords": [
+    "anthology",
+    "miniseries",
+    "based on video game",
+    "anime",
+    "horror"
+  ],
   "languages": [],
   "lastEpisodeToAir": null,
   "nextEpisodeToAir": {
@@ -201,15 +298,15 @@
   },
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "バイオハザード フラグメンツ",
-  "overview": "Resident Evil Fragments is a nine-episode animated anthology series based on the numbered mainline games from Resident Evil 0 to Resident Evil Village, each produced by a different studio and director.  Capcom has teamed up with critically acclaimed animation studios around the world to tell previously untold stories set in the world of the games, each with a distinctive style and stunning visuals.",
-  "popularity": 2.4952,
+  "overview": "A nine-episode animated anthology series based on the mainline games from Resident Evil 0 to Resident Evil Village, each produced by a different studio and director.",
+  "popularity": 6.6101,
   "posterPath": "/hSjlV4CskupVJC7FVEleHMzPERX.jpg",
   "primaryTrailer": {
     "key": "2MssKeuP-jk",
     "language": "en",
     "name": "Reveal Trailer",
     "official": false,
-    "publishedAt": "2026-12-11",
+    "publishedAt": "2026-12-11T04:48:46.000Z",
     "size": 1080,
     "type": "Trailer"
   },
@@ -251,10 +348,10 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "seasons": [
     {
-      "airDate": "2027-03-19",
+      "airDate": null,
       "episodeCount": 1,
       "name": "Specials",
       "overview": "",
@@ -282,7 +379,7 @@
       "language": "en",
       "name": "Reveal Trailer",
       "official": false,
-      "publishedAt": "2026-12-11",
+      "publishedAt": "2026-12-11T04:48:46.000Z",
       "size": 1080,
       "type": "Trailer"
     }

@@ -71,7 +71,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2025-12-12",
@@ -79,7 +79,100 @@
     "imdbId": "tt39017403",
     "twitterId": "@cfvstw"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/acSWIUZnLkg4k3BefFLzASJNF4e.jpg",
+      "/uZB0Xj2Z0bxz6d3mBKcGYrclxoj.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Marcie Hume"
+    ],
+    "networks": [],
+    "posters": [
+      "/mvvu7W5m0f4KCgWoH3M5dPolLXY.jpg",
+      "/neNy3q90D5XjGqxS7iRFVoKJ4q.jpg",
+      "/n6TQaQIfnjdrc1NXPbUNdnCXcJr.jpg",
+      "/vB6sM4QRtJkQgsolHoONEcFWtlt.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1022256,
+        "posterPath": "/oMpsswJv8x4vnOnIKqs4xJs2Kn3.jpg",
+        "title": "Selena Gomez: My Mind & Me",
+        "type": "movie"
+      },
+      {
+        "id": 1447853,
+        "posterPath": "/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
+        "title": "Oasis: Don't Look Back in Anger",
+        "type": "movie"
+      },
+      {
+        "id": 229296,
+        "posterPath": "/WxwzHNSumoYLP15QppvomGJJYr.jpg",
+        "title": "Justin Bieber's Believe",
+        "type": "movie"
+      },
+      {
+        "id": 1265066,
+        "posterPath": "/jqrKimzSHgXRJlYgDw9LYqtTXbC.jpg",
+        "title": "The Beach Boys",
+        "type": "movie"
+      },
+      {
+        "id": 127509,
+        "posterPath": "/NexnTuyXokEYori4efMBZRE1Cg.jpg",
+        "title": "Bad 25",
+        "type": "movie"
+      },
+      {
+        "id": 193524,
+        "posterPath": "/g6RMrCPKwBJpPnqqzfKjGnVxzQM.jpg",
+        "title": "The Stone Roses: Made of Stone",
+        "type": "movie"
+      },
+      {
+        "id": 32742,
+        "posterPath": "/u1x1J8O9mm7uMvFvbPQhaZerbSU.jpg",
+        "title": "Nirvana: Live! Tonight! Sold Out!!",
+        "type": "movie"
+      },
+      {
+        "id": 574638,
+        "posterPath": "/ixxELBgYj9OH8hz0XCrcZOJpIx9.jpg",
+        "title": "Rolling Thunder Revue: A Bob Dylan Story by Martin Scorsese",
+        "type": "movie"
+      },
+      {
+        "id": 1642859,
+        "posterPath": "/yZqhFJDenLfgF1VygOOCNmAdS1P.jpg",
+        "title": "Iron Maiden: Burning Ambition",
+        "type": "movie"
+      },
+      {
+        "id": 101267,
+        "posterPath": "/yPW5Lmptt7z8rCYtVYjkpyjI3SY.jpg",
+        "title": "Katy Perry: Part of Me",
+        "type": "movie"
+      },
+      {
+        "id": 625561,
+        "posterPath": "/oNOXntnRY7dFrgu1x6bQQmWBVdu.jpg",
+        "title": "Travis Scott: Look Mom I Can Fly",
+        "type": "movie"
+      },
+      {
+        "id": 44848,
+        "posterPath": "/4ZFYFv4YOFZGzbAHUVJFBFI2AUa.jpg",
+        "title": "The Decline of Western Civilization Part III",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -99,10 +192,44 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Corey Feldman",
+      "Darci Carpenter",
+      "Brittany Chapman"
+    ],
+    "country": "United States",
+    "director": "Marcie Hume",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Documentary",
+      "Comedy"
+    ],
+    "imdbId": "tt39017403",
+    "imdbRating": 7,
+    "imdbVotes": 326,
+    "language": "English",
+    "plot": "Corey Feldman embarks on a surreal rock tour with lingerie-clad 'angels', facing disastrous events that compel him to confront Hollywood abuse allegations and personal secrets.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZGQ2YzA5ODMtMjA5My00ZTRkLTkyNTctYTQ2ZDNhMWEzMTZkXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "released": "12 Dec 2025",
+    "runtimeMinutes": 98,
+    "writers": [],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Corey Feldman vs. the World",
   "overview": "With unprecedented access, this years-in-the-making vérité documentary embeds with Corey Feldman as he mounts a surreal rock tour with a band of lingerie-clad \"angels\". The tour goes horribly awry, forcing Feldman to confront his long-held allegations about abuse in Hollywood and his own darkest secrets.",
-  "popularity": 1.3135,
+  "popularity": 1.1867,
   "posterPath": "/mvvu7W5m0f4KCgWoH3M5dPolLXY.jpg",
+  "primaryTrailer": {
+    "key": "VedhvGgA0RM",
+    "language": "en",
+    "name": "Corey Feldman vs The World - Available to Rent or Buy Now!",
+    "official": false,
+    "publishedAt": "2025-12-01",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.4,
   "regionGaps": {
     "AE": {
@@ -133,7 +260,7 @@
     }
   },
   "runtime": 98,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -143,8 +270,11 @@
   "videos": [
     {
       "key": "VedhvGgA0RM",
+      "language": "en",
       "name": "Corey Feldman vs The World - Available to Rent or Buy Now!",
       "official": false,
+      "publishedAt": "2025-12-01",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

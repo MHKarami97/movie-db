@@ -60,6 +60,24 @@
       "id": 2607747,
       "name": "Olivier Bayart",
       "profilePath": "/zRFdUHdKW5Jw3WBzItLBHYCkIYE.jpg"
+    },
+    {
+      "character": "Alain",
+      "id": 2542616,
+      "name": "Emmanuel Plovier",
+      "profilePath": null
+    },
+    {
+      "character": "Patrick Paperboard",
+      "id": 3944030,
+      "name": "Hervé Hague",
+      "profilePath": null
+    },
+    {
+      "character": "Un voisin",
+      "id": 6076652,
+      "name": "Ahmed Hamadi",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -85,7 +103,108 @@
     "imdbId": "tt35591633",
     "wikidataId": "Q137826291"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [
+      "/bzGhdOMMeyBn9CFYMhtqUkevG0j.jpg",
+      "/32dbBpMsnsc9IMpnr7mOHpBnReH.jpg",
+      "/1uEFpEvjgLWXba1HlLVdbUI9UcO.jpg",
+      "/bIwrTNtc96kr5tVOeMG7A7q5JnO.jpg",
+      "/gRvZCVIek1NwWeLn5Joe39cpvlP.jpg",
+      "/8hIBjfwkPX7X9dDbyQpaQpC9dD3.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Nicolas Charlet",
+      "Bruno Lavaine"
+    ],
+    "networks": [],
+    "posters": [
+      "/juAPCucF2D7ZB3mgm0KqLNlkMf8.jpg",
+      "/sYOPEWwPz31cXNVPy4Q4SvdU8Kc.jpg",
+      "/w7p4GV3El3lTcuUuePaFzdn9fJB.jpg",
+      "/7dgsgNofSkLO5yyjJ1NfqQvv3n9.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 38090,
+        "posterPath": "/z9fUXQ9GswK2uFUD7aaTda0tHUy.jpg",
+        "title": "The Wild Goose Chase",
+        "type": "movie"
+      },
+      {
+        "id": 7288,
+        "posterPath": "/mCQ4oO9djqcthBRD3ftTnR8qSP7.jpg",
+        "title": "Duplex",
+        "type": "movie"
+      },
+      {
+        "id": 712150,
+        "posterPath": "/i2G0QrM10xCkrJmzgky53DlNjn2.jpg",
+        "title": "The Speech",
+        "type": "movie"
+      },
+      {
+        "id": 438348,
+        "posterPath": "/2JhwA8uxxb5ZKjMH6eDHLuJLVUw.jpg",
+        "title": "Knock",
+        "type": "movie"
+      },
+      {
+        "id": 6393,
+        "posterPath": "/q3yEyOqJ5e3vAjK70qTnBMnmgYy.jpg",
+        "title": "Taking Care of Business",
+        "type": "movie"
+      },
+      {
+        "id": 32450,
+        "posterPath": "/r928uiKrN1mvPrqyHy2djLUBlAe.jpg",
+        "title": "Brain Donors",
+        "type": "movie"
+      },
+      {
+        "id": 399896,
+        "posterPath": "/24X7BJzbgjYWKZBIsajJuR5ec5G.jpg",
+        "title": "Class Rank",
+        "type": "movie"
+      },
+      {
+        "id": 10411,
+        "posterPath": "/ny722xPMhsY6JlRmQQjLZs7JP0S.jpg",
+        "title": "The Distinguished Gentleman",
+        "type": "movie"
+      },
+      {
+        "id": 18457,
+        "posterPath": "/hlbQnAfvGJxKpDqstKsal6tuoDb.jpg",
+        "title": "Dead Weight",
+        "type": "movie"
+      },
+      {
+        "id": 64567,
+        "posterPath": "/tD8zVuSpIfUSjmEZ0UXBeOU9Va8.jpg",
+        "title": "Dead Tired",
+        "type": "movie"
+      },
+      {
+        "id": 521092,
+        "posterPath": "/lLWj2jXRghK6mGQmeUHI7pwWzI2.jpg",
+        "title": "Demi-sœurs",
+        "type": "movie"
+      },
+      {
+        "id": 463861,
+        "posterPath": "/pabH4OR4VTNeAnGjt44Na2Zntw6.jpg",
+        "title": "Jealous",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Nicolas Charlet",
+      "Bruno Lavaine"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": null,
   "genres": [
     {
@@ -101,9 +220,37 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Laurent Lafitte",
+      "Blanche Gardin",
+      "Olga Kurylenko"
+    ],
+    "country": "France",
+    "director": "Nicolas Charlet, Bruno Lavaine, Nicolas &amp; Bruno",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt35591633",
+    "imdbRating": 6.5,
+    "imdbVotes": 826,
+    "language": "French",
+    "plot": "A bald man's life unravels when his new neighbor moves in - an exact double of himself, but with a full head of hair.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGQwODUwMjYtNWZiNi00OTBjLTkwYzUtNzJkNzFmZjU4ZDZmXkEyXkFqcGc@._V1_QL75_UY562_CR17,0,380,562_.jpg",
+    "released": "04 Mar 2026",
+    "runtimeMinutes": 99,
+    "writers": [
+      "Nicolas Charlet",
+      "Bruno Lavaine",
+      "Nicolas &amp; Bruno"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Alter ego",
   "overview": "A quiet, middle-aged man spirals into obsession and paranoia when a charismatic look-alike moves in next door, featuring the exact same face—and a full head of hair.",
-  "popularity": 1.7546,
+  "popularity": 1.9406,
   "posterPath": "/sYOPEWwPz31cXNVPy4Q4SvdU8Kc.jpg",
   "primaryTrailer": {
     "key": "fyxDc7EYRyM",
@@ -139,7 +286,7 @@
   },
   "releaseDates": {},
   "runtime": 100,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -157,7 +304,7 @@
       "type": "Trailer"
     }
   ],
-  "voteCount": 120,
+  "voteCount": 121,
   "watchProviders": {
     "US": {
       "ads": [],

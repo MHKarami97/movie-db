@@ -43,7 +43,99 @@
   "externalIds": {
     "imdbId": "tt9810236"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Jeffrey Schneider"
+    ],
+    "homepage": "https://www.wjdfilms.com/half-moon-bay-anthem",
+    "networks": [],
+    "posters": [
+      "/sAfEgcdWeSREos4KRKx1C3LMXSW.jpg",
+      "/m4XqrmHjRXtsWLtxDO974LA4yIE.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 507244,
+        "posterPath": "/fSXZFZVfJmC2v0TkW711QD5o76N.jpg",
+        "title": "Afterburn",
+        "type": "movie"
+      },
+      {
+        "id": 44801,
+        "posterPath": "/48RNciPt5K9myWDPcfNhLWUYLgf.jpg",
+        "title": "Real Men",
+        "type": "movie"
+      },
+      {
+        "id": 994133,
+        "posterPath": "/iPrNuDIfbBdrTRxHvZiooPLxPB8.jpg",
+        "title": "Relax, I'm from the Future",
+        "type": "movie"
+      },
+      {
+        "id": 1410,
+        "posterPath": "/aiqLBiH0IWrog2Q78dZTT8Ad9Sp.jpg",
+        "title": "Dark Star",
+        "type": "movie"
+      },
+      {
+        "id": 262543,
+        "posterPath": "/h7SEtIWOfLsuCWhQgflev7ppRPq.jpg",
+        "title": "Automata",
+        "type": "movie"
+      },
+      {
+        "id": 874299,
+        "posterPath": "/abDxPtElhJnLnnJxgMqJ1N2H8yl.jpg",
+        "title": "South Park: Post COVID",
+        "type": "movie"
+      },
+      {
+        "id": 653528,
+        "posterPath": "/oZRuqRaliZaOYQwIHQd0EUee64F.jpg",
+        "title": "Family Guy Presents: Blue Harvest",
+        "type": "movie"
+      },
+      {
+        "id": 119685,
+        "posterPath": "/flfp6eKmSdwCcJEP9mlhh9UMmGi.jpg",
+        "title": "Mass Effect: Paragon Lost",
+        "type": "movie"
+      },
+      {
+        "id": 181812,
+        "posterPath": "/db32LaOibwEliAmSL2jjDF6oDdj.jpg",
+        "title": "Star Wars: The Rise of Skywalker",
+        "type": "movie"
+      },
+      {
+        "id": 932420,
+        "posterPath": "/h89INyaoH16CdlT7q7BtKikIFRy.jpg",
+        "title": "Code 8 Part II",
+        "type": "movie"
+      },
+      {
+        "id": 26509,
+        "posterPath": "/wUjoDOY3SnPePgYmsfE8f25wHS3.jpg",
+        "title": "The Bed Sitting Room",
+        "type": "movie"
+      },
+      {
+        "id": 11244,
+        "posterPath": "/d30mZVOrY8n5KCvwaPkiQEFv1tc.jpg",
+        "title": "The Meteor Man",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jeffrey Schneider",
+      "Abel Martinez Jr."
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": null,
   "genres": [
     {
@@ -56,16 +148,45 @@
     }
   ],
   "id": 1286030,
-  "keywords": [],
+  "keywords": [
+    "asteroid",
+    "space",
+    "2020s"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Nick Dent",
+      "Jeffrey Schneider",
+      "Roman P. Martinez"
+    ],
+    "country": "United States",
+    "director": "Jeffrey Schneider",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt9810236",
+    "language": "English",
+    "plot": "On April 13, 2029, asteroid Apophis grazes Earth, But it is not alone. President James Carlyle plans the next steps of civilization in a luxury bunker in a drug fueled romp while a group of friends head to the coast for one last H...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjA3NGE5MTctYjljZi00ZjkyLWI0ZWMtZjYzODRkZDc1NTVlXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "released": "30 Dec 2026",
+    "runtimeMinutes": 96,
+    "writers": [
+      "Abel Martinez Jr.",
+      "Jeffrey Schneider"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Apophis 2029",
   "overview": "On April 13, 2029, the asteroid Apophis will pass close enough to Earth, it will be below our satellites. It will dip below and pop back out.",
-  "popularity": 1.5766,
+  "popularity": 2.9794,
   "posterPath": "/m4XqrmHjRXtsWLtxDO974LA4yIE.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -97,7 +218,7 @@
     }
   },
   "runtime": 96,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Rumored",
   "tagline": "",
   "theatricalDate": "2026-12-30",

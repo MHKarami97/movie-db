@@ -60,6 +60,12 @@
       "id": 2718081,
       "name": "Santiago Molero",
       "profilePath": null
+    },
+    {
+      "character": "Vecino",
+      "id": 6453605,
+      "name": "Pedro Martell",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -84,7 +90,100 @@
   "externalIds": {
     "imdbId": "tt36822354"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/wJgAQlcTCtVsxqHDivmnbEjeP39.jpg",
+      "/l2B2WTUqgePLN6kh9uLCYy63Pyk.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Angel de la Cruz"
+    ],
+    "networks": [],
+    "posters": [
+      "/6EBCzSIWby9Gw3KQ7lP4C3xqPTr.jpg",
+      "/7zOEV2lZPCJHhC6Dhk0PmYMfjqR.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 772148,
+        "posterPath": "/aY450sO5nIlsB1I7NbJGCecNEkn.jpg",
+        "title": "The House of Snails",
+        "type": "movie"
+      },
+      {
+        "id": 543917,
+        "posterPath": "/u9UfbDVilnhT3fa82aTFs3O0TsA.jpg",
+        "title": "Bloodline",
+        "type": "movie"
+      },
+      {
+        "id": 715123,
+        "posterPath": "/bXLVZGgLgd7OwbfP6fC5GCfrxuD.jpg",
+        "title": "Books of Blood",
+        "type": "movie"
+      },
+      {
+        "id": 1639398,
+        "posterPath": "/7tIgfsTWuzXKR2kLRUPrLRTbcuo.jpg",
+        "title": "Mexican Psycho",
+        "type": "movie"
+      },
+      {
+        "id": 1020696,
+        "posterPath": "/zeiwFQzyMNp6JBwCfSspG5ZcoLp.jpg",
+        "title": "Play Dead",
+        "type": "movie"
+      },
+      {
+        "id": 225285,
+        "posterPath": "/uqQT68BJ2Skiuk5S2elmvAijmfJ.jpg",
+        "title": "Blackwood",
+        "type": "movie"
+      },
+      {
+        "id": 739901,
+        "posterPath": "/tDmWqD80zzxQZhgSzDEOW2llS0L.jpg",
+        "title": "The Possessed",
+        "type": "movie"
+      },
+      {
+        "id": 44698,
+        "posterPath": "/LmdVqM8DrCZmcghCyPZDHLI1Xm.jpg",
+        "title": "The Evil",
+        "type": "movie"
+      },
+      {
+        "id": 438463,
+        "posterPath": "/A390HPs0P0nQ1XR54zLlSHQOUtt.jpg",
+        "title": "Mother",
+        "type": "movie"
+      },
+      {
+        "id": 70199,
+        "posterPath": "/t98G6rq7UpGGiFdURecUDCiBqaT.jpg",
+        "title": "Dead of Winter",
+        "type": "movie"
+      },
+      {
+        "id": 1130276,
+        "posterPath": "/7AfBMebJS8mEtSV5ymdxEPpgvXb.jpg",
+        "title": "Succubus",
+        "type": "movie"
+      },
+      {
+        "id": 930600,
+        "posterPath": "/og1FteMFRInoQnlZeWqEn8XpXHh.jpg",
+        "title": "The Deliverance",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Angel de la Cruz"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -97,7 +196,10 @@
     }
   ],
   "id": 1480613,
-  "keywords": [],
+  "keywords": [
+    "based on novel or book",
+    "psychological thriller"
+  ],
   "languages": [
     {
       "code": "es",
@@ -108,9 +210,33 @@
       "name": "Portuguese"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Jaime Lorente",
+      "Christina Ochoa",
+      "Eva Rufo"
+    ],
+    "country": "Spain",
+    "director": "Ángel de la Cruz",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Horror"
+    ],
+    "imdbId": "tt36822354",
+    "language": "Spanish",
+    "plot": "A horror novelist decides to conduct an experiment to make his next work more realistic. He asks his wife to tie him to a chair and gag him for two hours so he can experience his character's emotions.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjllNzAzNjEtODExNC00YjY0LWE4YzQtZDA3ZjQyOTk1NWU2XkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+    "released": "12 Jun 2026",
+    "runtimeMinutes": 76,
+    "writers": [
+      "Ángel de la Cruz"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "La silla",
   "overview": "Daniel Lonces is a successful horror writer who decides to put himself in his protagonist’s shoes and experience firsthand what it means to be tied and gagged. But a tragic accident leaves his wife dead, him trapped, and his 11-month-old baby defenseless. Desperate, David struggles to free himself while facing unexpected dangers inside and outside his home.",
-  "popularity": 1.7312,
+  "popularity": 2.8008,
   "posterPath": "/7zOEV2lZPCJHhC6Dhk0PmYMfjqR.jpg",
   "primaryTrailer": {
     "key": "0rE2n_tpp-E",
@@ -146,7 +272,7 @@
   },
   "releaseDates": {},
   "runtime": 75,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "How far would you go?",
   "theatricalDate": null,

@@ -40,14 +40,14 @@
     },
     {
       "id": 81403,
-      "logoPath": null,
+      "logoPath": "/3mTCpiolOVgG6pIDZLEtHnENXLJ.png",
       "name": "Dr. Goor Productions"
     }
   ],
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2027-02-08",
@@ -64,18 +64,120 @@
     ]
   },
   "externalIds": {
-    "imdbId": "tt38934326"
+    "imdbId": "tt38934326",
+    "wikidataId": "Q142392738"
   },
-  "fetchedAt": 1794630704861,
+  "extra": {
+    "backdrops": [],
+    "creators": [
+      "Daniel J. Goor",
+      "Luke Del Tredici"
+    ],
+    "directors": [],
+    "episodesCount": 1,
+    "networks": [
+      "NBC"
+    ],
+    "posters": [
+      "/6FnreDCUiL8Qok8NUDVmKVwfd9I.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 48891,
+        "posterPath": "/mpjlDzVjp7oyHUe2LaF9ltKe6f1.jpg",
+        "title": "Brooklyn Nine-Nine",
+        "type": "tv"
+      },
+      {
+        "id": 3253,
+        "posterPath": "/wfrcuXAlgbPyUenIbCONhICH23h.jpg",
+        "title": "Barney Miller",
+        "type": "tv"
+      },
+      {
+        "id": 61969,
+        "posterPath": "/xi6gGST5L7FiUiYDPifHGtzl3zG.jpg",
+        "title": "Angie Tribeca",
+        "type": "tv"
+      },
+      {
+        "id": 302074,
+        "posterPath": "/iNOXveSqB5tUTmGKxp5flQuQ72f.jpg",
+        "title": "R.J. Decker",
+        "type": "tv"
+      },
+      {
+        "id": 245312,
+        "posterPath": "/c09XdTLpLku2tqHt158NZBgC4hi.jpg",
+        "title": "A Man on the Inside",
+        "type": "tv"
+      },
+      {
+        "id": 67642,
+        "posterPath": "/1LDYgRsSjG0qIzenQzUixatZUug.jpg",
+        "title": "Swedish Dicks",
+        "type": "tv"
+      },
+      {
+        "id": 2586,
+        "posterPath": "/zIGPWBFjfnOzqsMxZeQ4UmuPggQ.jpg",
+        "title": "Sanford and Son",
+        "type": "tv"
+      },
+      {
+        "id": 256317,
+        "posterPath": "/gcSNS5cy1iOmYawIdJCzoc873rQ.jpg",
+        "title": "Countdown",
+        "type": "tv"
+      },
+      {
+        "id": 2187,
+        "posterPath": "/jIoeMgmcGdgTDqQUq4sDWFNsPUD.jpg",
+        "title": "Reno 911!",
+        "type": "tv"
+      },
+      {
+        "id": 2301,
+        "posterPath": "/vsxilQmtIRP7bWTKQrmxLhNp4Rz.jpg",
+        "title": "The Thin Blue Line",
+        "type": "tv"
+      },
+      {
+        "id": 113477,
+        "posterPath": "/uPAaoNJWbRkF7s0f3tPbVehiBgT.jpg",
+        "title": "Mr. Mayor",
+        "type": "tv"
+      },
+      {
+        "id": 4130,
+        "posterPath": "/5JWALQsJZs23Tx36K8FGa1mnMfa.jpg",
+        "title": "The Detectives",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [
     {
       "id": 35,
       "name": "Comedy"
+    },
+    {
+      "id": 80,
+      "name": "Crime"
     }
   ],
   "id": 321955,
-  "keywords": [],
+  "keywords": [
+    "ex-cop",
+    "private investigator",
+    "los angeles, california",
+    "workplace comedy"
+  ],
   "languages": [
     {
       "code": "en",
@@ -91,10 +193,34 @@
     "overview": "",
     "seasonNumber": 1
   },
+  "omdb": {
+    "actors": [
+      "Jake Johnson",
+      "Jane Levy",
+      "Patrick Gallagher"
+    ],
+    "country": "United States",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Comedy",
+      "Crime"
+    ],
+    "imdbId": "tt38934326",
+    "language": "English",
+    "plot": "Follows a smart, cynical private investigator in Los Angeles who has a knack for solving cases. Formerly an LAPD cop until his life imploded three years ago.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjY1ZTcwMjUtYWUxOS00ZGI5LWFhZWQtZDBhNWQwZDA4MmViXkEyXkFqcGc@._V1_QL75_UX374_.jpg",
+    "writers": [
+      "Luke Del Tredici",
+      "Dan Goor"
+    ],
+    "year": "2027–"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Sunset P.I.",
   "overview": "Sunset P.I. continues the proud tradition of Los Angeles private eyes that began with Philip Marlowe and will end with this show.",
-  "popularity": 1.6771,
-  "posterPath": null,
+  "popularity": 1.437,
+  "posterPath": "/6FnreDCUiL8Qok8NUDVmKVwfd9I.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -133,7 +259,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2027-02-08",

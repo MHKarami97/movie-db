@@ -57,7 +57,106 @@
     "imdbId": "tt31839457",
     "instagramId": "@brother_featurefilm"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/wVmG8FLwr068ruowFIRIVi5oxck.jpg"
+    ],
+    "certification": "PG-13",
+    "creators": [],
+    "directors": [
+      "Sam Fichtner"
+    ],
+    "homepage": "http://brotherfeaturefilm.com",
+    "networks": [],
+    "posters": [
+      "/tO0HMjSGt94rcnskUKlK8vaquVx.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 8461,
+        "posterPath": "/zs92sAOh3Q0kDIJkgaJFTBzSFka.jpg",
+        "title": "Funny Games",
+        "type": "movie"
+      },
+      {
+        "id": 1659087,
+        "posterPath": "/9ISjrhA38HpSSGtfiCk8lpziC3K.jpg",
+        "title": "180",
+        "type": "movie"
+      },
+      {
+        "id": 2176,
+        "posterPath": "/16obDcmphjfq17zwWKJlur53fCh.jpg",
+        "title": "The Glass House",
+        "type": "movie"
+      },
+      {
+        "id": 950063,
+        "posterPath": "/cd4n38adySpFP6ANJQBoNdgMJZ3.jpg",
+        "title": "The Devil You Know",
+        "type": "movie"
+      },
+      {
+        "id": 1031962,
+        "posterPath": "/cQDHU06FsBqNv0r3n3Il3q8jPxY.jpg",
+        "title": "What We Hide",
+        "type": "movie"
+      },
+      {
+        "id": 430231,
+        "posterPath": "/uVHPBTLb6Sj1Eso9HzyBAOMRheM.jpg",
+        "title": "The Endless",
+        "type": "movie"
+      },
+      {
+        "id": 43549,
+        "posterPath": "/zy6hJYii2PJfMRoUBlULhfuLsgL.jpg",
+        "title": "The Experiment",
+        "type": "movie"
+      },
+      {
+        "id": 1211776,
+        "posterPath": "/9BrXyyrd5amNmpbZNc4gSblt6kQ.jpg",
+        "title": "Violent Ends",
+        "type": "movie"
+      },
+      {
+        "id": 1381273,
+        "posterPath": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+        "title": "Paper Tiger",
+        "type": "movie"
+      },
+      {
+        "id": 244536,
+        "posterPath": "/7jfSzQumy9o28Scbfs3ENf32NRt.jpg",
+        "title": "Hellion",
+        "type": "movie"
+      },
+      {
+        "id": 465929,
+        "posterPath": "/va3CVH59k7b79JLl4t2TLJAh0fZ.jpg",
+        "title": "Back Roads",
+        "type": "movie"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "v.pilot",
+        "content": "Brother is a gripping an poignant psychological thriller, that will leave you on the egdge of your seat (and sometimes jumping out of it)! Not only does this film provide thrills, but it also takes you on a beautiful journey through one families pain and hardship, left in the aftermath of their Brother. Tackling difficult issues like drug and substance abuse, and the bonds of family, this film will leave you thinking, and hopefully talking. Wonderful performances from the cast, and stunning cinematography, this is a film you do not want to miss out on!",
+        "url": "https://www.themoviedb.org/review/69af259103e49b16d980f11c"
+      }
+    ],
+    "writers": [
+      "Rebecca Roberts"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -74,17 +173,60 @@
     }
   ],
   "id": 1579276,
-  "keywords": [],
+  "keywords": [
+    "brother",
+    "trauma",
+    "addiction",
+    "psychological thriller",
+    "nostalgic",
+    "family dynamics",
+    "thoughtful",
+    "dysfunctional relationship",
+    "thriller",
+    "bold",
+    "powerful"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Chad Rook",
+      "Rebecca Roberts",
+      "Kurt Szarka"
+    ],
+    "country": "Canada",
+    "director": "Sam Fichtner",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Thriller"
+    ],
+    "imdbId": "tt31839457",
+    "language": "English",
+    "plot": "Sam returns to her childhood home after her brother's mysterious death, joining family members with complex histories. As they seek answers, old tensions emerge and inexplicable events suggest a dark presence",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDIyNjhmOWQtN2RiMy00N2YxLWJkMWQtYjhjNTgxYWU5YzI0XkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "28 Jan 2026",
+    "runtimeMinutes": 92,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Brother",
   "overview": "When their troubled brother’s car is found at the bottom of a lake, three siblings are forced back to their family home to bury the past, but their brother may have left behind more than memories…",
-  "popularity": 1.88,
+  "popularity": 1.3604,
   "posterPath": "/tO0HMjSGt94rcnskUKlK8vaquVx.jpg",
+  "primaryTrailer": {
+    "key": "tQyZXRmL4o8",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-01-01",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 6.7,
   "regionGaps": {
     "AE": {
@@ -114,7 +256,7 @@
     }
   },
   "runtime": 92,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Memory fades, trauma doesn't.",
   "theatricalDate": "2026-01-19",
@@ -124,122 +266,182 @@
   "videos": [
     {
       "key": "yV57gHjgFFk",
+      "language": "en",
       "name": "Teaser Trailer",
       "official": true,
+      "publishedAt": "2026-04-18",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "YXV09ziHDsA",
+      "language": "en",
       "name": "Audiences respond to psychological thriller BROTHER | Live from the Blue Carpet",
       "official": true,
+      "publishedAt": "2026-04-04",
+      "size": 1080,
       "type": "Featurette"
     },
     {
       "key": "IKaDGWs4uTg",
+      "language": "en",
       "name": "Official Teaser Trailer",
       "official": true,
+      "publishedAt": "2026-03-13",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "naBMe8ZcjqI",
+      "language": "en",
       "name": "How Trauma Shaped Every Character in BROTHER | Writer Insights",
       "official": true,
+      "publishedAt": "2026-03-04",
+      "size": 1080,
       "type": "Featurette"
     },
     {
       "key": "9i-rjKtIu30",
+      "language": "en",
       "name": "Chad Rook interview on BROTHER (2026) | Behind the Scenes",
       "official": true,
+      "publishedAt": "2026-03-02",
+      "size": 1080,
       "type": "Behind the Scenes"
     },
     {
       "key": "9iCmZ7XE0SM",
+      "language": "en",
       "name": "Cinematography Breakdown | Creating a 90s Thriller Look",
       "official": true,
+      "publishedAt": "2026-02-28",
+      "size": 1080,
       "type": "Featurette"
     },
     {
       "key": "FgfX9UCHsA0",
+      "language": "en",
       "name": "Kurt Szarka on BROTHER (2026) | Interview",
       "official": true,
+      "publishedAt": "2026-02-26",
+      "size": 1080,
       "type": "Featurette"
     },
     {
       "key": "I2jOtgMSwco",
+      "language": "en",
       "name": "Tanya Jade on BROTHER (2026) | Behind the Scenes",
       "official": true,
+      "publishedAt": "2026-02-26",
+      "size": 1080,
       "type": "Behind the Scenes"
     },
     {
       "key": "0AoAABG-NZI",
+      "language": "en",
       "name": "Ennis Esmer on BROTHER (2026) | Interview",
       "official": true,
+      "publishedAt": "2026-02-26",
+      "size": 1080,
       "type": "Featurette"
     },
     {
       "key": "gizbXB3DYGY",
+      "language": "en",
       "name": "Rebecca Roberts on BROTHER (2026) | Behind The Scenes",
       "official": true,
+      "publishedAt": "2026-02-26",
+      "size": 1080,
       "type": "Behind the Scenes"
     },
     {
       "key": "iyJwvp1PamQ",
+      "language": "en",
       "name": "Director Sam Fichtner - On Set Interview",
       "official": true,
+      "publishedAt": "2026-02-04",
+      "size": 1080,
       "type": "Behind the Scenes"
     },
     {
       "key": "dTxdBb0QDdE",
+      "language": "en",
       "name": "Teaser | Blood for Blood",
       "official": true,
+      "publishedAt": "2026-01-28",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "NP5lu3-apxU",
+      "language": "en",
       "name": "Memory Fades. Trauma Doesn't | Teaser",
       "official": true,
+      "publishedAt": "2026-01-10",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "tQyZXRmL4o8",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-01-01",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "bGyqt3SaydY",
+      "language": "en",
       "name": "Director Sam Fichtner | Behind the Scenes Interview while On Set of BROTHER",
       "official": true,
+      "publishedAt": "2025-12-31",
+      "size": 1080,
       "type": "Behind the Scenes"
     },
     {
       "key": "Ky6mF5pm2lg",
+      "language": "en",
       "name": "A Producer of BROTHER - JordanAshleeUhl - behind the scenes building of Feature Film BROTHER",
       "official": true,
+      "publishedAt": "2025-12-31",
+      "size": 1080,
       "type": "Behind the Scenes"
     },
     {
       "key": "q0IgKcNGlNA",
+      "language": "en",
       "name": "The real life haunting | Behind The Scenes Interview with Production Co-Ordinator",
       "official": true,
+      "publishedAt": "2025-12-31",
+      "size": 1080,
       "type": "Behind the Scenes"
     },
     {
       "key": "wwLOO0L9lFU",
+      "language": "en",
       "name": "Teaser",
       "official": true,
+      "publishedAt": "2025-11-06",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "va0fm2JI2Wk",
+      "language": "en",
       "name": "Teaser trailer",
       "official": true,
+      "publishedAt": "2025-10-30",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "qsurt70gyV0",
+      "language": "en",
       "name": "It's happening again...",
       "official": true,
+      "publishedAt": "2025-10-15",
+      "size": 1080,
       "type": "Teaser"
     }
   ],
@@ -268,14 +470,14 @@
     "US": {
       "ads": [
         {
+          "id": 332,
+          "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name": "Fandango at Home Free"
+        },
+        {
           "id": 538,
           "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
           "name": "Plex"
-        },
-        {
-          "id": 2077,
-          "logoPath": "/1gC0K43JMyMtVpqczxvwBp0pkxn.png",
-          "name": "Plex Channel"
         }
       ],
       "buy": [
@@ -283,9 +485,30 @@
           "id": 2,
           "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
           "name": "Apple TV Store"
+        },
+        {
+          "id": 3,
+          "logoPath": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name": "Google Play Movies"
+        },
+        {
+          "id": 192,
+          "logoPath": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name": "YouTube"
         }
       ],
-      "flatrate": [],
+      "flatrate": [
+        {
+          "id": 9,
+          "logoPath": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "id": 2100,
+          "logoPath": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
       "free": [
         {
           "id": 2409,
@@ -299,6 +522,16 @@
           "id": 2,
           "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
           "name": "Apple TV Store"
+        },
+        {
+          "id": 3,
+          "logoPath": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name": "Google Play Movies"
+        },
+        {
+          "id": 192,
+          "logoPath": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name": "YouTube"
         }
       ]
     }

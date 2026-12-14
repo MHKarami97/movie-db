@@ -40,9 +40,102 @@
     }
   ],
   "countries": [],
-  "digitalDate": "2027-02-10",
+  "digitalDate": "2027-02-13",
   "externalIds": {},
-  "fetchedAt": 1793819640448,
+  "extra": {
+    "backdrops": [],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Caleb Chance"
+    ],
+    "networks": [],
+    "posters": [
+      "/lEPobZ1SJNT0X75bNnNISpiKNP4.jpg",
+      "/mikYC3OUfJJxnCEs6rao8yqMDLJ.jpg",
+      "/dPV5gzF4Q1s5zo8kjUAXZWJjXUm.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 132137,
+        "posterPath": "/9VHFRTE8TWSL2ivZaVcUEu6ACc1.jpg",
+        "title": "Werewolf: The Beast Among Us",
+        "type": "movie"
+      },
+      {
+        "id": 43549,
+        "posterPath": "/zy6hJYii2PJfMRoUBlULhfuLsgL.jpg",
+        "title": "The Experiment",
+        "type": "movie"
+      },
+      {
+        "id": 1104771,
+        "posterPath": "/u1JUhyzjrQzsC3aewLRPjRsry1y.jpg",
+        "title": "My House",
+        "type": "movie"
+      },
+      {
+        "id": 333674,
+        "posterPath": "/5zRiFh5d1hWmYDqcYKz6uSUXKnl.jpg",
+        "title": "Intruders",
+        "type": "movie"
+      },
+      {
+        "id": 777620,
+        "posterPath": "/8NUM43rtQSt0chumXGJPvnYb01I.jpg",
+        "title": "Caged",
+        "type": "movie"
+      },
+      {
+        "id": 1339206,
+        "posterPath": "/t45V9B1kSvwVpupWie1t9e1YWXe.jpg",
+        "title": "The Surrender",
+        "type": "movie"
+      },
+      {
+        "id": 24740,
+        "posterPath": "/aUm4Jn9q55OhdHVzYWAUBXNY4G7.jpg",
+        "title": "The Entity",
+        "type": "movie"
+      },
+      {
+        "id": 782936,
+        "posterPath": "/3FPnDTlX0LsaU4VD5mc82BMbchA.jpg",
+        "title": "Nocebo",
+        "type": "movie"
+      },
+      {
+        "id": 347548,
+        "posterPath": "/lz6G41YdOK1CO2qOkoBe6cudofb.jpg",
+        "title": "Containment",
+        "type": "movie"
+      },
+      {
+        "id": 435036,
+        "posterPath": "/sMi0sz3qnj2xBdT0tfHlqnw5zIh.jpg",
+        "title": "A Crooked Somebody",
+        "type": "movie"
+      },
+      {
+        "id": 899294,
+        "posterPath": "/5NpXoAi3nEQkEgLO09nmotPfyNa.jpg",
+        "title": "Frank and Penelope",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jackson McCann",
+      "Isaiah Cazee"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -59,12 +152,25 @@
     }
   ],
   "id": 1816623,
-  "keywords": [],
+  "keywords": [
+    "psychological thriller",
+    "fear",
+    "eerie"
+  ],
   "languages": [],
   "originalTitle": "Delivery",
   "overview": "A boy mysteriously discovers a strange box, he doesn't know where it came from or what to do with it. All he knows is that he can't open it.",
-  "popularity": 0.2968,
-  "posterPath": null,
+  "popularity": 0.2035,
+  "posterPath": "/lEPobZ1SJNT0X75bNnNISpiKNP4.jpg",
+  "primaryTrailer": {
+    "key": "60vBxhFuFjA",
+    "language": "en",
+    "name": "Delivery Teaser Trailer",
+    "official": false,
+    "publishedAt": "2026-11-09",
+    "size": 2160,
+    "type": "Teaser"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -83,25 +189,35 @@
       "theatricalDate": null
     },
     "US": {
-      "digitalDate": "2027-02-10",
+      "digitalDate": "2027-02-13",
       "gapDays": null,
       "theatricalDate": null
     }
   },
   "releaseDates": {
     "US": {
-      "digital": "2027-02-10"
+      "digital": "2027-02-13"
     }
   },
-  "runtime": 25,
-  "schemaVersion": 2,
-  "status": "Released",
+  "runtime": 40,
+  "schemaVersion": 5,
+  "status": "In Production",
   "tagline": "Would you take or give the curse of you had the chance?",
   "theatricalDate": null,
   "title": "Delivery",
   "translations": {},
   "type": "movie",
-  "videos": [],
+  "videos": [
+    {
+      "key": "60vBxhFuFjA",
+      "language": "en",
+      "name": "Delivery Teaser Trailer",
+      "official": false,
+      "publishedAt": "2026-11-09",
+      "size": 2160,
+      "type": "Teaser"
+    }
+  ],
   "voteCount": 0,
   "watchProviders": {}
 }

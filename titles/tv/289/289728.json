@@ -7,7 +7,103 @@
   "externalIds": {
     "imdbId": "tt37509404"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/dt45OGo8IyJBhRdjNXdrn0oCyzH.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 24,
+    "lastAirDate": "2026-09-30",
+    "networks": [
+      "YouTube",
+      "ABEMA",
+      "TikTok",
+      "Instagram",
+      "X"
+    ],
+    "posters": [
+      "/4QGYsVTXmWyV158RyNbjeqEE9C3.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 44815,
+        "posterPath": "/pSULyaal6GjfhbsHnxap6IfWqyX.jpg",
+        "title": "Ikkyū-san",
+        "type": "tv"
+      },
+      {
+        "id": 1584,
+        "posterPath": "/hxlRNgdB1dvtylJuLyXHGtVo3Tu.jpg",
+        "title": "What a Cartoon!",
+        "type": "tv"
+      },
+      {
+        "id": 30623,
+        "posterPath": "/zg19Paur3lVVSh8J4LJVO1wgBIg.jpg",
+        "title": "Crayon Shin-chan",
+        "type": "tv"
+      },
+      {
+        "id": 42916,
+        "posterPath": "/2Z52nZaAQt1P7XJtu8fNlMXgdps.jpg",
+        "title": "Toradora!",
+        "type": "tv"
+      },
+      {
+        "id": 36041,
+        "posterPath": "/fwch4T5aUDPuJ6zUzkub8prfhtI.jpg",
+        "title": "Bakuman",
+        "type": "tv"
+      },
+      {
+        "id": 68455,
+        "posterPath": "/f5wvtmh68ivJETcm4BptIyUP6g4.jpg",
+        "title": "Tawawa on Monday",
+        "type": "tv"
+      },
+      {
+        "id": 1839,
+        "posterPath": "/pVP8YDNWEV3JUVGJRySbgVJLVZU.jpg",
+        "title": "The Critic",
+        "type": "tv"
+      },
+      {
+        "id": 25722,
+        "posterPath": "/hMv1xkUW2Il4HierrlzNrs8fyqo.jpg",
+        "title": "Kodocha",
+        "type": "tv"
+      },
+      {
+        "id": 34124,
+        "posterPath": "/AedHrlFciZxJSGSyOGiRSve3O5e.jpg",
+        "title": "Kanon",
+        "type": "tv"
+      },
+      {
+        "id": 80867,
+        "posterPath": "/ljmg6AiM56PlV9aGLtIqfGOamUA.jpg",
+        "title": "I Want You to Make a Disgusted Face and Show Me Your Underwear",
+        "type": "tv"
+      },
+      {
+        "id": 34090,
+        "posterPath": "/hqgXe18xtYDbS36CmpBgVRRNTf2.jpg",
+        "title": "Red Baron",
+        "type": "tv"
+      },
+      {
+        "id": 107124,
+        "posterPath": "/wmPZzLov9OhiknK4jW4qE6mgvHf.jpg",
+        "title": "Animaniacs",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [
     {
@@ -19,25 +115,40 @@
   "keywords": [],
   "languages": [],
   "lastEpisodeToAir": {
-    "airDate": "2026-09-30",
-    "episodeNumber": 18,
-    "id": 7097436,
-    "name": "Episode 18",
+    "airDate": "2026-11-30",
+    "episodeNumber": 20,
+    "id": 7097438,
+    "name": "Episode 20",
     "overview": "",
     "seasonNumber": 1
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-10-31",
-    "episodeNumber": 19,
-    "id": 7097437,
-    "name": "Episode 19",
+    "airDate": "2026-12-31",
+    "episodeNumber": 21,
+    "id": 7097439,
+    "name": "Episode 21",
     "overview": "",
     "seasonNumber": 1
   },
+  "omdb": {
+    "actors": [],
+    "country": "Japan",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Animation"
+    ],
+    "imdbId": "tt37509404",
+    "language": "Japanese",
+    "released": "30 Apr 2025",
+    "writers": [],
+    "year": "2025–"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "げっかん！なんものアニメ",
   "overview": "A new short anime series based on the characters \"Nandemo Ikimono\" created by illustrator and character designer Yuri Yokomizo. The stories follow the lives of any and all things, from animals and plants to food and objects.",
-  "popularity": 1.121,
+  "popularity": 0.6066,
   "posterPath": "/ba0MKdAiNoSTdWdK4RArvOoTCeH.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -76,7 +187,7 @@
     }
   },
   "runtime": 1,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2025-04-30",

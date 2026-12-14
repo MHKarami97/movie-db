@@ -38,18 +38,142 @@
       "name": "Capri Cinema Club"
     }
   ],
-  "countries": [],
+  "countries": [
+    {
+      "code": "US",
+      "name": "United States"
+    }
+  ],
   "digitalDate": null,
-  "externalIds": {},
-  "fetchedAt": 1796307586570,
+  "externalIds": {
+    "imdbId": "tt52348269"
+  },
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Andrew Wonder"
+    ],
+    "networks": [],
+    "posters": [
+      "/bYu1pwmCa6aC6sGLpB9P81XUV2P.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 14834,
+        "posterPath": "/8gmdToawg8gaSe9yWZjQ10v7noL.jpg",
+        "title": "Not Easily Broken",
+        "type": "movie"
+      },
+      {
+        "id": 434203,
+        "posterPath": "/vySlYPqOrI5s8Nu6bzpGKQbotVy.jpg",
+        "title": "Newness",
+        "type": "movie"
+      },
+      {
+        "id": 76344,
+        "posterPath": "/j1idt5I3aarVVO2zb5SdwJtg2h.jpg",
+        "title": "Two for the Seesaw",
+        "type": "movie"
+      },
+      {
+        "id": 29080,
+        "posterPath": "/vXZ83B2GJ2NgljKziPfx1rYn428.jpg",
+        "title": "Heights",
+        "type": "movie"
+      },
+      {
+        "id": 7515,
+        "posterPath": "/zvNHklUZcrwdN8xpL7Vsqedru5l.jpg",
+        "title": "London",
+        "type": "movie"
+      },
+      {
+        "id": 85654,
+        "posterPath": "/1lCi4gHuQmnqn5laJFYZZfaEW9F.jpg",
+        "title": "Fire with Fire",
+        "type": "movie"
+      },
+      {
+        "id": 364733,
+        "posterPath": "/cXyObe5aB63ueOndEXxXabgAvIi.jpg",
+        "title": "Blind",
+        "type": "movie"
+      },
+      {
+        "id": 1281195,
+        "posterPath": "/y23B9EnC0LDw8zMKlpXJauyLH7k.jpg",
+        "title": "Truly Naked",
+        "type": "movie"
+      },
+      {
+        "id": 47359,
+        "posterPath": "/qanKEFnNtHCOFVqu3fEl2drrLWR.jpg",
+        "title": "Racing with the Moon",
+        "type": "movie"
+      },
+      {
+        "id": 501841,
+        "posterPath": "/t8xX6kYZj6y0XIxniJdFmaFkvp1.jpg",
+        "title": "A Journal for Jordan",
+        "type": "movie"
+      },
+      {
+        "id": 16022,
+        "posterPath": "/fq2Va94FZOImNwNvz0MII3K86Py.jpg",
+        "title": "Nine Lives",
+        "type": "movie"
+      },
+      {
+        "id": 42634,
+        "posterPath": "/i0r0HPm4PEPNZL93lwE1fCGvL0b.jpg",
+        "title": "Petulia",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Elsie Fisher",
+      "Andrew Wonder",
+      "Max Isaacs"
+    ]
+  },
+  "fetchedAt": 1797885701552,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 10749,
+      "name": "Romance"
+    }
+  ],
   "id": 1831499,
-  "keywords": [],
-  "languages": [],
+  "keywords": [
+    "new york city"
+  ],
+  "languages": [
+    {
+      "code": "en",
+      "name": "English"
+    }
+  ],
   "originalTitle": "First Date New York",
   "overview": "Tony and Theresa go on a first date",
+  "popularity": 0.6442,
   "posterPath": "/bYu1pwmCa6aC6sGLpB9P81XUV2P.jpg",
+  "primaryTrailer": {
+    "key": "IHdSGtj96-s",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": false,
+    "publishedAt": "2026-12-16T17:47:36.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -70,23 +194,34 @@
     "US": {
       "digitalDate": null,
       "gapDays": null,
-      "theatricalDate": null
+      "theatricalDate": "2027-01-09"
     }
   },
   "releaseDates": {
     "US": {
-      "premiere": "2026-12-08"
+      "premiere": "2026-12-08",
+      "theatricalLimited": "2027-01-09"
     }
   },
   "runtime": 72,
-  "schemaVersion": 2,
-  "status": "In Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
-  "theatricalDate": null,
+  "theatricalDate": "2027-01-09",
   "title": "First Date New York",
   "translations": {},
   "type": "movie",
-  "videos": [],
+  "videos": [
+    {
+      "key": "IHdSGtj96-s",
+      "language": "en",
+      "name": "Official Trailer",
+      "official": false,
+      "publishedAt": "2026-12-16T17:47:36.000Z",
+      "size": 1080,
+      "type": "Trailer"
+    }
+  ],
   "voteCount": 0,
   "watchProviders": {}
 }

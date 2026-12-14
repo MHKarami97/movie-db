@@ -11,13 +11,13 @@
       "character": "Marge Simpson (voice)",
       "id": 199,
       "name": "Julie Kavner",
-      "profilePath": "/87kSPYlWcHvqOVEkhdqxysiAf6w.jpg"
+      "profilePath": "/wpE9UeGx1yJW6oTNMsHiM2vCYdt.jpg"
     },
     {
       "character": "Bart Simpson (voice)",
       "id": 200,
       "name": "Nancy Cartwright",
-      "profilePath": "/kJQEz3NAwHGdb2sQzAnBf1RmMV4.jpg"
+      "profilePath": "/vHABhyLL9PkvEU7KqLf5K8AhOlS.jpg"
     },
     {
       "character": "Lisa Simpson (voice)",
@@ -60,6 +60,42 @@
       "id": 1046687,
       "name": "Tegan Quin",
       "profilePath": "/1DTfYo8PYb5eKemHgnnGANvC918.jpg"
+    },
+    {
+      "character": "Sara (voice)",
+      "id": 1046691,
+      "name": "Sara Quin",
+      "profilePath": "/m9AdStI4wiGZ6hTscOs1gRELOfx.jpg"
+    },
+    {
+      "character": "Aperol Fritz (voice)",
+      "id": 24362,
+      "name": "Kevin Michael Richardson",
+      "profilePath": "/xXt9Nh7RAT5bOen66TaXreNYmCl.jpg"
+    },
+    {
+      "character": "Lenny Leonard (voice)",
+      "id": 6008,
+      "name": "Harry Shearer",
+      "profilePath": "/7PnGZGVKJNDTUv3DkbaMEnCseT0.jpg"
+    },
+    {
+      "character": "Carl Carlson (voice)",
+      "id": 110141,
+      "name": "Alex Désert",
+      "profilePath": "/iz5fLxrOTKYUkpUmGXgVfCfIZxn.jpg"
+    },
+    {
+      "character": "Shauna Chalmers (voice)",
+      "id": 34983,
+      "name": "Tress MacNeille",
+      "profilePath": "/6JNNnG2hbGVtkf6AtVXEhrV1wsr.jpg"
+    },
+    {
+      "character": "Jimbo Jones (voice)",
+      "id": 168380,
+      "name": "Mo Collins",
+      "profilePath": "/o34lPu8SgYNeMnZ9WJS2iBvhzmb.jpg"
     }
   ],
   "companies": [
@@ -77,7 +113,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-06-17",
@@ -85,7 +121,109 @@
     "imdbId": "tt43140112",
     "wikidataId": "Q140292582"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/4bW2662ZiJhJmK4IseCReVzgZ3C.jpg",
+      "/mGhUQkhlzwReHlZFXDBavtjpjwK.jpg",
+      "/3IMPtvbL8BYlmPfeB9hbBSdlA0w.jpg",
+      "/mmteCBUdbvcKjFwcf8q8QyeNjGX.jpg",
+      "/6Bncc1SaBfKCiGUHVqgKNmgLbFQ.jpg"
+    ],
+    "certification": "PG-13",
+    "creators": [],
+    "directors": [
+      "Matthew Nastuk",
+      "Timothy Bailey"
+    ],
+    "homepage": "https://www.disneyplus.com/browse/entity-36611632-719a-4389-978f-3cb6866707f3",
+    "networks": [],
+    "posters": [
+      "/vim76mMXig00YRxN2iGYJASoGkP.jpg",
+      "/p8QadmOzNsL7I74q1kfaV6SpvdF.jpg",
+      "/qGumlHeAFIVlqwkePmNIItrtyEz.jpg",
+      "/fJSM4b40SoOvMRp3G2leaOe1xAC.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 36736,
+        "posterPath": "/vNrQpBgnwytWZwDhBQEMJLy13N1.jpg",
+        "title": "The Drawn Together Movie: The Movie!",
+        "type": "movie"
+      },
+      {
+        "id": 1029119,
+        "posterPath": "/hjVIpMS8gOEaLB87kpgEOqdDCrk.jpg",
+        "title": "Minions & More Volume 1",
+        "type": "movie"
+      },
+      {
+        "id": 1729723,
+        "posterPath": "/1zdGvJAuuXC7dA3eV61OtUJNyjQ.jpg",
+        "title": "Yellow Mirror",
+        "type": "movie"
+      },
+      {
+        "id": 366924,
+        "posterPath": "/ktjbGsGm5GKlHDvvwQajXvDW2BN.jpg",
+        "title": "Batman: Bad Blood",
+        "type": "movie"
+      },
+      {
+        "id": 65215,
+        "posterPath": "/pgbMydwYuHlGcaASQMA963qpSH3.jpg",
+        "title": "Stewie Griffin: The Untold Story",
+        "type": "movie"
+      },
+      {
+        "id": 993729,
+        "posterPath": "/rsfc5EVzWPtGcBiNKMXxDo2xvsQ.jpg",
+        "title": "South Park the Streaming Wars Part 2",
+        "type": "movie"
+      },
+      {
+        "id": 1399914,
+        "posterPath": "/9veQs3Kiew5e6M9tixzi0Vj13Yb.jpg",
+        "title": "The Simpsons: O C'mon All Ye Faithful",
+        "type": "movie"
+      },
+      {
+        "id": 1725116,
+        "posterPath": "/qkJefER6Ym4v2KC1v4qK34AlcVo.jpg",
+        "title": "Simpsley",
+        "type": "movie"
+      },
+      {
+        "id": 347688,
+        "posterPath": "/nTkQZPXZl9yx3tfPS9TSDZBdhHC.jpg",
+        "title": "Scooby-Doo! and KISS: Rock and Roll Mystery",
+        "type": "movie"
+      },
+      {
+        "id": 510096,
+        "posterPath": "/ljktBZh0wM8yVZcgMt3i43sjkdy.jpg",
+        "title": "The Swan Princess: A Royal Myztery",
+        "type": "movie"
+      },
+      {
+        "id": 24528,
+        "posterPath": "/qZTCweihd6H8IM2W1Bgk7M3HKrf.jpg",
+        "title": "Killer Bean Forever",
+        "type": "movie"
+      },
+      {
+        "id": 1248226,
+        "posterPath": "/fGodXWqJkkkbSebPIlxLSygV8GY.jpg",
+        "title": "Playdate",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Michael Price",
+      "Nick Dahan"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -95,14 +233,17 @@
     {
       "id": 35,
       "name": "Comedy"
-    },
-    {
-      "id": 10770,
-      "name": "TV Movie"
     }
   ],
   "id": 1716513,
-  "keywords": [],
+  "keywords": [
+    "family",
+    "adult animation",
+    "special",
+    "tv episode",
+    "short film",
+    "episode"
+  ],
   "languages": [
     {
       "code": "en",
@@ -135,8 +276,17 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Extreme Makeover: Homer Edition",
   "overview": "Homer and Marge's fun couples' date night goes off the rails when Marge learns Homer left the kids unsupervised with only the doorbell camera as a babysitter. Frustrated with her imperfect husband, a tipsy Marge stirs up a trilogy of fantasies of a different Homer.",
-  "popularity": 2.5236,
+  "popularity": 2.6208,
   "posterPath": "/vim76mMXig00YRxN2iGYJASoGkP.jpg",
+  "primaryTrailer": {
+    "key": "uL_1MjLDkeU",
+    "language": "en",
+    "name": "Promo",
+    "official": true,
+    "publishedAt": "2026-05-28",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7.4,
   "regionGaps": {
     "AE": {
@@ -169,7 +319,7 @@
     }
   },
   "runtime": 48,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -179,46 +329,23 @@
   "videos": [
     {
       "key": "z-NpmPB37ZE",
+      "language": "en",
       "name": "Couch Gag",
       "official": true,
+      "publishedAt": "2026-06-15",
+      "size": 1080,
       "type": "Clip"
     },
     {
       "key": "uL_1MjLDkeU",
+      "language": "en",
       "name": "Promo",
       "official": true,
+      "publishedAt": "2026-05-28",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 75,
-  "watchProviders": {
-    "GB": {
-      "ads": [],
-      "buy": [],
-      "flatrate": [
-        {
-          "id": 337,
-          "logoPath": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-          "name": "Disney Plus"
-        }
-      ],
-      "free": [],
-      "link": "https://www.themoviedb.org/movie/1716513-extreme-makeover-homer-edition/watch?locale=GB",
-      "rent": []
-    },
-    "US": {
-      "ads": [],
-      "buy": [],
-      "flatrate": [
-        {
-          "id": 337,
-          "logoPath": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-          "name": "Disney Plus"
-        }
-      ],
-      "free": [],
-      "link": "https://www.themoviedb.org/movie/1716513-extreme-makeover-homer-edition/watch?locale=US",
-      "rent": []
-    }
-  }
+  "voteCount": 77,
+  "watchProviders": {}
 }

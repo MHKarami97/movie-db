@@ -29,9 +29,101 @@
   ],
   "digitalDate": null,
   "externalIds": {
-    "imdbId": "tt42601658"
+    "facebookId": "thesongsfromwithin",
+    "imdbId": "tt42601658",
+    "instagramId": "thesongsfromwithin"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/484KuD2zSpc7q6ib5i4HozIv0GX.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Elvis A-Liang Lu"
+    ],
+    "networks": [],
+    "posters": [
+      "/nfLqU4YjAZyHmmCREOYZxdh66Ho.jpg",
+      "/qpYAQqjm9VOhbwWgjRBgZTQOkJP.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1723460,
+        "posterPath": "/bKrqQGLlIM8qjCjWhHTg6AhrlsY.jpg",
+        "title": "A Toxic Love Story",
+        "type": "movie"
+      },
+      {
+        "id": 1400780,
+        "posterPath": "/5AFbcDGT78cLZTyHTSDBohczjuO.jpg",
+        "title": "Come See Me in the Good Light",
+        "type": "movie"
+      },
+      {
+        "id": 1015356,
+        "posterPath": "/qxzaYYRAH6gZoyJlnajCvYeL6Ms.jpg",
+        "title": "To Kill a Tiger",
+        "type": "movie"
+      },
+      {
+        "id": 173210,
+        "posterPath": "/xxc7xbBOFqZEE57q375UZu0JsqZ.jpg",
+        "title": "Downloaded",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 603106,
+        "posterPath": "/dfxi1TZ5OwYMoz4OWjuQlcxI3VQ.jpg",
+        "title": "Capital in the Twenty-First Century",
+        "type": "movie"
+      },
+      {
+        "id": 1461714,
+        "posterPath": "/6KpfMouMavYr1UwTz6612YhYjbs.jpg",
+        "title": "My Mom Jayne",
+        "type": "movie"
+      },
+      {
+        "id": 645488,
+        "posterPath": "/pa7m8nqDrEi7hAGB5vTnCkGLPC2.jpg",
+        "title": "Aquaman: Heroines of Atlantis",
+        "type": "movie"
+      },
+      {
+        "id": 1171861,
+        "posterPath": "/DJ9wKCKIprMA3krenGOhNFqofU.jpg",
+        "title": "The Last Repair Shop",
+        "type": "movie"
+      },
+      {
+        "id": 21525,
+        "posterPath": "/dGJxjq8npqFZtuAtGsyjntip7uh.jpg",
+        "title": "Tupac: Resurrection",
+        "type": "movie"
+      },
+      {
+        "id": 38868,
+        "posterPath": "/uzt9AkMIxm84IStnjU1hB4o3bWG.jpg",
+        "title": "A Decade Under the Influence",
+        "type": "movie"
+      },
+      {
+        "id": 94623,
+        "posterPath": "/kv3tPDvWyGTQ2Nb66LTXwK18iXR.jpg",
+        "title": "Directed by John Ford",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -44,13 +136,22 @@
   "languages": [
     {
       "code": "zh",
-      "name": "Mandarin"
+      "name": "Chinese"
     }
   ],
   "originalTitle": "歌舞的我們",
   "overview": "Mufan and Chen Wei are two young aboriginal gender-fluids living in a small mountain village of the Paiwan tribe. Striving to be themselves, they face a conservative and catholic culture imposed on their tribe by Western missionaries that turned them into taboos. As everyone avoids them, they become to each other the only way of understanding the world around them and the only reason to stay alive.",
-  "popularity": 0.3392,
-  "posterPath": "/qpYAQqjm9VOhbwWgjRBgZTQOkJP.jpg",
+  "popularity": 0.3374,
+  "posterPath": "/nfLqU4YjAZyHmmCREOYZxdh66Ho.jpg",
+  "primaryTrailer": {
+    "key": "1sI8rsewprw",
+    "language": "en",
+    "name": "The Songs from Within / Trailer / 30th Ji.hlava IDFF",
+    "official": false,
+    "publishedAt": "2026-10-20",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -76,7 +177,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -86,8 +187,11 @@
   "videos": [
     {
       "key": "1sI8rsewprw",
+      "language": "en",
       "name": "The Songs from Within / Trailer / 30th Ji.hlava IDFF",
       "official": false,
+      "publishedAt": "2026-10-20",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

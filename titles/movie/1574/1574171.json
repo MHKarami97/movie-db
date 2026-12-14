@@ -64,9 +64,102 @@
   ],
   "digitalDate": null,
   "externalIds": {
-    "imdbId": "tt38935298"
+    "imdbId": "tt38935298",
+    "wikidataId": "Q141883264"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/kvvSCrJS1mUPbikJ4sdtMEsiIgf.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Valerio Lundini"
+    ],
+    "networks": [],
+    "posters": [
+      "/fhsIsyDdohIXGOxtoQYlC2OhA9j.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 52914,
+        "posterPath": "/5DGkka03AhlUU2iWTUMn9Y0Esys.jpg",
+        "title": "Hit Squad",
+        "type": "movie"
+      },
+      {
+        "id": 14244,
+        "posterPath": "/cIuIOVRl558GziBkX3GbpsVGaik.jpg",
+        "title": "Chris Rock: Kill the Messenger",
+        "type": "movie"
+      },
+      {
+        "id": 838197,
+        "posterPath": "/ohiRHcLgqtpg82Keglufvlp8xuu.jpg",
+        "title": "...Watch Out, We're Mad",
+        "type": "movie"
+      },
+      {
+        "id": 671652,
+        "posterPath": "/k3dWZYGa0Tq1mdOUrUXTF7i2n3z.jpg",
+        "title": "Taylor Tomlinson: Quarter-Life Crisis",
+        "type": "movie"
+      },
+      {
+        "id": 22826,
+        "posterPath": "/6h6ahipPd84QcyFbnsEikLt7w3Z.jpg",
+        "title": "The Monster",
+        "type": "movie"
+      },
+      {
+        "id": 699198,
+        "posterPath": "/xEgv1ZupccVoMQ2ZCEWuO4GdjI.jpg",
+        "title": "Jimmy O. Yang: Good Deal",
+        "type": "movie"
+      },
+      {
+        "id": 24528,
+        "posterPath": "/qZTCweihd6H8IM2W1Bgk7M3HKrf.jpg",
+        "title": "Killer Bean Forever",
+        "type": "movie"
+      },
+      {
+        "id": 119738,
+        "posterPath": "/lR1ssqRzslQx9WtTOKnfgqbNB1y.jpg",
+        "title": "Thunderstruck",
+        "type": "movie"
+      },
+      {
+        "id": 74510,
+        "posterPath": "/jk7C5sIDHSGiJjBQz6bmPNP1WOF.jpg",
+        "title": "Kevin Hart: Laugh at My Pain",
+        "type": "movie"
+      },
+      {
+        "id": 494368,
+        "posterPath": "/3dLJ4kSwnMGlHlR6AxwWqTsKJFs.jpg",
+        "title": "Dave Chappelle: The Bird Revelation",
+        "type": "movie"
+      },
+      {
+        "id": 7288,
+        "posterPath": "/mCQ4oO9djqcthBRD3ftTnR8qSP7.jpg",
+        "title": "Duplex",
+        "type": "movie"
+      },
+      {
+        "id": 573910,
+        "posterPath": "/lqQjWdZeh3lpCn5KgmiNZFU1ViX.jpg",
+        "title": "Ray Romano: Right Here, Around the Corner",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Valerio Lundini",
+      "Matteo Tiberia"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -82,10 +175,36 @@
       "name": "Italian"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Valerio Lundini",
+      "Benedetta Porcaroli",
+      "Sonia Bergamasco"
+    ],
+    "country": "Italy",
+    "director": "Valerio Lundini",
+    "fetchedAt": 1797565095603,
+    "genres": [],
+    "imdbId": "tt38935298",
+    "imdbRating": 7.6,
+    "imdbVotes": 6,
+    "language": "Italian",
+    "plot": "A dangerous journey through shootings, explosions and criminal feuds in Cambodia.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYTY3NmJhMDYtNmU3MS00ZGUyLWI3ZDYtZmRmNTJkNTliNzY2XkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+    "released": "21 Oct 2026",
+    "writers": [
+      "Francesco Agostini",
+      "Valerio Lundini",
+      "Matteo Tiberia"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Cambogia",
   "overview": "On the set of Cambogia, a popular crime series filled with shootouts, explosions, and gang rivalries, something goes terribly wrong when the director calls cut. Actor Valerio De Nicolais suddenly finds himself trapped inside the violent and extremely dangerous world of the show, where prop guns fire real bullets. Meanwhile, in the real world, Tramezzino, the hapless henchman played by De Nicolais, takes his place. Through a series of unbelievable circumstances, the two find themselves living each other’s lives: one caught up in parties, privileges, and the perks of fame, the other forced to survive in a criminal underworld that seems to have already sealed his fate.",
-  "popularity": 0.9551,
+  "popularity": 1.4257,
   "posterPath": "/fhsIsyDdohIXGOxtoQYlC2OhA9j.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -111,7 +230,7 @@
   },
   "releaseDates": {},
   "runtime": 100,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

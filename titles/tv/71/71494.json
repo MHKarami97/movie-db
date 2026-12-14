@@ -26,7 +26,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "1944-01-20",
@@ -38,7 +38,17 @@
         "name": "The 83rd Annual Golden Globes",
         "overview": "The 83rd Golden Globe Awards is the largest awards show in the world honoring outstanding achievements in both film and television. Comedic powerhouse Nikki Glaser returns as this year's host.",
         "stillPath": "/sCRbil214bXyBr7SiOwz14dLnBi.jpg",
-        "voteAverage": 5.8
+        "voteAverage": 6.6
+      }
+    ],
+    "83": [
+      {
+        "airDate": "2027-01-10",
+        "episodeNumber": 1,
+        "name": "The 84th Golden Globe Awards",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
       }
     ]
   },
@@ -48,7 +58,116 @@
     "twitterId": "goldenglobes",
     "wikidataId": "Q1011547"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/jiSlSDL0PZsd3DeW9832lk7eBsE.jpg",
+      "/55ypLueKhsAKlc1607HhhpLHOIa.jpg",
+      "/kb7VhQ6BKnBjKnxmySOLfegiTE2.jpg",
+      "/hMHrXJhOvMklbc5ICkFbxWtoU6c.jpg",
+      "/lcmEMfigvijs6pOaXmSnIMNIjQ3.jpg",
+      "/uVR4RiB68TD9eJ5iEhD9o0spYWV.jpg",
+      "/5wtWcCBiijujQhS25OXRkZybWAT.jpg",
+      "/oGsR2y3wSp2ub7ewM1aDGP1GJOl.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 83,
+    "homepage": "http://www.goldenglobes.com",
+    "lastAirDate": "2026-01-11",
+    "networks": [
+      "NBC",
+      "CBS"
+    ],
+    "posters": [
+      "/kwPQHGHTTgJ8x5KTQDB8F2T4dzC.jpg",
+      "/j4FKeDQMhlePCLggkz97Nlm7oyp.jpg",
+      "/gYG3SHNKui9ps9RfN4u9MMwpy10.jpg",
+      "/hgqPkSSPotxSEMUhsS3LFRfpyNP.jpg",
+      "/2Pd4rhYp06zO8QM3bjGQV72xsdI.jpg",
+      "/k5YMOvdp1uf4in49fhFkNcbmJOS.jpg",
+      "/9kZ0rNLpGtVJQENWu63tpz0miIt.jpg",
+      "/y9dHPnQXUlyGTca0jTFpH1nFmsp.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 14544,
+        "posterPath": "/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+        "title": "Koffee with Karan",
+        "type": "tv"
+      },
+      {
+        "id": 42021,
+        "posterPath": "/wEsDfVvYNsAgmJeynSQGuLKyhcJ.jpg",
+        "title": "Talking Dead",
+        "type": "tv"
+      },
+      {
+        "id": 5583,
+        "posterPath": "/7K1IU6sf0w7TYqL8ao8dnEreQOB.jpg",
+        "title": "Wipeout",
+        "type": "tv"
+      },
+      {
+        "id": 2370,
+        "posterPath": "/shOVFku8daIGRpgjTdMZBxUAvsV.jpg",
+        "title": "Hell's Kitchen",
+        "type": "tv"
+      },
+      {
+        "id": 65300,
+        "posterPath": "/sOmmcqfsEQqmDWMvgJCKZJOFECr.jpg",
+        "title": "The Real Housewives of Potomac",
+        "type": "tv"
+      },
+      {
+        "id": 14814,
+        "posterPath": "/nddXOC8wYpIDv7giLzjjqIg8WDA.jpg",
+        "title": "Keeping Up with the Kardashians",
+        "type": "tv"
+      },
+      {
+        "id": 62113,
+        "posterPath": "/imocZNiNbsFua19Z0hidmTbOWv1.jpg",
+        "title": "Shahs of Sunset",
+        "type": "tv"
+      },
+      {
+        "id": 154521,
+        "posterPath": "/g1U84qP4B4Y51tU0El8Y6s30KE2.jpg",
+        "title": "The Kardashians",
+        "type": "tv"
+      },
+      {
+        "id": 78533,
+        "posterPath": "/6YH3rdUqxIR07h7ZvyT4jf8ADzi.jpg",
+        "title": "Jersey Shore: Family Vacation",
+        "type": "tv"
+      },
+      {
+        "id": 233816,
+        "posterPath": "/1ACzNV3c4alBW7rUyo51n8uGoJw.jpg",
+        "title": "Love Island Games",
+        "type": "tv"
+      },
+      {
+        "id": 262469,
+        "posterPath": "/tWHl9QaUaz4sKEUk1qCaGqQDARq.jpg",
+        "title": "Dating Naked UK",
+        "type": "tv"
+      },
+      {
+        "id": 218521,
+        "posterPath": "/pDMEWbEnWXkaVZ1IcNAqmAwSNtg.jpg",
+        "title": "Perfect Match",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 83,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -61,7 +180,11 @@
     }
   ],
   "id": 71494,
-  "keywords": [],
+  "keywords": [
+    "celebrity",
+    "awards show",
+    "television"
+  ],
   "languages": [
     {
       "code": "en",
@@ -76,12 +199,20 @@
     "overview": "The 83rd Golden Globe Awards is the largest awards show in the world honoring outstanding achievements in both film and television. Comedic powerhouse Nikki Glaser returns as this year's host.",
     "seasonNumber": 82
   },
-  "nextEpisodeToAir": null,
+  "nextEpisodeToAir": {
+    "airDate": "2027-01-10",
+    "episodeNumber": 1,
+    "id": 8270519,
+    "name": "The 84th Golden Globe Awards",
+    "overview": "",
+    "seasonNumber": 83
+  },
   "originalTitle": "Golden Globe Awards",
   "overview": "An annual awards ceremony recognizing excellence in film and television, both domestic and foreign, bestowed by the Hollywood Foreign Press Association.",
-  "popularity": 78.7394,
+  "popularity": 46.4149,
   "posterPath": "/kwPQHGHTTgJ8x5KTQDB8F2T4dzC.jpg",
-  "rating": 7,
+  "primaryTrailer": null,
+  "rating": 7.2,
   "regionGaps": {
     "AE": {
       "digitalDate": "1944-01-20",
@@ -119,7 +250,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1944-01-20",
@@ -758,7 +889,7 @@
       "episodeCount": 1,
       "name": "The 81st Golden Globes Awards",
       "overview": "",
-      "posterPath": "/4SmzCe57cPy4TIm1MC3G2XzjbjK.jpg",
+      "posterPath": "/hgqPkSSPotxSEMUhsS3LFRfpyNP.jpg",
       "seasonNumber": 80
     },
     {
@@ -776,6 +907,14 @@
       "overview": "",
       "posterPath": "/eViFoMt3Pw3yC16RpHpkW9qjf6Y.jpg",
       "seasonNumber": 82
+    },
+    {
+      "airDate": "2027-01-10",
+      "episodeCount": 1,
+      "name": "The 84th Golden Globe Awards",
+      "overview": "",
+      "posterPath": null,
+      "seasonNumber": 83
     }
   ],
   "status": "Returning Series",
@@ -785,6 +924,6 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 21,
+  "voteCount": 22,
   "watchProviders": {}
 }

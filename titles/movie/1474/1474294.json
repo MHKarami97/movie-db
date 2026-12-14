@@ -35,7 +35,7 @@
       "character": "Pietro",
       "id": 136288,
       "name": "Corrado Fortuna",
-      "profilePath": "/9hNJxoEr1cXZ0Srs9dq5q1IN7pe.jpg"
+      "profilePath": "/avG2EecGXnaxdg23JzKZJbEpE5i.jpg"
     },
     {
       "character": "Ada",
@@ -60,6 +60,12 @@
       "id": 996844,
       "name": "Marco Quaglia",
       "profilePath": "/w2oRqYtVa8B3ALOrBqajwp72YQf.jpg"
+    },
+    {
+      "character": "Marcello",
+      "id": 225252,
+      "name": "Angelo Orlando",
+      "profilePath": "/jBq3clYrezW0QWenr0j3fqQDxgW.jpg"
     }
   ],
   "companies": [
@@ -105,7 +111,99 @@
     "imdbId": "tt36945196",
     "wikidataId": "Q135217936"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/6y7Eacm37GgO7KC2ysPSyNNU341.jpg",
+      "/rsKCgTu65mvk80rVIQ7HbXewIha.jpg"
+    ],
+    "budget": 6500000,
+    "creators": [],
+    "directors": [
+      "Francesco Lagi"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 28370,
+        "posterPath": "/g9CjIIyZdCybuCRkn4Ad8uWBclu.jpg",
+        "title": "Date with an Angel",
+        "type": "movie"
+      },
+      {
+        "id": 521007,
+        "posterPath": "/podzoGfamoxObotrMMoH2WIc8nj.jpg",
+        "title": "Superintelligence",
+        "type": "movie"
+      },
+      {
+        "id": 2687,
+        "posterPath": "/xaWEFy06BpceS8zH6e4nmawkRpp.jpg",
+        "title": "Memoirs of an Invisible Man",
+        "type": "movie"
+      },
+      {
+        "id": 1421990,
+        "posterPath": "/yZWcrfj3mFf9LGItIFwa7DSkedz.jpg",
+        "title": "The Baltimorons",
+        "type": "movie"
+      },
+      {
+        "id": 44801,
+        "posterPath": "/48RNciPt5K9myWDPcfNhLWUYLgf.jpg",
+        "title": "Real Men",
+        "type": "movie"
+      },
+      {
+        "id": 450489,
+        "posterPath": "/hkflwtWCJffdDSwg63fdDFbwOvS.jpg",
+        "title": "Irreplaceable You",
+        "type": "movie"
+      },
+      {
+        "id": 38031,
+        "posterPath": "/oBhnI8UZQzTkAH1LMEtrBUmfpjS.jpg",
+        "title": "You Will Meet a Tall Dark Stranger",
+        "type": "movie"
+      },
+      {
+        "id": 426254,
+        "posterPath": "/rvTZFjcNvzPFYJnmdrvSrGvqx67.jpg",
+        "title": "Marjorie Prime",
+        "type": "movie"
+      },
+      {
+        "id": 826769,
+        "posterPath": "/jQHrbzVy6ptopxqUohV6PcmmVcY.jpg",
+        "title": "Rosaline",
+        "type": "movie"
+      },
+      {
+        "id": 606566,
+        "posterPath": "/FYekXUC4QMYIBc06JiBHS5Zpbp.jpg",
+        "title": "The Best Years",
+        "type": "movie"
+      },
+      {
+        "id": 768520,
+        "posterPath": "/caCbdsdGHDJNMjSiA5X4mgIfe61.jpg",
+        "title": "A California Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 70712,
+        "posterPath": "/boacL0GNxCCJPgmQq4JSPmOQltk.jpg",
+        "title": "Te Presento a Laura",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Francesco Lagi",
+      "Enrico Audenino"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -135,7 +233,7 @@
   ],
   "originalTitle": "Il Dio dell'Amore",
   "overview": "Love Divine is a choral journey into romantic relationships, exploring the emotional destinies of interconnected lives. With an ironic, light tone tinged with bitterness, it portrays a humanity caught in the chaos of love. Each character is a knot in an intricate weave shaped by the capricious God of Love, while Ovid, the eternal poet, guides us from ancient Rome into the present.",
-  "popularity": 0.9411,
+  "popularity": 0.4842,
   "posterPath": "/apORJxfG3gASkOWmjuQn1yRQNY3.jpg",
   "primaryTrailer": null,
   "rating": 5.8,
@@ -163,7 +261,7 @@
   },
   "releaseDates": {},
   "runtime": 120,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

@@ -65,9 +65,9 @@
         "airDate": "2026-11-29",
         "episodeNumber": 6,
         "name": "Episode 6",
-        "overview": "",
-        "stillPath": null,
-        "voteAverage": 0
+        "overview": "A Polish customs officer is found strangled in Słubice. What begins as a classic criminal case leads deep into a digital parallel world: deepfakes, spyware, the dark web. The victim had already been the target of stalking and cyberbullying.",
+        "stillPath": "/j0LERUa94GFFAuCMlX8gTAYBBwa.jpg",
+        "voteAverage": 5
       }
     ]
   },
@@ -75,7 +75,98 @@
     "imdbId": "tt0806901",
     "wikidataId": "Q698522"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 429,
+    "homepage": "http://www.daserste.de/unterhaltung/krimi/polizeiruf-110",
+    "lastAirDate": "2026-11-01",
+    "networks": [
+      "Das Erste",
+      "NDR Fernsehen",
+      "DFF 1"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 3828,
+        "posterPath": "/elvCmYxmwVzv2va3rLKponOJOfm.jpg",
+        "title": "Hill Street Blues",
+        "type": "tv"
+      },
+      {
+        "id": 2966,
+        "posterPath": "/he4iKKlgXnT7kPAjvYFeREiHPmj.jpg",
+        "title": "Crime Story",
+        "type": "tv"
+      },
+      {
+        "id": 5146,
+        "posterPath": "/i6bSut4XPepaJ5VC6oG303iGKQU.jpg",
+        "title": "The First 48",
+        "type": "tv"
+      },
+      {
+        "id": 1205,
+        "posterPath": "/VT1DGePeuqweHp13Ce6b3PnTXr.jpg",
+        "title": "A Nero Wolfe Mystery",
+        "type": "tv"
+      },
+      {
+        "id": 587,
+        "posterPath": "/wn1kkCGHJcUQ7C8umfQH9LL2zXR.jpg",
+        "title": "Barnaby Jones",
+        "type": "tv"
+      },
+      {
+        "id": 2072,
+        "posterPath": "/bMd4T647b9YdkbQvULyndBNV8uL.jpg",
+        "title": "The Bill",
+        "type": "tv"
+      },
+      {
+        "id": 45194,
+        "posterPath": "/tvozcbojiCAHIFar7kdaGfwSWew.jpg",
+        "title": "Dragnet",
+        "type": "tv"
+      },
+      {
+        "id": 3216,
+        "posterPath": "/xayGSRT2GbcFTwNIqt6l355v29F.jpg",
+        "title": "Baretta",
+        "type": "tv"
+      },
+      {
+        "id": 241549,
+        "posterPath": "/9oE2YKjY9mo7LVEUVm8NuaKFiEw.jpg",
+        "title": "Murder in a Small Town",
+        "type": "tv"
+      },
+      {
+        "id": 13266,
+        "posterPath": "/3xfuZKWVxNnXhL8C6wVSnfM9Uj9.jpg",
+        "title": "Inspector George Gently",
+        "type": "tv"
+      },
+      {
+        "id": 1167,
+        "posterPath": "/d68bISjO6e6cOtgeygJO471FUIh.jpg",
+        "title": "The Inspector Lynley Mysteries",
+        "type": "tv"
+      },
+      {
+        "id": 4583,
+        "posterPath": "/5HPuyO4V3rcoMgPZmgcdKJrdXUI.jpg",
+        "title": "Derrick",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 55,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -84,7 +175,11 @@
     }
   ],
   "id": 14210,
-  "keywords": [],
+  "keywords": [
+    "police",
+    "police detective",
+    "crime investigation"
+  ],
   "languages": [
     {
       "code": "de",
@@ -92,21 +187,14 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-03-29",
-    "episodeNumber": 4,
-    "id": 6931620,
-    "name": "Episode 4",
-    "overview": "",
+    "airDate": "2026-11-29",
+    "episodeNumber": 6,
+    "id": 7985460,
+    "name": "Episode 6",
+    "overview": "A Polish customs officer is found strangled in Słubice. What begins as a classic criminal case leads deep into a digital parallel world: deepfakes, spyware, the dark web. The victim had already been the target of stalking and cyberbullying.",
     "seasonNumber": 55
   },
-  "nextEpisodeToAir": {
-    "airDate": "2026-11-01",
-    "episodeNumber": 5,
-    "id": 7747875,
-    "name": "Episode 5",
-    "overview": "",
-    "seasonNumber": 55
-  },
+  "nextEpisodeToAir": null,
   "omdb": {
     "actors": [
       "Peter Borgelt",
@@ -133,8 +221,9 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "Polizeiruf 110",
   "overview": "Polizeiruf 110 is a long-running German language detective television series. The first episode was broadcast 27 June 1971 in the German Democratic Republic, and after the dissolution of Fernsehen der DDR the series was picked up by ARD. It was originally created as a counterpart to the West German series Tatort, and quickly became a public favorite.",
-  "popularity": 76.4821,
+  "popularity": 47.253,
   "posterPath": "/6ZZadTzWhvC6msfEm5G4F4IFgBY.jpg",
+  "primaryTrailer": null,
   "rating": 6.2,
   "regionGaps": {
     "AE": {
@@ -173,7 +262,7 @@
     }
   },
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2021-05-30",

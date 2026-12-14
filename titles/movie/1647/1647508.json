@@ -60,7 +60,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-04-07",
@@ -70,7 +70,99 @@
     "instagramId": "epicpicturesgroup",
     "twitterId": "epic_pictures"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/oPKDTCKUdiKumIH6o6WFbim6y1B.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "David Christopher Pitt"
+    ],
+    "homepage": "https://epic-pictures.com/film/winter-battleground",
+    "networks": [],
+    "posters": [
+      "/3IKLg61qUiSsA1tx7SS50XJWa01.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 453405,
+        "posterPath": "/49hNtMyJ9Fbapgi2nATtuBYvtBz.jpg",
+        "title": "Gemini Man",
+        "type": "movie"
+      },
+      {
+        "id": 262500,
+        "posterPath": "/dP5Fb6YRfzmCQtRbHOr2kO7tJW9.jpg",
+        "title": "Insurgent",
+        "type": "movie"
+      },
+      {
+        "id": 262543,
+        "posterPath": "/h7SEtIWOfLsuCWhQgflev7ppRPq.jpg",
+        "title": "Automata",
+        "type": "movie"
+      },
+      {
+        "id": 87101,
+        "posterPath": "/oZRVDpNtmHk8M1VYy1aeOWUXgbC.jpg",
+        "title": "Terminator Genisys",
+        "type": "movie"
+      },
+      {
+        "id": 131631,
+        "posterPath": "/4FAA18ZIja70d1Tu5hr5cj2q1sB.jpg",
+        "title": "The Hunger Games: Mockingjay - Part 1",
+        "type": "movie"
+      },
+      {
+        "id": 670292,
+        "posterPath": "/3dSivDtOuyxLDxPH4v2tcNG1fP7.jpg",
+        "title": "The Creator",
+        "type": "movie"
+      },
+      {
+        "id": 19959,
+        "posterPath": "/v3Z0Hbl0oe57njrrIPh0fJPFoo.jpg",
+        "title": "Surrogates",
+        "type": "movie"
+      },
+      {
+        "id": 522016,
+        "posterPath": "/xef9Ht77B2igqZv754HNdW8qZCk.jpg",
+        "title": "The 355",
+        "type": "movie"
+      },
+      {
+        "id": 1300968,
+        "posterPath": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "type": "movie"
+      },
+      {
+        "id": 788672,
+        "posterPath": "/burp795vripHCoq8VAT0Dm5SPE.jpg",
+        "title": "400 Bullets",
+        "type": "movie"
+      },
+      {
+        "id": 181812,
+        "posterPath": "/db32LaOibwEliAmSL2jjDF6oDdj.jpg",
+        "title": "Star Wars: The Rise of Skywalker",
+        "type": "movie"
+      },
+      {
+        "id": 487186,
+        "posterPath": "/liLQ8EFzHN06eFZ9KQMDK6cmGaK.jpg",
+        "title": "Halo: Nightfall",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Wil Radcliffe"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -102,11 +194,41 @@
       "name": "Polish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Donald Cerrone",
+      "Johnny Messner",
+      "Kayleigh Gilbert"
+    ],
+    "country": "United States",
+    "director": "David Christopher Pitt",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "imdbId": "tt39602576",
+    "language": "English",
+    "released": "03 Apr 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Winter: Battleground",
   "overview": "Hunted by an AI-controlled regime, a rogue soldier hiding in the forest must outfight elite assassins, cybernetic soldiers, and corrupted machines to stop an artificial intelligence from seizing total control of America.",
-  "popularity": 0.9486,
+  "popularity": 1.9071,
   "posterPath": "/3IKLg61qUiSsA1tx7SS50XJWa01.jpg",
-  "rating": 3,
+  "primaryTrailer": {
+    "key": "NMSbMPElf8w",
+    "language": "en",
+    "name": "Winter: Battleground (2026) Official Trailer",
+    "official": true,
+    "publishedAt": "2026-03-06",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 4,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -135,7 +257,7 @@
     }
   },
   "runtime": 83,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "THE LAST FREE MAN ALIVE",
   "theatricalDate": null,
@@ -145,15 +267,23 @@
   "videos": [
     {
       "key": "NMSbMPElf8w",
+      "language": "en",
       "name": "Winter: Battleground (2026) Official Trailer",
       "official": true,
+      "publishedAt": "2026-03-06",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 6,
+  "voteCount": 7,
   "watchProviders": {
     "US": {
       "ads": [
+        {
+          "id": 207,
+          "logoPath": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png",
+          "name": "The Roku Channel"
+        },
         {
           "id": 332,
           "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
@@ -163,11 +293,6 @@
           "id": 538,
           "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
           "name": "Plex"
-        },
-        {
-          "id": 2077,
-          "logoPath": "/1gC0K43JMyMtVpqczxvwBp0pkxn.png",
-          "name": "Plex Channel"
         },
         {
           "id": 1963,

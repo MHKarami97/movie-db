@@ -91,7 +91,115 @@
     "imdbId": "tt33440748",
     "wikidataId": "Q132730795"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/AdsSM2GIlub3dB74ibSnWLJYsT0.jpg",
+      "/dSzcEAjhfuB4N4p56OCwcloD6X3.jpg",
+      "/apz4knF8tODKbXMOHFW1a28fyuY.jpg",
+      "/ycm5pluzS1KaZpjHljKc9digjs.jpg",
+      "/bVICRCZj31lOhtIRkIF5LCEfBgd.jpg",
+      "/dozR8jmlakrJOl0KkEruBXJmBcr.jpg",
+      "/7L0rXdzWQTXg7L5ZU15LnCjhNyY.jpg",
+      "/2a9ejGESyetUco1F5pzFo0MMmt0.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Han Yan"
+    ],
+    "networks": [],
+    "posters": [
+      "/cuNGOSr0oSuBm0uAa28516Iw3Bw.jpg",
+      "/gTvVxJLCW4LiiSfAHr4P0GCUInh.jpg",
+      "/5FmosCxr8OuGWyADjTkyd3zPP8J.jpg",
+      "/fwY28JONYMQDAAPBMs4kPSMGGHR.jpg",
+      "/3nWR8oBaACSs4zJ8JLhAmMF3Hm8.jpg",
+      "/i92BsnXz9wOHYPGvpFd6iSOjHo.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 776561,
+        "posterPath": "/xJtBlQIJaioDugwl5ZQbgrMRSi5.jpg",
+        "title": "Strawberry Mansion",
+        "type": "movie"
+      },
+      {
+        "id": 878608,
+        "posterPath": "/n4YEPanrb976XfPKjSsHaIrlSt9.jpg",
+        "title": "Resurrection",
+        "type": "movie"
+      },
+      {
+        "id": 624860,
+        "posterPath": "/8c4a8kE7PizaGQQnditMmI1xbRp.jpg",
+        "title": "The Matrix Resurrections",
+        "type": "movie"
+      },
+      {
+        "id": 157834,
+        "posterPath": "/nlm2r6ER5J6x046ne61CuOgWAQX.jpg",
+        "title": "The Zero Theorem",
+        "type": "movie"
+      },
+      {
+        "id": 20764,
+        "posterPath": "/kFXQ4oMJkXAWjyo7Tr5GrLjmk61.jpg",
+        "title": "Sleep Dealer",
+        "type": "movie"
+      },
+      {
+        "id": 976720,
+        "posterPath": "/etvK8ni1adjXU8obDpdUxTTQT6n.jpg",
+        "title": "Vesper",
+        "type": "movie"
+      },
+      {
+        "id": 37420,
+        "posterPath": "/snhE8XNzw1Av7yhJa986cnesobB.jpg",
+        "title": "Timescape",
+        "type": "movie"
+      },
+      {
+        "id": 1143128,
+        "posterPath": "/aKrwq3HeyFcl5MXb7tcsileoF9I.jpg",
+        "title": "Omni Loop",
+        "type": "movie"
+      },
+      {
+        "id": 611698,
+        "posterPath": "/7hEhhmAF8Tr7g95fkbuxDpeR27b.jpg",
+        "title": "A Writer's Odyssey",
+        "type": "movie"
+      },
+      {
+        "id": 632995,
+        "posterPath": "/mGfRWFJEybNVxxJUa9hYk8VQJFC.jpg",
+        "title": "The Primevals",
+        "type": "movie"
+      },
+      {
+        "id": 491854,
+        "posterPath": "/o7c8FKCZFIrLKrZSzgqufvNo4mr.jpg",
+        "title": "Foxtrot Six",
+        "type": "movie"
+      },
+      {
+        "id": 991,
+        "posterPath": "/gwmPVphE5DMFFGXGMhfEFyxOOYj.jpg",
+        "title": "The Man Who Fell to Earth",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Han Yan",
+      "Huang Channing",
+      "高璐",
+      "刘达林",
+      "徐忱",
+      "马佩斯"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -108,7 +216,11 @@
     }
   ],
   "id": 1359005,
-  "keywords": [],
+  "keywords": [
+    "virtual reality",
+    "dream realm",
+    "near future"
+  ],
   "languages": [
     {
       "code": "zh",
@@ -138,7 +250,7 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "星河入梦",
   "overview": "Set in the near future, the story revolves around the emergence of the virtual dream reality technology \"Good Dreams\",  which allows people to do whatever they desire within their self-created dreams. However, a crisis triggered by these dreams quietly unfolds.",
-  "popularity": 2.2627,
+  "popularity": 2.6734,
   "posterPath": "/cuNGOSr0oSuBm0uAa28516Iw3Bw.jpg",
   "primaryTrailer": {
     "key": "EEqO-9bT1vQ",
@@ -181,7 +293,7 @@
     }
   },
   "runtime": 111,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-03-13",

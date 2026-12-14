@@ -17,7 +17,7 @@
       "character": "Bev Miller",
       "id": 2823696,
       "name": "Sarafina King",
-      "profilePath": "/hGtqwRTa8AuCPzIsSXlSnpqoK5B.jpg"
+      "profilePath": "/uL3ncV8nbEKUQ1AIPi9Xc3wZ35w.jpg"
     },
     {
       "character": "Ed Hughes",
@@ -60,6 +60,12 @@
       "id": 2542673,
       "name": "Ed Spinelli",
       "profilePath": "/3tolZ7XBSsymd0HpLnp8Mmp1L7O.jpg"
+    },
+    {
+      "character": "Aaron",
+      "id": 6316611,
+      "name": "Keenan Warda",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -74,7 +80,106 @@
   "externalIds": {
     "imdbId": "tt41517310"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/zMlGEj11wRFdvu5riJJ5nekPo94.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Ryan Ebert"
+    ],
+    "networks": [],
+    "posters": [
+      "/A1dZIibysmc8fi5W4q18oJ2aSo4.jpg",
+      "/b79s9QZaVkReeQ1BiMAPxVJqw4W.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 623520,
+        "posterPath": "/r7U6HTvhFV6z9bvIyPydJeVI3Ao.jpg",
+        "title": "Z",
+        "type": "movie"
+      },
+      {
+        "id": 551994,
+        "posterPath": "/aV9n5MyLZQsoXNfbZG5OOf16IkP.jpg",
+        "title": "The Shed",
+        "type": "movie"
+      },
+      {
+        "id": 1314829,
+        "posterPath": "/g1v1ogfa8PCvcYJ1JSmrqbcHMAP.jpg",
+        "title": "Monkey’s Magic Merry Go Round",
+        "type": "movie"
+      },
+      {
+        "id": 32051,
+        "posterPath": "/4ezD93ytLd8707j3Qvg53Mpz5ff.jpg",
+        "title": "Race with the Devil",
+        "type": "movie"
+      },
+      {
+        "id": 42530,
+        "posterPath": "/9u8Jn04HR4n2u6IQB9otYoYKAxY.jpg",
+        "title": "What's the Matter with Helen?",
+        "type": "movie"
+      },
+      {
+        "id": 19345,
+        "posterPath": "/iAlUN6XFuvSz1it58aH2cuEITrt.jpg",
+        "title": "Black Widow",
+        "type": "movie"
+      },
+      {
+        "id": 564176,
+        "posterPath": "/z1g9mqAoRtnNZTHvccgbNjwoba7.jpg",
+        "title": "Deadsight",
+        "type": "movie"
+      },
+      {
+        "id": 34667,
+        "posterPath": "/nFAXOu7vz23YAmcCaH7YI2F7a2V.jpg",
+        "title": "Nightfall",
+        "type": "movie"
+      },
+      {
+        "id": 544023,
+        "posterPath": "/1jLDp7fmQz6TkOjdHJtQMXvMR0I.jpg",
+        "title": "Text",
+        "type": "movie"
+      },
+      {
+        "id": 1285959,
+        "posterPath": "/eiVvE3ax5BRoTOihqc591e2IJT9.jpg",
+        "title": "The Passenger",
+        "type": "movie"
+      },
+      {
+        "id": 17131,
+        "posterPath": "/wMUEEEdqKWIN9BxcSFx3dlFb7i1.jpg",
+        "title": "The Glass Key",
+        "type": "movie"
+      },
+      {
+        "id": 12707,
+        "posterPath": "/uSascD0pN3n5d6BlyFdce0hRVzz.jpg",
+        "title": "Orca",
+        "type": "movie"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Sierbahnn",
+        "content": "This is another low watermark for Asylum. It is cheap, it is poorly made, it is poorly acted, and poorly directed. It has appalling camera work, uses stock footage as if it invented the concept of it, and tries to pull off meaningful interactions between characters and utterly fails. The fact that they couldn't shoot this out on the actual water, so every shot of people in the water is just a face high with no horizon, tells you quite a lot about how much effort was put into this production. It is absolutely not worth anyone's time and I highly recommend you stay far away.",
+        "url": "https://www.themoviedb.org/review/6aabaff6bcbfeee4471d5668"
+      }
+    ],
+    "writers": [
+      "M. L. Miller"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -87,17 +192,48 @@
     }
   ],
   "id": 1712454,
-  "keywords": [],
+  "keywords": [
+    "shark"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "David Chokachi",
+      "Sophia Sabol",
+      "Sarafina King"
+    ],
+    "country": "United States",
+    "director": "Ryan Ebert",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "imdbId": "tt41517310",
+    "imdbRating": 5.5,
+    "imdbVotes": 38,
+    "language": "English",
+    "plot": "A family vacation goes wrong when their daughter and her friends get lost at sea on a fishing boat. When that boat is destroyed, they survive in a row boat, then the open ocean. Her parents race to find her as sharks circle ever c...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjhhZjgwN2UtYzQzMC00NWU5LTg3YmMtNmI0ODZmMWNlN2ZmXkEyXkFqcGc@._V1_QL75_UY562_CR21,0,380,562_.jpg",
+    "rated": "TV-14",
+    "released": "17 Jul 2026",
+    "runtimeMinutes": 82,
+    "writers": [
+      "M.L. Miller"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Shark Frenzy",
   "overview": "A family vacation goes wrong when their daughter and her friends get lost at sea on a fishing boat. When that boat is destroyed, they survive in a row boat, then the open ocean. Her parents race to find her as sharks circle ever closer in a deadly fight for survival.",
-  "popularity": 1.3228,
+  "popularity": 2.4003,
   "posterPath": "/A1dZIibysmc8fi5W4q18oJ2aSo4.jpg",
+  "primaryTrailer": null,
   "rating": 5.3,
   "regionGaps": {
     "AE": {
@@ -127,21 +263,14 @@
     }
   },
   "runtime": 82,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "A fun day on the water may be their last…",
   "theatricalDate": null,
   "title": "Shark Frenzy",
   "translations": {},
   "type": "movie",
-  "videos": [
-    {
-      "key": "cuxEkqbuQxk",
-      "name": "Shark Frenzy | Official Trailer | Horror Brains",
-      "official": false,
-      "type": "Trailer"
-    }
-  ],
+  "videos": [],
   "voteCount": 8,
   "watchProviders": {
     "US": {
@@ -207,11 +336,6 @@
           "id": 7,
           "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
           "name": "Fandango At Home"
-        },
-        {
-          "id": 538,
-          "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-          "name": "Plex"
         }
       ]
     }

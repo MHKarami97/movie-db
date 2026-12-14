@@ -1,5 +1,5 @@
 {
-  "backdropPath": "/1eUNe8eP5GnEL6RLgPLSVOiVTvU.jpg",
+  "backdropPath": "/v9vBuJPjCRKWij9ujdsc6gEQ7wD.jpg",
   "cast": [
     {
       "character": "진행자",
@@ -40,7 +40,7 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2001-05-06",
@@ -48,7 +48,106 @@
     "imdbId": "tt25605188",
     "wikidataId": "Q12581964"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/v9vBuJPjCRKWij9ujdsc6gEQ7wD.jpg",
+      "/isvGiImFtX7PkcVGx7nAC8NrRBg.jpg",
+      "/k2FrUSvTicyH7oCVDsrImtHduzN.jpg"
+    ],
+    "certification": "NR",
+    "creators": [
+      "Shin Dong-yup"
+    ],
+    "directors": [],
+    "episodesCount": 1300,
+    "homepage": "http://programs.sbs.co.kr/culture/animalfarm",
+    "lastAirDate": "2026-12-06",
+    "networks": [
+      "SBS"
+    ],
+    "posters": [
+      "/dfTe6HSlz7zIv6IAN0WS27Rl6ne.jpg",
+      "/1KlFhfN7PEWXHo70w8XejLyNdam.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 6326,
+        "posterPath": "/mRtOuQZmfyCKyjeBlcsY2hXNmV9.jpg",
+        "title": "Dog Whisperer",
+        "type": "tv"
+      },
+      {
+        "id": 2778,
+        "posterPath": "/4S36URhKU4sBL1gC2B5UxmTlZMl.jpg",
+        "title": "Wheel of Fortune",
+        "type": "tv"
+      },
+      {
+        "id": 34921,
+        "posterPath": "/e4O9IXM3ZmuDsrEICslrwqCl7MT.jpg",
+        "title": "The Wiggles",
+        "type": "tv"
+      },
+      {
+        "id": 88754,
+        "posterPath": "/cS3fgG76OB4f9cjxdAaoB3l6aXR.jpg",
+        "title": "LEGO Masters",
+        "type": "tv"
+      },
+      {
+        "id": 61789,
+        "posterPath": "/uUrQfZHcnaSwmW7ZtkLEQ1lmpYl.jpg",
+        "title": "Alaskan Bush People",
+        "type": "tv"
+      },
+      {
+        "id": 34996,
+        "posterPath": "/jkyDmoX6FK4JvoAeZ1Tg4X4nLTl.jpg",
+        "title": "Teen Mom 2",
+        "type": "tv"
+      },
+      {
+        "id": 1232,
+        "posterPath": "/ZHUj7Doria6U1ckYgGWdd5EENl.jpg",
+        "title": "Babar",
+        "type": "tv"
+      },
+      {
+        "id": 2912,
+        "posterPath": "/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
+        "title": "Jeopardy!",
+        "type": "tv"
+      },
+      {
+        "id": 72568,
+        "posterPath": "/xczBVyTcwE9EMnEd2R0CefOLInG.jpg",
+        "title": "BTS: Bon Voyage",
+        "type": "tv"
+      },
+      {
+        "id": 16728,
+        "posterPath": "/ycC23EiA1VZ3DWx0v2GwCNycps1.jpg",
+        "title": "The Gumby Show",
+        "type": "tv"
+      },
+      {
+        "id": 973,
+        "posterPath": "/vnXwJlVXCqyRE0qQn4Af102k183.jpg",
+        "title": "The Book of Pooh",
+        "type": "tv"
+      },
+      {
+        "id": 67757,
+        "posterPath": "/AvnKFszSDrB1zMf7R8DSPY2VRPV.jpg",
+        "title": "90 Day Fiancé: Happily Ever After?",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -69,21 +168,14 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-10-25",
-    "episodeNumber": 1293,
-    "id": 7996652,
-    "name": "Episode 1293",
+    "airDate": "2026-12-20",
+    "episodeNumber": 1301,
+    "id": 8283845,
+    "name": "Episode 1301",
     "overview": "",
     "seasonNumber": 1
   },
-  "nextEpisodeToAir": {
-    "airDate": "2026-11-01",
-    "episodeNumber": 1294,
-    "id": 8036422,
-    "name": "Episode 1294",
-    "overview": "",
-    "seasonNumber": 1
-  },
+  "nextEpisodeToAir": null,
   "omdb": {
     "actors": [
       "Sin Dong-yup",
@@ -100,9 +192,10 @@
   },
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "TV 동물농장",
-  "overview": "",
-  "popularity": 120.9304,
-  "posterPath": "/7FZZHXxlujrtq3EUkP78tm5aVkX.jpg",
+  "overview": "A variety show where touching true stories of human-animal relationship are introduced.",
+  "popularity": 88.6946,
+  "posterPath": "/1KlFhfN7PEWXHo70w8XejLyNdam.jpg",
+  "primaryTrailer": null,
   "rating": 7.6,
   "regionGaps": {
     "AE": {
@@ -141,11 +234,11 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2001-05-06",
-      "episodeCount": 1294,
+      "episodeCount": 1301,
       "name": "Season 1",
       "overview": "",
       "posterPath": "/2SDZ1GnwH5kAxxyNCBPtKyGHbCi.jpg",

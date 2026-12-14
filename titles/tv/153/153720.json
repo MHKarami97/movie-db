@@ -37,6 +37,14 @@
         "episodeNumber": 2,
         "name": "The Traitors",
         "overview": "Fresh from being crowned a champion himself, Romesh Ranganathan hosts this Traitors special. Eight former residents of the castle face general knowledge questions to try to win money for charity.",
+        "stillPath": "/xdvtJaSppHBkRkWdHn9lr527OlX.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2027-01-09",
+        "episodeNumber": 3,
+        "name": "Episode 3",
+        "overview": "Kerry Godliman, Tabby Stoecker, Shaun Keaveny, Ahir Shah, Camilla Tominey, Mark Wood, Anais Gallagher and Vicki Michelle compete to be the strongest link.",
         "stillPath": null,
         "voteAverage": 0
       }
@@ -45,7 +53,113 @@
   "externalIds": {
     "imdbId": "tt14950732"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/lE1KM0vBd61lho2O0qdPxEa8CYm.jpg",
+      "/w4Hk45BTtH6U3cP0MXBsIm0j9F4.jpg",
+      "/lcSEb0bg3foBVZaD3UyupT6e6ep.jpg"
+    ],
+    "creators": [
+      "Cathy Dunning",
+      "Fintan Coyle"
+    ],
+    "directors": [
+      "Janine O'Connor"
+    ],
+    "episodesCount": 68,
+    "homepage": "https://www.bbc.co.uk/programmes/m0012vf6",
+    "lastAirDate": "2026-02-14",
+    "networks": [
+      "BBC One"
+    ],
+    "posters": [
+      "/d9sIofKcR62rQB7TMs9ywfjRhf5.jpg",
+      "/zmOwXMeVWgRNmn8wVypnUZAhRgy.jpg",
+      "/4kfwsfjcoxXOLwduCtEtgNa5nNE.jpg",
+      "/10BbD2TXDQYDbFddEEx7A8S1ZAY.jpg",
+      "/iOi6FiXsWBCxj1KVQSNaRVUb3CN.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 3863,
+        "posterPath": "/dMQxcOLpq0D6TEOZCotxZ3zZv81.jpg",
+        "title": "Countdown",
+        "type": "tv"
+      },
+      {
+        "id": 2778,
+        "posterPath": "/4S36URhKU4sBL1gC2B5UxmTlZMl.jpg",
+        "title": "Wheel of Fortune",
+        "type": "tv"
+      },
+      {
+        "id": 249522,
+        "posterPath": "/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
+        "title": "Beast Games",
+        "type": "tv"
+      },
+      {
+        "id": 2912,
+        "posterPath": "/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
+        "title": "Jeopardy!",
+        "type": "tv"
+      },
+      {
+        "id": 21502,
+        "posterPath": "/rPg5T51DAHn7tANKgOVtMG5JQdN.jpg",
+        "title": "The Chase",
+        "type": "tv"
+      },
+      {
+        "id": 30810,
+        "posterPath": "/dZCnPXsQnRtK7meIDnHL9T4HkYo.jpg",
+        "title": "Pointless",
+        "type": "tv"
+      },
+      {
+        "id": 204082,
+        "posterPath": "/eAjXAgdjPMZH9Ugub7XYPowFoS1.jpg",
+        "title": "Squid Game: The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 55089,
+        "posterPath": "/upsSj24N6lfI3qFkk4UmmxtX38x.jpg",
+        "title": "Who Wants to Be a Millionaire?",
+        "type": "tv"
+      },
+      {
+        "id": 5583,
+        "posterPath": "/7K1IU6sf0w7TYqL8ao8dnEreQOB.jpg",
+        "title": "Wipeout",
+        "type": "tv"
+      },
+      {
+        "id": 62,
+        "posterPath": "/A8pSOaknOrNCPRssEyRYsHCRLZ3.jpg",
+        "title": "The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 82450,
+        "posterPath": "/ex0M3ZSdq0BjZzRJQz9CGss4aBn.jpg",
+        "title": "The Circle",
+        "type": "tv"
+      },
+      {
+        "id": 2051,
+        "posterPath": "/7MSqORrf1RZsmLUTQ2XoEJEtzt5.jpg",
+        "title": "The Price Is Right",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 6,
+    "writers": [
+      "Aiden Spackman"
+    ]
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -54,7 +168,10 @@
     }
   ],
   "id": 153720,
-  "keywords": [],
+  "keywords": [
+    "game show",
+    "quiz show"
+  ],
   "languages": [
     {
       "code": "en",
@@ -97,7 +214,7 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "The Weakest Link",
   "overview": "Romesh Ranganathan takes charge of the back-stabbing big money game show. Can the contestants create a chain of answers and avoid the boot?",
-  "popularity": 16.9139,
+  "popularity": 9.663,
   "posterPath": "/zmOwXMeVWgRNmn8wVypnUZAhRgy.jpg",
   "primaryTrailer": null,
   "rating": 6,
@@ -138,7 +255,7 @@
     }
   },
   "runtime": 44,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2024-07-20",
@@ -190,7 +307,7 @@
     },
     {
       "airDate": "2026-12-25",
-      "episodeCount": 2,
+      "episodeCount": 3,
       "name": "Series 6",
       "overview": "",
       "posterPath": null,
@@ -209,7 +326,13 @@
     "GB": {
       "ads": [],
       "buy": [],
-      "flatrate": [],
+      "flatrate": [
+        {
+          "id": 38,
+          "logoPath": "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png",
+          "name": "BBC iPlayer"
+        }
+      ],
       "free": [
         {
           "id": 38,

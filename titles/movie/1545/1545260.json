@@ -89,7 +89,100 @@
   "externalIds": {
     "imdbId": "tt29594919"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/whcDuGastVeoY28vDwP2XWrn2AW.jpg",
+      "/qoRQtgFe26TFYEz8b4ZJy4jvrwu.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Stephen de Villiers"
+    ],
+    "networks": [],
+    "posters": [
+      "/A14acuPDW2N9XApJHY9nH5cZvTU.jpg",
+      "/dpyoEZr66AfObydVrowC5r7Tzl0.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 294254,
+        "posterPath": "/mYw7ZyejqSCPFlrT2jHZOESZDU3.jpg",
+        "title": "Maze Runner: The Scorch Trials",
+        "type": "movie"
+      },
+      {
+        "id": 157350,
+        "posterPath": "/aNh4Q3iuPKDMPi2SL7GgOpiLukX.jpg",
+        "title": "Divergent",
+        "type": "movie"
+      },
+      {
+        "id": 262543,
+        "posterPath": "/h7SEtIWOfLsuCWhQgflev7ppRPq.jpg",
+        "title": "Automata",
+        "type": "movie"
+      },
+      {
+        "id": 348350,
+        "posterPath": "/4oD6VEccFkorEBTEDXtpLAaz0Rl.jpg",
+        "title": "Solo: A Star Wars Story",
+        "type": "movie"
+      },
+      {
+        "id": 262504,
+        "posterPath": "/faq9JlF8znUGQ5p3En1W61Fi5p0.jpg",
+        "title": "Allegiant",
+        "type": "movie"
+      },
+      {
+        "id": 19959,
+        "posterPath": "/v3Z0Hbl0oe57njrrIPh0fJPFoo.jpg",
+        "title": "Surrogates",
+        "type": "movie"
+      },
+      {
+        "id": 559581,
+        "posterPath": "/eFyRjhJfhNgM565U2mwEp5YUUOv.jpg",
+        "title": "Stowaway",
+        "type": "movie"
+      },
+      {
+        "id": 75612,
+        "posterPath": "/eO3r38fwnhb58M1YgcjQBd3VNcp.jpg",
+        "title": "Oblivion",
+        "type": "movie"
+      },
+      {
+        "id": 522016,
+        "posterPath": "/xef9Ht77B2igqZv754HNdW8qZCk.jpg",
+        "title": "The 355",
+        "type": "movie"
+      },
+      {
+        "id": 370097,
+        "posterPath": "/loZHFn4RoTeh4t1I4hS01DRYF7q.jpg",
+        "title": "Stormageddon",
+        "type": "movie"
+      },
+      {
+        "id": 262500,
+        "posterPath": "/dP5Fb6YRfzmCQtRbHOr2kO7tJW9.jpg",
+        "title": "Insurgent",
+        "type": "movie"
+      },
+      {
+        "id": 453405,
+        "posterPath": "/49hNtMyJ9Fbapgi2nATtuBYvtBz.jpg",
+        "title": "Gemini Man",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Stephen de Villiers"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -106,18 +199,56 @@
     }
   ],
   "id": 1545260,
-  "keywords": [],
+  "keywords": [
+    "survival",
+    "smugglers",
+    "post-pandemic"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Callan Mulvey",
+      "Charlotte Maggi",
+      "Felix Cameron"
+    ],
+    "country": "Australia",
+    "director": "Stephen de Villiers",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "imdbId": "tt29594919",
+    "plot": "In a dystopian, post-pandemic world crippled by a global fertility crisis, an aging smuggler struggles to protect a runaway teenager and her baby from ruthless criminals, while trying to complete his run for his vicious employers.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMGExODY0N2MtMzRhMC00NGVmLWFkYWUtYzlmNGYyNTYxMGVlXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "22 Oct 2025",
+    "runtimeMinutes": 117,
+    "writers": [
+      "Stephen de Villiers"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "The Run",
   "overview": "In a dystopian, post-pandemic world crippled by a global fertility crisis, an aging smuggler struggles to protect a runaway teenager and her newborn baby from ruthless criminals, while trying to complete his run for his vicious employers.",
-  "popularity": 1.1079,
+  "popularity": 1.0028,
   "posterPath": "/A14acuPDW2N9XApJHY9nH5cZvTU.jpg",
-  "rating": 6,
+  "primaryTrailer": {
+    "key": "KP5OS1OodCk",
+    "language": "en",
+    "name": "The Run | Official Trailer HD",
+    "official": true,
+    "publishedAt": "2026-07-02",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 7,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -142,7 +273,7 @@
   },
   "releaseDates": {},
   "runtime": 107,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "We run, as long as we have to.",
   "theatricalDate": null,
@@ -152,21 +283,33 @@
   "videos": [
     {
       "key": "KP5OS1OodCk",
+      "language": "en",
       "name": "The Run | Official Trailer HD",
       "official": true,
+      "publishedAt": "2026-07-02",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "7ptAW-D_tKw",
+      "language": "en",
       "name": "The Run // Official Trailer",
       "official": false,
+      "publishedAt": "2025-09-15",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 6,
+  "voteCount": 8,
   "watchProviders": {
     "US": {
-      "ads": [],
+      "ads": [
+        {
+          "id": 207,
+          "logoPath": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png",
+          "name": "The Roku Channel"
+        }
+      ],
       "buy": [
         {
           "id": 10,
@@ -194,8 +337,24 @@
           "name": "Fandango At Home"
         }
       ],
-      "flatrate": [],
+      "flatrate": [
+        {
+          "id": 9,
+          "logoPath": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "id": 2100,
+          "logoPath": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
       "free": [
+        {
+          "id": 191,
+          "logoPath": "/cltb8XKan9ierp23ItPmCOcVLRa.png",
+          "name": "Kanopy"
+        },
         {
           "id": 212,
           "logoPath": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png",

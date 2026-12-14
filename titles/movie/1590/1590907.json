@@ -50,7 +50,100 @@
     "imdbId": "tt38866957",
     "wikidataId": "Q138644006"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/nGM6watTStvZvyZLgN4SedLqKhS.jpg",
+      "/eZowLzCIra1paXtmRB7iVKgwSWJ.jpg",
+      "/m0veGHtUEWleEEP8z10I8B0ri8Z.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Nadja Kölling",
+      "Vanessa Nöcker"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 603106,
+        "posterPath": "/dfxi1TZ5OwYMoz4OWjuQlcxI3VQ.jpg",
+        "title": "Capital in the Twenty-First Century",
+        "type": "movie"
+      },
+      {
+        "id": 627133,
+        "posterPath": "/drY7NV8NzgRdnFkCb8ettgrlc1d.jpg",
+        "title": "The Crystal Calls - Making The Dark Crystal: Age of Resistance",
+        "type": "movie"
+      },
+      {
+        "id": 173210,
+        "posterPath": "/xxc7xbBOFqZEE57q375UZu0JsqZ.jpg",
+        "title": "Downloaded",
+        "type": "movie"
+      },
+      {
+        "id": 782973,
+        "posterPath": "/8zrgid8f6c2ODn2T94jKfopOF4C.jpg",
+        "title": "Tony Parker: The Final Shot",
+        "type": "movie"
+      },
+      {
+        "id": 1461714,
+        "posterPath": "/6KpfMouMavYr1UwTz6612YhYjbs.jpg",
+        "title": "My Mom Jayne",
+        "type": "movie"
+      },
+      {
+        "id": 334616,
+        "posterPath": "/us9LknJATlIUjaWqiIvPebmCHn7.jpg",
+        "title": "Cristiano Ronaldo: World at His Feet",
+        "type": "movie"
+      },
+      {
+        "id": 77171,
+        "posterPath": "/86RnCFzHPTLw7vqCDlnWgsdzesJ.jpg",
+        "title": "More Brains! A Return to the Living Dead",
+        "type": "movie"
+      },
+      {
+        "id": 361931,
+        "posterPath": "/qdr6Jx39KErvSeQFVREjxeEK4lk.jpg",
+        "title": "Ronaldo",
+        "type": "movie"
+      },
+      {
+        "id": 21925,
+        "posterPath": "/ljUamOgAyFoUcOAmVQdoYYwmqGh.jpg",
+        "title": "Naqoyqatsi",
+        "type": "movie"
+      },
+      {
+        "id": 14201,
+        "posterPath": "/rdzIiZmJ4lCSO48cNt3rViWk3CH.jpg",
+        "title": "The U.S. vs. John Lennon",
+        "type": "movie"
+      },
+      {
+        "id": 28900,
+        "posterPath": "/vmayq2Waak7cqmDLNYnB1lzxEiu.jpg",
+        "title": "Halloween: 25 Years of Terror",
+        "type": "movie"
+      },
+      {
+        "id": 24348,
+        "posterPath": "/xh8Pvtq4dYry9B4uRT3VbmSI4Wi.jpg",
+        "title": "Powaqqatsi",
+        "type": "movie"
+      }
+    ],
+    "revenue": 290693,
+    "reviews": [],
+    "writers": [
+      "Nils Suling"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -61,10 +154,38 @@
   "id": 1590907,
   "keywords": [],
   "languages": [],
-  "originalTitle": "Ein Sommer in Italien - WM 1990",
+  "omdb": {
+    "actors": [
+      "Klaus Augenthaler",
+      "Raimond Aumann",
+      "Franz Beckenbauer"
+    ],
+    "country": "Germany",
+    "director": "Vanessa Goll, Nadja Kölling",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Documentary"
+    ],
+    "imdbId": "tt38866957",
+    "imdbRating": 7.7,
+    "imdbVotes": 433,
+    "language": "German",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjBlYTNkNzgtMjg4ZS00OGMxLTk1NzgtZThkYWQ3MjExZmY3XkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "released": "19 Mar 2026",
+    "runtimeMinutes": 97,
+    "writers": [
+      "Vanessa Goll",
+      "Nadja Kölling",
+      "Nils Suling"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
+  "originalTitle": "Ein Sommer in Italien – WM 1990",
   "overview": "Documentary from Nadja Kölling and Vanessa Nöcker about the soccer world championship 1990 in Italy.",
-  "popularity": 0.9828,
+  "popularity": 1.14,
   "posterPath": "/j7QvlPXWzOKis1HpHKGbmWZ9WX7.jpg",
+  "primaryTrailer": null,
   "rating": 8.3,
   "regionGaps": {
     "AE": {
@@ -90,11 +211,11 @@
   },
   "releaseDates": {},
   "runtime": 97,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
-  "title": "Ein Sommer in Italien - WM 1990",
+  "title": "Ein Sommer in Italien – WM 1990",
   "translations": {},
   "type": "movie",
   "videos": [],

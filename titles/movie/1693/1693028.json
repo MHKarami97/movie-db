@@ -16,7 +16,90 @@
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 91088,
+        "posterPath": "/o93tMT3eyeOXBZ8F8TiGQWUq3Ta.jpg",
+        "title": "The King of Pigs",
+        "type": "movie"
+      },
+      {
+        "id": 413770,
+        "posterPath": "/aXIrOeS81jXR1ZyYq73yrqHALzT.jpg",
+        "title": "Ethel & Ernest",
+        "type": "movie"
+      },
+      {
+        "id": 21290,
+        "posterPath": "/lJJ5ePSlmx3BZ8jFPndboIA60iH.jpg",
+        "title": "Strings",
+        "type": "movie"
+      },
+      {
+        "id": 426242,
+        "posterPath": "/ueIfY5LqYNBG1WVnkrZTdJq3TWc.jpg",
+        "title": "Where Is Anne Frank",
+        "type": "movie"
+      },
+      {
+        "id": 684281,
+        "posterPath": "/j2QwbzBQNEw0Wx8ijiCqDZv3TVP.jpg",
+        "title": "Adventures of a Mathematician",
+        "type": "movie"
+      },
+      {
+        "id": 69919,
+        "posterPath": "/awTtnxcLolGB4NuVKxyPPLRPyAq.jpg",
+        "title": "Uncle",
+        "type": "movie"
+      },
+      {
+        "id": 24950,
+        "posterPath": "/eEeLrXcepU08IF1I418AWXswNbl.jpg",
+        "title": "Matriculated",
+        "type": "movie"
+      },
+      {
+        "id": 646265,
+        "posterPath": "/m91id99MIA0iHxFIO6WBLXmJHrk.jpg",
+        "title": "They Shot the Piano Player",
+        "type": "movie"
+      },
+      {
+        "id": 211247,
+        "posterPath": "/gcSsEKxGinzyaGXkbo0iKVwHb4G.jpg",
+        "title": "The Fake",
+        "type": "movie"
+      },
+      {
+        "id": 152795,
+        "posterPath": "/oeT9rwfCBayxgVoUn1yZGmkZlUq.jpg",
+        "title": "The Congress",
+        "type": "movie"
+      },
+      {
+        "id": 19311,
+        "posterPath": "/nX4pmuluKq4MqgrmgfIpOr8Orgo.jpg",
+        "title": "$9.99",
+        "type": "movie"
+      },
+      {
+        "id": 435129,
+        "posterPath": "/2d6qmkJz9AWqmk9wBWtd2uFX89t.jpg",
+        "title": "The Breadwinner",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -33,7 +116,9 @@
     }
   ],
   "id": 1693028,
-  "keywords": [],
+  "keywords": [
+    "based on real person"
+  ],
   "languages": [
     {
       "code": "ko",
@@ -42,8 +127,9 @@
   ],
   "originalTitle": "나의 대통령",
   "overview": "",
-  "popularity": 0.0434,
+  "popularity": 0.0559,
   "posterPath": null,
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -69,7 +155,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Planned",
   "tagline": "",
   "theatricalDate": null,

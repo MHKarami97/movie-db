@@ -16,7 +16,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "1995-02-25",
@@ -57,7 +57,63 @@
     "instagramId": "actorawards",
     "twitterId": "theactorawards"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/ryqkJKAnI3POWGjDRN2FcAYGa2z.jpg",
+      "/1sW3wyJqahbRuhiQ6BIBE86BxRT.jpg",
+      "/5KHYmJoiFimQWFZtcOc0JUt17Rd.jpg",
+      "/aISIvHl6pP6q30qDV1Tlutag30h.jpg",
+      "/5yxd1US4wTn9epO1z33RIGMmoM8.jpg",
+      "/7otKJtg6JjTYOE2yq0yDzxiZoLY.jpg"
+    ],
+    "certification": "TV-MA",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 34,
+    "homepage": "https://www.actorawards.org",
+    "lastAirDate": "2026-03-01",
+    "networks": [
+      "NBC",
+      "TNT",
+      "TBS",
+      "Netflix",
+      "YouTube"
+    ],
+    "posters": [
+      "/tWcVlqq310tjlt1fMnssZkP9E7r.jpg",
+      "/xNFWRIeAcaQyKP0po3FCMZdGJKb.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 42021,
+        "posterPath": "/wEsDfVvYNsAgmJeynSQGuLKyhcJ.jpg",
+        "title": "Talking Dead",
+        "type": "tv"
+      },
+      {
+        "id": 14544,
+        "posterPath": "/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+        "title": "Koffee with Karan",
+        "type": "tv"
+      },
+      {
+        "id": 68597,
+        "posterPath": "/zKahWiEtLRKC4lxeVPyPkNaTirO.jpg",
+        "title": "Martha & Snoop's Potluck Dinner Party",
+        "type": "tv"
+      },
+      {
+        "id": 80865,
+        "posterPath": "/aauFzhjAGSemDpDBSmWDJpkeQiw.jpg",
+        "title": "13 Reasons Why: Beyond the Reasons",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 34,
+    "writers": []
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [
     {
@@ -66,7 +122,10 @@
     }
   ],
   "id": 27562,
-  "keywords": [],
+  "keywords": [
+    "awards show",
+    "excited"
+  ],
   "languages": [
     {
       "code": "en",
@@ -91,8 +150,9 @@
   },
   "originalTitle": "The Actor Awards Presented by SAG-AFTRA",
   "overview": "One of awards season's premier events, the Actor Awards annually celebrates the outstanding motion picture and television performances of the year, as voted on by SAG-AFTRA's robust and diverse membership of 122,000+ performers.",
-  "popularity": 12.697,
+  "popularity": 5.7099,
   "posterPath": "/tWcVlqq310tjlt1fMnssZkP9E7r.jpg",
+  "primaryTrailer": null,
   "rating": 6,
   "regionGaps": {
     "AE": {
@@ -131,7 +191,7 @@
     }
   },
   "runtime": 125,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1995-02-25",

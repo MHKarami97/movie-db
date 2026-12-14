@@ -60,6 +60,30 @@
       "id": 1310342,
       "name": "James Trevena",
       "profilePath": "/vN3eLpBs9VOYomcInmvvV4GoG75.jpg"
+    },
+    {
+      "character": "June Atwell",
+      "id": 1757689,
+      "name": "Holly A. Morris",
+      "profilePath": "/ezxex6T0J0FZoET1Cba3rEqCWsi.jpg"
+    },
+    {
+      "character": "Young Michael Atwell",
+      "id": 6392750,
+      "name": "Chris Girotto",
+      "profilePath": null
+    },
+    {
+      "character": "Young Elizabeth Brooks",
+      "id": 6392751,
+      "name": "Callie Reynolds",
+      "profilePath": null
+    },
+    {
+      "character": "Emcee",
+      "id": 1807675,
+      "name": "Grayson Powell",
+      "profilePath": "/hGrnMVxW26Uf68EjGyOZWcOb7Ju.jpg"
     }
   ],
   "companies": [
@@ -94,7 +118,109 @@
   "externalIds": {
     "imdbId": "tt39380754"
   },
-  "fetchedAt": 1796691946649,
+  "extra": {
+    "backdrops": [
+      "/ssyMqGKTT6YXEuuuiDOvV2mPiYs.jpg",
+      "/omxH2HFoaDtFa9t2UZU2rp9RRsH.jpg",
+      "/bjqbOyhVW3aY8IQhSbpfsqe2zF2.jpg",
+      "/hnsAJ9QaB2PWHB9fKfXYlpqXMir.jpg",
+      "/k9xAIjETZoqBumIBNJMCmjEqwSU.jpg",
+      "/eva4PxaDSWxWLz4VDkEJzDi3ngi.jpg",
+      "/hwrR97KVfd1sprOj3JBroXqq1yr.jpg",
+      "/hAFp5um8oDkruYyO9VmHRMivouI.jpg"
+    ],
+    "collection": "A Biltmore Christmas Collection",
+    "creators": [],
+    "directors": [
+      "Dustin Rikert"
+    ],
+    "homepage": "https://www.hallmarkchannel.com/a-grand-biltmore-christmas",
+    "networks": [],
+    "posters": [
+      "/8YnUZpsKKpMxY95jOzxwE09cXRD.jpg",
+      "/jLVMJ6sLBY4Hmb0wfz89gYdVQnR.jpg",
+      "/ta2hLaRPj2BASB2GCeL0M15jeAq.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1064137,
+        "posterPath": "/zwlauOMw8cqRrl8CFbJ0a4KG38i.jpg",
+        "title": "A Biltmore Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 746463,
+        "posterPath": "/jt1wNBJ4RffAH46RmduatD3OUML.jpg",
+        "title": "A Little Christmas Charm",
+        "type": "movie"
+      },
+      {
+        "id": 737779,
+        "posterPath": "/6ZgaL0HewMSMlvV6FHXG7VwtTMe.jpg",
+        "title": "Chateau Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 630900,
+        "posterPath": "/qSAlA5PlKUGmn4S3sNszZ4iXFuM.jpg",
+        "title": "A Godwink Christmas: Meant For Love",
+        "type": "movie"
+      },
+      {
+        "id": 630921,
+        "posterPath": "/ulLuMX7E9ddrTeLga0SiohrFGwT.jpg",
+        "title": "Christmas in Evergreen: Tidings of Joy",
+        "type": "movie"
+      },
+      {
+        "id": 483104,
+        "posterPath": "/x0IGQsMzVbsF7noj5cCfEk1GU7s.jpg",
+        "title": "A Christmas Prince",
+        "type": "movie"
+      },
+      {
+        "id": 746039,
+        "posterPath": "/lW6jwqUxXhojjKZ54OGu6KbCcWa.jpg",
+        "title": "A Timeless Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 486865,
+        "posterPath": "/2ApVMsIj4X9NYeN28QKi4cXN352.jpg",
+        "title": "Christmas in Mississippi",
+        "type": "movie"
+      },
+      {
+        "id": 746476,
+        "posterPath": "/gFhoJx9JJBea5ADYqCAC1WkMBlD.jpg",
+        "title": "Unlocking Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 480614,
+        "posterPath": "/l0XPQ2aOAEKpfuVF1Q56vzktlFC.jpg",
+        "title": "A Gift to Remember",
+        "type": "movie"
+      },
+      {
+        "id": 587693,
+        "posterPath": "/4RErLw0APt8qQiee0d8VCKasWwl.jpg",
+        "title": "A Christmas Prince: The Royal Baby",
+        "type": "movie"
+      },
+      {
+        "id": 549313,
+        "posterPath": "/j9Nor1fZI2DLrlCKhEUVLqa9MfO.jpg",
+        "title": "A Godwink Christmas",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Marcy Holland"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -111,7 +237,19 @@
     }
   ],
   "id": 1602653,
-  "keywords": [],
+  "keywords": [
+    "time travel",
+    "sequel",
+    "hourglass",
+    "christmas",
+    "19th century",
+    "1910s",
+    "christmas romance",
+    "20th century",
+    "1890s",
+    "romantic fantasy",
+    "21st century"
+  ],
   "languages": [
     {
       "code": "en",
@@ -137,9 +275,10 @@
   "omdbCheckedAt": 1797133486846,
   "originalTitle": "A Grand Biltmore Christmas",
   "overview": "In 1895, Elizabeth meets Michael, a teen trespasser at Biltmore House who vanishes. When he returns 20 years later, a magic hourglass pulls her to the present. She must return home before being found and before love alters her destiny.",
-  "popularity": 5.127,
+  "popularity": 3.7576,
   "posterPath": "/8YnUZpsKKpMxY95jOzxwE09cXRD.jpg",
-  "rating": 6,
+  "primaryTrailer": null,
+  "rating": 7,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -171,8 +310,8 @@
       "tv": "2026-12-05"
     }
   },
-  "runtime": null,
-  "schemaVersion": 2,
+  "runtime": 84,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -180,8 +319,27 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 2,
+  "voteCount": 4,
   "watchProviders": {
+    "GB": {
+      "ads": [],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 29,
+          "logoPath": "/1Yvl9eP3pmktqChitnFhHJHcBtX.png",
+          "name": "Sky Go"
+        },
+        {
+          "id": 591,
+          "logoPath": "/hlfGtOZsbFw8jwVwDaFPUbaKgrq.png",
+          "name": "Now TV Cinema"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1602653-a-grand-biltmore-christmas/watch?locale=GB",
+      "rent": []
+    },
     "US": {
       "ads": [],
       "buy": [],
@@ -190,6 +348,11 @@
           "id": 257,
           "logoPath": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
           "name": "fuboTV"
+        },
+        {
+          "id": 2383,
+          "logoPath": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name": "Philo"
         },
         {
           "id": 290,

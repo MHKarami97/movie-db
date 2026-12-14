@@ -47,7 +47,7 @@
       "character": "Peter",
       "id": 81683,
       "name": "Gbenga Akinnagbe",
-      "profilePath": "/vFcVgkew7ign5utNWycKvUiBb75.jpg"
+      "profilePath": "/vtoCsXFdvTCP1zkAZARpfnSZ9Pz.jpg"
     },
     {
       "character": "Ken",
@@ -60,6 +60,42 @@
       "id": 427,
       "name": "Sandra Ellis Lafferty",
       "profilePath": "/tlkmEzWjwaw6i8rBPE71yVJzhw9.jpg"
+    },
+    {
+      "character": "Richard",
+      "id": 101847,
+      "name": "Lance E. Nichols",
+      "profilePath": "/uFrgXjSwMZpOZKn7wsu438BzMHp.jpg"
+    },
+    {
+      "character": "Hotel guest",
+      "id": 2505978,
+      "name": "Ginifer Ree",
+      "profilePath": null
+    },
+    {
+      "character": "Martin",
+      "id": 54635,
+      "name": "Tom Carey",
+      "profilePath": "/dArwDNy04uJqEWeGI2zMCjm8kNl.jpg"
+    },
+    {
+      "character": "Martin's Sister",
+      "id": 2188025,
+      "name": "J.J. Arends",
+      "profilePath": "/qUuY4oKsedtGLQBFlyRx7TWFdpK.jpg"
+    },
+    {
+      "character": "Restaurant Diner",
+      "id": 1622063,
+      "name": "JR Hatchett",
+      "profilePath": "/eGWEwGVJjZbEFDXyb5KaFSQyUy3.jpg"
+    },
+    {
+      "character": "Banquet Dancer",
+      "id": 1716522,
+      "name": "Caleb Martin",
+      "profilePath": "/qVGDSreOEJbrjpCUTMd1uTPjbMX.jpg"
     }
   ],
   "companies": [
@@ -72,15 +108,121 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
-  "digitalDate": null,
+  "digitalDate": "2026-03-31",
   "externalIds": {
     "imdbId": "tt1742179",
     "wikidataId": "Q137766756"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/tZiRd4IpoNiaoLXr2o2YfhTMjE2.jpg",
+      "/x0yuwBAKdDcjMxnv0vxG06sNw4K.jpg"
+    ],
+    "budget": 30000000,
+    "creators": [],
+    "directors": [
+      "Francesco Lucente"
+    ],
+    "homepage": "https://www.starbrightmovie.com/",
+    "networks": [],
+    "posters": [
+      "/m1Zl07DNYeSyNcz9hf8hDsS2oB5.jpg",
+      "/jNfarS9ACegamgozkyRDC13wvzI.jpg",
+      "/d4amqsU4K3hSmk562loa8IxgwfC.jpg",
+      "/isUPnU78H9Ql9QczB6i08V0zatX.jpg",
+      "/dgFEtGmp6hndnf9mjO1wR3LTo1d.jpg",
+      "/5485D3r2GoosjsvtlGOOv0a2s7y.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 81005,
+        "posterPath": "/9jSI7saUX9Qz0JLh19jX2ulEwL7.jpg",
+        "title": "Jack the Giant Slayer",
+        "type": "movie"
+      },
+      {
+        "id": 321068,
+        "posterPath": "/n75lUF6T2uvy1ZhVyjmdfaTfDT5.jpg",
+        "title": "Mythica: A Quest for Heroes",
+        "type": "movie"
+      },
+      {
+        "id": 666750,
+        "posterPath": "/qs6gz6atyQcAvqC6qZaslOjliUG.jpg",
+        "title": "Dragonheart: Vengeance",
+        "type": "movie"
+      },
+      {
+        "id": 401689,
+        "posterPath": "/a2RjGmJPfk3Wcb8wMoLe5dkxeMj.jpg",
+        "title": "Mythica: The Godslayer",
+        "type": "movie"
+      },
+      {
+        "id": 51532,
+        "posterPath": "/sma7B0TJNGfXMzi5Ob9HZOsmsP8.jpg",
+        "title": "Prince Charming",
+        "type": "movie"
+      },
+      {
+        "id": 42001,
+        "posterPath": "/gWXeEzpOavcmv1Ca8sjqkorfuIO.jpg",
+        "title": "The Princess and the Goblin",
+        "type": "movie"
+      },
+      {
+        "id": 324544,
+        "posterPath": "/dDlfjR7gllmr8HTeN6rfrYhTdwX.jpg",
+        "title": "In the Lost Lands",
+        "type": "movie"
+      },
+      {
+        "id": 16068,
+        "posterPath": "/bIhOn8xKsOQGjiNCQ8sKoQyYmNa.jpg",
+        "title": "Babylon 5: The Legend of the Rangers - To Live and Die in Starlight",
+        "type": "movie"
+      },
+      {
+        "id": 19051,
+        "posterPath": "/a9o3WEzGjr36YjqTnzuikxHvyET.jpg",
+        "title": "The New Adventures of Pippi Longstocking",
+        "type": "movie"
+      },
+      {
+        "id": 25132,
+        "posterPath": "/mgVuriiCXK1cGoXzZD7kO9w28DF.jpg",
+        "title": "Shorts",
+        "type": "movie"
+      },
+      {
+        "id": 16174,
+        "posterPath": "/qufo7G0OTQs1hMtO7B5axnCdm4E.jpg",
+        "title": "Snow Queen",
+        "type": "movie"
+      },
+      {
+        "id": 290595,
+        "posterPath": "/ekHPrneEoa1EoDclWdillOKznqM.jpg",
+        "title": "The Huntsman: Winter's War",
+        "type": "movie"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Sierbahnn",
+        "content": "This is decidedly not Stardust (2007). While there are similarities to the premise, this movie lacks any agency for its protagonist, which means that you do not feel connected to her in any reasonable way. She's merely brought along on this journey and she does nothing throughout the entire movie except ooh and aah at the things that occurs to her. Similarly, the male lead is fairly hapless and does not actually engage with what is going on other than to pull out rabbits (or caves, or precious art) out of hats. The bad guys, similarly, are essentially faceless and have no real capacity to carry the story forward. They are bad because they are bad because they are bad. The only bright part of this is John Rhys-Davies, who hams it up and does a good job of portraying a character that has no right being this interesting. \r\nThe ending is shockingly bland and exceedingly boring, and should be avoided even if you liked the rest of the movie. While technically proficient, and therefore I cannot give it a lower mark, it is a very boring and dull movie. The music, which swells at the right moments, is one of its only redeeming features.",
+        "url": "https://www.themoviedb.org/review/69f47b60bd3267b913bd11f7"
+      }
+    ],
+    "writers": [
+      "Joseph Bitonti",
+      "Olimpia Lucente"
+    ]
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -93,7 +235,11 @@
     }
   ],
   "id": 662707,
-  "keywords": [],
+  "keywords": [
+    "fairy tale",
+    "condescending",
+    "disgusted"
+  ],
   "languages": [
     {
       "code": "en",
@@ -125,8 +271,17 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Starbright",
   "overview": "A young woman becomes the guardian of a fallen star, which she must protect from dangerous forces with the help of a brave stranger.",
-  "popularity": 2.3825,
+  "popularity": 2.9408,
   "posterPath": "/m1Zl07DNYeSyNcz9hf8hDsS2oB5.jpg",
+  "primaryTrailer": {
+    "key": "hBxMbl2V3ZA",
+    "language": "en",
+    "name": "Now Playing",
+    "official": true,
+    "publishedAt": "2026-02-01T19:54:23.000Z",
+    "size": 2160,
+    "type": "Trailer"
+  },
   "rating": 5.7,
   "regionGaps": {
     "AE": {
@@ -145,18 +300,20 @@
       "theatricalDate": null
     },
     "US": {
-      "digitalDate": null,
+      "digitalDate": "2026-03-31",
       "gapDays": null,
       "theatricalDate": null
     }
   },
   "releaseDates": {
     "US": {
+      "digital": "2026-03-31",
+      "physical": "2026-07-14",
       "premiere": "2026-02-27"
     }
   },
   "runtime": 148,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -166,8 +323,11 @@
   "videos": [
     {
       "key": "hBxMbl2V3ZA",
+      "language": "en",
       "name": "Now Playing",
       "official": true,
+      "publishedAt": "2026-02-01T19:54:23.000Z",
+      "size": 2160,
       "type": "Trailer"
     }
   ],
@@ -209,6 +369,11 @@
           "id": 332,
           "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
           "name": "Fandango at Home Free"
+        },
+        {
+          "id": 235,
+          "logoPath": "/gqaJWT5oFiJyVDojVLYRSFPbhQ1.png",
+          "name": "YouTube Free"
         },
         {
           "id": 73,

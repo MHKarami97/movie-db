@@ -33,7 +33,97 @@
   "externalIds": {
     "imdbId": "tt42204717"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Sebastian Niemann"
+    ],
+    "networks": [],
+    "posters": [
+      "/unVQC9AxUREYV7IzYD9JJOwIkRg.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 324963,
+        "posterPath": "/gGE0keq8oCx4jbRamyMcdHpyEPW.jpg",
+        "title": "Monster High: Haunted",
+        "type": "movie"
+      },
+      {
+        "id": 476389,
+        "posterPath": "/1g9R5lpmJ77kRcx4agxc3oIzN1C.jpg",
+        "title": "Anastasia: Once Upon a Time",
+        "type": "movie"
+      },
+      {
+        "id": 11651,
+        "posterPath": "/dQsaHfaa1og6HQ2kO4cB8D6wcCO.jpg",
+        "title": "Hui Buh: The Castle Ghost",
+        "type": "movie"
+      },
+      {
+        "id": 1358305,
+        "posterPath": "/wZDLyFkI9YtBg1lSL4G9RUtCYIg.jpg",
+        "title": "A Tooth Fairy Tale",
+        "type": "movie"
+      },
+      {
+        "id": 260234,
+        "posterPath": "/iKlKv2OGQ4XhLWgHGxRyPx7WlSt.jpg",
+        "title": "Monster High: Frights, Camera, Action!",
+        "type": "movie"
+      },
+      {
+        "id": 301825,
+        "posterPath": "/lqjDGwx2khUFfvY1aDXaUGIgq1t.jpg",
+        "title": "Bibi & Tina: Bewildered and Bewitched",
+        "type": "movie"
+      },
+      {
+        "id": 118727,
+        "posterPath": "/yJRqwoipsVdQE4DJ5YC4D8TxFk9.jpg",
+        "title": "The Life & Adventures of Santa Claus",
+        "type": "movie"
+      },
+      {
+        "id": 42001,
+        "posterPath": "/gWXeEzpOavcmv1Ca8sjqkorfuIO.jpg",
+        "title": "The Princess and the Goblin",
+        "type": "movie"
+      },
+      {
+        "id": 15485,
+        "posterPath": "/8HTCBnWvdkS5kcff61tcQtDqFUq.jpg",
+        "title": "Disney Princess Enchanted Tales: Follow Your Dreams",
+        "type": "movie"
+      },
+      {
+        "id": 805051,
+        "posterPath": "/ArjU46Pq0TaPVhvjedZ0zfT82qM.jpg",
+        "title": "Welcome to Smelliville",
+        "type": "movie"
+      },
+      {
+        "id": 897992,
+        "posterPath": "/eQ6DKclRghjLL2G4jYPwZLMTM6l.jpg",
+        "title": "The Amazing Mr. Blunden",
+        "type": "movie"
+      },
+      {
+        "id": 560066,
+        "posterPath": "/hKxlzUtwyEMZDmj58ijQqr5PoZn.jpg",
+        "title": "Scooby-Doo! and the Curse of the 13th Ghost",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Sebastian Niemann",
+      "Dirk Ahner"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -50,7 +140,10 @@
     }
   ],
   "id": 1481212,
-  "keywords": [],
+  "keywords": [
+    "djinn",
+    "ghost"
+  ],
   "languages": [
     {
       "code": "de",
@@ -59,7 +152,7 @@
   ],
   "originalTitle": "Hui Buh und der Fluch der Dschinn",
   "overview": "When the castle ghost Hui Buh, of all people, is chosen to free the heart of a cursed princess from 1001 Nights together with the clumsy Genie Amira, he and his friends embark on the greatest adventure of his life.",
-  "popularity": 0.5169,
+  "popularity": 0.2721,
   "posterPath": "/unVQC9AxUREYV7IzYD9JJOwIkRg.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -87,7 +180,7 @@
   },
   "releaseDates": {},
   "runtime": 85,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Planned",
   "tagline": "",
   "theatricalDate": null,

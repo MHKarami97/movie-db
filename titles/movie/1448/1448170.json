@@ -60,6 +60,30 @@
       "id": 2749024,
       "name": "Avantika",
       "profilePath": "/4kASmotHYtrwkIMGmyArKLvaQOz.jpg"
+    },
+    {
+      "character": "Chandrakala's Father",
+      "id": 736815,
+      "name": "Naresh",
+      "profilePath": "/yT9Sgp7y8h3xhlmgzafUwlIXy1H.jpg"
+    },
+    {
+      "character": "Joseph",
+      "id": 146147,
+      "name": "Vennela Kishore",
+      "profilePath": "/8a0mcxMPjD4KR15gyE5QmbDeTub.jpg"
+    },
+    {
+      "character": "George Williams",
+      "id": 1115225,
+      "name": "Dulquer Salmaan",
+      "profilePath": "/cKngC3leAnZRXTzg0N8N2DYn4HY.jpg"
+    },
+    {
+      "character": "Sardar Vallabhbhai Patel",
+      "id": 89153,
+      "name": "Prakash Raj",
+      "profilePath": "/dJvFZOXmZdkYCOUcKTXQAhBcAoH.jpg"
     }
   ],
   "companies": [
@@ -90,7 +114,103 @@
     "imdbId": "tt27136041",
     "wikidataId": "Q136462960"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/lpi4D78RsCA0cZoDr5U2q6ZvBTb.jpg",
+      "/49fsRLodH0L9AO8KYp1mQmrsKBF.jpg",
+      "/svxcF9srgz4bCqzEWPrgaP8AgfN.jpg",
+      "/pHhH8XZzM1CXcHAINIj4UDGDDe3.jpg",
+      "/w8C6Jl6vOlse4ciW4SMlLt02Dfv.jpg",
+      "/tqPTAHxe5DCiBfpIdiZN6rInDh9.jpg",
+      "/8rHwvx84b1zLexBWosLTSgxOwxp.jpg",
+      "/j3FeU5DImTGYY0kpcHlq78g0nZF.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Pradeep Advaitham"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 943822,
+        "posterPath": "/x3PIk93PTbxT88ohfeb26L1VpZw.jpg",
+        "title": "Prizefighter: The Life of Jem Belcher",
+        "type": "movie"
+      },
+      {
+        "id": 1292415,
+        "posterPath": "/7NrvUI3vnW8H3rD7ExKcTL7KRcQ.jpg",
+        "title": "Beast",
+        "type": "movie"
+      },
+      {
+        "id": 770906,
+        "posterPath": "/wjyUcWRVvXaZQ4iahA3TNvrsDls.jpg",
+        "title": "Salaar: Part 1 - Ceasefire",
+        "type": "movie"
+      },
+      {
+        "id": 1319951,
+        "posterPath": "/uSi5qNogYZDjvqOk4TeVeUghCWD.jpg",
+        "title": "40 Acres",
+        "type": "movie"
+      },
+      {
+        "id": 760329,
+        "posterPath": "/cwwvrdYeIrARXdiv09GIO6XWK5l.jpg",
+        "title": "The Smashing Machine",
+        "type": "movie"
+      },
+      {
+        "id": 421658,
+        "posterPath": "/5m3FEfxGQ7MdNNfUwNtA6paXRDs.jpg",
+        "title": "Final Score",
+        "type": "movie"
+      },
+      {
+        "id": 176124,
+        "posterPath": "/687pD1t23ptW7mxhA34ASLEaFrE.jpg",
+        "title": "Home Run",
+        "type": "movie"
+      },
+      {
+        "id": 291851,
+        "posterPath": "/sT0UoBSZ48RbQVqctVAJddyPXdw.jpg",
+        "title": "Field of Lost Shoes",
+        "type": "movie"
+      },
+      {
+        "id": 197,
+        "posterPath": "/or1gBugydmjToAEq7OZY0owwFk.jpg",
+        "title": "Braveheart",
+        "type": "movie"
+      },
+      {
+        "id": 481847,
+        "posterPath": "/uXsHOFJ81VHgNdJ0NqAbGC6907f.jpg",
+        "title": "I Am Elizabeth Smart",
+        "type": "movie"
+      },
+      {
+        "id": 96399,
+        "posterPath": "/7jgh0ej04j98q2NFpSZLlpDazUo.jpg",
+        "title": "For Greater Glory: The True Story of Cristiada",
+        "type": "movie"
+      },
+      {
+        "id": 718633,
+        "posterPath": "/axibOQF9QnThrr8M37ufAYurP4R.jpg",
+        "title": "Bruised",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Pradeep Advaitham"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -103,16 +223,32 @@
     }
   ],
   "id": 1448170,
-  "keywords": [],
+  "keywords": [
+    "football (soccer)",
+    "sports drama"
+  ],
   "languages": [
     {
       "code": "te",
       "name": "Telugu"
     }
   ],
+  "omdb": {
+    "actors": [],
+    "country": "India",
+    "fetchedAt": 1797326434323,
+    "genres": [],
+    "imdbId": "tt27136041",
+    "plot": "In pre-independence Secunderabad, Michael - a gifted footballer chasing his London dream - gets entangled in an unexpected turn that changes the course of his life.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjQyNjViZmItMDIxMC00YjgwLTk1ZjUtNzRiYzI0YmU3YjZjXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "25 Dec 2025",
+    "writers": [],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "ఛాంపియన్",
   "overview": "An aspiring football star desperately seeks a way to travel to England to play for a famous team, but his journey leads him to a village waging a bloody conflict.",
-  "popularity": 1.9209,
+  "popularity": 3.0687,
   "posterPath": "/mC8s4ZUt1bTAL3OAlZGSSEs3Ieo.jpg",
   "primaryTrailer": {
     "key": "5V9gNyaKpxg",
@@ -152,7 +288,7 @@
     }
   },
   "runtime": 167,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2025-12-25",

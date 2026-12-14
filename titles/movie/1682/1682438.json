@@ -35,7 +35,96 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Parker Liberatore"
+    ],
+    "networks": [],
+    "posters": [
+      "/nooESwjxB1Qdyk4tjUjITYdkkmO.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 606234,
+        "posterPath": "/hmz9ySdCqW9FiHpM9JdSCkjQzFA.jpg",
+        "title": "Archive",
+        "type": "movie"
+      },
+      {
+        "id": 528502,
+        "posterPath": "/8bcgcKQL0qPG7dWgnIUkXJpMEBO.jpg",
+        "title": "Aporia",
+        "type": "movie"
+      },
+      {
+        "id": 937249,
+        "posterPath": "/dfS5qHWFuXyZQnwYREwb7N4qU5p.jpg",
+        "title": "57 Seconds",
+        "type": "movie"
+      },
+      {
+        "id": 1001835,
+        "posterPath": "/tea2gDZPxw0wfKC2S2VRWHagtt4.jpg",
+        "title": "Wifelike",
+        "type": "movie"
+      },
+      {
+        "id": 644,
+        "posterPath": "/sSQKOI77EVSPPzp8fHzezRDDoV6.jpg",
+        "title": "A.I. Artificial Intelligence",
+        "type": "movie"
+      },
+      {
+        "id": 777443,
+        "posterPath": "/sI2NiMU8o65hmIMY0JI9CjJ0p7f.jpg",
+        "title": "The Electric State",
+        "type": "movie"
+      },
+      {
+        "id": 30618,
+        "posterPath": "/6VG9XFig4djqZEEot3PGGWeIpkf.jpg",
+        "title": "Bunraku",
+        "type": "movie"
+      },
+      {
+        "id": 28580,
+        "posterPath": "/5fZWKQREZ3QVNjBKMLa7NmqufnE.jpg",
+        "title": "The Lost Weekend",
+        "type": "movie"
+      },
+      {
+        "id": 453405,
+        "posterPath": "/49hNtMyJ9Fbapgi2nATtuBYvtBz.jpg",
+        "title": "Gemini Man",
+        "type": "movie"
+      },
+      {
+        "id": 240832,
+        "posterPath": "/kRbpUTRNm6QbLQFPFWUcNC4czEm.jpg",
+        "title": "Lucy",
+        "type": "movie"
+      },
+      {
+        "id": 395814,
+        "posterPath": "/qz3mvkpTOQOEqzxenvaaObOMarj.jpg",
+        "title": "Rememory",
+        "type": "movie"
+      },
+      {
+        "id": 152,
+        "posterPath": "/wfiAfNwH6CMKxz4vRaW8CPTabtk.jpg",
+        "title": "Star Trek: The Motion Picture",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Parker Liberatore"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -48,12 +137,17 @@
     }
   ],
   "id": 1682438,
-  "keywords": [],
+  "keywords": [
+    "artificial intelligence (a.i.)",
+    "alcoholism",
+    "lost friend"
+  ],
   "languages": [],
   "originalTitle": "The Last Time You Were Real",
   "overview": "New technology forces an alcoholic to reckon with his past.",
-  "popularity": 0.1949,
+  "popularity": 0.2289,
   "posterPath": "/nooESwjxB1Qdyk4tjUjITYdkkmO.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -83,7 +177,7 @@
     }
   },
   "runtime": 40,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "CAN SOMEONE REALLY CHANGE?",
   "theatricalDate": null,

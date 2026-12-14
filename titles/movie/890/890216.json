@@ -88,7 +88,103 @@
     "imdbId": "tt4634974",
     "wikidataId": "Q24659970"
   },
-  "fetchedAt": 1796586345136,
+  "extra": {
+    "backdrops": [
+      "/g8RivCxBNzYeouwqUe15gmKWt3T.jpg"
+    ],
+    "budget": 10000000,
+    "creators": [],
+    "directors": [
+      "Gonzalo Gutiérrez"
+    ],
+    "networks": [],
+    "posters": [
+      "/lxHviNCgIVv8juHBrwHJpR5wJ5b.jpg",
+      "/d82R7azyhAtxQME2Vngrc89OcD4.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 72710,
+        "posterPath": "/1mfIZw6WgkCX310eoe0Ys14c3Fi.jpg",
+        "title": "The Host",
+        "type": "movie"
+      },
+      {
+        "id": 4965,
+        "posterPath": "/7Uy4JbalP0mEyKnFW2IorQDmbBa.jpg",
+        "title": "Impostor",
+        "type": "movie"
+      },
+      {
+        "id": 1284041,
+        "posterPath": "/4EP1qTvFc4qoVNLKeXJn452XoqD.jpg",
+        "title": "The Last House",
+        "type": "movie"
+      },
+      {
+        "id": 339964,
+        "posterPath": "/vlc95gl3PtrjxSEuM8RhTtSm2xU.jpg",
+        "title": "Valerian and the City of a Thousand Planets",
+        "type": "movie"
+      },
+      {
+        "id": 700391,
+        "posterPath": "/rzRb63TldOKdKydCvWJM8B6EkPM.jpg",
+        "title": "65",
+        "type": "movie"
+      },
+      {
+        "id": 1086260,
+        "posterPath": "/gC2aq87EyY56mC77dYf1XaRcUXb.jpg",
+        "title": "The Astronaut",
+        "type": "movie"
+      },
+      {
+        "id": 345940,
+        "posterPath": "/eyWICPcxOuTcDDDbTMOZawoOn8d.jpg",
+        "title": "The Meg",
+        "type": "movie"
+      },
+      {
+        "id": 46529,
+        "posterPath": "/tPxc7Bb5ZTSFMlCjYxzVWOVy8gD.jpg",
+        "title": "I Am Number Four",
+        "type": "movie"
+      },
+      {
+        "id": 453405,
+        "posterPath": "/49hNtMyJ9Fbapgi2nATtuBYvtBz.jpg",
+        "title": "Gemini Man",
+        "type": "movie"
+      },
+      {
+        "id": 505948,
+        "posterPath": "/ayPSqlpYIbeq1RiDekx6W9WUqrL.jpg",
+        "title": "I Am Mother",
+        "type": "movie"
+      },
+      {
+        "id": 14161,
+        "posterPath": "/c2PkTPT5D9zB8SIm5wNlDAANEqM.jpg",
+        "title": "2012",
+        "type": "movie"
+      },
+      {
+        "id": 2675,
+        "posterPath": "/YtrIdrTxpRhvCnlw43dwOjfLqx.jpg",
+        "title": "Signs",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Natacha Caravia",
+      "Luis E. Langlemey",
+      "Constanza Cabrera",
+      "Lucila Podestá"
+    ]
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -101,7 +197,12 @@
     }
   ],
   "id": 890216,
-  "keywords": [],
+  "keywords": [
+    "aliens",
+    "colombia",
+    "thriller",
+    "ancient ruins"
+  ],
   "languages": [
     {
       "code": "es",
@@ -132,9 +233,18 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Pacífico",
   "overview": "A group of young travelers are stranded on an island in the Pacific where they struggle to escape an evil presence kept hidden from mankind for centuries.",
-  "popularity": 3.0218,
+  "popularity": 1.3944,
   "posterPath": "/lxHviNCgIVv8juHBrwHJpR5wJ5b.jpg",
-  "rating": 6,
+  "primaryTrailer": {
+    "key": "tgOveb3Pq0w",
+    "language": "en",
+    "name": "PACIFICO (2026) a film by Gonzalo Gutierrez - Theatrical Teaser",
+    "official": false,
+    "publishedAt": "2026-05-05T17:22:54.000Z",
+    "size": 1080,
+    "type": "Teaser"
+  },
+  "rating": 6.6,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -159,7 +269,7 @@
   },
   "releaseDates": {},
   "runtime": 105,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "The search for paradise can lead you to hell.",
   "theatricalDate": null,
@@ -169,8 +279,11 @@
   "videos": [
     {
       "key": "tgOveb3Pq0w",
+      "language": "en",
       "name": "PACIFICO (2026) a film by Gonzalo Gutierrez - Theatrical Teaser",
       "official": false,
+      "publishedAt": "2026-05-05T17:22:54.000Z",
+      "size": 1080,
       "type": "Teaser"
     }
   ],

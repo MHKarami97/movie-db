@@ -6,24 +6,161 @@
       "id": 589123,
       "name": "Enoc Leaño",
       "profilePath": "/ngoBlpmy5UGIo9vs14wbDaPZF3N.jpg"
+    },
+    {
+      "character": "marah",
+      "id": 4865849,
+      "name": "Vania García",
+      "profilePath": null
+    },
+    {
+      "character": "moises",
+      "id": 265,
+      "name": "Rodrigo Murray",
+      "profilePath": "/pmf9FobTQyWxTxoqizSW8RzrD6K.jpg"
     }
   ],
-  "companies": [],
-  "countries": [],
+  "companies": [
+    {
+      "id": 127441,
+      "logoPath": null,
+      "name": "Lylu Films"
+    },
+    {
+      "id": 280094,
+      "logoPath": null,
+      "name": "CNGM Distribución"
+    },
+    {
+      "id": 308895,
+      "logoPath": null,
+      "name": "tres ilusiones films"
+    },
+    {
+      "id": 322770,
+      "logoPath": null,
+      "name": "guerrilla cine y video"
+    }
+  ],
+  "countries": [
+    {
+      "code": "MX",
+      "name": "Mexico"
+    }
+  ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt35660703"
   },
-  "fetchedAt": 1796691946649,
+  "extra": {
+    "backdrops": [],
+    "budget": 400000,
+    "creators": [],
+    "directors": [
+      "Frank Rodriguez"
+    ],
+    "networks": [],
+    "posters": [
+      "/gFqz0XMz8mvB6DccfbiMfoqug8b.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 547590,
+        "posterPath": "/6LSJL2KHUAxSjDTWA5V5Cr7sNNd.jpg",
+        "title": "El Chicano",
+        "type": "movie"
+      },
+      {
+        "id": 295886,
+        "posterPath": "/z8Fg0EcHvNLjvASg0h1FbwvrIXe.jpg",
+        "title": "Brotherly Love",
+        "type": "movie"
+      },
+      {
+        "id": 62395,
+        "posterPath": "/w4uW544NZnP9gAtYigkJCewDmi1.jpg",
+        "title": "The Miracle of Marcelino",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 467433,
+        "posterPath": "/4DwBNsU23aI3A83Mtpj2QDmmXAH.jpg",
+        "title": "A Question of Faith",
+        "type": "movie"
+      },
+      {
+        "id": 32636,
+        "posterPath": "/sYkkHsqXyUcFoLbXt4WNwnRRpT1.jpg",
+        "title": "Vanya on 42nd Street",
+        "type": "movie"
+      },
+      {
+        "id": 939899,
+        "posterPath": "/ozgB7njLoj0xRb1VtVCTrNH3FEw.jpg",
+        "title": "Staring at Strangers",
+        "type": "movie"
+      },
+      {
+        "id": 545237,
+        "posterPath": "/mSTrRgXGzu2t1jVhTexIqwSHlk7.jpg",
+        "title": "The Nest",
+        "type": "movie"
+      },
+      {
+        "id": 1600028,
+        "posterPath": "/heC13pt4SV7y3HF5lWNzf0u729j.jpg",
+        "title": "A Father's Miracle",
+        "type": "movie"
+      },
+      {
+        "id": 418533,
+        "posterPath": "/4FuSQ9klymXIppnfNUTBg9rOEPf.jpg",
+        "title": "Three Christs",
+        "type": "movie"
+      },
+      {
+        "id": 413452,
+        "posterPath": "/7PcdXBLsTaZKSO2aUONgPlZVriK.jpg",
+        "title": "Cardboard Boxer",
+        "type": "movie"
+      },
+      {
+        "id": 670981,
+        "posterPath": "/n9nMTsuaWRwKe0GfAmEGMEILqog.jpg",
+        "title": "Prayers for the Stolen",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
   "id": 1860925,
   "keywords": [],
-  "languages": [],
+  "languages": [
+    {
+      "code": "es",
+      "name": "Spanish"
+    }
+  ],
   "originalTitle": "Dúos",
   "overview": "",
-  "popularity": 0.3654,
-  "posterPath": null,
+  "popularity": 1.1736,
+  "posterPath": "/gFqz0XMz8mvB6DccfbiMfoqug8b.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -49,8 +186,8 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
-  "status": "Released",
+  "schemaVersion": 5,
+  "status": "In Production",
   "tagline": "",
   "theatricalDate": null,
   "title": "Dúos",

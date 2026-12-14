@@ -41,7 +41,7 @@
       "character": "Lorraine Schumacher",
       "id": 78888,
       "name": "Mary Rachel Quinn",
-      "profilePath": "/ev84WOKNciwNdgtGj1Xe5K3LlPR.jpg"
+      "profilePath": null
     },
     {
       "character": "Todd",
@@ -77,14 +77,102 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt43643838"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Tristan Chandra"
+    ],
+    "homepage": "http://mandalayfilmclub.com",
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 172631,
+        "posterPath": "/RiUNV96HPP14OfB7ILEOe2Vj26.jpg",
+        "title": "Family Weekend",
+        "type": "movie"
+      },
+      {
+        "id": 31459,
+        "posterPath": "/xmnZQwgNoTuzPr65QwLAEpFu9UP.jpg",
+        "title": "It Runs in the Family",
+        "type": "movie"
+      },
+      {
+        "id": 419459,
+        "posterPath": "/p7RVsyi67S95RyNJjX99E1MaOsA.jpg",
+        "title": "Landline",
+        "type": "movie"
+      },
+      {
+        "id": 497863,
+        "posterPath": "/l1RtxOgL3AKb6NY61nWlewmyqpP.jpg",
+        "title": "Happy New Year, Colin Burstead",
+        "type": "movie"
+      },
+      {
+        "id": 43609,
+        "posterPath": "/aO4tSR7YdVUhM7QyXMRlNWNYGcg.jpg",
+        "title": "My Own Love Song",
+        "type": "movie"
+      },
+      {
+        "id": 829774,
+        "posterPath": "/zXr6AziPii0NFpbTANNpLrOPxRP.jpg",
+        "title": "Somewhere in Queens",
+        "type": "movie"
+      },
+      {
+        "id": 673159,
+        "posterPath": "/y5QXP7qdwtPRiZy6cQTjRoaTXuW.jpg",
+        "title": "Hooking Up",
+        "type": "movie"
+      },
+      {
+        "id": 356298,
+        "posterPath": "/f8PuoewhI3qeROdfXSw2Utjf1On.jpg",
+        "title": "Don't Think Twice",
+        "type": "movie"
+      },
+      {
+        "id": 28059,
+        "posterPath": "/7PdRbG09K9JHYyOwwCSn3OdJb0N.jpg",
+        "title": "SubUrbia",
+        "type": "movie"
+      },
+      {
+        "id": 492613,
+        "posterPath": "/9kX7Yew8IHsTtBsOcktA9BEjoNo.jpg",
+        "title": "The Parts You Lose",
+        "type": "movie"
+      },
+      {
+        "id": 41496,
+        "posterPath": "/gHV1B2wNGahuMCH7ST3osXGs2Cf.jpg",
+        "title": "A Dog Year",
+        "type": "movie"
+      },
+      {
+        "id": 81232,
+        "posterPath": "/tO5FI5th4mxvokU8qsPbu9l4ucE.jpg",
+        "title": "Foster",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Tristan Chandra"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -104,10 +192,11 @@
       "name": "English"
     }
   ],
-  "originalTitle": "The Godfathers",
-  "overview": "On Thanksgiving Day 2016, Becca, the family black-sheep, returns home expecting to be named the godmother to her new niece. She’s shocked to discover that her sister’s two gay best friends are the godfathers. As the night progresses, the family unit dissolves in real time as the nation’s unity dissolves in the background.",
-  "popularity": 0.812,
+  "originalTitle": "Godfathers",
+  "overview": "On Thanksgiving Day 2016, the Nichols family's holiday gathering spirals into chaos when Becca, the family's estranged black sheep, arrives unannounced.",
+  "popularity": 1.4388,
   "posterPath": null,
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -137,11 +226,11 @@
     }
   },
   "runtime": 92,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "A Family Comedy... For Unhappy Families.",
   "theatricalDate": null,
-  "title": "The Godfathers",
+  "title": "Godfathers",
   "translations": {},
   "type": "movie",
   "videos": [],

@@ -63,7 +63,56 @@
     "imdbId": "tt0369122",
     "wikidataId": "Q229653"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "certification": "NR",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 469,
+    "homepage": "https://www.3nach9.de/",
+    "lastAirDate": "2026-05-22",
+    "networks": [
+      "NDR Fernsehen",
+      "Radio Bremen Fernsehen"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 82873,
+        "posterPath": "/sBix25bie9UQFzbarN51DpFO5ky.jpg",
+        "title": "The Kelly Clarkson Show",
+        "type": "tv"
+      },
+      {
+        "id": 2225,
+        "posterPath": "/oZ7fBwLRgKYyJcliFOfp03xv6Mk.jpg",
+        "title": "Who Wants to Be a Millionaire?",
+        "type": "tv"
+      },
+      {
+        "id": 64711,
+        "posterPath": "/qCSXMlSNtgqTkrAYzK9dWPS7hHR.jpg",
+        "title": "StarTalk with Neil deGrasse Tyson",
+        "type": "tv"
+      },
+      {
+        "id": 46732,
+        "posterPath": "/nwcFFwWc0CYKW95ytYQqtC5D3sa.jpg",
+        "title": "MTV Video Music Awards",
+        "type": "tv"
+      },
+      {
+        "id": 259383,
+        "posterPath": "/hLEfmXVsChXKRA8Kxb5J37IhDgr.jpg",
+        "title": "Cobra Kai: Inside the Dojo",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 51,
+    "writers": []
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
   "genres": [
     {
@@ -110,9 +159,10 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "3 nach 9",
   "overview": "",
-  "popularity": 57.0599,
+  "popularity": 31.1738,
   "posterPath": null,
-  "rating": 7.2,
+  "primaryTrailer": null,
+  "rating": 6.5,
   "regionGaps": {
     "AE": {
       "digitalDate": "1974-11-19",
@@ -150,7 +200,7 @@
     }
   },
   "runtime": 120,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "1974-11-19",
@@ -568,6 +618,6 @@
   "translations": {},
   "type": "tv",
   "videos": [],
-  "voteCount": 5,
+  "voteCount": 6,
   "watchProviders": {}
 }

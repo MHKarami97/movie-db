@@ -60,6 +60,30 @@
       "id": 5709643,
       "name": "Ryszard Sienkiewicz",
       "profilePath": null
+    },
+    {
+      "character": "Vicar",
+      "id": 5709644,
+      "name": "Mariusz Podpora",
+      "profilePath": null
+    },
+    {
+      "character": "Nurse",
+      "id": 936915,
+      "name": "Malwina Buss",
+      "profilePath": "/ytZZFL79KUo6MC2T0l6QzPhWSBQ.jpg"
+    },
+    {
+      "character": "Prisoner",
+      "id": 580803,
+      "name": "Jakub Kamieński",
+      "profilePath": "/oQeIfLnL1TusgAchowCLOGHs612.jpg"
+    },
+    {
+      "character": "Slawek's friend",
+      "id": 2309280,
+      "name": "Kamil Panas",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -109,7 +133,97 @@
     "imdbId": "tt29930430",
     "wikidataId": "Q137259275"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/xlDLKxpVBja48g4jRuMkzKkF4Jn.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Maciej Sobieszczański"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 544415,
+        "posterPath": "/416Pzzz2xzkSEOdiGMz1EOrKcBm.jpg",
+        "title": "Tigertail",
+        "type": "movie"
+      },
+      {
+        "id": 22423,
+        "posterPath": "/fUpxydE70PNWr7Tu5WpefNnTv2i.jpg",
+        "title": "Guilty by Suspicion",
+        "type": "movie"
+      },
+      {
+        "id": 20064,
+        "posterPath": "/8A9DICuchF1woO13mvUb9dmUIj8.jpg",
+        "title": "Little Boy Blue",
+        "type": "movie"
+      },
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 592643,
+        "posterPath": "/Foi2Via2fIACRJMB4934D5MP3j.jpg",
+        "title": "Embattled",
+        "type": "movie"
+      },
+      {
+        "id": 253154,
+        "posterPath": "/cEEsrLIH8LsGkuaU2Ql2FksewfT.jpg",
+        "title": "Imperial Dreams",
+        "type": "movie"
+      },
+      {
+        "id": 127373,
+        "posterPath": "/gtCy8Wx4LYv3Z1lQDs0HvUuXiIt.jpg",
+        "title": "What Maisie Knew",
+        "type": "movie"
+      },
+      {
+        "id": 530956,
+        "posterPath": "/8xiV8j18GhWnnrfMGaDR0E5oOif.jpg",
+        "title": "All Day and a Night",
+        "type": "movie"
+      },
+      {
+        "id": 547590,
+        "posterPath": "/6LSJL2KHUAxSjDTWA5V5Cr7sNNd.jpg",
+        "title": "El Chicano",
+        "type": "movie"
+      },
+      {
+        "id": 35030,
+        "posterPath": "/vgqmNCe9PKibdGpdWuhA6Ozuso.jpg",
+        "title": "The Young One",
+        "type": "movie"
+      },
+      {
+        "id": 1215798,
+        "posterPath": "/6iseyProRsPyu3rOCzsXDDnDGrl.jpg",
+        "title": "The Cut",
+        "type": "movie"
+      },
+      {
+        "id": 1084409,
+        "posterPath": "/oKsS2mUf87ClNjrruq8s0aXrDSb.jpg",
+        "title": "A Talent for Murder",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Grzegorz Puda",
+      "Maciej Sobieszczański"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -127,7 +241,7 @@
   ],
   "originalTitle": "Brat",
   "overview": "14-year-old David could one day become a judo champion - if it wasn't for his explosive temper and aggression, which he finds hard to control. And this is the only legacy he received from his violent father, currently serving time in prison. David tries to live up to his mother's expectations while taking care of his 9-year-old brother. He gets a chance to change his life when he is invited to an important judo tournament.",
-  "popularity": 0.5066,
+  "popularity": 1.1733,
   "posterPath": "/fhrJYQ1EuPGXqG4B4lqnUYP0TFZ.jpg",
   "primaryTrailer": null,
   "rating": 6.5,
@@ -159,7 +273,7 @@
     }
   },
   "runtime": 98,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

@@ -144,7 +144,105 @@
   "externalIds": {
     "imdbId": "tt37205100"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Sonia Bonspille Boileau",
+      "Jason Brennan",
+      "Eve Ringuette",
+      "Dave Jenniss"
+    ],
+    "episodesCount": 12,
+    "networks": [],
+    "posters": [
+      "/fLITk40doigPcKYX8s3SbXvk6R0.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 129502,
+        "posterPath": "/ztJqyTocc1pylks84ZpiRorC8kr.jpg",
+        "title": "Welcome to Flatch",
+        "type": "tv"
+      },
+      {
+        "id": 2187,
+        "posterPath": "/jIoeMgmcGdgTDqQUq4sDWFNsPUD.jpg",
+        "title": "Reno 911!",
+        "type": "tv"
+      },
+      {
+        "id": 70596,
+        "posterPath": "/iUjzx6qCPFBCoMA0YtEONew9NUE.jpg",
+        "title": "This Country",
+        "type": "tv"
+      },
+      {
+        "id": 985,
+        "posterPath": "/yHeolC3qvELoeq8poh7BsMpBKd9.jpg",
+        "title": "Wacky Races",
+        "type": "tv"
+      },
+      {
+        "id": 3253,
+        "posterPath": "/wfrcuXAlgbPyUenIbCONhICH23h.jpg",
+        "title": "Barney Miller",
+        "type": "tv"
+      },
+      {
+        "id": 3346,
+        "posterPath": "/lLsan6D6IluDpbaTqZmVPnR5v7g.jpg",
+        "title": "Petticoat Junction",
+        "type": "tv"
+      },
+      {
+        "id": 72031,
+        "posterPath": "/kYGzp7bQEeUhqOwml09uyWDJSK6.jpg",
+        "title": "Decker",
+        "type": "tv"
+      },
+      {
+        "id": 429,
+        "posterPath": "/304lFTgMC3F53qKpDCguf7s7ZU1.jpg",
+        "title": "Corner Gas",
+        "type": "tv"
+      },
+      {
+        "id": 62815,
+        "posterPath": "/hFivVcGlNe99L4Zj6aGVB0iuE6t.jpg",
+        "title": "The Muppets",
+        "type": "tv"
+      },
+      {
+        "id": 107124,
+        "posterPath": "/wmPZzLov9OhiknK4jW4qE6mgvHf.jpg",
+        "title": "Animaniacs",
+        "type": "tv"
+      },
+      {
+        "id": 3690,
+        "posterPath": "/2NdUdJnZnwI6skvm6OXWrK2D42U.jpg",
+        "title": "Tyler Perry's House of Payne",
+        "type": "tv"
+      },
+      {
+        "id": 11089,
+        "posterPath": "/gewfnFndT4mgtgR3zPrGLsBTdZE.jpg",
+        "title": "Mock the Week",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": [
+      "Sonia Bonspille Boileau",
+      "Jason Brennan",
+      "Eve Ringuette",
+      "Normand Junior Thirnish-Pilot",
+      "Xavier Watso"
+    ]
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [
     {
@@ -153,19 +251,30 @@
     }
   ],
   "id": 296278,
-  "keywords": [],
+  "keywords": [
+    "indigenous",
+    "mockumentary",
+    "rest stop"
+  ],
   "languages": [
     {
       "code": "fr",
       "name": "French"
     }
   ],
-  "lastEpisodeToAir": null,
+  "lastEpisodeToAir": {
+    "airDate": "2026-12-15",
+    "episodeNumber": 3,
+    "id": 7074638,
+    "name": "Episode 3",
+    "overview": "",
+    "seasonNumber": 1
+  },
   "nextEpisodeToAir": {
-    "airDate": "2026-12-01",
-    "episodeNumber": 1,
-    "id": 6389712,
-    "name": "Episode 1",
+    "airDate": "2026-12-22",
+    "episodeNumber": 4,
+    "id": 7074640,
+    "name": "Episode 4",
     "overview": "",
     "seasonNumber": 1
   },
@@ -187,8 +296,9 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Pitago Stop",
   "overview": "Pitago Stop is a humorous fiction series in the \"mockumentary\" style which depicts the daily life of employ-ees of a roadside rest stop in the indigenous community of Weymistis, Pitago Stop.",
-  "popularity": 2.5498,
+  "popularity": 1.6868,
   "posterPath": "/fLITk40doigPcKYX8s3SbXvk6R0.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -227,7 +337,7 @@
     }
   },
   "runtime": 11,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2026-12-01",

@@ -1,70 +1,313 @@
 {
-  "backdropPath": null,
+  "backdropPath": "/1G5Z8GDnNL7ah1zHRKaZg1yq2SO.jpg",
   "cast": [
     {
       "character": "Charlie",
       "id": 1278500,
       "name": "Courtney Eaton",
-      "profilePath": "/ArHBmmb1zF5AoXLUWcsoO3bxVfs.jpg"
+      "profilePath": "/2nl9lQw7zsR5YhSdk8dTX0SARsR.jpg"
     },
     {
       "character": "JW",
       "id": 145248,
       "name": "Chris Pang",
       "profilePath": "/rd1ScdIuW0Wo4qdjIDsnXeZDr8a.jpg"
+    },
+    {
+      "character": "TBC",
+      "id": 17837,
+      "name": "Patrick Gallagher",
+      "profilePath": "/vdw2xswPj6jbmwiedvpCSmj3d2.jpg"
+    },
+    {
+      "character": "TBC",
+      "id": 2309752,
+      "name": "Lin Xiaojie",
+      "profilePath": "/v6yHcWPCUhMrLfa6BCuEgB57cqt.jpg"
     }
   ],
-  "companies": [],
-  "countries": [],
-  "digitalDate": null,
+  "companies": [
+    {
+      "id": 158186,
+      "logoPath": "/Af6FumuUQcDMByjS6t9wMiz5uDK.png",
+      "name": "Kevin & Co"
+    },
+    {
+      "id": 104232,
+      "logoPath": "/nwPYlsAr5vRsWj2tm1CZzV8k6dO.png",
+      "name": "Easy Tiger"
+    },
+    {
+      "id": 169682,
+      "logoPath": "/dSajIaySHCYM1jsxFVg7lypSATH.png",
+      "name": "Sphère Média"
+    },
+    {
+      "id": 295,
+      "logoPath": "/24lAsHZaGi4GzNrWzlkK60HLMBx.png",
+      "name": "NZ on Air"
+    },
+    {
+      "id": 236766,
+      "logoPath": "/kRTxKpwZsHYp3c5dnLQto07T6Xq.png",
+      "name": "Sky New Zealand Originals"
+    }
+  ],
+  "countries": [
+    {
+      "code": "NZ",
+      "name": "New Zealand"
+    },
+    {
+      "code": "AU",
+      "name": "Australia"
+    },
+    {
+      "code": "CA",
+      "name": "Canada"
+    }
+  ],
+  "digitalDate": "2028-01-01",
+  "episodes": {
+    "1": [
+      {
+        "airDate": "2028-01-01",
+        "episodeNumber": 1,
+        "name": "TBA",
+        "overview": "TBA after production wraps.",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2028-01-01",
+        "episodeNumber": 2,
+        "name": "TBA",
+        "overview": "TBA after production wraps.",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2028-01-01",
+        "episodeNumber": 3,
+        "name": "TBA",
+        "overview": "TBA after production wraps.",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2028-01-01",
+        "episodeNumber": 4,
+        "name": "TBA",
+        "overview": "TBA after production wraps.",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2028-01-01",
+        "episodeNumber": 5,
+        "name": "TBA",
+        "overview": "TBA after production wraps.",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2028-01-01",
+        "episodeNumber": 6,
+        "name": "TBA",
+        "overview": "TBA after production wraps.",
+        "stillPath": null,
+        "voteAverage": 0
+      }
+    ]
+  },
   "externalIds": {},
-  "fetchedAt": 1796307586570,
+  "extra": {
+    "backdrops": [
+      "/1G5Z8GDnNL7ah1zHRKaZg1yq2SO.jpg"
+    ],
+    "creators": [
+      "Ian Collie",
+      "Ivy Mak"
+    ],
+    "directors": [
+      "Tim van Dammen"
+    ],
+    "episodesCount": 6,
+    "networks": [
+      "Three",
+      "3NOW"
+    ],
+    "posters": [
+      "/xq7ogATC7VPgenr3u8Feuyi91Ap.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 239909,
+        "posterPath": "/E4LT4GOrFWgU3wAptvpqsQU2sH.jpg",
+        "title": "High Country",
+        "type": "tv"
+      },
+      {
+        "id": 246461,
+        "posterPath": "/ifh5NNMzUEqErsHmeKjjGblbOav.jpg",
+        "title": "Sherlock & Daughter",
+        "type": "tv"
+      },
+      {
+        "id": 130464,
+        "posterPath": "/tc5c5X1ZbJx5guaQUo1Xqt24S8z.jpg",
+        "title": "Tell Me Lies",
+        "type": "tv"
+      },
+      {
+        "id": 112945,
+        "posterPath": "/zO24XYR7pxsRHJJG9zzA5SRz48B.jpg",
+        "title": "The Hardy Boys",
+        "type": "tv"
+      },
+      {
+        "id": 59134,
+        "posterPath": "/nQ9uCfDu12jLxMU3ea618LMvMyX.jpg",
+        "title": "The Doctor Blake Mysteries",
+        "type": "tv"
+      },
+      {
+        "id": 111372,
+        "posterPath": "/rHfAk3vs2ZRBNFFzQyMKKKxD7js.jpg",
+        "title": "The Expecting",
+        "type": "tv"
+      },
+      {
+        "id": 203744,
+        "posterPath": "/tLmwLYiI7EpPbhgmdeivNGY0xw7.jpg",
+        "title": "Sugar",
+        "type": "tv"
+      },
+      {
+        "id": 587,
+        "posterPath": "/wn1kkCGHJcUQ7C8umfQH9LL2zXR.jpg",
+        "title": "Barnaby Jones",
+        "type": "tv"
+      },
+      {
+        "id": 3216,
+        "posterPath": "/xayGSRT2GbcFTwNIqt6l355v29F.jpg",
+        "title": "Baretta",
+        "type": "tv"
+      },
+      {
+        "id": 925,
+        "posterPath": "/xfBM3mXae0OvaBt2i4yo47MLAtu.jpg",
+        "title": "77 Sunset Strip",
+        "type": "tv"
+      },
+      {
+        "id": 72736,
+        "posterPath": "/saTRepmDwP3df0f0E8tJNX4BnrS.jpg",
+        "title": "Frankie Drake Mysteries",
+        "type": "tv"
+      },
+      {
+        "id": 157014,
+        "posterPath": "/mC4fHlzVMyPi9T9nCKYybKgWRzQ.jpg",
+        "title": "Our House",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": [
+      "Dan Musgrove",
+      "Malinna Liang",
+      "Ally Xue",
+      "Vincent Shiao",
+      "Sophie Miller"
+    ]
+  },
+  "fetchedAt": 1797999956589,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 9648,
+      "name": "Mystery"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
   "id": 344572,
   "keywords": [],
-  "languages": [],
+  "languages": [
+    {
+      "code": "en",
+      "name": "English"
+    }
+  ],
   "lastEpisodeToAir": null,
   "nextEpisodeToAir": {
     "airDate": "2028-01-01",
     "episodeNumber": 1,
     "id": 8211327,
-    "name": "Episode 1",
-    "overview": "",
+    "name": "TBA",
+    "overview": "TBA after production wraps.",
     "seasonNumber": 1
   },
   "originalTitle": "Chan",
-  "overview": "",
-  "popularity": 1.4834,
-  "posterPath": null,
+  "overview": "Centres on Charlie, a former teenage skating sensation who teams up with JW, a disgraced ex-cop, to help find her father – unaware that she is leading him to the very man he has been hunting for years.",
+  "popularity": 1.9171,
+  "posterPath": "/xq7ogATC7VPgenr3u8Feuyi91Ap.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
-      "digitalDate": null,
+      "digitalDate": "2028-01-01",
       "gapDays": null,
       "theatricalDate": null
     },
     "CN": {
-      "digitalDate": null,
+      "digitalDate": "2028-01-01",
       "gapDays": null,
       "theatricalDate": null
     },
     "GB": {
-      "digitalDate": null,
+      "digitalDate": "2028-01-01",
       "gapDays": null,
       "theatricalDate": null
     },
     "US": {
-      "digitalDate": null,
+      "digitalDate": "2028-01-01",
       "gapDays": null,
       "theatricalDate": null
     }
   },
-  "releaseDates": {},
-  "runtime": null,
-  "schemaVersion": 2,
-  "seasons": [],
-  "status": "Returning Series",
+  "releaseDates": {
+    "AE": {
+      "tv": "2028-01-01"
+    },
+    "CN": {
+      "tv": "2028-01-01"
+    },
+    "GB": {
+      "tv": "2028-01-01"
+    },
+    "US": {
+      "tv": "2028-01-01"
+    }
+  },
+  "runtime": 60,
+  "schemaVersion": 5,
+  "seasons": [
+    {
+      "airDate": "2028-01-01",
+      "episodeCount": 6,
+      "name": "Season One",
+      "overview": "Centres on Charlie, a former teenage skating sensation who teams up with JW, a disgraced ex-cop, to help find her father – unaware that she is leading him to the very man he has been hunting for years.",
+      "posterPath": null,
+      "seasonNumber": 1
+    }
+  ],
+  "status": "In Production",
   "tagline": "",
   "theatricalDate": null,
   "title": "Chan",

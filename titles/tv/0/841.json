@@ -2068,7 +2068,46 @@
     "twitterId": "BBCNewsnight",
     "wikidataId": "Q25869"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/nI3tKuIqtSA0efUA8pe2BZz3Efm.jpg",
+      "/jLCv95JWfEHSIlyMYXoygaRHtxW.jpg",
+      "/5sY9CDQlHLhIoZihdKl587uTOrV.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 4006,
+    "homepage": "http://www.bbc.co.uk/programmes/b006mk25",
+    "lastAirDate": "2026-04-30",
+    "networks": [
+      "BBC One",
+      "BBC Two",
+      "BBC News"
+    ],
+    "posters": [
+      "/t5WG6kBLS58hQmmCBxCC7FxGHOI.jpg",
+      "/yU9FJP06oWX2oMTJvpCCdZVRijn.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 651,
+        "posterPath": "/d0wn9btLfygVREA4Fp6Y6HdzqYF.jpg",
+        "title": "60 Minutes",
+        "type": "tv"
+      },
+      {
+        "id": 1738,
+        "posterPath": "/cRqVCZPAzaerPv4ysDrXdkyXZ8M.jpg",
+        "title": "60 Minutes Australia",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 25,
+    "writers": []
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -2115,8 +2154,9 @@
   "omdbCheckedAt": 1796894640213,
   "originalTitle": "Newsnight",
   "overview": "A daily BBC Television current affairs programme which specialises in analysis and often robust cross-examination of senior politicians.",
-  "popularity": 98.1297,
+  "popularity": 55.0353,
   "posterPath": "/t5WG6kBLS58hQmmCBxCC7FxGHOI.jpg",
+  "primaryTrailer": null,
   "rating": 6,
   "regionGaps": {
     "AE": {
@@ -2155,7 +2195,7 @@
     }
   },
   "runtime": 50,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2010-01-20",
@@ -2375,11 +2415,14 @@
   "videos": [
     {
       "key": "WwsQ_5Wm4oo",
+      "language": "en",
       "name": "God Save The Queen playout - BBC Newsnight",
       "official": false,
+      "publishedAt": "2016-11-04T12:59:03.000Z",
+      "size": 1080,
       "type": "Clip"
     }
   ],
-  "voteCount": 12,
+  "voteCount": 13,
   "watchProviders": {}
 }

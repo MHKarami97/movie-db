@@ -60,6 +60,24 @@
       "id": 145088,
       "name": "Tania Dessources",
       "profilePath": "/wmlvqVFRH3QxWBTPgHkRBVti9Tu.jpg"
+    },
+    {
+      "character": "Juliette",
+      "id": 5502492,
+      "name": "Camille Lethuillier",
+      "profilePath": "/1E7GE6NcWZAiKrnk1j8pzGmY2Lp.jpg"
+    },
+    {
+      "character": "Lucien",
+      "id": 1699175,
+      "name": "Maxime Tshibangu",
+      "profilePath": "/5z2KPINRDwlvo6V4nU14jXh4nC5.jpg"
+    },
+    {
+      "character": "Barbara",
+      "id": 5357387,
+      "name": "Zoé Briau",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -90,7 +108,112 @@
     "imdbId": "tt35455855",
     "wikidataId": "Q131736592"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [
+      "/amgPQ7hCwd8beF91w379rxgPh77.jpg",
+      "/fZmL1q8PMwdI6WEuXzj14On7QAa.jpg",
+      "/bENf7fq9uPQEgcX11DwvUuDNDbX.jpg",
+      "/1mxCsv2P1rRHuP8N97NVSMdZRCr.jpg",
+      "/cspvrDKqBOr7anfAkMrmH869BB8.jpg",
+      "/q6hAFKRMV03dIJf9fr3rS9jbvoi.jpg",
+      "/gHLUtsLaGqxhh0K2KyJPRLySeaQ.jpg",
+      "/SseB8W7E1QPX2Iv8IdsA2EayNn.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Nathan Ambrosioni"
+    ],
+    "networks": [],
+    "posters": [
+      "/qLEyWZUTYyeBiGvNUz9wmqT6cFd.jpg",
+      "/wPOQJTVxnc2J8NJyTXjKrpyrPTB.jpg",
+      "/fuiCmgpiPwo3VYfhqBkT3Ar8YXH.jpg",
+      "/fZvBbULzYSpbqqzjddeFomhsVuQ.jpg",
+      "/mmVEV9zlofoGaAYhkM1HAhBzYVZ.jpg",
+      "/6ag4jeHPhHLnDQW29xYqRSboohk.jpg",
+      "/fkermN78wi1OLF92P1FwHQ3qiT9.jpg",
+      "/oq6V8azgzMxRa8V16dUQkBYn2ds.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 204709,
+        "posterPath": "/3tCDPkbqhEwxMf1wVNiAt20RMdL.jpg",
+        "title": "The Scapegoat",
+        "type": "movie"
+      },
+      {
+        "id": 201018,
+        "posterPath": "/mvb4hT4rEnAxMxo3zJj8X2fXROY.jpg",
+        "title": "Fanny",
+        "type": "movie"
+      },
+      {
+        "id": 833417,
+        "posterPath": "/nH6MyOu4wdHnI3Im7PtpaqVRGQB.jpg",
+        "title": "Full Time",
+        "type": "movie"
+      },
+      {
+        "id": 601188,
+        "posterPath": "/6UtoJxE0YkuE3LNkL39bWrrYpwx.jpg",
+        "title": "Between Two Worlds",
+        "type": "movie"
+      },
+      {
+        "id": 395449,
+        "posterPath": "/55KErHWVB6Vnx31wJx0EUSSaT0p.jpg",
+        "title": "The New Life of Paul Sneijder",
+        "type": "movie"
+      },
+      {
+        "id": 453350,
+        "posterPath": "/lf6qe9pRD26awaV4v4ObYgz2GAx.jpg",
+        "title": "Bloody Milk",
+        "type": "movie"
+      },
+      {
+        "id": 820712,
+        "posterPath": "/ddMAnYkcCXRKmTYRoDsZM6O1x1u.jpg",
+        "title": "Secret Name",
+        "type": "movie"
+      },
+      {
+        "id": 63880,
+        "posterPath": "/zMsWl13cKCgCV6SAALtQTZEt5Ou.jpg",
+        "title": "Adieu Philippine",
+        "type": "movie"
+      },
+      {
+        "id": 8282,
+        "posterPath": "/wqQWkI1zPMo3sIX8Fjb5jo6qvK3.jpg",
+        "title": "Summer Hours",
+        "type": "movie"
+      },
+      {
+        "id": 45515,
+        "posterPath": "/rqwy4AUMEHCdeJRz4GCMT4c3Pea.jpg",
+        "title": "The Color of Lies",
+        "type": "movie"
+      },
+      {
+        "id": 214087,
+        "posterPath": "/ceImwYVJiVoQ2XevNaYHlavzX0v.jpg",
+        "title": "The Finishers",
+        "type": "movie"
+      },
+      {
+        "id": 55835,
+        "posterPath": "/dGSzltZQCBuOVVPlPHOUAi6WxNU.jpg",
+        "title": "Angels of Sin",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Nathan Ambrosioni"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": null,
   "genres": [
     {
@@ -106,9 +229,36 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Camille Cottin",
+      "Monia Chokri",
+      "Juliette Armanet"
+    ],
+    "awards": "2 wins & 2 nominations total",
+    "country": "France",
+    "director": "Nathan Ambrosioni",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt35455855",
+    "imdbRating": 6.9,
+    "imdbVotes": 1027,
+    "language": "French",
+    "plot": "A woman is forced to take care of her niece and nephew after their mother voluntarily disappears.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYWIyNzFlZGItNWIzZC00ZjYxLWFjNDgtM2NkNWM4NDJmMzQyXkEyXkFqcGc@._V1_QL75_UY562_CR17,0,380,562_.jpg",
+    "released": "03 Dec 2025",
+    "runtimeMinutes": 111,
+    "writers": [
+      "Nathan Ambrosioni"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Les enfants vont bien",
   "overview": "When Jeanne, a meticulous insurance assessor, is suddenly left to care for her estranged sister’s two children after their mother vanishes, her carefully ordered life begins to unravel. Confronted with unexpected responsibilities, she must balance the fragile task of earning the children’s trust while also tending to her own relationship with her girlfriend, who struggles to adjust to Jeanne’s new role. As grief, uncertainty, and shifting loyalties mount, Jeanne finds herself redefining what family and love truly mean.",
-  "popularity": 1.3348,
+  "popularity": 1.0537,
   "posterPath": "/qLEyWZUTYyeBiGvNUz9wmqT6cFd.jpg",
   "primaryTrailer": {
     "key": "Qo1lgxJUog8",
@@ -144,7 +294,7 @@
   },
   "releaseDates": {},
   "runtime": 111,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

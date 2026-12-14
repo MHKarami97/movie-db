@@ -2,13 +2,13 @@
   "backdropPath": "/jSzUzhPC7k7OYrOm6L8txrKZpKp.jpg",
   "cast": [
     {
-      "character": "",
+      "character": "Self",
       "id": 46986,
       "name": "Chris Evert",
       "profilePath": "/A48QDxeagITZPRp8vwWKemWXrl1.jpg"
     },
     {
-      "character": "",
+      "character": "Self",
       "id": 1218615,
       "name": "Martina Navratilova",
       "profilePath": "/taDaCWJ7X1w2MNxB6dom33199jy.jpg"
@@ -18,14 +18,107 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-06-26",
   "externalIds": {
     "imdbId": "tt42037166"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/jSzUzhPC7k7OYrOm6L8txrKZpKp.jpg",
+      "/mm3k5Zh1esIuhyeJMzWi4AZOOTS.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Rebecca Gitlitz"
+    ],
+    "homepage": "https://tribecafilm.com/films/chris-martina-the-final-set-2026",
+    "networks": [],
+    "posters": [
+      "/1v259q0lEWNyB2y78WUcvb55VnW.jpg",
+      "/jcHMkuLH3HhlgSV7ABHkw5fQCJ7.jpg",
+      "/m6XxbOjeDyHChXlJ7CVEolNCq2o.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1059673,
+        "posterPath": "/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
+        "title": "Avatar: The Deep Dive - A Special Edition of 20/20",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 193645,
+        "posterPath": "/gaXPdoGRurNLgfyRrUDKsa95fYa.jpg",
+        "title": "Seduced and Abandoned",
+        "type": "movie"
+      },
+      {
+        "id": 84309,
+        "posterPath": "/6CbjWJpB4TowXNXykRoUzqvyfVH.jpg",
+        "title": "Marina Abramović: The Artist Is Present",
+        "type": "movie"
+      },
+      {
+        "id": 8908,
+        "posterPath": "/r0JzNHSQNL7ya96bnGSroSNRUwf.jpg",
+        "title": "Maradona by Kusturica",
+        "type": "movie"
+      },
+      {
+        "id": 1620034,
+        "posterPath": "/z4QdUukg4FnbcwM6qeP6ZCoQZhf.jpg",
+        "title": "Marty, Life Is Short",
+        "type": "movie"
+      },
+      {
+        "id": 23044,
+        "posterPath": "/gcsx9hJdVmfkrcC6a0qcxF01jqQ.jpg",
+        "title": "The September Issue",
+        "type": "movie"
+      },
+      {
+        "id": 352197,
+        "posterPath": "/qAeaTynkC8WPgna0UTTnb0WGswq.jpg",
+        "title": "Heart of a Dog",
+        "type": "movie"
+      },
+      {
+        "id": 848981,
+        "posterPath": "/t9otj0gqMwum9AzWslKNWhnQ5Mn.jpg",
+        "title": "9/11: Inside the President's War Room",
+        "type": "movie"
+      },
+      {
+        "id": 217316,
+        "posterPath": "/nIHvkb3M1B9TnaiaABsfTzmFMYP.jpg",
+        "title": "1",
+        "type": "movie"
+      },
+      {
+        "id": 787923,
+        "posterPath": "/p71YgDQk5sFHTqF3FBygLPmZEX5.jpg",
+        "title": "Marvel's Behind the Mask",
+        "type": "movie"
+      },
+      {
+        "id": 923403,
+        "posterPath": "/4MPsj31FTnfXg1NO93lzr3PqNuE.jpg",
+        "title": "The Beatles: Get Back - The Rooftop Concert",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -34,17 +127,48 @@
     }
   ],
   "id": 1675177,
-  "keywords": [],
+  "keywords": [
+    "sports",
+    "tennis"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [],
+    "country": "United States",
+    "director": "Rebecca Gitlitz",
+    "fetchedAt": 1797885795251,
+    "genres": [
+      "Documentary"
+    ],
+    "imdbId": "tt42037166",
+    "language": "English",
+    "plot": "Tennis icons Chris Evert and Martina Navratilova discuss their paths to stardom, their rivalry and friendship, and how they support each other through cancer treatment.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZmY5NmJhNzAtNjE0MC00ZGRjLWE1MjctMTkyMWYwMDlkZWU4XkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "released": "26 Jun 2026",
+    "rtScore": 100,
+    "runtimeMinutes": 93,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797885795251,
   "originalTitle": "Chris & Martina: The Final Set",
   "overview": "Tennis legends Chris Evert and Martina Navratilova reflect on their parallel journeys to sports stardom while delving into their rivalry and friendship, especially as the duo continue to support each other through their shared experience of cancer treatment.",
-  "popularity": 0.9392,
+  "popularity": 0.69,
   "posterPath": "/1v259q0lEWNyB2y78WUcvb55VnW.jpg",
+  "primaryTrailer": {
+    "key": "qN_AE0LPthA",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-06-03",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7.9,
   "regionGaps": {
     "AE": {
@@ -75,7 +199,7 @@
     }
   },
   "runtime": 98,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -85,8 +209,11 @@
   "videos": [
     {
       "key": "qN_AE0LPthA",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-06-03",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

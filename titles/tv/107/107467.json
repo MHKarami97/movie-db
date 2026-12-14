@@ -11,7 +11,7 @@
       "character": "Self - Backstage Host",
       "id": 2354804,
       "name": "Shen Mengchen",
-      "profilePath": "/m4g4uzNlnWNtxM9P6SeKGgHCbvb.jpg"
+      "profilePath": null
     }
   ],
   "companies": [
@@ -27,7 +27,7 @@
     },
     {
       "id": 78137,
-      "logoPath": null,
+      "logoPath": "/7wr11xwmEHVnVQUXznPZxvuZWAM.png",
       "name": "Hunan Broadcasting System"
     }
   ],
@@ -150,7 +150,100 @@
     "imdbId": "tt11879858",
     "wikidataId": "Q13257933"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/dkQMNLgZMZfVXReu7EBJ88Emcka.jpg",
+      "/h0CrRBJNhsbgDX8CiWl3EDRgXUd.jpg",
+      "/8TQsdZvKsLVDsqhdSe0fIht0OU.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 152,
+    "lastAirDate": "2026-08-07",
+    "networks": [
+      "Hunan Television",
+      "Mango TV"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 39614,
+        "posterPath": "/dLfTwqgw948vgD1NbBVeyonhKN4.jpg",
+        "title": "The Voice UK",
+        "type": "tv"
+      },
+      {
+        "id": 80079,
+        "posterPath": "/wGOxv5fCxdQ8pfyR2A2X7Vv0d4d.jpg",
+        "title": "American Idol",
+        "type": "tv"
+      },
+      {
+        "id": 37678,
+        "posterPath": "/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
+        "title": "The Voice",
+        "type": "tv"
+      },
+      {
+        "id": 3976,
+        "posterPath": "/e4JAJ3UGBmAshXQG69uH9AgnZkp.jpg",
+        "title": "So You Think You Can Dance",
+        "type": "tv"
+      },
+      {
+        "id": 84910,
+        "posterPath": "/sT0TpxenCsghbRZ7NiEJg2ubzZx.jpg",
+        "title": "The Masked Singer",
+        "type": "tv"
+      },
+      {
+        "id": 35268,
+        "posterPath": "/cWMV3cY96ieuimjP7pdAnOUKDI7.jpg",
+        "title": "The Glee Project",
+        "type": "tv"
+      },
+      {
+        "id": 1508,
+        "posterPath": "/iisHVZ6we56PE4BcV1csB46SbiG.jpg",
+        "title": "Dancing with the Stars",
+        "type": "tv"
+      },
+      {
+        "id": 204082,
+        "posterPath": "/eAjXAgdjPMZH9Ugub7XYPowFoS1.jpg",
+        "title": "Squid Game: The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 1711,
+        "posterPath": "/b9Ki18BAlZqtU28THIgUkSfnq8T.jpg",
+        "title": "Strictly Come Dancing",
+        "type": "tv"
+      },
+      {
+        "id": 249522,
+        "posterPath": "/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
+        "title": "Beast Games",
+        "type": "tv"
+      },
+      {
+        "id": 62,
+        "posterPath": "/A8pSOaknOrNCPRssEyRYsHCRLZ3.jpg",
+        "title": "The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 71957,
+        "posterPath": "/syR1jnNWkCBKVjPXA2FmCcdXxJI.jpg",
+        "title": "World of Dance",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 11,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -159,7 +252,11 @@
     }
   ],
   "id": 107467,
-  "keywords": [],
+  "keywords": [
+    "live performance",
+    "singing competition",
+    "live music"
+  ],
   "languages": [
     {
       "code": "ko",
@@ -167,7 +264,7 @@
     },
     {
       "code": "zh",
-      "name": "Mandarin"
+      "name": "Chinese"
     },
     {
       "code": "ja",
@@ -210,8 +307,9 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "我是歌手",
   "overview": "SINGER, formerly known as I AM A SINGER, is a large-scale singing competition program co-produced by Hunan Broadcasting System (HBS) and Mango TV.\n\nThe first four seasons were adapted from the Korean reality show I Am a Singer produced by MBC. Beginning with the 2017 season, the program was rebranded as SINGER.\n\nThe series brings together established vocalists from the Chinese music industry as well as internationally renowned artists to compete on stage. In each episode, the results are determined by a panel of 500 in-studio audience judges who vote to decide the singers’ rankings and eliminations.\n\nStarting with the 2024 season, the show shifted from pre-recorded broadcasts to fully live performances and introduced an additional panel of 500 online international audience judges.",
-  "popularity": 33.7498,
+  "popularity": 32.1039,
   "posterPath": "/cLcarnYaKBiIssUqp5bq76Dxj2p.jpg",
+  "primaryTrailer": null,
   "rating": 6,
   "regionGaps": {
     "AE": {
@@ -250,7 +348,7 @@
     }
   },
   "runtime": 90,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2024-05-10",

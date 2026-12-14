@@ -1,15 +1,145 @@
 {
-  "backdropPath": null,
-  "cast": [],
+  "backdropPath": "/3h7GOAH0KSDlNqFW2FdqqScvw6s.jpg",
+  "cast": [
+    {
+      "character": "Astronaut",
+      "id": 3388717,
+      "name": "Amanda Kilpeläinen Arvidsson",
+      "profilePath": "/5oCQQE9LhwJYOciNPNn3CtnEPq8.jpg"
+    },
+    {
+      "character": "Machine",
+      "id": 2056523,
+      "name": "Lauren Emery",
+      "profilePath": null
+    },
+    {
+      "character": "James",
+      "id": 2056524,
+      "name": "J.J. Johnston",
+      "profilePath": null
+    },
+    {
+      "character": "Mother",
+      "id": 2556356,
+      "name": "Natalie McClure",
+      "profilePath": "/ttVsx3sKTxw9vj1NrLe24xshKdB.jpg"
+    },
+    {
+      "character": "Jade Starunner",
+      "id": 3956569,
+      "name": "Chandni Shah",
+      "profilePath": "/8XlxWZZoiJoKZK8lUDqewl2klvh.jpg"
+    }
+  ],
   "companies": [],
   "countries": [],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt39390281"
   },
-  "fetchedAt": 1795410761256,
+  "extra": {
+    "backdrops": [
+      "/3h7GOAH0KSDlNqFW2FdqqScvw6s.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Nathan Ellis",
+      "Simon Öster"
+    ],
+    "networks": [],
+    "posters": [
+      "/m9eJE2RtGlkPlC9ghhyhp0eaZ3R.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 932420,
+        "posterPath": "/h89INyaoH16CdlT7q7BtKikIFRy.jpg",
+        "title": "Code 8 Part II",
+        "type": "movie"
+      },
+      {
+        "id": 605722,
+        "posterPath": "/m5NKltgQqqyoWJNuK18IqEGRG7J.jpg",
+        "title": "Long Distance",
+        "type": "movie"
+      },
+      {
+        "id": 16068,
+        "posterPath": "/bIhOn8xKsOQGjiNCQ8sKoQyYmNa.jpg",
+        "title": "Babylon 5: The Legend of the Rangers - To Live and Die in Starlight",
+        "type": "movie"
+      },
+      {
+        "id": 15289,
+        "posterPath": "/vJfaGrtbugADGYdlmtI6xfWxfpB.jpg",
+        "title": "Babylon 5: The Lost Tales - Voices in the Dark",
+        "type": "movie"
+      },
+      {
+        "id": 118340,
+        "posterPath": "/r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg",
+        "title": "Guardians of the Galaxy",
+        "type": "movie"
+      },
+      {
+        "id": 339964,
+        "posterPath": "/vlc95gl3PtrjxSEuM8RhTtSm2xU.jpg",
+        "title": "Valerian and the City of a Thousand Planets",
+        "type": "movie"
+      },
+      {
+        "id": 10921,
+        "posterPath": "/bG8H9cnusrothe1HixryGGvSo9S.jpg",
+        "title": "Babylon 5: The River of Souls",
+        "type": "movie"
+      },
+      {
+        "id": 75612,
+        "posterPath": "/eO3r38fwnhb58M1YgcjQBd3VNcp.jpg",
+        "title": "Oblivion",
+        "type": "movie"
+      },
+      {
+        "id": 348350,
+        "posterPath": "/4oD6VEccFkorEBTEDXtpLAaz0Rl.jpg",
+        "title": "Solo: A Star Wars Story",
+        "type": "movie"
+      },
+      {
+        "id": 848326,
+        "posterPath": "/ui4DrH1cKk2vkHshcUcGt2lKxCm.jpg",
+        "title": "Rebel Moon - Part One: A Child of Fire",
+        "type": "movie"
+      },
+      {
+        "id": 1241470,
+        "posterPath": "/3YtZHtXPNG5AleisgEatEfZOT2w.jpg",
+        "title": "Osiris",
+        "type": "movie"
+      },
+      {
+        "id": 679,
+        "posterPath": "/r1x5JGpyqZU8PYhbs4UcrO1Xb6x.jpg",
+        "title": "Aliens",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
-  "genres": [],
+  "genres": [
+    {
+      "id": 28,
+      "name": "Action"
+    },
+    {
+      "id": 878,
+      "name": "Science Fiction"
+    }
+  ],
   "id": 1711971,
   "keywords": [],
   "languages": [
@@ -20,9 +150,10 @@
   ],
   "originalTitle": "New Worlds: Machine Uprising",
   "overview": "A young woman and her decommissioned military droid struggle to escape a nuclear exclusion zone, an ex-military special operative decides to take matters into her own hands after her father is brutally murdered by outlaws, and a lone rescue robot in a strange galaxy must reach a surviving astronaut before she's consumed by a looming black hole.",
-  "popularity": 0.668,
-  "posterPath": null,
-  "rating": 5.2,
+  "popularity": 0.8247,
+  "posterPath": "/m9eJE2RtGlkPlC9ghhyhp0eaZ3R.jpg",
+  "primaryTrailer": null,
+  "rating": 4.5,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -50,8 +181,8 @@
       "theatrical": "2026-02-23"
     }
   },
-  "runtime": null,
-  "schemaVersion": 2,
+  "runtime": 83,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-02-23",
@@ -59,10 +190,16 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 5,
+  "voteCount": 8,
   "watchProviders": {
     "GB": {
-      "ads": [],
+      "ads": [
+        {
+          "id": 538,
+          "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "name": "Plex"
+        }
+      ],
       "buy": [
         {
           "id": 2,
@@ -113,7 +250,18 @@
       ]
     },
     "US": {
-      "ads": [],
+      "ads": [
+        {
+          "id": 332,
+          "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name": "Fandango at Home Free"
+        },
+        {
+          "id": 538,
+          "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "name": "Plex"
+        }
+      ],
       "buy": [
         {
           "id": 10,
@@ -141,12 +289,28 @@
           "name": "Fandango At Home"
         }
       ],
-      "flatrate": [],
+      "flatrate": [
+        {
+          "id": 9,
+          "logoPath": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "id": 2100,
+          "logoPath": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
       "free": [
         {
           "id": 212,
           "logoPath": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png",
           "name": "Hoopla"
+        },
+        {
+          "id": 2409,
+          "logoPath": "/dNF4vWhF3TduWvOyfVxEyTqSNRl.png",
+          "name": "Fawesome"
         }
       ],
       "link": "https://www.themoviedb.org/movie/1711971-new-worlds-machine-uprising/watch?locale=US",
@@ -175,11 +339,6 @@
           "id": 7,
           "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
           "name": "Fandango At Home"
-        },
-        {
-          "id": 538,
-          "logoPath": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-          "name": "Plex"
         }
       ]
     }

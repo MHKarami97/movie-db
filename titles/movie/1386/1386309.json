@@ -80,7 +80,98 @@
     "imdbId": "tt14321398",
     "wikidataId": "Q140087654"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/96ti3zpnMSfXVRIWjlDLuALHkir.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Mario Garza"
+    ],
+    "homepage": "https://censuradamovie.com/",
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 16346,
+        "posterPath": "/ngD6GbYx9auu95YMgfNImOnC6uj.jpg",
+        "title": "Center Stage: Turn It Up",
+        "type": "movie"
+      },
+      {
+        "id": 523607,
+        "posterPath": "/kxj7rMco6RNYsVcNwuGAIlfWu64.jpg",
+        "title": "Maestro",
+        "type": "movie"
+      },
+      {
+        "id": 14834,
+        "posterPath": "/8gmdToawg8gaSe9yWZjQ10v7noL.jpg",
+        "title": "Not Easily Broken",
+        "type": "movie"
+      },
+      {
+        "id": 528761,
+        "posterPath": "/v8w80VLACr7wz97dlGK8GvNIGbP.jpg",
+        "title": "Coda",
+        "type": "movie"
+      },
+      {
+        "id": 58936,
+        "posterPath": "/vbupmd2yEEzQoXfsIWJ9lIw51gG.jpg",
+        "title": "Pure Country 2: The Gift",
+        "type": "movie"
+      },
+      {
+        "id": 479957,
+        "posterPath": "/jnTYASRVkL5QPLeM0FeojTGRbgV.jpg",
+        "title": "Desire",
+        "type": "movie"
+      },
+      {
+        "id": 434203,
+        "posterPath": "/vySlYPqOrI5s8Nu6bzpGKQbotVy.jpg",
+        "title": "Newness",
+        "type": "movie"
+      },
+      {
+        "id": 364733,
+        "posterPath": "/cXyObe5aB63ueOndEXxXabgAvIi.jpg",
+        "title": "Blind",
+        "type": "movie"
+      },
+      {
+        "id": 48373,
+        "posterPath": "/c7QlW32lhbyFx0l5XQtgrYKgbDW.jpg",
+        "title": "Listen to Your Heart",
+        "type": "movie"
+      },
+      {
+        "id": 19610,
+        "posterPath": "/3Hr63lBDhvYGpSd8HxDpWvowZpY.jpg",
+        "title": "A Star Is Born",
+        "type": "movie"
+      },
+      {
+        "id": 391714,
+        "posterPath": "/7uRdd5NawI9iTQ5oWIKYjqNkyc1.jpg",
+        "title": "On Chesil Beach",
+        "type": "movie"
+      },
+      {
+        "id": 288129,
+        "posterPath": "/dJvlvZCqz0bTYgYHCYYztklcOQh.jpg",
+        "title": "Liz in September",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Mario Garza",
+      "Sarah Gamazo"
+    ]
+  },
+  "fetchedAt": 1797253781871,
   "gapDays": null,
   "genres": [
     {
@@ -97,16 +188,37 @@
     }
   ],
   "id": 1386309,
-  "keywords": [],
+  "keywords": [
+    "dyslexia",
+    "lgbt",
+    "lesbian couple"
+  ],
   "languages": [
     {
       "code": "es",
       "name": "Spanish"
     }
   ],
+  "omdb": {
+    "actors": [],
+    "country": "United States, Spain",
+    "director": "Mario Garza",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbId": "tt14321398",
+    "language": "Spanish",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDU5MDUyZDQtMzY5Ni00NTFjLThkNDEtM2NiMjE5NTM3OTQ1XkEyXkFqcGdeQXVyNzQ0NTk0MTU@._V1_SX300.jpg",
+    "released": "14 Feb 2025",
+    "writers": [],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Censurada",
   "overview": "Spain 1969. After the death of her brother, a young, dyslexic organist begins a forbidden love affair with an idealistic woman who pushes her to write a song and rebel against the highly censorious and conservative society ruled by the dictator Franco.",
-  "popularity": 1.208,
+  "popularity": 2.2981,
   "posterPath": "/y1oheyWpXb7cwJY8ZyXTwN8N0ZN.jpg",
   "primaryTrailer": null,
   "rating": 0,
@@ -138,7 +250,7 @@
     }
   },
   "runtime": 85,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

@@ -35,7 +35,7 @@
         "name": "Episode 1",
         "overview": "Philomena Cunk begins her history of cinema, meets the biggest names in Hollywood, and learns the true meaning of The Wizard of Oz.",
         "stillPath": "/euXEM1hucBygh7X6QOEf1gAPuKS.jpg",
-        "voteAverage": 8.7
+        "voteAverage": 8.5
       },
       {
         "airDate": "2026-11-19",
@@ -43,7 +43,7 @@
         "name": "Episode 2",
         "overview": "Philomena Cunk uncovers an age of screen icons, from Marilyn Monroe to Wayne John, and incredible movies, from Taxi Driver to Jaws to Citizen Ken.",
         "stillPath": "/vKjfSCZWV6p3d79d2GqmjHR7Uzg.jpg",
-        "voteAverage": 8.5
+        "voteAverage": 8.1
       },
       {
         "airDate": "2026-11-26",
@@ -51,7 +51,7 @@
         "name": "Episode 3",
         "overview": "Cunk heads to Los Angeles to investigate modern-day Hollywood and watch some films you've actually heard of. With the rise of AI, she asks: is cinema finished, or just about to be finished?",
         "stillPath": "/56pvDS9Gy08h6qtcIORt113tvtQ.jpg",
-        "voteAverage": 0
+        "voteAverage": 8.5
       }
     ]
   },
@@ -59,7 +59,115 @@
     "imdbId": "tt47021035",
     "wikidataId": "Q141499705"
   },
-  "fetchedAt": 1794895348514,
+  "extra": {
+    "backdrops": [
+      "/3NA7FxkqAaG1buZC1WtdPDpMlZg.jpg",
+      "/zvNdXfaSkVEom5N6E26g4BYY7u9.jpg",
+      "/uYA0Nev3mn8diDmAeYlGPyRMz6D.jpg",
+      "/rXjGp9owkyXI7ywU6xOY0fywTQW.jpg",
+      "/YC6FrtGixdxrvub3ECPloVuG6q.jpg",
+      "/euXEM1hucBygh7X6QOEf1gAPuKS.jpg",
+      "/ya18RKebfgkg6rMTZR9NYzGRRgP.jpg"
+    ],
+    "certification": "TV-MA",
+    "creators": [
+      "Charlie Brooker"
+    ],
+    "directors": [],
+    "episodesCount": 3,
+    "homepage": "https://www.bbc.co.uk/programmes/m0033jdb",
+    "lastAirDate": "2026-11-26",
+    "networks": [
+      "BBC Two"
+    ],
+    "posters": [
+      "/jsYNIP7uIpn8bjDQk6GRExWL3eg.jpg",
+      "/zrrRRvavkLQupkC6aEkdA8sX4E8.jpg",
+      "/qTQWQgK22GVoP82skvLpHARpGWX.jpg",
+      "/gOZQpfoisj3oH5cjbiGtyLSni2n.jpg",
+      "/dHsaJhgiyIi936CVf4fukKUUSfy.jpg",
+      "/45qHatOXA1mLhmFzzMbpE5tv78Q.jpg",
+      "/pGNjtx6WLs5nCvtDTDKmewlC8xG.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 243,
+        "posterPath": "/b2jEQ2XhsUnCLSyGu6QT4bTtRCO.jpg",
+        "title": "Penn & Teller: Bull!",
+        "type": "tv"
+      },
+      {
+        "id": 58957,
+        "posterPath": "/nuyeyn2ZY5UOvklQinHsQnhs1QN.jpg",
+        "title": "Nathan for You",
+        "type": "tv"
+      },
+      {
+        "id": 14188,
+        "posterPath": "/h5s62a2ctgCWAcnPw8oOpks6PJE.jpg",
+        "title": "The Angry Video Game Nerd",
+        "type": "tv"
+      },
+      {
+        "id": 15826,
+        "posterPath": "/yKZYX4D30R7ywy6f5yQDuXagSCr.jpg",
+        "title": "1000 Ways to Die",
+        "type": "tv"
+      },
+      {
+        "id": 110971,
+        "posterPath": "/jpHziYpJniprEFDFwMbOHabgnow.jpg",
+        "title": "How To with John Wilson",
+        "type": "tv"
+      },
+      {
+        "id": 204284,
+        "posterPath": "/mIevNYxovnH4sR22qkUmAgS5vdv.jpg",
+        "title": "The Rehearsal",
+        "type": "tv"
+      },
+      {
+        "id": 83181,
+        "posterPath": "/15ZXGHIk3nFBqCRCEKVHMO7oINI.jpg",
+        "title": "Eli Roth's History of Horror",
+        "type": "tv"
+      },
+      {
+        "id": 102905,
+        "posterPath": "/3wY1EwinwrtpNZCwFmpDHZ5ISaK.jpg",
+        "title": "History 101",
+        "type": "tv"
+      },
+      {
+        "id": 93219,
+        "posterPath": "/l7p40cVratmPTdWrx4UFjZbANKF.jpg",
+        "title": "The Movies That Made Us",
+        "type": "tv"
+      },
+      {
+        "id": 69763,
+        "posterPath": "/zkKBSwq8ViK88rNT1QSzQaaA4vu.jpg",
+        "title": "Mind Field",
+        "type": "tv"
+      },
+      {
+        "id": 101137,
+        "posterPath": "/qrdhQ2jVx8Ewu33ahp7HbhT1hHn.jpg",
+        "title": "Cursed Films",
+        "type": "tv"
+      },
+      {
+        "id": 292130,
+        "posterPath": "/atok9lbfro3hZxGTlaJZWN0BWRM.jpg",
+        "title": "Mr. Scorsese",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [
     {
@@ -72,7 +180,17 @@
     }
   ],
   "id": 335981,
-  "keywords": [],
+  "keywords": [
+    "miniseries",
+    "mockumentary",
+    "hollywood",
+    "deadpan",
+    "cinema history",
+    "old hollywood",
+    "usa cinema",
+    "foreign film",
+    "film history"
+  ],
   "languages": [
     {
       "code": "en",
@@ -80,24 +198,45 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-11-12",
-    "episodeNumber": 1,
-    "id": 7833438,
-    "name": "Episode 1",
-    "overview": "Philomena Cunk begins her history of cinema, meets the biggest names in Hollywood, and learns the true meaning of The Wizard of Oz.",
+    "airDate": "2026-11-26",
+    "episodeNumber": 3,
+    "id": 7833440,
+    "name": "Episode 3",
+    "overview": "Cunk heads to Los Angeles to investigate modern-day Hollywood and watch some films you've actually heard of. With the rise of AI, she asks: is cinema finished, or just about to be finished?",
     "seasonNumber": 1
   },
-  "nextEpisodeToAir": {
-    "airDate": "2026-11-19",
-    "episodeNumber": 2,
-    "id": 7833439,
-    "name": "Episode 2",
-    "overview": "Philomena Cunk uncovers an age of screen icons, from Marilyn Monroe to Wayne John, and incredible movies, from Taxi Driver to Jaws to Citizen Ken.",
-    "seasonNumber": 1
+  "nextEpisodeToAir": null,
+  "omdb": {
+    "actors": [
+      "Diane Morgan"
+    ],
+    "country": "United Kingdom",
+    "fetchedAt": 1797253823552,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt47021035",
+    "language": "English",
+    "plot": "Philomena Cunk explores the history of film, from early cameras and 1960s New Wave to CGI and artificial intelligence.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZGZmZGUyOTctNDNhNC00MWMxLWFiNWYtNmI1NzkzNmQ4NTZmXkEyXkFqcGc@._V1_QL75_UY280_CR13,0,280,280_.jpg",
+    "totalSeasons": "1",
+    "writers": [],
+    "year": "2026"
   },
+  "omdbCheckedAt": 1797253823552,
   "originalTitle": "Cunk on Cinema",
   "overview": "Philomena Cunk asks experts all of the hard-hitting questions about the history of cinema, from the invention of the camera, to the New Wave filmmakers of the 60s, right up to the entrance of CGI and what the future of AI holds. Cunk will attempt to demystify it all while sitting in lumpy seats with stale popcorn, asking herself where did cinema come from? And why? What does it want? And why can't it tell us?",
+  "popularity": 37.2035,
   "posterPath": "/zrrRRvavkLQupkC6aEkdA8sX4E8.jpg",
+  "primaryTrailer": {
+    "key": "_qD_dLCMa3w",
+    "language": "en",
+    "name": "Trailer",
+    "official": true,
+    "publishedAt": "2026-10-29T14:30:01.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7.5,
   "regionGaps": {
     "AE": {
@@ -136,8 +275,16 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
+    {
+      "airDate": "2026-12-07",
+      "episodeCount": 1,
+      "name": "Specials",
+      "overview": "",
+      "posterPath": null,
+      "seasonNumber": 0
+    },
     {
       "airDate": "2026-11-12",
       "episodeCount": 3,
@@ -147,7 +294,7 @@
       "seasonNumber": 1
     }
   ],
-  "status": "Returning Series",
+  "status": "Ended",
   "tagline": "",
   "theatricalDate": null,
   "title": "Cunk on Cinema",
@@ -156,23 +303,49 @@
   "videos": [
     {
       "key": "_qD_dLCMa3w",
+      "language": "en",
       "name": "Trailer",
       "official": true,
+      "publishedAt": "2026-10-29T14:30:01.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "MAV4nDKZetY",
+      "language": "en",
       "name": "Official Netflix Trailer",
       "official": true,
+      "publishedAt": "2026-10-29T14:30:00.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 12,
+  "voteCount": 52,
   "watchProviders": {
+    "AE": {
+      "ads": [],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 8,
+          "logoPath": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/tv/335981-cunk-on-cinema/watch?locale=AE",
+      "rent": []
+    },
     "GB": {
       "ads": [],
       "buy": [],
-      "flatrate": [],
+      "flatrate": [
+        {
+          "id": 38,
+          "logoPath": "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png",
+          "name": "BBC iPlayer"
+        }
+      ],
       "free": [
         {
           "id": 38,

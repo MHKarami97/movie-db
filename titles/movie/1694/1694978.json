@@ -60,6 +60,12 @@
       "id": 4049977,
       "name": "Peppijna Dalli",
       "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 2948744,
+      "name": "Stephen Oliver",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -82,7 +88,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     },
     {
       "code": "MT",
@@ -94,7 +100,120 @@
     "imdbId": "tt41604789",
     "wikidataId": "Q139858801"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/6kheApG5qPsKbiKDxsGpOb6i6i6.jpg",
+      "/9eTSeirRyYZOo0Xgr3agBUZAV5W.jpg",
+      "/fZym8cr0VwA9qoLZYVbsZP96fnT.jpg",
+      "/aDC3OlSChCMEPnlLFnEc3N7eWvp.jpg",
+      "/vXEQjOPeAaKdwBrZgd59Za3EkTw.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Jonathan Zuck"
+    ],
+    "networks": [],
+    "posters": [
+      "/uJOW6pWxJ0i5sji9VXRR6Y1wXyE.jpg",
+      "/eKUYfLzpb6nIxz2OnzoAmxIMFFX.jpg",
+      "/eKVqBLByNvqxxA2le0dOKNp7ANy.jpg",
+      "/ilap8dCdFdfV7T0Xn9eHKLhaEIz.jpg",
+      "/egbQYu2MAWqI1qmozE1I4u0FR2u.jpg",
+      "/7dXLUilzotEpqslNTk0IkpvZqfS.jpg",
+      "/mNPrAqv4OIbDOJYpeTgJXHrEJyG.jpg",
+      "/8nPKKbirRWyxwpiiAUkEdrnaJ7A.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 403119,
+        "posterPath": "/2IgdRUTdHyoI3nFORcnnYEKOGIH.jpg",
+        "title": "47 Meters Down",
+        "type": "movie"
+      },
+      {
+        "id": 1127384,
+        "posterPath": "/ZWHxL2ETItcZzeVsVfs6gv3SZ7.jpg",
+        "title": "Deep Water",
+        "type": "movie"
+      },
+      {
+        "id": 1308757,
+        "posterPath": "/ohisXa9ArEoV05ajLfX2T5D6NNF.jpg",
+        "title": "Dead Sea",
+        "type": "movie"
+      },
+      {
+        "id": 1285965,
+        "posterPath": "/9tk3Si960hg4E49eMt81dS7Qe9Z.jpg",
+        "title": "Dangerous Animals",
+        "type": "movie"
+      },
+      {
+        "id": 1388808,
+        "posterPath": "/qPvw21Y5pxojLQYDrK4ft5IYLlY.jpg",
+        "title": "Into the Deep",
+        "type": "movie"
+      },
+      {
+        "id": 1290417,
+        "posterPath": "/adk8weka3O5648g3de4z3y4aE7G.jpg",
+        "title": "Thrash",
+        "type": "movie"
+      },
+      {
+        "id": 280002,
+        "posterPath": "/fFeTfXI67Oj80s65jtbq4uQ4InP.jpg",
+        "title": "The Remaining",
+        "type": "movie"
+      },
+      {
+        "id": 26466,
+        "posterPath": "/cRlMrbc4Iof7vN0ZqHwJnMBYBLi.jpg",
+        "title": "Triangle",
+        "type": "movie"
+      },
+      {
+        "id": 1232933,
+        "posterPath": "/f90xO280gGQArVP2GU4IshAClt.jpg",
+        "title": "Fear Below",
+        "type": "movie"
+      },
+      {
+        "id": 463843,
+        "posterPath": "/xyPPBPkGbZxfS6UM4PjR5bnVfwR.jpg",
+        "title": "Sweetheart",
+        "type": "movie"
+      },
+      {
+        "id": 1241674,
+        "posterPath": "/aC892vhMsNwcIUX5UfrsTSy9IL9.jpg",
+        "title": "The Last Breath",
+        "type": "movie"
+      },
+      {
+        "id": 578,
+        "posterPath": "/lxM6kqilAdpdhqUl2biYp5frUxE.jpg",
+        "title": "Jaws",
+        "type": "movie"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Sierbahnn",
+        "content": "This looks cheaper than it is.\r\nThey got some money together for this, but didn't spend it where it needed to be spent, and as a result the movie looks cheap. The nature-footage of sharks swimming around is nice and all, but the moment your switch to the cgi shark this just takes a dive. The casting is decent, but the writing and directing isn't doing anything, and the story is thin, at best.\r\nThis is one best to avoid.",
+        "url": "https://www.themoviedb.org/review/6a2b1491fae2b534a7b316a3"
+      }
+    ],
+    "writers": [
+      "James Kondelik",
+      "Ryan R. Johnson",
+      "Dick Grunert",
+      "Jonathan Zuck",
+      "Joe Leone"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": 0,
   "genres": [
     {
@@ -103,7 +222,12 @@
     }
   ],
   "id": 1694978,
-  "keywords": [],
+  "keywords": [
+    "shark",
+    "newlywed",
+    "fishing boat",
+    "mediterranean sea"
+  ],
   "languages": [
     {
       "code": "en",
@@ -136,9 +260,18 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Chum",
   "overview": "A newlywed couple joins friends on a Mediterranean yacht excursion, only to find themselves caught between a predatory shark and a psychopathic killer in their midst-transforming a sun-drenched escape into a fight for survival.",
-  "popularity": 2.6107,
+  "popularity": 2.5682,
   "posterPath": "/uJOW6pWxJ0i5sji9VXRR6Y1wXyE.jpg",
-  "rating": 5,
+  "primaryTrailer": {
+    "key": "oZWDFelquX4",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-05-20",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 4.7,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -174,7 +307,7 @@
     }
   },
   "runtime": 87,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "There's no hiding in the sea.",
   "theatricalDate": "2026-06-05",
@@ -184,13 +317,30 @@
   "videos": [
     {
       "key": "oZWDFelquX4",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-05-20",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 47,
+  "voteCount": 54,
   "watchProviders": {
+    "AE": {
+      "ads": [],
+      "buy": [],
+      "flatrate": [
+        {
+          "id": 630,
+          "logoPath": "/vnpp3n6DAIh2sKXfMbehKZAWJMC.png",
+          "name": "STARZPLAY"
+        }
+      ],
+      "free": [],
+      "link": "https://www.themoviedb.org/movie/1694978-chum/watch?locale=AE",
+      "rent": []
+    },
     "GB": {
       "ads": [],
       "buy": [
@@ -215,7 +365,18 @@
           "name": "Sky Store"
         }
       ],
-      "flatrate": [],
+      "flatrate": [
+        {
+          "id": 9,
+          "logoPath": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "id": 2100,
+          "logoPath": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
       "free": [],
       "link": "https://www.themoviedb.org/movie/1694978-chum/watch?locale=GB",
       "rent": [
@@ -275,6 +436,11 @@
           "id": 2383,
           "logoPath": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
           "name": "Philo"
+        },
+        {
+          "id": 1854,
+          "logoPath": "/wLl5LRLVC6UOSaUlsmuzY0H9LS1.png",
+          "name": "AMC Plus Apple TV channel"
         },
         {
           "id": 528,

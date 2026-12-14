@@ -60,6 +60,72 @@
       "id": 6581736,
       "name": "Joni Hesselgren",
       "profilePath": "/pmViAc84tGKs6ApaTf3GFK7Y3Hu.jpg"
+    },
+    {
+      "character": "",
+      "id": 6581738,
+      "name": "Helmeri Pirinen",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 3754340,
+      "name": "Elmeri Rantalainen",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 1914338,
+      "name": "Miikka J. Anttila",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 5039981,
+      "name": "Jari Sorsa",
+      "profilePath": "/bv8ugWzRfJCGlyCGbF6Wh2OySIK.jpg"
+    },
+    {
+      "character": "",
+      "id": 6581741,
+      "name": "Sami Aaltomaa",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 1625265,
+      "name": "Sami Huhtala",
+      "profilePath": "/oxcwbey3JqttCVe55WBmZIUbPIz.jpg"
+    },
+    {
+      "character": "",
+      "id": 1413707,
+      "name": "Anna-Leena Sipilä",
+      "profilePath": "/9raycUtkd2ekGDOAkY670xJyQDg.jpg"
+    },
+    {
+      "character": "",
+      "id": 6581743,
+      "name": "Anu Puumalainen",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 2966558,
+      "name": "Johanna Ruonala",
+      "profilePath": null
+    },
+    {
+      "character": "",
+      "id": 3557641,
+      "name": "Katariina Juselius",
+      "profilePath": "/46VYzP5sMgCNhboFZGb4syLMBZJ.jpg"
+    },
+    {
+      "character": "Father",
+      "id": 3374099,
+      "name": "Frits Soetmann",
+      "profilePath": "/7SHOxvSApOaVBFrYga80fFXlvJq.jpg"
     }
   ],
   "companies": [
@@ -79,7 +145,99 @@
   "externalIds": {
     "imdbId": "tt43856391"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/lJSfPJex7IN6AOtTU16gTp2Tebw.jpg"
+    ],
+    "budget": 337650,
+    "creators": [],
+    "directors": [
+      "Keke Soikkeli"
+    ],
+    "networks": [],
+    "posters": [
+      "/llT7fMuV7B4BdPkMHZqNnyTpMRl.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 801937,
+        "posterPath": "/xCdSd7NnRdnL8DGLVhI95WhUNoi.jpg",
+        "title": "Silent Night, Deadly Night",
+        "type": "movie"
+      },
+      {
+        "id": 287084,
+        "posterPath": "/dHXH9Gzk14am6KFFG7B3W60P5R4.jpg",
+        "title": "The Town That Dreaded Sundown",
+        "type": "movie"
+      },
+      {
+        "id": 628707,
+        "posterPath": "/vxo4qqrhz61SnAUtlHIbYPzZoBU.jpg",
+        "title": "Trick",
+        "type": "movie"
+      },
+      {
+        "id": 1128204,
+        "posterPath": "/ma12gevcUAufhvjCyrsLVDvgFmg.jpg",
+        "title": "Feed",
+        "type": "movie"
+      },
+      {
+        "id": 48395,
+        "posterPath": "/jzaweEESl54ejxo3EE5uNL8lgTn.jpg",
+        "title": "Rare Exports: A Christmas Tale",
+        "type": "movie"
+      },
+      {
+        "id": 27414,
+        "posterPath": "/ypj2JwAN4vWcc4zSqFCTgUwMbJV.jpg",
+        "title": "Silent Night, Deadly Night",
+        "type": "movie"
+      },
+      {
+        "id": 687340,
+        "posterPath": "/ve3xYpDIUTLSvwcUErd82T4JSJq.jpg",
+        "title": "Abigail Haunting",
+        "type": "movie"
+      },
+      {
+        "id": 1356236,
+        "posterPath": "/hBJdzKPeDaC96AzlrtMWBomYSZV.jpg",
+        "title": "Saint Catherine",
+        "type": "movie"
+      },
+      {
+        "id": 964849,
+        "posterPath": "/cF1g9qtuRyATaZ75O6zRop2zmfZ.jpg",
+        "title": "Nightborn",
+        "type": "movie"
+      },
+      {
+        "id": 543917,
+        "posterPath": "/u9UfbDVilnhT3fa82aTFs3O0TsA.jpg",
+        "title": "Bloodline",
+        "type": "movie"
+      },
+      {
+        "id": 10225,
+        "posterPath": "/6vdUpHvkspQonXBdWcLWW5ciEPJ.jpg",
+        "title": "Jason Lives - Friday the 13th Part VI",
+        "type": "movie"
+      },
+      {
+        "id": 17898,
+        "posterPath": "/52CvWYuJyWcMTPvsfcmsxaVHi7f.jpg",
+        "title": "Silver Bullet",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Keke Soikkeli"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -99,10 +257,35 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Sami Aaltomaa",
+      "Miikka J. Anttila",
+      "Saara Elina"
+    ],
+    "country": "Finland",
+    "director": "Keke Soikkeli",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Horror"
+    ],
+    "imdbId": "tt43856391",
+    "language": "Finnish, English",
+    "plot": "When a mysterious stand-in Santa is humiliated at a luxury influencer Christmas gala, he unleashes a brutal killing spree inside a remote manor—forcing a rising social media star to fight for survival while confronting her past.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjJjMmI5ZGUtZjZiMy00OTRkLWFkZWQtMTUxOGYxOGI0ZWEyXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "released": "18 Dec 2026",
+    "runtimeMinutes": 94,
+    "writers": [
+      "Keke Soikkeli"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Musta joulu",
   "overview": "When a mysterious stand-in Santa is humiliated at a luxury influencer Christmas gala, he unleashes a brutal killing spree inside a remote manor—forcing a rising social media star to fight for survival while confronting her past.",
-  "popularity": 1.5328,
+  "popularity": 1.5372,
   "posterPath": "/llT7fMuV7B4BdPkMHZqNnyTpMRl.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -128,7 +311,7 @@
   },
   "releaseDates": {},
   "runtime": 94,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

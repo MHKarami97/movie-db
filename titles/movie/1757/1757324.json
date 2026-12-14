@@ -49,14 +49,120 @@
       "id": 308865,
       "logoPath": null,
       "name": "Creepy Van Films"
+    },
+    {
+      "id": 21123,
+      "logoPath": "/u4XmLMMAWxMOYeqHHJE7fPnA7jt.png",
+      "name": "Telemundo Studios"
     }
   ],
-  "countries": [],
+  "countries": [
+    {
+      "code": "US",
+      "name": "United States"
+    }
+  ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt46024769"
   },
-  "fetchedAt": 1794864638140,
+  "extra": {
+    "backdrops": [
+      "/9RrHsR3lIIdxN0GY0luzu3h3cRS.jpg",
+      "/tvpnFUro88R1AA3Nal3YsQoKnSZ.jpg",
+      "/iOr11VeGazworxZcJauO3mipcX8.jpg",
+      "/tbWeNKfyGvNIyQ74cUv35F4N326.jpg",
+      "/5q9WOhIlQALUmEyIGDMmz0T8FB2.jpg",
+      "/tbA7P0gHy8qtERGTmADv4zNe9w.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Martín Florio"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1043197,
+        "posterPath": "/qa5aZpO8tQqhlDaE0flalS1TuIS.jpg",
+        "title": "Dust Bunny",
+        "type": "movie"
+      },
+      {
+        "id": 532408,
+        "posterPath": "/pYwZdnXVnVxAr7dx4MEK7tTK9gI.jpg",
+        "title": "The Boogeyman",
+        "type": "movie"
+      },
+      {
+        "id": 715123,
+        "posterPath": "/bXLVZGgLgd7OwbfP6fC5GCfrxuD.jpg",
+        "title": "Books of Blood",
+        "type": "movie"
+      },
+      {
+        "id": 874728,
+        "posterPath": "/5TcVPNaoIlfQHJchqYQ7mehBcaH.jpg",
+        "title": "The Secret of Sinchanee",
+        "type": "movie"
+      },
+      {
+        "id": 1430077,
+        "posterPath": "/idEGlREYvuCHaw7ZcWSzMO0KIc9.jpg",
+        "title": "Hokum",
+        "type": "movie"
+      },
+      {
+        "id": 814889,
+        "posterPath": "/3EpZ2ksjijmdr8BhISP03PYzNFW.jpg",
+        "title": "Never Let Go",
+        "type": "movie"
+      },
+      {
+        "id": 628866,
+        "posterPath": "/rK2gW2kOIC5hG3JjVB81vU9v8gC.jpg",
+        "title": "The Return",
+        "type": "movie"
+      },
+      {
+        "id": 17898,
+        "posterPath": "/52CvWYuJyWcMTPvsfcmsxaVHi7f.jpg",
+        "title": "Silver Bullet",
+        "type": "movie"
+      },
+      {
+        "id": 687340,
+        "posterPath": "/ve3xYpDIUTLSvwcUErd82T4JSJq.jpg",
+        "title": "Abigail Haunting",
+        "type": "movie"
+      },
+      {
+        "id": 1481608,
+        "posterPath": "/wGsZCpd0UWnU0YP5iRMB3qtIm1G.jpg",
+        "title": "Mother of Flies",
+        "type": "movie"
+      },
+      {
+        "id": 1400837,
+        "posterPath": "/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg",
+        "title": "Other Mommy",
+        "type": "movie"
+      },
+      {
+        "id": 1089123,
+        "posterPath": "/nEWbEBs8BalwasA4Un8rll3kauT.jpg",
+        "title": "Daddy's Head",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Martín Florio",
+      "Leonel D'Agostino",
+      "Andrea Gobera Fajer"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -74,9 +180,10 @@
   ],
   "originalTitle": "Insecta",
   "overview": "A celebrated horror novelist returns to an isolated estate to say goodbye to her dying father, only to discover that the monstrous imaginary insect that tormented her childhood may have been real all along.",
-  "popularity": 1.3676,
+  "popularity": 1.5691,
   "posterPath": "/3FzjY7P79R5sb3hCQUWEy7MT6Fs.jpg",
-  "rating": 6.3,
+  "primaryTrailer": null,
+  "rating": 7.5,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -105,7 +212,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-08-18",
@@ -113,6 +220,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 6,
+  "voteCount": 29,
   "watchProviders": {}
 }

@@ -65,7 +65,104 @@
     "imdbId": "tt36822366",
     "wikidataId": "Q138163880"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/ftfnS4ABocBNkwrvkIjkkxaBjgH.jpg",
+      "/hXRw0AVY8avc0koUXj2rMY6q2N8.jpg",
+      "/lKJGO54B2SOBsHR9Bautu1jCS1p.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Jacob Santana"
+    ],
+    "networks": [],
+    "posters": [
+      "/4346oRUfjNtBezOQoKiu31J34L9.jpg",
+      "/voXT2JWo6XTohm4rFLygJkik8Ja.jpg",
+      "/sgzBoYhGeJaPaO4zSOw7yYzpRjd.jpg",
+      "/OpW6L2kIdS3EhQOQcNkpkj7ota.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 44698,
+        "posterPath": "/LmdVqM8DrCZmcghCyPZDHLI1Xm.jpg",
+        "title": "The Evil",
+        "type": "movie"
+      },
+      {
+        "id": 675024,
+        "posterPath": "/uoTPjx07dxTrC1g3dYeaS2WNVGL.jpg",
+        "title": "The Exorcism of Carmen Farias",
+        "type": "movie"
+      },
+      {
+        "id": 1400837,
+        "posterPath": "/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg",
+        "title": "Other Mommy",
+        "type": "movie"
+      },
+      {
+        "id": 68636,
+        "posterPath": "/awiRINySbTVIsK78htbPWEOUVEQ.jpg",
+        "title": "Blacker Than the Night",
+        "type": "movie"
+      },
+      {
+        "id": 814889,
+        "posterPath": "/3EpZ2ksjijmdr8BhISP03PYzNFW.jpg",
+        "title": "Never Let Go",
+        "type": "movie"
+      },
+      {
+        "id": 42455,
+        "posterPath": "/t7qtRYAL9K1g0FAv3QHEvZ12ork.jpg",
+        "title": "And Now the Screaming Starts!",
+        "type": "movie"
+      },
+      {
+        "id": 49018,
+        "posterPath": "/tmlDFIUpGRKiuWm9Ixc6CYDk4y0.jpg",
+        "title": "Insidious",
+        "type": "movie"
+      },
+      {
+        "id": 740925,
+        "posterPath": "/bZUostLcCZYgcuBuAjmuSkBggiQ.jpg",
+        "title": "No One Gets Out Alive",
+        "type": "movie"
+      },
+      {
+        "id": 91586,
+        "posterPath": "/w5JjiB3O1CLDXbTJe1QpU5RHmlU.jpg",
+        "title": "Insidious: Chapter 2",
+        "type": "movie"
+      },
+      {
+        "id": 24740,
+        "posterPath": "/aUm4Jn9q55OhdHVzYWAUBXNY4G7.jpg",
+        "title": "The Entity",
+        "type": "movie"
+      },
+      {
+        "id": 1282980,
+        "posterPath": "/mxvRZxq6ACTeJYJZKsHQAhz76yF.jpg",
+        "title": "825 Forest Road",
+        "type": "movie"
+      },
+      {
+        "id": 1480387,
+        "posterPath": "/2PFgFMnrdCPXWiZl1PUvky7Mo9D.jpg",
+        "title": "undertone",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Frank Ariza"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -74,7 +171,11 @@
     }
   ],
   "id": 1474226,
-  "keywords": [],
+  "keywords": [
+    "haunted house",
+    "supernatural horror",
+    "psychological horror"
+  ],
   "languages": [
     {
       "code": "es",
@@ -85,9 +186,36 @@
       "name": "Portuguese"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Belén Rueda",
+      "Vera Centenera",
+      "Elena Irureta"
+    ],
+    "country": "Spain",
+    "director": "Jacob Santana",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Horror"
+    ],
+    "imdbId": "tt36822366",
+    "imdbVotes": 57,
+    "language": "Spanish",
+    "plot": "After her divorce, Alicia moves to a remote house with daughter Carla. When Carla finds a blue dress and contacts a ghost girl, dark secrets surface, leading to violence and a child in a coma.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzU3MjE4N2MtNWJlMi00OGY1LWI1ZTItOWI0NjcyY2JjZDk1XkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "13 Feb 2026",
+    "runtimeMinutes": 75,
+    "writers": [
+      "Frank Ariza",
+      "Diego Ayala",
+      "Marco Lagarde"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "El vestido",
   "overview": "After a difficult divorce, Alicia moves into an old house with her daughter Carla, unaware that it hides a past of recurrent tragedy. As Carla senses perturbing presences, Alicia begins to doubt her own sanity. A blue dress connects Carla to the ghost of a girl from the past, triggering terrifying events. Mother and daughter will try to escape the house, but the house won’t let them get away so easily.",
-  "popularity": 2.1667,
+  "popularity": 2.4166,
   "posterPath": "/4346oRUfjNtBezOQoKiu31J34L9.jpg",
   "primaryTrailer": {
     "key": "dKEpui6pozs",
@@ -127,7 +255,7 @@
     }
   },
   "runtime": 75,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "You can't run away from it.",
   "theatricalDate": "2026-02-10",

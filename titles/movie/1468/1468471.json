@@ -86,7 +86,108 @@
     "imdbId": "tt36615154",
     "wikidataId": "Q136655283"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/2fn9FphCwiuDpJqI4Ivws12b8gN.jpg",
+      "/oNSZmOdLEZ1Ipw736WMmBOkEJK7.jpg",
+      "/tHOFpNM7291SWwrXIZdBEPLkTtb.jpg",
+      "/xEGruPslo0rA82rAZKUbdlpfAmP.jpg",
+      "/gEHqkfn4H1CQrASsAxVS7OPRPPQ.jpg",
+      "/j54J0ftQSyvIdIiRhLkYdjAR8j0.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Colin Theys"
+    ],
+    "homepage": "https://www.hallmarkchannel.com/a-machu-picchu-proposal",
+    "networks": [],
+    "posters": [
+      "/ySrjf2ExY0qlKfl3HjmsOgMSTFN.jpg",
+      "/i86Cj6mW8IJBWoBokXw8AjvkvA.jpg",
+      "/1XJIeErqTUXZAb6mZHx79zcVzFQ.jpg",
+      "/5wjqOnAW4cXPLsi6o0r4s1B8qS5.jpg",
+      "/p5JYJhJ3oxQrhYgWwfTUHjj4pQr.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 158150,
+        "posterPath": "/vpZavsKDpoAyNoeXFTpVW8Q6R8A.jpg",
+        "title": "How to Fall in Love",
+        "type": "movie"
+      },
+      {
+        "id": 847353,
+        "posterPath": "/s3K5Tztc7ERzYkZ3hC25x9ekx17.jpg",
+        "title": "The 27-Hour Day",
+        "type": "movie"
+      },
+      {
+        "id": 497515,
+        "posterPath": "/fxV4yA8bQjp6dgjjEpaWtgyGbgA.jpg",
+        "title": "Cooking with Love",
+        "type": "movie"
+      },
+      {
+        "id": 493762,
+        "posterPath": "/1YVFAR9EkvVhUrKjg4TsA6nD621.jpg",
+        "title": "Love on the Slopes",
+        "type": "movie"
+      },
+      {
+        "id": 609063,
+        "posterPath": "/80Skb80PWIO752HoyWEAwBBDQnN.jpg",
+        "title": "Sister of the Bride",
+        "type": "movie"
+      },
+      {
+        "id": 594694,
+        "posterPath": "/8Zeeuo6MANQanNiiKEk91OQpuzn.jpg",
+        "title": "Paris, Wine & Romance",
+        "type": "movie"
+      },
+      {
+        "id": 795980,
+        "posterPath": "/50dVUPdEI1qWhiTnIWN3NIZqftn.jpg",
+        "title": "As Luck Would Have It",
+        "type": "movie"
+      },
+      {
+        "id": 354980,
+        "posterPath": "/hx2jS5Jv8Dx5tdb9YpdSTpHed3Q.jpg",
+        "title": "Love Under the Stars",
+        "type": "movie"
+      },
+      {
+        "id": 570186,
+        "posterPath": "/2th61cu88aJld83u1dEiuSW1107.jpg",
+        "title": "Winter Castle",
+        "type": "movie"
+      },
+      {
+        "id": 971503,
+        "posterPath": "/d6ncfmoJksPy7ApH587XOmHcN5x.jpg",
+        "title": "A Merry Christmas Wish",
+        "type": "movie"
+      },
+      {
+        "id": 630924,
+        "posterPath": "/o8XDtQQbplfbVLEa0RlQlbuXVBI.jpg",
+        "title": "Holiday Date",
+        "type": "movie"
+      },
+      {
+        "id": 1142767,
+        "posterPath": "/uXjZ75x4hoR3FaSnGfot1PKQasV.jpg",
+        "title": "Bringing Christmas Home",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Juliana Wimbles"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -103,7 +204,10 @@
     }
   ],
   "id": 1468471,
-  "keywords": [],
+  "keywords": [
+    "romance",
+    "hallmark"
+  ],
   "languages": [
     {
       "code": "en",
@@ -112,7 +216,7 @@
   ],
   "originalTitle": "A Machu Picchu Proposal",
   "overview": "Katie agrees to join her brother Dan and his girlfriend Luciana on a trip to Peru. Dan plans to propose to Luciana in a grand way at Machu Picchu at the end of the week and needs Katie’s Spanish speaking skills to ask Luciana’s Peruvian father for his blessing. However, when Luciana’s friend, Chef Carlos, arrives, he accidentally ruins each proposal attempt. Refusing to give up, Katie does everything in her power to make this proposal happen, until Dan calls it off. Katie must lean into Chef Carlos’ spontaneity to not only save the day and the proposal, and Carlos may just win Katie’s heart too!",
-  "popularity": 1.0853,
+  "popularity": 0.6856,
   "posterPath": "/ySrjf2ExY0qlKfl3HjmsOgMSTFN.jpg",
   "primaryTrailer": {
     "key": "yvpfLMtqIGQ",
@@ -152,7 +256,7 @@
     }
   },
   "runtime": 84,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "Ancient peaks. Modern Love.",
   "theatricalDate": null,

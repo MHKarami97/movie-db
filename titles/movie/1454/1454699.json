@@ -67,7 +67,108 @@
     "imdbId": "tt41653540",
     "wikidataId": "Q141592478"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/j1FYfJ7I1yoaikhJcD0KOtzjGIx.jpg",
+      "/tEESE37eyQ7ur9mTXz13PGAXAJH.jpg",
+      "/93IevPavzyraoNe02MqWVud9MrY.jpg",
+      "/mmZdT4gDvdA0wh0erAevq398Bue.jpg",
+      "/77hjYMfhvh6Ij6Fp3Oej0mSscU5.jpg",
+      "/AqQFbfjCQjdOUGtdMn3CUelKV35.jpg",
+      "/eAG6aE73Ojuq2AjO9bQVeioKSSA.jpg",
+      "/b4tAVQ014L1NRXhcwUpnVbN5IR1.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Taichi Kimura"
+    ],
+    "networks": [],
+    "posters": [
+      "/1geX2K3nYweYFJvSQyGnNPy6FEj.jpg",
+      "/dRCbJu9JGoEhPUSut9KWJoXd4bK.jpg",
+      "/nBsoxSnOYPJMWC3cqMx1OYvgBN7.jpg",
+      "/250XbCuci1jPDdYzKsskqScgxyj.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 18148,
+        "posterPath": "/g2YbTYKpY7N2yDSk7BfXZ18I5QV.jpg",
+        "title": "Tokyo Story",
+        "type": "movie"
+      },
+      {
+        "id": 20530,
+        "posterPath": "/iNtRSY2AGjW1VDXDR79bKsNUdus.jpg",
+        "title": "Late Spring",
+        "type": "movie"
+      },
+      {
+        "id": 869886,
+        "posterPath": "/28BHeDbC0307Gzt467XLdVNJuag.jpg",
+        "title": "A Man",
+        "type": "movie"
+      },
+      {
+        "id": 18872,
+        "posterPath": "/ri9sequtTo9K8I6AQoRbbBzU8F2.jpg",
+        "title": "Maborosi",
+        "type": "movie"
+      },
+      {
+        "id": 718498,
+        "posterPath": "/nZ5XppGKvHcVPm7iZe1n1e5ftkL.jpg",
+        "title": "Aristocrats",
+        "type": "movie"
+      },
+      {
+        "id": 115784,
+        "posterPath": "/20yLlHONxoc1shTuLJNjOqACcT4.jpg",
+        "title": "Moving",
+        "type": "movie"
+      },
+      {
+        "id": 50759,
+        "posterPath": "/e1AjN8MNVLuOoDkMEM2TKmcYEHO.jpg",
+        "title": "An Autumn Afternoon",
+        "type": "movie"
+      },
+      {
+        "id": 42984,
+        "posterPath": "/tIY9Phiuk1rQOSpXLe4d4j0Msd0.jpg",
+        "title": "The Insect Woman",
+        "type": "movie"
+      },
+      {
+        "id": 55197,
+        "posterPath": "/mCXg9AfQlcwCR7E7vJCI96n4nLv.jpg",
+        "title": "The Flavor of Green Tea Over Rice",
+        "type": "movie"
+      },
+      {
+        "id": 82631,
+        "posterPath": "/7Repugxu8BQXMYSGpzqRrBjFRna.jpg",
+        "title": "Won't Back Down",
+        "type": "movie"
+      },
+      {
+        "id": 47184,
+        "posterPath": "/cWK2cRiF2vW67XqWnGZ6GD8eTV.jpg",
+        "title": "Repast",
+        "type": "movie"
+      },
+      {
+        "id": 412120,
+        "posterPath": "/eQPZQMBlwSZwJ5d3T21KhcWBjrQ.jpg",
+        "title": "Her Love Boils Bathwater",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Shota Gajin"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -76,16 +177,53 @@
     }
   ],
   "id": 1454699,
-  "keywords": [],
+  "keywords": [
+    "empowerment",
+    "1970s",
+    "based on true story",
+    "female protagonist",
+    "single mother",
+    "family conflict",
+    "resilience",
+    "social prejudice",
+    "mother and daughter",
+    "shōwa era (1926-89)",
+    "shizuoka, japan"
+  ],
   "languages": [
     {
       "code": "ja",
       "name": "Japanese"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Yuki Katayama",
+      "Lily Franky",
+      "Tsuyoshi Ujiki"
+    ],
+    "country": "Japan",
+    "director": "Taichi Kimura",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt41653540",
+    "language": "Japanese",
+    "plot": "Follows a single mother in 1970s-80s Shizuoka pursuing freedom amid the social upheaval of the time.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNWY5ZGJiNTMtNmNiZi00ZTkxLTlhNjMtZDdiNTM2MmZmMTFjXkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "released": "05 Jun 2026",
+    "runtimeMinutes": 95,
+    "writers": [
+      "Shôta Gajin",
+      "Saki Kuniyoshi"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "FUJIKO",
   "overview": "Subjected to harsh treatment by her husband Jiro’s family, Fujiko is devastated when Mari is kidnapped by Jiro’s relatives. With the help of her own mother, Chiyo, Fujiko regains her child. Against the advice and judgment of those around her, she chooses to raise Mari as a single mother.",
-  "popularity": 1.4435,
+  "popularity": 2.3429,
   "posterPath": "/1geX2K3nYweYFJvSQyGnNPy6FEj.jpg",
   "primaryTrailer": {
     "key": "g-AysWtGaAE",
@@ -125,7 +263,7 @@
     }
   },
   "runtime": 95,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

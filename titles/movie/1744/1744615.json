@@ -60,6 +60,18 @@
       "id": 6394672,
       "name": "Louis Sipowicz",
       "profilePath": null
+    },
+    {
+      "character": "Curious George",
+      "id": 6394677,
+      "name": "George Shackleford",
+      "profilePath": null
+    },
+    {
+      "character": "Karl Schwarz",
+      "id": 6394680,
+      "name": "Karl Schwarz",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -77,12 +89,102 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Jordan Lisi"
+    ],
+    "homepage": "https://www.sodaspeakart.com/3-days",
+    "networks": [],
+    "posters": [
+      "/nCj4FgRtxWcWCqPK70zZt2av7oL.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 3594,
+        "posterPath": "/iPJwdvgX3I5dEw9QhDOG3hxUvMp.jpg",
+        "title": "The Number 23",
+        "type": "movie"
+      },
+      {
+        "id": 575776,
+        "posterPath": "/ArNYeeDFLVye7JpqLElYdbE6fOa.jpg",
+        "title": "Saint Maud",
+        "type": "movie"
+      },
+      {
+        "id": 58626,
+        "posterPath": "/tR88diuLaMMdxl9rBVdAKERzIjo.jpg",
+        "title": "The Hit List",
+        "type": "movie"
+      },
+      {
+        "id": 598133,
+        "posterPath": "/rYUbFhuHc13cET2PSrevbVC92y8.jpg",
+        "title": "The F**k-It List",
+        "type": "movie"
+      },
+      {
+        "id": 716258,
+        "posterPath": "/ldlpTitpSTBINwgifzlRRXveXUF.jpg",
+        "title": "Black Box",
+        "type": "movie"
+      },
+      {
+        "id": 42344,
+        "posterPath": "/gXD4mLMXR2nibJkELmB5afAI3vj.jpg",
+        "title": "Paranoiac",
+        "type": "movie"
+      },
+      {
+        "id": 399035,
+        "posterPath": "/rDeGK6FIUfVcXmuBdEORPAGPMNg.jpg",
+        "title": "The Commuter",
+        "type": "movie"
+      },
+      {
+        "id": 12101,
+        "posterPath": "/5nbkShkOEXUoKVhaX0XG41wyBkq.jpg",
+        "title": "Soylent Green",
+        "type": "movie"
+      },
+      {
+        "id": 1371151,
+        "posterPath": "/mMUVnkcx2VawTBJYnnnRN8fxJpb.jpg",
+        "title": "Off the Grid",
+        "type": "movie"
+      },
+      {
+        "id": 13703,
+        "posterPath": "/8pFMuyJJwJLqOJ3Ljq3M5BFGbTF.jpg",
+        "title": "Less Than Zero",
+        "type": "movie"
+      },
+      {
+        "id": 34000,
+        "posterPath": "/vB5bI215fOPg3rDkOwP1aS4Z2R.jpg",
+        "title": "The Million Pound Note",
+        "type": "movie"
+      },
+      {
+        "id": 1160003,
+        "posterPath": "/tfNFmBGBVF1biwOTBgFONAeCaDZ.jpg",
+        "title": "Night of the Hunted",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jordan Lisi"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [],
   "id": 1744615,
@@ -95,8 +197,9 @@
   ],
   "originalTitle": "How I Killed My Self In 3 Days",
   "overview": "A lonely over-thinker conceives a meticulous plan to tidy his affairs over the course of three days so that he can end his life.",
-  "popularity": 0.457,
+  "popularity": 0.5772,
   "posterPath": "/nCj4FgRtxWcWCqPK70zZt2av7oL.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -126,7 +229,7 @@
     }
   },
   "runtime": 65,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,

@@ -89,6 +89,54 @@
         "episodeNumber": 7,
         "name": "Episode 7",
         "overview": "",
+        "stillPath": "/za9JLB4s6sczy0LCRJVCzSrm0Z0.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-11-25",
+        "episodeNumber": 8,
+        "name": "Episode 8",
+        "overview": "",
+        "stillPath": "/xzhfg6KUZeG44wuMxocMChHHQ2S.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-02",
+        "episodeNumber": 9,
+        "name": "Episode 9",
+        "overview": "",
+        "stillPath": "/quj7VPaMsWrG7hTh29z8Ocwv7c6.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-09",
+        "episodeNumber": 10,
+        "name": "Episode 10",
+        "overview": "",
+        "stillPath": "/kxUBeFZ6WkUczBVKGw0HS6Dkyga.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-16",
+        "episodeNumber": 11,
+        "name": "Episode 11",
+        "overview": "",
+        "stillPath": "/yF6YgRraIegVgI0cDXWxg8HoSuy.jpg",
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2026-12-23",
+        "episodeNumber": 12,
+        "name": "Episode 12",
+        "overview": "",
+        "stillPath": null,
+        "voteAverage": 0
+      },
+      {
+        "airDate": "2027-01-01",
+        "episodeNumber": 13,
+        "name": "Episode 13",
+        "overview": "",
         "stillPath": null,
         "voteAverage": 0
       }
@@ -101,7 +149,98 @@
     "twitterId": "jokoundklaas",
     "wikidataId": "Q63762058"
   },
-  "fetchedAt": 1793906464749,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 85,
+    "homepage": "https://www.prosieben.de/tv/joko-klaas-gegen-prosieben",
+    "lastAirDate": "2026-12-02",
+    "networks": [
+      "ProSieben"
+    ],
+    "posters": [
+      "/bsbzGFFcxm4iiKdQJKcgvTXqt3e.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 64264,
+        "posterPath": "/7TMp3RMf9DCZaaR9XeAQ1N6tby4.jpg",
+        "title": "Game Shakers",
+        "type": "tv"
+      },
+      {
+        "id": 1849,
+        "posterPath": "/pXQIwDfMMDF6GVJdgLm68Exm5wo.jpg",
+        "title": "Benson",
+        "type": "tv"
+      },
+      {
+        "id": 3269,
+        "posterPath": "/bSUa3Jg437IJjjC2I785mQvMeQM.jpg",
+        "title": "Whose Line Is It Anyway?",
+        "type": "tv"
+      },
+      {
+        "id": 26663,
+        "posterPath": "/A9T7xSQFnlxFgZkqC4lmHYPXhq4.jpg",
+        "title": "What's My Line?",
+        "type": "tv"
+      },
+      {
+        "id": 634,
+        "posterPath": "/g2DGlUraEwKxrsKtbtCYqUSz7zy.jpg",
+        "title": "Who's the Boss?",
+        "type": "tv"
+      },
+      {
+        "id": 30667,
+        "posterPath": "/kvCVEK1AeNTBbY5OREw2YdRa9bF.jpg",
+        "title": "The George Burns and Gracie Allen Show",
+        "type": "tv"
+      },
+      {
+        "id": 816,
+        "posterPath": "/7WvedcEWVqN1qIohEDiMau8i4f3.jpg",
+        "title": "Shooting Stars",
+        "type": "tv"
+      },
+      {
+        "id": 107124,
+        "posterPath": "/wmPZzLov9OhiknK4jW4qE6mgvHf.jpg",
+        "title": "Animaniacs",
+        "type": "tv"
+      },
+      {
+        "id": 9895,
+        "posterPath": "/abMymAYr5R1yVeNl9NZs3x27RoY.jpg",
+        "title": "Rowan & Martin's Laugh-In",
+        "type": "tv"
+      },
+      {
+        "id": 2548,
+        "posterPath": null,
+        "title": "Second City Television",
+        "type": "tv"
+      },
+      {
+        "id": 1847,
+        "posterPath": "/ez0fX5nA68BJWL8jfP6dYr5WrcL.jpg",
+        "title": "Never Mind the Buzzcocks",
+        "type": "tv"
+      },
+      {
+        "id": 3814,
+        "posterPath": "/x0yb77hjP0W5bRPJFL0FNMsd5uK.jpg",
+        "title": "All That",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 9,
+    "writers": []
+  },
+  "fetchedAt": 1798050784395,
   "gapDays": null,
   "genres": [
     {
@@ -110,7 +249,9 @@
     }
   ],
   "id": 89719,
-  "keywords": [],
+  "keywords": [
+    "game show"
+  ],
   "languages": [
     {
       "code": "de",
@@ -118,24 +259,50 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-06-10",
-    "episodeNumber": 6,
-    "id": 7374233,
-    "name": "Episode 6",
+    "airDate": "2026-12-16",
+    "episodeNumber": 11,
+    "id": 8145446,
+    "name": "Episode 11",
     "overview": "",
     "seasonNumber": 9
   },
   "nextEpisodeToAir": {
-    "airDate": "2026-11-18",
-    "episodeNumber": 7,
-    "id": 8026805,
-    "name": "Episode 7",
+    "airDate": "2026-12-23",
+    "episodeNumber": 12,
+    "id": 8145448,
+    "name": "Episode 12",
     "overview": "",
     "seasonNumber": 9
   },
+  "omdb": {
+    "actors": [
+      "Klaas Heufer-Umlauf",
+      "Joko Winterscheidt",
+      "Steven Gätjen"
+    ],
+    "awards": "2 nominations",
+    "country": "Germany",
+    "fetchedAt": 1797697535229,
+    "genres": [
+      "Game-Show"
+    ],
+    "imdbId": "tt10337388",
+    "imdbRating": 6.6,
+    "imdbVotes": 130,
+    "language": "German",
+    "plot": "In this show, a German team of show masters (Joko and Klaas) fight against their broadcaster in various mini-games.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDQxMDJkNmEtMDIwZi00YmNlLWIxNTAtOGEwNGZlNTdlODcwXkEyXkFqcGdeQXVyMTAwMzM3NDI3._V1_SX300.jpg",
+    "released": "28 May 2019",
+    "totalSeasons": "11",
+    "writers": [],
+    "year": "2019–"
+  },
+  "omdbCheckedAt": 1797697535229,
   "originalTitle": "Joko & Klaas gegen ProSieben",
   "overview": "Joko and Klaas are teaming up against ProSieben. In this game show, the duo must duel against various team-ProSieben celebrities to gain an advantage in the final round. If Joko & Klaas emerge victorious, they can do whatever they want the following day for 15 minutes at 8:15pm, during prime time. If they lose the finale, their channel can decide on an adequate punishment - funny, embarrassing, or annoying.",
+  "popularity": 9.3229,
   "posterPath": "/au4sRREFREWY5ltRkbCesGckbGV.jpg",
+  "primaryTrailer": null,
   "rating": 6.5,
   "regionGaps": {
     "AE": {
@@ -174,11 +341,11 @@
     }
   },
   "runtime": 120,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2019-05-29",
-      "episodeCount": 33,
+      "episodeCount": 35,
       "name": "Specials",
       "overview": "The more games Joko & Klaas win before the finale, the bigger their advantage is for the all-deciding challenge. If they win the final game, they get 15 minutes of live screen time the next day at 8:15pm (\"JKLive\"), in which they can do whatever they want. So far, it's been a mixed bag of silly topics and serious, social and political topics.",
       "posterPath": "/qFNsA6qI7QHZbw1Bt5Nr3q0rRKH.jpg",
@@ -250,7 +417,7 @@
     },
     {
       "airDate": "2026-04-29",
-      "episodeCount": 7,
+      "episodeCount": 13,
       "name": "Season 9",
       "overview": "",
       "posterPath": "/umpxAMqlEGbwuSrTRoOyuN0zws6.jpg",

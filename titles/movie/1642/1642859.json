@@ -60,6 +60,36 @@
       "id": 999825,
       "name": "Simon Gallup",
       "profilePath": "/3EmSlwUCLjk22z9yqJzOXh8U4vf.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 105681,
+      "name": "Scott Ian",
+      "profilePath": "/17EZYDZyp90zmcAFqvWa7Lp3KNl.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 78299,
+      "name": "Tom Morello",
+      "profilePath": "/1MFQ4UzIjqrqj0Fofk4hJVYmx6P.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 3810,
+      "name": "Javier Bardem",
+      "profilePath": "/zfRID0jx8DKBluPGU9xtk9sZWUt.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 57756,
+      "name": "Gene Simmons",
+      "profilePath": "/c1t3QgTO4XTDZZG5Ndjxjt8Jt0a.jpg"
+    },
+    {
+      "character": "Self",
+      "id": 69230,
+      "name": "Lars Ulrich",
+      "profilePath": "/uMcUqvbViiHftEpz0u4AxAnCgF3.jpg"
     }
   ],
   "companies": [
@@ -76,7 +106,7 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
@@ -84,7 +114,119 @@
     "imdbId": "tt36163614",
     "wikidataId": "Q139678452"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/hnWoU1obBx6jcSZjq7NgCdM7rm7.jpg",
+      "/52t7nT1f117FW6gdG32DrQKxpU1.jpg",
+      "/ArcZ2ZvrLzXVQtIqGb9G1gRLjjc.jpg",
+      "/jHyueEBLvyGqW7DCRjDs8c8SYNb.jpg",
+      "/b6dzPNcQMKN3xMDf8P0pGteEdBo.jpg",
+      "/mCZDHtZrDDFN1siDym93sPSEAix.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Malcolm Venville"
+    ],
+    "homepage": "https://www.ironmaidenfilm.com/intl/",
+    "networks": [],
+    "posters": [
+      "/yZqhFJDenLfgF1VygOOCNmAdS1P.jpg",
+      "/ezPzWylRMei24zIzoOFCcD1n1VA.jpg",
+      "/qAs2QdCileAwqPBY3KOKeMS6Xcd.jpg",
+      "/d4XOsDZCJKPfpm4jJc23ZQgW57e.jpg",
+      "/361XxN9RSlvfK9UCzPcQwUp1ift.jpg",
+      "/zfFItWAqc4AWyhoE2irpo07tHdS.jpg",
+      "/b7rQdPmxbQEBmVTPsbK5vx11bH9.jpg",
+      "/4LGkVAfPqW01BybsNHRs5YEtmTT.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 554152,
+        "posterPath": "/fx7A8TRYL8JJ9fg0eJLk80RZOkf.jpg",
+        "title": "Coldplay: A Head Full of Dreams",
+        "type": "movie"
+      },
+      {
+        "id": 20604,
+        "posterPath": "/8e1q6wP5XVcjh3yLVU1WNdZnppm.jpg",
+        "title": "Metal: A Headbanger's Journey",
+        "type": "movie"
+      },
+      {
+        "id": 61488,
+        "posterPath": "/9t11iPy8Mo5O4yHorqcKXXDLwtt.jpg",
+        "title": "Foo Fighters: Back and Forth",
+        "type": "movie"
+      },
+      {
+        "id": 193524,
+        "posterPath": "/g6RMrCPKwBJpPnqqzfKjGnVxzQM.jpg",
+        "title": "The Stone Roses: Made of Stone",
+        "type": "movie"
+      },
+      {
+        "id": 19105,
+        "posterPath": "/3Qfao6dEKEVxLWbX2ALqoge182o.jpg",
+        "title": "Iron Maiden: Flight 666",
+        "type": "movie"
+      },
+      {
+        "id": 79201,
+        "posterPath": "/vIIrzyd2RI5uXwVtvJm28gU34kK.jpg",
+        "title": "God Bless Ozzy Osbourne",
+        "type": "movie"
+      },
+      {
+        "id": 1226841,
+        "posterPath": "/jDz4wFujk94tQP9Sx6EMKDULvkn.jpg",
+        "title": "The Greatest Night in Pop",
+        "type": "movie"
+      },
+      {
+        "id": 16919,
+        "posterPath": "/28f1iaERjW8pk39Ye5KpG7Xfqa4.jpg",
+        "title": "Global Metal",
+        "type": "movie"
+      },
+      {
+        "id": 137285,
+        "posterPath": "/7rGmjuPjtddvMcfrvaRuxIzCUew.jpg",
+        "title": "Crossfire Hurricane",
+        "type": "movie"
+      },
+      {
+        "id": 13963,
+        "posterPath": "/2K7CFH0AIHnGrA4yQjPCoIB5CmQ.jpg",
+        "title": "The Last Waltz",
+        "type": "movie"
+      },
+      {
+        "id": 957457,
+        "posterPath": "/tJCZI1tO0sYIV0mGo0Awcr996vm.jpg",
+        "title": "Moonage Daydream",
+        "type": "movie"
+      },
+      {
+        "id": 1031774,
+        "posterPath": "/gjPWSlywWlIH8L2lVpKMpyA12GO.jpg",
+        "title": "Thriller 40",
+        "type": "movie"
+      }
+    ],
+    "revenue": 2547000,
+    "reviews": [
+      {
+        "author": "CinemaSerf",
+        "content": "With over forty albums released and more than 150 million copies of those sold across their half century of making music, Iron Maiden look like they are finally having to come to terms with their age and begin to wind down. This retrospective takes us back to the very beginning, playing from the back of their van to pubs in the English Midlands and thence onwards through ever-larger venues and, thanks to the omnipresence of the menacingly skeletal \"Ed\" on their album sleeves, to international stardom. Using a comprehensive collection of stadium and personal archive, this puts a lot of meat onto the bones of their story - and it does it warts and all. This isn't a band for whom it's been plain sailing and though they don't exactly dwell on the issues that have dogged them at times, they don't shy away from talking about Paul Di'Anno's departure, nor of Bruce Dickinson's not always harmonious relationship with Steve Harris nor of the stresses and strains that have followed a band who quite literally lurched from tour to studio to tour to studio - and that has clearly taken it's toll on their health, well-being and on their relationships both inside and outside the group. This also introduces us to some of their loyal cohort of fans - from the likes of Javier Bardem and some established music journos to a wide variety of supporters for whom this band have offered a lifeline from just about everything (including 9/11). There is something earthy about this film; it isn't remotely ",
+        "url": "https://www.themoviedb.org/review/6a0045dc59b3a8619a221bd6"
+      }
+    ],
+    "writers": [
+      "David Teague"
+    ]
+  },
+  "fetchedAt": 1797614132258,
   "gapDays": null,
   "genres": [
     {
@@ -97,7 +239,13 @@
     }
   ],
   "id": 1642859,
-  "keywords": [],
+  "keywords": [
+    "heavy metal",
+    "rock band",
+    "music documentary",
+    "famous song",
+    "music band"
+  ],
   "languages": [
     {
       "code": "en",
@@ -129,9 +277,18 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Iron Maiden: Burning Ambition",
   "overview": "With unprecedented access to the official archives and intimate recollections from the band, both current and past,  Iron Maiden: Burning Ambition invites fans to experience one of the most iconic journeys in music history.  Spanning five decades, this electrifying documentary charts the band’s rise from the pubs of East London to the world’s biggest stadiums. Featuring exclusive interviews with band members and contributors such as Javier Bardem, Lars Ulrich and Chuck D, as well as all-new animated sequences of the band's legendary mascot, Eddie, the film offers a rare and intimate look at Iron Maiden’s uncompromising vision and unwavering connection with their truly global army of fans.",
-  "popularity": 2.5592,
+  "popularity": 2.2249,
   "posterPath": "/yZqhFJDenLfgF1VygOOCNmAdS1P.jpg",
-  "rating": 8.5,
+  "primaryTrailer": {
+    "key": "pD_H2u79tp0",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-03-18",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 8.6,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -168,7 +325,7 @@
     }
   },
   "runtime": 105,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-05-07",
@@ -178,48 +335,69 @@
   "videos": [
     {
       "key": "soGE8-QU-dw",
+      "language": "en",
       "name": "Iron Maiden Burning Ambition: World Premiere",
       "official": false,
+      "publishedAt": "2026-05-06",
+      "size": 2160,
       "type": "Featurette"
     },
     {
       "key": "I5Pdnye49wQ",
+      "language": "en",
       "name": "Exclusively in theaters May 7 for a limited time only!",
       "official": true,
+      "publishedAt": "2026-05-05",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "NIfK800ud0M",
+      "language": "en",
       "name": "One week to go!",
       "official": true,
+      "publishedAt": "2026-04-30",
+      "size": 1080,
       "type": "Featurette"
     },
     {
       "key": "I36IZWQhy6g",
+      "language": "en",
       "name": "Watch fans take on ‘Maiden or Made Up?’",
       "official": true,
+      "publishedAt": "2026-04-23",
+      "size": 1080,
       "type": "Featurette"
     },
     {
       "key": "tSoxx-AMvPA",
+      "language": "en",
       "name": "Trailer",
       "official": true,
+      "publishedAt": "2026-03-24",
+      "size": 1080,
       "type": "Teaser"
     },
     {
       "key": "pD_H2u79tp0",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-03-18",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "Lnk8ZNM84B8",
+      "language": "en",
       "name": "IRON MAIDEN: BURNING AMBITION! Releasing exclusively in cinemas from May 7. ironmaidenfilm.com",
       "official": false,
+      "publishedAt": "2026-02-24",
+      "size": 1080,
       "type": "Featurette"
     }
   ],
-  "voteCount": 78,
+  "voteCount": 84,
   "watchProviders": {
     "GB": {
       "ads": [],
@@ -248,28 +426,7 @@
       "flatrate": [],
       "free": [],
       "link": "https://www.themoviedb.org/movie/1642859-iron-maiden-burning-ambition/watch?locale=GB",
-      "rent": [
-        {
-          "id": 2,
-          "logoPath": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
-          "name": "Apple TV Store"
-        },
-        {
-          "id": 35,
-          "logoPath": "/872dfVu1biZISJ8rO143CZZutPR.png",
-          "name": "Rakuten TV"
-        },
-        {
-          "id": 10,
-          "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
-          "name": "Amazon Video"
-        },
-        {
-          "id": 130,
-          "logoPath": "/nNkZ1JKe6vNhzti14KiKEUWHE6H.png",
-          "name": "Sky Store"
-        }
-      ]
+      "rent": []
     },
     "US": {
       "ads": [],
@@ -328,6 +485,11 @@
           "id": 7,
           "logoPath": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
           "name": "Fandango At Home"
+        },
+        {
+          "id": 331,
+          "logoPath": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png",
+          "name": "FlixFling"
         }
       ]
     }

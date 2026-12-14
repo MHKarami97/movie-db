@@ -58,7 +58,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     },
     {
       "code": "JP",
@@ -69,7 +69,102 @@
   "externalIds": {
     "imdbId": "tt49317723"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/dK69ml1Y34MrEovK4ZyizRiWbEH.jpg"
+    ],
+    "certification": "G",
+    "creators": [],
+    "directors": [
+      "Motonori Sakakibara"
+    ],
+    "homepage": "https://www.netflix.com/title/82063750",
+    "networks": [],
+    "posters": [
+      "/iIc0OkYnf06kv5Zp0IYVwuvffgh.jpg",
+      "/xTqzOESz9Loj2SL5Klxf7oahJHb.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 624620,
+        "posterPath": "/o0fA2vc5v25YqKZs0rsMb2o0GVi.jpg",
+        "title": "PAW Patrol: Ready, Race, Rescue!",
+        "type": "movie"
+      },
+      {
+        "id": 552095,
+        "posterPath": "/6qIEgqQWao5VcBE3jsXWOSTYZw.jpg",
+        "title": "PAW Patrol: Mighty Pups",
+        "type": "movie"
+      },
+      {
+        "id": 409122,
+        "posterPath": "/wRrvPis7C8YfbOBuuyUoZel7MC4.jpg",
+        "title": "Scooby-Doo! and WWE: Curse of the Speed Demon",
+        "type": "movie"
+      },
+      {
+        "id": 638134,
+        "posterPath": "/gtwqIYSOCRwEndZTg9s6iWjEZc1.jpg",
+        "title": "Pets United",
+        "type": "movie"
+      },
+      {
+        "id": 72720,
+        "posterPath": "/i0k5Biew92QcBgrAW3ho8nXzsbI.jpg",
+        "title": "Hot Wheels AcceleRacers: Ignition",
+        "type": "movie"
+      },
+      {
+        "id": 592689,
+        "posterPath": "/lelNkBnjIi4N1uQBV2TnODgS9UT.jpg",
+        "title": "Marvel Rising: Playing with Fire",
+        "type": "movie"
+      },
+      {
+        "id": 42246,
+        "posterPath": "/4pQhh5bU1KcUeXqPOteWsCkNZPK.jpg",
+        "title": "Tom and Jerry: The Fast and the Furry",
+        "type": "movie"
+      },
+      {
+        "id": 401650,
+        "posterPath": "/jDixhOwE3MszqEdZ87464mMaESB.jpg",
+        "title": "DC Super Hero Girls: Hero of the Year",
+        "type": "movie"
+      },
+      {
+        "id": 24767,
+        "posterPath": "/pPnJo7vHRDqQQlyiQyqoCLoPx4q.jpg",
+        "title": "Iron Will",
+        "type": "movie"
+      },
+      {
+        "id": 431562,
+        "posterPath": "/jlk5MeGlNSiy773SWot9dGAQ2as.jpg",
+        "title": "LEGO Frozen Northern Lights",
+        "type": "movie"
+      },
+      {
+        "id": 11286,
+        "posterPath": "/lt7UL1WfqqNkJCi6pITdAA7oSsl.jpg",
+        "title": "The Cannonball Run",
+        "type": "movie"
+      },
+      {
+        "id": 31933,
+        "posterPath": "/7WKZksck9oLWBQnSZYdmrhaY3At.jpg",
+        "title": "The Land Before Time XII: The Great Day of the Flyers",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jordan Gershowitz",
+      "Melanie Shannon"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -86,18 +181,47 @@
     }
   ],
   "id": 1802674,
-  "keywords": [],
+  "keywords": [
+    "racing",
+    "hot wheels"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Eric Bauza",
+      "Carter Burney",
+      "Grey DeLisle"
+    ],
+    "country": "United States",
+    "director": "Moto Sakakibara",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Animation"
+    ],
+    "imdbId": "tt49317723",
+    "imdbRating": 6,
+    "imdbVotes": 28,
+    "language": "English",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzMxYzliZDEtMDAxOC00Y2VmLWIzYWUtN2QwNTA0YTljODczXkEyXkFqcGc@._V1_QL75_UY562_CR11,0,380,562_.jpg",
+    "released": "20 Oct 2026",
+    "runtimeMinutes": 45,
+    "writers": [
+      "Jordan Gershowitz"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "Hot Wheels Let's Race: Attack of the T-Rex",
   "overview": "When a giant T-Rex threatens Hot Wheels City, it's up to Coop and his friends to race to the rescue and save the day.",
-  "popularity": 1.5149,
+  "popularity": 1.428,
   "posterPath": "/iIc0OkYnf06kv5Zp0IYVwuvffgh.jpg",
-  "rating": 7.5,
+  "primaryTrailer": null,
+  "rating": 7.2,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -126,7 +250,7 @@
     }
   },
   "runtime": 47,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -134,7 +258,7 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 21,
+  "voteCount": 25,
   "watchProviders": {
     "AE": {
       "ads": [],

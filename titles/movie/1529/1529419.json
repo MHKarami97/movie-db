@@ -23,7 +23,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2025-12-19",
@@ -31,7 +31,111 @@
     "imdbId": "tt39131664",
     "wikidataId": "Q137709462"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/hWvMEZI7wgPrPSwEqYantGZJIyh.jpg",
+      "/1wruGeuequY1PumBfEgCEifpGb5.jpg",
+      "/cb94hxhBEVU2G0M4imghMUWAoks.jpg",
+      "/4RYe34TRQV8zJQk6pB0bak2TDEN.jpg",
+      "/qlk0lXXN04SGKa4SGtaOJEeNZG9.jpg",
+      "/qUzQw2hHnkrXnUJCfo7NidZmmd3.jpg",
+      "/gy8HOaSG20kYO1SIOUuiTVjZUb9.jpg",
+      "/tUrHO9ltFbpbAZG1uSZWA1RhDJX.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Bill Benz"
+    ],
+    "homepage": "https://www.hulu.com/movie/6dab8b04-0325-47cd-b1ae-4bcd07cddf78",
+    "networks": [],
+    "posters": [
+      "/qOvbKZHzBFQrmjmK9D0Lg7sz8co.jpg",
+      "/xgkAYqTX38S7sDSpqbn9TjbdMbR.jpg",
+      "/aXYnKrpUTFy7vPPGBWl0dLS16xL.jpg",
+      "/tx89Kz9jYXZ5GuabFMfDECIVWq.jpg",
+      "/nqJjVr4aDIr0cnmGzmhXVIambqG.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1169007,
+        "posterPath": "/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+        "title": "Shane Gillis: Beautiful Dogs",
+        "type": "movie"
+      },
+      {
+        "id": 624932,
+        "posterPath": "/onTLKNYvTQ7f86LQZEj6EAUmpjt.jpg",
+        "title": "Dave Chappelle: Sticks & Stones",
+        "type": "movie"
+      },
+      {
+        "id": 1312150,
+        "posterPath": "/u54OhdSaaLBh02Y4Nf5cETkh8Ku.jpg",
+        "title": "Ricky Gervais: Mortality",
+        "type": "movie"
+      },
+      {
+        "id": 1417677,
+        "posterPath": "/vBdVi94tI9AH3oNgNtVuHc6vYu7.jpg",
+        "title": "Bill Burr: Drop Dead Years",
+        "type": "movie"
+      },
+      {
+        "id": 879540,
+        "posterPath": "/lSK4iExkkVnrA8iPxZwbs8IfnUy.jpg",
+        "title": "Dave Chappelle: The Closer",
+        "type": "movie"
+      },
+      {
+        "id": 474155,
+        "posterPath": "/pm1Zkg1cAKSGtTb0mxTylNUazxM.jpg",
+        "title": "Marc Maron: Too Real",
+        "type": "movie"
+      },
+      {
+        "id": 435351,
+        "posterPath": "/wuhQu9Bqh4DKnlzPIjGhve7EzHk.jpg",
+        "title": "Neal Brennan: 3 Mics",
+        "type": "movie"
+      },
+      {
+        "id": 1023901,
+        "posterPath": "/8Ui3E8F1i91YZaQ4UVf9v7ASaEf.jpg",
+        "title": "Hasan Minhaj: The King's Jester",
+        "type": "movie"
+      },
+      {
+        "id": 1244705,
+        "posterPath": "/qiLCOoJoMrheVzbgrurjp57upf8.jpg",
+        "title": "Adam Sandler: Love You",
+        "type": "movie"
+      },
+      {
+        "id": 16275,
+        "posterPath": "/xQAwaRVkaYtgEbFzsUrYzduJsOd.jpg",
+        "title": "Dave Chappelle: Killin' Them Softly",
+        "type": "movie"
+      },
+      {
+        "id": 520594,
+        "posterPath": "/fERO7sktbElVbGS1SGDKzQJWxtn.jpg",
+        "title": "John Mulaney: Kid Gorgeous at Radio City",
+        "type": "movie"
+      },
+      {
+        "id": 538523,
+        "posterPath": "/h8PafIg6XlvgR9NO6njX8i3PkqT.jpg",
+        "title": "Demetri Martin: The Overthinker",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Kumail Nanjiani"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -44,18 +148,56 @@
     }
   ],
   "id": 1529419,
-  "keywords": [],
+  "keywords": [
+    "stand-up comedy"
+  ],
   "languages": [
     {
       "code": "en",
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Kumail Nanjiani"
+    ],
+    "awards": "1 nomination total",
+    "country": "United States",
+    "director": "Bill Benz",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Documentary",
+      "Comedy"
+    ],
+    "imdbId": "tt39131664",
+    "imdbRating": 7,
+    "imdbVotes": 1272,
+    "language": "English",
+    "plot": "After nearly a decade away, Kumail Nanjiani returns to Chicago, where he got his start in standup, in a special that tackles anxiety, the perils of buying drugs pre-legalization, and cat medication.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDgyZjQ3YTctYjkyZS00YTRiLWI4ZWYtZWY3Mjk4MTk3NGM4XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "rated": "TV-MA",
+    "released": "19 Dec 2025",
+    "runtimeMinutes": 55,
+    "writers": [
+      "Kumail Nanjiani"
+    ],
+    "year": "2025"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Kumail Nanjiani: Night Thoughts",
   "overview": "After nearly a decade away, Kumail Nanjiani returns to Chicago, where he got his start in standup, in a new special that tackles anxiety, the perils of buying drugs pre-legalization, and most importantly, cat medication.",
-  "popularity": 2.0386,
+  "popularity": 1.7758,
   "posterPath": "/qOvbKZHzBFQrmjmK9D0Lg7sz8co.jpg",
-  "rating": 7.2,
+  "primaryTrailer": {
+    "key": "MACAGhfzxWE",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2025-12-04",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 7.3,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -84,7 +226,7 @@
     }
   },
   "runtime": 55,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -94,12 +236,15 @@
   "videos": [
     {
       "key": "MACAGhfzxWE",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2025-12-04",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 22,
+  "voteCount": 25,
   "watchProviders": {
     "GB": {
       "ads": [],
@@ -119,6 +264,11 @@
       "ads": [],
       "buy": [],
       "flatrate": [
+        {
+          "id": 337,
+          "logoPath": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "name": "Disney Plus"
+        },
         {
           "id": 15,
           "logoPath": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",

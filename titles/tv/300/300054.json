@@ -100,6 +100,38 @@
       "name": "Japan"
     }
   ],
+  "crew": [
+    {
+      "id": 1908439,
+      "job": "Editor",
+      "name": "Yuriko Sano",
+      "profilePath": null
+    },
+    {
+      "id": 3451704,
+      "job": "Producer",
+      "name": "Tadashi Suzuki",
+      "profilePath": null
+    },
+    {
+      "id": 5933402,
+      "job": "Producer",
+      "name": "Tomoji Abe",
+      "profilePath": null
+    },
+    {
+      "id": 2052141,
+      "job": "Director of Photography",
+      "name": "Tatsuo Noguchi",
+      "profilePath": null
+    },
+    {
+      "id": 2836940,
+      "job": "Original Music Composer",
+      "name": "Kenji Fujisawa",
+      "profilePath": null
+    }
+  ],
   "digitalDate": "2026-02-26",
   "episodes": {
     "1": [
@@ -310,7 +342,113 @@
     "twitterId": "baki_anime",
     "wikidataId": "Q140167204"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/1M8uW8o6fdDaa3zqmBD2UUKu0VZ.jpg",
+      "/wDfGmFJPVni31X3E3ExszHFPNk6.jpg",
+      "/vKT9vs8p8TC2bIMDVhpKhn1xaw5.jpg",
+      "/AmDU0kFHgdv0cU99k7tPODg4BN0.jpg",
+      "/l7Tb0RDLv5e2WicqwEH5muCu4is.jpg",
+      "/9A9wn14pte92cNPt19rMJ3p3ddG.jpg"
+    ],
+    "certification": "TV-MA",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 25,
+    "homepage": "https://baki-anime.jp",
+    "lastAirDate": "2026-06-18",
+    "networks": [
+      "Netflix"
+    ],
+    "posters": [
+      "/frtzbwANetYd0M4zdrZ5gx0E89q.jpg",
+      "/s0ZYSohyhOwqn545N0Dbbhaz6jk.jpg",
+      "/gUtgotHd1VD9DhcR6G9NjRMRNoA.jpg",
+      "/n0GCctn2dOhr1jvmNwc1BXrOR31.jpg",
+      "/1SJjNIHMqGPNxy5W6lBDyRoe7Wl.jpg",
+      "/xngJuAfsBYHO96S1IsbZ7cgIZyL.jpg",
+      "/j3bXIzYE97q1kEHBl1ngdWmYB9U.jpg",
+      "/s6yUJh1mwIxANKQKBXhEO35gW5.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 80623,
+        "posterPath": "/zILdYTEETOdaigYkoTvifxzdufN.jpg",
+        "title": "BAKI",
+        "type": "tv"
+      },
+      {
+        "id": 129600,
+        "posterPath": "/x145FSI9xJ6UbkxfabUsY2SFbu3.jpg",
+        "title": "Baki Hanma",
+        "type": "tv"
+      },
+      {
+        "id": 94388,
+        "posterPath": "/6AaCfEMkJlKxiFLchVmhJi7eDzb.jpg",
+        "title": "Gibiate",
+        "type": "tv"
+      },
+      {
+        "id": 67340,
+        "posterPath": "/dmNFk9TeB8YoKEhrn2n8tWkBSVO.jpg",
+        "title": "Magi: Adventure of Sinbad",
+        "type": "tv"
+      },
+      {
+        "id": 156898,
+        "posterPath": "/l9JU3dlMumuRXxHilT6RSWQ5OT9.jpg",
+        "title": "BASTARD‼ -Heavy Metal, Dark Fantasy-",
+        "type": "tv"
+      },
+      {
+        "id": 46033,
+        "posterPath": "/jCafttmSz7sYNOTWS4HcjgYPfSA.jpg",
+        "title": "Samurai Harem",
+        "type": "tv"
+      },
+      {
+        "id": 34732,
+        "posterPath": "/eDsZvcqvuJaN0E97MsjSv8Taeyi.jpg",
+        "title": "Tenjho Tenge",
+        "type": "tv"
+      },
+      {
+        "id": 35138,
+        "posterPath": "/hiMKkopeJU4UB4OW3o4hpYS7CB8.jpg",
+        "title": "Hetalia",
+        "type": "tv"
+      },
+      {
+        "id": 90660,
+        "posterPath": "/tqR96OMBKzHNCNwJB3f3NsCkXbL.jpg",
+        "title": "KENGAN ASHURA",
+        "type": "tv"
+      },
+      {
+        "id": 92090,
+        "posterPath": "/cylJC7IgsWxvAboT6LLgvHWLJgk.jpg",
+        "title": "Blade of the Immortal",
+        "type": "tv"
+      },
+      {
+        "id": 70592,
+        "posterPath": "/cVOYool4Um1ZqpbYIBoBgR5qoEO.jpg",
+        "title": "Re:Creators",
+        "type": "tv"
+      },
+      {
+        "id": 60845,
+        "posterPath": "/rfmsXihfuUodPTB4lirJtTcYkKN.jpg",
+        "title": "Riddle Story of Devil",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1798305258650,
   "gapDays": null,
   "genres": [
     {
@@ -323,7 +461,14 @@
     }
   ],
   "id": 300054,
-  "keywords": [],
+  "keywords": [
+    "martial arts",
+    "fight",
+    "based on manga",
+    "anime",
+    "absurd",
+    "original net animation (ona)"
+  ],
   "languages": [
     {
       "code": "ja",
@@ -339,10 +484,44 @@
     "seasonNumber": 1
   },
   "nextEpisodeToAir": null,
+  "omdb": {
+    "actors": [
+      "Nobunaga Shimazaki",
+      "Naoya Uchida",
+      "Akio Ôtsuka"
+    ],
+    "country": "Japan",
+    "fetchedAt": 1798305319622,
+    "genres": [
+      "Animation",
+      "Action",
+      "Drama"
+    ],
+    "imdbId": "tt38201910",
+    "language": "Japanese",
+    "plot": "Baki and the strongest Underground Arena fighters face a threat of historical proportions: the resurrected Musashi Miyamoto, Japan's greatest samurai.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjU4MDhkYmYtNGE1NC00Zjk4LWE0MTItYzcyMmE0YTM2MTlmXkEyXkFqcGc@._V1_SX300.jpg",
+    "rated": "TV-MA",
+    "released": "26 Feb 2026",
+    "totalSeasons": "1",
+    "writers": [],
+    "year": "2026–"
+  },
+  "omdbCheckedAt": 1798305319622,
   "originalTitle": "刃牙道",
   "overview": "Baki and the strongest Underground Arena fighters face a threat of historical proportions: the resurrected Musashi Miyamoto, Japan's greatest samurai.",
+  "popularity": 18.3145,
   "posterPath": "/frtzbwANetYd0M4zdrZ5gx0E89q.jpg",
-  "rating": 9.1,
+  "primaryTrailer": {
+    "key": "VPivUO3mS3Y",
+    "language": "en",
+    "name": "Official Trailer [Subtitled]",
+    "official": true,
+    "publishedAt": "2026-02-04T16:00:00.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 9,
   "regionGaps": {
     "AE": {
       "digitalDate": "2026-02-26",
@@ -380,7 +559,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2026-02-26",
@@ -400,24 +579,33 @@
   "videos": [
     {
       "key": "zE7h_WizFlk",
+      "language": "en",
       "name": "Main Trailer English Dub",
       "official": true,
+      "publishedAt": "2026-02-26T17:37:42.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "VPivUO3mS3Y",
+      "language": "en",
       "name": "Official Trailer [Subtitled]",
       "official": true,
+      "publishedAt": "2026-02-04T16:00:00.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "EuO7vr7b2m4",
+      "language": "en",
       "name": "Official Teaser [Subtitled]",
       "official": true,
+      "publishedAt": "2025-09-05T11:00:00.000Z",
+      "size": 1080,
       "type": "Teaser"
     }
   ],
-  "voteCount": 107,
+  "voteCount": 112,
   "watchProviders": {
     "AE": {
       "ads": [],
@@ -430,7 +618,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/300054/watch?locale=AE",
+      "link": "https://www.themoviedb.org/tv/300054-ren-ya-dao/watch?locale=AE",
       "rent": []
     },
     "GB": {
@@ -449,7 +637,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/300054/watch?locale=GB",
+      "link": "https://www.themoviedb.org/tv/300054-ren-ya-dao/watch?locale=GB",
       "rent": []
     },
     "US": {
@@ -468,7 +656,7 @@
         }
       ],
       "free": [],
-      "link": "https://www.themoviedb.org/tv/300054/watch?locale=US",
+      "link": "https://www.themoviedb.org/tv/300054-ren-ya-dao/watch?locale=US",
       "rent": []
     }
   }

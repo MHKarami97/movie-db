@@ -11,7 +11,7 @@
       "character": "Pauline",
       "id": 237881,
       "name": "Sara Giraudeau",
-      "profilePath": "/tPjI1YgAgWMYRHpPfyqpRrOynbL.jpg"
+      "profilePath": "/6XD2hAFrcI1IstRVUaMwRAT93AK.jpg"
     },
     {
       "character": "Marianne",
@@ -29,7 +29,7 @@
       "character": "Ethan",
       "id": 5814925,
       "name": "Rudgy Pajany",
-      "profilePath": null
+      "profilePath": "/55Wt7ZTyxWm0gByw4h79Yoz5cr1.jpg"
     },
     {
       "character": "Sarah",
@@ -59,7 +59,31 @@
       "character": "Catherine",
       "id": 72949,
       "name": "Brigitte Sy",
-      "profilePath": "/yEB4q2Q9uWXip56xRrBmT9GAqxf.jpg"
+      "profilePath": "/y4zwAMGkGzUAvpm5SCl3wl7Ox6c.jpg"
+    },
+    {
+      "character": "Philippe",
+      "id": 185270,
+      "name": "Bruno Raffaelli",
+      "profilePath": "/1yMD6BTvxSk0CjZ4jUr3SZMEkJQ.jpg"
+    },
+    {
+      "character": "Joris",
+      "id": 1895192,
+      "name": "Jacques Vincey",
+      "profilePath": null
+    },
+    {
+      "character": "Physio",
+      "id": 6504513,
+      "name": "Soleil Verlinde",
+      "profilePath": null
+    },
+    {
+      "character": "L'addictologue",
+      "id": 7281,
+      "name": "Hélène Alexandridis",
+      "profilePath": "/bawH07WkTbzu2vdEweZFLw6fvAx.jpg"
     }
   ],
   "companies": [
@@ -114,7 +138,107 @@
     "imdbId": "tt38584405",
     "wikidataId": "Q139078666"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/yLZCngaex5380FB6sEy6o10L9wN.jpg",
+      "/xA6ifqckqJv04Ne7WjXL9wbAG69.jpg",
+      "/5wgccsh5yGHxU0cUtuXBakkb5W.jpg",
+      "/erbvsPuqM2YrZqG8l5byhSgco0m.jpg",
+      "/2uqzSwdazvuuMyRAEBvhK053zD2.jpg",
+      "/utm2JqGbtJRnWshZavCWojbAsp0.jpg",
+      "/iTLGqniiSYwI7OaYt5u0MNk0WSn.jpg",
+      "/ehb7yXLDvF0BHirzT6JOjyAqGNk.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Jeanne Herry"
+    ],
+    "networks": [],
+    "posters": [
+      "/xU8iyvhGQQIU9geuFxPbyNquhdX.jpg",
+      "/ou4MeF9hTfAl0gkex7TZ4myfsss.jpg",
+      "/uVEkYwPFNQUjdPMibPOGHR0fVcV.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 15036,
+        "posterPath": "/tij0ItjV75Fa15rxX6tXUvIN3KC.jpg",
+        "title": "Eden Is West",
+        "type": "movie"
+      },
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 3935,
+        "posterPath": "/8zbLvPNwA2raK09aqFTYHab3vV9.jpg",
+        "title": "The Last Woman",
+        "type": "movie"
+      },
+      {
+        "id": 1636891,
+        "posterPath": "/kQbmqipH7YvmILnB0PF8faOEcUp.jpg",
+        "title": "Mexicali",
+        "type": "movie"
+      },
+      {
+        "id": 283698,
+        "posterPath": "/pSLlzA8bJWaLjrm7F7IAhJiHNVi.jpg",
+        "title": "Hungry Hearts",
+        "type": "movie"
+      },
+      {
+        "id": 35650,
+        "posterPath": "/knhWhSDOEPcWed5ljKcJVnXbH7.jpg",
+        "title": "Maelström",
+        "type": "movie"
+      },
+      {
+        "id": 64349,
+        "posterPath": "/1NUWLFB9QwwxCDHgdaYw8fcV84q.jpg",
+        "title": "Serie Noire",
+        "type": "movie"
+      },
+      {
+        "id": 28054,
+        "posterPath": "/vydIE7nizxO04ER9EcDdbdaHh8c.jpg",
+        "title": "Suburbia",
+        "type": "movie"
+      },
+      {
+        "id": 853332,
+        "posterPath": "/5ddPvvVL4Fba226RI8un8br66KL.jpg",
+        "title": "Rebel",
+        "type": "movie"
+      },
+      {
+        "id": 799546,
+        "posterPath": "/e0vrbTmTf2ZcW5CIS9qJ8FDbsU9.jpg",
+        "title": "Luckiest Girl Alive",
+        "type": "movie"
+      },
+      {
+        "id": 436932,
+        "posterPath": "/kvL3CZRILLJ9STxRadGXI0MOeac.jpg",
+        "title": "Jawbone",
+        "type": "movie"
+      },
+      {
+        "id": 627076,
+        "posterPath": "/1XixAUZcBhdqxqkDAimbZQcLnHE.jpg",
+        "title": "Savage",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jeanne Herry"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -156,10 +280,19 @@
   },
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "Garance",
-  "overview": "Garance is a young actress, but not a star. She manages everything as best she can, valiant, cheerful, a soldier, and she finds in alcohol an unconditional fuel, a source of comfort. Garance changes her life and begins an eight-year journey of moves, work, encounters, parties and anxieties, joys and hardships… An intimate, friendly, and sexual revolution. But she consumes, more and more. Until the very possibility of death…",
-  "popularity": 2.9285,
+  "overview": "Over an eight-year journey in Paris, a struggling young actress turns to alcohol to cope with her anxieties, spiraling into self-destruction before finding a path toward recovery through a new romance and her ailing sister.",
+  "popularity": 2.823,
   "posterPath": "/xU8iyvhGQQIU9geuFxPbyNquhdX.jpg",
-  "rating": 7,
+  "primaryTrailer": {
+    "key": "JFW2N_EJJf8",
+    "language": "en",
+    "name": "Official Trailer [Subtitled]",
+    "official": true,
+    "publishedAt": "2026-09-23",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 7.1,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -188,7 +321,7 @@
     }
   },
   "runtime": 120,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -198,11 +331,14 @@
   "videos": [
     {
       "key": "JFW2N_EJJf8",
+      "language": "en",
       "name": "Official Trailer [Subtitled]",
       "official": true,
+      "publishedAt": "2026-09-23",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 73,
+  "voteCount": 79,
   "watchProviders": {}
 }

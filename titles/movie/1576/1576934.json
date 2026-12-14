@@ -5,7 +5,7 @@
       "character": "Anne",
       "id": 227454,
       "name": "Alicia Vikander",
-      "profilePath": "/lZu8qiTwiQIN96cuptgqMCCaUtg.jpg"
+      "profilePath": "/9pmHTbXeRxUF51jJKthmHI49u9z.jpg"
     },
     {
       "character": "Leo",
@@ -76,7 +76,99 @@
     "imdbId": "tt9395802",
     "wikidataId": "Q140715020"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/73zhCjhVg80kIotpaBFhs6vnXw0.jpg",
+      "/p5aV5XgiaXqpnjuUWFg2iDYBsVu.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Andrea Pallaoro"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 390874,
+        "posterPath": "/wRMgle7vPFvSMq5R76JhsH54W4S.jpg",
+        "title": "Ashes in the Snow",
+        "type": "movie"
+      },
+      {
+        "id": 77985,
+        "posterPath": "/tWDuhuZaH6lsCnkBYXuWxJPJnkI.jpg",
+        "title": "Maria's Lovers",
+        "type": "movie"
+      },
+      {
+        "id": 540023,
+        "posterPath": "/96snLzPYifC4FyL2uOnzo4DPgCv.jpg",
+        "title": "Wander Darkly",
+        "type": "movie"
+      },
+      {
+        "id": 47837,
+        "posterPath": "/ta2ircBtQs8EZXe6QznCI5J6N3i.jpg",
+        "title": "The Fugitive Kind",
+        "type": "movie"
+      },
+      {
+        "id": 364733,
+        "posterPath": "/cXyObe5aB63ueOndEXxXabgAvIi.jpg",
+        "title": "Blind",
+        "type": "movie"
+      },
+      {
+        "id": 16022,
+        "posterPath": "/fq2Va94FZOImNwNvz0MII3K86Py.jpg",
+        "title": "Nine Lives",
+        "type": "movie"
+      },
+      {
+        "id": 85654,
+        "posterPath": "/1lCi4gHuQmnqn5laJFYZZfaEW9F.jpg",
+        "title": "Fire with Fire",
+        "type": "movie"
+      },
+      {
+        "id": 584288,
+        "posterPath": "/48P3lTdsg19OfmrD5av0VJYcjLM.jpg",
+        "title": "Sylvie's Love",
+        "type": "movie"
+      },
+      {
+        "id": 76344,
+        "posterPath": "/j1idt5I3aarVVO2zb5SdwJtg2h.jpg",
+        "title": "Two for the Seesaw",
+        "type": "movie"
+      },
+      {
+        "id": 1281195,
+        "posterPath": "/y23B9EnC0LDw8zMKlpXJauyLH7k.jpg",
+        "title": "Truly Naked",
+        "type": "movie"
+      },
+      {
+        "id": 434203,
+        "posterPath": "/vySlYPqOrI5s8Nu6bzpGKQbotVy.jpg",
+        "title": "Newness",
+        "type": "movie"
+      },
+      {
+        "id": 540414,
+        "posterPath": "/9FbR35fAEr6vMiQLyxeCSgHkgvW.jpg",
+        "title": "Dirt Music",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Ludovica Rampoldi",
+      "Ilaria Bernardini",
+      "Bernardo Bertolucci"
+    ]
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -98,8 +190,17 @@
   ],
   "originalTitle": "The Echo Chamber",
   "overview": "Leo and Ava chase each other—coming close, drifting apart, and searching for their way back. They cannot let go, nor break free. Through the rooms, Ava’s voice echoes across time, carrying to the surface what endures—and what can no longer be held back.",
-  "popularity": 0.6737,
+  "popularity": 1.0415,
   "posterPath": "/a2hxeonmr6A5SGD6qwIr18I9mGZ.jpg",
+  "primaryTrailer": {
+    "key": "Hc-6dHlRDek",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-09-02",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 5.4,
   "regionGaps": {
     "AE": {
@@ -129,7 +230,7 @@
     }
   },
   "runtime": 123,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -139,14 +240,20 @@
   "videos": [
     {
       "key": "Hc-6dHlRDek",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-09-02",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "MCCok6xVbDI",
+      "language": "en",
       "name": "Official International Teaser",
       "official": true,
+      "publishedAt": "2026-08-04",
+      "size": 1080,
       "type": "Teaser"
     }
   ],

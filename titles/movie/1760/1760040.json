@@ -16,7 +16,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     },
     {
       "code": "GB",
@@ -27,7 +27,99 @@
   "externalIds": {
     "imdbId": "tt40431884"
   },
-  "fetchedAt": 1793554197690,
+  "extra": {
+    "backdrops": [
+      "/dFo3Eh0UCsRsdS0N4nOCvmntaDu.jpg",
+      "/h2AV7UnHmQyvrUVujGVkWII4aRj.jpg",
+      "/bYZsmEvTn69gHUXTJjjzn7x1Cwn.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Grace Chapman"
+    ],
+    "homepage": "https://www.history.co.uk/shows/102-minutes-inside-the-towers",
+    "networks": [],
+    "posters": [
+      "/z17OwhLVB3oMiFZ21Op4fM2QIUP.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 848981,
+        "posterPath": "/t9otj0gqMwum9AzWslKNWhnQ5Mn.jpg",
+        "title": "9/11: Inside the President's War Room",
+        "type": "movie"
+      },
+      {
+        "id": 38868,
+        "posterPath": "/uzt9AkMIxm84IStnjU1hB4o3bWG.jpg",
+        "title": "A Decade Under the Influence",
+        "type": "movie"
+      },
+      {
+        "id": 94623,
+        "posterPath": "/kv3tPDvWyGTQ2Nb66LTXwK18iXR.jpg",
+        "title": "Directed by John Ford",
+        "type": "movie"
+      },
+      {
+        "id": 1752159,
+        "posterPath": "/fSPbxVI1q5sCS4fegzoFByzE749.jpg",
+        "title": "Turning Point: Generation 9/11",
+        "type": "movie"
+      },
+      {
+        "id": 1461714,
+        "posterPath": "/6KpfMouMavYr1UwTz6612YhYjbs.jpg",
+        "title": "My Mom Jayne",
+        "type": "movie"
+      },
+      {
+        "id": 240629,
+        "posterPath": "/yw4AFiU80DAUyhq6dIKaiHqckrs.jpg",
+        "title": "The Class of ‘92",
+        "type": "movie"
+      },
+      {
+        "id": 1400780,
+        "posterPath": "/5AFbcDGT78cLZTyHTSDBohczjuO.jpg",
+        "title": "Come See Me in the Good Light",
+        "type": "movie"
+      },
+      {
+        "id": 28900,
+        "posterPath": "/vmayq2Waak7cqmDLNYnB1lzxEiu.jpg",
+        "title": "Halloween: 25 Years of Terror",
+        "type": "movie"
+      },
+      {
+        "id": 1114590,
+        "posterPath": "/mybL2Hd3PvsY7Qyjf7W6BKsoECu.jpg",
+        "title": "Anna Nicole Smith: You Don't Know Me",
+        "type": "movie"
+      },
+      {
+        "id": 1462146,
+        "posterPath": "/sQB50PgwLfftaRdNB36eJxtH3AZ.jpg",
+        "title": "S4: The Bob Lazar Story",
+        "type": "movie"
+      },
+      {
+        "id": 130824,
+        "posterPath": "/tDaxB5juEGwXD7oZwh8IXsnisar.jpg",
+        "title": "As I Was Moving Ahead Occasionally I Saw Brief Glimpses of Beauty",
+        "type": "movie"
+      },
+      {
+        "id": 21925,
+        "posterPath": "/ljUamOgAyFoUcOAmVQdoYYwmqGh.jpg",
+        "title": "Naqoyqatsi",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -45,8 +137,9 @@
   ],
   "originalTitle": "102 Minutes: Inside the Towers",
   "overview": "Offers perspectives from survivors of the World Trade Center, timed to the 25th anniversary of the 9/11 attacks.",
-  "popularity": 0.7318,
+  "popularity": 0.4089,
   "posterPath": "/z17OwhLVB3oMiFZ21Op4fM2QIUP.jpg",
+  "primaryTrailer": null,
   "rating": 8,
   "regionGaps": {
     "AE": {
@@ -76,7 +169,7 @@
     }
   },
   "runtime": 102,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

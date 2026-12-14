@@ -62,7 +62,100 @@
     "imdbId": "tt36218771",
     "wikidataId": "Q139782382"
   },
-  "fetchedAt": 1797217389428,
+  "extra": {
+    "backdrops": [
+      "/4MrM3SfbohbfmZu0APiyXPOI653.jpg",
+      "/9Hoa6pX23pIDcJUWcUWCHuhejhz.jpg",
+      "/aIQX4HxFbOrSEKe9KyTzu6UEwYR.jpg",
+      "/rrHDihsnr3tEYLcxy0gkeRbB3KL.jpg",
+      "/g9YGKL8OAPZErfVwvfVWv2aLjnI.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Wolfgang Fischer"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 27874,
+        "posterPath": "/mMES5XApmhBmc06RxsT1a0DmUHQ.jpg",
+        "title": "A Wrinkle in Time",
+        "type": "movie"
+      },
+      {
+        "id": 423891,
+        "posterPath": "/8NZrtqOfHb5f29WI5ycOk90Ivuk.jpg",
+        "title": "Sound of Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 21183,
+        "posterPath": "/9cdyiQQK4JwghWVWWB6hEqx4okB.jpg",
+        "title": "Fluke",
+        "type": "movie"
+      },
+      {
+        "id": 858408,
+        "posterPath": "/eYWdLZCS9W1Xli9bynzFSddLx02.jpg",
+        "title": "Dog Gone",
+        "type": "movie"
+      },
+      {
+        "id": 544415,
+        "posterPath": "/416Pzzz2xzkSEOdiGMz1EOrKcBm.jpg",
+        "title": "Tigertail",
+        "type": "movie"
+      },
+      {
+        "id": 30943,
+        "posterPath": "/4Q8g9CfW7EiwxRCpLSDpOmcaEZb.jpg",
+        "title": "The Deep End of the Ocean",
+        "type": "movie"
+      },
+      {
+        "id": 519674,
+        "posterPath": "/aojffTKjmQYFKIitUKHG5MD6yE5.jpg",
+        "title": "The Bygone",
+        "type": "movie"
+      },
+      {
+        "id": 10341,
+        "posterPath": "/sDpYWgYkBlrVnpySXQNsxVvDAAG.jpg",
+        "title": "Until the End of the World",
+        "type": "movie"
+      },
+      {
+        "id": 80219,
+        "posterPath": "/oI6BivZQsKj5uZLsudJOke8rc1S.jpg",
+        "title": "Homeless to Harvard: The Liz Murray Story",
+        "type": "movie"
+      },
+      {
+        "id": 14772,
+        "posterPath": "/gq8nK7OnNjjrGq08jXVhIBsSTKW.jpg",
+        "title": "The Memory Keeper's Daughter",
+        "type": "movie"
+      },
+      {
+        "id": 159389,
+        "posterPath": "/3FF9YFuVvh5t393NxfME47wxqrZ.jpg",
+        "title": "TalhotBlond",
+        "type": "movie"
+      },
+      {
+        "id": 990593,
+        "posterPath": "/e48IJ1KGR0beGD6B5np74OyqcpU.jpg",
+        "title": "Thor: God of Thunder",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Magnus Vattrodt"
+    ]
+  },
+  "fetchedAt": 1797398967306,
   "gapDays": null,
   "genres": [
     {
@@ -75,16 +168,41 @@
     }
   ],
   "id": 1484148,
-  "keywords": [],
+  "keywords": [
+    "car accident",
+    "missing daughter"
+  ],
   "languages": [
     {
       "code": "de",
       "name": "German"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Lili Epply",
+      "Fabian Hinrichs",
+      "Julia Koschitz"
+    ],
+    "country": "Germany",
+    "director": "Wolfgang Fischer",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt36218771",
+    "language": "German",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMGE2MzQ4NTEtNGRkZS00OGZjLTg0ZmItYzE3ZGY3MjMxYWI5XkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "released": "30 Jun 2026",
+    "writers": [
+      "Magnus Vattrodt"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Die kleinen und die großen Lügen",
   "overview": "After a hospital stay following a car accident, entrepreneur Felix returns home. His wife and closest friends are waiting for him there when an unknown woman shows up. Her daughter has disappeared without a trace. Felix wants to help. But his good deed is overshadowed by a suspicion—is there a connection between his accident and the missing girl?",
-  "popularity": 1.4969,
+  "popularity": 1.9757,
   "posterPath": "/hLAA2LaZM3orxibJt7QEiafmrt.jpg",
   "primaryTrailer": null,
   "rating": 5.6,
@@ -112,7 +230,7 @@
   },
   "releaseDates": {},
   "runtime": 89,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

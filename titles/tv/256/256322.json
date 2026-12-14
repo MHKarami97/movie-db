@@ -1,23 +1,11 @@
 {
   "backdropPath": "/gDGsjAD8DQQPvSKtgHcQhPKaVO8.jpg",
-  "cast": [
-    {
-      "character": "Dracula (voice)",
-      "id": 1592584,
-      "name": "Brian Hull",
-      "profilePath": "/mLq5C8100kjFad6AMLNUXX3kcPf.jpg"
-    }
-  ],
+  "cast": [],
   "companies": [
     {
       "id": 2251,
       "logoPath": "/5ilV5mH3gxTEU7p5wjxptHvXkyr.png",
       "name": "Sony Pictures Animation"
-    },
-    {
-      "id": 79543,
-      "logoPath": "/xxQesITWRfZ0rETKHJ13WfD5AEn.png",
-      "name": "ICON Creative Studio"
     }
   ],
   "countries": [
@@ -46,7 +34,99 @@
     "twitterId": "HotelT",
     "wikidataId": "Q131699737"
   },
-  "fetchedAt": 1796691946649,
+  "extra": {
+    "backdrops": [
+      "/gDGsjAD8DQQPvSKtgHcQhPKaVO8.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 1,
+    "homepage": "https://www.netflix.com/title/81611685",
+    "networks": [
+      "Netflix"
+    ],
+    "posters": [
+      "/tsTRKaAVSuPuNs8HPniSOIh62Sc.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 2429,
+        "posterPath": "/fnh1Mi108eNKayutKLSqesFgaRv.jpg",
+        "title": "Aaahh!!! Real Monsters",
+        "type": "tv"
+      },
+      {
+        "id": 72442,
+        "posterPath": "/mdPDFNqO7NWUtZIt66nMOmji7hg.jpg",
+        "title": "Hotel Transylvania: The Series",
+        "type": "tv"
+      },
+      {
+        "id": 37606,
+        "posterPath": "/VYnnyA2hyxi3VUPgCA71mMtt69.jpg",
+        "title": "The Amazing World of Gumball",
+        "type": "tv"
+      },
+      {
+        "id": 64228,
+        "posterPath": "/rJksJvJnvrVQL9dMdqy1XwjD5KQ.jpg",
+        "title": "Be Cool, Scooby-Doo!",
+        "type": "tv"
+      },
+      {
+        "id": 197429,
+        "posterPath": "/18f8ASmigtrQTm8MARHD8Af47db.jpg",
+        "title": "The Boss Baby: Back in the Crib",
+        "type": "tv"
+      },
+      {
+        "id": 232125,
+        "posterPath": "/3QfQYECgu6DX5UUWCBvv1Fl0BAJ.jpg",
+        "title": "I Am Groot",
+        "type": "tv"
+      },
+      {
+        "id": 126824,
+        "posterPath": "/44zbV1t35gxgcSN7sTlkUY85GC9.jpg",
+        "title": "The Patrick Star Show",
+        "type": "tv"
+      },
+      {
+        "id": 64783,
+        "posterPath": "/cyCAsMLGECvEAFDfKcxcWy7YTOW.jpg",
+        "title": "Dawn of the Croods",
+        "type": "tv"
+      },
+      {
+        "id": 65564,
+        "posterPath": "/zpL2TN3GsvwiA0XJjpaJSwdV5Wo.jpg",
+        "title": "Bunnicula",
+        "type": "tv"
+      },
+      {
+        "id": 97645,
+        "posterPath": "/nuBD4dlO7gfg4RhW0sS0pTeiYRc.jpg",
+        "title": "Solar Opposites",
+        "type": "tv"
+      },
+      {
+        "id": 1877,
+        "posterPath": "/g6TidT7be954rrzPPBTIXkSmfXj.jpg",
+        "title": "Phineas and Ferb",
+        "type": "tv"
+      },
+      {
+        "id": 92684,
+        "posterPath": "/lTpGn2hgB0WGFGp6Q6ArkEWWTsk.jpg",
+        "title": "The Last Kids on Earth",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797916148845,
   "gapDays": null,
   "genres": [
     {
@@ -67,7 +147,13 @@
     }
   ],
   "id": 256322,
-  "keywords": [],
+  "keywords": [
+    "motel",
+    "vampire",
+    "based on movie",
+    "california desert",
+    "3d animation"
+  ],
   "languages": [
     {
       "code": "en",
@@ -84,9 +170,10 @@
     "seasonNumber": 1
   },
   "originalTitle": "Motel Transylvania",
-  "overview": "Motel Transylvania is open for business, as Drac & Mavis take a break from their Transylvanian haunts to set up a brand new resort for humans and monsters in the California desert. Vampires and sunshine… what can go wrong!?",
-  "popularity": 1.3541,
+  "overview": "A streak of bad luck sends Drac, Mavis, and their coffin- dwelling family packing for a fresh start in California. Their new lifeline is a retro, neon- lit motel in the tiny desert town of Sunny Springs, where monsters and humans are welcome - but chaos is always checking in. With old frenemies resurfacing, new mayhem around every corner, and enough family baggage to fill a luggage cart, Drac and Mavis quickly learn that starting over can be a real nightmare.",
+  "popularity": 1.0094,
   "posterPath": "/tsTRKaAVSuPuNs8HPniSOIh62Sc.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -125,7 +212,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2027-04-20",

@@ -60,6 +60,36 @@
       "id": 4782842,
       "name": "Alexandra Chubaty Boychuk",
       "profilePath": null
+    },
+    {
+      "character": "Park Ranger",
+      "id": 4178122,
+      "name": "Sean Seidel",
+      "profilePath": "/mjfustlyoDoPD8LwH1Ct7vUxC1P.jpg"
+    },
+    {
+      "character": "Police Officer",
+      "id": 1224890,
+      "name": "David MacInnis",
+      "profilePath": "/sIqdonn5NvUvJoWQbTWO7NDCgE3.jpg"
+    },
+    {
+      "character": "Police Officer",
+      "id": 2041641,
+      "name": "Cory Chetyrbok",
+      "profilePath": "/e8AdbtclS2FnimpeGC1hehH4Cxa.jpg"
+    },
+    {
+      "character": "FBI Agent",
+      "id": 4871664,
+      "name": "Chris Thompson",
+      "profilePath": null
+    },
+    {
+      "character": "Reporter",
+      "id": 6013760,
+      "name": "Sherri Campbell",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -99,7 +129,107 @@
     "imdbId": "tt32298956",
     "wikidataId": "Q131425656"
   },
-  "fetchedAt": 1796894618734,
+  "extra": {
+    "backdrops": [
+      "/mp7VwsqUcgJxMmFjhUMgIsZrAix.jpg",
+      "/nItaRm9Kaz7xVkcIaFmxjlnfrME.jpg",
+      "/hsxFRsI90kFE45AxRYU96vsiksD.jpg",
+      "/hNVxzD0kIy3tjzRQxIiI9wzC6Fw.jpg",
+      "/epYnt5vixM2Au0YzPEKWKJbrhTc.jpg"
+    ],
+    "certification": "NR",
+    "creators": [],
+    "directors": [
+      "Vadim Perelman"
+    ],
+    "networks": [],
+    "posters": [
+      "/eiVvE3ax5BRoTOihqc591e2IJT9.jpg",
+      "/tkX8cGA5XBuBgS9TsYjDkfR00jK.jpg",
+      "/aJc7HPAHzCgfTi6zAIPWr0SLEBF.jpg",
+      "/15gtQjfJ2WbZtVKOkGferGyZB73.jpg",
+      "/ApuXQXkTAgkilpXTm5owbGnTfuo.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 37342,
+        "posterPath": "/ttiI7okdfXITHGLS2E9aijKGhOy.jpg",
+        "title": "Maniac",
+        "type": "movie"
+      },
+      {
+        "id": 178146,
+        "posterPath": "/AuLuO1pEy8yAYTIROv0uH6cuXa9.jpg",
+        "title": "The Lady Vanishes",
+        "type": "movie"
+      },
+      {
+        "id": 1001783,
+        "posterPath": "/fEYfXyWhFJScE0I5rHsS2JxIiPP.jpg",
+        "title": "LaRoy, Texas",
+        "type": "movie"
+      },
+      {
+        "id": 18281,
+        "posterPath": "/yt3VdPaLWhfgwsCMMW4DIVlgzdd.jpg",
+        "title": "Side Street",
+        "type": "movie"
+      },
+      {
+        "id": 32051,
+        "posterPath": "/4ezD93ytLd8707j3Qvg53Mpz5ff.jpg",
+        "title": "Race with the Devil",
+        "type": "movie"
+      },
+      {
+        "id": 17131,
+        "posterPath": "/wMUEEEdqKWIN9BxcSFx3dlFb7i1.jpg",
+        "title": "The Glass Key",
+        "type": "movie"
+      },
+      {
+        "id": 19345,
+        "posterPath": "/iAlUN6XFuvSz1it58aH2cuEITrt.jpg",
+        "title": "Black Widow",
+        "type": "movie"
+      },
+      {
+        "id": 10056,
+        "posterPath": "/tS5jUpIGmvJV7BSHMjYN62TsXNs.jpg",
+        "title": "Killer's Kiss",
+        "type": "movie"
+      },
+      {
+        "id": 623520,
+        "posterPath": "/r7U6HTvhFV6z9bvIyPydJeVI3Ao.jpg",
+        "title": "Z",
+        "type": "movie"
+      },
+      {
+        "id": 854467,
+        "posterPath": "/8y1rfKHot8DF0cQhGvKXtYsMjNx.jpg",
+        "title": "Indemnity",
+        "type": "movie"
+      },
+      {
+        "id": 46041,
+        "posterPath": "/hWC6UXgbQZ7HNWbsD95F8gIoll5.jpg",
+        "title": "The Quiller Memorandum",
+        "type": "movie"
+      },
+      {
+        "id": 36459,
+        "posterPath": "/mBd0BYXAUdEwoXWuFZ4ovzcVqAc.jpg",
+        "title": "Man in the Shadow",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Bennett Fisher"
+    ]
+  },
+  "fetchedAt": 1797242695576,
   "gapDays": 0,
   "genres": [
     {
@@ -139,7 +269,7 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "The Passenger",
   "overview": "Hassan, a Somali-American airport shuttle driver in Minneapolis, is struggling to make ends meet. When Lloyd, a stranded twenty-something at the airport, offers to pay Hassan to take him overland to Chicago, it seems worth the risk. But as the realization grows that his passenger is not what he seems, Hassan finds himself trapped in a terrifying ride that he can’t escape, knowing that saving himself might put countless others in danger.",
-  "popularity": 3.2172,
+  "popularity": 3.8883,
   "posterPath": "/eiVvE3ax5BRoTOihqc591e2IJT9.jpg",
   "primaryTrailer": {
     "key": "jMOow9j8oEw",
@@ -183,7 +313,7 @@
     }
   },
   "runtime": 93,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "No way out. No way back.",
   "theatricalDate": "2026-06-05",
@@ -234,6 +364,11 @@
           "id": 10,
           "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
           "name": "Amazon Video"
+        },
+        {
+          "id": 130,
+          "logoPath": "/nNkZ1JKe6vNhzti14KiKEUWHE6H.png",
+          "name": "Sky Store"
         }
       ],
       "flatrate": [],
@@ -254,6 +389,11 @@
           "id": 10,
           "logoPath": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
           "name": "Amazon Video"
+        },
+        {
+          "id": 130,
+          "logoPath": "/nNkZ1JKe6vNhzti14KiKEUWHE6H.png",
+          "name": "Sky Store"
         }
       ]
     },

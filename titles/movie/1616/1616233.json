@@ -60,6 +60,12 @@
       "id": 1088662,
       "name": "Feridun Koç",
       "profilePath": "/hFHxNHv5Zw0Akd14qlAeqh2E1dS.jpg"
+    },
+    {
+      "character": "",
+      "id": 112315,
+      "name": "Görkem Yeltan",
+      "profilePath": "/8JhQDjiccQ7ru9DSqLUT3EjwfxS.jpg"
     }
   ],
   "companies": [
@@ -90,7 +96,101 @@
     "imdbId": "tt39370065",
     "instagramId": "gunyuzufilm"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/9O2BNHgcKKOQlkJxXHMM5aUbL9l.jpg",
+      "/14BQDwhKi45bG0LHqJSr9PRrv1T.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Banu Sıvacı"
+    ],
+    "homepage": "http://www.heartheyellow.art",
+    "networks": [],
+    "posters": [
+      "/xj9qlPIXWswAvcntfjkpfziNfWj.jpg",
+      "/sAMeUCcAE3WHkfAUqmPm4SWZmpU.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 121791,
+        "posterPath": "/gNJzPOnQ2RBr51PdULm89b4BlLx.jpg",
+        "title": "The Attack",
+        "type": "movie"
+      },
+      {
+        "id": 302528,
+        "posterPath": "/x496Ip0weJYfsEX23eNyzG4MjXV.jpg",
+        "title": "Remember",
+        "type": "movie"
+      },
+      {
+        "id": 96049,
+        "posterPath": "/gztT8HW36YwmkssNjXQZEl4fRub.jpg",
+        "title": "The Bride",
+        "type": "movie"
+      },
+      {
+        "id": 56655,
+        "posterPath": "/3MmtTqGLZtiirKdQQdDpXAWbd40.jpg",
+        "title": "Everything About Mustafa",
+        "type": "movie"
+      },
+      {
+        "id": 364223,
+        "posterPath": "/vlw625tmRD1qFIy4JiOZzQKc98P.jpg",
+        "title": "Strange Weather",
+        "type": "movie"
+      },
+      {
+        "id": 889300,
+        "posterPath": "/41eH50AJ6D4olMC0oErSMwDD9WY.jpg",
+        "title": "Love Me Instead",
+        "type": "movie"
+      },
+      {
+        "id": 35030,
+        "posterPath": "/vgqmNCe9PKibdGpdWuhA6Ozuso.jpg",
+        "title": "The Young One",
+        "type": "movie"
+      },
+      {
+        "id": 544415,
+        "posterPath": "/416Pzzz2xzkSEOdiGMz1EOrKcBm.jpg",
+        "title": "Tigertail",
+        "type": "movie"
+      },
+      {
+        "id": 29989,
+        "posterPath": "/lRKQ0CXJF1cIO1kc2XqdWptbaAX.jpg",
+        "title": "Skin",
+        "type": "movie"
+      },
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 785534,
+        "posterPath": "/cmru6N6Hnw2pJwuo1ctH1CxKqKZ.jpg",
+        "title": "Paper Lives",
+        "type": "movie"
+      },
+      {
+        "id": 101995,
+        "posterPath": "/qYEeHiZUZlgEksRfs3M0JPdlHaf.jpg",
+        "title": "Inside",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Banu Sıvacı"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -106,10 +206,35 @@
       "name": "Turkish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Selva Erdener",
+      "Asena Hotamis",
+      "Süleyman Kabaali"
+    ],
+    "country": "Turkey",
+    "director": "Banu Sivaci",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt39370065",
+    "imdbRating": 7.7,
+    "imdbVotes": 7,
+    "language": "Turkish",
+    "plot": "Due to family matters Suna returns to the Turkish village she's from. Riven with cracks caused by drought, her parental home is as fragile as the relationships between the local people. Undeterred, Suna shines a light into the pas...",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYmRkMjYwZTktMDk1Mi00OTRhLTkzMmQtNDliN2VlZTg3OGI2XkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "13 Feb 2026",
+    "runtimeMinutes": 104,
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Günyüzü",
   "overview": "Returning to her evacuated village to trace the past, musician Suna tries to get a confession from Bekir, a dementia patient she suspects of murdering her sister. In the process, the unexpected bond she forms with Bekir's rebellious daughter Fidan will both bring Suna closer to her family again and force her to confront the darkness within herself.",
-  "popularity": 1.1674,
+  "popularity": 0.9853,
   "posterPath": "/xj9qlPIXWswAvcntfjkpfziNfWj.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -135,7 +260,7 @@
   },
   "releaseDates": {},
   "runtime": 104,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

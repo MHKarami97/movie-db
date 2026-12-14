@@ -11,7 +11,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "1988-07-17",
@@ -183,7 +183,115 @@
     "imdbId": "tt1146333",
     "wikidataId": "Q7489816"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/yXhkzZ53j2I3Av5OA1ro6xJFdfN.jpg",
+      "/BZk4Qce4O3I5xf57scqikWoqli.jpg",
+      "/ebDvXYkvKGLG4snbwKFQK9qiJ8a.jpg",
+      "/i0SR6e1nuGmC8X2FvZFAnEnf1G8.jpg",
+      "/4BYvtpruGWrRBx0NAOJpfOmKrPW.jpg",
+      "/dodKR9XYdKuG993y3Khnf30sqJ1.jpg",
+      "/vogDXV4vshpaKVE3ZxBh91HLdFm.jpg",
+      "/f16MkSvGb5KHlylyVoZpmHXCira.jpg"
+    ],
+    "certification": "TV-14",
+    "creators": [],
+    "directors": [],
+    "episodesCount": 459,
+    "homepage": "https://www.ctv.ca/discovery?aid=44961",
+    "lastAirDate": "2026-08-01",
+    "networks": [
+      "Discovery"
+    ],
+    "posters": [
+      "/mvFyMXZwoHKUfnXyAQNrolGvePv.jpg",
+      "/wRAOmmAVxpYKHRT1ZIbcWz4pUTe.jpg",
+      "/hsRrpLpWhPPg269BtNRAUhLwz7Y.jpg",
+      "/t8FUNX9OY4y6zfxMAigI2rVapzQ.jpg",
+      "/9QwxJs0bdsnMs816e0zd3sJWh6G.jpg",
+      "/fcbxoidJZb91n8LEwar83ftw2ZM.jpg",
+      "/lLKuemtSuIRBlnDKzMdNzNOtDh9.jpg",
+      "/wxPpF8qhjpIvpxROF3MJ3OLDRWZ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 14951,
+        "posterPath": "/dmsnC5rDVGeBvjCUGPXhvoGw5Qx.jpg",
+        "title": "Nature",
+        "type": "tv"
+      },
+      {
+        "id": 110818,
+        "posterPath": "/guk68CC6hiDKtHm8LUB9tnHXCHc.jpg",
+        "title": "Earth at Night in Colour",
+        "type": "tv"
+      },
+      {
+        "id": 21145,
+        "posterPath": "/lM2O6k77POzauRNR6iAcOFZKwqY.jpg",
+        "title": "Natural World",
+        "type": "tv"
+      },
+      {
+        "id": 157202,
+        "posterPath": "/m50q06XxSU8mjErAt3QMJnMkwqI.jpg",
+        "title": "Super/Natural",
+        "type": "tv"
+      },
+      {
+        "id": 3562,
+        "posterPath": "/giUBXYnDAaJgNqA6iE3BMVE2EHp.jpg",
+        "title": "NOVA",
+        "type": "tv"
+      },
+      {
+        "id": 95171,
+        "posterPath": "/9yjWMmYWQSDY2eelHECQcwSL816.jpg",
+        "title": "Prehistoric Planet",
+        "type": "tv"
+      },
+      {
+        "id": 68595,
+        "posterPath": "/5maYKYzWpE68ycxGh1luu4P2LOS.jpg",
+        "title": "Planet Earth II",
+        "type": "tv"
+      },
+      {
+        "id": 1044,
+        "posterPath": "/bNcNxUtZ520d5de5s78onoiSiwQ.jpg",
+        "title": "Planet Earth",
+        "type": "tv"
+      },
+      {
+        "id": 13579,
+        "posterPath": "/jiedd3kJ2Xr4y05CdFCbu0vQPiD.jpg",
+        "title": "The Blue Planet",
+        "type": "tv"
+      },
+      {
+        "id": 116156,
+        "posterPath": "/5jr6ulNc6u613cmT7di7MtfusjC.jpg",
+        "title": "Planet Earth III",
+        "type": "tv"
+      },
+      {
+        "id": 127700,
+        "posterPath": "/l9x6xh4KCgwMk9PYiosXXFGwI3a.jpg",
+        "title": "Welcome to Earth",
+        "type": "tv"
+      },
+      {
+        "id": 245782,
+        "posterPath": "/xNvSfPXty29S7SuBpvp8Thg0EJ7.jpg",
+        "title": "Secret World of Sound",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 39,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -192,7 +300,10 @@
     }
   ],
   "id": 15871,
-  "keywords": [],
+  "keywords": [
+    "shark",
+    "nature documentary"
+  ],
   "languages": [
     {
       "code": "en",
@@ -239,9 +350,18 @@
   "omdbCheckedAt": 1796965728342,
   "originalTitle": "Shark Week",
   "overview": "The Discovery Channel's Shark Week, first broadcast on July 17, 1987, is a weeklong series of feature television programs dedicated to sharks. Held annually, normally in July or August, Shark Week was originally developed to raise awareness and respect for sharks. It is the longest-running cable television programming event in history. Now broadcast in over 72 countries, Shark Week is promoted heavily via social networks like Facebook and Twitter.",
-  "popularity": 27.0133,
+  "popularity": 19.4913,
   "posterPath": "/mvFyMXZwoHKUfnXyAQNrolGvePv.jpg",
-  "rating": 7.6,
+  "primaryTrailer": {
+    "key": "kiyy-QLno3M",
+    "language": "en",
+    "name": "Shark Week is BACK with Host Jason Momoa | Shark Week 2023",
+    "official": true,
+    "publishedAt": "2023-06-20T15:07:49.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 7.7,
   "regionGaps": {
     "AE": {
       "digitalDate": "1988-07-17",
@@ -279,7 +399,7 @@
     }
   },
   "runtime": 42,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2015-01-01",
@@ -611,18 +731,24 @@
   "videos": [
     {
       "key": "kiyy-QLno3M",
+      "language": "en",
       "name": "Shark Week is BACK with Host Jason Momoa | Shark Week 2023",
       "official": true,
+      "publishedAt": "2023-06-20T15:07:49.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "b11O0lCnfaI",
+      "language": "en",
       "name": "It's A Bad Week To Be A Seal | Shark Week 2017",
       "official": false,
+      "publishedAt": "2017-06-18T12:38:10.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 18,
+  "voteCount": 19,
   "watchProviders": {
     "GB": {
       "ads": [],

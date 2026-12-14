@@ -1352,7 +1352,101 @@
     "imdbId": "tt15303180",
     "wikidataId": "Q105126687"
   },
-  "fetchedAt": 1794424086332,
+  "extra": {
+    "backdrops": [
+      "/eFARqhjbdhSAc0OlSnURivlXADk.jpg"
+    ],
+    "creators": [
+      "John de Mol"
+    ],
+    "directors": [],
+    "episodesCount": 1452,
+    "homepage": "https://www.kijk.nl/programmas/lang-leve-de-liefde",
+    "lastAirDate": "2026-11-13",
+    "networks": [
+      "SBS6",
+      "Net5"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 29173,
+        "posterPath": "/uzPQ3FvOtmMrvGsNnKPoIJuMJON.jpg",
+        "title": "House Hunters International",
+        "type": "tv"
+      },
+      {
+        "id": 62,
+        "posterPath": "/A8pSOaknOrNCPRssEyRYsHCRLZ3.jpg",
+        "title": "The Challenge",
+        "type": "tv"
+      },
+      {
+        "id": 90046,
+        "posterPath": "/jw4KDjNmpBnMd7fEjbz9qTUmKJS.jpg",
+        "title": "90 Day Fiancé: The Other Way",
+        "type": "tv"
+      },
+      {
+        "id": 73319,
+        "posterPath": "/miG0k1MGyLovjKETzhqbKs9kIdt.jpg",
+        "title": "90 Day Fiancé: Before the 90 Days",
+        "type": "tv"
+      },
+      {
+        "id": 3670,
+        "posterPath": "/xtEQVy408xsVw5ZX6Yu35pwJ1Ja.jpg",
+        "title": "Cops",
+        "type": "tv"
+      },
+      {
+        "id": 62481,
+        "posterPath": "/vY8Bep9K9oFSz0C9gnTVipfBciU.jpg",
+        "title": "Beat Bobby Flay",
+        "type": "tv"
+      },
+      {
+        "id": 40026,
+        "posterPath": "/eLtHnDXNCdBeyC5h1987C2FR3kQ.jpg",
+        "title": "Dance Moms",
+        "type": "tv"
+      },
+      {
+        "id": 517,
+        "posterPath": "/8dAOUHYn1R98IK6RiO243kLSwuV.jpg",
+        "title": "The Ultimate Fighter",
+        "type": "tv"
+      },
+      {
+        "id": 3976,
+        "posterPath": "/e4JAJ3UGBmAshXQG69uH9AgnZkp.jpg",
+        "title": "So You Think You Can Dance",
+        "type": "tv"
+      },
+      {
+        "id": 2778,
+        "posterPath": "/4S36URhKU4sBL1gC2B5UxmTlZMl.jpg",
+        "title": "Wheel of Fortune",
+        "type": "tv"
+      },
+      {
+        "id": 61575,
+        "posterPath": "/wJVDf4ZysdxhoREQIHlOM4phRNp.jpg",
+        "title": "90 Day Fiancé",
+        "type": "tv"
+      },
+      {
+        "id": 62470,
+        "posterPath": "/lEk9k3fMg5XT4ehI2fD4yNY2kGu.jpg",
+        "title": "First Dates",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 10,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -1361,29 +1455,25 @@
     }
   ],
   "id": 136166,
-  "keywords": [],
+  "keywords": [
+    "romance",
+    "dating"
+  ],
   "languages": [
     {
       "code": "nl",
-      "name": "Dutch"
+      "name": "Dutch; Flemish"
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-11-10",
-    "episodeNumber": 47,
-    "id": 8087629,
-    "name": "Episode 47",
+    "airDate": "2026-11-13",
+    "episodeNumber": 50,
+    "id": 8087633,
+    "name": "Episode 50",
     "overview": "",
     "seasonNumber": 10
   },
-  "nextEpisodeToAir": {
-    "airDate": "2026-11-11",
-    "episodeNumber": 48,
-    "id": 8087630,
-    "name": "Episode 48",
-    "overview": "",
-    "seasonNumber": 10
-  },
+  "nextEpisodeToAir": null,
   "omdb": {
     "actors": [],
     "fetchedAt": 1797051503447,
@@ -1401,8 +1491,9 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "Lang Leve de Liefde",
   "overview": "",
-  "popularity": 23.8569,
+  "popularity": 14.8427,
   "posterPath": "/4IrahA4wi3QXOf24KNKilwO6UHj.jpg",
+  "primaryTrailer": null,
   "rating": 5.2,
   "regionGaps": {
     "AE": {
@@ -1441,7 +1532,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2021-02-15",

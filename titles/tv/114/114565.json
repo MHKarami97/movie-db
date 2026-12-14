@@ -35,7 +35,7 @@
       "character": "",
       "id": 1632772,
       "name": "John Park",
-      "profilePath": "/ArACNOQ5GV7kZeN5z2zymDzGRFy.jpg"
+      "profilePath": "/49m7B9vtyQzNEWREvziVAMkTE4a.jpg"
     }
   ],
   "companies": [
@@ -53,7 +53,56 @@
   ],
   "digitalDate": "2020-12-12",
   "externalIds": {},
-  "fetchedAt": 1796307586570,
+  "extra": {
+    "backdrops": [
+      "/8B1EtJPj8aHSfwhVLwupEa1Iktx.jpg",
+      "/76p0IP7StOGMk6UV6RBpo8leTei.jpg",
+      "/7L9jCwNxS5FXkNGdSrVdCQQQi8x.jpg",
+      "/iM8MEBnclah1oYpwVNljDc9OdEj.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Kim hyung-oh",
+      "Lee Yoon-ho"
+    ],
+    "episodesCount": 272,
+    "homepage": "https://tvn.cjenm.com/ko/history/",
+    "lastAirDate": "2026-09-14",
+    "networks": [
+      "tvN"
+    ],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 9890,
+        "posterPath": "/uDkndfnwbEGeSY4YmZbTRg4U5RQ.jpg",
+        "title": "The Dick Cavett Show",
+        "type": "tv"
+      },
+      {
+        "id": 2261,
+        "posterPath": "/uSvET5YUvHNDIeoCpErrbSmasFb.jpg",
+        "title": "The Tonight Show Starring Johnny Carson",
+        "type": "tv"
+      },
+      {
+        "id": 4020,
+        "posterPath": "/1v9PXvumKXZT9AKzNjqdAADNPKS.jpg",
+        "title": "8 Out of 10 Cats",
+        "type": "tv"
+      },
+      {
+        "id": 98069,
+        "posterPath": "/kaCjmS5tyAcfCrcdKuqxQ1CwvZ9.jpg",
+        "title": "Crisis Aftermath",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 1,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -70,14 +119,6 @@
     }
   ],
   "lastEpisodeToAir": {
-    "airDate": "2026-11-30",
-    "episodeNumber": 282,
-    "id": 8208990,
-    "name": "Episode 282",
-    "overview": "",
-    "seasonNumber": 1
-  },
-  "nextEpisodeToAir": {
     "airDate": "2026-12-07",
     "episodeNumber": 283,
     "id": 8208991,
@@ -85,10 +126,12 @@
     "overview": "",
     "seasonNumber": 1
   },
+  "nextEpisodeToAir": null,
   "originalTitle": "벌거벗은 세계사",
   "overview": "",
-  "popularity": 32.1074,
+  "popularity": 29.6598,
   "posterPath": "/os1S8ncPTiM4TS9ZEg6TTHU8VdJ.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -127,7 +170,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2020-12-12",

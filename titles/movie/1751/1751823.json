@@ -60,6 +60,18 @@
       "id": 2440460,
       "name": "Salim Benmoussa",
       "profilePath": null
+    },
+    {
+      "character": "Saïd",
+      "id": 4282463,
+      "name": "Abdeslam Bounouacha",
+      "profilePath": null
+    },
+    {
+      "character": "Othman",
+      "id": 1944280,
+      "name": "Faycal Zeglat",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -86,9 +98,98 @@
   ],
   "digitalDate": null,
   "externalIds": {
-    "imdbId": "tt38264313"
+    "imdbId": "tt38264313",
+    "wikidataId": "Q142340144"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Ali Mesbahi"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 336199,
+        "posterPath": "/dZAC0ziklqOoL9MC0dfuy4JxbMU.jpg",
+        "title": "Macadam Stories",
+        "type": "movie"
+      },
+      {
+        "id": 41930,
+        "posterPath": "/7TQmoUsKYY7UP9rDfZiXyY4Fm6X.jpg",
+        "title": "Uranus",
+        "type": "movie"
+      },
+      {
+        "id": 433503,
+        "posterPath": "/5D9mvVo7nJ7YYZXoNKQiABYAR55.jpg",
+        "title": "The House of Tomorrow",
+        "type": "movie"
+      },
+      {
+        "id": 14652,
+        "posterPath": "/2pP1STSvXOv6jITKQnaZfI1xXB6.jpg",
+        "title": "Bon Voyage",
+        "type": "movie"
+      },
+      {
+        "id": 592800,
+        "posterPath": "/8okx3lSA4Fe3F0zuKpVbYnfDysH.jpg",
+        "title": "A Brother’s Love",
+        "type": "movie"
+      },
+      {
+        "id": 419459,
+        "posterPath": "/p7RVsyi67S95RyNJjX99E1MaOsA.jpg",
+        "title": "Landline",
+        "type": "movie"
+      },
+      {
+        "id": 1258181,
+        "posterPath": "/9xAYLvWZGASDKJZjt5XgvD7ugsn.jpg",
+        "title": "A Woman's Life",
+        "type": "movie"
+      },
+      {
+        "id": 43609,
+        "posterPath": "/aO4tSR7YdVUhM7QyXMRlNWNYGcg.jpg",
+        "title": "My Own Love Song",
+        "type": "movie"
+      },
+      {
+        "id": 398366,
+        "posterPath": "/9H1erM7Jkp6BLv5fELiTlngVEA2.jpg",
+        "title": "Heartstrings",
+        "type": "movie"
+      },
+      {
+        "id": 889598,
+        "posterPath": "/hQPk5oULFxeezq5Viq9SqjLoeDG.jpg",
+        "title": "An Irish Goodbye",
+        "type": "movie"
+      },
+      {
+        "id": 498249,
+        "posterPath": "/sJJWdXTi7ybxLd3mSILD7XxwYzh.jpg",
+        "title": "Bad Seeds",
+        "type": "movie"
+      },
+      {
+        "id": 172631,
+        "posterPath": "/RiUNV96HPP14OfB7ILEOe2Vj26.jpg",
+        "title": "Family Weekend",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Ali Mesbahi",
+      "François Schmitt"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -114,8 +215,9 @@
   ],
   "originalTitle": "Tanger blues",
   "overview": "",
-  "popularity": 0.9758,
+  "popularity": 1.7954,
   "posterPath": "/mXhl3INfIA4UZgKh7vl5Z3ByIot.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -141,8 +243,8 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
-  "status": "Post Production",
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "Tanger blues",

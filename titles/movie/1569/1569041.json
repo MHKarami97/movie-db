@@ -60,6 +60,24 @@
       "id": 1391945,
       "name": "Nandu",
       "profilePath": "/db5fTGCBP9hlUjqz2sPldT3jNZL.jpg"
+    },
+    {
+      "character": "",
+      "id": 1361355,
+      "name": "Sudheer Karamana",
+      "profilePath": "/iS9QP190ibnRdXdfeBpPwKMF3a8.jpg"
+    },
+    {
+      "character": "",
+      "id": 1794414,
+      "name": "Aliyar",
+      "profilePath": "/axS0z6HdjsgQSIYQYcATFNag403.jpg"
+    },
+    {
+      "character": "",
+      "id": 111669,
+      "name": "Jagadish",
+      "profilePath": "/ml3XX5bWPIdHUPvqhW2MYYZ8H7Y.jpg"
     }
   ],
   "companies": [
@@ -79,7 +97,95 @@
   "externalIds": {
     "imdbId": "tt39073009"
   },
-  "fetchedAt": 1795286075847,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Adoor Gopalakrishnan"
+    ],
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 339145,
+        "posterPath": "/zVvOHOz5848dZ5x7mGqxBWzsPmS.jpg",
+        "title": "The Girl in the Book",
+        "type": "movie"
+      },
+      {
+        "id": 28932,
+        "posterPath": "/yiqQHB0vZg9O6z7VvAefV3fSPqX.jpg",
+        "title": "F.I.S.T.",
+        "type": "movie"
+      },
+      {
+        "id": 653744,
+        "posterPath": "/tABtj9BwYVDCM69h7AK38MDgw64.jpg",
+        "title": "Sergio",
+        "type": "movie"
+      },
+      {
+        "id": 57784,
+        "posterPath": "/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "title": "Glass House: The Good Mother",
+        "type": "movie"
+      },
+      {
+        "id": 481847,
+        "posterPath": "/uXsHOFJ81VHgNdJ0NqAbGC6907f.jpg",
+        "title": "I Am Elizabeth Smart",
+        "type": "movie"
+      },
+      {
+        "id": 121791,
+        "posterPath": "/gNJzPOnQ2RBr51PdULm89b4BlLx.jpg",
+        "title": "The Attack",
+        "type": "movie"
+      },
+      {
+        "id": 32075,
+        "posterPath": "/6Wx9oZ7WUoootNLv70EDq6nyDqW.jpg",
+        "title": "A Dry White Season",
+        "type": "movie"
+      },
+      {
+        "id": 20857,
+        "posterPath": "/9RMcwwnK8a9WCt8dVlwmtNsFCg3.jpg",
+        "title": "Hardball",
+        "type": "movie"
+      },
+      {
+        "id": 418533,
+        "posterPath": "/4FuSQ9klymXIppnfNUTBg9rOEPf.jpg",
+        "title": "Three Christs",
+        "type": "movie"
+      },
+      {
+        "id": 547590,
+        "posterPath": "/6LSJL2KHUAxSjDTWA5V5Cr7sNNd.jpg",
+        "title": "El Chicano",
+        "type": "movie"
+      },
+      {
+        "id": 530956,
+        "posterPath": "/8xiV8j18GhWnnrfMGaDR0E5oOif.jpg",
+        "title": "All Day and a Night",
+        "type": "movie"
+      },
+      {
+        "id": 846956,
+        "posterPath": "/gMtIlf5hq9RwiUtq8dFdrX8aRGK.jpg",
+        "title": "Rogue Agent",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Adoor Gopalakrishnan",
+      "K.V. Mohankumar"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -95,10 +201,33 @@
       "name": "Malayalam"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Mammootty",
+      "Indrans",
+      "Grace Antony"
+    ],
+    "country": "India",
+    "director": "Adoor Gopalakrishnan",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Drama"
+    ],
+    "imdbId": "tt39073009",
+    "language": "Malayalam",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZWU5ODk2YmQtYzM2YS00MzBkLWE4YWItYzU3MDU5MzAyOGIzXkEyXkFqcGc@._V1_SX300.jpg",
+    "writers": [
+      "Adoor Gopalakrishnan",
+      "K.V. Mohankumar"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "പദയാത്ര",
-  "overview": "",
-  "popularity": 1.2931,
-  "posterPath": "/iYHKS5AgfzAulkFWEPraUO7pkbr.jpg",
+  "overview": "It is the story of an individual's experiments with truth - a doctor who wants to live an ethical life in his profession and also as a human being. Dr Devadas comes from a poor family. His widowed mother had to put up with a lot of struggles to educate him and make him a doctor. True to his humble beginnings and struggles in life.",
+  "popularity": 0.9585,
+  "posterPath": "/AgFM1BxXqTDMD453y9w7A9w8ZZz.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -123,9 +252,9 @@
     }
   },
   "releaseDates": {},
-  "runtime": 113,
-  "schemaVersion": 2,
-  "status": "Post Production",
+  "runtime": 114,
+  "schemaVersion": 5,
+  "status": "Released",
   "tagline": "",
   "theatricalDate": null,
   "title": "Padayaatra",

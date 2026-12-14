@@ -53,7 +53,99 @@
     "imdbId": "tt42744104",
     "instagramId": "ilcuorerubato.ilfilm"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/1n0vALCDPh3M2NFk9THKZgoVhoC.jpg"
+    ],
+    "budget": 400,
+    "creators": [],
+    "directors": [
+      "Alessandra Carlesi"
+    ],
+    "networks": [],
+    "posters": [
+      "/tZfOQE9KksuXf4v9mBDXsMlBqpw.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 614292,
+        "posterPath": "/k2NTmlJkdHhEZtKGQhQz5ovozAB.jpg",
+        "title": "Bad Tales",
+        "type": "movie"
+      },
+      {
+        "id": 574436,
+        "posterPath": "/7fcIdggCiqoz3vddPhb9TkHlEYC.jpg",
+        "title": "Piranhas",
+        "type": "movie"
+      },
+      {
+        "id": 833420,
+        "posterPath": "/Ak0AM4lpmmkUkT0kXmRdjjxfa7h.jpg",
+        "title": "A Chiara",
+        "type": "movie"
+      },
+      {
+        "id": 202960,
+        "posterPath": "/3auviYvP6IpcD1oqqDHfqaHfGP4.jpg",
+        "title": "uwantme2killhim?",
+        "type": "movie"
+      },
+      {
+        "id": 14882,
+        "posterPath": "/gHu64aEbNpkKM8Hh2NFDu45y3B6.jpg",
+        "title": "Hounddog",
+        "type": "movie"
+      },
+      {
+        "id": 66092,
+        "posterPath": "/AcumdxTlCtFBQXDjsIsiy1VyjpX.jpg",
+        "title": "I Never Promised You a Rose Garden",
+        "type": "movie"
+      },
+      {
+        "id": 283698,
+        "posterPath": "/pSLlzA8bJWaLjrm7F7IAhJiHNVi.jpg",
+        "title": "Hungry Hearts",
+        "type": "movie"
+      },
+      {
+        "id": 571473,
+        "posterPath": "/4ogeHK6bHctmkJ4y2Bc1fAIEed9.jpg",
+        "title": "5 Is the Perfect Number",
+        "type": "movie"
+      },
+      {
+        "id": 541660,
+        "posterPath": "/yAogxeovs5HpzhD4UbrDsSybtp7.jpg",
+        "title": "Loro",
+        "type": "movie"
+      },
+      {
+        "id": 1473635,
+        "posterPath": "/1o0FTRrtcPFboam4pZRbkwPnDTX.jpg",
+        "title": "Things We Don't Say",
+        "type": "movie"
+      },
+      {
+        "id": 58658,
+        "posterPath": "/4QnOjIUR58Yficc6fuJtrJFPKOJ.jpg",
+        "title": "The Day of the Owl",
+        "type": "movie"
+      },
+      {
+        "id": 24653,
+        "posterPath": "/2ubdrvMHcRTFzkUdmSIuvupLqRS.jpg",
+        "title": "The Consequences of Love",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Alessandra Carlesi"
+    ]
+  },
+  "fetchedAt": 1797651064994,
   "gapDays": null,
   "genres": [
     {
@@ -62,7 +154,10 @@
     }
   ],
   "id": 1696391,
-  "keywords": [],
+  "keywords": [
+    "adolescenza",
+    "drammatico"
+  ],
   "languages": [
     {
       "code": "it",
@@ -71,8 +166,9 @@
   ],
   "originalTitle": "Il Cuore Rubato se ami muori",
   "overview": "",
-  "popularity": 0.5933,
+  "popularity": 0.489,
   "posterPath": "/tZfOQE9KksuXf4v9mBDXsMlBqpw.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -98,7 +194,7 @@
   },
   "releaseDates": {},
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "In Production",
   "tagline": "",
   "theatricalDate": null,

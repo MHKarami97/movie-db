@@ -60,6 +60,18 @@
       "id": 88161,
       "name": "Debbi Morgan",
       "profilePath": "/5uet40J3x2pLCxdqC07RjNHTzvH.jpg"
+    },
+    {
+      "character": "Horace",
+      "id": 10212,
+      "name": "Ricco Ross",
+      "profilePath": "/uXnxQldNApoiTJMecHA5xbi222S.jpg"
+    },
+    {
+      "character": "Officer Alex",
+      "id": 2057166,
+      "name": "Bryan Tanaka",
+      "profilePath": "/yQazvMlE19m6y7V3MKtK5nAolfY.jpg"
     }
   ],
   "companies": [
@@ -72,7 +84,7 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2024-10-24",
@@ -84,7 +96,7 @@
         "name": "King in Play",
         "overview": "In the wake of the FBI raid, an immunity deal pits the Bellaries against each other. Meanwhile, Kimmie and Horace celebrate a fragile victory.",
         "stillPath": "/aEQHj1iEyA6rQWrYHX5ea1f4Hep.jpg",
-        "voteAverage": 7.8
+        "voteAverage": 7.2
       },
       {
         "airDate": "2026-08-27",
@@ -148,7 +160,117 @@
     "imdbId": "tt31260386",
     "wikidataId": "Q125499461"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/ywJcUIMTCjstPLvvyIiPWP3G3m3.jpg",
+      "/tJ3ebJHyycPZsV5HHFJY6CP7K7t.jpg",
+      "/aO8H4aKLUhVDwDclY8fKJidS3qj.jpg",
+      "/9VDWWadz0XTs1haWoTUHNYXRvue.jpg",
+      "/jWQxvQqIbnAESQNILZ5A8VHs32K.jpg",
+      "/aroFy8iPGV4rgrKeHbEYzrXSYrC.jpg",
+      "/ogB7MP3MEzIF8FYYeVLjmEVUzIJ.jpg",
+      "/nsuNxvyUs8F7jOxoDQVd1o4V4Fa.jpg"
+    ],
+    "certification": "TV-MA",
+    "creators": [
+      "Tyler Perry"
+    ],
+    "directors": [],
+    "episodesCount": 40,
+    "homepage": "https://www.netflix.com/title/81764523",
+    "lastAirDate": "2026-08-27",
+    "networks": [
+      "Netflix"
+    ],
+    "posters": [
+      "/i98Jl46WBpK7ymttNOakowtNuFF.jpg",
+      "/aYbUeaqayiU490OVASJa1cQv7h9.jpg",
+      "/adVTMdgUUjyfB2qmy6uEKONxG2K.jpg",
+      "/2kpOIMXJroijiImJTFyIqefKeAI.jpg",
+      "/lMvNE2tcs7cjH5uxnL8jccjxBFg.jpg",
+      "/ancJIFSLdN9IhxQnqtgcj4NXN0I.jpg",
+      "/6f3B6sZT6O2jUez6HBRTMfwtaPz.jpg",
+      "/cyxZ8cWxlD4X9RcZXfMjuQNkuGb.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 133174,
+        "posterPath": "/99ld1qIW343tT9RTjmlQ5CJubsa.jpg",
+        "title": "All the Queen's Men",
+        "type": "tv"
+      },
+      {
+        "id": 15280,
+        "posterPath": "/pLeD1RyX4bdSWRpv8S6gqxlMlAg.jpg",
+        "title": "Satisfaction",
+        "type": "tv"
+      },
+      {
+        "id": 71715,
+        "posterPath": "/wpgg6G3UHXepH2Zgpt4W60d6gxR.jpg",
+        "title": "Good Girls",
+        "type": "tv"
+      },
+      {
+        "id": 68735,
+        "posterPath": "/lLmHKFEWnbzIVHay54VLF8FwiJM.jpg",
+        "title": "Ice",
+        "type": "tv"
+      },
+      {
+        "id": 100575,
+        "posterPath": "/c2sBZga1A6cQnKfsDjSXddhmkad.jpg",
+        "title": "Tyler Perry's Ruthless",
+        "type": "tv"
+      },
+      {
+        "id": 226174,
+        "posterPath": "/6kEAVyhalzv4HCAfnLfXUcF3nQZ.jpg",
+        "title": "Matlock",
+        "type": "tv"
+      },
+      {
+        "id": 64836,
+        "posterPath": "/qnXx9TMHCfOHgEZ5vv76pPmIwTS.jpg",
+        "title": "Good Behavior",
+        "type": "tv"
+      },
+      {
+        "id": 153657,
+        "posterPath": "/ge5gFKCO6m7MuGyjwjoGvqo2q2m.jpg",
+        "title": "Bosch: Legacy",
+        "type": "tv"
+      },
+      {
+        "id": 244447,
+        "posterPath": "/iKL02GmejLCGBJr7XHU82vvqA1C.jpg",
+        "title": "The Hunting Wives",
+        "type": "tv"
+      },
+      {
+        "id": 64387,
+        "posterPath": "/vkXG4uqXQVwfwmE6CUSPFvz6MLn.jpg",
+        "title": "The Girlfriend Experience",
+        "type": "tv"
+      },
+      {
+        "id": 65817,
+        "posterPath": "/tKFUwmue5g45rthZOyYWd7l931y.jpg",
+        "title": "The Deuce",
+        "type": "tv"
+      },
+      {
+        "id": 138455,
+        "posterPath": "/gXxY9JQOXFBmedggz2fu5YKjIm.jpg",
+        "title": "Fatal Attraction",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 3,
+    "writers": []
+  },
+  "fetchedAt": 1797885701552,
   "gapDays": null,
   "genres": [
     {
@@ -157,7 +279,11 @@
     }
   ],
   "id": 246246,
-  "keywords": [],
+  "keywords": [
+    "business",
+    "entrepreneur",
+    "sex work"
+  ],
   "languages": [
     {
       "code": "en",
@@ -197,9 +323,18 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "Beauty in Black",
   "overview": "زمانی که یک خانواده ثروتمند و از هم پاشیده در پس پرده یک امپراتوری لوازم آرایشی و نقشه شوم قاچاق انسان سر راه یک رقاصه سبز می‌شوند، سرنوشت او تغییر می‌کند.",
-  "popularity": 22.5151,
-  "posterPath": "/xKk4bFCCpZ9tvjUykvvMYLSBnjo.jpg",
-  "rating": 8.5,
+  "popularity": 16.5041,
+  "posterPath": "/i98Jl46WBpK7ymttNOakowtNuFF.jpg",
+  "primaryTrailer": {
+    "key": "0dclNQV71-k",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2024-09-24T12:00:00.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 8.4,
   "regionGaps": {
     "AE": {
       "digitalDate": "2024-10-24",
@@ -237,7 +372,7 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2024-10-24",
@@ -276,18 +411,24 @@
   "videos": [
     {
       "key": "0dclNQV71-k",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2024-09-24T12:00:00.000Z",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "KxEvEcwgL-I",
+      "language": "en",
       "name": "Official Teaser",
       "official": true,
+      "publishedAt": "2024-09-12T15:00:22.000Z",
+      "size": 1080,
       "type": "Teaser"
     }
   ],
-  "voteCount": 334,
+  "voteCount": 339,
   "watchProviders": {
     "AE": {
       "ads": [],

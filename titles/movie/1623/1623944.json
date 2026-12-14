@@ -48,7 +48,100 @@
   "countries": [],
   "digitalDate": null,
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/48jzBQE9cdFq6NHFmiefoExew6F.jpg"
+    ],
+    "budget": 1148,
+    "creators": [],
+    "directors": [
+      "Malcolm Gari Love Owens"
+    ],
+    "networks": [],
+    "posters": [
+      "/oYKUDK6BvDX4wg2VX9zIin2bFWh.jpg",
+      "/8IEBi5cpilFpij213y6R5fWxnG0.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 422619,
+        "posterPath": "/nTd0PBJkA1HLM9yImDnRZDzGAwb.jpg",
+        "title": "Jonathan",
+        "type": "movie"
+      },
+      {
+        "id": 976720,
+        "posterPath": "/etvK8ni1adjXU8obDpdUxTTQT6n.jpg",
+        "title": "Vesper",
+        "type": "movie"
+      },
+      {
+        "id": 1023915,
+        "posterPath": "/l67ir3kU53FYd6Vjwhqrkih1H1P.jpg",
+        "title": "2073",
+        "type": "movie"
+      },
+      {
+        "id": 441183,
+        "posterPath": "/zbQQrOclR6G4r3T3EuOjp0f6VG9.jpg",
+        "title": "Light of My Life",
+        "type": "movie"
+      },
+      {
+        "id": 315620,
+        "posterPath": "/6dQv1PfE654y3uaA7jW2tIyEEUV.jpg",
+        "title": "Doctor Who: A Christmas Carol",
+        "type": "movie"
+      },
+      {
+        "id": 893086,
+        "posterPath": "/mXJ2xI7B0Z9WxDjyv18anPsOxeE.jpg",
+        "title": "The Good Neighbor",
+        "type": "movie"
+      },
+      {
+        "id": 1319951,
+        "posterPath": "/uSi5qNogYZDjvqOk4TeVeUghCWD.jpg",
+        "title": "40 Acres",
+        "type": "movie"
+      },
+      {
+        "id": 932420,
+        "posterPath": "/h89INyaoH16CdlT7q7BtKikIFRy.jpg",
+        "title": "Code 8 Part II",
+        "type": "movie"
+      },
+      {
+        "id": 846956,
+        "posterPath": "/gMtIlf5hq9RwiUtq8dFdrX8aRGK.jpg",
+        "title": "Rogue Agent",
+        "type": "movie"
+      },
+      {
+        "id": 1143128,
+        "posterPath": "/aKrwq3HeyFcl5MXb7tcsileoF9I.jpg",
+        "title": "Omni Loop",
+        "type": "movie"
+      },
+      {
+        "id": 13856,
+        "posterPath": "/5oGxZ9Itu8buWnB15p6sri3zh9n.jpg",
+        "title": "Special",
+        "type": "movie"
+      },
+      {
+        "id": 317182,
+        "posterPath": "/a5XHo7MQgX3V7nNlEnl5gwZURDL.jpg",
+        "title": "Doctor Who: Last Christmas",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Malcolm Gari Love Owens"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -61,7 +154,9 @@
     }
   ],
   "id": 1623944,
-  "keywords": [],
+  "keywords": [
+    "found footage"
+  ],
   "languages": [
     {
       "code": "en",
@@ -70,8 +165,17 @@
   ],
   "originalTitle": "Applause",
   "overview": "Two teenagers encounter a rock that gives them the power to switch places with the clap of their hands. However, one of the boys struggles with bullying, relationship issues, and sexual identity as he tries to navigate the world as a young adolescent.",
-  "popularity": 0.1916,
+  "popularity": 1.0944,
   "posterPath": "/oYKUDK6BvDX4wg2VX9zIin2bFWh.jpg",
+  "primaryTrailer": {
+    "key": "XXKDeNBUko0",
+    "language": "en",
+    "name": "Applause | Teaser Trailer",
+    "official": false,
+    "publishedAt": "2026-07-21",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -101,7 +205,7 @@
     }
   },
   "runtime": 106,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Post Production",
   "tagline": "Life can be upended with a simple clap of your hands.",
   "theatricalDate": null,
@@ -111,8 +215,11 @@
   "videos": [
     {
       "key": "XXKDeNBUko0",
+      "language": "en",
       "name": "Applause | Teaser Trailer",
       "official": false,
+      "publishedAt": "2026-07-21",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

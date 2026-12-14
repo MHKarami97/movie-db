@@ -71,7 +71,104 @@
     "instagramId": "bearcavefilm",
     "wikidataId": "Q137004397"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/frsonlLS5QyySO8CK4CyRPOdkRP.jpg",
+      "/lxBUSMs1svgpWn1yKJPN82d1N5g.jpg",
+      "/7lDvhwBCiOGJv4wnDvD4BE8x648.jpg",
+      "/rLuimNvCuU5wBJWzcqlonlQbyMk.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Stergios Dinopoulos",
+      "Krysianna Papadakis"
+    ],
+    "networks": [],
+    "posters": [
+      "/mjPIT3q6Av9WdKmLuyaDdYugy6d.jpg",
+      "/uFDgbTwdFfmNIjcPdPa7gwiLUIQ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 30072,
+        "posterPath": "/12z5oCy4s3GBOUrNCWvcKYBK4eI.jpg",
+        "title": "Possession",
+        "type": "movie"
+      },
+      {
+        "id": 361475,
+        "posterPath": "/6TZ4H3iOHcpWr9zmClps3jZGhQV.jpg",
+        "title": "Departure",
+        "type": "movie"
+      },
+      {
+        "id": 607217,
+        "posterPath": "/a8jfnsl5NQO2vz9Ml3bqRVOrgae.jpg",
+        "title": "A Merry Christmas Match",
+        "type": "movie"
+      },
+      {
+        "id": 137321,
+        "posterPath": "/sdmHGy9c92SjAhz1h05TSLfnnAj.jpg",
+        "title": "Winter's Tale",
+        "type": "movie"
+      },
+      {
+        "id": 25208,
+        "posterPath": "/xWjoiGvFZPXuBi93reGblvDHIax.jpg",
+        "title": "The Caveman's Valentine",
+        "type": "movie"
+      },
+      {
+        "id": 70417,
+        "posterPath": "/4zVDQ8F0QVS3BP5fTmguR3RQJxK.jpg",
+        "title": "Borrowed Hearts",
+        "type": "movie"
+      },
+      {
+        "id": 302528,
+        "posterPath": "/x496Ip0weJYfsEX23eNyzG4MjXV.jpg",
+        "title": "Remember",
+        "type": "movie"
+      },
+      {
+        "id": 51245,
+        "posterPath": "/pEh8Dz0bNnwULHXbZPhD84vtaM2.jpg",
+        "title": "Inseparable",
+        "type": "movie"
+      },
+      {
+        "id": 14834,
+        "posterPath": "/8gmdToawg8gaSe9yWZjQ10v7noL.jpg",
+        "title": "Not Easily Broken",
+        "type": "movie"
+      },
+      {
+        "id": 686142,
+        "posterPath": "/ouwKjq9SshrAzb2KIwa057O2I6N.jpg",
+        "title": "The Lost Husband",
+        "type": "movie"
+      },
+      {
+        "id": 788933,
+        "posterPath": "/47q3c4Srk0QB1BclgbKBlznvUYO.jpg",
+        "title": "Nobody Has to Know",
+        "type": "movie"
+      },
+      {
+        "id": 364733,
+        "posterPath": "/cXyObe5aB63ueOndEXxXabgAvIi.jpg",
+        "title": "Blind",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Stergios Dinopoulos",
+      "Krysianna Papadakis"
+    ]
+  },
+  "fetchedAt": 1797453661367,
   "gapDays": null,
   "genres": [
     {
@@ -88,7 +185,9 @@
     }
   ],
   "id": 1518731,
-  "keywords": [],
+  "keywords": [
+    "lgbt"
+  ],
   "languages": [
     {
       "code": "el",
@@ -97,8 +196,17 @@
   ],
   "originalTitle": "Αρκουδότρυπα",
   "overview": "Set in the Greek mountain village of Tirna, Bearcave follows Argyro, a badass farmer, and her best friend Anneta, the village \"it\" girl and local manicurist. Once Anneta admits that she's pregnant and planning to leave town with her lame cop boyfriend, Argyro challenges Anneta to embark on an adventure to find the mystical bear cave. Before Argyro has a chance to confess her own love, Anneta leaves for her new life in the big city. Argyro is left broken. Meanwhile, in her new home with her clingy mother-in-law, Anneta quickly realizes her destiny lies elsewhere.",
-  "popularity": 1.0387,
+  "popularity": 1.2187,
   "posterPath": "/mjPIT3q6Av9WdKmLuyaDdYugy6d.jpg",
+  "primaryTrailer": {
+    "key": "SQQGxmHX4Bc",
+    "language": "en",
+    "name": "Αρκουδότρυπα (Bearcave) Trailer | GR Subs | Cinobo",
+    "official": false,
+    "publishedAt": "2026-04-22",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 7.1,
   "regionGaps": {
     "AE": {
@@ -131,7 +239,7 @@
     }
   },
   "runtime": 121,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -141,11 +249,14 @@
   "videos": [
     {
       "key": "SQQGxmHX4Bc",
+      "language": "en",
       "name": "Αρκουδότρυπα (Bearcave) Trailer | GR Subs | Cinobo",
       "official": false,
+      "publishedAt": "2026-04-22",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 6,
+  "voteCount": 7,
   "watchProviders": {}
 }

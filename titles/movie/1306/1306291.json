@@ -56,7 +56,101 @@
     "imdbId": "tt38970702",
     "wikidataId": "Q138009165"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/1WVVqnO9Zz7S4T87Ly5at3WHiC.jpg",
+      "/d0EYBx6bbvgrL1yHyy0thd3Cwcg.jpg",
+      "/f7eMEO2RT5hi4VaV26XiPsqMBIl.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Martin Provost"
+    ],
+    "networks": [],
+    "posters": [
+      "/tzskjFMOVPGtWpsRSgJYZAyHm61.jpg",
+      "/fptLmJUlm2QN3MeEuiudysTaxJC.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1000603,
+        "posterPath": "/7abkBKQ65ktmLus53D8d9BVEDvp.jpg",
+        "title": "The Small Victories",
+        "type": "movie"
+      },
+      {
+        "id": 1192195,
+        "posterPath": "/4oe6zYFrbVuKT5VFkuKD4WdMQ6G.jpg",
+        "title": "Riviera Revenge",
+        "type": "movie"
+      },
+      {
+        "id": 712150,
+        "posterPath": "/i2G0QrM10xCkrJmzgky53DlNjn2.jpg",
+        "title": "The Speech",
+        "type": "movie"
+      },
+      {
+        "id": 574861,
+        "posterPath": "/fzXjaN6CpJ9qD4nBcGYrfSlOIoH.jpg",
+        "title": "No Filter",
+        "type": "movie"
+      },
+      {
+        "id": 250349,
+        "posterPath": "/f6qSHIFvo2NhvlbAi8WBehd4Xne.jpg",
+        "title": "Barbecue",
+        "type": "movie"
+      },
+      {
+        "id": 1158616,
+        "posterPath": "/bQDjUA3Yol0Rwux2BCAyt4YYfyg.jpg",
+        "title": "Guess Who's Calling!",
+        "type": "movie"
+      },
+      {
+        "id": 64567,
+        "posterPath": "/tD8zVuSpIfUSjmEZ0UXBeOU9Va8.jpg",
+        "title": "Dead Tired",
+        "type": "movie"
+      },
+      {
+        "id": 91739,
+        "posterPath": "/kDUEegV4P8odhUTjHE2e2kWMZo3.jpg",
+        "title": "Much Ado About Nothing",
+        "type": "movie"
+      },
+      {
+        "id": 44269,
+        "posterPath": "/qDVRDQOvM4aE4UgxMFlS94WvoEo.jpg",
+        "title": "All That Glitters",
+        "type": "movie"
+      },
+      {
+        "id": 67420,
+        "posterPath": "/b1upysXG6WkdH9b6EzGPJWq9b6S.jpg",
+        "title": "The Troubles of Alfred",
+        "type": "movie"
+      },
+      {
+        "id": 18628,
+        "posterPath": "/rQkeFyDIm9f8Oj6MsmlIxShOfu2.jpg",
+        "title": "Very Happy Alexander",
+        "type": "movie"
+      },
+      {
+        "id": 399896,
+        "posterPath": "/24X7BJzbgjYWKZBIsajJuR5ec5G.jpg",
+        "title": "Class Rank",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Martin Provost"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -72,12 +166,34 @@
       "name": "French"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Hélène Alexandridis",
+      "Carole Bouquet",
+      "Emmanuelle Devos"
+    ],
+    "country": "France",
+    "director": "Martin Provost",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt38970702",
+    "language": "French",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTM1MjAzODUyNl5BMl5BanBnXkFtZTcwNzAxNzczNA@@._V1_QL75_UX280_CR0,0,280,280_.jpg",
+    "released": "25 Nov 2026",
+    "writers": [
+      "Martin Provost"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "Demain, je tombe amoureux",
   "overview": "On the eve of retirement, Émile delivers one final lesson about love and literature, urging his students to become the poets of their own lives. But is he still in love himself? Unable to answer, he returns home only to discover that his wife has left him. Émile must now live by the very words he’s been preaching, and thanks to unexpected encounters his life is turned upside down, helping him to reinvent himself.",
-  "popularity": 2.0452,
+  "popularity": 1.555,
   "posterPath": "/aNrEs6UErVCo6vLYQ2mBwetjiTx.jpg",
   "primaryTrailer": null,
-  "rating": 6.4,
+  "rating": 6.3,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -102,7 +218,7 @@
   },
   "releaseDates": {},
   "runtime": 114,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -120,6 +236,6 @@
       "type": "Clip"
     }
   ],
-  "voteCount": 8,
+  "voteCount": 9,
   "watchProviders": {}
 }

@@ -60,6 +60,18 @@
       "id": 1325518,
       "name": "Delphine Roussel",
       "profilePath": "/6rKuZCHLga5X26kWoVoFFdxPlqc.jpg"
+    },
+    {
+      "character": "James",
+      "id": 3295739,
+      "name": "Ivano DiCaro",
+      "profilePath": null
+    },
+    {
+      "character": "Steph",
+      "id": 4206901,
+      "name": "Hannah Bennett",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -85,7 +97,109 @@
     "imdbId": "tt33042320",
     "wikidataId": "Q141566607"
   },
-  "fetchedAt": 1796965654073,
+  "extra": {
+    "backdrops": [
+      "/3JYc1SBLQoX7FWNfsqHiH6EcHhn.jpg",
+      "/6IBDTzOZMcKIiTzNrcvK5Qdh9Fm.jpg",
+      "/frLRY2G4Xe6FkHJst1iH5jxsPXN.jpg",
+      "/guFtu81XgzLSnz1orLFpAXwyJ6Z.jpg",
+      "/nizklUX2pBoI1ge6UfKB0dsYAp4.jpg",
+      "/vHB9kBdp2u02eC7nHp19ZTu9w4e.jpg",
+      "/qCmlCtOJIF86KNKWaawrvnQhvXr.jpg",
+      "/iN0UT5vwqI5jTbc1mdG2jbCKAGf.jpg"
+    ],
+    "collection": "In a Violent Nature Collection",
+    "creators": [],
+    "directors": [
+      "Nate Wilson",
+      "Chris Nash"
+    ],
+    "networks": [],
+    "posters": [
+      "/scxO00Kj3JglUyKYODEywmRM9fx.jpg",
+      "/ytzbLthi3S1gcmfS2KrSBZA81FX.jpg",
+      "/nwLVTpxGr6464nMjwpTFecvW94Y.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1134048,
+        "posterPath": "/qZseaOw1BgLkJsfiEmNpS1KhH8d.jpg",
+        "title": "Marshmallow",
+        "type": "movie"
+      },
+      {
+        "id": 9728,
+        "posterPath": "/9kukTSlgFgXnQGdpcHvHcpTDiUc.jpg",
+        "title": "Friday the 13th Part III",
+        "type": "movie"
+      },
+      {
+        "id": 9725,
+        "posterPath": "/92rGctBMTv4uaSlIBVnhz01kRWL.jpg",
+        "title": "Friday the 13th Part 2",
+        "type": "movie"
+      },
+      {
+        "id": 13567,
+        "posterPath": "/icRAuGsmXl62Ns0qrTuo9uiP6U1.jpg",
+        "title": "Sleepaway Camp",
+        "type": "movie"
+      },
+      {
+        "id": 24124,
+        "posterPath": "/d8as1GtCAhlc5rirarnUUd85gJA.jpg",
+        "title": "The Burning",
+        "type": "movie"
+      },
+      {
+        "id": 4488,
+        "posterPath": "/uGGpnWHOmWTARVN9wbC1nPxNgps.jpg",
+        "title": "Friday the 13th",
+        "type": "movie"
+      },
+      {
+        "id": 10225,
+        "posterPath": "/6vdUpHvkspQonXBdWcLWW5ciEPJ.jpg",
+        "title": "Jason Lives - Friday the 13th Part VI",
+        "type": "movie"
+      },
+      {
+        "id": 11281,
+        "posterPath": "/3nX5HHGgOKaVMxXwMLT9DHO1Ne6.jpg",
+        "title": "Halloween II",
+        "type": "movie"
+      },
+      {
+        "id": 28090,
+        "posterPath": "/NWeLUBpxn7lcMpCPvnTGmtHwmj.jpg",
+        "title": "Maniac Cop 2",
+        "type": "movie"
+      },
+      {
+        "id": 616820,
+        "posterPath": "/q06saepaXeBdkMibuN4R2fXmgIw.jpg",
+        "title": "Halloween Ends",
+        "type": "movie"
+      },
+      {
+        "id": 11675,
+        "posterPath": "/lqLXUm3oK59sGJKRH2Zjj2m3iMg.jpg",
+        "title": "Halloween H20: 20 Years Later",
+        "type": "movie"
+      },
+      {
+        "id": 39982,
+        "posterPath": "/sHzea0SEqS0sAm9qxwIciXuXnTZ.jpg",
+        "title": "Just Before Dawn",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Chris Nash"
+    ]
+  },
+  "fetchedAt": 1797248046574,
   "gapDays": null,
   "genres": [
     {
@@ -98,7 +212,19 @@
     }
   ],
   "id": 1321883,
-  "keywords": [],
+  "keywords": [
+    "summer camp",
+    "gore",
+    "sequel",
+    "murder",
+    "serial killer",
+    "camp",
+    "slasher",
+    "summer",
+    "counselor",
+    "death",
+    "camp counselor"
+  ],
   "languages": [
     {
       "code": "en",
@@ -129,7 +255,7 @@
   "omdbCheckedAt": 1797217435345,
   "originalTitle": "In a Violent Nature: Part 2",
   "overview": "Johnny heads to a summer camp, where he crosses paths with a young, outcast camper who is forced to spend the night with his counselor sister and her friends at their annual end-of-season party",
-  "popularity": 2.3699,
+  "popularity": 5.9082,
   "posterPath": "/scxO00Kj3JglUyKYODEywmRM9fx.jpg",
   "primaryTrailer": {
     "key": "1nnW2jBOZEs",
@@ -170,7 +296,7 @@
     }
   },
   "runtime": 88,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2027-02-12",

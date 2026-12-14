@@ -60,6 +60,60 @@
       "id": 4338635,
       "name": "Ben Winkler",
       "profilePath": "/8wcs6uKPogPOlEkxFFUJLE1cPc4.jpg"
+    },
+    {
+      "character": "Johann",
+      "id": 1730944,
+      "name": "Dominik Warta",
+      "profilePath": "/zI3VmTfdKwjCIqXLVi3YQrILfif.jpg"
+    },
+    {
+      "character": "Otto Hartwig",
+      "id": 49842,
+      "name": "Maximilian Simonischek",
+      "profilePath": "/7Oqa4RQJkdqxhwAgrWLrEpuAqSH.jpg"
+    },
+    {
+      "character": "Rosa",
+      "id": 1818233,
+      "name": "Fanny Altenburger",
+      "profilePath": "/rPIIFsonbT6LZHcT7hQvBqp1YFH.jpg"
+    },
+    {
+      "character": "Almuth Hartwig",
+      "id": 1950082,
+      "name": "Marlene Hauser",
+      "profilePath": "/c9QbkR2AdhWomy0nGYKT8yhaRNV.jpg"
+    },
+    {
+      "character": "Grandfather",
+      "id": 49175,
+      "name": "Franz Buchrieser",
+      "profilePath": "/ga156qrb6x7kupHBojE1jNHGRsw.jpg"
+    },
+    {
+      "character": "Sarah",
+      "id": 2425860,
+      "name": "Lea Freund",
+      "profilePath": "/2xGrDd8nOniSFqOvr3LcvzBELfs.jpg"
+    },
+    {
+      "character": "Inspektor Hainbichler",
+      "id": 586675,
+      "name": "Martin Weinek",
+      "profilePath": "/hlJp5fREaPUUYPqsWqKys1aQ5MG.jpg"
+    },
+    {
+      "character": "School Boy",
+      "id": 5492602,
+      "name": "Daniel Hasler",
+      "profilePath": null
+    },
+    {
+      "character": "Pepe",
+      "id": 5492603,
+      "name": "Moritz Hohlrieder",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -98,7 +152,101 @@
     "imdbId": "tt27764052",
     "wikidataId": "Q134273707"
   },
-  "fetchedAt": 1797133407017,
+  "extra": {
+    "backdrops": [
+      "/6YBh6ZYVHqnIfC7hbA9RljPZpPE.jpg",
+      "/rTGgxZ0ZOmXZmhQYgvtI41kLhYX.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Norbert Lechner"
+    ],
+    "networks": [],
+    "posters": [
+      "/aDBxY4Wn4idqFK5wYIwplbPQsEt.jpg",
+      "/siHVSp7n6nYrP2zx3F5IN78ggZB.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 581518,
+        "posterPath": "/k9GJufkrzJkvWmgLNHeVc3wz3T6.jpg",
+        "title": "When Hitler Stole Pink Rabbit",
+        "type": "movie"
+      },
+      {
+        "id": 430446,
+        "posterPath": "/oucoXiLsc07YryywgjddmU3YoDV.jpg",
+        "title": "Come Sunday",
+        "type": "movie"
+      },
+      {
+        "id": 493483,
+        "posterPath": "/7qmeZlLSBkQ34AtfeoaF7usnfRr.jpg",
+        "title": "In the Aisles",
+        "type": "movie"
+      },
+      {
+        "id": 88875,
+        "posterPath": "/hFGpoV5hDewXyBvjd44ajO58Sxw.jpg",
+        "title": "The Effect of Gamma Rays on Man-in-the-Moon Marigolds",
+        "type": "movie"
+      },
+      {
+        "id": 565348,
+        "posterPath": "/y2nzyAsOufAhqEEhsr0ArTCQBPz.jpg",
+        "title": "Adopt a Highway",
+        "type": "movie"
+      },
+      {
+        "id": 29989,
+        "posterPath": "/lRKQ0CXJF1cIO1kc2XqdWptbaAX.jpg",
+        "title": "Skin",
+        "type": "movie"
+      },
+      {
+        "id": 423891,
+        "posterPath": "/8NZrtqOfHb5f29WI5ycOk90Ivuk.jpg",
+        "title": "Sound of Christmas",
+        "type": "movie"
+      },
+      {
+        "id": 500245,
+        "posterPath": "/nR478Q3qVSQLMpUcHIjwHf4q5Mz.jpg",
+        "title": "The German Lesson",
+        "type": "movie"
+      },
+      {
+        "id": 467433,
+        "posterPath": "/4DwBNsU23aI3A83Mtpj2QDmmXAH.jpg",
+        "title": "A Question of Faith",
+        "type": "movie"
+      },
+      {
+        "id": 380075,
+        "posterPath": "/1nq8Q278MsQOVDtjGzVqgW9Nn5H.jpg",
+        "title": "Fog in August",
+        "type": "movie"
+      },
+      {
+        "id": 28932,
+        "posterPath": "/yiqQHB0vZg9O6z7VvAefV3fSPqX.jpg",
+        "title": "F.I.S.T.",
+        "type": "movie"
+      },
+      {
+        "id": 159389,
+        "posterPath": "/3FF9YFuVvh5t393NxfME47wxqrZ.jpg",
+        "title": "TalhotBlond",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Katrin Milhahn",
+      "Antonia Rothe-Liermann"
+    ]
+  },
+  "fetchedAt": 1797326384233,
   "gapDays": null,
   "genres": [
     {
@@ -114,9 +262,39 @@
       "name": "German"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Silas John",
+      "Annika Benzin",
+      "Marie Jung"
+    ],
+    "awards": "5 wins & 6 nominations total",
+    "country": "Austria, Luxembourg, Germany",
+    "director": "Norbert Lechner",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Family",
+      "Fantasy",
+      "History"
+    ],
+    "imdbId": "tt27764052",
+    "imdbRating": 7,
+    "imdbVotes": 91,
+    "language": "German",
+    "plot": "Twelve-year-old Karli is helping his parents renovate an old grand hotel. He discovers that he can travel back in time there and ends up in 1938. He befriends a Jewish girl and learns of the dangers that lie ahead",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTcyZTc1Y2MtZDkxYi00YTU2LThhMTctZmNkMTYzZWU0NGU2XkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "released": "12 Mar 2026",
+    "runtimeMinutes": 96,
+    "writers": [
+      "Katrin Milhahn",
+      "Antonia Rothe-Liermann"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Das geheime Stockwerk",
   "overview": "When 12-year-old Karli moves to an old hotel in the Alps, he discovers an elevator that harbors a secret – it’s a magical time portal that transports him back to 1938! There, he befriends Hannah, a spirited Jewish girl, and Georg, a shoeshine boy. But when Georg is falsely accused of stealing, the children must solve a mystery case hidden within the hotel’s walls, all while the shadow of Nazi Germany begins to grow around them.",
-  "popularity": 0.9901,
+  "popularity": 0.7681,
   "posterPath": "/aDBxY4Wn4idqFK5wYIwplbPQsEt.jpg",
   "primaryTrailer": null,
   "rating": 6.6,
@@ -148,7 +326,7 @@
     }
   },
   "runtime": 96,
-  "schemaVersion": 3,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

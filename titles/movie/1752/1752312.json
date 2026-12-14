@@ -60,6 +60,18 @@
       "id": 945003,
       "name": "Carmen Disa Gutiérrez",
       "profilePath": "/mO47IIksoroOBClGu8JmNpQxSEb.jpg"
+    },
+    {
+      "character": "Máximo Tapia",
+      "id": 66904,
+      "name": "Alejandro Trejo",
+      "profilePath": "/uW8LQotVaWRFJl7mSNFr0GvMFQ0.jpg"
+    },
+    {
+      "character": "Colomba",
+      "id": 941639,
+      "name": "Tamara Acosta",
+      "profilePath": "/o7vPwaqwDNojUvaHVcrOjfJ6GAB.jpg"
     }
   ],
   "companies": [
@@ -89,7 +101,95 @@
   "externalIds": {
     "imdbId": "tt39518280"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [
+      "Sebastián Schindel"
+    ],
+    "homepage": "https://www.bfdistribution.cl/pelicula/papi-ricky-la-pelicula/",
+    "networks": [],
+    "posters": [],
+    "recommendations": [
+      {
+        "id": 1400336,
+        "posterPath": "/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
+        "title": "Focker In-Law",
+        "type": "movie"
+      },
+      {
+        "id": 615904,
+        "posterPath": "/ko1JVbGj4bT8IhCWqjBQ6ZtF2t.jpg",
+        "title": "Marry Me",
+        "type": "movie"
+      },
+      {
+        "id": 1073170,
+        "posterPath": "/liVS0KJMviz4iOfbrZkLqdCzBIp.jpg",
+        "title": "Zoey 102",
+        "type": "movie"
+      },
+      {
+        "id": 1321439,
+        "posterPath": "/A0KRoR842OgNByCfw9iFHbWoeR9.jpg",
+        "title": "The Wrong Paris",
+        "type": "movie"
+      },
+      {
+        "id": 7942,
+        "posterPath": "/2MZNPXJquIG8OcwajiR8YkCr7ak.jpg",
+        "title": "Run Fatboy Run",
+        "type": "movie"
+      },
+      {
+        "id": 11846,
+        "posterPath": "/bU7HzJbJpY5OiLdqWhKSqGPtYii.jpg",
+        "title": "Father of the Bride",
+        "type": "movie"
+      },
+      {
+        "id": 800301,
+        "posterPath": "/uJJYCo87r6qtsaTRENatoYuE9pI.jpg",
+        "title": "What's Love Got to Do with It?",
+        "type": "movie"
+      },
+      {
+        "id": 36515,
+        "posterPath": "/fEKnwl4m8DRn7MkAqWIt6RN2y67.jpg",
+        "title": "The Prince & Me 4: The Elephant Adventure",
+        "type": "movie"
+      },
+      {
+        "id": 2611,
+        "posterPath": "/rfHLYKddffTEfPbnXNrp8Oc4Owj.jpg",
+        "title": "Only the Lonely",
+        "type": "movie"
+      },
+      {
+        "id": 706510,
+        "posterPath": "/p0aJ42yUp5pS4MdPKP69VRZ2Gkp.jpg",
+        "title": "Desperados",
+        "type": "movie"
+      },
+      {
+        "id": 166879,
+        "posterPath": "/quw2cNXialcL4PIirf38w98d7Si.jpg",
+        "title": "One Small Hitch",
+        "type": "movie"
+      },
+      {
+        "id": 431093,
+        "posterPath": "/bZKpuVXmYu6gaprjfkOdvlvY5Z9.jpg",
+        "title": "Everybody Loves Somebody",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Sebastian Arrau"
+    ]
+  },
+  "fetchedAt": 1797697475048,
   "gapDays": null,
   "genres": [
     {
@@ -102,18 +202,42 @@
     }
   ],
   "id": 1752312,
-  "keywords": [],
+  "keywords": [
+    "fiancé",
+    "wedding",
+    "father daughter relationship",
+    "based on tv series"
+  ],
   "languages": [
     {
       "code": "es",
       "name": "Spanish"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Belén Soto",
+      "María Elena Swett",
+      "Jorge Zabaleta"
+    ],
+    "country": "Chile",
+    "director": "Sebastián Schindel",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Comedy"
+    ],
+    "imdbId": "tt39518280",
+    "released": "27 Aug 2026",
+    "writers": [],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "Papi Ricky: La Película",
   "overview": "Alicia returns to Chile to introduce her future husband, an eccentric young Spanish hipster who embodies modernity. His arrival causes a family upheaval, and the clash with the conservative Papi Ricky and the irreverent Catrala leads both parents to put aside their old differences and unite around a common goal: stopping their daughter’s wedding.",
-  "popularity": 1.2346,
+  "popularity": 0.8692,
   "posterPath": "/y0EhzwaNnpMezpIDNoBcRCoAhMN.jpg",
-  "rating": 7.6,
+  "primaryTrailer": null,
+  "rating": 7.8,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -138,7 +262,7 @@
   },
   "releaseDates": {},
   "runtime": 93,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -146,6 +270,6 @@
   "translations": {},
   "type": "movie",
   "videos": [],
-  "voteCount": 20,
+  "voteCount": 25,
   "watchProviders": {}
 }

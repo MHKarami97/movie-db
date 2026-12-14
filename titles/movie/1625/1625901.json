@@ -60,6 +60,60 @@
       "id": 2124768,
       "name": "Spencer Graham",
       "profilePath": "/a80ih4VKRZVxxFqrQl6DyIKufbv.jpg"
+    },
+    {
+      "character": "Reporter",
+      "id": 1888344,
+      "name": "Mi-Jung Lee",
+      "profilePath": "/tX5OdJzSusxwYShVCJitn4jrF32.jpg"
+    },
+    {
+      "character": "Burrows",
+      "id": 63566,
+      "name": "Michael Adamthwaite",
+      "profilePath": "/J9R1DkSkmGDioXJmHIMg5Vt8pb.jpg"
+    },
+    {
+      "character": "Beverley",
+      "id": 2802803,
+      "name": "Shyinne Anastacio",
+      "profilePath": "/r9u3WrXwma4ElFxFexv4G3DAJSl.jpg"
+    },
+    {
+      "character": "Barry",
+      "id": 79151,
+      "name": "Dean Marshall",
+      "profilePath": "/che3C6ZnOAGQimCgXWIZwnf56iW.jpg"
+    },
+    {
+      "character": "Jasmine",
+      "id": 6425683,
+      "name": "Harmela",
+      "profilePath": null
+    },
+    {
+      "character": "Keisha",
+      "id": 6425688,
+      "name": "Théa Funk",
+      "profilePath": null
+    },
+    {
+      "character": "Beth",
+      "id": 3342198,
+      "name": "Shanna Giannozio",
+      "profilePath": null
+    },
+    {
+      "character": "Desultory Teen",
+      "id": 5884600,
+      "name": "Valen Peyton",
+      "profilePath": null
+    },
+    {
+      "character": "Older Woman",
+      "id": 2825476,
+      "name": "Cheryl Swan",
+      "profilePath": null
     }
   ],
   "companies": [
@@ -82,14 +136,107 @@
   "countries": [
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": null,
   "externalIds": {
     "imdbId": "tt39444441"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/micCchBozENNYpBYl5kIJPlAowi.jpg"
+    ],
+    "creators": [],
+    "directors": [
+      "Elisabeth Röhm"
+    ],
+    "networks": [],
+    "posters": [
+      "/wyu5CdFptyz7ZxmgwcHMMhR5tt0.jpg",
+      "/fxna4trh2evQfRTqi2W5vpNhuf5.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 451156,
+        "posterPath": "/gKyvJ8u2US61pHR56C2DoVbwnu.jpg",
+        "title": "Infidelity in Suburbia",
+        "type": "movie"
+      },
+      {
+        "id": 1027497,
+        "posterPath": "/ra2UvHNvZ1oaneSa96I48G4sQ9N.jpg",
+        "title": "Hello",
+        "type": "movie"
+      },
+      {
+        "id": 673247,
+        "posterPath": "/mRCTWh1xd7BPorZmETnjzQVaj8W.jpg",
+        "title": "The Neighbor in the Window",
+        "type": "movie"
+      },
+      {
+        "id": 951368,
+        "posterPath": "/2OOYNZLKjdX8Z5KNyz7zZnHmodJ.jpg",
+        "title": "Your Boyfriend Is Mine",
+        "type": "movie"
+      },
+      {
+        "id": 665702,
+        "posterPath": "/xl2f13jqCdHdzVhL2d0Xn6L10WF.jpg",
+        "title": "Secrets at the Lake",
+        "type": "movie"
+      },
+      {
+        "id": 729269,
+        "posterPath": "/78FSyBCA8BVAK3FsO1s6mTanRz7.jpg",
+        "title": "Sleeping with Danger",
+        "type": "movie"
+      },
+      {
+        "id": 375846,
+        "posterPath": "/hlJSkTnCZsotjOJjAA5jrdckH0o.jpg",
+        "title": "Bad Sister",
+        "type": "movie"
+      },
+      {
+        "id": 328480,
+        "posterPath": "/7FP3ot6HCmer086DGZNPDCCaJEj.jpg",
+        "title": "Kept Woman",
+        "type": "movie"
+      },
+      {
+        "id": 283384,
+        "posterPath": "/kqJGIh2mZVwTD20GeDVTUNOwd5p.jpg",
+        "title": "The Calling",
+        "type": "movie"
+      },
+      {
+        "id": 1130276,
+        "posterPath": "/7AfBMebJS8mEtSV5ymdxEPpgvXb.jpg",
+        "title": "Succubus",
+        "type": "movie"
+      },
+      {
+        "id": 537138,
+        "posterPath": "/2BiYPKnlaRzWnaWzvqPeu5B1bvn.jpg",
+        "title": "Twisted",
+        "type": "movie"
+      },
+      {
+        "id": 591889,
+        "posterPath": "/27cG7edsJRdi7STQSC5HsunxuvY.jpg",
+        "title": "Mommy Would Never Hurt You",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Miriam Van Emst",
+      "David Weaver"
+    ]
+  },
+  "fetchedAt": 1797565041235,
   "gapDays": null,
   "genres": [
     {
@@ -109,11 +256,45 @@
       "name": "English"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Shyinne Anastacio",
+      "Princess Davis",
+      "Spencer Graham"
+    ],
+    "country": "Canada",
+    "director": "Elisabeth Röhm",
+    "fetchedAt": 1797453698632,
+    "genres": [
+      "Thriller"
+    ],
+    "imdbId": "tt39444441",
+    "imdbRating": 6.8,
+    "imdbVotes": 30,
+    "language": "English",
+    "plot": "A divorcee reenters the dating pool by creating an online profile, but when her match displays unsettling behavior and a series of women from the same dating site go missing, she must save herself from becoming the next victim.",
+    "released": "14 Feb 2026",
+    "writers": [
+      "Miriam Van Emst",
+      "David Weaver"
+    ],
+    "year": "2026"
+  },
+  "omdbCheckedAt": 1797453698632,
   "originalTitle": "The Dating App Killer: The Monica White Story",
   "overview": "A divorcee reenters the dating pool by creating an online profile, but when her match displays unsettling behavior and a series of women from the same dating site go missing, she must save herself from becoming the next victim.",
-  "popularity": 1.5031,
+  "popularity": 2.2494,
   "posterPath": "/wyu5CdFptyz7ZxmgwcHMMhR5tt0.jpg",
-  "rating": 7.1,
+  "primaryTrailer": {
+    "key": "LzQZYgEbWgw",
+    "language": "en",
+    "name": "Trailer",
+    "official": true,
+    "publishedAt": "2026-02-06",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 6.8,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -142,7 +323,7 @@
     }
   },
   "runtime": 86,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -152,12 +333,15 @@
   "videos": [
     {
       "key": "LzQZYgEbWgw",
+      "language": "en",
       "name": "Trailer",
       "official": true,
+      "publishedAt": "2026-02-06",
+      "size": 1080,
       "type": "Trailer"
     }
   ],
-  "voteCount": 8,
+  "voteCount": 9,
   "watchProviders": {
     "US": {
       "ads": [],

@@ -64,7 +64,97 @@
   "externalIds": {
     "imdbId": "tt4837090"
   },
-  "fetchedAt": 1796691946649,
+  "extra": {
+    "backdrops": [],
+    "certification": "PG-13",
+    "creators": [],
+    "directors": [
+      "George Pan Andreas"
+    ],
+    "networks": [],
+    "posters": [
+      "/xLohASMD57zk4ocE0JHUt0uubeH.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1469354,
+        "posterPath": "/6TNFZnJ5CU0uFQxGaO9dbqriiI7.jpg",
+        "title": "Border Hunters",
+        "type": "movie"
+      },
+      {
+        "id": 763788,
+        "posterPath": "/8RqdjlPjyN59FnMkw5nnpaRXJde.jpg",
+        "title": "Dangerous",
+        "type": "movie"
+      },
+      {
+        "id": 1093995,
+        "posterPath": "/gKNxccXBO8lAyLIxE9R6kmVI3C2.jpg",
+        "title": "Chief of Station",
+        "type": "movie"
+      },
+      {
+        "id": 931642,
+        "posterPath": "/gCOSDDyN0qA8rGoVwsZc72v3RuZ.jpg",
+        "title": "Lights Out",
+        "type": "movie"
+      },
+      {
+        "id": 949484,
+        "posterPath": "/tLdUPi2h6LGmF5foza0a5PXtQRr.jpg",
+        "title": "Hounds of War",
+        "type": "movie"
+      },
+      {
+        "id": 1024127,
+        "posterPath": "/x5AreOAgkTBzUSL58o4jsYortw2.jpg",
+        "title": "King of Killers",
+        "type": "movie"
+      },
+      {
+        "id": 1472951,
+        "posterPath": "/8Cw8GF9wG63kF8pRRXwOx2kXGt.jpg",
+        "title": "Infiltrate",
+        "type": "movie"
+      },
+      {
+        "id": 1293167,
+        "posterPath": "/uk8pshFgFLbwRrGb7xxBKAh0qBA.jpg",
+        "title": "Exit Protocol",
+        "type": "movie"
+      },
+      {
+        "id": 1208561,
+        "posterPath": "/tZRypLd2SU3Eeqg5tD5cwkk5CdL.jpg",
+        "title": "Art of Eight Limbs",
+        "type": "movie"
+      },
+      {
+        "id": 1094974,
+        "posterPath": "/xNLiMNyFzKTL9PVIEulG55Hei8j.jpg",
+        "title": "Take Cover",
+        "type": "movie"
+      },
+      {
+        "id": 1093994,
+        "posterPath": "/puffdkze3GZmQHu2Hy8t1XdOYtM.jpg",
+        "title": "One Ranger",
+        "type": "movie"
+      },
+      {
+        "id": 531503,
+        "posterPath": "/weAvkxl0dnPevIKD8fwHjiOi6tc.jpg",
+        "title": "Point Blank",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "George Pan Andreas"
+    ]
+  },
+  "fetchedAt": 1797784764722,
   "gapDays": null,
   "genres": [
     {
@@ -77,12 +167,50 @@
     }
   ],
   "id": 927711,
-  "keywords": [],
+  "keywords": [
+    "secret agent",
+    "matador (bullfighter)"
+  ],
   "languages": [],
+  "omdb": {
+    "actors": [
+      "George Pan Andreas",
+      "Eric Roberts",
+      "Dominique Swain"
+    ],
+    "country": "United States",
+    "director": "George Pan Andreas",
+    "fetchedAt": 1797565095603,
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "imdbId": "tt4837090",
+    "imdbVotes": 23,
+    "language": "English",
+    "plot": "Three young boys, from different parts of the world, had a big dream to become matadors. One of them, later on, got picked up by CIA and became one of their top agents.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMWFmOTZlMGEtYWYwZC00MzM5LTlmODAtOGU3YTE2YjZiMzljXkEyXkFqcGdeQXVyNjk0NzAzMDk@._V1_SX300.jpg",
+    "released": "07 Jan 2017",
+    "runtimeMinutes": 119,
+    "writers": [
+      "George Pan Andreas"
+    ],
+    "year": "2017"
+  },
+  "omdbCheckedAt": 1797565095603,
   "originalTitle": "The Matadors",
   "overview": "Three young boys, from different parts of the world, had a big dream to become matadors. One of them, later on, got picked up by CIA and became one of their top agents.",
-  "popularity": 1.3691,
+  "popularity": 1.6822,
   "posterPath": "/xLohASMD57zk4ocE0JHUt0uubeH.jpg",
+  "primaryTrailer": {
+    "key": "b-QIZmXsgAM",
+    "language": "en",
+    "name": "The Matadors - Official Trailer (HD)",
+    "official": false,
+    "publishedAt": "2016-12-21T19:12:06.000Z",
+    "size": 1080,
+    "type": "Trailer"
+  },
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -112,7 +240,7 @@
     }
   },
   "runtime": 119,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": "2026-12-11",
@@ -122,8 +250,11 @@
   "videos": [
     {
       "key": "b-QIZmXsgAM",
+      "language": "en",
       "name": "The Matadors - Official Trailer (HD)",
       "official": false,
+      "publishedAt": "2016-12-21T19:12:06.000Z",
+      "size": 1080,
       "type": "Trailer"
     }
   ],

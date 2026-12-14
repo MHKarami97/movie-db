@@ -37,7 +37,94 @@
   "externalIds": {
     "imdbId": "tt32801071"
   },
-  "fetchedAt": 1795588308335,
+  "extra": {
+    "backdrops": [
+      "/jaVa5D37DCkF3EptbRBOhBECvTS.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "networks": [],
+    "posters": [
+      "/enUJNpSXTnLqPD8r1F5e7FW0cTo.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 704264,
+        "posterPath": "/9NBBkdxH0TjQEBSN2AzeE1sgsF9.jpg",
+        "title": "Primal: Tales of Savagery",
+        "type": "movie"
+      },
+      {
+        "id": 74037,
+        "posterPath": "/jMThfUmAEsA0K1rZIjW3dqRXv2q.jpg",
+        "title": "Nezha Conquers the Dragon King",
+        "type": "movie"
+      },
+      {
+        "id": 21290,
+        "posterPath": "/lJJ5ePSlmx3BZ8jFPndboIA60iH.jpg",
+        "title": "Strings",
+        "type": "movie"
+      },
+      {
+        "id": 980431,
+        "posterPath": "/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
+        "title": "Avatar Aang: The Last Airbender",
+        "type": "movie"
+      },
+      {
+        "id": 795607,
+        "posterPath": "/g9SQCIGHDqol11QcymtDqMI7SCp.jpg",
+        "title": "Green Snake",
+        "type": "movie"
+      },
+      {
+        "id": 256766,
+        "posterPath": "/wZzMbYDomCgj6LUN1b33ha7BiGh.jpg",
+        "title": "Heavenly Sword",
+        "type": "movie"
+      },
+      {
+        "id": 789708,
+        "posterPath": "/3vm7LOe7DhkiA7umBhslQy9MdkY.jpg",
+        "title": "Hilda and the Mountain King",
+        "type": "movie"
+      },
+      {
+        "id": 47759,
+        "posterPath": "/vBHI9QjQyCyJP7EtqoGweahTU8S.jpg",
+        "title": "The Monkey King: Uproar in Heaven",
+        "type": "movie"
+      },
+      {
+        "id": 839033,
+        "posterPath": "/23WCoDo6wzBfzbX7BGTNwVUqZfi.jpg",
+        "title": "The Lord of the Rings: The War of the Rohirrim",
+        "type": "movie"
+      },
+      {
+        "id": 270764,
+        "posterPath": "/ypr5VQZUAGd1eY2HU08aJhx9Kzl.jpg",
+        "title": "Spider-Man: The Return of the Green Goblin",
+        "type": "movie"
+      },
+      {
+        "id": 595172,
+        "posterPath": "/vtfsNxAsDHElFvYHUc9Khwqg17Y.jpg",
+        "title": "The Pilgrim's Progress",
+        "type": "movie"
+      },
+      {
+        "id": 12180,
+        "posterPath": "/iJQfixW818LUdSXlCDL3JZm0S0g.jpg",
+        "title": "Star Wars: The Clone Wars",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": []
+  },
+  "fetchedAt": 1797528693621,
   "gapDays": null,
   "genres": [
     {
@@ -54,17 +141,44 @@
     }
   ],
   "id": 1598732,
-  "keywords": [],
+  "keywords": [
+    "完美世界"
+  ],
   "languages": [
     {
       "code": "zh",
       "name": "Chinese"
     }
   ],
+  "omdb": {
+    "actors": [
+      "Jinwen Chen",
+      "Liu Qing"
+    ],
+    "country": "China",
+    "fetchedAt": 1797326434323,
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "imdbId": "tt32801071",
+    "imdbRating": 8.7,
+    "imdbVotes": 7,
+    "language": "Mandarin, Chinese",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDJkOGVjYzItMDhhOS00NDUxLTkyODEtYjlhOTU5OGQ4M2FkXkEyXkFqcGc@._V1_SX300.jpg",
+    "released": "14 Sep 2024",
+    "writers": [
+      "Dong Chen"
+    ],
+    "year": "2024–"
+  },
+  "omdbCheckedAt": 1797326434323,
   "originalTitle": "完美世界剧场版 九劫焚天",
   "overview": "The story centers on the final war of the Immortal Ancient Era. Ancestral Sacrifice Liu Shen steps up, leading all in search of hope. Desolate Heavenly Emperor Shi Hao sends a drop of true blood. It transforms into a clone, reversing time to Immortal Ancient. Through life-and-death bonds, he seeks the ultimate way to root out darkness. The great calamity of darkness descends. The finale of Immortal Ancient begins.",
-  "popularity": 2.1532,
+  "popularity": 2.1894,
   "posterPath": "/AuIkNEpyPcuMWl9gr3JpbvUk02g.jpg",
+  "primaryTrailer": null,
   "rating": 7,
   "regionGaps": {
     "AE": {
@@ -94,7 +208,7 @@
     }
   },
   "runtime": 99,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,

@@ -1,8 +1,19 @@
 {
   "backdropPath": "/COfOeNQghUqMehoUA9tmWIuaFd.jpg",
   "cast": [],
-  "companies": [],
-  "countries": [],
+  "companies": [
+    {
+      "id": 156841,
+      "logoPath": "/2guBgRdiyHg9KLJmPT5VTZO2iFG.png",
+      "name": "Laud People"
+    }
+  ],
+  "countries": [
+    {
+      "code": "DK",
+      "name": "Denmark"
+    }
+  ],
   "digitalDate": "2026-03-03",
   "episodes": {
     "1": [
@@ -67,7 +78,99 @@
     ]
   },
   "externalIds": {},
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/COfOeNQghUqMehoUA9tmWIuaFd.jpg",
+      "/hmkYw2ulupgjjfblmYG2nSlrJsd.jpg",
+      "/ArKpd88WuTEM4RyqUDR1QeA5JUR.jpg"
+    ],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 7,
+    "lastAirDate": "2026-04-07",
+    "networks": [],
+    "posters": [
+      "/gvURGHyVj1Y0SASPHm3tI2rx1qC.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 4498,
+        "posterPath": "/7P7vi7RIn5qthQAZrOBIu8zA3pg.jpg",
+        "title": "Top Gear",
+        "type": "tv"
+      },
+      {
+        "id": 102905,
+        "posterPath": "/3wY1EwinwrtpNZCwFmpDHZ5ISaK.jpg",
+        "title": "History 101",
+        "type": "tv"
+      },
+      {
+        "id": 15948,
+        "posterPath": "/ne1Juoh8EBRELP5TnhasNRFxovJ.jpg",
+        "title": "Deadly Women",
+        "type": "tv"
+      },
+      {
+        "id": 110818,
+        "posterPath": "/guk68CC6hiDKtHm8LUB9tnHXCHc.jpg",
+        "title": "Earth at Night in Colour",
+        "type": "tv"
+      },
+      {
+        "id": 316992,
+        "posterPath": "/MPN0glmZV3JnZfmXtKF32SRhDD.jpg",
+        "title": "World War II with Tom Hanks",
+        "type": "tv"
+      },
+      {
+        "id": 4199,
+        "posterPath": "/su1CZwwZ7lx2RQvBIsijOcoXV9s.jpg",
+        "title": "MegaStructures",
+        "type": "tv"
+      },
+      {
+        "id": 69763,
+        "posterPath": "/zkKBSwq8ViK88rNT1QSzQaaA4vu.jpg",
+        "title": "Mind Field",
+        "type": "tv"
+      },
+      {
+        "id": 1292,
+        "posterPath": "/kH4NDOUagtj0J5hau95QGBcy4FQ.jpg",
+        "title": "How Do They Do It?",
+        "type": "tv"
+      },
+      {
+        "id": 4994,
+        "posterPath": "/8R9gswhn3Cpul7dmjMpLv4aPYrK.jpg",
+        "title": "Biography",
+        "type": "tv"
+      },
+      {
+        "id": 335536,
+        "posterPath": "/mdtpJEWW1j5Ns7bIcbw1UeIdvhp.jpg",
+        "title": "TYSON",
+        "type": "tv"
+      },
+      {
+        "id": 103465,
+        "posterPath": "/UcbjmltlDTxoZvTSPbQtUBeZEo.jpg",
+        "title": "Into the Unknown: Making Frozen II",
+        "type": "tv"
+      },
+      {
+        "id": 83181,
+        "posterPath": "/15ZXGHIk3nFBqCRCEKVHMO7oINI.jpg",
+        "title": "Eli Roth's History of Horror",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 2,
+    "writers": []
+  },
+  "fetchedAt": 1797964737711,
   "gapDays": null,
   "genres": [
     {
@@ -101,8 +204,9 @@
   },
   "originalTitle": "Megafamilierne",
   "overview": "In this documentary series, we follow four Danish families with between seven and thirteen children. They invite viewers right into their everyday lives, filled with love, chaos, logistics, and compromises — but also laughter, unity, and strong family bonds. We’re there as lunchboxes are prepared in stacks, gym bags are packed, and careers, finances, playdates, birthdays, colds, and relationships all have to fit into a day with the same number of hours as any other family.",
-  "popularity": 0.0553,
+  "popularity": 0.2086,
   "posterPath": "/gvURGHyVj1Y0SASPHm3tI2rx1qC.jpg",
+  "primaryTrailer": null,
   "rating": 10,
   "regionGaps": {
     "AE": {
@@ -141,8 +245,16 @@
     }
   },
   "runtime": null,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
+    {
+      "airDate": "2026-12-17",
+      "episodeCount": 1,
+      "name": "Specials",
+      "overview": "",
+      "posterPath": null,
+      "seasonNumber": 0
+    },
     {
       "airDate": "2026-03-03",
       "episodeCount": 6,

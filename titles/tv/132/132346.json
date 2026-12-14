@@ -5,7 +5,7 @@
       "character": "Self - Presenter",
       "id": 220812,
       "name": "Ruben Nicolai",
-      "profilePath": "/j3OldVkvw2PAurpbg25NM2zsJ8U.jpg"
+      "profilePath": "/dSS3nRsa6WwdCMSpqMq2Y7ZVllv.jpg"
     },
     {
       "character": "Self - Panelist",
@@ -24,6 +24,12 @@
       "id": 1892931,
       "name": "Buddy Vedder",
       "profilePath": "/kiqB4k8BQ9RweZd6pTzcBZInhyN.jpg"
+    },
+    {
+      "character": "Self - Panelist",
+      "id": 1821065,
+      "name": "Monica Geuze",
+      "profilePath": "/txGS8NuuDFoLsuphwrqZFUYNUxO.jpg"
     }
   ],
   "companies": [],
@@ -109,7 +115,100 @@
     "imdbId": "tt11050916",
     "wikidataId": "Q69031059"
   },
-  "fetchedAt": 1795640243421,
+  "extra": {
+    "backdrops": [],
+    "creators": [],
+    "directors": [],
+    "episodesCount": 69,
+    "homepage": "https://www.rtl.nl/programma/5243930/masked-singer",
+    "lastAirDate": "2026-01-09",
+    "networks": [
+      "RTL 4"
+    ],
+    "posters": [
+      "/5DAbKqOomgyk4Zt2ntS6tissct2.jpg",
+      "/9eYDb8c28vO78GgWFgigVkmZK9C.jpg",
+      "/7SbuGARF83rhpCZoaW72tk7Kump.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 8514,
+        "posterPath": "/5uJqA1IwhY1z9MEyGWBOiMiKODp.jpg",
+        "title": "RuPaul's Drag Race",
+        "type": "tv"
+      },
+      {
+        "id": 67482,
+        "posterPath": "/9UlMrxgchiajwNzJXosGOTmtx3h.jpg",
+        "title": "RuPaul's Drag Race All Stars",
+        "type": "tv"
+      },
+      {
+        "id": 70940,
+        "posterPath": "/nc94tVWyvQWW9z6jDBllRUJ5ftQ.jpg",
+        "title": "The Boulet Brothers' Dragula",
+        "type": "tv"
+      },
+      {
+        "id": 84910,
+        "posterPath": "/sT0TpxenCsghbRZ7NiEJg2ubzZx.jpg",
+        "title": "The Masked Singer",
+        "type": "tv"
+      },
+      {
+        "id": 39614,
+        "posterPath": "/dLfTwqgw948vgD1NbBVeyonhKN4.jpg",
+        "title": "The Voice UK",
+        "type": "tv"
+      },
+      {
+        "id": 94038,
+        "posterPath": "/ksANjHUK5BqZU5OP2ngMSuosfQr.jpg",
+        "title": "Canada's Drag Race",
+        "type": "tv"
+      },
+      {
+        "id": 2778,
+        "posterPath": "/4S36URhKU4sBL1gC2B5UxmTlZMl.jpg",
+        "title": "Wheel of Fortune",
+        "type": "tv"
+      },
+      {
+        "id": 92611,
+        "posterPath": "/rGKdb9afwZSPSAZ2jN2SMf9tthQ.jpg",
+        "title": "RuPaul's Drag Race UK",
+        "type": "tv"
+      },
+      {
+        "id": 38409,
+        "posterPath": "/NPVbPCoLmpq99rJ6O1xrBxfXKs.jpg",
+        "title": "RuPaul's Drag Race: UNTUCKED",
+        "type": "tv"
+      },
+      {
+        "id": 155431,
+        "posterPath": "/aVDyuOULmPFAMvTTfZnUr8GDcWa.jpg",
+        "title": "RuPaul's Drag Race UK vs The World",
+        "type": "tv"
+      },
+      {
+        "id": 37678,
+        "posterPath": "/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
+        "title": "The Voice",
+        "type": "tv"
+      },
+      {
+        "id": 98888,
+        "posterPath": "/pIoGY1RxiXATrkoTDtSEQ9ODQGl.jpg",
+        "title": "RuPaul's Secret Celebrity Drag Race",
+        "type": "tv"
+      }
+    ],
+    "reviews": [],
+    "seasonsCount": 8,
+    "writers": []
+  },
+  "fetchedAt": 1797824167782,
   "gapDays": null,
   "genres": [
     {
@@ -118,7 +217,11 @@
     }
   ],
   "id": 132346,
-  "keywords": [],
+  "keywords": [
+    "drag queen",
+    "game show",
+    "music"
+  ],
   "languages": [
     {
       "code": "nl",
@@ -163,8 +266,9 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "The Masked Singer",
   "overview": "The Masked Singer is a Dutch reality singing competition television series based on the Masked Singer franchise which originated from the South Korean version of the show King of Mask Singer.",
-  "popularity": 7.5431,
-  "posterPath": "/9eYDb8c28vO78GgWFgigVkmZK9C.jpg",
+  "popularity": 3.6773,
+  "posterPath": "/5DAbKqOomgyk4Zt2ntS6tissct2.jpg",
+  "primaryTrailer": null,
   "rating": 8.3,
   "regionGaps": {
     "AE": {
@@ -203,7 +307,7 @@
     }
   },
   "runtime": 88,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "seasons": [
     {
       "airDate": "2020-12-31",
@@ -266,7 +370,7 @@
       "episodeCount": 9,
       "name": "Season 7",
       "overview": "",
-      "posterPath": "/6aP67CcgbBbzS4BrTlDOLud4Vbm.jpg",
+      "posterPath": "/5DAbKqOomgyk4Zt2ntS6tissct2.jpg",
       "seasonNumber": 7
     },
     {
@@ -274,7 +378,7 @@
       "episodeCount": 9,
       "name": "Season 8",
       "overview": "",
-      "posterPath": null,
+      "posterPath": "/5DAbKqOomgyk4Zt2ntS6tissct2.jpg",
       "seasonNumber": 8
     }
   ],

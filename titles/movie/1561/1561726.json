@@ -20,16 +20,88 @@
       "profilePath": "/sO3BOoXM8UseOJr7Ba0q0jgGbRV.jpg"
     },
     {
-      "character": "",
+      "character": "Bruno",
+      "id": 6696,
+      "name": "Mark Ivanir",
+      "profilePath": "/1kxGAsP4YRiR7LgmlM9KgtekMLk.jpg"
+    },
+    {
+      "character": "Bartoli",
+      "id": 113603,
+      "name": "Philippe Uchan",
+      "profilePath": "/sBfrwOm7wgJgitDdhLX6zHPYKR1.jpg"
+    },
+    {
+      "character": "Mo",
+      "id": 1558158,
+      "name": "Foëd Amara",
+      "profilePath": "/vQRiS6bnYnwEsYFPXKBoqHGAbVM.jpg"
+    },
+    {
+      "character": "Jay's Mother",
+      "id": 123611,
+      "name": "Élisabeth Vitali",
+      "profilePath": "/2hydpVewqqe3fxbubCMm365gYVV.jpg"
+    },
+    {
+      "character": "Benjy",
+      "id": 3746086,
+      "name": "Jonas Bachan",
+      "profilePath": "/nbEtdd3ynDIzLNDYSUTx4cBqTPu.jpg"
+    },
+    {
+      "character": "Giulio",
+      "id": 3967451,
+      "name": "Andrea Logiudice",
+      "profilePath": "/pKd0tnUS2wUZ2zFYmUfaETCWcBU.jpg"
+    },
+    {
+      "character": "Control Operator #2",
       "id": 1489824,
       "name": "Eliott Margueron",
       "profilePath": "/bXXHdRf9NBXHlA0OBlROZgolaMp.jpg"
     },
     {
-      "character": "Professor",
-      "id": 6298806,
-      "name": "Barbara Lo Gaglio",
+      "character": "Control Operator #3",
+      "id": 3743584,
+      "name": "Ike Zacsongo-Joseph",
+      "profilePath": "/436HoOgbA6ucGgc3MRhzdIio06X.jpg"
+    },
+    {
+      "character": "Control Operator #4",
+      "id": 1367830,
+      "name": "Nicolas Phongpheth",
+      "profilePath": "/r2p1iTwRYHSPB0e6VUow96CKR3i.jpg"
+    },
+    {
+      "character": "Birthday Boy",
+      "id": 2971924,
+      "name": "Livio Pacella",
+      "profilePath": "/6pEYIxmvDaGHdFiE30qv8xNhZKM.jpg"
+    },
+    {
+      "character": "Mister Midwest",
+      "id": 1093379,
+      "name": "Daniel McVicar",
+      "profilePath": "/iKRt7y2NL8yo1mKSUklnPb16v2i.jpg"
+    },
+    {
+      "character": "Misses Midwest",
+      "id": 1688120,
+      "name": "Doris von Thury",
+      "profilePath": "/zNJMIkAdra7y2N99mosJ1SslV0b.jpg"
+    },
+    {
+      "character": "Louvre Guard #1",
+      "id": 6692517,
+      "name": "Laure Franchet d'Espèrey",
       "profilePath": null
+    },
+    {
+      "character": "Louvre Guard #2",
+      "id": 4616951,
+      "name": "Giacomo Henri Dossi",
+      "profilePath": "/9LoHfy3QLGx5ByCFiIOxqpqzCcN.jpg"
     },
     {
       "character": "French Spook Officer",
@@ -38,10 +110,34 @@
       "profilePath": "/hbNAiy6lw4yKb1oA5hFvSANVP6b.jpg"
     },
     {
-      "character": "Bruno's Bodyguard",
-      "id": 1684040,
-      "name": "Srbo Markovic",
-      "profilePath": "/pYtUeefoM9CN78S0gRc6K6BUgUd.jpg"
+      "character": "Italian Special Force Officer",
+      "id": 3786218,
+      "name": "Alvise Rigo",
+      "profilePath": "/qwlBBDhDwbDl3lfn1mCGsMvpJJp.jpg"
+    },
+    {
+      "character": "Professor",
+      "id": 6298806,
+      "name": "Barbara Lo Gaglio",
+      "profilePath": "/ih4Wve4dTw7BLRUqE3wkwZJSfoa.jpg"
+    },
+    {
+      "character": "Nightwatchman",
+      "id": 2089005,
+      "name": "Sébastien Bonnet",
+      "profilePath": "/bXpzj9y8lNIRD4Pgx7rsUTU62sz.jpg"
+    },
+    {
+      "character": "Bruno's Thug",
+      "id": 6692526,
+      "name": "Mitia Breckenridge",
+      "profilePath": null
+    },
+    {
+      "character": "Academie Receptionist",
+      "id": 6692528,
+      "name": "Cédric Vagnières",
+      "profilePath": null
     },
     {
       "character": "TV Reporter",
@@ -50,10 +146,10 @@
       "profilePath": "/pvmoRAjGVcoOgR6h6wg1ZhyvWxO.jpg"
     },
     {
-      "character": "Bruno",
-      "id": 6696,
-      "name": "Mark Ivanir",
-      "profilePath": "/1kxGAsP4YRiR7LgmlM9KgtekMLk.jpg"
+      "character": "Bruno's Bodyguard",
+      "id": 1684040,
+      "name": "Srbo Markovic",
+      "profilePath": "/pYtUeefoM9CN78S0gRc6K6BUgUd.jpg"
     }
   ],
   "companies": [
@@ -75,7 +171,7 @@
     },
     {
       "code": "US",
-      "name": "United States of America"
+      "name": "United States"
     }
   ],
   "digitalDate": "2026-10-16",
@@ -83,7 +179,134 @@
     "imdbId": "tt38672588",
     "wikidataId": "Q140534750"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/b1TssUuZZ9WwgIxBvY8XUimQ4dB.jpg",
+      "/fAlQZsCOCvxOj0PmFmt4i8IWR2u.jpg",
+      "/nhJab93yQdDJa7btFEu9MQ8s2OG.jpg",
+      "/2Je5EainyrNszCyhF07Pfkm3m5f.jpg",
+      "/bapL59rfXz56C0U9eZg8ezAm8vw.jpg",
+      "/dOv2JBMmwcw7TL5auBeBoIbhoO8.jpg",
+      "/hk80hYdJ6MEPy4jDxc0TqHCb6wH.jpg",
+      "/nLEgcdXBj8JH6BtuB3w5W7Jc41T.jpg"
+    ],
+    "certification": "R",
+    "creators": [],
+    "directors": [
+      "Thomas Vincent"
+    ],
+    "homepage": "https://www.amazon.com/dp/B0HJGRZTZ4",
+    "networks": [],
+    "posters": [
+      "/5xmXVd7nCK3tAo34XkO58SxUCip.jpg",
+      "/5G3i4XJVSjizijz9Yo8TTZvUgC3.jpg",
+      "/kVx1k3hgX7wnxvb9TwfhtePAuHs.jpg",
+      "/IIMgJY38mXfnZNmwdV4gCQNu77.jpg",
+      "/DliKeQU3H9X9W24aUj8HAaH5zi.jpg",
+      "/wJlF0INnOyl0aDpriuFmC781Um3.jpg",
+      "/8ZPvYJ41PLBbUyATM2a78W1IVkB.jpg",
+      "/qrrMJ2Ewgg4Aqf6Oy0x9e282pPt.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 1458215,
+        "posterPath": "/oMutDMODnbCZf46w0dK4wncQmDB.jpg",
+        "title": "The Gentleman Thief",
+        "type": "movie"
+      },
+      {
+        "id": 97614,
+        "posterPath": "/5ZM6uKhuEzWZD3xklmqKPuvq1Nj.jpg",
+        "title": "Deadfall",
+        "type": "movie"
+      },
+      {
+        "id": 941109,
+        "posterPath": "/ovZ0zq0NwRghtWI1oLaM0lWuoEw.jpg",
+        "title": "Play Dirty",
+        "type": "movie"
+      },
+      {
+        "id": 9679,
+        "posterPath": "/fToQDmkBtiXYGh9xfgAh3gpo6GZ.jpg",
+        "title": "Gone in Sixty Seconds",
+        "type": "movie"
+      },
+      {
+        "id": 1448560,
+        "posterPath": "/h893ImjM6Fsv5DFhKJdlZFZIJno.jpg",
+        "title": "Wildcat",
+        "type": "movie"
+      },
+      {
+        "id": 507532,
+        "posterPath": "/90D6sXfbXKhDpd4S1cHICdAe8VD.jpg",
+        "title": "Finestkind",
+        "type": "movie"
+      },
+      {
+        "id": 255157,
+        "posterPath": "/x6wsmaVgIhtOwbMyIzOyfmZZSqf.jpg",
+        "title": "The Forger",
+        "type": "movie"
+      },
+      {
+        "id": 68727,
+        "posterPath": "/rR3F4fIn0JUJa1hlq2focd2W3zH.jpg",
+        "title": "Trance",
+        "type": "movie"
+      },
+      {
+        "id": 2176,
+        "posterPath": "/16obDcmphjfq17zwWKJlur53fCh.jpg",
+        "title": "The Glass House",
+        "type": "movie"
+      },
+      {
+        "id": 877,
+        "posterPath": "/y4E5oRiHMTFkEB12IIcpbKbKzDW.jpg",
+        "title": "Scarface",
+        "type": "movie"
+      },
+      {
+        "id": 64605,
+        "posterPath": "/6yWo5PtqR2KhhZxp08lCRqGUKyY.jpg",
+        "title": "Seven Thieves",
+        "type": "movie"
+      },
+      {
+        "id": 7972,
+        "posterPath": "/h4QXi4Ysuc3zICiK9jHxjCAK9Oh.jpg",
+        "title": "Before the Devil Knows You're Dead",
+        "type": "movie"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Steveb29",
+        "content": "Thrillers are always entertaining, at least they are supposed to be. This one left a lot of doubt as to the final intentions as the plot progressed. The viewer would have been wrong if they thought they knew how this movie would end .. \"Fast moving, with lots of twists and turns along the way. ⭐⭐⭐⭐\"",
+        "url": "https://www.themoviedb.org/review/6ae258eeacb194315820350a"
+      },
+      {
+        "author": "CinemaSerf",
+        "content": "Petty thieves \"Jay\" (Victor Belmondo) and \"Chiara\" (Simona Tabasco) find themselves embroiled in a cunning scheme to relieve the Louvre Museum of it's most celebrated exhibit. Why? Well, that's down to arch-criminal \"Roger\" (Stanley Tucci) who needs their technical whizzkidery and legerdemain to infiltrate this fortress-like structure. Oh, and, by the way - he's their dad! They didn't already know this, but they quickly realise that's all a bit of an irrelevance compared to the loot they are going to make from the job, so they agree. What now ensues is a really quite bland enterprise that struggles to come alive at any stage, even during the execution of their heist - usually the best bit. I'm not quite sure who ever thought Tucci could carry a film by himself; he really can be an ultimate in charismatic supporting actors but as a lead he disappoints only marginally less than the other two with Tabasco's name being just about the only hot thing from this over-written and completely charm-free digital effort. Sure, there are some lovely shots of a beautiful Paris and Belmondo certainly has inherited some of his grandfather's eye candy traits but this just never catches fire, even with it's own version of a car chase at the end. Nothing really to recommend here, sorry.",
+        "url": "https://www.themoviedb.org/review/6ae34525cdfb25dbe8a67de5"
+      },
+      {
+        "author": "Muhammad AYAZ",
+        "content": "Masterplan is an entertaining heist movie with an interesting story, unexpected family drama, and some fun moments. The idea of a father bringing his two unknown children together for a major art robbery makes the story more engaging. The characters have an enjoyable dynamic, and the movie offers a good mix of action, suspense, and comedy. While some scenes could have been more exciting and the story is not always unpredictable, it still delivers a decent entertainment experience. Overall, Masterplan is a fun movie for anyone who enjoys crime, heist stories, and lighthearted action with a family twist.",
+        "url": "https://www.themoviedb.org/review/6ae968298b1de62751ba3c0d"
+      }
+    ],
+    "writers": [
+      "Giacomo Durzi",
+      "Alessandro Fabbri",
+      "Alberto Vignati",
+      "Thomas Vincent",
+      "David Wolstencroft"
+    ]
+  },
+  "fetchedAt": 1797480968043,
   "gapDays": null,
   "genres": [
     {
@@ -96,7 +319,12 @@
     }
   ],
   "id": 1561726,
-  "keywords": [],
+  "keywords": [
+    "heist",
+    "art heist",
+    "parent child reunion",
+    "long lost sibling"
+  ],
   "languages": [
     {
       "code": "en",
@@ -142,9 +370,18 @@
   "omdbCheckedAt": 1797051503447,
   "originalTitle": "Masterplan",
   "overview": "When a legendary thief sets his sights on the Mona Lisa, he recruits two young strangers to help him before revealing they are long-lost siblings… and oh yes, by the way, he is their father. Thrown into a chaotic reunion they never asked for, this new family must learn to work together — and try not to kill each other — if they want any chance at pulling off the heist of the century.",
-  "popularity": 8.7241,
+  "popularity": 8.5814,
   "posterPath": "/5xmXVd7nCK3tAo34XkO58SxUCip.jpg",
-  "rating": 6.9,
+  "primaryTrailer": {
+    "key": "gc0t8AfMP6k",
+    "language": "en",
+    "name": "Official Trailer",
+    "official": true,
+    "publishedAt": "2026-09-23",
+    "size": 1080,
+    "type": "Trailer"
+  },
+  "rating": 6.6,
   "regionGaps": {
     "AE": {
       "digitalDate": null,
@@ -176,7 +413,7 @@
     }
   },
   "runtime": 110,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Released",
   "tagline": "",
   "theatricalDate": null,
@@ -186,18 +423,24 @@
   "videos": [
     {
       "key": "gc0t8AfMP6k",
+      "language": "en",
       "name": "Official Trailer",
       "official": true,
+      "publishedAt": "2026-09-23",
+      "size": 1080,
       "type": "Trailer"
     },
     {
       "key": "fyQkR_BrX0E",
+      "language": "en",
       "name": "Teaser Trailer",
       "official": true,
+      "publishedAt": "2026-07-09",
+      "size": 1080,
       "type": "Teaser"
     }
   ],
-  "voteCount": 204,
+  "voteCount": 288,
   "watchProviders": {
     "AE": {
       "ads": [],

@@ -44,7 +44,102 @@
   "externalIds": {
     "instagramId": "newsbitesmovie"
   },
-  "fetchedAt": 1793464384390,
+  "extra": {
+    "backdrops": [
+      "/xLwSZjPPej8viq0ZmBKvhInrWiq.jpg"
+    ],
+    "budget": 1000,
+    "certification": "PG-13",
+    "creators": [],
+    "directors": [
+      "Jeremy Wilkerson"
+    ],
+    "networks": [],
+    "posters": [
+      "/vP41BNqqKEY6s1sw12pdkVmvAdl.jpg",
+      "/1eVfajp6qsRDYDJhTA1sryeckU3.jpg",
+      "/g1yFjmXIZJBxs5K3u27x8db5cYQ.jpg"
+    ],
+    "recommendations": [
+      {
+        "id": 16159,
+        "posterPath": "/azGQ5X7stOwG8mc9VhX4yRu56lY.jpg",
+        "title": "Sundown: The Vampire in Retreat",
+        "type": "movie"
+      },
+      {
+        "id": 19064,
+        "posterPath": "/eK3dxRrMQGpZ1kLD9wdyOI8urFZ.jpg",
+        "title": "Once Bitten",
+        "type": "movie"
+      },
+      {
+        "id": 27381,
+        "posterPath": "/bloBdkHtAHSAJWa31Gls59z0xfb.jpg",
+        "title": "Innocent Blood",
+        "type": "movie"
+      },
+      {
+        "id": 30885,
+        "posterPath": "/xPA3n6HGiZccrkygDPq6tzeEDbU.jpg",
+        "title": "Vampyres",
+        "type": "movie"
+      },
+      {
+        "id": 18086,
+        "posterPath": "/yvbRJTnZbGkGy2VHMfTTTFV8Io2.jpg",
+        "title": "Fright Night Part 2",
+        "type": "movie"
+      },
+      {
+        "id": 11797,
+        "posterPath": "/euIh75MwNDrYkTEVSkw7VXWGXoE.jpg",
+        "title": "Fright Night",
+        "type": "movie"
+      },
+      {
+        "id": 70448,
+        "posterPath": "/wagAu4QicH7BqYUg1olO3k0p8O3.jpg",
+        "title": "All About Evil",
+        "type": "movie"
+      },
+      {
+        "id": 218784,
+        "posterPath": "/uOfXM61tr3sDoyyAaNTDyfxxyaE.jpg",
+        "title": "Freaks of Nature",
+        "type": "movie"
+      },
+      {
+        "id": 31472,
+        "posterPath": "/ovaDuEswr439cxPeUaOF3TcsSNC.jpg",
+        "title": "Lust for a Vampire",
+        "type": "movie"
+      },
+      {
+        "id": 576004,
+        "posterPath": "/cnmR5lXN8xLDvvtqMviuRaKavnU.jpg",
+        "title": "Porno",
+        "type": "movie"
+      },
+      {
+        "id": 31596,
+        "posterPath": "/cdV3CGZ88oglZWRdCRYoNY69izZ.jpg",
+        "title": "Lemora: A Child's Tale of the Supernatural",
+        "type": "movie"
+      },
+      {
+        "id": 755566,
+        "posterPath": "/tkl7n5r542S40hnYDI27lGNCACu.jpg",
+        "title": "Day Shift",
+        "type": "movie"
+      }
+    ],
+    "reviews": [],
+    "writers": [
+      "Jeremy Wilkerson"
+    ]
+  },
+  "fetchedAt": 1797736452306,
   "gapDays": null,
   "genres": [
     {
@@ -57,12 +152,15 @@
     }
   ],
   "id": 1803699,
-  "keywords": [],
+  "keywords": [
+    "vampire"
+  ],
   "languages": [],
   "originalTitle": "News Bites",
   "overview": "After the death of an influencer sends a small town into a frenzy, a devoted journalist seeks to crack the case, only to find out the culprit is a vampire masquerading as a convenience store clerk.",
-  "popularity": 0.1674,
+  "popularity": 1.5534,
   "posterPath": "/vP41BNqqKEY6s1sw12pdkVmvAdl.jpg",
+  "primaryTrailer": null,
   "rating": 0,
   "regionGaps": {
     "AE": {
@@ -92,7 +190,7 @@
     }
   },
   "runtime": 45,
-  "schemaVersion": 2,
+  "schemaVersion": 5,
   "status": "Planned",
   "tagline": "A Story to Sink Your Teath Into",
   "theatricalDate": null,
