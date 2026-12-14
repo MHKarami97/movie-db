@@ -225,7 +225,7 @@ function thumbnailUrl(video: AnalysisVideo): string {
           <span>تحلیل</span>
         </h2>
         <p class="mt-1 text-xs leading-relaxed text-slate-400">
-          آرشیو تحلیل‌های ویدیویی کانال‌های یوتیوب؛ هر ۱۲ ساعت به‌روزرسانی می‌شود. ویدیوها را ببینید،
+          آرشیو تحلیل‌های ویدیویی کانال‌های یوتیوب؛ ویدیوها را ببینید،
           علامت «دیده‌ام» بزنید و امتیاز خودتان را ثبت کنید.
         </p>
       </div>
@@ -240,7 +240,7 @@ function thumbnailUrl(video: AnalysisVideo): string {
       v-else-if="loadFailed || !index || index.channels.length === 0"
       icon="analysis"
       title="هنوز داده‌ای برای تحلیل همگام نشده است"
-      description="این بخش از فید عمومی کانال‌های یوتیوب پر می‌شود. همگام‌سازی هر ۱۲ ساعت اجرا می‌شود و به‌محض نوشته‌شدن فایل‌ها، کانال‌ها همین‌جا نمایش داده می‌شوند."
+      description="این بخش از فید عمومی کانال‌های یوتیوب پر می‌شود به‌محض نوشته‌شدن فایل‌ها، کانال‌ها همین‌جا نمایش داده می‌شوند."
     />
 
     <template v-else>

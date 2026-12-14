@@ -5,9 +5,36 @@ on:
   workflow_dispatch:
     inputs:
       channel_url:
-        description: "YouTube Channel URL"
+        description: "YouTube channel URL"
         required: true
         type: string
+
+      source:
+        description: "Metadata source"
+        required: true
+        type: choice
+        options:
+          - youtube
+          - invidious
+        default: invidious
+
+      include_details:
+        description: "Fetch detailed metadata for every video"
+        required: true
+        type: boolean
+        default: false
+
+      channel_id:
+        description: "YouTube channel ID (required for Invidious if URL has no UC ID)"
+        required: false
+        type: string
+        default: "UC-nMGguUrzd6pYfZ37zQgPw"
+
+      invidious_base_url:
+        description: "Invidious instance URL"
+        required: true
+        type: string
+        default: "https://invidious.nerdvpn.de"
 
 permissions:
   contents: read
@@ -25,11 +52,15 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install -U yt-dlp
+          pip install -U yt-dlp requests
 
       - name: Extract channel videos
         env:
           CHANNEL_URL: ${{ inputs.channel_url }}
+          SOURCE: ${{ inputs.source }}
+          INCLUDE_DETAILS: ${{ inputs.include_details }}
+          CHANNEL_ID: ${{ inputs.channel_id }}
+          INVIDIOUS_BASE_URL: ${{ inputs.invidious_base_url }}
         run: |
           mkdir -p output
 
@@ -37,168 +68,377 @@ jobs:
           import json
           import os
           import re
+          import time
           from datetime import datetime, timezone
           from urllib.parse import urlparse
+          from concurrent.futures import ThreadPoolExecutor, as_completed
 
+          import requests
+          from requests.adapters import HTTPAdapter
+          from urllib3.util.retry import Retry
           from yt_dlp import YoutubeDL
 
 
-          def get_channel_url(url):
-              parsed = urlparse(url.strip())
+          CHANNEL_URL = os.environ["CHANNEL_URL"].strip()
+          SOURCE = os.environ["SOURCE"].strip().lower()
+          INCLUDE_DETAILS = os.environ["INCLUDE_DETAILS"].lower() == "true"
+          CHANNEL_ID = os.environ.get("CHANNEL_ID", "").strip()
+          INVIDIOUS_BASE_URL = os.environ["INVIDIOUS_BASE_URL"].strip().rstrip("/")
 
-              if parsed.scheme not in ("http", "https"):
-                  raise ValueError("Channel URL must start with http:// or https://")
-
-              if parsed.netloc.lower() not in (
-                  "youtube.com",
-                  "www.youtube.com",
-                  "m.youtube.com",
-              ):
-                  raise ValueError("Only YouTube channel URLs are supported.")
-
-              path = parsed.path.rstrip("/")
-
-              if not path:
-                  raise ValueError("Invalid YouTube channel URL.")
-
-              if path.endswith("/videos"):
-                  path = path[:-7].rstrip("/")
-
-              return f"https://www.youtube.com{path}"
+          if SOURCE not in ("youtube", "invidious"):
+              raise ValueError(f"Unsupported source: {SOURCE}")
 
 
-          def get_channel_slug(info, channel_url):
-              uploader_id = info.get("uploader_id") or ""
-              channel = info.get("channel") or info.get("uploader") or ""
+          def create_session():
+              session = requests.Session()
 
-              if uploader_id.startswith("@"):
-                  slug = uploader_id[1:]
-              elif channel.startswith("@"):
-                  slug = channel[1:]
-              else:
-                  path = urlparse(channel_url).path.strip("/")
-                  slug = path.split("/")[0].lstrip("@")
-
-              slug = re.sub(r"[^a-zA-Z0-9_-]", "", slug).lower()
-
-              return slug or "youtube-channel"
-
-
-          def get_channel_id(info):
-              channel_id = info.get("channel_id")
-
-              if channel_id:
-                  return channel_id
-
-              info_id = info.get("id") or ""
-
-              if info_id.startswith("UC"):
-                  return info_id
-
-              return None
-
-
-          def get_published_at(entry):
-              upload_date = entry.get("upload_date")
-
-              if upload_date:
-                  try:
-                      return datetime.strptime(
-                          upload_date, "%Y%m%d"
-                      ).replace(
-                          tzinfo=timezone.utc
-                      ).isoformat(timespec="seconds")
-                  except ValueError:
-                      pass
-
-              timestamp = entry.get("release_timestamp") or entry.get("timestamp")
-
-              if timestamp:
-                  return datetime.fromtimestamp(
-                      timestamp, timezone.utc
-                  ).isoformat(timespec="seconds")
-
-              return None
-
-
-          channel_url = get_channel_url(os.environ["CHANNEL_URL"])
-
-          options = {
-              "quiet": False,
-              "no_warnings": False,
-              "ignoreerrors": True,
-              "extract_flat": "in_playlist",
-              "skip_download": True,
-              "noplaylist": False,
-              "extractor_retries": 2,
-              "retries": 2,
-              "socket_timeout": 30,
-          }
-
-          print(f"Extracting channel: {channel_url}")
-
-          with YoutubeDL(options) as ydl:
-              info = ydl.extract_info(
-                  f"{channel_url}/videos",
-                  download=False
+              retry = Retry(
+                  total=4,
+                  connect=4,
+                  read=4,
+                  backoff_factor=1,
+                  status_forcelist=[429, 500, 502, 503, 504],
+                  allowed_methods=["GET"],
               )
 
-          if not info:
-              raise RuntimeError("Could not extract channel information.")
+              adapter = HTTPAdapter(
+                  max_retries=retry,
+                  pool_connections=10,
+                  pool_maxsize=10,
+              )
 
-          entries = info.get("entries") or []
-          videos = []
+              session.mount("https://", adapter)
+              session.mount("http://", adapter)
 
-          for entry in entries:
-              if not entry:
-                  continue
-
-              video_id = entry.get("id")
-
-              if not video_id:
-                  continue
-
-              thumbnails = entry.get("thumbnails") or []
-              thumbnail = entry.get("thumbnail")
-
-              if not thumbnail and thumbnails:
-                  thumbnail = thumbnails[-1].get("url")
-
-              videos.append({
-                  "description": entry.get("description") or "",
-                  "id": video_id,
-                  "link": f"https://www.youtube.com/watch?v={video_id}",
-                  "publishedAt": get_published_at(entry),
-                  "thumbnail": thumbnail or (
-                      f"https://i.ytimg.com/vi/{video_id}/hqdefault.jpg"
-                  ),
-                  "title": entry.get("title") or "",
-                  "views": entry.get("view_count"),
+              session.headers.update({
+                  "User-Agent": "Mozilla/5.0 (compatible; ChannelExporter/1.0)"
               })
 
-          channel_slug = get_channel_slug(info, channel_url)
+              return session
 
-          channel_data = {
-              "handle": (
+
+          def get_slug(value):
+              value = (value or "").strip().lower()
+              value = value.lstrip("@")
+              value = re.sub(r"[^a-z0-9_-]+", "-", value)
+              value = value.strip("-_")
+              return value or "youtube-channel"
+
+
+          def get_channel_id_from_url(url):
+              match = re.search(r"(UC[a-zA-Z0-9_-]{20,})", url)
+              return match.group(1) if match else None
+
+
+          def get_handle(url):
+              match = re.search(r"/@([^/?]+)", url)
+              return f"@{match.group(1)}" if match else None
+
+
+          def to_iso_timestamp(timestamp):
+              if not timestamp:
+                  return None
+
+              try:
+                  return datetime.fromtimestamp(
+                      int(timestamp),
+                      timezone.utc
+                  ).isoformat(timespec="seconds")
+              except (ValueError, TypeError, OverflowError):
+                  return None
+
+
+          def get_thumbnail(video):
+              thumbnails = (
+                  video.get("videoThumbnails")
+                  or video.get("thumbnails")
+                  or []
+              )
+
+              if thumbnails:
+                  for thumbnail in reversed(thumbnails):
+                      if thumbnail.get("url"):
+                          return thumbnail["url"]
+
+              return video.get("thumbnail")
+
+
+          def normalize_video(video):
+              video_id = video.get("videoId") or video.get("id")
+
+              if not video_id:
+                  return None
+
+              published = (
+                  video.get("published")
+                  or video.get("release_timestamp")
+                  or video.get("timestamp")
+              )
+
+              return {
+                  "description": video.get("description") or "",
+                  "id": video_id,
+                  "link": f"https://www.youtube.com/watch?v={video_id}",
+                  "publishedAt": to_iso_timestamp(published),
+                  "thumbnail": get_thumbnail(video) or (
+                      f"https://i.ytimg.com/vi/{video_id}/hqdefault.jpg"
+                  ),
+                  "title": video.get("title") or "",
+                  "views": video.get("viewCount") or video.get("view_count"),
+              }
+
+
+          def extract_from_youtube():
+              channel_url = CHANNEL_URL.rstrip("/")
+
+              if not channel_url.endswith("/videos"):
+                  channel_url += "/videos"
+
+              options = {
+                  "quiet": False,
+                  "no_warnings": False,
+                  "ignoreerrors": True,
+                  "extract_flat": False if INCLUDE_DETAILS else "in_playlist",
+                  "skip_download": True,
+                  "noplaylist": False,
+                  "extractor_retries": 3,
+                  "retries": 3,
+                  "socket_timeout": 30,
+              }
+
+              print(f"Source: YouTube")
+              print(f"Detailed metadata: {INCLUDE_DETAILS}")
+              print(f"Channel: {channel_url}")
+
+              with YoutubeDL(options) as ydl:
+                  info = ydl.extract_info(channel_url, download=False)
+
+              if not info:
+                  raise RuntimeError("Could not extract channel information.")
+
+              videos = []
+
+              for entry in info.get("entries") or []:
+                  if not entry:
+                      continue
+
+                  video = normalize_video(entry)
+
+                  if video:
+                      videos.append(video)
+
+              channel_handle = (
                   info.get("uploader_id")
                   if (info.get("uploader_id") or "").startswith("@")
-                  else None
-              ),
-              "id": get_channel_id(info),
-              "slug": channel_slug,
-              "title": info.get("channel") or info.get("uploader") or channel_slug,
-              "url": channel_url,
-          }
+                  else get_handle(CHANNEL_URL)
+              )
+
+              channel_name = (
+                  info.get("channel")
+                  or info.get("uploader")
+                  or "YouTube Channel"
+              )
+
+              channel_id = (
+                  info.get("channel_id")
+                  or get_channel_id_from_url(CHANNEL_URL)
+              )
+
+              channel_slug = get_slug(
+                  channel_handle or channel_name
+              )
+
+              return {
+                  "handle": channel_handle,
+                  "id": channel_id,
+                  "slug": channel_slug,
+                  "title": channel_name,
+                  "url": CHANNEL_URL.rstrip("/").removesuffix("/videos"),
+              }, videos
+
+
+          def fetch_invidious_json(session, endpoint, params=None):
+              url = f"{INVIDIOUS_BASE_URL}{endpoint}"
+
+              response = session.get(
+                  url,
+                  params=params,
+                  timeout=40
+              )
+
+              response.raise_for_status()
+              return response.json()
+
+
+          def extract_from_invidious():
+              channel_id = (
+                  CHANNEL_ID
+                  or get_channel_id_from_url(CHANNEL_URL)
+              )
+
+              if not channel_id:
+                  raise ValueError(
+                      "Invidious requires a UC channel ID. "
+                      "Set the channel_id input to the channel's UC ID."
+                  )
+
+              session = create_session()
+
+              print(f"Source: Invidious")
+              print(f"Instance: {INVIDIOUS_BASE_URL}")
+              print(f"Channel ID: {channel_id}")
+              print(f"Detailed metadata: {INCLUDE_DETAILS}")
+
+              channel_info = fetch_invidious_json(
+                  session,
+                  f"/api/v1/channels/{channel_id}"
+              )
+
+              channel_name = (
+                  channel_info.get("author")
+                  or "YouTube Channel"
+              )
+
+              channel_handle = get_handle(CHANNEL_URL)
+
+              channel_slug = get_slug(
+                  channel_handle or channel_name
+              )
+
+              videos_by_id = {}
+              continuation = None
+              page_number = 0
+
+              while True:
+                  params = {}
+
+                  if continuation:
+                      params["continuation"] = continuation
+
+                  page = fetch_invidious_json(
+                      session,
+                      f"/api/v1/channels/{channel_id}/videos",
+                      params=params
+                  )
+
+                  page_videos = page.get("videos") or []
+
+                  page_number += 1
+
+                  print(
+                      f"Page {page_number}: "
+                      f"{len(page_videos)} videos"
+                  )
+
+                  for video in page_videos:
+                      video_id = video.get("videoId")
+
+                      if video_id:
+                          videos_by_id[video_id] = video
+
+                  continuation = page.get("continuation")
+
+                  if not continuation:
+                      break
+
+              raw_videos = list(videos_by_id.values())
+
+              print(f"Total videos found: {len(raw_videos)}")
+
+              if INCLUDE_DETAILS:
+                  print("Fetching individual video details...")
+
+                  def fetch_video_details(video):
+                      video_id = video.get("videoId")
+
+                      if not video_id:
+                          return video
+
+                      try:
+                          details = fetch_invidious_json(
+                              session,
+                              f"/api/v1/videos/{video_id}"
+                          )
+
+                          return {
+                              **video,
+                              **details,
+                          }
+
+                      except requests.RequestException as error:
+                          print(
+                              f"Could not fetch details for "
+                              f"{video_id}: {error}"
+                          )
+
+                          return video
+
+                  # Keep concurrency low to avoid overloading the instance.
+                  with ThreadPoolExecutor(max_workers=3) as executor:
+                      futures = [
+                          executor.submit(fetch_video_details, video)
+                          for video in raw_videos
+                      ]
+
+                      detailed_videos = []
+
+                      for index, future in enumerate(
+                          as_completed(futures),
+                          start=1
+                      ):
+                          detailed_videos.append(future.result())
+
+                          if index % 25 == 0:
+                              print(
+                                  f"Detailed metadata: "
+                                  f"{index}/{len(raw_videos)}"
+                              )
+
+                  details_by_id = {
+                      video.get("videoId"): video
+                      for video in detailed_videos
+                      if video.get("videoId")
+                  }
+
+                  raw_videos = [
+                      details_by_id.get(
+                          video.get("videoId"),
+                          video
+                      )
+                      for video in raw_videos
+                  ]
+
+              videos = []
+
+              for raw_video in raw_videos:
+                  video = normalize_video(raw_video)
+
+                  if video:
+                      videos.append(video)
+
+              return {
+                  "handle": channel_handle,
+                  "id": channel_id,
+                  "slug": channel_slug,
+                  "title": channel_name,
+                  "url": CHANNEL_URL.rstrip("/"),
+              }, videos
+
+
+          if SOURCE == "youtube":
+              channel, videos = extract_from_youtube()
+          else:
+              channel, videos = extract_from_invidious()
 
           result = {
-              "channel": channel_data,
+              "channel": channel,
               "generatedAt": datetime.now(
                   timezone.utc
               ).isoformat(timespec="milliseconds").replace("+00:00", "Z"),
               "videos": videos,
           }
 
-          output_file = f"output/{channel_slug}.json"
+          output_file = f"output/{channel['slug']}.json"
 
           with open(output_file, "w", encoding="utf-8") as file:
               json.dump(
@@ -209,10 +449,11 @@ jobs:
               )
 
           print("----------------------------------------")
-          print(f"Channel: {channel_data['title']}")
-          print(f"Channel ID: {channel_data['id']}")
-          print(f"Videos extracted: {len(videos)}")
-          print(f"Output file: {output_file}")
+          print(f"Source: {SOURCE}")
+          print(f"Channel: {channel['title']}")
+          print(f"Channel ID: {channel['id']}")
+          print(f"Videos exported: {len(videos)}")
+          print(f"Output: {output_file}")
           print("----------------------------------------")
 
           if not videos:
