@@ -365,9 +365,6 @@ function getPoster(path: string | null): string {
             <p v-if="trailerStats.name" class="text-[11px] leading-relaxed text-slate-400">
               «{{ trailerStats.name }}»
             </p>
-            <p class="text-[10px] leading-relaxed text-slate-500">
-              آخرین به‌روزرسانی: {{ formatStatsDate(trailerStats.statsAt) }}
-            </p>
           </div>
 
           <div
@@ -416,10 +413,6 @@ function getPoster(path: string | null): string {
                 <span class="font-semibold text-slate-200">{{ formatCount(omdb.imdbVotes) }}</span>
               </div>
             </div>
-
-            <p class="text-[10px] leading-relaxed text-slate-500">
-              آخرین به‌روزرسانی: {{ formatStatsDate(omdb.fetchedAt) }}
-            </p>
           </div>
 
         </div>

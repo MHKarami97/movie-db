@@ -3,6 +3,7 @@ import { computed } from 'vue';
 import { TitleFacts } from '../../services/TitleFacts.js';
 import { WorkerClient } from '../../services/WorkerClient.js';
 import { TitleDetail } from '../../types/index.js';
+import CollapsibleSection from '../common/CollapsibleSection.vue';
 
 const props = defineProps<{ title: TitleDetail }>();
 const images = new WorkerClient();
@@ -43,8 +44,7 @@ const heading = 'mb-3 text-sm font-bold text-slate-100';
       </div>
     </section>
 
-    <section v-if="title.videos.length" :class="box">
-      <h3 :class="heading">ویدیوها</h3>
+    <CollapsibleSection v-if="title.videos.length" title="ویدیوها" :count="title.videos.length">
       <ul class="space-y-1.5">
         <li v-for="v in title.videos" :key="v.key">
           <a :href="`https://www.youtube.com/watch?v=${v.key}`" target="_blank" rel="noopener noreferrer" class="block truncate" dir="ltr">
@@ -52,14 +52,13 @@ const heading = 'mb-3 text-sm font-bold text-slate-100';
           </a>
         </li>
       </ul>
-    </section>
+    </CollapsibleSection>
 
-    <section v-if="gallery.length" :class="box">
-      <h3 :class="heading">تصاویر</h3>
+    <CollapsibleSection v-if="gallery.length" title="تصاویر" :count="gallery.length">
       <div class="flex gap-2 overflow-x-auto">
-        <img v-for="path in gallery" :key="path" :src="image('w300', path)" alt="" loading="lazy" crossorigin="anonymous" class="h-36 rounded-xl" />
+        <img v-for="path in gallery" :key="path" :src="image('w300', path)" alt="" loading="lazy" decoding="async" crossorigin="anonymous" class="h-36 rounded-xl" />
       </div>
-    </section>
+    </CollapsibleSection>
 
     <section v-if="title.extra?.reviews.length" :class="box">
       <h3 :class="heading">نقد کاربران TMDB</h3>
@@ -70,14 +69,17 @@ const heading = 'mb-3 text-sm font-bold text-slate-100';
       </details>
     </section>
 
-    <section v-if="title.extra?.recommendations.length" :class="box">
-      <h3 :class="heading">فیلم و سریال‌های پیشنهادی</h3>
+    <CollapsibleSection
+      v-if="title.extra?.recommendations.length"
+      title="فیلم و سریال‌های پیشنهادی"
+      :count="title.extra.recommendations.length"
+    >
       <div class="grid grid-cols-3 gap-2 sm:grid-cols-4 lg:grid-cols-6">
         <router-link v-for="r in title.extra.recommendations" :key="`${r.type}_${r.id}`" :to="`/title/${r.type}/${r.id}`" class="min-w-0">
-          <img v-if="r.posterPath" :src="image('w185', r.posterPath)" :alt="r.title" loading="lazy" crossorigin="anonymous" class="aspect-[2/3] w-full rounded-xl object-cover" />
+          <img v-if="r.posterPath" :src="image('w185', r.posterPath)" :alt="r.title" loading="lazy" decoding="async" crossorigin="anonymous" class="aspect-[2/3] w-full rounded-xl object-cover" />
           <span class="mt-1 block truncate" dir="auto">{{ r.title }}</span>
         </router-link>
       </div>
-    </section>
+    </CollapsibleSection>
   </div>
 </template>
