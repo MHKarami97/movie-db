@@ -21,11 +21,11 @@ function toggleTheme() {
 
 const navItems = [
   { name: 'تقویم', path: '/', icon: 'calendar' },
-  { name: 'جستجو و فیلتر', path: '/search', icon: 'search' },
-  { name: 'لیست‌ها', path: '/lists', icon: 'bookmark' },
-  { name: 'نظرسنجی', path: '/poll', icon: 'star' },
-  { name: 'گزارش', path: '/report', icon: 'eye' },
-  { name: 'تحلیل', path: '/analysis', icon: 'analysis' }
+  { name: 'جستجو و فیلتر', path: '/search/', icon: 'search' },
+  { name: 'لیست‌ها', path: '/lists/', icon: 'bookmark' },
+  { name: 'نظرسنجی', path: '/poll/', icon: 'star' },
+  { name: 'گزارش', path: '/report/', icon: 'eye' },
+  { name: 'تحلیل', path: '/analysis/', icon: 'analysis' }
 ];
 </script>
 
@@ -65,10 +65,10 @@ const navItems = [
       <div class="flex items-center gap-2">
         <!-- Settings -->
         <router-link
-          to="/settings"
+          to="/settings/"
           class="flex h-10 w-10 items-center justify-center rounded-lg border transition"
           :class="
-            route.path === '/settings'
+            route.path.startsWith('/settings')
               ? 'border-amber-500/40 bg-amber-500/10 text-amber-400'
               : 'border-slate-800 bg-slate-900 text-slate-300 hover:text-slate-100 hover:bg-slate-800'
           "

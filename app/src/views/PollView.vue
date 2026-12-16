@@ -234,7 +234,7 @@ function formatDate(iso: string): string {
           فیلم‌هایی را که دیده‌اید علامت بزنید و امتیاز و نظر شخصی خودتان را ثبت کنید.
         </p>
       </div>
-      <router-link to="/report" class="shrink-0 rounded-xl bg-amber-500 px-4 py-2 text-center text-xs font-bold text-slate-950">
+      <router-link to="/report/" class="shrink-0 rounded-xl bg-amber-500 px-4 py-2 text-center text-xs font-bold text-slate-950">
         گزارش تماشای من
       </router-link>
     </div>
@@ -394,7 +394,7 @@ function formatDate(iso: string): string {
       >
         <div class="flex gap-3.5">
           <router-link
-            :to="`/title/${row.item.type}/${row.item.id}`"
+            :to="`/title/${row.item.type}/${row.item.id}/`"
             class="group shrink-0 self-start"
             :aria-label="row.item.title"
           >
@@ -410,7 +410,7 @@ function formatDate(iso: string): string {
           </router-link>
 
           <div class="min-w-0 flex-1 space-y-3">
-            <router-link :to="`/title/${row.item.type}/${row.item.id}`" class="block truncate text-sm font-bold text-slate-100" dir="ltr">
+            <router-link :to="`/title/${row.item.type}/${row.item.id}/`" class="block truncate text-sm font-bold text-slate-100" dir="ltr">
               {{ row.item.title || row.item.originalTitle }}
             </router-link>
             <span v-if="row.item.date" class="block text-[11px] text-slate-500">{{ formatDate(row.item.date) }}</span>

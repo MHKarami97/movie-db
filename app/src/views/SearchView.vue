@@ -117,7 +117,7 @@ function getPoster(path: string | null | undefined): string {
         <router-link
           v-for="item in results"
           :key="item.type + '-' + item.id"
-          :to="`/title/${item.type}/${item.id}`"
+          :to="`/title/${item.type}/${item.id}/`"
           class="group rounded-2xl border border-slate-800 bg-slate-900/40 hover:bg-slate-800/60 transition p-3 space-y-2.5 flex flex-col justify-between"
         >
           <div class="aspect-[2/3] w-full rounded-xl overflow-hidden relative">
@@ -149,7 +149,7 @@ function getPoster(path: string | null | undefined): string {
           <router-link
             v-for="item in onlineResults"
             :key="'online-' + item.type + '-' + item.id"
-            :to="`/title/${item.type}/${item.id}`"
+            :to="`/title/${item.type}/${item.id}/`"
             class="group rounded-2xl border border-slate-800 bg-slate-900/60 hover:bg-slate-800/80 transition p-3 space-y-2.5 flex flex-col justify-between"
           >
             <div class="aspect-[2/3] w-full rounded-xl overflow-hidden relative">
@@ -216,7 +216,7 @@ function getPoster(path: string | null | undefined): string {
         <router-link
           v-for="item in visibleTitles"
           :key="item.type + '-' + item.id"
-          :to="`/title/${item.type}/${item.id}`"
+          :to="`/title/${item.type}/${item.id}/`"
           class="group rounded-2xl border border-slate-800 bg-slate-900/40 hover:bg-slate-800/60 transition p-3 flex flex-col justify-between space-y-2.5"
         >
           <div class="aspect-[2/3] w-full rounded-xl overflow-hidden relative border border-slate-800">

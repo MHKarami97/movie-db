@@ -22,6 +22,7 @@ import { trailerPagePath } from '../services/TrailerCatalog.js';
 import TitleExtras from '../components/title/TitleExtras.vue';
 import TitleActions from '../components/title/TitleActions.vue';
 import AddToListModal from '../components/title/AddToListModal.vue';
+import { truncateDescription, usePageMeta } from '../services/SeoMeta.js';
 
 const route = useRoute();
 const showReview = ref(false);
@@ -84,6 +85,36 @@ watch(() => route.params.id, () => {
 });
 
 const omdb = computed(() => title.value?.omdb ?? null);
+
+/** Same wording the prerender step writes, so a rendered page never contradicts it. */
+const seoName = computed(() => title.value?.translations.faTitle || title.value?.title || '');
+
+const seoYear = computed(() => {
+  const year = title.value?.omdb?.year;
+  if (year) return year;
+  const date = title.value?.theatricalDate || title.value?.digitalDate;
+  return date ? date.slice(0, 4) : '';
+});
+
+usePageMeta(() => {
+  const detail = title.value;
+  if (!detail) return null;
+
+  const name = seoName.value;
+  const overview = detail.translations.faOverview || detail.overview || detail.omdb?.plot || '';
+  const genres = detail.genres.map((genre) => genre.name).slice(0, 3).join('، ');
+  const typeLabel = detail.type === 'movie' ? 'فیلم' : 'سریال';
+  const year = seoYear.value;
+
+  return {
+    title: `${name}${year ? ` (${year})` : ''} | تاریخ اکران و انتشار آنلاین`,
+    description: overview
+      ? truncateDescription(overview)
+      : `${name}، ${typeLabel}${genres ? ` ${genres}` : ''}؛ تاریخ اکران سینمایی، انتشار آنلاین، بازیگران و امتیاز IMDb.`,
+    canonicalPath: `/title/${detail.type}/${detail.id}/`,
+    robots: 'index'
+  };
+});
 
 // The card is split into a scores grid and a details block; both the grid and
 // the divider before details are omitted when the API has nothing to show.

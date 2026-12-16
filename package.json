@@ -11,6 +11,7 @@
   "scripts": {
     "dev:app": "npm run --workspace=app dev",
     "build:app": "npm run --workspace=app build",
+    "build:seo": "npm run --workspace=app seo",
     "test:app": "npm run --workspace=app test",
     "dev:worker": "npm run --workspace=worker dev",
     "build:worker": "npm run --workspace=worker build",

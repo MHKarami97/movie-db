@@ -61,7 +61,7 @@ export function buildTrailerPlaylist(videos: VideoItem[]): VideoItem[] {
 }
 
 export function trailerPagePath(type: MediaType, id: number, videoKey: string): string {
-  return `/trailer/${type}/${id}/${encodeURIComponent(videoKey)}`;
+  return `/trailer/${type}/${id}/${encodeURIComponent(videoKey)}/`;
 }
 
 export function youtubeWatchUrl(videoKey: string): string {

@@ -116,6 +116,14 @@ jobs:
             cp app/public/404.html app/dist/404.html
           fi
 
+      - name: Prerender SEO Pages and Sitemap
+        # Runs after the data branch lands in dist/data: the script reads those
+        # files only, then writes one HTML file per public URL plus sitemap.xml.
+        env:
+          VITE_BASE: ${{ vars.VITE_BASE || '/' }}
+          VITE_WORKER_URL: ${{ vars.VITE_WORKER_URL || '' }}
+        run: npm run build:seo
+
       - name: Upload Pages Artifact
         uses: actions/upload-pages-artifact@v3
         with:

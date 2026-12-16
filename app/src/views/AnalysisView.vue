@@ -476,7 +476,7 @@ function thumbnailUrl(video: AnalysisVideo): string {
         >
           <div class="flex flex-col gap-3 sm:flex-row sm:gap-4">
             <router-link
-              :to="`/analysis/${activeSlug}/${row.video.id}`"
+              :to="`/analysis/${activeSlug}/${row.video.id}/`"
               class="group relative block w-full shrink-0 overflow-hidden rounded-xl border border-slate-800 bg-slate-950 sm:w-44"
               :aria-label="row.video.title"
             >
@@ -507,7 +507,7 @@ function thumbnailUrl(video: AnalysisVideo): string {
 
             <div class="min-w-0 flex-1 space-y-2.5">
               <router-link
-                :to="`/analysis/${activeSlug}/${row.video.id}`"
+                :to="`/analysis/${activeSlug}/${row.video.id}/`"
                 class="line-clamp-2 block text-sm font-bold leading-6 text-slate-100 hover:text-amber-300"
               >
                 {{ row.video.title }}

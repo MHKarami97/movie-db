@@ -94,7 +94,7 @@ async function handleCreateList() {
           :key="item.type + '-' + item.id"
           class="flex flex-col gap-3 p-3.5 rounded-2xl border border-slate-800 bg-slate-900/40 hover:bg-slate-800/60 transition"
         >
-          <router-link :to="`/title/${item.type}/${item.id}`" class="flex items-center gap-3.5 min-w-0 group">
+          <router-link :to="`/title/${item.type}/${item.id}/`" class="flex items-center gap-3.5 min-w-0 group">
             <div class="relative w-12 h-16 shrink-0 rounded-xl overflow-hidden border border-slate-700/80">
               <PosterImage
                 :src="getPoster(getPosterPath(item.type, item.id, item.posterPath))"
@@ -199,7 +199,7 @@ async function handleCreateList() {
               :key="item.type + '-' + item.id"
               class="flex items-start justify-between p-2.5 rounded-xl border border-slate-800/80 bg-slate-950/60 gap-2"
             >
-              <router-link :to="`/title/${item.type}/${item.id}`" class="flex items-center gap-2.5 min-w-0 flex-1 group">
+              <router-link :to="`/title/${item.type}/${item.id}/`" class="flex items-center gap-2.5 min-w-0 flex-1 group">
                 <div class="w-10 h-14 shrink-0 rounded-lg overflow-hidden border border-slate-700/60 relative">
                   <PosterImage
                     :src="getPoster(getPosterPath(item.type, item.id, item.posterPath))"

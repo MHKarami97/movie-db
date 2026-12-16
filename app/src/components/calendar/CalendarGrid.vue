@@ -112,7 +112,7 @@ function dayNumberClass(cell: CalendarDayCell): string {
           <router-link
             v-for="item in getDayItems(cell.dateIso).slice(0, 3)"
             :key="item.type + '-' + item.id"
-            :to="`/title/${item.type}/${item.id}`"
+            :to="`/title/${item.type}/${item.id}/`"
             class="flex items-center gap-1 px-1.5 py-1 rounded-md text-[11px] transition border border-transparent hover:border-slate-700"
             :class="[
               item.type === 'movie'

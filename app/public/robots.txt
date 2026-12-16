@@ -1,2 +1,31 @@
+# Search engines
 User-agent: *
 Allow: /
+# The SPA fallback rewrites unknown paths into /?p=/<path>; those URLs are not
+# real pages and must never be crawled as the home page.
+Disallow: /*?p=
+Disallow: /*&p=
+
+# AI assistants and answer engines are welcome: the catalogue is public data.
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# The sitemap line is appended at build time from the deployed domain.

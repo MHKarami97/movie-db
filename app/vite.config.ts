@@ -36,7 +36,7 @@ export default defineConfig({
       // the plugin's own registration script, which reloads on updates.
       registerType: 'prompt',
       injectRegister: false,
-      includeAssets: ['robots.txt', 'icons/*.png'],
+      includeAssets: ['icons/*.png'],
       manifest: {
         name: 'تقویم سینما و سریال',
         short_name: 'سینما',

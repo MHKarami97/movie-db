@@ -6,11 +6,11 @@ const route = useRoute();
 
 const navItems = [
   { name: 'تقویم', path: '/', icon: 'calendar' },
-  { name: 'جستجو', path: '/search', icon: 'search' },
-  { name: 'لیست‌ها', path: '/lists', icon: 'bookmark' },
-  { name: 'نظرسنجی', path: '/poll', icon: 'star' },
-  { name: 'گزارش', path: '/report', icon: 'eye' },
-  { name: 'تحلیل', path: '/analysis', icon: 'analysis' }
+  { name: 'جستجو', path: '/search/', icon: 'search' },
+  { name: 'لیست‌ها', path: '/lists/', icon: 'bookmark' },
+  { name: 'نظرسنجی', path: '/poll/', icon: 'star' },
+  { name: 'گزارش', path: '/report/', icon: 'eye' },
+  { name: 'تحلیل', path: '/analysis/', icon: 'analysis' }
 ];
 
 function isActive(path: string): boolean {

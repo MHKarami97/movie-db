@@ -346,6 +346,8 @@ export interface PollEntry {
 export interface AnalysisVideo {
   id: string;
   title: string;
+  /** Editorial description from the channel feed; usually empty. */
+  description?: string;
   /** ISO date; may be empty when the archive has no exact date. */
   publishedAt: string;
   thumbnail: string;

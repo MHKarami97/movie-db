@@ -69,7 +69,7 @@ const heading = 'mb-3 text-sm font-bold text-slate-100';
         <router-link
           v-for="r in title.extra.recommendations"
           :key="`${r.type}_${r.id}`"
-          :to="`/title/${r.type}/${r.id}`"
+          :to="`/title/${r.type}/${r.id}/`"
           class="group min-w-0 overflow-hidden rounded-xl border border-slate-800 bg-slate-950/40 transition hover:border-amber-500/40 hover:bg-slate-900"
         >
           <div class="relative aspect-[2/3] overflow-hidden">

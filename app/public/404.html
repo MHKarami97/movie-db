@@ -2,10 +2,12 @@
 <html lang="fa" dir="rtl">
   <head>
     <meta charset="utf-8" />
-    <title>در حال انتقال...</title>
+    <meta name="robots" content="noindex, follow" />
+    <title>صفحه پیدا نشد | تقویم سینما و سریال</title>
     <script>
-      // Single Page Application redirect for GitHub Pages
-      // Stores path and search in query string and redirects to index.html
+      // Single Page Application redirect for GitHub Pages.
+      // GitHub Pages answers every unknown path with this file and a 404 status,
+      // so it must stay noindex and only hand the path to the app router.
       var pathSegmentsToKeep = 0;
       var l = window.location;
       var origin = l.protocol + '//' + l.hostname + (l.port ? ':' + l.port : '');
@@ -16,5 +18,8 @@
       l.replace(redirectUrl);
     </script>
   </head>
-  <body></body>
+  <body style="font-family:Vazirmatn,system-ui,sans-serif;background:#0f172a;color:#e2e8f0;text-align:center;padding:4rem 1rem">
+    <p>صفحه مورد نظر پیدا نشد. در حال بازگشت به تقویم اکران…</p>
+    <p><a href="/" style="color:#fbbf24">بازگشت به تقویم اکران</a></p>
+  </body>
 </html>

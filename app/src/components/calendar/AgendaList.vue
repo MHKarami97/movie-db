@@ -71,7 +71,7 @@ function getReleaseTypeLabel(type: string): string {
       <router-link
         v-for="item in calendarStore.selectedDayItems"
         :key="item.type + '-' + item.id"
-        :to="`/title/${item.type}/${item.id}`"
+        :to="`/title/${item.type}/${item.id}/`"
         class="group flex gap-3.5 p-3 rounded-2xl border border-slate-800/80 bg-slate-900/40 hover:bg-slate-800/60 hover:border-slate-700 transition"
       >
         <div class="relative h-16 w-16 shrink-0 overflow-hidden rounded-full border border-slate-800 ring-1 ring-slate-700/60">

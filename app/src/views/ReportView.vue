@@ -128,7 +128,7 @@ const cards = computed(() => {
         <div v-if="showList" id="watched-titles-list" class="border-t border-slate-800 p-3">
           <ul class="grid gap-2 md:grid-cols-2">
             <li v-for="t in visible" :key="`${t.type}_${t.id}`" class="min-w-0 rounded-xl border border-slate-800 bg-slate-950/40 p-3 text-xs text-slate-400">
-              <router-link :to="`/title/${t.type}/${t.id}`" class="block truncate text-sm font-bold text-slate-100">
+              <router-link :to="`/title/${t.type}/${t.id}/`" class="block truncate text-sm font-bold text-slate-100">
                 {{ t.title || 'بدون نام' }}
               </router-link>
               <p>{{ t.detail?.genres.map((g) => g.name).join('، ') }}</p>

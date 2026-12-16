@@ -9,6 +9,7 @@ import { WorkerClient } from '../services/WorkerClient.js';
 import EmptyState from '../components/common/EmptyState.vue';
 import SvgIcon from '../components/common/SvgIcon.vue';
 import AnalysisControls from '../components/analysis/AnalysisControls.vue';
+import { truncateDescription, usePageMeta } from '../services/SeoMeta.js';
 
 const route = useRoute();
 const dataRepo = new DataRepository();
@@ -34,6 +35,21 @@ const videoId = computed(() => String(route.params.videoId || ''));
 const video = computed<AnalysisVideo | null>(
   () => channelFile.value?.videos.find((item) => item.id === videoId.value) ?? null
 );
+
+usePageMeta(() => {
+  const item = video.value;
+  if (!item) return null;
+
+  const videoTitle = item.title || 'تحلیل ویدیویی';
+  return {
+    title: `${videoTitle} | تحلیل ویدیویی`,
+    description: item.description
+      ? truncateDescription(item.description)
+      : `تحلیل ویدیویی «${videoTitle}» همراه با خلاصه و لینک تماشای ویدیو.`,
+    canonicalPath: `/analysis/${slug.value}/${item.id}/`,
+    robots: 'index'
+  };
+});
 
 const youtubeUrl = computed(() =>
   video.value ? video.value.link || `https://www.youtube.com/watch?v=${video.value.id}` : ''
@@ -144,7 +160,7 @@ function formatCount(value: number | null): string {
 <template>
   <div class="mx-auto max-w-4xl space-y-5">
     <router-link
-      to="/analysis"
+      to="/analysis/"
       class="inline-flex items-center gap-1.5 text-xs font-bold text-slate-400 transition hover:text-amber-300"
     >
       <SvgIcon name="chevron-right" size="14" />
@@ -182,7 +198,7 @@ function formatCount(value: number | null): string {
 
       <div class="space-y-2">
         <div class="flex flex-wrap items-center gap-2 text-[11px] text-slate-400">
-          <router-link to="/analysis" class="font-bold text-amber-300 hover:text-amber-200">
+          <router-link to="/analysis/" class="font-bold text-amber-300 hover:text-amber-200">
             {{ channelFile?.channel.title }}
           </router-link>
           <span v-if="video.publishedAt" class="flex items-center gap-1">

@@ -161,11 +161,21 @@ export const useCalendarStore = defineStore('calendar', () => {
     loadMonthData();
   }
 
-  function goToday() {
-    const today = dateService.toJalaali(new Date());
-    currentJy.value = today.jy;
-    currentJm.value = today.jm;
+  /** Jumps to a concrete Jalali month, used by the monthly archive URLs. */
+  function setMonth(jy: number, jm: number) {
+    currentJy.value = jy;
+    currentJm.value = jm;
+    selectedDayCell.value = null;
     loadMonthData();
+  }
+
+  function resetToToday() {
+    const today = dateService.toJalaali(new Date());
+    setMonth(today.jy, today.jm);
+  }
+
+  function goToday() {
+    resetToToday();
   }
 
   function selectDay(cell: CalendarDayCell) {
@@ -189,6 +199,8 @@ export const useCalendarStore = defineStore('calendar', () => {
     loadMonthData,
     nextMonth,
     prevMonth,
+    setMonth,
+    resetToToday,
     goToday,
     selectDay
   };

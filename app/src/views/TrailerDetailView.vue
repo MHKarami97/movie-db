@@ -17,6 +17,7 @@ import { YoutubeThumbQuality } from '../services/interfaces.js';
 import SvgIcon from '../components/common/SvgIcon.vue';
 import EmptyState from '../components/common/EmptyState.vue';
 import TrailerPlayer from '../components/title/TrailerPlayer.vue';
+import { truncateDescription, usePageMeta } from '../services/SeoMeta.js';
 
 const route = useRoute();
 const dataRepo = new DataRepository();
@@ -102,6 +103,25 @@ const currentVideo = computed<VideoItem | null>(
   () => playlist.value.find((video) => video.key === videoKey.value) ?? null
 );
 
+usePageMeta(() => {
+  const detail = title.value;
+  const video = currentVideo.value;
+  if (!detail || !video) return null;
+
+  const name = detail.translations.faTitle || titleName.value;
+  const label = videoTypeLabel(video.type);
+  const overview = detail.translations.faOverview || detail.overview || detail.omdb?.plot || '';
+
+  return {
+    title: `${label} ${name} | تقویم سینما و سریال`,
+    description: overview
+      ? truncateDescription(overview)
+      : `تماشای ${label} ${name} همراه با اطلاعات اکران، بازیگران و امتیازها.`,
+    canonicalPath: `/trailer/${detail.type}/${detail.id}/${video.key}/`,
+    robots: 'index'
+  };
+});
+
 const currentIndex = computed(() =>
   playlist.value.findIndex((video) => video.key === videoKey.value)
 );
@@ -146,7 +166,7 @@ function formatCompact(value: number): string {
     <div class="flex flex-wrap items-center justify-between gap-3">
       <router-link
         v-if="title"
-        :to="`/title/${mediaType}/${titleId}`"
+        :to="`/title/${mediaType}/${titleId}/`"
         class="inline-flex min-w-0 items-center gap-1.5 text-xs font-bold text-slate-400 transition hover:text-amber-300"
       >
         <SvgIcon name="chevron-right" size="14" />
@@ -201,7 +221,7 @@ function formatCompact(value: number): string {
       <div class="space-y-2 rounded-2xl border border-slate-800 bg-slate-900/40 p-4 sm:p-5">
         <div class="flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] text-slate-400">
           <router-link
-            :to="`/title/${mediaType}/${titleId}`"
+            :to="`/title/${mediaType}/${titleId}/`"
             class="font-bold text-amber-300 transition hover:text-amber-200"
           >
             {{ titleName }}

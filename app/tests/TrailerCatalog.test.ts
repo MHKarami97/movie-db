@@ -52,8 +52,10 @@ describe('TrailerCatalog', () => {
   });
 
   it('builds title, YouTube and Invidious URLs', () => {
+    // Trailing slash: GitHub Pages answers the slashless form with a 301, so the
+    // in-app link must already point at the canonical directory URL.
     expect(trailerPagePath('movie', 693134, 'Way9Dexny3w')).toBe(
-      '/trailer/movie/693134/Way9Dexny3w'
+      '/trailer/movie/693134/Way9Dexny3w/'
     );
     expect(youtubeWatchUrl('Way9Dexny3w')).toBe('https://www.youtube.com/watch?v=Way9Dexny3w');
     expect(youtubeEmbedUrl('Way9Dexny3w')).toBe(
