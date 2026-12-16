@@ -1,6 +1,7 @@
 <script setup lang="ts">
-import { ref } from 'vue';
+import { computed, ref } from 'vue';
 import { useCalendarStore } from '../../stores/calendarStore.js';
+import { jalaliMonthKey, shiftJalaliMonth } from '../../services/MonthRange.js';
 import { useCalendarFilterStore } from '../../stores/calendarFilterStore.js';
 import { useSettingsStore } from '../../stores/settingsStore.js';
 import { SUPPORTED_REGIONS } from '../../config/regions.js';
@@ -32,6 +33,19 @@ const mediaTabs: ReadonlyArray<{ key: 'all' | MediaType; label: string; shortLab
   { key: 'movie', label: 'فیلم‌ها', shortLabel: 'فیلم' },
   { key: 'tv', label: 'سریال‌ها', shortLabel: 'سریال' }
 ];
+
+/**
+ * The month arrows are real links so the calendar can be walked month by month
+ * by a crawler; the route change is what tells the store which month to show.
+ */
+const previousMonthPath = computed(() => {
+  const previous = shiftJalaliMonth(calendarStore.currentJy, calendarStore.currentJm, -1);
+  return `/calendar/${jalaliMonthKey(previous.year, previous.month)}/`;
+});
+const nextMonthPath = computed(() => {
+  const next = shiftJalaliMonth(calendarStore.currentJy, calendarStore.currentJm, 1);
+  return `/calendar/${jalaliMonthKey(next.year, next.month)}/`;
+});
 </script>
 
 <template>
@@ -41,25 +55,25 @@ const mediaTabs: ReadonlyArray<{ key: 'all' | MediaType; label: string; shortLab
     <!-- Month Navigation Controls -->
     <div class="flex items-center justify-between gap-3 md:justify-start">
       <div class="flex items-center gap-1">
-        <button
-          type="button"
-          @click="calendarStore.prevMonth()"
+        <router-link
+          :to="previousMonthPath"
+          rel="prev"
           class="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-800 bg-slate-800/60 text-slate-200 transition hover:bg-slate-700"
           aria-label="ماه قبل"
           title="ماه قبل"
         >
           <SvgIcon name="chevron-right" size="18" />
-        </button>
+        </router-link>
 
-        <button
-          type="button"
-          @click="calendarStore.nextMonth()"
+        <router-link
+          :to="nextMonthPath"
+          rel="next"
           class="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-800 bg-slate-800/60 text-slate-200 transition hover:bg-slate-700"
           aria-label="ماه بعد"
           title="ماه بعد"
         >
           <SvgIcon name="chevron-left" size="18" />
-        </button>
+        </router-link>
       </div>
 
       <div class="min-w-0 px-2 text-center md:text-start">
@@ -71,13 +85,22 @@ const mediaTabs: ReadonlyArray<{ key: 'all' | MediaType; label: string; shortLab
         </h2>
       </div>
 
-      <button
-        type="button"
-        @click="calendarStore.goToday()"
-        class="shrink-0 rounded-lg border border-slate-700 bg-slate-800 px-3 py-1.5 text-xs font-semibold text-slate-300 transition hover:border-slate-600 hover:text-slate-100"
-      >
-        امروز
-      </button>
+      <div class="flex shrink-0 items-center gap-1.5">
+        <button
+          type="button"
+          @click="calendarStore.goToday()"
+          class="rounded-lg border border-slate-700 bg-slate-800 px-3 py-1.5 text-xs font-semibold text-slate-300 transition hover:border-slate-600 hover:text-slate-100"
+        >
+          امروز
+        </button>
+
+        <router-link
+          to="/calendar/"
+          class="rounded-lg border border-slate-700 bg-slate-800 px-3 py-1.5 text-xs font-semibold text-slate-300 transition hover:border-slate-600 hover:text-slate-100"
+        >
+          آرشیو
+        </router-link>
+      </div>
     </div>
 
     <!-- Media tabs on their own row on phones, so the filter button never gets squeezed. -->

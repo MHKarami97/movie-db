@@ -6,7 +6,6 @@ import { jalaliMonthKey, parseJalaliMonthKey } from '../services/MonthRange.js';
 import { PersianUtils } from '../services/PersianUtils.js';
 import { usePageMeta } from '../services/SeoMeta.js';
 import MonthNavigation from '../components/calendar/MonthNavigation.vue';
-import MonthNavLinks from '../components/calendar/MonthNavLinks.vue';
 import CalendarGrid from '../components/calendar/CalendarGrid.vue';
 import MobileMonthGrid from '../components/calendar/MobileMonthGrid.vue';
 import AgendaList from '../components/calendar/AgendaList.vue';
@@ -80,17 +79,14 @@ usePageMeta(() => {
 
 <template>
   <div class="space-y-6">
-    <div class="flex flex-wrap items-end justify-between gap-3">
-      <div>
-        <h1 class="text-base font-extrabold text-slate-100 sm:text-lg">
-          تقویم اکران {{ calendarStore.currentMonthName }}
-          <span class="text-amber-400">{{ PersianUtils.toPersianDigits(calendarStore.currentJy) }}</span>
-        </h1>
-        <p class="mt-1 text-[11px] text-slate-400 sm:text-xs">
-          تاریخ اکران سینمایی، انتشار آنلاین و پخش قسمت‌های جدید فیلم‌ها و سریال‌ها
-        </p>
-      </div>
-      <MonthNavLinks />
+    <div>
+      <h1 class="text-base font-extrabold text-slate-100 sm:text-lg">
+        تقویم اکران {{ calendarStore.currentMonthName }}
+        <span class="text-amber-400">{{ PersianUtils.toPersianDigits(calendarStore.currentJy) }}</span>
+      </h1>
+      <p class="mt-1 text-[11px] text-slate-400 sm:text-xs">
+        تاریخ اکران سینمایی، انتشار آنلاین و پخش قسمت‌های جدید فیلم‌ها و سریال‌ها
+      </p>
     </div>
 
     <MonthNavigation />

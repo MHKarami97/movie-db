@@ -141,26 +141,6 @@ export const useCalendarStore = defineStore('calendar', () => {
     }
   }
 
-  function nextMonth() {
-    if (currentJm.value === 12) {
-      currentJy.value++;
-      currentJm.value = 1;
-    } else {
-      currentJm.value++;
-    }
-    loadMonthData();
-  }
-
-  function prevMonth() {
-    if (currentJm.value === 1) {
-      currentJy.value--;
-      currentJm.value = 12;
-    } else {
-      currentJm.value--;
-    }
-    loadMonthData();
-  }
-
   /** Jumps to a concrete Jalali month, used by the monthly archive URLs. */
   function setMonth(jy: number, jm: number) {
     currentJy.value = jy;
@@ -197,8 +177,6 @@ export const useCalendarStore = defineStore('calendar', () => {
     loading,
     statsAvailable,
     loadMonthData,
-    nextMonth,
-    prevMonth,
     setMonth,
     resetToToday,
     goToday,
