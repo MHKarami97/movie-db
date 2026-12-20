@@ -29,7 +29,7 @@ describe('Normalizer', () => {
       },
       videos: {
         results: [
-          { key: 'YoHD9XEInc0', site: 'YouTube', type: 'Trailer', official: true },
+          { key: 'YoHD9XEInc0', site: 'YouTube', type: 'Trailer', official: true, published_at: '2025-07-16T15:30:00.000Z' },
           { key: 'other', site: 'Vimeo', type: 'Trailer', official: false }
         ]
       },
@@ -84,6 +84,7 @@ describe('Normalizer', () => {
     expect(normalized.regionGaps['US'].gapDays).toBe(47);
     expect(normalized.videos.length).toBe(1);
     expect(normalized.videos[0].key).toBe('YoHD9XEInc0');
+    expect(normalized.videos[0].publishedAt).toBe('2025-07-16T15:30:00.000Z');
     expect(normalized.popularity).toBe(123.456);
     expect(normalized.primaryTrailer?.key).toBe('YoHD9XEInc0');
     expect(Normalizer.hasTrailer(normalized)).toBe(true);

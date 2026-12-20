@@ -22,6 +22,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { toJalaali } from 'jalaali-js';
+import { schemaDateTime } from './schema-datetime.mjs';
 
 const APP_DIR = path.resolve(fileURLToPath(new URL('..', import.meta.url)));
 const DIST = path.resolve(process.env.DIST_DIR || path.join(APP_DIR, 'dist'));
@@ -577,6 +578,10 @@ for (const item of titles) {
   }
 
   const trailerKey = detail.primaryTrailer?.key || (detail.videos || []).find((video) => video.key)?.key || '';
+  const trailerVideo = trailerKey
+    ? (detail.videos || []).find((video) => video.key === trailerKey) || detail.primaryTrailer || {}
+    : null;
+  const trailerUploadDate = schemaDateTime(trailerVideo?.publishedAt) || schemaDateTime(detail.fetchedAt);
   const description = overview
     ? trimText(overview)
     : `${name}، ${typeLabel(detail.type)}${genres.length ? ` ${genres.slice(0, 3).join('، ')}` : ''}؛ تاریخ اکران سینمایی، انتشار آنلاین، بازیگران و امتیاز IMDb.`;
@@ -645,8 +650,15 @@ for (const item of titles) {
                 }
               : undefined,
           sameAs: detail.externalIds?.imdbId ? `https://www.imdb.com/title/${detail.externalIds.imdbId}/` : undefined,
-          trailer: trailerKey
-            ? { '@type': 'VideoObject', name: `تریلر ${name}`, embedUrl: `https://www.youtube.com/embed/${trailerKey}`, thumbnailUrl: youtubeThumb(trailerKey) }
+          trailer: trailerVideo && trailerUploadDate
+            ? {
+                '@type': 'VideoObject',
+                name: `تریلر ${name}`,
+                description,
+                embedUrl: `https://www.youtube.com/embed/${trailerKey}`,
+                thumbnailUrl: youtubeThumb(trailerKey),
+                uploadDate: trailerUploadDate
+              }
             : undefined
         },
         {
@@ -663,7 +675,7 @@ for (const item of titles) {
 
   /* one trailer page per title: the URL the app links to from the detail page */
   if (trailerKey) {
-    const video = (detail.videos || []).find((item) => item.key === trailerKey) || detail.primaryTrailer || {};
+    const video = trailerVideo;
     const videoName = video.name || `تریلر ${name}`;
     const videoType = VIDEO_TYPE_LABELS[video.type] || 'ویدیو';
     const descriptionText = overview
@@ -693,17 +705,19 @@ for (const item of titles) {
       body: trailerBody,
       ogType: 'video.other',
       ogImage: youtubeThumb(trailerKey),
-      jsonLd: {
-        '@context': 'https://schema.org',
-        '@type': 'VideoObject',
-        name: videoName,
-        description: descriptionText,
-        thumbnailUrl: youtubeThumb(trailerKey),
-        embedUrl: `https://www.youtube.com/embed/${trailerKey}`,
-        uploadDate: video.publishedAt || undefined,
-        inLanguage: video.language || 'fa-IR',
-        isPartOf: { '@type': 'Movie', name, url: siteUrl(`/title/${detail.type}/${detail.id}/`) }
-      }
+      jsonLd: trailerUploadDate
+        ? {
+            '@context': 'https://schema.org',
+            '@type': 'VideoObject',
+            name: videoName,
+            description: descriptionText,
+            thumbnailUrl: youtubeThumb(trailerKey),
+            embedUrl: `https://www.youtube.com/embed/${trailerKey}`,
+            uploadDate: trailerUploadDate,
+            inLanguage: video.language || 'fa-IR',
+            isPartOf: { '@type': 'Movie', name, url: siteUrl(`/title/${detail.type}/${detail.id}/`) }
+          }
+        : undefined
     });
   }
 }
@@ -720,6 +734,7 @@ if (channels.length) {
     const file = readJson(path.join(DATA, 'analysis', `${channel.slug}.json`));
     const videos = Array.isArray(file?.videos) ? file.videos : [];
     const channelTitle = channel.title || channel.slug;
+    const channelFetchedAt = schemaDateTime(file?.generatedAt) || schemaDateTime(meta?.generatedAt);
 
     channelBlocks.push(`<h2 style="font-size:1rem;margin:0 0 .5rem">${esc(channelTitle)}</h2>
       ${listHtml(
@@ -737,6 +752,7 @@ if (channels.length) {
       const description = video.description
         ? trimText(video.description)
         : `تحلیل ویدیویی «${videoTitle}» همراه با خلاصه و لینک تماشای ویدیو.`;
+      const uploadDate = schemaDateTime(video.publishedAt) || channelFetchedAt;
 
       const body = `<div style="${FALLBACK_STYLE}">
         ${breadcrumbHtml([
@@ -760,16 +776,18 @@ if (channels.length) {
         body,
         ogType: 'video.other',
         ogImage: youtubeThumb(video.id),
-        jsonLd: {
-          '@context': 'https://schema.org',
-          '@type': 'VideoObject',
-          name: videoTitle,
-          description,
-          thumbnailUrl: youtubeThumb(video.id),
-          embedUrl: `https://www.youtube.com/embed/${video.id}`,
-          uploadDate: video.publishedAt || undefined,
-          publisher: { '@type': 'Organization', name: channelTitle }
-        }
+        jsonLd: uploadDate
+          ? {
+              '@context': 'https://schema.org',
+              '@type': 'VideoObject',
+              name: videoTitle,
+              description,
+              thumbnailUrl: youtubeThumb(video.id),
+              embedUrl: `https://www.youtube.com/embed/${video.id}`,
+              uploadDate,
+              publisher: { '@type': 'Organization', name: channelTitle }
+            }
+          : undefined
       });
     }
   }

@@ -476,7 +476,7 @@ export class Normalizer {
         official: Boolean(v.official),
         language: v.iso_639_1 || undefined,
         size: typeof v.size === 'number' ? v.size : undefined,
-        publishedAt: v.published_at ? String(v.published_at).slice(0, 10) : undefined
+        publishedAt: v.published_at ? String(v.published_at) : undefined
       }));
   }
 
