@@ -296,6 +296,6 @@ function getPoster(path: string | null | undefined): string {
     <FilterDrawer :open="showFilters" @close="showFilters = false" />
     </div>
 
-    <PeopleExplorer v-else show-all-actors-link />
+    <PeopleExplorer v-else />
   </div>
 </template>

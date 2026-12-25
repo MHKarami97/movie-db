@@ -19,14 +19,7 @@ import EmptyState from '../common/EmptyState.vue';
 import SearchableDropdown from '../common/SearchableDropdown.vue';
 import SvgIcon from '../common/SvgIcon.vue';
 
-const props = withDefaults(
-  defineProps<{
-    showAllActorsLink?: boolean;
-  }>(),
-  { showAllActorsLink: false }
-);
-
-const PAGE_SIZE = 10;
+const PAGE_SIZE = 20;
 
 const repo = new DataRepository();
 const workerClient = new WorkerClient();
@@ -69,6 +62,10 @@ const visibleLivePeople = computed(() =>
 const hasMoreLive = computed(
   () => visibleCount.value < filteredLivePeople.value.length || livePage.value < liveTotalPages.value
 );
+const liveLoadMoreCount = computed(() => {
+  const remaining = filteredLivePeople.value.length - visibleCount.value;
+  return remaining > 0 ? Math.min(PAGE_SIZE, remaining) : PAGE_SIZE;
+});
 
 const sortModel = computed<string | number | null>({
   get: () => filters.value.sort,
@@ -230,22 +227,6 @@ onBeforeUnmount(() => {
 
 <template>
   <div class="space-y-5">
-    <div
-      v-if="props.showAllActorsLink"
-      class="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-800 bg-slate-900/40 px-4 py-3"
-    >
-      <p class="text-xs leading-6 text-slate-400">
-        بین بازیگران و عوامل جستجو کنید یا فهرست کامل آن‌ها را با فیلترهای بیشتر ببینید.
-      </p>
-      <router-link
-        to="/actors/"
-        class="inline-flex shrink-0 items-center gap-2 rounded-xl border border-amber-500/30 bg-amber-500/10 px-3 py-2 text-xs font-bold text-amber-300 transition hover:bg-amber-500/20"
-      >
-        <SvgIcon name="user" size="14" />
-        <span>همه بازیگران و عوامل</span>
-      </router-link>
-    </div>
-
     <div class="flex flex-col gap-3 sm:flex-row sm:items-center">
       <div class="relative flex-1">
         <span class="absolute right-3.5 top-1/2 -translate-y-1/2 text-slate-500">
@@ -358,7 +339,7 @@ onBeforeUnmount(() => {
             v-if="liveLoadingMore"
             class="h-4 w-4 animate-spin rounded-full border-2 border-slate-700 border-t-amber-400"
           ></span>
-          <span>{{ liveLoadingMore ? 'در حال دریافت...' : 'نمایش ۱۰ مورد بیشتر' }}</span>
+          <span>{{ liveLoadingMore ? 'در حال دریافت...' : `نمایش ${PersianUtils.toPersianDigits(liveLoadMoreCount)} مورد بیشتر` }}</span>
         </button>
         <p v-if="liveLoadMoreError" class="text-xs text-rose-300">{{ liveLoadMoreError }}</p>
       </div>
