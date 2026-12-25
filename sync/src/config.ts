@@ -144,6 +144,66 @@ export const CONFIG: SyncConfig = {
         handle: '@Filmbaz',
         url: 'https://www.youtube.com/@Filmbaz',
         fallbackTitle: 'Filmbaz'
+      },
+      {
+        slug: 'nevermissapoint',
+        handle: '@nevermissapoint',
+        url: 'https://www.youtube.com/@nevermissapoint',
+        fallbackTitle: 'nevermissapoint'
+      },
+      {
+        slug: 'ehsanmansoori',
+        handle: '@ehsanmansoori',
+        url: 'https://www.youtube.com/@ehsanmansoori',
+        fallbackTitle: 'ehsanmansoori'
+      },
+      {
+        slug: 'amoo_shahrooz',
+        handle: '@amoo_shahrooz',
+        url: 'https://www.youtube.com/@amoo_shahrooz',
+        fallbackTitle: 'amoo_shahrooz'
+      },
+      {
+        slug: 'tarfand',
+        handle: '@tarfand',
+        url: 'https://www.youtube.com/@tarfand',
+        fallbackTitle: 'tarfand'
+      },
+      {
+        slug: 'parsanvid',
+        handle: '@parsanvid',
+        url: 'https://www.youtube.com/@parsanvid',
+        fallbackTitle: 'parsanvid'
+      },
+      {
+        slug: 'animotionartz',
+        handle: '@animotionartz',
+        url: 'https://www.youtube.com/@animotionartz',
+        fallbackTitle: 'animotionartz'
+      },
+      {
+        slug: 'televikacom',
+        handle: '@televikacom',
+        url: 'https://www.youtube.com/@televikacom',
+        fallbackTitle: 'televikacom'
+      },
+      {
+        slug: 'netfilmachannel',
+        handle: '@netfilmachannel',
+        url: 'https://www.youtube.com/@netfilmachannel',
+        fallbackTitle: 'netfilmachannel'
+      },
+      {
+        slug: 'shahrefarangs',
+        handle: '@shahrefarangs',
+        url: 'https://www.youtube.com/@shahrefarangs',
+        fallbackTitle: 'shahrefarangs'
+      },
+      {
+        slug: 'toppersianmovies',
+        handle: '@toppersianmovies',
+        url: 'https://www.youtube.com/@toppersianmovies',
+        fallbackTitle: 'toppersianmovies'
       }
     ],
     // yt-dlp reads the channel's /videos tab straight from YouTube, so the
