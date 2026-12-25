@@ -229,6 +229,16 @@ html.light ::-webkit-scrollbar-thumb:hover {
   background: #94a3b8;
 }
 
+/* Utility to hide a scrollbar while keeping horizontal/vertical scrolling
+   (used by horizontally scrollable tab strips). */
+@utility scrollbar-hidden {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
 /*
  * Native <select> menus used to inherit the OS default look (white popup in a
  * dark app, browser arrow in the wrong corner for RTL). These rules give the

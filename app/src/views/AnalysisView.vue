@@ -273,7 +273,7 @@ function thumbnailUrl(video: AnalysisVideo): string {
       <div
         role="tablist"
         aria-label="کانال‌های تحلیل"
-        class="-mx-1 flex gap-1.5 overflow-x-auto rounded-2xl border border-slate-800 bg-slate-900/60 p-1.5"
+        class="scrollbar-hidden -mx-1 flex gap-1.5 overflow-x-auto rounded-2xl border border-slate-800 bg-slate-900/60 p-1.5"
       >
         <button
           v-for="item in index.channels"
