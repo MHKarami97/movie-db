@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ref } from 'vue';
+import { computed, ref } from 'vue';
 import { useFilterStore } from '../../stores/filterStore.js';
 import { PersianUtils } from '../../services/PersianUtils.js';
 import SvgIcon from '../common/SvgIcon.vue';
@@ -23,8 +23,18 @@ type DropdownOption = {
   isDefault?: boolean;
 };
 
+const voteSteps = [0, 10, 50, 100, 500, 1000];
+const popularitySteps = [0, 5, 10, 25, 50, 100, 250];
 const imdbSteps = [0, 5, 6, 6.5, 7, 7.5, 8, 8.5, 9];
 const criticScoreSteps = [0, 50, 60, 70, 75, 80, 85, 90];
+
+const releaseTypes = [
+  { key: 'theatrical', label: 'اکران سینما' },
+  { key: 'digital', label: 'انتشار دیجیتال' },
+  { key: 'physical', label: 'دیسک / فیزیکی' },
+  { key: 'premiere', label: 'افتتاحیه' },
+  { key: 'tv', label: 'پخش تلویزیونی' }
+];
 
 const activeTab = ref<'general' | 'trailer'>('general');
 
@@ -34,6 +44,26 @@ function imdbLabel(value: number): string {
 
 function percentLabel(value: number): string {
   return value === 0 ? 'بدون محدودیت' : `${PersianUtils.toPersianDigits(value)}٪ یا بیشتر`;
+}
+
+function compactNumber(value: number): string {
+  const trim = (n: number): string => n.toFixed(1).replace(/\.0$/, '');
+  if (value >= 1_000_000) return `${trim(value / 1_000_000)} میلیون`;
+  if (value >= 1000) return `${trim(value / 1000)} هزار`;
+  return String(value);
+}
+
+function atLeastLabel(value: number): string {
+  return value === 0 ? 'بدون محدودیت' : `${PersianUtils.toPersianDigits(compactNumber(value))} یا بیشتر`;
+}
+
+/** Build searchable options for the numeric "at least" steps. */
+function numberOptions(steps: number[], label: (value: number) => string): DropdownOption[] {
+  return steps.map((v) => ({
+    value: v,
+    label: label(v),
+    keywords: v === 0 ? 'همه هر بدون محدودیت' : PersianUtils.toPersianDigits(v)
+  }));
 }
 
 const imdbOptions: DropdownOption[] = imdbSteps.map((v) => ({
@@ -48,10 +78,38 @@ const criticOptions: DropdownOption[] = criticScoreSteps.map((v) => ({
   keywords: v === 0 ? 'همه هر امتیاز' : `${v} درصد`
 }));
 
-const providerOptions: DropdownOption[] = [
+const voteOptions = numberOptions(voteSteps, atLeastLabel);
+const popularityOptions = numberOptions(popularitySteps, atLeastLabel);
+
+const languageOptions = computed<DropdownOption[]>(() => [
+  { value: '', label: 'همه زبان‌ها', keywords: 'همه هر', isDefault: true },
+  ...filterStore.dictionaries.languages.map((l) => ({
+    value: l.code,
+    label: l.name,
+    hint: l.name !== l.code ? l.code.toUpperCase() : undefined,
+    keywords: l.code
+  }))
+]);
+
+const countryOptions = computed<DropdownOption[]>(() => [
+  { value: '', label: 'همه کشورها', keywords: 'همه هر', isDefault: true },
+  ...filterStore.dictionaries.countries.map((c) => ({
+    value: c.code,
+    label: c.name,
+    hint: c.code,
+    keywords: c.code
+  }))
+]);
+
+const releaseTypeOptions: DropdownOption[] = [
+  { value: '', label: 'همه انواع', keywords: 'همه هر', isDefault: true },
+  ...releaseTypes.map((t) => ({ value: t.key, label: t.label }))
+];
+
+const providerOptions = computed<DropdownOption[]>(() => [
   { value: null, label: 'همه پلتفرم‌ها', keywords: 'همه هر', isDefault: true },
   ...filterStore.dictionaries.providers.map((p) => ({ value: p.id, label: p.name }))
-];
+]);
 
 const chipBase =
   'inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-medium transition';
@@ -186,6 +244,47 @@ function toggleGenre(genreId: number) {
               </div>
             </div>
 
+            <!-- Language -->
+            <div class="space-y-2">
+              <label class="block text-xs font-bold text-slate-400" for="search-filter-language">زبان</label>
+              <SearchableDropdown
+                id="search-filter-language" :active="open"
+                v-model="filterStore.selectedLanguage"
+                :options="languageOptions"
+                placeholder="همه زبان‌ها"
+                search-placeholder="جستجوی زبان..."
+                empty-text="زبانی با این نام پیدا نشد"
+                aria-label="زبان"
+              />
+            </div>
+
+            <!-- Country -->
+            <div class="space-y-2">
+              <label class="block text-xs font-bold text-slate-400" for="search-filter-country">کشور سازنده</label>
+              <SearchableDropdown
+                id="search-filter-country" :active="open"
+                v-model="filterStore.selectedCountry"
+                :options="countryOptions"
+                placeholder="همه کشورها"
+                search-placeholder="جستجوی کشور..."
+                empty-text="کشوری با این نام پیدا نشد"
+                aria-label="کشور سازنده"
+              />
+            </div>
+
+            <!-- Release Type -->
+            <div class="space-y-2">
+              <label class="block text-xs font-bold text-slate-400" for="search-filter-release">نوع انتشار</label>
+              <SearchableDropdown
+                id="search-filter-release" :active="open"
+                v-model="filterStore.selectedReleaseType"
+                :options="releaseTypeOptions"
+                placeholder="همه انواع"
+                search-placeholder="جستجوی نوع انتشار..."
+                aria-label="نوع انتشار"
+              />
+            </div>
+
             <!-- Minimum Rating Slider -->
             <div class="space-y-2">
               <div class="flex items-center justify-between text-xs font-bold">
@@ -199,6 +298,32 @@ function toggleGenre(genreId: number) {
                 step="0.5"
                 v-model.number="filterStore.minRating"
                 class="w-full cursor-pointer accent-amber-500"
+              />
+            </div>
+
+            <!-- Minimum Vote Count -->
+            <div class="space-y-2">
+              <label class="block text-xs font-bold text-slate-400" for="search-filter-votes">حداقل تعداد رأی</label>
+              <SearchableDropdown
+                id="search-filter-votes" :active="open"
+                v-model="filterStore.minVotes"
+                :options="voteOptions"
+                placeholder="بدون محدودیت"
+                search-placeholder="جستجوی تعداد رأی..."
+                aria-label="حداقل تعداد رأی"
+              />
+            </div>
+
+            <!-- Minimum Popularity -->
+            <div class="space-y-2">
+              <label class="block text-xs font-bold text-slate-400" for="search-filter-popularity">حداقل محبوبیت</label>
+              <SearchableDropdown
+                id="search-filter-popularity" :active="open"
+                v-model="filterStore.minPopularity"
+                :options="popularityOptions"
+                placeholder="بدون محدودیت"
+                search-placeholder="جستجوی محبوبیت..."
+                aria-label="حداقل محبوبیت"
               />
             </div>
 

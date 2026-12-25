@@ -29,6 +29,7 @@ export const useFilterStore = defineStore('filter', () => {
   const selectedGenres = ref<number[]>([]);
   const minRating = ref<number>(0);
   const minVotes = ref<number>(0);
+  const minPopularity = ref<number>(0);
   const yearFrom = ref<number>(1900);
   const yearTo = ref<number>(2035);
   const selectedCountry = ref<string>('');
@@ -59,6 +60,7 @@ export const useFilterStore = defineStore('filter', () => {
       if (typeFilter.value !== 'all' && t.type !== typeFilter.value) return false;
       if (t.rating < minRating.value) return false;
       if (t.voteCount < minVotes.value) return false;
+      if (minPopularity.value > 0 && (t.popularity ?? 0) < minPopularity.value) return false;
       if (t.year > 0 && (t.year < yearFrom.value || t.year > yearTo.value)) return false;
       if (inCinemaNotOnline.value && !t.inCinemaNotOnline) return false;
       if (hasTrailer.value && !t.hasTrailer) return false;
@@ -88,6 +90,7 @@ export const useFilterStore = defineStore('filter', () => {
     selectedGenres.value = [];
     minRating.value = 0;
     minVotes.value = 0;
+    minPopularity.value = 0;
     yearFrom.value = 1900;
     yearTo.value = 2035;
     selectedCountry.value = '';
@@ -110,6 +113,7 @@ export const useFilterStore = defineStore('filter', () => {
     selectedGenres,
     minRating,
     minVotes,
+    minPopularity,
     yearFrom,
     yearTo,
     selectedCountry,

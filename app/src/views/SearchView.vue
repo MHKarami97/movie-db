@@ -35,6 +35,23 @@ const sortOptions = SORT_OPTIONS.map((o) => ({ value: o.key, label: o.label }));
 const { visibleCount, reset: resetVisible } = useInfiniteScroll(() => filterStore.sortedTitles.length);
 const visibleTitles = computed(() => filterStore.sortedTitles.slice(0, visibleCount.value));
 
+const hasActiveFilters = computed(
+  () =>
+    filterStore.typeFilter !== 'all' ||
+    filterStore.selectedGenres.length > 0 ||
+    filterStore.minRating > 0 ||
+    filterStore.minVotes > 0 ||
+    filterStore.minPopularity > 0 ||
+    filterStore.selectedCountry !== '' ||
+    filterStore.selectedLanguage !== '' ||
+    filterStore.selectedProvider !== null ||
+    filterStore.selectedReleaseType !== '' ||
+    filterStore.inCinemaNotOnline ||
+    filterStore.minImdbRating > 0 ||
+    filterStore.minRtScore > 0 ||
+    filterStore.minMetascore > 0
+);
+
 // Any change in filters or sort restarts the list from the top.
 watch(() => filterStore.sortedTitles, resetVisible);
 
@@ -124,7 +141,7 @@ function getPoster(path: string | null | undefined): string {
         <SvgIcon name="filter" size="18" className="text-amber-400" />
         <span class="hidden sm:inline">فیلترها</span>
         <span
-          v-if="filterStore.selectedGenres.length > 0 || filterStore.minRating > 0 || filterStore.inCinemaNotOnline || filterStore.minImdbRating > 0 || filterStore.minRtScore > 0 || filterStore.minMetascore > 0"
+          v-if="hasActiveFilters"
           class="h-2 w-2 rounded-full bg-amber-400"
         ></span>
       </button>
@@ -237,7 +254,7 @@ function getPoster(path: string | null | undefined): string {
             aria-label="مرتب‌سازی"
           />
         <button
-          v-if="filterStore.selectedGenres.length > 0 || filterStore.minRating > 0 || filterStore.inCinemaNotOnline || filterStore.minImdbRating > 0 || filterStore.minRtScore > 0 || filterStore.minMetascore > 0"
+          v-if="hasActiveFilters"
           type="button"
           @click="filterStore.resetFilters()"
           class="text-xs text-amber-400 hover:underline"
