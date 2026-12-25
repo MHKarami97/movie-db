@@ -39,6 +39,19 @@ export class PersianUtils {
       .toLowerCase();
   }
 
+  /**
+   * True when a text is predominantly Latin/English rather than Persian/Arabic.
+   * Used to pick a text direction for content that can arrive in either script
+   * (for example a TMDB biography that is sometimes English-only).
+   */
+  public static isLikelyEnglish(text: string | null | undefined): boolean {
+    if (!text) return false;
+    const latin = (text.match(/[A-Za-z]/g) ?? []).length;
+    if (latin === 0) return false;
+    const rtl = (text.match(/[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]/g) ?? []).length;
+    return latin > rtl;
+  }
+
   public static formatGapDays(gapDays: number | null): string {
     if (gapDays === null) return '';
     if (gapDays === 0) return 'همزمان با اکران سینما';

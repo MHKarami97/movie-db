@@ -114,6 +114,24 @@ export default defineConfig({
         clientsClaim: false,
         runtimeCaching: [
           {
+            // Dedicated cache for the offline people dataset (index, genres and
+            // the per-person shards). The people index is several MB and spans
+            // hundreds of shards, so it gets its own budget instead of competing
+            // with title data in the generic data cache.
+            urlPattern: /.*\/data\/people\/.*\.json/i,
+            handler: 'StaleWhileRevalidate',
+            options: {
+              cacheName: 'tmdb-people-cache',
+              cacheableResponse: {
+                statuses: [200]
+              },
+              expiration: {
+                maxEntries: 1500,
+                maxAgeSeconds: 86400 * 30 // 30 days
+              }
+            }
+          },
+          {
             // StaleWhileRevalidate for data files on branch / deployment
             urlPattern: /.*\/data\/.*\.json/i,
             handler: 'StaleWhileRevalidate',

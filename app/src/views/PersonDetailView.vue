@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import { computed, onMounted, ref, watch } from 'vue';
 import { useRoute } from 'vue-router';
+import { useInfiniteScroll } from '../composables/useInfiniteScroll.js';
+import { usePageMeta, truncateDescription } from '../services/SeoMeta.js';
 import { DataRepository } from '../services/DataRepository.js';
 import { WorkerClient } from '../services/WorkerClient.js';
 import { PersianUtils } from '../services/PersianUtils.js';
@@ -40,10 +42,13 @@ const person = ref<PersonDetail | null>(null);
 const genres = ref<{ id: number; name: string }[]>([]);
 
 const filters = ref<CreditFilters>(createDefaultCreditFilters());
-const visibleCount = ref(PAGE_SIZE);
 
 const filteredCredits = computed(() =>
   person.value ? filterAndSortCredits(person.value.credits, filters.value) : []
+);
+const { visibleCount, reset: resetVisibleCount } = useInfiniteScroll(
+  () => filteredCredits.value.length,
+  PAGE_SIZE
 );
 const visibleCredits = computed(() => filteredCredits.value.slice(0, visibleCount.value));
 
@@ -57,6 +62,10 @@ const genderLabel = computed(() => {
   if (gender === 2) return 'مرد';
   return '';
 });
+
+const biographyIsEnglish = computed(() =>
+  PersianUtils.isLikelyEnglish(person.value?.biography ?? '')
+);
 
 const metaRows = computed(() => {
   const p = person.value;
@@ -144,10 +153,6 @@ function creditJobsLabel(credit: PersonCredit): string {
   return describeCreditRoles(credit);
 }
 
-function loadMore(): void {
-  visibleCount.value += PAGE_SIZE;
-}
-
 function resetCreditFilters(): void {
   filters.value = createDefaultCreditFilters();
 }
@@ -155,10 +160,25 @@ function resetCreditFilters(): void {
 watch(
   filters,
   () => {
-    visibleCount.value = PAGE_SIZE;
+    resetVisibleCount();
   },
   { deep: true }
 );
+
+usePageMeta(() => {
+  const p = person.value;
+  if (!p) return null;
+  const roles = p.roles.map((role) => PERSON_ROLE_LABELS[role]).join('، ');
+  const description = p.biography
+    ? truncateDescription(p.biography)
+    : `بیوگرافی و فیلم‌شناسی ${p.name}${roles ? ` (${roles})` : ''}؛ ${PersianUtils.toPersianDigits(p.credits.length)} اثر در فیلم‌ها و سریال‌ها.`;
+  return {
+    title: `${p.name}${roles ? ` (${roles})` : ''} | بازیگران و عوامل`,
+    description,
+    canonicalPath: `/person/${p.id}/`,
+    robots: 'index'
+  };
+});
 
 async function load(): Promise<void> {
   loading.value = true;
@@ -302,7 +322,11 @@ onMounted(async () => {
       <!-- Biography -->
       <div v-if="person.biography" class="rounded-2xl border border-slate-800 bg-slate-900/40 p-4 sm:p-5">
         <h2 class="mb-2 text-sm font-bold text-slate-100">بیوگرافی</h2>
-        <p class="whitespace-pre-line text-xs leading-6 text-slate-300">{{ person.biography }}</p>
+        <p
+          class="whitespace-pre-line text-xs leading-6 text-slate-300"
+          :dir="biographyIsEnglish ? 'ltr' : 'rtl'"
+          :class="biographyIsEnglish ? 'text-left' : 'text-right'"
+        >{{ person.biography }}</p>
       </div>
 
       <!-- Stats -->
@@ -478,22 +502,6 @@ onMounted(async () => {
           action-text="پاک کردن فیلترها"
           @action="resetCreditFilters"
         />
-
-        <div v-if="visibleCount < filteredCredits.length" class="flex flex-col items-center gap-2 py-2">
-          <button
-            type="button"
-            class="inline-flex items-center gap-2 rounded-xl border border-amber-500/30 bg-amber-500/10 px-5 py-2.5 text-xs font-bold text-amber-300 transition hover:bg-amber-500/20"
-            @click="loadMore"
-          >
-            <span>
-              نمایش {{ PersianUtils.toPersianDigits(Math.min(PAGE_SIZE, filteredCredits.length - visibleCount)) }} مورد بیشتر
-            </span>
-          </button>
-          <p class="text-[11px] text-slate-500">
-            نمایش {{ PersianUtils.toPersianDigits(visibleCredits.length) }} از
-            {{ PersianUtils.toPersianDigits(filteredCredits.length) }} اثر
-          </p>
-        </div>
       </div>
     </template>
   </div>

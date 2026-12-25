@@ -834,6 +834,133 @@ addPage({
   )
 });
 
+/* actors hub + person pages */
+const ROLE_LABELS = {
+  acting: 'بازیگر',
+  directing: 'کارگردان',
+  writing: 'نویسنده',
+  production: 'تهیه‌کننده',
+  sound: 'آهنگساز',
+  camera: 'فیلم‌بردار',
+  editing: 'تدوینگر'
+};
+
+function roleLabelsOf(roles) {
+  if (!Array.isArray(roles)) return '';
+  return roles
+    .map((role) => ROLE_LABELS[role])
+    .filter(Boolean)
+    .join('، ');
+}
+
+addPage({
+  path: '/actors/',
+  title: `بازیگران و عوامل فیلم و سریال | ${SITE_NAME}`,
+  description: 'فهرست بازیگران، کارگردانان و عوامل فیلم‌ها و سریال‌های تقویم اکران؛ جستجو و فیلتر بر اساس نام، نقش، نوع اثر، ژانر و میانگین امتیاز.',
+  body: staticBody(
+    'بازیگران و عوامل',
+    [
+      'فهرست بازیگران، کارگردانان و عوامل فیلم‌ها و سریال‌های تقویم اکران.',
+      'می‌توانید بر اساس نام، نقش، نوع اثر، ژانر و میانگین امتیاز جستجو و فیلتر کنید و صفحه هر شخص را باز کنید.'
+    ],
+    [
+      { path: '/search/', label: 'جستجوی فیلم و سریال' },
+      { path: '/', label: 'تقویم اکران' }
+    ]
+  )
+});
+
+// Prerender the most popular people so their pages can be indexed. The offline
+// index holds tens of thousands of people; a capped top set keeps the published
+// site small while still exposing the most searched names to search engines.
+const PERSON_PAGE_LIMIT = 10000;
+const peopleIndex = readJson(path.join(DATA, 'people', 'index.json'));
+const peopleIndexEntries = Array.isArray(peopleIndex?.people) ? peopleIndex.people : [];
+const topPeople = [...peopleIndexEntries]
+  .filter((person) => person && person.name)
+  .sort(
+    (a, b) =>
+      (b.popularity || 0) - (a.popularity || 0) ||
+      (b.creditCount || 0) - (a.creditCount || 0)
+  )
+  .slice(0, PERSON_PAGE_LIMIT);
+
+for (const person of topPeople) {
+  const personPath = `/person/${person.id}/`;
+  const rolesText = roleLabelsOf(person.roles);
+  const profileImage = person.profilePath ? imageUrl('w500', person.profilePath) : undefined;
+
+  const facts = [];
+  if (person.movieCount) facts.push(['تعداد فیلم', fa(person.movieCount)]);
+  if (person.tvCount) facts.push(['تعداد سریال', fa(person.tvCount)]);
+  if (person.rating) facts.push(['میانگین امتیاز', fa(person.rating.toFixed(1))]);
+  if (person.yearFrom && person.yearTo) {
+    facts.push(['بازه فعالیت', `${fa(person.yearFrom)} تا ${fa(person.yearTo)}`]);
+  }
+
+  const description = `${person.name}${rolesText ? `، ${rolesText}` : ''}؛ بیوگرافی و فیلم‌شناسی، فهرست فیلم‌ها و سریال‌ها و اطلاعات ${person.name} در ${SITE_NAME}.`;
+
+  const factsHtml = facts.length
+    ? `<dl style="margin:0 0 1.25rem;display:grid;grid-template-columns:auto 1fr;gap:.35rem 1rem;font-size:.9rem">${facts
+        .map(
+          ([label, value]) =>
+            `<dt style="margin:0;${MUTED_STYLE}">${esc(label)}</dt><dd style="margin:0">${esc(value)}</dd>`
+        )
+        .join('')}</dl>`
+    : '';
+
+  const body = `<div style="${FALLBACK_STYLE}">
+      ${breadcrumbHtml([
+        { path: '/', label: 'خانه' },
+        { path: '/actors/', label: 'بازیگران و عوامل' },
+        { label: person.name }
+      ])}
+      <h1 style="font-size:1.6rem;margin:0 0 .5rem">${esc(person.name)}</h1>
+      ${rolesText ? `<p style="margin:0 0 1rem;${MUTED_STYLE}">${esc(rolesText)}</p>` : ''}
+      ${factsHtml}
+      <p style="margin:0 0 1.25rem">${anchor('/actors/', 'فهرست بازیگران و عوامل')} · ${anchor(
+        '/search/',
+        'جستجوی فیلم و سریال'
+      )}</p>
+      ${attributionHtml()}
+    </div>`;
+
+  addPage({
+    path: personPath,
+    title: `${person.name}${rolesText ? ` (${rolesText})` : ''} | بازیگران و عوامل`,
+    description,
+    body,
+    ogType: 'profile',
+    ogImage: profileImage,
+    image: profileImage,
+    jsonLd: {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'Person',
+          name: person.name,
+          url: siteUrl(personPath),
+          description,
+          ...(profileImage ? { image: profileImage } : {})
+        },
+        {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'خانه', item: siteUrl('/') },
+            {
+              '@type': 'ListItem',
+              position: 2,
+              name: 'بازیگران و عوامل',
+              item: siteUrl('/actors/')
+            },
+            { '@type': 'ListItem', position: 3, name: person.name, item: siteUrl(personPath) }
+          ]
+        }
+      ]
+    }
+  });
+}
+
 /* private screens: real files so they are not served as 404, never indexed */
 for (const page of [
   { path: '/lists/', title: `لیست‌های من | ${SITE_NAME}`, heading: 'لیست‌های من' },

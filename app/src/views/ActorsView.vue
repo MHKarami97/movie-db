@@ -1,6 +1,15 @@
 <script setup lang="ts">
 import PeopleExplorer from '../components/people/PeopleExplorer.vue';
 import SvgIcon from '../components/common/SvgIcon.vue';
+import { usePageMeta } from '../services/SeoMeta.js';
+
+usePageMeta(() => ({
+  title: 'بازیگران و عوامل فیلم و سریال | جستجو و فیلتر',
+  description:
+    'فهرست بازیگران، کارگردانان و عوامل فیلم‌ها و سریال‌های تقویم اکران؛ جستجو و فیلتر بر اساس نام، نقش، نوع اثر، ژانر و میانگین امتیاز.',
+  canonicalPath: '/actors/',
+  robots: 'index'
+}));
 </script>
 
 <template>

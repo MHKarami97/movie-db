@@ -13,6 +13,7 @@ import {
   normalizeSearchText
 } from '../../services/PeopleFilters.js';
 import { PersonIndexEntry, PersonSearchResult } from '../../types/index.js';
+import { useInfiniteScroll } from '../../composables/useInfiniteScroll.js';
 import PersonCard from './PersonCard.vue';
 import PeopleFilterDrawer from './PeopleFilterDrawer.vue';
 import EmptyState from '../common/EmptyState.vue';
@@ -36,7 +37,6 @@ const liveListError = ref('');
 const liveLoadMoreError = ref('');
 
 const filters = ref<PeopleFilters>(createDefaultPeopleFilters());
-const visibleCount = ref(PAGE_SIZE);
 const showFilterDrawer = ref(false);
 
 const onlineSearchResults = ref<PersonSearchResult[]>([]);
@@ -49,6 +49,12 @@ const activeFilterCount = computed(() => countActivePeopleFilters(filters.value)
 const filteredPeople = computed(() =>
   filterAndSortPeople(people.value, filters.value)
 );
+
+const { visibleCount, reset: resetVisibleCount } = useInfiniteScroll(
+  () => (usingLiveList.value ? filteredLivePeople.value.length : filteredPeople.value.length),
+  PAGE_SIZE
+);
+
 const visiblePeople = computed(() => filteredPeople.value.slice(0, visibleCount.value));
 
 const filteredLivePeople = computed(() => {
@@ -59,13 +65,6 @@ const filteredLivePeople = computed(() => {
 const visibleLivePeople = computed(() =>
   filteredLivePeople.value.slice(0, visibleCount.value)
 );
-const hasMoreLive = computed(
-  () => visibleCount.value < filteredLivePeople.value.length || livePage.value < liveTotalPages.value
-);
-const liveLoadMoreCount = computed(() => {
-  const remaining = filteredLivePeople.value.length - visibleCount.value;
-  return remaining > 0 ? Math.min(PAGE_SIZE, remaining) : PAGE_SIZE;
-});
 
 const sortModel = computed<string | number | null>({
   get: () => filters.value.sort,
@@ -130,19 +129,22 @@ async function loadMoreLive(): Promise<void> {
   }
 }
 
-async function handleLiveLoadMore(): Promise<void> {
-  if (visibleCount.value < filteredLivePeople.value.length) {
-    visibleCount.value += PAGE_SIZE;
-    return;
-  }
-  if (livePage.value < liveTotalPages.value) {
-    await loadMoreLive();
-    if (!liveLoadMoreError.value) visibleCount.value += PAGE_SIZE;
-  }
+/**
+ * Keeps the live (worker) list flowing while the user scrolls: once every
+ * already-loaded person is visible and the worker still has pages, fetch the
+ * next one. The infinite-scroll composable grows `visibleCount` again after
+ * each page arrives, so scrolling near the end keeps loading more.
+ */
+async function ensureLivePage(): Promise<void> {
+  if (!usingLiveList.value || liveLoadingMore.value || liveLoadMoreError.value) return;
+  if (visibleCount.value < filteredLivePeople.value.length) return;
+  if (livePage.value >= liveTotalPages.value) return;
+  await loadMoreLive();
 }
 
-function loadMore(): void {
-  visibleCount.value += PAGE_SIZE;
+async function retryLive(): Promise<void> {
+  liveLoadMoreError.value = '';
+  await ensureLivePage();
 }
 
 function resetAll(): void {
@@ -150,7 +152,7 @@ function resetAll(): void {
   onlineSearchResults.value = [];
   hasSearchedOnline.value = false;
   onlineSearchError.value = '';
-  visibleCount.value = PAGE_SIZE;
+  resetVisibleCount();
 }
 
 async function runOnlineSearch(): Promise<void> {
@@ -176,9 +178,17 @@ async function runOnlineSearch(): Promise<void> {
 watch(
   filters,
   () => {
-    visibleCount.value = PAGE_SIZE;
+    resetVisibleCount();
   },
   { deep: true }
+);
+
+// Roll onto the next worker page as the user reaches the end of the live list.
+watch(
+  [visibleCount, () => filteredLivePeople.value.length, () => usingLiveList.value],
+  () => {
+    void ensureLivePage();
+  }
 );
 
 watch(
@@ -328,20 +338,20 @@ onBeforeUnmount(() => {
         description="عبارت جستجو را تغییر دهید یا از بخش جستجوی آنلاین پایین همین صفحه استفاده کنید."
       />
 
-      <div v-if="hasMoreLive" class="flex flex-col items-center gap-2 py-2">
-        <button
-          type="button"
-          :disabled="liveLoadingMore"
-          class="inline-flex items-center gap-2 rounded-xl border border-amber-500/30 bg-amber-500/10 px-5 py-2.5 text-xs font-bold text-amber-300 transition hover:bg-amber-500/20 disabled:opacity-50"
-          @click="handleLiveLoadMore"
-        >
-          <span
-            v-if="liveLoadingMore"
-            class="h-4 w-4 animate-spin rounded-full border-2 border-slate-700 border-t-amber-400"
-          ></span>
-          <span>{{ liveLoadingMore ? 'در حال دریافت...' : `نمایش ${PersianUtils.toPersianDigits(liveLoadMoreCount)} مورد بیشتر` }}</span>
-        </button>
+      <div v-if="liveLoadingMore || liveLoadMoreError" class="flex flex-col items-center gap-2 py-2">
+        <span
+          v-if="liveLoadingMore"
+          class="h-4 w-4 animate-spin rounded-full border-2 border-slate-700 border-t-amber-400"
+        ></span>
         <p v-if="liveLoadMoreError" class="text-xs text-rose-300">{{ liveLoadMoreError }}</p>
+        <button
+          v-if="liveLoadMoreError"
+          type="button"
+          class="inline-flex items-center gap-2 rounded-xl border border-amber-500/30 bg-amber-500/10 px-4 py-2 text-xs font-bold text-amber-300 transition hover:bg-amber-500/20"
+          @click="retryLive"
+        >
+          تلاش دوباره
+        </button>
       </div>
     </template>
 
@@ -389,23 +399,6 @@ onBeforeUnmount(() => {
         action-text="پاک کردن جستجو و فیلترها"
         @action="resetAll"
       />
-
-      <div
-        v-if="visibleCount < filteredPeople.length"
-        class="flex flex-col items-center gap-2 py-2"
-      >
-        <button
-          type="button"
-          class="inline-flex items-center gap-2 rounded-xl border border-amber-500/30 bg-amber-500/10 px-5 py-2.5 text-xs font-bold text-amber-300 transition hover:bg-amber-500/20"
-          @click="loadMore"
-        >
-          <span>نمایش {{ PersianUtils.toPersianDigits(Math.min(PAGE_SIZE, filteredPeople.length - visibleCount)) }} مورد بیشتر</span>
-        </button>
-        <p class="text-[11px] text-slate-500">
-          نمایش {{ PersianUtils.toPersianDigits(visiblePeople.length) }} از
-          {{ PersianUtils.toPersianDigits(filteredPeople.length) }} نفر
-        </p>
-      </div>
     </template>
 
     <div
