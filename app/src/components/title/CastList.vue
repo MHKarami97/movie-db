@@ -26,10 +26,11 @@ function getProfile(path: string | null): string {
     accent="bg-amber-400"
   >
     <div class="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-5">
-      <div
+      <router-link
         v-for="member in cast"
         :key="member.id"
-        class="flex flex-col items-center text-center p-3 rounded-2xl border border-slate-800 bg-slate-900/40 hover:bg-slate-800/60 transition group"
+        :to="`/person/${member.id}/`"
+        class="flex flex-col items-center text-center p-3 rounded-2xl border border-slate-800 bg-slate-900/40 hover:bg-slate-800/60 transition group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400"
       >
         <div class="h-16 w-16 rounded-full overflow-hidden bg-slate-800 border-2 border-slate-700 group-hover:border-amber-400/60 transition mb-2.5">
           <PosterImage
@@ -47,7 +48,7 @@ function getProfile(path: string | null): string {
         <span class="text-[11px] text-slate-400 truncate w-full mt-0.5">
           {{ member.character }}
         </span>
-      </div>
+      </router-link>
     </div>
   </CollapsibleSection>
 </template>

@@ -1,5 +1,11 @@
 import { IWorkerClient, YoutubeThumbQuality } from './interfaces.js';
-import { MediaType, TitleDetail } from '../types/index.js';
+import {
+  MediaType,
+  PersonDetail,
+  PersonSearchResult,
+  PopularPeopleResponse,
+  TitleDetail
+} from '../types/index.js';
 
 export class WorkerClient implements IWorkerClient {
   private workerUrl: string;
@@ -46,5 +52,33 @@ export class WorkerClient implements IWorkerClient {
       throw new Error(`Worker search failed with status ${res.status}`);
     }
     return (await res.json()) as { results: any[] };
+  }
+
+  public async getPersonDetail(id: number): Promise<PersonDetail | null> {
+    const url = `${this.workerUrl}/api/person/${id}`;
+    const res = await fetch(url);
+    if (res.status === 404) return null;
+    if (!res.ok) {
+      throw new Error(`Worker person request failed with status ${res.status}`);
+    }
+    return (await res.json()) as PersonDetail;
+  }
+
+  public async searchPeopleLive(query: string): Promise<{ results: PersonSearchResult[] }> {
+    const url = `${this.workerUrl}/api/search/person?q=${encodeURIComponent(query)}`;
+    const res = await fetch(url);
+    if (!res.ok) {
+      throw new Error(`Worker person search failed with status ${res.status}`);
+    }
+    return (await res.json()) as { results: PersonSearchResult[] };
+  }
+
+  public async getPopularPeople(page = 1): Promise<PopularPeopleResponse> {
+    const url = `${this.workerUrl}/api/people/popular?page=${page}`;
+    const res = await fetch(url);
+    if (!res.ok) {
+      throw new Error(`Worker popular people request failed with status ${res.status}`);
+    }
+    return (await res.json()) as PopularPeopleResponse;
   }
 }

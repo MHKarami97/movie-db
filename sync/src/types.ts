@@ -110,6 +110,107 @@ export interface CastMember {
   profilePath: string | null;
 }
 
+export interface CrewMember {
+  id: number;
+  name: string;
+  job: string;
+  profilePath: string | null;
+}
+
+export type PersonRole =
+  | 'acting'
+  | 'directing'
+  | 'writing'
+  | 'production'
+  | 'sound'
+  | 'camera'
+  | 'editing';
+
+export interface PersonCredit {
+  id: number;
+  type: MediaType;
+  title: string;
+  originalTitle: string;
+  posterPath: string | null;
+  year: number;
+  releaseDate: string;
+  rating: number;
+  voteCount: number;
+  genres: number[];
+  characters?: string[];
+  jobs?: string[];
+}
+
+export interface PersonDetail {
+  id: number;
+  name: string;
+  profilePath: string | null;
+  roles: PersonRole[];
+  popularity: number;
+  credits: PersonCredit[];
+  originalName?: string;
+  gender?: number;
+  knownForDepartment?: string;
+  birthday?: string;
+  deathday?: string;
+  placeOfBirth?: string;
+  biography?: string;
+  homepage?: string;
+  alsoKnownAs?: string[];
+  externalIds?: {
+    imdbId?: string;
+    wikidataId?: string;
+    facebookId?: string;
+    instagramId?: string;
+    twitterId?: string;
+  };
+}
+
+export interface PersonIndexEntry {
+  id: number;
+  name: string;
+  profilePath: string | null;
+  roles: PersonRole[];
+  popularity: number;
+  creditCount: number;
+  movieCount: number;
+  tvCount: number;
+  yearFrom: number;
+  yearTo: number;
+  rating: number;
+  genres: number[];
+}
+
+export interface PersonIndexFile {
+  version: number;
+  generatedAt?: string;
+  people: PersonIndexEntry[];
+}
+
+export interface PersonSearchKnownFor {
+  type: MediaType;
+  id: number;
+  title: string;
+  posterPath: string | null;
+}
+
+export interface PersonSearchResult {
+  id: number;
+  name: string;
+  profilePath: string | null;
+  knownForDepartment?: string;
+  popularity?: number;
+  gender?: number;
+  knownFor?: PersonSearchKnownFor[];
+}
+
+export interface PopularPeopleResponse {
+  page: number;
+  totalPages: number;
+  totalResults: number;
+  results: PersonSearchResult[];
+}
+
 export interface VideoItem {
   key: string;
   name: string;
@@ -211,6 +312,7 @@ export interface TitleDetail {
   companies: { id: number; name: string; logoPath: string | null }[];
   keywords: string[];
   cast: CastMember[];
+  crew?: CrewMember[];
   videos: VideoItem[];
   releaseDates: Record<string, RegionReleaseDates>;
   watchProviders: Record<string, RegionWatchProviders>;

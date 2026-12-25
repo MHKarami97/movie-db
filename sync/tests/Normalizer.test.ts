@@ -172,4 +172,42 @@ describe('Normalizer', () => {
     expect(normalized.nextEpisodeToAir?.name).toBe('Hello Kier');
     expect(normalized.episodes?.[2]?.[0].name).toBe('Hello Kier');
   });
+
+  it('extracts whitelisted crew and TV creators', () => {
+    const normalized = Normalizer.normalizeMovie(
+      {
+        id: 401,
+        title: 'Crew Test',
+        credits: {
+          cast: [],
+          crew: [
+            { id: 7, name: 'Director Person', job: 'Director', profile_path: '/d.jpg' },
+            { id: 8, name: 'Sound Person', job: 'Original Music Composer', profile_path: null },
+            { id: 9, name: 'Grip Person', job: 'Grip', profile_path: null },
+            { id: 7, name: 'Director Person', job: 'Director', profile_path: '/d.jpg' }
+          ]
+        }
+      },
+      1000
+    );
+
+    expect(normalized.crew).toEqual([
+      { id: 7, name: 'Director Person', job: 'Director', profilePath: '/d.jpg' },
+      { id: 8, name: 'Sound Person', job: 'Original Music Composer', profilePath: null }
+    ]);
+
+    const tv = Normalizer.normalizeTv(
+      {
+        id: 402,
+        name: 'Show',
+        credits: { cast: [], crew: [] },
+        created_by: [{ id: 10, name: 'Show Creator', profile_path: '/c.jpg' }]
+      },
+      {},
+      1000
+    );
+    expect(tv.crew).toEqual([
+      { id: 10, name: 'Show Creator', job: 'Creator', profilePath: '/c.jpg' }
+    ]);
+  });
 });

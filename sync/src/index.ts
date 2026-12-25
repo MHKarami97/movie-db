@@ -9,6 +9,7 @@ import { Normalizer } from './services/Normalizer.js';
 import { OmdbEnricher } from './services/OmdbEnricher.js';
 import { SearchIndexBuilder } from './services/SearchIndexBuilder.js';
 import { FacetBuilder } from './services/FacetBuilder.js';
+import { PeopleIndexBuilder } from './services/PeopleIndexBuilder.js';
 import { JsonStore } from './storage/JsonStore.js';
 import { GitPublisher } from './storage/GitPublisher.js';
 import { CalendarItem, KnownId, TitleDetail } from './types.js';
@@ -219,6 +220,16 @@ export async function runSync(options?: {
   console.log(`[sync] Building filters and facets table...`);
   const facetsData = FacetBuilder.build(allActiveTitles, targetDate.toISOString().split('T')[0]);
   jsonStore.writeFacets(facetsData);
+
+  // Build and save people (actors & key crew) index, genres and detail shards
+  console.log(`[sync] Building people index...`);
+  const peopleData = PeopleIndexBuilder.build(allActiveTitles, targetDate.toISOString());
+  jsonStore.writePeopleIndex(peopleData.index);
+  jsonStore.writePeopleGenres(peopleData.genres);
+  jsonStore.writePersonShards(peopleData.shards);
+  console.log(
+    `[sync] People: ${peopleData.index.people.length} people, ${Object.keys(peopleData.shards).length} shard(s).`
+  );
 
   // Write meta.json
   const movieCount = allActiveTitles.filter((t) => t.type === 'movie').length;

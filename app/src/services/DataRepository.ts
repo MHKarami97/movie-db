@@ -7,13 +7,21 @@ import {
   KnownId,
   MediaType,
   MetaData,
+  PersonDetail,
+  PersonIndexFile,
   TitleDetail,
   TrailerStatsFile
 } from '../types/index.js';
 
+/** Person detail shards are grouped by floor(id / 10000) (see sync PeopleIndexBuilder). */
+const PERSON_SHARD_SIZE = 10000;
+
 export class DataRepository implements IDataRepository {
   private baseUrl: string;
   private trailerStatsPromise: Promise<TrailerStatsFile | null> | null = null;
+  private peopleIndexPromise: Promise<PersonIndexFile | null> | null = null;
+  private peopleGenresPromise: Promise<{ id: number; name: string }[]> | null = null;
+  private personShardPromises = new Map<number, Promise<Record<number, PersonDetail> | null>>();
 
   constructor(baseUrl = import.meta.env.BASE_URL || '/') {
     const cleanBase = baseUrl.endsWith('/') ? baseUrl : `${baseUrl}/`;
@@ -112,6 +120,77 @@ export class DataRepository implements IDataRepository {
       if (!res.ok) return null;
       const data = (await res.json()) as AnalysisChannelFile;
       if (!data || !data.channel || !Array.isArray(data.videos)) return null;
+      return data;
+    } catch {
+      return null;
+    }
+  }
+
+  public async getPeopleIndex(): Promise<PersonIndexFile | null> {
+    if (!this.peopleIndexPromise) {
+      this.peopleIndexPromise = this.fetchPeopleIndex().then((result) => {
+        if (!result) this.peopleIndexPromise = null;
+        return result;
+      });
+    }
+    return this.peopleIndexPromise;
+  }
+
+  private async fetchPeopleIndex(): Promise<PersonIndexFile | null> {
+    try {
+      const res = await fetch(`${this.baseUrl}/people/index.json`);
+      if (!res.ok) return null;
+      const data = (await res.json()) as PersonIndexFile;
+      if (!data || !Array.isArray(data.people)) return null;
+      return data;
+    } catch {
+      return null;
+    }
+  }
+
+  public async getPersonGenres(): Promise<{ id: number; name: string }[]> {
+    if (!this.peopleGenresPromise) {
+      this.peopleGenresPromise = this.fetchPersonGenres().then((result) => {
+        if (!result) this.peopleGenresPromise = null;
+        return result ?? [];
+      });
+    }
+    return this.peopleGenresPromise;
+  }
+
+  private async fetchPersonGenres(): Promise<{ id: number; name: string }[] | null> {
+    try {
+      const res = await fetch(`${this.baseUrl}/people/genres.json`);
+      if (!res.ok) return null;
+      const data = (await res.json()) as { id: number; name: string }[];
+      if (!Array.isArray(data)) return null;
+      return data;
+    } catch {
+      return null;
+    }
+  }
+
+  public async getPersonDetail(id: number): Promise<PersonDetail | null> {
+    if (!Number.isInteger(id) || id <= 0) return null;
+    const bucket = Math.floor(id / PERSON_SHARD_SIZE);
+    let promise = this.personShardPromises.get(bucket);
+    if (!promise) {
+      promise = this.fetchPersonShard(bucket).then((shard) => {
+        if (!shard) this.personShardPromises.delete(bucket);
+        return shard;
+      });
+      this.personShardPromises.set(bucket, promise);
+    }
+    const shard = await promise;
+    return shard ? shard[id] ?? null : null;
+  }
+
+  private async fetchPersonShard(bucket: number): Promise<Record<number, PersonDetail> | null> {
+    try {
+      const res = await fetch(`${this.baseUrl}/people/shards/${bucket}.json`);
+      if (!res.ok) return null;
+      const data = (await res.json()) as Record<number, PersonDetail>;
+      if (!data || typeof data !== 'object') return null;
       return data;
     } catch {
       return null;

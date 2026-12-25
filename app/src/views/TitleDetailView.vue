@@ -14,6 +14,7 @@ import GapBadge from '../components/title/GapBadge.vue';
 import ReleaseTimeline from '../components/title/ReleaseTimeline.vue';
 import WatchProviders from '../components/title/WatchProviders.vue';
 import CastList from '../components/title/CastList.vue';
+import CrewList from '../components/title/CrewList.vue';
 import SeasonList from '../components/title/SeasonList.vue';
 import BaseModal from '../components/common/BaseModal.vue';
 import ReviewEditor from '../components/review/ReviewEditor.vue';
@@ -356,6 +357,9 @@ function getPoster(path: string | null): string {
 
           <!-- Cast -->
           <CastList :cast="title.cast" />
+
+          <!-- Crew -->
+          <CrewList v-if="title.crew && title.crew.length > 0" :crew="title.crew" />
         </div>
 
         <!-- Sidebar Meta Info (1 col) -->

@@ -5,6 +5,8 @@ import {
   FacetsData,
   KnownId,
   MetaData,
+  PersonDetail,
+  PersonIndexFile,
   TitleDetail
 } from '../types.js';
 
@@ -42,7 +44,9 @@ export class JsonStore {
       path.join(this.dataDir, 'titles', 'movie'),
       path.join(this.dataDir, 'titles', 'tv'),
       path.join(this.dataDir, 'search'),
-      path.join(this.dataDir, 'facets')
+      path.join(this.dataDir, 'facets'),
+      path.join(this.dataDir, 'people'),
+      path.join(this.dataDir, 'people', 'shards')
     ];
     for (const d of dirs) {
       if (!fs.existsSync(d)) {
@@ -189,6 +193,40 @@ export class JsonStore {
       fs.writeFileSync(filePath, JsonStore.stableStringify(parsed));
     } catch {
       fs.writeFileSync(filePath, rawJsonString + '\n');
+    }
+  }
+
+  public writePeopleIndex(index: PersonIndexFile): void {
+    const dir = path.join(this.dataDir, 'people');
+    if (!fs.existsSync(dir)) {
+      fs.mkdirSync(dir, { recursive: true });
+    }
+    fs.writeFileSync(path.join(dir, 'index.json'), JsonStore.stableStringify(index, 0));
+  }
+
+  public writePeopleGenres(genres: { id: number; name: string }[]): void {
+    const dir = path.join(this.dataDir, 'people');
+    if (!fs.existsSync(dir)) {
+      fs.mkdirSync(dir, { recursive: true });
+    }
+    fs.writeFileSync(path.join(dir, 'genres.json'), JsonStore.stableStringify(genres));
+  }
+
+  public writePersonShards(shards: Record<string, Record<number, PersonDetail>>): void {
+    const shardDir = path.join(this.dataDir, 'people', 'shards');
+    if (!fs.existsSync(shardDir)) {
+      fs.mkdirSync(shardDir, { recursive: true });
+    }
+
+    const expectedFiles = new Set(Object.keys(shards).map((bucket) => `${bucket}.json`));
+    for (const existing of fs.readdirSync(shardDir)) {
+      if (existing.endsWith('.json') && !expectedFiles.has(existing)) {
+        fs.unlinkSync(path.join(shardDir, existing));
+      }
+    }
+
+    for (const [bucket, data] of Object.entries(shards)) {
+      fs.writeFileSync(path.join(shardDir, `${bucket}.json`), JsonStore.stableStringify(data, 0));
     }
   }
 

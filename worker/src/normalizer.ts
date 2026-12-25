@@ -1,6 +1,7 @@
 import { WORKER_CONFIG } from './config.js';
 import { ExtrasExtractor } from './extrasExtractor.js';
 import { TitleLocalizer } from './titleLocalizer.js';
+import { extractCrew } from './personNormalizer.js';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 
@@ -48,6 +49,7 @@ export class WorkerNormalizer {
         character: c.character || '',
         profilePath: c.profile_path || null
       })),
+      crew: extractCrew(raw.credits?.crew, raw.created_by),
       videos: (raw.videos?.results || [])
         .filter((v: any) => v.site === 'YouTube' && v.key)
         .map((v: any) => ({
@@ -163,6 +165,7 @@ export class WorkerNormalizer {
         character: c.character || '',
         profilePath: c.profile_path || null
       })),
+      crew: extractCrew(raw.credits?.crew, raw.created_by),
       videos: (raw.videos?.results || [])
         .filter((v: any) => v.site === 'YouTube' && v.key)
         .map((v: any) => ({

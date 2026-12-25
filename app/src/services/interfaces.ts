@@ -8,6 +8,10 @@ import {
   ListItemRecord,
   MediaType,
   MetaData,
+  PersonDetail,
+  PersonIndexFile,
+  PersonSearchResult,
+  PopularPeopleResponse,
   TitleDetail,
   TrailerStatsFile
 } from '../types/index.js';
@@ -22,6 +26,9 @@ export interface IDataRepository {
   getTrailerStats(): Promise<TrailerStatsFile | null>;
   getAnalysisIndex(): Promise<AnalysisIndexFile | null>;
   getAnalysisChannel(slug: string): Promise<AnalysisChannelFile | null>;
+  getPeopleIndex(): Promise<PersonIndexFile | null>;
+  getPersonGenres(): Promise<{ id: number; name: string }[]>;
+  getPersonDetail(id: number): Promise<PersonDetail | null>;
 }
 
 /** Always-available YouTube thumbnail files the worker proxy accepts. */
@@ -36,6 +43,9 @@ export interface IWorkerClient {
   getYoutubeThumbnailUrl(videoId: string, quality?: YoutubeThumbQuality): string;
   getTitleDetail(type: MediaType, id: number): Promise<TitleDetail>;
   searchLive(query: string): Promise<{ results: any[] }>;
+  getPersonDetail(id: number): Promise<PersonDetail | null>;
+  searchPeopleLive(query: string): Promise<{ results: PersonSearchResult[] }>;
+  getPopularPeople(page?: number): Promise<PopularPeopleResponse>;
 }
 
 export interface IListRepository {

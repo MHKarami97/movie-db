@@ -5,6 +5,7 @@ import { imageRoute } from './routes/image.js';
 import { youtubeThumbRoute } from './routes/youtubeThumb.js';
 import { titleRoute } from './routes/title.js';
 import { searchRoute } from './routes/search.js';
+import { personRoute } from './routes/person.js';
 
 const app = new Hono<{ Bindings: WorkerBindings }>();
 
@@ -42,6 +43,7 @@ app.route('/', imageRoute);
 app.route('/', youtubeThumbRoute);
 app.route('/', titleRoute);
 app.route('/', searchRoute);
+app.route('/', personRoute);
 
 export default {
   fetch: app.fetch

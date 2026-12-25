@@ -1,5 +1,6 @@
 import {
   CastMember,
+  CrewMember,
   MediaType,
   ProviderItem,
   RegionGap,
@@ -13,6 +14,7 @@ import { CONFIG } from '../config.js';
 import { TitleLocalizer } from './TitleLocalizer.js';
 import { ExtrasExtractor } from './ExtrasExtractor.js';
 import { TrailerSelector } from './TrailerSelector.js';
+import { PERSON_CREW_JOBS } from './PersonRoles.js';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 
@@ -54,6 +56,7 @@ export class Normalizer {
       })),
       keywords: this.extractKeywords(raw.keywords?.keywords || raw.keywords?.results),
       cast: this.extractCast(raw.credits?.cast),
+      crew: this.extractCrew(raw.credits?.crew, raw.created_by),
       videos,
       primaryTrailer: TrailerSelector.select(videos, originalLanguage),
       releaseDates,
@@ -177,6 +180,7 @@ export class Normalizer {
       })),
       keywords: this.extractKeywords(raw.keywords?.results || raw.keywords?.keywords),
       cast: this.extractCast(raw.credits?.cast),
+      crew: this.extractCrew(raw.credits?.crew, raw.created_by),
       videos,
       primaryTrailer: TrailerSelector.select(videos, raw.original_language),
       releaseDates,
@@ -463,6 +467,43 @@ export class Normalizer {
       character: c.character || '',
       profilePath: c.profile_path || null
     }));
+  }
+
+  private static extractCrew(crew?: any[], createdBy?: any[]): CrewMember[] {
+    const allowedJobs = new Set<string>(PERSON_CREW_JOBS);
+    const seen = new Set<string>();
+    const result: CrewMember[] = [];
+    const add = (member: CrewMember): void => {
+      if (!member.id || seen.has(`${member.id}-${member.job}`)) return;
+      seen.add(`${member.id}-${member.job}`);
+      result.push(member);
+    };
+
+    if (Array.isArray(crew)) {
+      for (const c of crew) {
+        if (!c || !allowedJobs.has(c.job)) continue;
+        add({
+          id: c.id,
+          name: c.name,
+          job: c.job,
+          profilePath: c.profile_path || null
+        });
+      }
+    }
+
+    if (Array.isArray(createdBy)) {
+      for (const c of createdBy) {
+        if (!c || !c.id) continue;
+        add({
+          id: c.id,
+          name: c.name,
+          job: 'Creator',
+          profilePath: c.profile_path || null
+        });
+      }
+    }
+
+    return result;
   }
 
   private static extractVideos(videos?: any[]): VideoItem[] {

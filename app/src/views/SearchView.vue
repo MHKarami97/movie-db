@@ -13,6 +13,7 @@ import { useInfiniteScroll } from '../composables/useInfiniteScroll.js';
 import { SORT_OPTIONS } from '../services/TitleSorter.js';
 import FilterDrawer from '../components/filter/FilterDrawer.vue';
 import SearchableDropdown from '../components/common/SearchableDropdown.vue';
+import PeopleExplorer from '../components/people/PeopleExplorer.vue';
 
 const route = useRoute();
 const router = useRouter();
@@ -23,6 +24,11 @@ const workerClient = new WorkerClient();
 
 const searchQuery = ref<string>((route.query.q as string) || '');
 const showFilters = ref(false);
+const activeTab = ref<'titles' | 'people'>(route.query.tab === 'people' ? 'people' : 'titles');
+
+watch(activeTab, (tab) => {
+  router.replace({ query: { ...route.query, tab: tab === 'people' ? 'people' : undefined } });
+});
 
 const sortOptions = SORT_OPTIONS.map((o) => ({ value: o.key, label: o.label }));
 
@@ -56,7 +62,36 @@ function getPoster(path: string | null | undefined): string {
 </script>
 
 <template>
-  <div class="space-y-6">
+  <div class="space-y-5">
+    <!-- Tabs: titles / people -->
+    <div class="flex items-center gap-1.5 rounded-2xl border border-slate-800 bg-slate-900/40 p-1.5">
+      <button
+        type="button"
+        :class="[
+          'flex flex-1 items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-xs font-bold transition',
+          activeTab === 'titles' ? 'bg-amber-500 text-slate-950' : 'text-slate-400 hover:text-slate-200'
+        ]"
+        :aria-pressed="activeTab === 'titles'"
+        @click="activeTab = 'titles'"
+      >
+        <SvgIcon name="film" size="16" />
+        <span>فیلم و سریال</span>
+      </button>
+      <button
+        type="button"
+        :class="[
+          'flex flex-1 items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-xs font-bold transition',
+          activeTab === 'people' ? 'bg-amber-500 text-slate-950' : 'text-slate-400 hover:text-slate-200'
+        ]"
+        :aria-pressed="activeTab === 'people'"
+        @click="activeTab = 'people'"
+      >
+        <SvgIcon name="user" size="16" />
+        <span>بازیگران و عوامل</span>
+      </button>
+    </div>
+
+    <div v-if="activeTab === 'titles'" class="space-y-6">
     <!-- Search Bar & Filter Button -->
     <div class="flex items-center gap-3">
       <div class="relative flex-1">
@@ -259,5 +294,8 @@ function getPoster(path: string | null | undefined): string {
 
     <!-- Filter Drawer Modal -->
     <FilterDrawer :open="showFilters" @close="showFilters = false" />
+    </div>
+
+    <PeopleExplorer v-else show-all-actors-link />
   </div>
 </template>

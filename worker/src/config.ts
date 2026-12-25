@@ -42,5 +42,7 @@ export const WORKER_CONFIG = {
   searchEdgeCacheSeconds: 300, // 5 minutes
   titleCacheMaxAgeSeconds: 2592000, // 30 days edge cache for out-of-window titles
   title404CacheMaxAgeSeconds: 300, // 5 minutes
+  personCacheMaxAgeSeconds: 86400, // 1 day
+  person404CacheMaxAgeSeconds: 300, // 5 minutes
   configuredRegions: ['US', 'GB', 'CN', 'AE']
 };

@@ -167,7 +167,7 @@ export default defineConfig({
           },
           {
             // NetworkFirst with short timeout for Worker API calls
-            urlPattern: /.*\/api\/(title|search).*/i,
+            urlPattern: /.*\/api\/(title|search|person|people).*/i,
             handler: 'NetworkFirst',
             options: {
               cacheName: 'tmdb-api-cache',

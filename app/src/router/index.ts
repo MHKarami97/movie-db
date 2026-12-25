@@ -60,6 +60,24 @@ const routes: RouteRecordRaw[] = [
     }
   },
   {
+    path: '/actors',
+    name: 'actors',
+    component: () => import('../views/ActorsView.vue'),
+    meta: {
+      title: `بازیگران و عوامل | ${SITE_NAME}`,
+      description: 'فهرست بازیگران و عوامل فیلم‌ها و سریال‌ها با جستجو و فیلتر بر اساس نقش، نوع اثر، ژانر و امتیاز.'
+    }
+  },
+  {
+    path: '/person/:id(\\d+)',
+    name: 'person-detail',
+    component: () => import('../views/PersonDetailView.vue'),
+    meta: {
+      title: `پروفایل بازیگر و عوامل | ${SITE_NAME}`,
+      description: 'اطلاعات بازیگر یا عضو عوامل و فهرست فیلم‌ها و سریال‌های او با جستجو و فیلتر.'
+    }
+  },
+  {
     path: '/lists',
     name: 'lists',
     component: () => import('../views/ListsView.vue'),
