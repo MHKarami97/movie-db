@@ -33,16 +33,18 @@ export const WORKER_CONFIG = {
   tmdbImageBaseUrl: 'https://image.tmdb.org/t/p',
   // YouTube thumbnail host (blocked in Iran, so it is proxied like TMDB images).
   youtubeThumbBaseUrl: 'https://i.ytimg.com/vi',
-  imageCacheMaxAgeSeconds: 7776000, // 90 days (TMDB terms compliant)
-  image404CacheMaxAgeSeconds: 300, // 5 minutes
+  // TMDB image paths are immutable (the file name changes with the image), so
+  // they can live in the edge cache for Cloudflare's maximum of one year.
+  imageCacheMaxAgeSeconds: 31536000, // 1 year (Cloudflare edge maximum)
+  image404CacheMaxAgeSeconds: 604800, // 7 days
   // Thumbnails can be replaced by the channel owner, so cache them shorter
   // than the immutable TMDB posters.
   youtubeThumbCacheMaxAgeSeconds: 2592000, // 30 days
-  youtubeThumb404CacheMaxAgeSeconds: 300, // 5 minutes
-  searchEdgeCacheSeconds: 300, // 5 minutes
+  youtubeThumb404CacheMaxAgeSeconds: 604800, // 7 days
+  searchEdgeCacheSeconds: 900, // 15 minutes
   titleCacheMaxAgeSeconds: 2592000, // 30 days edge cache for out-of-window titles
-  title404CacheMaxAgeSeconds: 300, // 5 minutes
-  personCacheMaxAgeSeconds: 86400, // 1 day
-  person404CacheMaxAgeSeconds: 300, // 5 minutes
+  title404CacheMaxAgeSeconds: 604800, // 7 days
+  personCacheMaxAgeSeconds: 604800, // 7 days
+  person404CacheMaxAgeSeconds: 604800, // 7 days
   configuredRegions: ['US', 'GB', 'CN', 'AE']
 };

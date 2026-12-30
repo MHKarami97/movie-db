@@ -873,7 +873,7 @@ addPage({
 // Prerender the most popular people so their pages can be indexed. The offline
 // index holds tens of thousands of people; a capped top set keeps the published
 // site small while still exposing the most searched names to search engines.
-const PERSON_PAGE_LIMIT = 10000;
+const PERSON_PAGE_LIMIT = Number(process.env.PERSON_PAGE_LIMIT) || 1500;
 const peopleIndex = readJson(path.join(DATA, 'people', 'index.json'));
 const peopleIndexEntries = Array.isArray(peopleIndex?.people) ? peopleIndex.people : [];
 const topPeople = [...peopleIndexEntries]
@@ -888,7 +888,6 @@ const topPeople = [...peopleIndexEntries]
 for (const person of topPeople) {
   const personPath = `/person/${person.id}/`;
   const rolesText = roleLabelsOf(person.roles);
-  const profileImage = person.profilePath ? imageUrl('w500', person.profilePath) : undefined;
 
   const facts = [];
   if (person.movieCount) facts.push(['تعداد فیلم', fa(person.movieCount)]);
@@ -931,8 +930,6 @@ for (const person of topPeople) {
     description,
     body,
     ogType: 'profile',
-    ogImage: profileImage,
-    image: profileImage,
     jsonLd: {
       '@context': 'https://schema.org',
       '@graph': [
@@ -940,8 +937,7 @@ for (const person of topPeople) {
           '@type': 'Person',
           name: person.name,
           url: siteUrl(personPath),
-          description,
-          ...(profileImage ? { image: profileImage } : {})
+          description
         },
         {
           '@type': 'BreadcrumbList',

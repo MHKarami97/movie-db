@@ -1,5 +1,6 @@
 import { describe, it, expect, vi, afterEach } from 'vitest';
 import worker from '../src/index.js';
+import { WORKER_CONFIG } from '../src/config.js';
 
 const demoEnv = { TMDB_READ_TOKEN: 'secret-auth-token', ALLOWED_ORIGIN: '*' };
 const dummyCtx = {
@@ -82,7 +83,9 @@ describe('person API routes', () => {
 
     const res = await worker.fetch(new Request('http://localhost/api/person/5'), demoEnv, dummyCtx);
     expect(res.status).toBe(200);
-    expect(res.headers.get('Cache-Control')).toBe('public, max-age=86400');
+    expect(res.headers.get('Cache-Control')).toBe(
+      `public, max-age=${WORKER_CONFIG.personCacheMaxAgeSeconds}`
+    );
     expect(String(fetchMock.mock.calls[0][0])).toContain('/person/5');
     expect(String(fetchMock.mock.calls[0][0])).toContain('append_to_response=combined_credits,external_ids,translations');
 
@@ -113,11 +116,13 @@ describe('person API routes', () => {
     expect(noToken.status).toBe(500);
   });
 
-  it('returns 404 with short cache when person is missing on TMDB', async () => {
+  it('returns 404 with a cached negative response when person is missing on TMDB', async () => {
     vi.stubGlobal('fetch', vi.fn(async () => new Response('not found', { status: 404 })));
     const res = await worker.fetch(new Request('http://localhost/api/person/999'), demoEnv, dummyCtx);
     expect(res.status).toBe(404);
-    expect(res.headers.get('Cache-Control')).toBe('public, max-age=300');
+    expect(res.headers.get('Cache-Control')).toBe(
+      `public, max-age=${WORKER_CONFIG.person404CacheMaxAgeSeconds}`
+    );
   });
 
   it('searches people and filters known_for to movie/tv', async () => {
